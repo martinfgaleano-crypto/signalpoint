@@ -1,0 +1,752 @@
+{
+ "generatedAt": "2026-12-01T00:09:30.392488+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "Federal Reserve": "0 (first date: Wed, 25 Nov 2026 20:00:00 GMT)",
+  "US Bureau of Labor Statistics": "error: <HTTPError 403: 'Forbidden'>",
+  "US Energy Information Administration": "1 (first date: Mon, 30 Nov 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-11-30 23:30:00)",
+  "Portafolio": "10 (first date: 2026-11-30T17:38:49-05:00)",
+  "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 25 Nov 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Wed, 25 Nov 2026 09:10:24 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Fri, 27 Nov 2026 08:30:00 -0500)",
+  "CNBC Economy": "3 (first date: Mon, 30 Nov 2026 11:06:32 GMT)",
+  "CNBC Finance": "1 (first date: Mon, 30 Nov 2026 13:39:19 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-11-30-eia-california-refinery-capacity-fell-about-17-s",
+   "title": "EIA: California refinery capacity fell about 17% since 2025 as imports and renewable diesel rise",
+   "category": "Commodities",
+   "region": "US",
+   "eventDate": "2026-11-30",
+   "evidence": "A",
+   "source": {
+    "name": "U.S. Energy Information Administration (Today in Energy)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544"
+   },
+   "summary": "EIA says California is the anchor of the West Coast (PADD 5) transportation fuels market, consuming almost 1 in every 10 U.S. gallons of gasoline and more than 1 in 10 gallons of jet fuel in 2024. Two petroleum refinery closures since the start of 2025 cut the state's conventional refining capacity by about 17%, leaving 11 operating refineries with combined atmospheric distillation capacity of around 1.4 million barrels per calendar day as of early 2026. The closures increased reliance on gasoline and jet fuel imports, while biomass-based diesel made up 68% of California's distillate consumption in 2024, against less than 5% in the rest of the country.",
+   "actors": [
+    {
+     "name": "California refiners",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Closures and conversions to renewable diesel have reduced in-state conventional refining capacity, with policies affecting refinery economics according to EIA."
+    },
+    {
+     "name": "Gasoline and jet fuel importers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "California's greater reliance on imported gasoline and jet fuel raises import needs, though the source gives no data on margins."
+    },
+    {
+     "name": "Nevada and Arizona fuel consumers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "These states have virtually no internal fuel refining and depend on California supply, so California outages or closures can spread to them."
+    },
+    {
+     "name": "Renewable diesel producers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "State and federal programs have made biomass-based diesel the majority of California's distillate consumption."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Any further California refinery closures or conversions to renewable diesel",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check EIA refinery capacity reports and California Energy Commission announcements."
+    },
+    {
+     "text": "Changes in California gasoline and jet fuel import volumes",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review EIA import data and the West Coast Transportation Fuels Markets study."
+    },
+    {
+     "text": "Unplanned refinery outages in California and effects on neighboring states",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track EIA and state agency reporting on West Coast supply."
+    }
+   ],
+   "unknowns": [
+    "How much of the lost refining capacity has been replaced by imports so far?",
+    "How will fuel prices on the West Coast respond to the capacity decline?",
+    "Will more refineries close or convert after the two closures since 2025?"
+   ],
+   "tags": [
+    "California",
+    "refining",
+    "PADD 5",
+    "renewable diesel",
+    "gasoline",
+    "jet fuel"
+   ],
+   "es": {
+    "title": "EIA: capacidad de refinación de California cayó cerca de 17 % desde 2025 y suben importaciones y diésel renovable",
+    "summary": "La EIA señala que California es el eje del mercado de combustibles de transporte de la Costa Oeste (PADD 5): en 2024 consumió casi 1 de cada 10 galones de gasolina y más de 1 de cada 10 galones de combustible para aviación de Estados Unidos. Dos cierres de refinerías de petróleo desde comienzos de 2025 redujeron cerca de 17 % la capacidad de refinación convencional del estado, que a inicios de 2026 tenía 11 refinerías operativas con una capacidad combinada de destilación atmosférica de alrededor de 1,4 millones de barriles por día calendario. Los cierres aumentaron la dependencia de importaciones de gasolina y combustible para aviación, mientras el diésel de base biológica representó 68 % del consumo de destilados de California en 2024, frente a menos de 5 % en el resto del país.",
+    "actors": [
+     {
+      "name": "Refinadores de California",
+      "reason": "Los cierres y las conversiones a diésel renovable han reducido la capacidad de refinación convencional del estado, y según la EIA las políticas afectan la economía de las refinerías."
+     },
+     {
+      "name": "Importadores de gasolina y combustible para aviación",
+      "reason": "La mayor dependencia de California de estos productos importados eleva las necesidades de importación, aunque la fuente no da datos sobre márgenes."
+     },
+     {
+      "name": "Consumidores de Nevada y Arizona",
+      "reason": "Estos estados casi no refinan combustibles y dependen del suministro de California, por lo que cierres o fallas allí pueden extenderse a ellos."
+     },
+     {
+      "name": "Productores de diésel renovable",
+      "reason": "Las políticas estatales y federales han convertido al diésel de base biológica en la mayor parte del consumo de destilados de California."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Nuevos cierres de refinerías en California o conversiones a diésel renovable",
+      "note": "Revisar los reportes de capacidad de refinación de la EIA y los anuncios de la Comisión de Energía de California."
+     },
+     {
+      "text": "Cambios en los volúmenes de importación de gasolina y combustible para aviación de California",
+      "note": "Consultar los datos de importaciones de la EIA y el estudio sobre mercados de combustibles de la Costa Oeste."
+     },
+     {
+      "text": "Fallas no planificadas en refinerías de California y su efecto en estados vecinos",
+      "note": "Seguir los reportes de la EIA y de agencias estatales sobre el suministro en la Costa Oeste."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánta de la capacidad de refinación perdida han reemplazado ya las importaciones?",
+     "¿Cómo responderán los precios de los combustibles en la Costa Oeste a la caída de capacidad?",
+     "¿Cerrarán o se convertirán más refinerías después de los dos cierres desde 2025?"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-29-fitch-and-oxford-economics-flag-colombia-fiscal-",
+   "title": "Fitch and Oxford Economics flag Colombia fiscal risks to its BB rating and public debt",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-11-29",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/borrador-automatico-3encrucijada-fiscal-en-colombia-fitch-y-oxford-advierten-riesgos-en-la-calificacion-soberana-y-la-deuda-publica/"
+   },
+   "summary": "Valora Analitik reports that Fitch keeps Colombia at 'BB' with a Stable Outlook. Fitch says fiscal and low-growth frictions prevent an upgrade and could lead to downgrades if credible consolidation plans are not pursued. Oxford Economics says Colombia faces the most demanding fiscal consolidation in Latin America to stabilize its debt, relying almost exclusively on spending restraint. Fitch expects the economy to keep slowing in 2027, and Oxford expects inflation to stay above target, with a re-acceleration toward the first quarter of 2027.",
+   "actors": [
+    {
+     "name": "Colombian central government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Fitch and Oxford say deficit-reduction measures face an uncertain legislative path and possible social resistance, which complicates stabilizing the debt-to-GDP ratio."
+    },
+    {
+     "name": "Holders of Colombian public debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Oxford Economics warns that difficulty in achieving consolidation could raise financing costs and gradually erode investor confidence."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Fitch cites supply shocks and unanchored inflation expectations, and Oxford expects the bank to keep a restrictive policy with high interest rates."
+    },
+    {
+     "name": "Colombian employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Oxford says the 42-hour work week, with weekly pay preserved, raises hourly labor costs and discourages formal hiring."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Any Fitch rating or outlook action on Colombia's 'BB' sovereign rating",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fitch Ratings press releases and sovereign rating calendars."
+    },
+    {
+     "text": "Progress in Congress of fiscal consolidation measures and structural reforms",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review congressional agendas and Finance Ministry announcements."
+    },
+    {
+     "text": "Inflation readings and Banco de la República policy decisions toward the first quarter of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE inflation data and central bank statements with the Oxford and Fitch projections."
+    }
+   ],
+   "unknowns": [
+    "What specific fiscal consolidation measures will the government present, and will Congress approve them?",
+    "When might Fitch act on the rating, given its warning of possible downgrades?",
+    "How much will spending restraint alone be able to stabilize the debt-to-GDP ratio?"
+   ],
+   "tags": [
+    "Colombia",
+    "Fitch",
+    "Oxford Economics",
+    "sovereign rating",
+    "fiscal deficit",
+    "inflation"
+   ],
+   "es": {
+    "title": "Fitch y Oxford Economics advierten riesgos fiscales para la calificación 'BB' y la deuda de Colombia",
+    "summary": "Valora Analitik informa que Fitch mantiene a Colombia en 'BB' con Perspectiva Estable. Fitch señala que las fricciones fiscales y de bajo crecimiento impiden una mejora de la nota y podrían derivar en rebajas si no se aplican planes de consolidación creíbles. Oxford Economics afirma que Colombia enfrenta la consolidación fiscal más exigente de América Latina para estabilizar su deuda, con un ajuste que dependería casi exclusivamente de la restricción del gasto. Fitch prevé que la economía siga desacelerándose en 2027 y Oxford espera que la inflación se mantenga por encima de la meta, con una reaceleración hacia el primer trimestre de 2027.",
+    "actors": [
+     {
+      "name": "Gobierno central de Colombia",
+      "reason": "Fitch y Oxford señalan que las medidas para reducir el déficit enfrentan un camino legislativo incierto y posible resistencia social, lo que dificulta estabilizar la relación deuda/PIB."
+     },
+     {
+      "name": "Tenedores de deuda pública colombiana",
+      "reason": "Oxford Economics advierte que las dificultades para concretar la consolidación podrían elevar los costos de financiamiento y deteriorar gradualmente la confianza de los inversionistas."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Fitch menciona choques de oferta y expectativas de inflación desancladas, y Oxford espera que el emisor mantenga una política restrictiva con tasas de interés elevadas."
+     },
+     {
+      "name": "Empleadores colombianos",
+      "reason": "Oxford indica que la jornada de 42 horas semanales, con salario semanal preservado, eleva el costo por hora y desincentiva la contratación formal."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cualquier acción de Fitch sobre la calificación o la perspectiva soberana 'BB' de Colombia",
+      "note": "Revisar los comunicados de Fitch Ratings y los calendarios de calificación soberana."
+     },
+     {
+      "text": "Avance en el Congreso de las medidas de consolidación fiscal y de las reformas estructurales",
+      "note": "Revisar las agendas del Congreso y los anuncios del Ministerio de Hacienda."
+     },
+     {
+      "text": "Datos de inflación y decisiones del Banco de la República hacia el primer trimestre de 2027",
+      "note": "Comparar los datos de inflación del DANE y los comunicados del banco central con las proyecciones de Oxford y Fitch."
+     }
+    ],
+    "unknowns": [
+     "¿Qué medidas concretas de consolidación fiscal presentará el Gobierno y las aprobará el Congreso?",
+     "¿Cuándo podría actuar Fitch sobre la calificación, dada su advertencia de posibles rebajas?",
+     "¿Hasta qué punto la restricción del gasto por sí sola podrá estabilizar la relación deuda/PIB?"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top",
+   "title": "BOJ's Ueda says monthly core inflation could top 3% by end of fiscal year to March 2027",
+   "category": "Central banks",
+   "region": "Japan",
+   "eventDate": "2026-11-30",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+   },
+   "summary": "Bank of Japan Governor Kazuo Ueda said monthly core inflation could exceed 3% toward the end of the financial year ending March 2027. He cited producer prices running at about 7%, driven by AI-related demand, high oil prices and yen depreciation, passing through to consumer goods. The BOJ is expected to raise rates by 25 basis points to 1.5% at its Dec. 18 meeting. October inflation was 2.3% and core inflation 2.2%, and the 10-year JGB yield rose about 4 basis points to 2.682% on Monday.",
+   "actors": [
+    {
+     "name": "Bank of Japan",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation above target supports further normalization, but HSBC's Frederic Neumann says letting it rise further could imperil the recovery."
+    },
+    {
+     "name": "Japanese households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Price pass-through from producer to consumer goods raises living costs, and Neumann noted households feeling the pressure."
+    },
+    {
+     "name": "Japanese government bond holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Expectations of further rate hikes accompanied a rise of about 4 basis points in the 10-year yield to 2.682%, which lowers bond prices."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BOJ policy decision at its Dec. 18 meeting, where a 25 basis point hike to 1.5% is expected",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BOJ's official announcement of the policy rate decision."
+    },
+    {
+     "text": "Whether monthly core inflation readings move toward 3% as Ueda indicated for the period toward March 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare upcoming Japanese national core CPI releases against the 2.2% October reading."
+    },
+    {
+     "text": "Direction of producer price inflation relative to the 7.1% October reading",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review subsequent PPI releases for oil, yen and AI-related demand effects."
+    }
+   ],
+   "unknowns": [
+    "How much of the expected rise in core inflation depends on oil prices and the yen versus domestic demand?",
+    "Will the BOJ move beyond 1.5% after December, and on what timetable?",
+    "How will government subsidies affect consumer price readings going forward?"
+   ],
+   "tags": [
+    "Bank of Japan",
+    "Ueda",
+    "inflation",
+    "PPI",
+    "JGB yields",
+    "rate hike"
+   ],
+   "es": {
+    "title": "Ueda: inflación subyacente mensual podría superar 3 % hacia el cierre del año fiscal a marzo de 2027",
+    "summary": "El gobernador del Banco de Japón, Kazuo Ueda, afirmó que la inflación subyacente mensual podría superar 3 % hacia el final del año fiscal que termina en marzo de 2027. Citó precios al productor en torno a 7 %, impulsados por la demanda ligada a la IA, los altos precios del petróleo y la depreciación del yen, que se trasladan a los bienes de consumo. Se espera que el BOJ suba las tasas 25 puntos básicos, hasta 1,5 %, en su reunión del 18 de diciembre. En octubre la inflación fue 2,3 % y la subyacente 2,2 %, y el rendimiento del bono japonés a 10 años subió cerca de 4 puntos básicos, hasta 2,682 %, el lunes.",
+    "actors": [
+     {
+      "name": "Banco de Japón",
+      "reason": "Una inflación por encima de la meta respalda una mayor normalización, pero Frederic Neumann, de HSBC, advierte que dejarla subir más podría poner en riesgo la recuperación."
+     },
+     {
+      "name": "Hogares japoneses",
+      "reason": "El traspaso de precios de productor a bienes de consumo eleva el costo de vida, y Neumann señaló que los hogares sienten la presión."
+     },
+     {
+      "name": "Tenedores de bonos del gobierno japonés",
+      "reason": "Las expectativas de nuevas alzas de tasas coincidieron con un aumento de cerca de 4 puntos básicos en el rendimiento a 10 años, hasta 2,682 %, lo que reduce los precios de los bonos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de política del BOJ en su reunión del 18 de diciembre, donde se espera un alza de 25 puntos básicos hasta 1,5 %",
+      "note": "Revisar el anuncio oficial del BOJ sobre la tasa de política."
+     },
+     {
+      "text": "Si las lecturas mensuales de inflación subyacente se acercan a 3 %, como indicó Ueda para el período hacia marzo de 2027",
+      "note": "Comparar los próximos datos de IPC subyacente de Japón con el 2,2 % de octubre."
+     },
+     {
+      "text": "Evolución de la inflación de precios al productor frente al 7,1 % de octubre",
+      "note": "Revisar las siguientes publicaciones del IPP en cuanto a petróleo, yen y demanda ligada a la IA."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del aumento esperado de la inflación subyacente depende del petróleo y del yen frente a la demanda interna?",
+     "¿Subirá el BOJ las tasas por encima de 1,5 % después de diciembre y en qué plazo?",
+     "¿Cómo influirán los subsidios del gobierno en los precios al consumidor en adelante?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-colombia-s-central-bank-board-reiterates-3-infla",
+   "title": "Colombia's central bank board reiterates 3% inflation target, projects inflation below 5% in 2027",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-01",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/junta-directiva-del-banco-de-la-republica-reitera-la-meta-de-inflacion-del-3/"
+   },
+   "summary": "The board of Banco de la República (JDBR) reiterated that the 3% inflation target will remain the guide for monetary policy. It projected inflation below 5% in 2027, converging to the target in 2028. According to the central bank, inflation rose during 2026 due to strong cost shocks and robust demand. It said a fiscal adjustment supporting public finance sustainability would help the reduction.",
+   "actors": [
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its policy decisions are to stay oriented toward bringing inflation to the target while keeping economic activity on a sustainable path."
+    },
+    {
+     "name": "Colombian national government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The board said a fiscal adjustment contributing to public finance sustainability would be important to facilitate lower inflation."
+    },
+    {
+     "name": "Price and wage setters",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The board said that building the projected drop in inflation into their calculations would help inflation converge toward 3%, which implies restraint in price and wage decisions."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Next Colombian monthly inflation releases for evidence of the moderation the board expects in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare published annual inflation figures with the below-5% projection for 2027."
+    },
+    {
+     "text": "Board statements or minutes on policy rate decisions and their link to the 3% target",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review official central bank communications after upcoming board meetings."
+    },
+    {
+     "text": "Government fiscal adjustment announcements",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official fiscal policy documents and announcements for measures the board referred to."
+    }
+   ],
+   "unknowns": [
+    "What is the exact inflation projection for 2027 beyond being below 5%?",
+    "How large a fiscal adjustment does the board consider necessary?",
+    "Will policy rate decisions change in response to this stance?"
+   ],
+   "tags": [
+    "Banco de la República",
+    "inflation target",
+    "monetary policy",
+    "Colombia",
+    "fiscal adjustment",
+    "2027"
+   ],
+   "es": {
+    "title": "Junta del Banco de la República reitera meta de inflación de 3 % y proyecta inflación bajo 5 % en 2027",
+    "summary": "La Junta Directiva del Banco de la República (JDBR) reiteró que la meta de inflación de 3 % seguirá siendo la guía de su política monetaria. Proyectó que la inflación se ubicará por debajo de 5 % en 2027 y que convergerá a la meta en 2028. Según el emisor, la inflación aumentó durante 2026 por fuertes choques de costos y una demanda robusta. Indicó que un ajuste fiscal que contribuya a la sostenibilidad de las finanzas públicas facilitaría esta reducción.",
+    "actors": [
+     {
+      "name": "Banco de la República",
+      "reason": "Sus decisiones de política monetaria seguirán orientadas a llevar la inflación a la meta, procurando una senda sostenible de la actividad económica."
+     },
+     {
+      "name": "Gobierno nacional de Colombia",
+      "reason": "La Junta señaló que un ajuste fiscal que contribuya a la sostenibilidad de las finanzas públicas sería importante para facilitar la reducción de la inflación."
+     },
+     {
+      "name": "Quienes determinan precios y salarios",
+      "reason": "La Junta indicó que incorporar en sus cálculos la caída proyectada de la inflación ayudaría a que esta converja hacia 3 %, lo que implica moderación en sus decisiones."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Próximas publicaciones mensuales de inflación en Colombia, para ver si se confirma la moderación que espera la Junta en 2027",
+      "note": "Comparar las cifras de inflación anual publicadas con la proyección de menos de 5 % para 2027."
+     },
+     {
+      "text": "Comunicados o actas de la Junta sobre decisiones de tasa de interés y su relación con la meta de 3 %",
+      "note": "Revisar las comunicaciones oficiales del banco central tras las próximas reuniones de la Junta."
+     },
+     {
+      "text": "Anuncios de ajuste fiscal por parte del Gobierno",
+      "note": "Consultar documentos y anuncios oficiales de política fiscal sobre las medidas a las que se refirió la Junta."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál es la proyección exacta de inflación para 2027, más allá de que sea inferior a 5 %?",
+     "¿Qué tan grande considera la Junta que debe ser el ajuste fiscal?",
+     "¿Cambiarán las decisiones sobre la tasa de política a partir de esta postura?"
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-india-s-q2-gdp-grew-7-9-above-7-6-poll-economist",
+   "title": "India's Q2 GDP grew 7.9%, above 7.6% poll; economist sees room for RBI hike",
+   "category": "Macro data",
+   "region": "India",
+   "eventDate": "2026-11-30",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+   },
+   "summary": "India's economy grew 7.9% in the July-September quarter, according to the Ministry of Statistics and Program Implementation as reported by CNBC. That was above the 7.6% expected in a Reuters poll and the 7.8% of the previous quarter. Private final consumption expenditure grew 7.1%. Gaura Sengupta of IDFC First Bank told CNBC the print gives the RBI 'comfort' to deal with inflation, which rose to 6.09% in October, above the central bank's 6% upper threshold.",
+   "actors": [
+    {
+     "name": "Reserve Bank of India",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Strong growth gives room to tighten further, but inflation above its 6% upper threshold keeps pressure on policy."
+    },
+    {
+     "name": "Indian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Private consumption grew 7.1%, but rising inflation and cost pass-through are squeezing household spending, per the source."
+    },
+    {
+     "name": "Indian exporters",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Exports showed 'higher growth' in the quarter, but the source gives no figures and notes trade uncertainties."
+    }
+   ],
+   "watch": [
+    {
+     "text": "RBI decision at its December policy meeting, where another rate hike is widely expected according to the source",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the RBI's policy announcement for any change in the repo rate and in its 'calibrated tightening' stance."
+    },
+    {
+     "text": "Next monthly retail inflation print versus the 6% upper threshold",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the November reading with 6.09% in October on the official statistics release."
+    },
+    {
+     "text": "Signs of slowing rural and urban consumption in coming data",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review upcoming consumption and demand indicators and the next GDP release for private consumption growth versus 7.1%."
+    }
+   ],
+   "unknowns": [
+    "How large will the next RBI rate hike be, given that HSBC expects at least 50 basis points soon?",
+    "Will the strong festival-season start cited by Sengupta persist as inflation squeezes consumers?",
+    "How much did exports and government spending contribute, given only qualitative descriptions?"
+   ],
+   "tags": [
+    "India",
+    "GDP",
+    "RBI",
+    "inflation",
+    "rate hike",
+    "Q2"
+   ],
+   "es": {
+    "title": "El PIB de India creció 7,9 % en el trimestre julio-septiembre, sobre el 7,6 % esperado",
+    "summary": "La economía de India creció 7,9 % en el trimestre julio-septiembre, según el Ministerio de Estadística y Ejecución de Programas, citado por CNBC. La cifra superó el 7,6 % esperado en una encuesta de Reuters y el 7,8 % del trimestre anterior. El gasto de consumo final privado creció 7,1 %. Gaura Sengupta, de IDFC First Bank, dijo a CNBC que el dato da «comodidad» al RBI para enfrentar la inflación, que subió a 6,09 % en octubre, por encima del umbral superior de 6 % del banco central.",
+    "actors": [
+     {
+      "name": "Banco de la Reserva de India",
+      "reason": "El crecimiento fuerte da margen para endurecer más la política, pero la inflación por encima de su umbral superior de 6 % mantiene la presión."
+     },
+     {
+      "name": "Hogares de India",
+      "reason": "El consumo privado creció 7,1 %, pero la inflación creciente y el traspaso de costos están presionando el gasto de los hogares, según la fuente."
+     },
+     {
+      "name": "Exportadores de India",
+      "reason": "Las exportaciones mostraron «mayor crecimiento» en el trimestre, pero la fuente no da cifras y menciona incertidumbres comerciales."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión del RBI en su reunión de política de diciembre, donde según la fuente se espera ampliamente otra alza de tasas",
+      "note": "Revisar el anuncio de política del RBI para ver cambios en la tasa repo y en su postura de «endurecimiento calibrado»."
+     },
+     {
+      "text": "Próxima cifra mensual de inflación al consumidor frente al umbral superior de 6 %",
+      "note": "Comparar la lectura de noviembre con el 6,09 % de octubre en la publicación estadística oficial."
+     },
+     {
+      "text": "Señales de desaceleración del consumo rural y urbano en los próximos datos",
+      "note": "Revisar los próximos indicadores de consumo y demanda, y la siguiente publicación del PIB, frente al crecimiento de 7,1 % del consumo privado."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan grande será la próxima alza de tasas del RBI, dado que HSBC espera al menos 50 puntos básicos pronto?",
+     "¿Se mantendrá el buen inicio de la temporada de festivales que cita Sengupta mientras la inflación presiona a los consumidores?",
+     "¿Cuánto aportaron las exportaciones y el gasto del gobierno, si solo se describen de forma cualitativa?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Así va la operación de Pibank en Colombia tras 4 años; sube tasas de CDT al cierre de 2026",
+   "url": "https://www.valoraanalitik.com/asi-va-la-operacion-de-pibank-en-colombia-tras-4-anos-sube-tasas-de-cdt-al-cierre-de-2026/",
+   "errors": [
+    "event is outside freshness window"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 65,
+  "after_filter": 24,
+  "sample": [
+   "California is a large and changing fuel market",
+   "Encrucijada fiscal en Colombia: Fitch y Oxford advierten riesgos en la calificación sobera",
+   "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expe",
+   "Junta Directiva del Banco de la República reitera la meta de inflación del 3 %",
+   "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "Así va la operación de Pibank en Colombia tras 4 años; sube tasas de CDT al cierre de 2026",
+   "MSCI Colcap subió 4,72 % en la semana y ETB lideró las valorizaciones de la Bolsa de Colom",
+   "Demanda por bonos de Ecopetrol alcanzó su nivel más alto en cinco años"
+  ],
+  "dropped": {
+   "seen": 0,
+   "skip": 1,
+   "no_topic": 41
+  },
+  "raw_sample": [
+   [
+    "A",
+    0,
+    "California is a large and changing fuel market"
+   ],
+   [
+    "B",
+    2,
+    "Bolsa de Colombia es la que más crece en la región, pese a fuerte caíd"
+   ],
+   [
+    "B",
+    0,
+    "Aeropuerto de Barranquilla tendría inversión de US$350 millones con me"
+   ],
+   [
+    "B",
+    0,
+    "De exhibir carros a crear experiencias: Changan Universe cerró el Saló"
+   ],
+   [
+    "B",
+    0,
+    "De La Espriella asume negociación para destrabar reforma tributaria en"
+   ],
+   [
+    "B",
+    0,
+    "Nequi cerrará el 2026 con casi 30 millones de usuarios y anuncia más l"
+   ]
+  ]
+ },
+ "audit": [
+  {
+   "id": "2026-11-30-eia-california-refinery-capacity-fell-about-17-s",
+   "title": "EIA: California refinery capacity fell about 17% since 2025 as imports and renewable diesel rise",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": [
+     "Minor wording point: the title says 'refinery capacity fell about 17%', but the source specifies 'conventional refining capacity'. The summary is accurate, but the title could add 'conventional' for precision. This does not trigger a fail."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-11-29-fitch-and-oxford-economics-flag-colombia-fiscal-",
+   "title": "Fitch and Oxford Economics flag Colombia fiscal risks to its BB rating and public debt",
+   "url": "https://www.valoraanalitik.com/borrador-automatico-3encrucijada-fiscal-en-colombia-fitch-y-oxford-advierten-riesgos-en-la-calificacion-soberana-y-la-deuda-publica/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Attribution error in the 'Colombian central government' actor reason (EN and ES): it says 'Fitch and Oxford say' deficit-reduction measures face an uncertain legislative path and possible social resistance. In the source, the uncertain legislative path and the risk of social resistance are Fitch's assessment only. Oxford is joined only on the later point that congressional fragmentation will hamper structural reforms. Attribute the social-resistance and legislative-path point to Fitch, or rephrase to separate the two firms' views."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top",
+   "title": "BOJ's Ueda says monthly core inflation could top 3% by end of fiscal year to March 2027",
+   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [
+     "Minor wording: the English title says inflation could top 3% 'by end of fiscal year', while the source and the Spanish title say 'toward the end' ('hacia el cierre'). Consider aligning the English to 'toward the end of'.",
+     "Minor: the JGB holders' reason adds 'which lowers bond prices'. This is standard bond math rather than a statement in the source, and the source does not explicitly link the yield rise to rate-hike expectations. The draft's 'accompanied' phrasing is acceptable."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-01T00:12:31.589754+00:00"
+  },
+  {
+   "id": "2026-12-01-colombia-s-central-bank-board-reiterates-3-infla",
+   "title": "Colombia's central bank board reiterates 3% inflation target, projects inflation below 5% in 2027",
+   "url": "https://www.valoraanalitik.com/junta-directiva-del-banco-de-la-republica-reitera-la-meta-de-inflacion-del-3/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The actor 'Price and wage setters' has impact 'mixed', but the source assigns them no positive or negative impact. It only says that factoring the projected drop in inflation into their decisions would help convergence toward 3%. The impact should be 'undetermined'.",
+     "The reason given for 'Price and wage setters' adds an unsupported inference in both versions: 'which implies restraint in price and wage decisions' / 'lo que implica moderación en sus decisiones'. The source does not say this. It should be removed or rephrased to match the source."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-11-30-india-s-q2-gdp-grew-7-9-above-7-6-poll-economist",
+   "title": "India's Q2 GDP grew 7.9%, above 7.6% poll; economist sees room for RBI hike",
+   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The English title attributes the rate-hike framing to an economist ('economist sees room for RBI hike'). Gaura Sengupta of IDFC First Bank only said the print gives the RBI 'comfort' to deal with inflationary pressures. The 'room to hike interest rates' framing is CNBC's own wording in its headline and lede, not a quote from the economist.",
+     "The Spanish and English titles disagree. The Spanish title ('El PIB de India creció 7,9 % en el trimestre julio-septiembre, sobre el 7,6 % esperado') omits the English title's second clause about an economist seeing room for an RBI hike."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "Así va la operación de Pibank en Colombia tras 4 años; sube tasas de CDT al cierre de 2026",
+   "url": "https://www.valoraanalitik.com/asi-va-la-operacion-de-pibank-en-colombia-tras-4-anos-sube-tasas-de-cdt-al-cierre-de-2026/",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  }
+ ],
+ "insight_checks": [
+  {
+   "id": "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top",
+   "events": [
+    "us10y_jump"
+   ],
+   "rounds": [
+    {
+     "claims": 12,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 7,
+   "review": 6
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}

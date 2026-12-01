@@ -1,6 +1,112 @@
 {
  "briefs": [
   {
+   "id": "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top",
+   "title": "BOJ's Ueda says monthly core inflation could top 3% by end of fiscal year to March 2027",
+   "category": "Central banks",
+   "region": "Japan",
+   "eventDate": "2026-11-30",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+   },
+   "summary": "Bank of Japan Governor Kazuo Ueda said monthly core inflation could exceed 3% toward the end of the financial year ending March 2027. He cited producer prices running at about 7%, driven by AI-related demand, high oil prices and yen depreciation, passing through to consumer goods. The BOJ is expected to raise rates by 25 basis points to 1.5% at its Dec. 18 meeting. October inflation was 2.3% and core inflation 2.2%, and the 10-year JGB yield rose about 4 basis points to 2.682% on Monday.",
+   "actors": [
+    {
+     "name": "Bank of Japan",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation above target supports further normalization, but HSBC's Frederic Neumann says letting it rise further could imperil the recovery."
+    },
+    {
+     "name": "Japanese households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Price pass-through from producer to consumer goods raises living costs, and Neumann noted households feeling the pressure."
+    },
+    {
+     "name": "Japanese government bond holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Expectations of further rate hikes accompanied a rise of about 4 basis points in the 10-year yield to 2.682%, which lowers bond prices."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BOJ policy decision at its Dec. 18 meeting, where a 25 basis point hike to 1.5% is expected",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BOJ's official announcement of the policy rate decision."
+    },
+    {
+     "text": "Whether monthly core inflation readings move toward 3% as Ueda indicated for the period toward March 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare upcoming Japanese national core CPI releases against the 2.2% October reading."
+    },
+    {
+     "text": "Direction of producer price inflation relative to the 7.1% October reading",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review subsequent PPI releases for oil, yen and AI-related demand effects."
+    }
+   ],
+   "unknowns": [
+    "How much of the expected rise in core inflation depends on oil prices and the yen versus domestic demand?",
+    "Will the BOJ move beyond 1.5% after December, and on what timetable?",
+    "How will government subsidies affect consumer price readings going forward?"
+   ],
+   "tags": [
+    "Bank of Japan",
+    "Ueda",
+    "inflation",
+    "PPI",
+    "JGB yields",
+    "rate hike"
+   ],
+   "es": {
+    "title": "Ueda: inflación subyacente mensual podría superar 3 % hacia el cierre del año fiscal a marzo de 2027",
+    "summary": "El gobernador del Banco de Japón, Kazuo Ueda, afirmó que la inflación subyacente mensual podría superar 3 % hacia el final del año fiscal que termina en marzo de 2027. Citó precios al productor en torno a 7 %, impulsados por la demanda ligada a la IA, los altos precios del petróleo y la depreciación del yen, que se trasladan a los bienes de consumo. Se espera que el BOJ suba las tasas 25 puntos básicos, hasta 1,5 %, en su reunión del 18 de diciembre. En octubre la inflación fue 2,3 % y la subyacente 2,2 %, y el rendimiento del bono japonés a 10 años subió cerca de 4 puntos básicos, hasta 2,682 %, el lunes.",
+    "actors": [
+     {
+      "name": "Banco de Japón",
+      "reason": "Una inflación por encima de la meta respalda una mayor normalización, pero Frederic Neumann, de HSBC, advierte que dejarla subir más podría poner en riesgo la recuperación."
+     },
+     {
+      "name": "Hogares japoneses",
+      "reason": "El traspaso de precios de productor a bienes de consumo eleva el costo de vida, y Neumann señaló que los hogares sienten la presión."
+     },
+     {
+      "name": "Tenedores de bonos del gobierno japonés",
+      "reason": "Las expectativas de nuevas alzas de tasas coincidieron con un aumento de cerca de 4 puntos básicos en el rendimiento a 10 años, hasta 2,682 %, lo que reduce los precios de los bonos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de política del BOJ en su reunión del 18 de diciembre, donde se espera un alza de 25 puntos básicos hasta 1,5 %",
+      "note": "Revisar el anuncio oficial del BOJ sobre la tasa de política."
+     },
+     {
+      "text": "Si las lecturas mensuales de inflación subyacente se acercan a 3 %, como indicó Ueda para el período hacia marzo de 2027",
+      "note": "Comparar los próximos datos de IPC subyacente de Japón con el 2,2 % de octubre."
+     },
+     {
+      "text": "Evolución de la inflación de precios al productor frente al 7,1 % de octubre",
+      "note": "Revisar las siguientes publicaciones del IPP en cuanto a petróleo, yen y demanda ligada a la IA."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del aumento esperado de la inflación subyacente depende del petróleo y del yen frente a la demanda interna?",
+     "¿Subirá el BOJ las tasas por encima de 1,5 % después de diciembre y en qué plazo?",
+     "¿Cómo influirán los subsidios del gobierno en los precios al consumidor en adelante?"
+    ]
+   }
+  },
+  {
    "id": "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
    "title": "Asian and European stocks rise as AI shares rebound; Brent up 1.1% to US$97.66",
    "category": "Other",
@@ -3043,7 +3149,7 @@
    }
   }
  ],
- "updatedAt": "2026-11-27T20:07:33.218683+00:00",
+ "updatedAt": "2026-12-01T00:12:32.037875+00:00",
  "retracted": [
   "2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-"
  ],
@@ -3773,6 +3879,37 @@
      "Qué cambiaría la lectura"
     ]
    }
+  },
+  "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top": {
+   "tease": "Ueda is signaling that price pressure is moving from producers to shops. Monthly core inflation could top 3% toward the end of the year to March 2027, up from 2.2% in October. That supports the expected 25 basis point hike to 1.5% on Dec. 18 and keeps further tightening on the table.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If oil and the weak yen keep producer prices near 7%, then inflation tends to stay high and the BOJ tends to keep tightening. If oil eases, pressure for hikes may fade. As a loose US analogy, after 115 jumps of 0.12 points or more in the 10-year Treasury yield, the S&P 500 was higher 20 days later in 66 cases (57%): not reliable, could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [
+    {
+     "event": "us10y_jump",
+     "n": 115,
+     "en": "The 10-year Treasury yield rises 0.12 points or more in a day",
+     "es": "El bono del Tesoro a 10 años sube 0,12 puntos o más en un día"
+    }
+   ],
+   "checked": 12,
+   "es": {
+    "tease": "Ueda señala que la presión de precios pasa de los productores a las tiendas. La inflación subyacente mensual podría superar 3 % hacia el final del año a marzo de 2027, frente a 2,2 % en octubre. Eso respalda el alza esperada de 25 puntos básicos, hasta 1,5 %, el 18 de diciembre y mantiene abierta otra subida.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el petróleo y el yen débil mantienen los precios al productor cerca de 7 %, la inflación tiende a seguir alta y el BOJ tiende a seguir endureciendo. Si el petróleo cede, la presión por alzas puede disiparse. Como analogía lejana de EE. UU., tras 115 saltos de 0,12 puntos o más en el bono del Tesoro a 10 años, el S&P 500 estaba más alto 20 días después en 66 casos (57 %): no es fiable, puede ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
   }
  },
  "track": {
@@ -3780,7 +3917,7 @@
   "closed": 0,
   "held": 0,
   "expected": null,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "recent": []
  }
 }
