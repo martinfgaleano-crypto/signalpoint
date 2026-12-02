@@ -2674,24 +2674,91 @@ function pfFix(p,ts){if(!pfValid(p))return null;if(!/^\d{4}-\d{2}-\d{2}$/.test(S
 function pfSerAdd(x){S.pfSer=S.pfSer||{};var ch=false;if(x&&typeof x==="object")Object.keys(PFA).forEach(function(id){if(!Array.isArray(x[id]))return;var o={};(S.pfSer[id]||[]).forEach(function(q){o[q[0]]=q[1]});
   x[id].forEach(function(q){if(Array.isArray(q)&&/^\d{4}-\d{2}-\d{2}$/.test(String(q[0]))&&typeof q[1]==="number"&&isFinite(q[1])&&q[1]>0&&o[q[0]]!==q[1]){o[q[0]]=q[1];ch=true}});
   var a=Object.keys(o).sort().map(function(d){return [d,o[d]]});if(a.length)S.pfSer[id]=a});return ch}
-function pfStore(){try{localStorage.setItem(PFKEY,JSON.stringify(pfBlob()))}catch(e){}}
+/* Keep at most 400 prices per market, but never drop the ones that fix a starting point or a journal date. */
+function pfTrim(){
+  var s=S.pfSer,ids=s?Object.keys(s):[],MAX=400;if(!ids.some(function(id){return s[id].length>MAX}))return;
+  var an=[],bad=false;[S.pf,S.pfReal].forEach(function(p){if(!p)return;var c=pfCalc(p.holds,p.start,p.cap);if(!c){bad=true;return}an.push(p.start,c.days[0]);(p.journal||[]).forEach(function(j){an.push(j.d)})});
+  if(bad)return;
+  ids.forEach(function(id){var a=s[id],keep={};if(a.length<=MAX)return;an.forEach(function(d){var i=a.length-1;while(i>0&&a[i][0]>d)i--;keep[i]=1});
+    var left=MAX-Object.keys(keep).length;for(var i=a.length-1;i>=0&&left>0;i--)if(!keep[i]){keep[i]=1;left--}
+    s[id]=a.filter(function(q,i){return keep[i]})});
+}
+/* pfBlob is what goes to the account. This browser also remembers whose copy it is (uid), the account version it last matched (base) and unfinished deletions (del, back). */
+function pfStore(){pfTrim();try{localStorage.setItem(PFKEY,JSON.stringify(Object.assign(pfBlob(),{uid:S.pfUid||"",base:S.pfBase||0,del:S.pfDel||{},back:S.pfBack||{}})))}catch(e){}}
+function pfInit(){if(!S.pfLoaded){S.pfLoaded=true;S.pf=pfLoad()}}
 function pfKeep(){if(!S.pf&&!S.pfReal)return;var x={};Object.keys(PFA).forEach(function(id){var m=S.markets[id];if(m&&m.live&&m.series)x[id]=m.series});if(pfSerAdd(x))pfStore()}
-function pfLoad(){try{var p=JSON.parse(localStorage.getItem(PFKEY)||"null");if(p&&p.holds)p={practice:p,real:null,ts:0};if(p){S.pfTs=+p.ts||0;S.pfReal=pfFix(p.real,S.pfTs);pfSerAdd(p.ser);var was=p.practice&&p.practice.start,pr=pfFix(p.practice,S.pfTs);if(pr&&!was){S.pf=pr;pfStore()}return pr}}catch(e){}return null}
+function pfLoad(){try{var p=JSON.parse(localStorage.getItem(PFKEY)||"null");if(p&&p.holds)p={practice:p,real:null,ts:0};if(p){S.pfTs=+p.ts||0;S.pfUid=typeof p.uid==="string"?p.uid:"";S.pfBase=+p.base||0;S.pfDel=Object.assign({},p.del);S.pfBack=Object.assign({},p.back);S.pfReal=pfFix(p.real,S.pfTs);pfSerAdd(p.ser);var was=p.practice&&p.practice.start,pr=pfFix(p.practice,S.pfTs);if(pr&&!was){S.pf=pr;pfStore()}return pr}}catch(e){}return null}
 function pfBlob(){return {practice:S.pf||null,real:S.pfReal||null,ts:S.pfTs||0,ser:S.pf||S.pfReal?S.pfSer||{}:{}}}
-function pfSave(){S.pfTs=Date.now();try{localStorage.setItem(PFKEY,JSON.stringify(pfBlob()))}catch(e){}pfPush()}
-function pfPush(){if(!authReady()||!authToken()||typeof fetch!=="function")return;var t=authToken();
-  fetch(SP_AUTH.url+"/rest/v1/portfolios?on_conflict=user_id",{method:"POST",headers:{apikey:SP_AUTH.key,Authorization:"Bearer "+t,"Content-Type":"application/json",Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({data:pfBlob(),updated_at:new Date().toISOString()})}).then(function(r){S.pfSync=r.ok?"ok":"err";if(S.view==="exposure")refreshPfSync()}).catch(function(){S.pfSync="err"})}
+function pfSave(){pfInit();S.pfTs=Math.max(Date.now(),(S.pfTs||0)+1,(S.pfBase||0)+1);S.pfSync="";S.pfDone="";S.pfBack={};pfStore();pfPull()}
 function refreshPfSync(){var el=$("pf-sync");if(el)el.textContent=pfSyncText()}
-function pfSyncText(){return !S.user?T("Saved on this device. Sign in to keep it in your account.","Guardado en este dispositivo. Inicia sesi\u00f3n para guardarlo en tu cuenta."):S.pfSync==="err"?T("Could not save to your account; it is saved on this device.","No se pudo guardar en tu cuenta; est\u00e1 guardado en este dispositivo."):T("Saved in your account.","Guardado en tu cuenta.")}
-async function pfPull(){
-  if(!authReady()||!authToken())return;
-  try{var r=await authFetch("/rest/v1/portfolios?select=data,updated_at");if(!r.ok)return;var rows=await r.json();
-    if(!S.pf&&!S.pfReal&&!S.pfTs)S.pf=pfLoad();
-    var rem=rows[0]&&rows[0].data;
-    if(rem&&(+rem.ts||0)>(S.pfTs||0)){S.pfTs=+rem.ts||0;S.pf=pfFix(rem.practice,S.pfTs);S.pfReal=pfFix(rem.real,S.pfTs);pfSerAdd(rem.ser);pfStore();S.pfSync="ok";render()}
-    else if(S.pf||S.pfReal){pfPush()}
-    else S.pfSync="ok";
-  }catch(e){}
+function pfUidOf(t){try{var b=t.split(".")[1].replace(/-/g,"+").replace(/_/g,"/");return String(JSON.parse(atob(b)).sub||"")}catch(e){return ""}}
+/* "Saved in your account" only when the server confirmed this exact version. */
+function pfSyncText(){var t=authToken();return !t?(S.pfUid||S.user?T("Saved on this device. You are not signed in, so your account may have an older copy.","Guardado en este dispositivo. No hay una sesión abierta, así que tu cuenta puede tener una copia anterior."):T("Saved on this device. Sign in to keep it in your account.","Guardado en este dispositivo. Inicia sesión para guardarlo en tu cuenta.")):S.pfSync==="err"?T("Could not save to your account; it is saved on this device.","No se pudo guardar en tu cuenta; está guardado en este dispositivo."):S.pfSync==="ok"&&S.pfUid===pfUidOf(t)&&S.pfBase===S.pfTs?T("Saved in your account.","Guardado en tu cuenta."):T("Saved on this device. Waiting for your account to confirm.","Guardado en este dispositivo. Falta que tu cuenta lo confirme.")}
+function pfReq(t,method,q,body,prefer){var h={apikey:SP_AUTH.key,Authorization:"Bearer "+t,"Content-Type":"application/json"};if(prefer)h.Prefer=prefer;return fetch(SP_AUTH.url+"/rest/v1/portfolios?"+q,{method:method,headers:h,body:body?JSON.stringify(body):undefined}).then(function(r){if(!r.ok)throw new Error("portfolio "+r.status);return r.json()})}
+/* Another account signed in on this browser: put the previous one's copy aside and never mix them. */
+function pfOwner(uid){
+  if(S.pfUid===uid)return false;
+  var had=!!S.pfUid;
+  if(had){pfStore();try{localStorage.setItem(PFKEY+"."+S.pfUid,localStorage.getItem(PFKEY));var mine=localStorage.getItem(PFKEY+"."+uid);if(mine){localStorage.setItem(PFKEY,mine);localStorage.removeItem(PFKEY+"."+uid)}else localStorage.removeItem(PFKEY)}catch(e){throw new Error("cannot set aside")}
+    S.pf=S.pfReal=null;S.pfTs=S.pfBase=0;S.pfDel={};S.pfBack={};S.pfSer={};S.pfEdit=S.pfAsk=false;S.pfDraft=S.pfRev=null;S.pfDone="";S.pf=pfLoad()}
+  S.pfUid=uid;pfStore();return had;
+}
+function pfPull(){if(!authReady()||!authToken()||typeof fetch!=="function")return Promise.resolve();if(S.pfBusy){S.pfAgain=true;return S.pfBusy}
+  S.pfBusy=(async function(){var ch=false,n=0,r;
+    try{do{S.pfAgain=false;r=await pfSyncOnce();ch=ch||r.ch}while((r.again||S.pfAgain)&&++n<5);S.pfSync=r.again?"err":"ok"}catch(e){S.pfSync="err";ch=ch||!!(S.pfDel&&(S.pfDel.practice||S.pfDel.real))}
+    S.pfBusy=null;if(S.pfAgain){S.pfAgain=false;pfPull()}
+    if(ch)render();else refreshPfSync()})();
+  return S.pfBusy}
+/* One round: read the account, decide, and write only over the exact version just read (updated_at must still match), so a change made elsewhere is never overwritten unseen. */
+async function pfSyncOnce(){
+  var t=authToken(),uid=t&&pfUidOf(t);if(!uid)throw new Error("no session");
+  pfInit();var rows=await pfReq(t,"GET","select=user_id,data,updated_at");
+  if(pfUidOf(authToken()||"")!==uid)throw new Error("session changed");
+  var ch=pfOwner(uid),row=rows[0],rem=row&&row.data,M=["practice","real"],K={practice:"pf",real:"pfReal"},del=S.pfDel=S.pfDel||{},back=S.pfBack=S.pfBack||{};
+  if(row&&row.user_id!==uid)throw new Error("not this account");
+  if(rem){
+    var rts=+rem.ts||0,rp={practice:pfFix(rem.practice,rts),real:pfFix(rem.real,rts)};pfSerAdd(rem.ser);
+    if(rts!==S.pfBase&&rts!==S.pfTs){ /* the account changed since this browser last matched it */
+      var mineNewer=S.pfTs>rts&&S.pfTs!==S.pfBase;
+      M.forEach(function(m){if(rp[m]&&!S[K[m]]&&del[m])back[m]=1;if(!mineNewer||!S[K[m]])S[K[m]]=rp[m];if(rp[m])delete del[m]});
+      if(mineNewer)S.pfTs=Math.max(Date.now(),S.pfTs+1);else{S.pfTs=rts;S.pfBase=rts}
+      ch=true;
+    }
+  }
+  var have=S.pf||S.pfReal,ser=S.pfSer||{},rs=rem&&rem.ser||{};
+  var more=have&&Object.keys(ser).some(function(id){var o={};(Array.isArray(rs[id])?rs[id]:[]).forEach(function(q){o[q[0]]=1});return ser[id].some(function(q){return !o[q[0]]})});
+  pfStore();
+  var ts=S.pfTs||0,blob=JSON.parse(JSON.stringify(pfBlob()));
+  if(rem?(ts!==rts||more):have){
+    var body={data:blob,updated_at:new Date().toISOString()};
+    if(row&&body.updated_at===row.updated_at)body.updated_at=new Date(Date.now()+1).toISOString();
+    var out=row?await pfReq(t,"PATCH","user_id=eq."+encodeURIComponent(uid)+"&updated_at=eq."+encodeURIComponent(row.updated_at),body,"return=representation"):await pfReq(t,"POST","on_conflict=user_id",body,"resolution=ignore-duplicates,return=representation");
+    if(S.pfUid!==uid)throw new Error("session changed");
+    if(!out.length)return {again:true,ch:ch};
+    if(!out[0].data||(+out[0].data.ts||0)!==ts)throw new Error("not confirmed");
+  }
+  /* Confirmed. A deletion is announced only here, and only if nothing changed while waiting. */
+  S.pfBase=ts;
+  if(S.pfTs===ts)M.forEach(function(m){if(del[m]){if(!S[K[m]])S.pfDone=m;delete del[m];ch=true}});
+  pfStore();return {again:S.pfTs!==ts,ch:ch};
+}
+function pfDelete(){
+  var m=S.pfMode==="real"?"real":"practice";pfInit();pfSetCur(null);S.pfAsk=false;S.pfRev=null;
+  S.pfDel=S.pfDel||{};S.pfBack=S.pfBack||{};S.pfDel[m]=1;delete S.pfBack[m];pfSave();
+}
+function pfNotice(){
+  var m=S.pfMode==="real"?"real":"practice",t=authToken(),box=function(x){return '<section class="paper s14-c" role="status"><p class="s14-fix">'+x+"</p></section>"};
+  if(S.pfBack&&S.pfBack[m]&&pfCur())return box("<b>"+T("This portfolio was not deleted from your account.","Este portafolio no se borró de tu cuenta.")+"</b> "+T("You deleted it on this device, but your account had a version we could not confirm was the same one, perhaps changed on another device. To avoid deleting something newer, we brought it back. If you still want to delete it, use “Delete and start over” below.","Lo borraste en este dispositivo, pero tu cuenta tenía una versión que no pudimos comprobar que fuera la misma, quizá cambiada en otro dispositivo. Para no borrar algo más nuevo, la trajimos de vuelta. Si aún quieres borrarla, usa «Borrar y empezar de nuevo», más abajo."));
+  if(S.pfDone===m)return box(T("Deleted from this device and from your account.","Borrado de este dispositivo y de tu cuenta."));
+  if(!S.pfDel||!S.pfDel[m])return"";
+  if(!S.pfUid&&!t)return pfCur()?"":box("<b>"+T("Deleted from this browser.","Borrado de este navegador.")+"</b> "+T("If you ever saved it in an account, that copy is still there: sign in and delete it from here.","Si alguna vez lo guardaste en una cuenta, esa copia sigue allá: inicia sesión y bórrala desde aquí."));
+  return box("<b>"+T("Deleted from this device. The copy in your account is still pending.","Borrado de este dispositivo. La copia de tu cuenta sigue pendiente.")+"</b> "+(t?(S.pfSync==="err"?T("Your account did not confirm the deletion. ","Tu cuenta no confirmó el borrado. ")+'<button class="linkish" data-pfretry="1">'+T("Try again","Intentar otra vez")+"</button>":T("Waiting for your account to confirm.","Falta que tu cuenta lo confirme.")):T("There is no open session. We will try again when you sign in with the same account on this browser. If that copy changed on another device, we will not delete it and will show it to you. ","No hay una sesión abierta. Lo intentaremos de nuevo cuando entres con la misma cuenta en este navegador. Si esa copia cambió en otro dispositivo, no la borraremos y te la mostraremos. ")+'<button class="linkish" data-view="account">'+T("Sign in","Iniciar sesión")+"</button>"));
+}
+/* Which price each market really starts from. */
+function pfBaseNote(c){
+  var s0=c.days[0],old=false,ks=c.ids.filter(function(k){return k!=="cdt"});if(ks.some(function(k){return pfA(k).usd})&&ks.indexOf("usdcop")<0)ks.push("usdcop");
+  var li=ks.map(function(k){var d="";(pfSeries(k)||[]).forEach(function(q){if(q[0]<=s0&&q[0]>d)d=q[0]});if(d<s0)old=true;return "<li>"+esc(pfName(k))+": "+pfD(d)+"</li>"}).join("");
+  return li?"<p>"+T("Your count starts on ","Tu cuenta empieza el ")+pfD(s0)+T(". Date of the starting price we have for each market:",". Fecha del precio de partida que tenemos de cada mercado:")+'</p><ul class="s14-ul">'+li+"</ul>"+(old?"<p>"+T("Where that date is earlier, we do not have a price for the first day. Any move between that date and the start counts in your result, even though it happened before. If the board still brings the missing price, we use it.","Donde esa fecha es anterior, no tenemos un precio del primer día. Lo que se haya movido entre esa fecha y el inicio sí cuenta en tu resultado, aunque pasó antes. Si el tablero todavía trae el precio que falta, lo usamos.")+"</p>":""):"";
 }
 function pfName(id){return id==="cdt"?T("Reference CDT (11.5% a year, example)","CDT de referencia (11,5% E.A., ejemplo)"):id==="usdcop"?T("Dollars","Dólares"):(pfMkt(id)?pfMkt(id).name:id)+(pfA(id)&&pfA(id).usd?T(" (in pesos)"," (en pesos)"):"")}
 function pfSeries(id){var m=pfMkt(id),s=S.pfSer&&S.pfSer[id];if(!m||!m.series)return null;if(!s||!s.length||!S.markets[id])return m.series;if(!m.live)return s;var o={};s.concat(m.series).forEach(function(q){o[q[0]]=q[1]});return Object.keys(o).sort().map(function(d){return [d,o[d]]})}
@@ -2727,7 +2794,7 @@ function pfDataQ(open){
   return pfQ(T("What is saved, where, and who sees it","Qué se guarda, dónde y quién lo ve"),'<ul class="s14-ul">'+
     "<li>"+T("<b>What:</b> your mix or the amounts you write, the start date, your journal, and the market prices needed to do the math.","<b>Qué:</b> tu mezcla o los montos que escribas, la fecha de inicio, tu diario y los precios de mercado que hacen falta para la cuenta.")+"</li>"+
     "<li>"+T("<b>Without signing in:</b> your portfolio stays in this browser and the page does not send its amounts or notes anywhere. Anyone who uses this browser can see them, and if you clear its data they are lost.","<b>Sin iniciar sesión:</b> tu portafolio queda en este navegador y la página no envía sus montos ni sus notas a ninguna parte. Quien use este navegador puede verlos y, si borras sus datos, se pierden.")+"</li>"+
-    "<li>"+T("<b>If you sign in:</b> a copy also goes to SignalPoint’s database (hosted by Supabase), tied to your account. If this device and your account differ, the one saved last replaces the other. Whoever runs SignalPoint could have technical access to that database. Signing out does not delete the copy in this browser.","<b>Si inicias sesión:</b> una copia va también a la base de datos de SignalPoint (alojada en Supabase), unida a tu cuenta. Si este dispositivo y tu cuenta tienen datos distintos, lo último que se guardó reemplaza a lo otro. Quien administra SignalPoint podría tener acceso técnico a esa base de datos. Cerrar sesión no borra la copia de este navegador.")+"</li>"+
+    "<li>"+T("<b>If you sign in:</b> a copy also goes to SignalPoint’s database (hosted by Supabase), tied to your account. If this device and your account differ, the one saved last replaces the other. If a different account signs in on this browser, the first one’s copy is kept aside here and is not mixed. Whoever runs SignalPoint could have technical access to that database. Signing out does not delete the copy in this browser.","<b>Si inicias sesión:</b> una copia va también a la base de datos de SignalPoint (alojada en Supabase), unida a tu cuenta. Si este dispositivo y tu cuenta tienen datos distintos, lo último que se guardó reemplaza a lo otro. Si entra otra cuenta en este navegador, la copia de la primera queda aparte aquí y no se mezcla. Quien administra SignalPoint podría tener acceso técnico a esa base de datos. Cerrar sesión no borra la copia de este navegador.")+"</li>"+
     "<li>"+T("<b>Usage count:</b> when you start from a template we count that it happened, without amounts, mix or notes.","<b>Conteo de uso:</b> cuando empiezas con una plantilla contamos que pasó, sin montos, mezcla ni notas.")+"</li>"+
     "<li>"+T("<b>Banks:</b> nothing connects to your bank or broker.","<b>Bancos:</b> nada se conecta con tu banco ni tu comisionista.")+"</li></ul>",open)+
   pfQ(T("What is free and what is Pro","Qué es gratis y qué es Pro"),'<ul class="s14-ul"><li>'+T("<b>Free:</b> the practice portfolio.","<b>Gratis:</b> el portafolio de práctica.")+"</li><li>"+(PF_PILOT_OPEN?T("<b>Pro, open to everyone today at no charge:</b> “My real portfolio” and the decision journal. Pro is not on sale yet and no card is asked for.","<b>Pro, abierto hoy para todos sin costo:</b> «Mi cartera real» y el diario de decisiones. Pro todavía no está a la venta y no se pide tarjeta."):T("<b>Pro:</b> “My real portfolio” and the decision journal.","<b>Pro:</b> «Mi cartera real» y el diario de decisiones."))+"</li></ul>");
@@ -2772,7 +2839,7 @@ function tuDia(){
   return '<section class="tudia"><div class="td-h"><h2>'+T("Your day","Tu día")+'</h2><span class="note">'+(S.watch&&S.watch.length?T("The markets you follow","Los mercados que sigues"):T("Follow markets to make this yours","Sigue mercados para que esto sea tuyo"))+"</span></div><ul>"+rows+"</ul></section>";
 }
 function pfHome(){
-  if(!S.pf&&!S.pfLoaded){S.pf=pfLoad();S.pfLoaded=true}
+  pfInit();
   var p=S.pf;
   if(!p)return '<section class="pfh"><div><b>'+T("Practise with real prices","Practica con precios reales")+'</b><p>'+T("Build a practice portfolio with COP 10 million of play money and see, day by day, which news moves it and how it compares with a CDT or the S&P 500.","Arma un portafolio de pr\u00e1ctica con COP 10 millones de juego y mira, d\u00eda a d\u00eda, qu\u00e9 noticias lo mueven y c\u00f3mo va frente a un CDT o el S&P 500.")+'</p></div><button class="btn" data-view="exposure">'+T("Build my portfolio","Armar mi portafolio")+"</button></section>";
   pfKeep();
@@ -2786,7 +2853,7 @@ function pfBackChart(p){
   return pfQ(T("What would have happened before (not your gain)","Qué habría pasado antes (no es ganancia tuya)"),"<p>"+T("If you had held this same mix between ","Si hubieras tenido esta misma mezcla entre el ")+pfD(c.days[0])+T(" and "," y el ")+pfD(c.days[n-1])+T(", before your count started. It is history, not a forecast, and it does not count in your result.",", antes de que empezara tu cuenta. Es historia, no un pronóstico, y no entra en tu resultado.")+"</p>"+pfLines(c.days,[{lab:T("This mix","Esta mezcla"),col:"#2F5BFF",w:2.6,vals:c.vals}].concat(pfAlts(c,p)),T("What this mix would have done before your count started","Qué habría hecho esta mezcla antes de que empezara tu cuenta")));
 }
 function pfAskBox(){
-  return S.pfAsk?'<div class="s14-ask" role="alert"><b>'+T("Delete this portfolio and its journal?","¿Borrar este portafolio y su diario?")+"</b><p>"+(S.user?T("They are deleted from this browser and from your account. This cannot be undone.","Se borran de este navegador y de tu cuenta. No se puede deshacer."):T("They are deleted from this browser. This cannot be undone.","Se borran de este navegador. No se puede deshacer."))+'</p><div class="row"><button class="btn" data-pfreset="1">'+T("Yes, delete","Sí, borrar")+'</button><button class="btn ghost" data-pfcancel="1">'+T("Cancel","Cancelar")+"</button></div></div>":"";
+  return S.pfAsk?'<div class="s14-ask" role="alert"><b>'+T("Delete this portfolio and its journal?","¿Borrar este portafolio y su diario?")+"</b><p>"+(authToken()?T("They are deleted from this browser and we ask your account to delete its copy; we will tell you when it confirms. This cannot be undone.","Se borran de este navegador y le pedimos a tu cuenta que borre su copia; te avisamos cuando lo confirme. No se puede deshacer."):T("They are deleted from this browser, not from your account, because there is no open session. This cannot be undone.","Se borran de este navegador, no de tu cuenta, porque no hay una sesión abierta. No se puede deshacer."))+'</p><div class="row"><button class="btn" data-pfreset="1">'+T("Yes, delete","Sí, borrar")+'</button><button class="btn ghost" data-pfcancel="1">'+T("Cancel","Cancelar")+"</button></div></div>":"";
 }
 function pfJournal(p){
   var J=(p.journal||[]),today=pfToday();
@@ -2797,10 +2864,10 @@ function pfStart(real){
   return '<section class="paper s14-c"><h2>'+T("Who is this for?","¿Para quién sirve?")+"</h2><p>"+T("For anyone who has savings and wonders what would happen if they invested part of them. You get $10,000,000 of pretend pesos, choose where to put them, and see with real prices how much they rise or fall. No real money is won or lost.","Para quien tiene ahorros y se pregunta qué pasaría si invirtiera una parte. Recibes $10.000.000 de mentira, eliges dónde ponerlos y ves con precios reales cuánto suben o bajan. No se gana ni se pierde plata de verdad.")+"</p><h3>"+T("Choose a mix to start","Elige una mezcla para empezar")+'</h3><div class="s14-tpl">'+PFT.map(function(t){return '<button class="pf-t" data-pft="'+t[0]+'">'+esc(T(t[2],t[3]))+"<span>"+Object.keys(t[1]).map(function(k){return esc(pfMoney(t[1][k]*1e7)+T(" in "," en ")+{cdt:"CDT",sp500:"S&P 500",nasdaq:"Nasdaq",colcap:"Colcap"}[k])}).join(" · ")+"</span></button>"}).join("")+'<button class="pf-t ghost" data-pfcustom="1">'+T("My own mix","Mi propia mezcla")+"<span>"+T("You decide how much goes in each","Tú decides cuánto va en cada cosa")+'</span></button></div><p class="note">'+T("S&P 500: ","S&P 500: ")+pfWhat("sp500")+" · Nasdaq: "+pfWhat("nasdaq")+" · Colcap: "+pfWhat("colcap")+'.</p><p class="note">'+T("The count starts at zero today. None of these mixes is a recommendation.","La cuenta empieza en cero hoy. Ninguna de estas mezclas es una recomendación.")+"</p>"+pfCdtQ()+pf6040Q()+"</section>";
 }
 function vPortfolio(){
-  if(!S.pf&&!S.pfReal&&!S.pfLoaded){S.pf=pfLoad();S.pfLoaded=true}
+  pfInit();
   pfKeep();
   var real=S.pfMode==="real",p=pfCur();
-  var intro='<div class="strip"><h1>'+(real?T("My real portfolio","Mi cartera real"):T("My practice portfolio","Mi portafolio de práctica"))+'</h1><div class="facts">'+(real?T("What you hold, written by you, followed with the board’s prices.","Lo que tienes, escrito por ti y seguido con los precios del tablero."):T("Pretend pesos, real prices. To learn without risking money.","Pesos de mentira, precios reales. Para aprender sin arriesgar plata."))+"</div></div>"+pfTabs();
+  var intro='<div class="strip"><h1>'+(real?T("My real portfolio","Mi cartera real"):T("My practice portfolio","Mi portafolio de práctica"))+'</h1><div class="facts">'+(real?T("What you hold, written by you, followed with the board’s prices.","Lo que tienes, escrito por ti y seguido con los precios del tablero."):T("Pretend pesos, real prices. To learn without risking money.","Pesos de mentira, precios reales. Para aprender sin arriesgar plata."))+"</div></div>"+pfTabs()+pfNotice();
   if(real&&!pfPro())return intro+'<section class="paper"><p>'+T("Follow your own investments next to the news: see what moved them and how they compare with simple alternatives.","Sigue tus propias inversiones junto a las noticias: mira qué las movió y cómo van frente a alternativas simples.")+"</p>"+proCta(T("Your real portfolio, followed with the news","Tu cartera real, seguida con las noticias"))+"</section>";
   if(S.pfEdit)return intro+pfEditor();
   var about='<section class="paper s14-c">'+pfDataQ(real&&!p)+"</section>";
@@ -2809,7 +2876,7 @@ function vPortfolio(){
   var v=c.vals,n=v.length,last=v[n-1],gain=last-v[0],zero=n<2,s0=c.days[0],dl=c.days[n-1],days=Math.round((Date.parse(dl)-Date.parse(s0))/864e5),P1=c.parts(dl);
   /* 1. How much I have */
   var have='<section class="paper s14-c"><h2>'+(real?T("How much I have","Cuánto tengo"):T("How much I have (pretend)","Cuánto tengo (de mentira)"))+'</h2><div class="s14-big">'+esc(pfMoney(last))+'</div>'+
-    (zero?'<div class="s14-ch">'+T("No gain or loss yet","Sin ganancia ni pérdida todavía")+"</div><p>"+T("Your count starts on ","Tu cuenta empieza el ")+pfD(s0)+T(", at that day’s close. You will see the first change when the board brings a later price, usually after the next business day.",", al cierre de ese día. Verás el primer cambio cuando el tablero traiga un precio posterior, normalmente después del siguiente día hábil.")+"</p>":
+    (zero?'<div class="s14-ch">'+T("No gain or loss yet","Sin ganancia ni pérdida todavía")+"</div><p>"+T("Your count starts on ","Tu cuenta empieza el ")+pfD(s0)+T(". You will see the first change when the board brings a later price, usually after the next business day.",". Verás el primer cambio cuando el tablero traiga un precio posterior, normalmente después del siguiente día hábil.")+"</p>":
     '<div class="s14-ch '+pfCls(gain)+'">'+esc(pfSigned(gain))+" ("+pfPct((last/v[0]-1)*100)+')</div><p class="note">'+T("Colombian pesos. Change from ","Pesos colombianos. Cambio desde el ")+pfD(s0)+T(" to "," hasta el ")+pfD(dl)+T(" (last price on the board)."," (último precio del tablero).")+"</p>")+
     (p.est?'<p class="s14-fix"><b>'+T("We corrected this count.","Corregimos esta cuenta.")+"</b> "+T("Before, it could include days before you created the portfolio, so that part of the gain or loss was not yours. The exact creation date was not saved, so we now count from ","Antes podía incluir días anteriores a que crearas el portafolio, así que esa parte de la ganancia o pérdida no era tuya. La fecha exacta de creación no se guardó; ahora contamos desde el ")+pfD(p.start)+T(", the last day we know for sure this mix was saved. Your mix and journal are intact.",", el último día en que nos consta que esta mezcla estaba guardada. Tu mezcla y tu diario siguen intactos.")+"</p>":"")+
     (p.start<s0?'<p class="s14-fix">'+T("This portfolio started on ","Este portafolio empezó el ")+pfD(p.start)+T(", but the prices we have for it begin on ",", pero los precios que tenemos para él empiezan el ")+pfD(s0)+T(". We count from there.",". Contamos desde ahí.")+"</p>":"")+
@@ -2836,7 +2903,7 @@ function vPortfolio(){
   var pos='<section class="paper s14-c"><h2>'+T("Your positions","Tus posiciones")+"</h2><p>"+T("“At the start” is how much went into each thing on day one and what share of the total it was (its starting weight).","«Al empezar» es cuánto pusiste en cada cosa el primer día y qué parte del total era (el peso inicial).")+'</p><table class="s14-tb"><thead><tr><th>'+T("Where","Dónde")+"</th><th>"+T("At the start","Al empezar")+"</th><th>"+T("Now","Ahora")+"</th><th>"+T("Change","Cambio")+"</th></tr></thead><tbody>"+rows+'</tbody></table><div class="row"><button class="btn ghost" data-pfedit="1">'+(real?T("Update amounts","Actualizar montos"):T("Change the mix","Cambiar la mezcla"))+'</button><button class="btn ghost" data-pfreset="ask">'+T("Delete and start over","Borrar y empezar de nuevo")+"</button></div>"+pfAskBox()+"</section>";
   var due=(p.journal||[]).some(function(j){return j.review<=pfToday()&&!j.verdict});
   var more='<section class="paper s14-c">'+pfQ(T("Decision journal","Diario de decisiones")+' <span class="protag">'+(PF_PILOT_OPEN&&!isPro()?T("Pro · free today","Pro · hoy gratis"):"Pro")+"</span>"+(due?' <span class="pill due">'+T("Review now","Revisar ahora")+"</span>":""),pfJournal(p),S.pfJOpen||S.pfRev!=null)+pfBackChart(p)+(zero?pfCdtQ()+pf6040Q():"")+
-    pfQ(T("How the math is done","Cómo se hace la cuenta"),"<p>"+T("Day one uses the latest price known at the close of the start date. US assets are measured in pesos, so they include the dollar’s move. The CDT uses a fixed example rate of 11.5% a year. No taxes or fees are subtracted. The board carries only the last 12 prices of each market and this page saves the ones it sees: if you stay away for more than two weeks, some days will be missing from the chart and the maximum drop could have been larger.","El primer día usa el último precio conocido al cierre de la fecha de inicio. Lo de EE. UU. se mide en pesos, así que incluye el movimiento del dólar. El CDT usa una tasa fija de ejemplo de 11,5% anual. No se restan impuestos ni comisiones. El tablero trae solo los últimos 12 precios de cada mercado y esta página guarda los que va viendo: si pasas más de dos semanas sin entrar, faltarán días en la gráfica y la caída máxima pudo ser mayor.")+"</p>")+pfDataQ()+"</section>";
+    pfQ(T("How the math is done","Cómo se hace la cuenta"),pfBaseNote(c)+"<p>"+T("Day one uses the latest price we have up to the start date. US assets are measured in pesos, so they include the dollar’s move. The CDT uses a fixed example rate of 11.5% a year. No taxes or fees are subtracted. The board carries only the last 12 prices of each market: 12 days for Bitcoin, which has a price every day, and a little over two weeks for most others. This page saves the ones it sees, up to 400 per market, and always keeps the starting one. If you stay away longer than that, some days will be missing from the chart and the maximum drop could have been larger.","El primer día usa el último precio que tenemos hasta la fecha de inicio. Lo de EE. UU. se mide en pesos, así que incluye el movimiento del dólar. El CDT usa una tasa fija de ejemplo de 11,5% anual. No se restan impuestos ni comisiones. El tablero trae solo los últimos 12 precios de cada mercado: 12 días en Bitcoin, que tiene precio todos los días, y algo más de dos semanas en la mayoría de los demás. Esta página guarda los que va viendo, hasta 400 por mercado, y siempre conserva el de partida. Si pasas más tiempo sin entrar, faltarán días en la gráfica y la caída máxima pudo ser mayor.")+"</p>")+pfDataQ()+"</section>";
   return intro+have+moved+mean+pos+more+'<p class="note">'+T("This is not a recommendation or advice.","Esto no es una recomendación ni una asesoría.")+"</p>";
 }
 /* Today's value of each real position, to prefill the form that asks for exactly that. */
@@ -2921,7 +2988,8 @@ document.addEventListener("click",function(e){
   if(t.dataset.pfcustom||t.dataset.pfedit){S.pfAsk=false;S.pfEdit=true;S.pfErr="";return render()}
   if(t.dataset.pfcancel){S.pfAsk=false;S.pfEdit=false;S.pfDraft=null;S.pfErr="";return render()}
   if(t.dataset.pfreset==="ask"){S.pfAsk=true;return render()}
-  if(t.dataset.pfreset){pfSetCur(null);S.pfAsk=false;S.pfRev=null;pfSave();return render()}
+  if(t.dataset.pfretry){S.pfSync="";render();pfPull();return}
+  if(t.dataset.pfreset){pfDelete();return render()}
   if(t.dataset.pfmk){S.view="markets";S.msel=t.dataset.market;render();var md=$("mdetail");if(md)md.scrollIntoView({block:"start"});return}
   if(t.dataset.bhgo){var nx=document.getElementById("bh-next");if(nx)nx.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
   if(t.dataset.ics){return icsDownload(t.dataset.ics)}
