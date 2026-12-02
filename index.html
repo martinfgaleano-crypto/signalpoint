@@ -893,7 +893,7 @@ body.ck-open{overflow:hidden}
 /* S16 Markets */
 .mhero .clause .s16-per{display:inline-block;font-size:.62em;font-weight:500;letter-spacing:-.015em;color:#D1D1D6}
 .clause .s16-last{display:block;white-space:normal;font-size:14px;line-height:1.4;font-weight:500;letter-spacing:0;color:#AEAEB2;margin:3px 0 11px}
-.mhero .s16-last span{white-space:normal}
+.mhero .clause .s16-last,.mhero .clause .s16-last span{white-space:normal}
 .mhero .s16-exp{font-size:13.5px;line-height:1.45;color:#AEAEB2;margin:-16px 0 24px;max-width:560px}
 .mhero .mwhen.s16-when{color:#98989D}
 .mhero .s16-ph{font-size:13px;font-weight:600;color:#D1D1D6;margin:8px 14px 2px}
@@ -923,7 +923,7 @@ body.ck-open{overflow:hidden}
 @media (max-width:880px){
   .mhero h1{font-size:26px;margin-bottom:24px}.mh-in{padding-top:24px}
   .mh-r{flex-direction:column;overflow:visible}
-  .mh-r .pl{width:auto;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n n" "v c" "w w";padding:10px 12px}
+  .mh-r .pl{width:auto;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"n n" "v c" "w w";padding:10px 12px}
   .mh-r .pl-s{display:none}.mh-r .pl-c{justify-self:end}
   .board .s16-g .heat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
