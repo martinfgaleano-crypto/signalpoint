@@ -1038,7 +1038,6 @@ body.ck-open{overflow:hidden}
 .xc-ic{width:44px;height:44px;border-radius:14px;background:var(--u);display:grid;place-items:center;color:#fff;flex:none}.xc-medal{margin-left:auto;font-size:2rem}
 .xc-main{margin:18px 0 10px}.xc-big span{font-size:3rem;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}.xc-big .up{color:#3DDC84}.xc-big .mid{color:#FFC800}.xc-big .down{color:#FF6B5E}.xc-big small{display:block;color:rgba(255,255,255,.6);margin-top:4px}
 .xc-gauge{height:8px;border-radius:9px;background:rgba(255,255,255,.12);margin-top:12px;overflow:hidden}.xc-gauge i{display:block;height:100%;background:var(--u);border-radius:9px}
-.xc-row{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.12);padding-top:12px;margin-top:6px}.xc-row div+div{border-left:1px solid rgba(255,255,255,.12);padding-left:12px}.xc-row small{display:block;font-size:.72rem;color:rgba(255,255,255,.55)}.xc-row b{font-size:1.2rem;font-variant-numeric:tabular-nums}
 .xc-miss{margin-top:14px;border-top:1px solid rgba(255,255,255,.12);padding-top:12px}.xc-miss small{color:rgba(255,255,255,.55);font-size:.75rem}.xc-miss ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}.xc-miss li{display:flex;gap:8px;align-items:baseline}.xc-x{color:#FF6B5E;font-weight:800}.xc-miss .linkish{color:#9DB3FF;text-align:left}
 .xc-clean{margin:14px 0 0;color:#3DDC84;font-weight:600}
 .xclose-wrap .lp-body{padding-bottom:180px}
@@ -1110,7 +1109,8 @@ body.ck-open{overflow:hidden}
 .s17-row .lib-r .li{grid-row:1/6}.s17-row .lib-r b{grid-column:2/4}.s17-tag{grid-column:2/4;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}.s17-row .s17-out{color:var(--ink);line-height:1.4}.s17-row .s17-out b{font-size:inherit;font-weight:600}
 .s17-go{display:block;margin:0 8px 10px 60px;min-height:44px;padding:8px 14px;border:1px solid #0E7A4E;border-radius:12px;background:#fff;color:#0E7A4E;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
 .lplayer.won .lq-f{display:none}
-.lessons.course-open{scroll-margin-top:330px}
+.lessons.course-open{scroll-margin-top:390px}
+.calc-f input[aria-invalid="true"]{border-color:var(--adv)}.calc-out b{min-width:0;overflow-wrap:anywhere}
 .s17-outc{margin:14px 4px 0;line-height:1.45}
 .lplayer.won .s17-win{align-items:stretch;gap:6px;text-align:left;padding-top:16px;background:#E9F8F0}.lplayer.won .s17-win>b{font-size:1.2rem;color:#0B6B42}.s17-win p{margin:0;line-height:1.4}.s17-win small{color:#4A5468}.lplayer.won .s17-win .btn{max-width:none;margin-top:6px;background:#137A52;white-space:normal;line-height:1.25}.s17-wl{display:flex;justify-content:space-between;gap:16px}.s17-wl .linkish{min-height:44px}
 .lplayer.won .lp-body:has(.s17-win){padding-bottom:340px}
@@ -2216,9 +2216,14 @@ function player(){
   return '<div class="lplayer'+(win?" won":"")+'" role="dialog" aria-modal="true" aria-label="'+esc(l.title)+'" style="--u:'+col+'"><div class="lp-top"><button class="lp-x" data-lclose="1" aria-label="'+T("Close","Cerrar")+'">×</button><div class="lp-bar"><i style="width:'+(win?100:(st)/total*100)+'%"></i></div><button class="lp-snd" data-soundtoggle="1" aria-label="'+(soundOn()?T("Mute sounds","Silenciar sonidos"):T("Turn sounds on","Activar sonidos"))+'">'+(soundOn()?"\uD83D\uDD0A":"\uD83D\uDD07")+'</button></div><div class="lp-body"><h2 class="lp-t">'+esc(l.title)+"</h2>"+lBody(l)+
     (win?lWin(l):"")+"</div></div>";
 }
-function lWin(l){var nx=lPick(),z=quizFor(l.id)||{};
+/* After a lesson: the chosen need, then the same course, then another need that includes it. Never an unrelated lesson. */
+function lAfter(id){var ref=lessonRef(id),cur=needNow(),has=NEEDS.filter(function(n){return n.l.indexOf(id)>=0}),ids=[];
+  if(cur&&has.indexOf(cur)>=0)ids=cur.l;
+  ids=ids.concat(unitLessons(ref.course||"basics"));has.forEach(function(n){ids=ids.concat(n.l)});
+  var r=ids.map(lessonRef).filter(function(x){return x&&x.full&&!S.learned[x.id]})[0];return r?{id:r.id,title:r.meta.title,min:r.meta.min}:null}
+function lWin(l){var nx=lAfter(l.id),cid=(lessonRef(l.id)||{}).course,cc=SP_CONTENT.courses.filter(function(k){return k.id===cid})[0],z=quizFor(l.id)||{};
   return '<div class="lp-win s17-win" role="status"><b>'+T("✓ Lesson complete","✓ Lección completada")+"</b><p>"+esc(z.why||"")+"</p>"+(S.justXP?"<small>+"+S.justXP+" XP · "+T("streak: ","racha: ")+streakNow()+" "+dayWord()+"</small>":"")+
-    (nx?'<button class="btn big" data-golesson="'+esc(nx.id)+'">'+T("Next: ","Siguiente: ")+esc(nx.title)+" · "+nx.min+" min</button>":'<button class="btn big" data-lclose="1">'+T("Back to Learn","Volver a Aprende")+"</button>")+'<div class="s17-wl">'+(nx?'<button class="linkish" data-lclose="1">'+T("Back to Learn","Volver a Aprende")+"</button>":"")+'<button class="linkish" data-share="'+esc(T("I just finished \u201c","Acabo de terminar \u201c")+l.title+T("\u201d on SignalPoint.","\u201d en SignalPoint."))+'">'+T("Share","Compartir")+"</button></div></div>"}
+    (nx?'<button class="btn big" data-golesson="'+esc(nx.id)+'">'+T("Next: ","Siguiente: ")+esc(nx.title)+" · "+nx.min+" min</button>":'<button class="btn big" '+(cc?'data-course="'+esc(cid)+'"':'data-lbasics="1"')+">"+T("Back to the course: ","Volver al curso: ")+esc(cc?cc.title:T("Market basics","Lo básico del mercado"))+"</button>")+'<div class="s17-wl">'+(nx?'<button class="linkish" data-lclose="1">'+T("Back to Learn","Volver a Aprende")+"</button>":"")+'<button class="linkish" data-share="'+esc(T("I just finished \u201c","Acabo de terminar \u201c")+l.title+T("\u201d on SignalPoint.","\u201d en SignalPoint."))+'">'+T("Share","Compartir")+"</button></div></div>"}
 /* ---------- Unit exams, mistake review, sounds ---------- */
 var SKEYS="signalpoint.sound";
 function soundOn(){try{return localStorage.getItem(SKEYS)!=="off"}catch(e){return true}}
@@ -2269,11 +2274,17 @@ var CALC={
 };
 function cop(n){return "$"+Math.round(n).toLocaleString(S.lang==="es"?"es-CO":"en-US")}
 function pct(x,d){var s=(x*100).toFixed(d==null?2:d);return (S.lang==="es"?s.replace(".",","):s)+"%"}
-/* "2.5" and "2,5" are two and a half; "10.000.000" and "10,000,000" are ten million. Rates never use thousands separators. */
-var CRATE=/^(lr|rm|cr)$/;
-function calcNum(k,raw){var v=String(raw).replace(/[^\d.,-]/g,""),th=S.lang==="es"?".":",",dc=th==="."?",":".",p;
-  if(!CRATE.test(k)){p=v.split(th);if(p.length>2||v.indexOf(dc)>=0||(p.length===2&&p[1].length===3))v=p.join("")}
-  return parseFloat(v.replace(",","."))}
+/* Same reading in both languages. Amounts: a repeated separator, or a single one before exactly three digits, marks thousands.
+   Rates and terms: a single separator is the decimal. With both separators the last one is the decimal. Anything else is NaN. */
+var CDEC=/^(lr|rm|cr|ln|cd)$/;
+function calcNum(k,raw){var v=String(raw).replace(/[\s$%]/g,""),dec=CDEC.test(k),n;
+  if(/^\d+$/.test(v))n=+v;
+  else if(!dec&&(/^\d{1,3}(\.\d{3}){2,}$|^\d{1,3}(,\d{3}){2,}$/.test(v)||/^[1-9]\d{0,2}[.,]\d{3}$/.test(v)))n=+v.replace(/[.,]/g,"");
+  else if(/^\d{1,3}(\.\d{3})+,\d+$/.test(v))n=+v.replace(/\./g,"").replace(",",".");
+  else if(/^\d{1,3}(,\d{3})+\.\d+$/.test(v))n=+v.replace(/,/g,"");
+  else if(dec?/^\d+[.,]\d+$/.test(v):/^\d+[.,](\d{1,2}|\d{4,})$/.test(v))n=+v.replace(",",".");
+  else return NaN;
+  return /^(lr|rm|cr)$/.test(k)||n>0?n:NaN}
 var CALCS=[
  {id:"loan",i:"💳",en:"Loan payment",es:"Cuota de un crédito"},
  {id:"rate",i:"🔁",en:"Monthly rate ↔ EA",es:"Tasa mensual ↔ EA"},
@@ -2293,10 +2304,12 @@ function calcBody(id){
     return calcIn("gm",T("Money moved in a month (pesos)","Dinero que mueves al mes (pesos)"),mv)+'<div class="calc-out"><b>'+cop(tax)+'</b><span>'+T("4x1000 for the month","4x1000 del mes")+'</span></div><p class="note">'+T("0.4% on what exceeds the exempt 350 UVT a month (","0,4% sobre lo que pase de las 350 UVT exentas al mes (")+cop(CALC.UVT*350)+T(" with the 2026 UVT of 52,374). Source: DIAN. Ask your bank how it applies to your accounts."," con la UVT 2026 de 52.374). Fuente: DIAN. Pregunta a tu banco cómo aplica a tus cuentas.")+"</p>"}
   return"";
 }
-function calcIn(k,label,v){return '<label class="calc-f"><span>'+esc(label)+'</span><input inputmode="decimal" data-calc="'+k+'" value="'+esc(CRATE.test(k)?(S.lang==="es"?String(v).replace(".",","):String(v)):v>=1e4?v.toLocaleString(S.lang==="es"?"es-CO":"en-US"):String(v))+'"></label>'}
+/* If a box cannot be read, say so instead of showing a result. */
+function calcShow(id){var h=calcBody(id);if(h.indexOf('aria-invalid="true"')<0&&!/∞|NaN|\de[+]\d/.test(h))return h;return h.slice(0,h.indexOf('<div class="calc-out">'))+'<div class="calc-out"><span role="status">'+T("No result: check the boxes. Write numbers; amounts and terms must be above zero.","Sin resultado: revisa las casillas. Escribe números; montos y plazos deben ser mayores que cero.")+'</span></div><p class="note"></p>'}
+function calcIn(k,label,v){var bad=(S.calcBad||{})[k];return '<label class="calc-f"><span>'+esc(label)+'</span><input inputmode="decimal" data-calc="'+k+'"'+(bad!=null?' aria-invalid="true"':"")+' value="'+esc(bad!=null?bad:CDEC.test(k)?(S.lang==="es"?String(v).replace(".",","):String(v)):v.toLocaleString(S.lang==="es"?"es-CO":"en-US",{maximumFractionDigits:2}))+'"></label>'}
 function calcBlock(){
   var open=S.calcOpen||"loan";
-  return '<h2 class="lsec" id="tools">'+T("Calculators","Calculadoras")+' <span class="freetag">'+T("Free","Gratis")+'</span></h2><div class="calc"><div class="calc-tabs" role="tablist">'+CALCS.map(function(x){return '<button role="tab" aria-selected="'+(open===x.id)+'" data-calctab="'+x.id+'"><span aria-hidden="true">'+x.i+"</span> "+esc(T(x.en,x.es))+"</button>"}).join("")+'</div><div class="calc-b" id="calc-b">'+calcBody(open)+'</div><p class="note s17-ex">'+T("The starting figures are examples. Change them for yours.","Las cifras iniciales son ejemplos. Cámbialas por las tuyas.")+"</p></div>";
+  return '<h2 class="lsec" id="tools">'+T("Calculators","Calculadoras")+' <span class="freetag">'+T("Free","Gratis")+'</span></h2><div class="calc"><div class="calc-tabs" role="tablist">'+CALCS.map(function(x){return '<button role="tab" aria-selected="'+(open===x.id)+'" data-calctab="'+x.id+'"><span aria-hidden="true">'+x.i+"</span> "+esc(T(x.en,x.es))+"</button>"}).join("")+'</div><div class="calc-b" id="calc-b">'+calcShow(open)+'</div><p class="note s17-ex">'+T("The starting figures are examples. Change them for yours.","Las cifras iniciales son ejemplos. Cámbialas por las tuyas.")+"</p></div>";
 }
 function reviewIds(){var done=Object.keys(S.learned).filter(function(id){var r=lessonRef(id);return r&&r.full&&quizFor(id)});if(done.length<3)return [];var seed=+todayISO().replace(/-/g,"")%997;done.sort();var out=[];for(var i=0;i<3;i++)out.push(done[(seed+i)%done.length]);return out.filter(function(x,i,a){return a.indexOf(x)===i})}
 function reviewBlock(){var ids=reviewIds();if(!ids.length)return"";var did=!!(prog().reviewed||{})[todayISO()];return '<section class="review'+(did?" did":"")+'"><span class="rv-i" aria-hidden="true">'+(did?"✅":"🧠")+'</span><div><b>'+T("Today’s review","Repaso de hoy")+'</b><p class="note">'+(did?T("Done for today. Come back tomorrow.","Listo por hoy. Vuelve mañana."):ids.length+" "+T("questions from lessons you finished","preguntas de lecciones que ya hiciste"))+"</p></div>"+(did?"":'<button class="btn" data-review="1">'+T("Start","Empezar")+"</button>")+"</section>"}
@@ -2937,7 +2950,7 @@ document.addEventListener("input",function(e){
   if(e.target.id==="hero-wait-email"){S.heroEmail=e.target.value;return}
   if(e.target.id==="mq"){S.mq=e.target.value;var mo=$("mq-out");if(mo)mo.innerHTML=mSearch();return}
   if(e.target.id==="try-amount"){S.tryAmount=e.target.value;var o=$("try-out");if(o)o.innerHTML=tryOut();return}
-  if(e.target.dataset&&e.target.dataset.calc){S.calc=S.calc||{};var v=calcNum(e.target.dataset.calc,e.target.value);if(!isNaN(v)){S.calc[e.target.dataset.calc]=v;var cb=$("calc-b");if(cb){var outs=cb.querySelectorAll(".calc-out,.note");var tmp=document.createElement("div");tmp.innerHTML=calcBody(S.calcOpen||"loan");var no=tmp.querySelectorAll(".calc-out,.note");for(var k=0;k<outs.length&&k<no.length;k++)outs[k].innerHTML=no[k].innerHTML}}return}
+  if(e.target.dataset&&e.target.dataset.calc){S.calc=S.calc||{};var ck=e.target.dataset.calc,v=calcNum(ck,e.target.value);S.calcBad=S.calcBad||{};if(isNaN(v)){S.calcBad[ck]=e.target.value;e.target.setAttribute("aria-invalid","true")}else{S.calc[ck]=v;delete S.calcBad[ck];e.target.removeAttribute("aria-invalid")}var cb=$("calc-b");if(cb){var outs=cb.querySelectorAll(".calc-out,.note");var tmp=document.createElement("div");tmp.innerHTML=calcShow(S.calcOpen||"loan");var no=tmp.querySelectorAll(".calc-out,.note");for(var k=0;k<outs.length&&k<no.length;k++)outs[k].innerHTML=no[k].innerHTML}return}
   if(e.target.id==="ckq"){S.cq=e.target.value;S.cidx=0;var cl=$("ck-list");if(cl){cl.innerHTML=cmdList();if(S.lang==="es"){trBusy=true;try{trDom(cl)}finally{trBusy=false}}}return}
   if(e.target.id==="gq"){S.gq=e.target.value;return render()}
   if(e.target.id==="q"){S.q=e.target.value;S.sel=null;S.selectionTouched=false;render()}
