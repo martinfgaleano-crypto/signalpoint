@@ -1,0 +1,862 @@
+{
+ "generatedAt": "2026-12-02T09:08:39.498627+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "Federal Reserve": "1 (first date: Tue, 1 Dec 2026 21:00:00 GMT)",
+  "US Bureau of Labor Statistics": "error: <HTTPError 403: 'Forbidden'>",
+  "US Energy Information Administration": "2 (first date: Tue, 1 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-02 03:00:00)",
+  "Portafolio": "10 (first date: 2026-12-01T23:08:35-05:00)",
+  "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 25 Nov 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "1 (first date: Tue, 01 Dec 2026 16:00:52 -0500)",
+  "US Census Bureau (economic indicators)": "1 (first date: Tue, 01 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "8 (first date: Wed, 02 Dec 2026 08:28:24 GMT)",
+  "CNBC Finance": "4 (first date: Wed, 02 Dec 2026 01:10:27 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-01-eia-hawaii-relies-on-imports-to-supplement-outpu",
+   "title": "EIA: Hawaii relies on imports to supplement output from its only refinery, Par Hawaii",
+   "category": "Commodities",
+   "region": "US",
+   "eventDate": "2026-12-01",
+   "evidence": "A",
+   "source": {
+    "name": "U.S. Energy Information Administration (Today in Energy)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545"
+   },
+   "summary": "The EIA says Hawaii's only refinery, Par Hawaii, has an atmospheric crude distillation capacity of 93,500 barrels per calendar day. It supplies about 60% of the state's gasoline demand, nearly all of its distillate demand and about 40% of its jet fuel demand. In 2024 the refinery produced 19,000 barrels per day of jet fuel, and jet fuel imports came primarily from South Korea. Gasoline imports arrive by tanker from South Korea and Japan, along with shipments from elsewhere in the United States.",
+   "actors": [
+    {
+     "name": "Par Hawaii refinery",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It is the state's only refinery and covers most gasoline and distillate demand, but only about 40% of jet fuel demand, so imports fill the rest."
+    },
+    {
+     "name": "Hawaii jet fuel consumers (airlines, Honolulu airport)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Jet fuel demand is large relative to the state's size and depends on imports, mainly from South Korea, delivered by sea."
+    },
+    {
+     "name": "Fuel exporters in South Korea and Japan",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They supply jet fuel and gasoline to Hawaii by tanker, covering the gap left by in-state refining."
+    },
+    {
+     "name": "Hawaii electricity generators",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "More than two-thirds of utility-scale electricity comes from petroleum-fired plants, which use heavy residual fuels produced by the refinery."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Read the EIA West Coast Transportation Fuels Markets report for further detail on Hawaii fuel supply and infrastructure.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the report on eia.gov, released around Dec 1, 2026."
+    },
+    {
+     "text": "Follow EIA data on Hawaii jet fuel and gasoline imports and refinery output for changes from the 2024 figures.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare later EIA petroleum supply and import data with the figures cited in this article."
+    }
+   ],
+   "unknowns": [
+    "How import volumes by source have changed since 2024?",
+    "What import volumes of gasoline and distillate does Hawaii receive, in barrels?",
+    "How resilient is the single-point mooring and Oahu-centered system to marine disruptions?"
+   ],
+   "tags": [
+    "Hawaii",
+    "refining",
+    "jet fuel",
+    "imports",
+    "PADD 5",
+    "EIA"
+   ],
+   "es": {
+    "title": "EIA: Hawaii depende de importaciones para complementar su única refinería, Par Hawaii",
+    "summary": "La EIA indica que la única refinería de Hawaii, Par Hawaii, tiene una capacidad de destilación atmosférica de crudo de 93.500 barriles por día calendario. Abastece cerca del 60% de la demanda de gasolina del estado, casi toda la demanda de destilados y cerca del 40% de la de combustible para aviones. En 2024 la refinería produjo 19.000 barriles por día de combustible para aviones, y las importaciones de este provinieron principalmente de Corea del Sur. La gasolina importada llega por buque tanque desde Corea del Sur y Japón, además de envíos desde otras partes de Estados Unidos.",
+    "actors": [
+     {
+      "name": "Refinería Par Hawaii",
+      "reason": "Es la única refinería del estado y cubre la mayor parte de la demanda de gasolina y destilados, pero solo cerca del 40% de la de combustible para aviones, por lo que las importaciones cubren el resto."
+     },
+     {
+      "name": "Consumidores de combustible para aviones en Hawaii (aerolíneas, aeropuerto de Honolulu)",
+      "reason": "La demanda de combustible para aviones es grande frente al tamaño del estado y depende de importaciones, principalmente de Corea del Sur, entregadas por vía marítima."
+     },
+     {
+      "name": "Exportadores de combustibles de Corea del Sur y Japón",
+      "reason": "Suministran combustible para aviones y gasolina a Hawaii por buque tanque y cubren la brecha que deja la refinación local."
+     },
+     {
+      "name": "Generadores de electricidad de Hawaii",
+      "reason": "Más de dos tercios de la electricidad a escala de servicios públicos proviene de plantas a base de petróleo, que usan combustibles residuales pesados producidos por la refinería."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Consultar el informe de la EIA sobre mercados de combustibles de transporte de la Costa Oeste para más detalle del suministro e infraestructura de Hawaii.",
+      "note": "Revisar el informe en eia.gov, publicado alrededor del 1 de diciembre de 2026."
+     },
+     {
+      "text": "Seguir los datos de la EIA sobre importaciones de combustible para aviones y gasolina y la producción de la refinería para ver cambios frente a las cifras de 2024.",
+      "note": "Comparar datos posteriores de la EIA sobre suministro e importaciones de petróleo con las cifras citadas en este artículo."
+     }
+    ],
+    "unknowns": [
+     "¿Cómo han cambiado desde 2024 los volúmenes importados por origen?",
+     "¿Qué volúmenes de gasolina y destilados importa Hawaii, en barriles?",
+     "¿Qué tan resiliente es el sistema de amarre de punto único y centrado en Oahu ante interrupciones marítimas?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-banrep-s-villar-links-future-rate-cuts-to-fiscal",
+   "title": "BanRep's Villar links future rate cuts to fiscal adjustment, warns of peso depreciation risk",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-01",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/exclusivo-gerente-del-banrep-revela-postura-sobre-reforma-fiscal-eventual-baja-de-tasas-y-riesgo-de-subida-del-dolar/"
+   },
+   "summary": "Banco de la República governor Leonardo Villar said at an event in Bogotá that, if a clear fiscal adjustment advances, conditions could be built to lower rates again, though not «tomorrow» or in the first quarter of next year. He defended the policy rate of 12.25% and called the fiscal situation «dramatic». He warned that without a sufficient adjustment, the peso could depreciate further, noting a recent move from 3,400 to 3,700 in a couple of sessions. He also cited a 23.7% minimum wage increase for 2026 and a government deficit target of 9.4% for 2027.",
+   "actors": [
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Villar says restrictive policy is working, but credibility and the cost to growth remain at stake if the fiscal adjustment falls short."
+    },
+    {
+     "name": "Colombian government and Congress",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Villar says the adjustment and the fiscal rescue bill under debate are needed, and that the outcome remains uncertain."
+    },
+    {
+     "name": "Holders of peso assets and government bonds",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Villar linked higher inflation expectations and fiscal doubts to investor confidence and to the risk of a sharper peso depreciation."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Congress outcome on the fiscal rescue bill and the spending cuts the government proposed",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional records and press coverage for the approved text compared with the original proposal."
+    },
+    {
+     "text": "Peso exchange rate behavior after the recent move from 3,400 to 3,700",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the daily representative market rate published by the Superintendencia Financiera."
+    },
+    {
+     "text": "Signals on rates at upcoming BanRep board meetings",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review board decisions and statements on the central bank website."
+    }
+   ],
+   "unknowns": [
+    "What fiscal adjustment will Congress approve, and will it be enough for the markets?",
+    "When could conditions allow rate cuts, given that Villar gave no date?",
+    "How long will the El Niño energy price pressures last and how much will they affect inflation?"
+   ],
+   "tags": [
+    "BanRep",
+    "Villar",
+    "fiscal reform",
+    "interest rates",
+    "peso",
+    "inflation"
+   ],
+   "es": {
+    "title": "Villar condiciona bajas de tasas al ajuste fiscal y advierte riesgo de depreciación del peso",
+    "summary": "El gerente del Banco de la República, Leonardo Villar, dijo en un evento en Bogotá que, si se avanza con claridad en el ajuste fiscal, se podrían crear condiciones para volver a bajar las tasas, aunque no «mañana» ni en el primer trimestre del año entrante. Defendió la tasa de política de 12,25 % y calificó de «dramática» la situación fiscal. Advirtió que, sin un ajuste suficiente, el peso podría depreciarse más, y recordó el reciente salto de $3.400 a $3.700 en un par de jornadas. También citó el aumento de 23,7 % del salario mínimo para 2026 y la meta de déficit del Gobierno de 9,4 % para 2027.",
+    "actors": [
+     {
+      "name": "Banco de la República",
+      "reason": "Villar sostiene que la política restrictiva está actuando, pero la credibilidad y el costo para el crecimiento siguen en juego si el ajuste fiscal se queda corto."
+     },
+     {
+      "name": "Gobierno colombiano y Congreso",
+      "reason": "Villar dice que el ajuste y el proyecto de rescate fiscal en discusión son necesarios, y que el resultado sigue siendo incierto."
+     },
+     {
+      "name": "Tenedores de activos en pesos y bonos del Gobierno",
+      "reason": "Villar vinculó las mayores expectativas de inflación y las dudas fiscales con la confianza de los inversionistas y el riesgo de una depreciación más fuerte del peso."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Resultado en el Congreso del proyecto de rescate fiscal y de los recortes de gasto propuestos por el Gobierno",
+      "note": "Revisar los registros del Congreso y la prensa para comparar el texto aprobado con la propuesta original."
+     },
+     {
+      "text": "Comportamiento de la tasa de cambio tras el reciente salto de $3.400 a $3.700",
+      "note": "Comparar la tasa representativa del mercado diaria publicada por la Superintendencia Financiera."
+     },
+     {
+      "text": "Señales sobre tasas en las próximas juntas del Banco de la República",
+      "note": "Revisar las decisiones y comunicados de la junta en el sitio web del banco central."
+     }
+    ],
+    "unknowns": [
+     "¿Qué ajuste fiscal aprobará el Congreso y será suficiente para los mercados?",
+     "¿Cuándo podrían darse las condiciones para bajar tasas, si Villar no dio una fecha?",
+     "¿Cuánto durarán las presiones de precios de energía por El Niño y cuánto afectarán la inflación?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi",
+   "title": "Fed Board finalizes rule letting banks and credit unions use intermediaries on FedNow",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-01",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve Board",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+   },
+   "summary": "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service. The final rule is consistent with the proposal issued in April 2026. The Board says it would, for example, allow FedNow participants to transact with correspondent banks for the international portion of a cross-border payment. Before the amendments, a FedNow transfer could include only two U.S. banks; the rule becomes effective 30 days after publication in the Federal Register.",
+   "actors": [
+    {
+     "name": "U.S. banks participating in FedNow",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They gain flexibility to route FedNow transfers through intermediaries, including correspondent banks, instead of being limited to two U.S. banks per transfer."
+    },
+    {
+     "name": "U.S. credit unions",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The rule explicitly extends the ability to use intermediaries to credit unions, widening the payment arrangements available to them on FedNow."
+    },
+    {
+     "name": "Correspondent banks",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They could be used by FedNow participants for the international portion of cross-border payments, but the source does not describe the effect on their business."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the final rule in the Federal Register, which starts the 30-day period before it takes effect",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Register for the Regulation J notice and its stated effective date."
+    },
+    {
+     "text": "Announcements of new private sector FedNow use cases involving intermediaries, including cross-border payments",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Federal Reserve Financial Services and participant announcements after the rule takes effect."
+    }
+   ],
+   "unknowns": [
+    "On what exact date will the rule take effect, given it depends on Federal Register publication?",
+    "Which intermediaries and participants will start using the new capability, and when?",
+    "What operational or eligibility requirements will apply to intermediaries?"
+   ],
+   "tags": [
+    "FedNow",
+    "Regulation J",
+    "instant payments",
+    "cross-border",
+    "credit unions",
+    "Federal Reserve"
+   ],
+   "es": {
+    "title": "La Fed finaliza regla que permite a bancos y cooperativas de crédito usar intermediarios en FedNow",
+    "summary": "La Junta de la Reserva Federal finalizó el martes una regla que permitirá a los bancos y cooperativas de crédito de EE. UU. usar intermediarios para transferir fondos a través del servicio FedNow. La regla final es coherente con la propuesta emitida en abril de 2026. Según la Junta, permitiría, por ejemplo, que los participantes de FedNow operen con bancos corresponsales para facilitar el tramo internacional de un pago transfronterizo. Antes de las modificaciones, una transferencia por FedNow solo podía incluir dos bancos estadounidenses; la regla entrará en vigor 30 días después de su publicación en el Federal Register.",
+    "actors": [
+     {
+      "name": "Bancos de EE. UU. participantes en FedNow",
+      "reason": "Ganan flexibilidad para enrutar transferencias de FedNow mediante intermediarios, incluidos bancos corresponsales, en lugar de limitarse a dos bancos estadounidenses por transferencia."
+     },
+     {
+      "name": "Cooperativas de crédito de EE. UU.",
+      "reason": "La regla extiende expresamente a las cooperativas de crédito la posibilidad de usar intermediarios, ampliando los esquemas de pago disponibles en FedNow."
+     },
+     {
+      "name": "Bancos corresponsales",
+      "reason": "Podrían ser utilizados por los participantes de FedNow para el tramo internacional de pagos transfronterizos, pero la fuente no describe el efecto sobre su negocio."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de la regla final en el Federal Register, que inicia el plazo de 30 días antes de su entrada en vigor",
+      "note": "Revisar en el Federal Register el aviso sobre la Regulación J y la fecha de vigencia indicada."
+     },
+     {
+      "text": "Anuncios de nuevos casos de uso privados de FedNow con intermediarios, incluidos los pagos transfronterizos",
+      "note": "Revisar los anuncios de Federal Reserve Financial Services y de los participantes una vez la regla entre en vigor."
+     }
+    ],
+    "unknowns": [
+     "¿En qué fecha exacta entrará en vigor la regla, dado que depende de su publicación en el Federal Register?",
+     "¿Qué intermediarios y participantes empezarán a usar la nueva capacidad y cuándo?",
+     "¿Qué requisitos operativos o de elegibilidad se aplicarán a los intermediarios?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+   "title": "Markets await eurozone November CPI as traders price in Fed and ECB rate hikes",
+   "category": "Macro data",
+   "region": "Eurozone / US / Global",
+   "eventDate": "2026-12-01",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/premercado-inversores-atentos-a-ipc-de-eurozona-mientras-anticipan-subida-de-tasas-de-la-fed/"
+   },
+   "summary": "Most Asian stocks rose on Tuesday, led by technology, with the Kospi up 2.8% and Taiwan's weighted index up 2.1%. Economists expect eurozone headline inflation for November to ease to 3.8% year on year from 4% in October, with core steady at 2.6%. According to the report, money markets price another ECB hike on December 17, and traders see a Fed hike on December 9 as practically certain, with CME FedWatch showing about an 8% chance of a half-point move. Brent futures rose 1.1% to US$91.40 a barrel and WTI rose 1.1% to US$83.27.",
+   "actors": [
+    {
+     "name": "European equities (Stoxx 600)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Stocks opened December higher, but the inflation print and the expected ECB hike could shift short-term rate expectations."
+    },
+    {
+     "name": "Technology sector",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The source says a longer period of higher rates hits debt-financed tech expansion especially hard, even as chip demand lifted Asian tech shares."
+    },
+    {
+     "name": "South Korean exporters",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "November exports reached a record US$121,600 million, with semiconductor shipments up 259% to US$62,980 million."
+    },
+    {
+     "name": "Oil market participants",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Renewed attacks on ships in the Strait of Hormuz raised supply concerns, while higher Gulf and Russian exports point to a surplus in the fourth quarter."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Eurozone preliminary November CPI release versus the expected 3.8% headline and 2.6% core",
+     "due": "2026-12-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Eurostat flash estimate with the consensus cited in the source."
+    },
+    {
+     "text": "US November jobs report, forecast at 90,000 new jobs with unemployment at 4.1%",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BLS release against the forecast and the 165,000 gain in October."
+    },
+    {
+     "text": "Fed policy decision on December 9 and ECB meeting on December 17",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official decisions with the hikes that markets are pricing, per the source."
+    }
+   ],
+   "unknowns": [
+    "Will the eurozone flash CPI match the 3.8% headline and 2.6% core expectations?",
+    "How large will the Fed move be on December 9, given the roughly 8% odds of a half-point hike?",
+    "Will Hormuz shipping attacks outweigh the expected fourth-quarter oil surplus?"
+   ],
+   "tags": [
+    "eurozone CPI",
+    "Fed",
+    "ECB",
+    "Brent",
+    "semiconductors",
+    "premarket"
+   ],
+   "es": {
+    "title": "Mercados atentos al IPC de la eurozona mientras descuentan alzas de tasas de la Fed y el BCE",
+    "summary": "La mayoría de las bolsas asiáticas subieron el martes, lideradas por la tecnología: el Kospi avanzó 2,8 % y el Índice Ponderado de Taiwán 2,1 %. Los economistas esperan que la inflación general de la eurozona en noviembre se modere a 3,8 % interanual desde 4 % en octubre, con la subyacente estable en 2,6 %. Según la nota, los mercados monetarios descuentan otra subida del BCE el 17 de diciembre y los operadores ven prácticamente segura una subida de la Fed el 9 de diciembre, con FedWatch de CME mostrando cerca de 8 % de probabilidad de un aumento de medio punto. Los futuros del Brent subían 1,1 % hasta US$91,40 por barril y los del WTI 1,1 % hasta US$83,27.",
+    "actors": [
+     {
+      "name": "Bolsas europeas (Stoxx 600)",
+      "reason": "Las acciones abrieron diciembre al alza, pero el dato de inflación y la subida esperada del BCE podrían cambiar las expectativas de tasas a corto plazo."
+     },
+     {
+      "name": "Sector tecnológico",
+      "reason": "La fuente indica que un periodo más largo de tasas altas golpea con especial dureza la expansión tecnológica financiada con deuda, aunque la demanda de chips impulsó las acciones tecnológicas asiáticas."
+     },
+     {
+      "name": "Exportadores surcoreanos",
+      "reason": "Las exportaciones de noviembre alcanzaron un récord de US$121.600 millones, con envíos de semiconductores que subieron 259 % hasta US$62.980 millones."
+     },
+     {
+      "name": "Participantes del mercado petrolero",
+      "reason": "Los nuevos ataques a buques en el estrecho de Ormuz elevaron las preocupaciones de suministro, mientras que mayores exportaciones del Golfo y de Rusia apuntan a un excedente en el cuarto trimestre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del IPC preliminar de noviembre de la eurozona frente a lo esperado: 3,8 % general y 2,6 % subyacente",
+      "note": "Comparar la estimación preliminar de Eurostat con el consenso citado en la fuente."
+     },
+     {
+      "text": "Informe de empleo de EE. UU. de noviembre, con pronóstico de 90.000 empleos adicionales y desempleo de 4,1 %",
+      "note": "Revisar la publicación del BLS frente al pronóstico y al aumento de 165.000 en octubre."
+     },
+     {
+      "text": "Decisión de la Fed el 9 de diciembre y reunión del BCE el 17 de diciembre",
+      "note": "Comparar las decisiones oficiales con las subidas que descuentan los mercados, según la fuente."
+     }
+    ],
+    "unknowns": [
+     "¿El IPC preliminar de la eurozona coincidirá con lo esperado: 3,8 % general y 2,6 % subyacente?",
+     "¿De qué tamaño será el movimiento de la Fed el 9 de diciembre, dada la probabilidad cercana a 8 % de un alza de medio punto?",
+     "¿Los ataques a buques en Ormuz pesarán más que el excedente de petróleo previsto para el cuarto trimestre?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-census-bureau-program-page-describes-monthly-val",
+   "title": "Census Bureau program page describes monthly Value of Construction Put in Place survey",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-01",
+   "evidence": "A",
+   "source": {
+    "name": "US Census Bureau (economic indicators)",
+    "url": "https://www.census.gov/construction/c30/c30index.html"
+   },
+   "summary": "The Census Bureau's Value of Construction Put in Place survey provides monthly estimates of the total dollar value of construction work done in the U.S. It covers work on new structures or improvements to existing structures in the private and public sectors, and the program is authorized by Title 13 of the United States Code. The page notes that data center construction details are included in the Private Construction Spending table on the Historical Value Put in Place page. The text provided contains no spending figures for any month.",
+   "actors": [
+    {
+     "name": "US construction sector",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The page describes the survey that measures construction activity but gives no figures showing the direction of spending."
+    },
+    {
+     "name": "Data center developers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Data center construction details are included in the private spending table, but the page gives no values or trend."
+    },
+    {
+     "name": "Data users and economic analysts",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The monthly series is available through the Census site, the FRED app and the Census API, but the page does not describe any new reading."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the next monthly Construction Spending report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Release Schedule section of the Census Bureau construction spending page for the date and the published totals."
+    },
+    {
+     "text": "Data center line in the Private Construction Spending table",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the Historical Value Put in Place page for updated private construction details."
+    }
+   ],
+   "unknowns": [
+    "What were total construction spending and its monthly change in the latest report?",
+    "How large is data center construction within private spending?",
+    "Does the latest report include revisions to earlier months?"
+   ],
+   "tags": [
+    "construction spending",
+    "Census Bureau",
+    "US data",
+    "data centers",
+    "VIP survey"
+   ],
+   "es": {
+    "title": "Página del Censo de EE. UU. describe la encuesta mensual Value of Construction Put in Place",
+    "summary": "La encuesta Value of Construction Put in Place de la Oficina del Censo ofrece estimaciones mensuales del valor total en dólares de la construcción realizada en EE. UU. Abarca obras en estructuras nuevas o mejoras a estructuras existentes de los sectores privado y público, y el programa está autorizado por el Título 13 del Código de los Estados Unidos. La página indica que los detalles de construcción de centros de datos están incluidos en la tabla de gasto privado en construcción de la página Historical Value Put in Place. El texto proporcionado no contiene cifras de gasto de ningún mes.",
+    "actors": [
+     {
+      "name": "Sector de la construcción de EE. UU.",
+      "reason": "La página describe la encuesta que mide la actividad de construcción, pero no da cifras que muestren la dirección del gasto."
+     },
+     {
+      "name": "Desarrolladores de centros de datos",
+      "reason": "Los detalles de construcción de centros de datos están en la tabla de gasto privado, pero la página no ofrece valores ni tendencia."
+     },
+     {
+      "name": "Usuarios de datos y analistas económicos",
+      "reason": "La serie mensual está disponible en el sitio del Censo, la aplicación FRED y la API del Censo, pero la página no describe ninguna lectura nueva."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del próximo informe mensual de Construction Spending",
+      "note": "Consultar la sección Release Schedule de la página de gasto en construcción de la Oficina del Censo para ver la fecha y los totales publicados."
+     },
+     {
+      "text": "Línea de centros de datos en la tabla de gasto privado en construcción",
+      "note": "Revisar la página Historical Value Put in Place para ver los detalles actualizados de construcción privada."
+     }
+    ],
+    "unknowns": [
+     "¿Cuáles fueron el gasto total en construcción y su variación mensual en el último informe?",
+     "¿Qué tan grande es la construcción de centros de datos dentro del gasto privado?",
+     "¿Incluye el último informe revisiones a meses anteriores?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-colombia-s-government-rules-out-selling-ecopetro",
+   "title": "Colombia's government rules out selling Ecopetrol, ISA stakes, Senate committee chair says",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-01",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-tomo-decision-definitiva-sobre-si-vendera-parte-de-ecopetrol-e-isa-con-la-ley-rescate/"
+   },
+   "summary": "Gustavo Moreno, chair of Senate Commission IV, said the De la Espriella government rejected selling any percentage of Ecopetrol and ISA. The idea, brought by the Centro Democrático, was to sell 10% of each company to raise revenue in the Ley Rescate tax reform and avoid new taxes on households. Moreno quoted the president as saying «We cannot sell the assets of the Nation». Government officials and legislators also agreed it is not the time to cut the corporate income tax to 31%.",
+   "actors": [
+    {
+     "name": "Ecopetrol",
+     "ticker": "EC",
+     "impact": "undetermined",
+     "reason": "A further state stake sale is reported as rejected, so no change in the ownership structure follows from this decision."
+    },
+    {
+     "name": "ISA",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The proposed 10% sale of the state stake was rejected, leaving the current ownership structure in place."
+    },
+    {
+     "name": "Colombian government (fiscal revenue)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It avoids selling state assets but gives up one proposed source of revenue for the tax reform."
+    },
+    {
+     "name": "Colombian companies (corporate taxpayers)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Officials and legislators agreed it is not the time to cut the income tax rate to 31%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Government defines the ponencia for the first debate of the tax reform",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the published ponencia includes any sale of Ecopetrol or ISA stakes or a change in the corporate income tax rate."
+    },
+    {
+     "text": "Extraordinary sessions are held to discuss the tax reform",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Congress announcements and press coverage of the sessions."
+    },
+    {
+     "text": "Official confirmation of the decision beyond Moreno's account",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for statements from the Presidency or the Finance Ministry."
+    }
+   ],
+   "unknowns": [
+    "Which other revenue measures will replace the rejected stake sales in the reform?",
+    "Will the decision on Ecopetrol and ISA hold through the congressional debates?",
+    "What corporate income tax rate will the ponencia propose?"
+   ],
+   "tags": [
+    "Ecopetrol",
+    "ISA",
+    "Ley Rescate",
+    "tax reform",
+    "Colombia",
+    "Congress"
+   ],
+   "es": {
+    "title": "Gobierno rechaza vender participaciones en Ecopetrol e ISA, según presidente de Comisión IV del Senado",
+    "summary": "Gustavo Moreno, presidente de la Comisión IV del Senado, dijo que el gobierno De la Espriella rechazó vender algún porcentaje de Ecopetrol e ISA. La idea, propuesta por el Centro Democrático, buscaba vender el 10 % de cada empresa para recaudar fondos en la reforma tributaria de la Ley Rescate y evitar nuevos impuestos a los hogares. Moreno citó al presidente: «No podemos vender los activos de la Nación». Funcionarios del gobierno y congresistas también coincidieron en que no es momento de reducir al 31 % el impuesto de renta a las empresas.",
+    "actors": [
+     {
+      "name": "Ecopetrol",
+      "reason": "Se reporta que se rechazó una nueva venta de participación estatal, por lo que esta decisión no cambia la estructura de propiedad."
+     },
+     {
+      "name": "ISA",
+      "reason": "Se rechazó la venta propuesta del 10 % de la participación del Estado, y la estructura de propiedad actual se mantiene."
+     },
+     {
+      "name": "Gobierno colombiano (ingresos fiscales)",
+      "reason": "Evita vender activos del Estado, pero renuncia a una fuente de ingresos propuesta para la reforma tributaria."
+     },
+     {
+      "name": "Empresas colombianas (contribuyentes corporativos)",
+      "reason": "Funcionarios y congresistas coincidieron en que no es momento de reducir la tarifa del impuesto de renta al 31 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El gobierno define la ponencia para el primer debate de la reforma tributaria",
+      "note": "Verificar si la ponencia publicada incluye alguna venta de participaciones de Ecopetrol o ISA o un cambio en la tarifa de renta corporativa."
+     },
+     {
+      "text": "Se realizan sesiones extraordinarias para discutir la reforma tributaria",
+      "note": "Revisar los anuncios del Congreso y la cobertura de prensa de las sesiones."
+     },
+     {
+      "text": "Confirmación oficial de la decisión más allá del relato de Moreno",
+      "note": "Buscar pronunciamientos de la Presidencia o del Ministerio de Hacienda."
+     }
+    ],
+    "unknowns": [
+     "¿Qué otras medidas de ingresos reemplazarán las ventas de participaciones rechazadas en la reforma?",
+     "¿Se mantendrá la decisión sobre Ecopetrol e ISA durante los debates en el Congreso?",
+     "¿Qué tarifa del impuesto de renta corporativo propondrá la ponencia?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 77,
+  "after_filter": 24,
+  "sample": [
+   "Hawaii imports fuel to supplement its lone oil refinery",
+   "Exclusivo | Gerente del BanRep revela postura sobre reforma fiscal, eventual baja de tasas",
+   "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use i",
+   "Premercado | Inversores atentos a IPC de eurozona mientras anticipan subida de tasas de la",
+   "Construction Spending",
+   "Gobierno De la Espriella tomó decisión definitiva sobre si venderá parte de Ecopetrol e IS",
+   "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "Peso colombiano se desploma más del 8 % y se consolida como la moneda más devaluada del mu"
+  ],
+  "dropped": {
+   "seen": 3,
+   "skip": 1,
+   "no_topic": 49
+  },
+  "raw_sample": [
+   [
+    "A",
+    0,
+    "Federal Reserve Board finalizes rule that will allow U.S. banks and cr"
+   ],
+   [
+    "A",
+    1,
+    "Hawaii imports fuel to supplement its lone oil refinery"
+   ],
+   [
+    "A",
+    0,
+    "California is a large and changing fuel market"
+   ],
+   [
+    "B",
+    0,
+    "Eduardo Arenas será el nuevo presidente de Avianca Cargo y Diogo Elias"
+   ],
+   [
+    "B",
+    0,
+    "Aumentar a 40 % el impuesto de renta a empresas generaría riesgo para "
+   ],
+   [
+    "B",
+    0,
+    "San Francisco 49ers: así es la millonaria nómina de la franquicia en l"
+   ]
+  ]
+ },
+ "audit": [
+  {
+   "id": "2026-12-01-eia-hawaii-relies-on-imports-to-supplement-outpu",
+   "title": "EIA: Hawaii relies on imports to supplement output from its only refinery, Par Hawaii",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "Actor 'Fuel exporters in South Korea and Japan' (EN and ES): the reason says they supply jet fuel and gasoline to Hawaii. The source attributes jet fuel imports primarily to South Korea, with smaller volumes from elsewhere in PADD 5, and names Japan only as a gasoline supplier. The claim that Japan supplies jet fuel is unsupported.",
+     "Actor 'Fuel exporters in South Korea and Japan' is rated 'favorable', but the source only describes existing trade flows. It reports no event or change that benefits these exporters, so the impact is asserted without support.",
+     "Actors 'Par Hawaii refinery' and 'Hawaii electricity generators' are rated 'mixed', but the source describes structural facts only and reports no development with positive or negative effects for them. These impact ratings are unsupported; 'undetermined' would fit the source better.",
+     "Minor: the watch note says the West Coast Transportation Fuels Markets report was released 'around Dec 1, 2026'. The source calls it 'recently released', and the EIA What's New listing dates it Nov 30, 2026. Use Nov 30, 2026 or 'recently released'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-01-banrep-s-villar-links-future-rate-cuts-to-fiscal",
+   "title": "BanRep's Villar links future rate cuts to fiscal adjustment, warns of peso depreciation risk",
+   "url": "https://www.valoraanalitik.com/exclusivo-gerente-del-banrep-revela-postura-sobre-reforma-fiscal-eventual-baja-de-tasas-y-riesgo-de-subida-del-dolar/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'Colombian government and Congress' is labeled 'adverse', but the source does not support an adverse impact on them. Villar only says the fiscal adjustment is necessary, that the government's proposed adjustment was 'duro y doloroso' but will help, and that the approved outcome is uncertain. The stated reason describes uncertainty, not harm, so the impact is unsupported. It should be 'undetermined' or 'mixed' with a sourced rationale.",
+     "Attribution: the summary says Villar 'cited' a government deficit target of 9.4% for 2027 (ES: 'citó... la meta de déficit'). In the source, this figure appears as the outlet's contextual sentence ('En ese contexto, la meta de déficit... es de 9,4 %'), not clearly as something Villar said. It should be attributed to the article or framed as context rather than to Villar."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi",
+   "title": "Fed Board finalizes rule letting banks and credit unions use intermediaries on FedNow",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-02T09:11:32.042690+00:00"
+  },
+  {
+   "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+   "title": "Markets await eurozone November CPI as traders price in Fed and ECB rate hikes",
+   "url": "https://www.valoraanalitik.com/premercado-inversores-atentos-a-ipc-de-eurozona-mientras-anticipan-subida-de-tasas-de-la-fed/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-02T09:12:46.865406+00:00"
+  },
+  {
+   "id": "2026-12-01-census-bureau-program-page-describes-monthly-val",
+   "title": "Census Bureau program page describes monthly Value of Construction Put in Place survey",
+   "url": "https://www.census.gov/construction/c30/c30index.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": [
+     "The source does not explicitly say that the construction spending series is in the FRED app. It says only that FRED incorporates the Census Bureau's 13 economic indicators. The claim in the 'Data users and economic analysts' reason is a reasonable inference, but the wording should be hedged.",
+     "Both language versions of the first watch item say the Release Schedule section gives 'the published totals' ('los totales publicados'). A release schedule gives dates, not totals. Point readers to the Latest Monthly Construction Spending Report for the figures.",
+     "The source is a program description page, not a data release. Use eventDate 2026-12-01 only if it reflects the feed's publication date, since the page itself shows no date."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-01-colombia-s-government-rules-out-selling-ecopetro",
+   "title": "Colombia's government rules out selling Ecopetrol, ISA stakes, Senate committee chair says",
+   "url": "https://www.valoraanalitik.com/gobierno-de-la-espriella-tomo-decision-definitiva-sobre-si-vendera-parte-de-ecopetrol-e-isa-con-la-ley-rescate/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The ISA actor reason (EN and ES) describes the proposal as selling '10% of the state stake' ('10 % de la participación del Estado'). The source says the idea was to sell '10 % de las empresas ISA y Ecopetrol', meaning 10% of the companies, not 10% of the state's holding. This misstates the size of the proposed sale and is inconsistent with the draft's own summary ('10% of each company').",
+     "The 'adverse' impact for Colombian companies (corporate taxpayers) is not supported by the source. The source only reports agreement that it is not the time to cut the corporate income tax rate to 31%, which keeps the current rate in place. It gives no evidence of harm to companies, so the impact should be 'undetermined', or the reason should state only that the proposed cut was not adopted.",
+     "The summary's '10% of each company' is a defensible reading of the source, but the source's wording ('el 10 % de las empresas ISA y Ecopetrol') is ambiguous. Consider quoting it more closely."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "insight_checks": [
+  {
+   "id": "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 32,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+   "events": [
+    "fed_hike",
+    "brent_up"
+   ],
+   "rounds": [
+    {
+     "claims": 19,
+     "unsupported": [
+      {
+       "text": "Higher-for-longer rates are the main threat to stocks.",
+       "why": "The source calls higher-for-longer rates a direct threat to stock confidence, not the main threat. 'Main' overstates it."
+      },
+      {
+       "text": "European stocks, which opened December higher, react to today's CPI print. / Las bolsas europeas, que abrieron diciembre al alza, reaccionan al IPC de hoy.",
+       "why": "The CPI had not been released yet. The source and brief say only that the print could shift rate expectations, so this states an outcome that hasn't happened."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 18,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 10,
+   "review": 9
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}

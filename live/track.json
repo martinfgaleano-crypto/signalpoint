@@ -2,18 +2,6 @@
  "open": [
   {
    "event": "colo_jump",
-   "asset": "usdcop",
-   "h": 5,
-   "dir": "down",
-   "share": 34,
-   "base": 49,
-   "n": 61,
-   "level": "suggestive",
-   "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
-   "date": "2026-11-23"
-  },
-  {
-   "event": "colo_jump",
    "asset": "colo",
    "h": 5,
    "dir": "up",
@@ -49,12 +37,28 @@
    "date": "2026-11-23"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "event": "colo_jump",
+   "asset": "usdcop",
+   "h": 5,
+   "dir": "down",
+   "share": 34,
+   "base": 49,
+   "n": 61,
+   "level": "suggestive",
+   "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
+   "date": "2026-11-23",
+   "closedOn": "2026-12-01",
+   "realized": 0.98,
+   "held": false
+  }
+ ],
  "summary": {
-  "open": 4,
-  "closed": 0,
+  "open": 3,
+  "closed": 1,
   "held": 0,
-  "expected": null,
-  "updatedAt": "2026-12-01"
+  "expected": 66,
+  "updatedAt": "2026-12-02"
  }
 }

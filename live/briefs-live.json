@@ -1,6 +1,217 @@
 {
  "briefs": [
   {
+   "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+   "title": "Markets await eurozone November CPI as traders price in Fed and ECB rate hikes",
+   "category": "Macro data",
+   "region": "Eurozone / US / Global",
+   "eventDate": "2026-12-01",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/premercado-inversores-atentos-a-ipc-de-eurozona-mientras-anticipan-subida-de-tasas-de-la-fed/"
+   },
+   "summary": "Most Asian stocks rose on Tuesday, led by technology, with the Kospi up 2.8% and Taiwan's weighted index up 2.1%. Economists expect eurozone headline inflation for November to ease to 3.8% year on year from 4% in October, with core steady at 2.6%. According to the report, money markets price another ECB hike on December 17, and traders see a Fed hike on December 9 as practically certain, with CME FedWatch showing about an 8% chance of a half-point move. Brent futures rose 1.1% to US$91.40 a barrel and WTI rose 1.1% to US$83.27.",
+   "actors": [
+    {
+     "name": "European equities (Stoxx 600)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Stocks opened December higher, but the inflation print and the expected ECB hike could shift short-term rate expectations."
+    },
+    {
+     "name": "Technology sector",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The source says a longer period of higher rates hits debt-financed tech expansion especially hard, even as chip demand lifted Asian tech shares."
+    },
+    {
+     "name": "South Korean exporters",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "November exports reached a record US$121,600 million, with semiconductor shipments up 259% to US$62,980 million."
+    },
+    {
+     "name": "Oil market participants",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Renewed attacks on ships in the Strait of Hormuz raised supply concerns, while higher Gulf and Russian exports point to a surplus in the fourth quarter."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Eurozone preliminary November CPI release versus the expected 3.8% headline and 2.6% core",
+     "due": "2026-12-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Eurostat flash estimate with the consensus cited in the source."
+    },
+    {
+     "text": "US November jobs report, forecast at 90,000 new jobs with unemployment at 4.1%",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BLS release against the forecast and the 165,000 gain in October."
+    },
+    {
+     "text": "Fed policy decision on December 9 and ECB meeting on December 17",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official decisions with the hikes that markets are pricing, per the source."
+    }
+   ],
+   "unknowns": [
+    "Will the eurozone flash CPI match the 3.8% headline and 2.6% core expectations?",
+    "How large will the Fed move be on December 9, given the roughly 8% odds of a half-point hike?",
+    "Will Hormuz shipping attacks outweigh the expected fourth-quarter oil surplus?"
+   ],
+   "tags": [
+    "eurozone CPI",
+    "Fed",
+    "ECB",
+    "Brent",
+    "semiconductors",
+    "premarket"
+   ],
+   "es": {
+    "title": "Mercados atentos al IPC de la eurozona mientras descuentan alzas de tasas de la Fed y el BCE",
+    "summary": "La mayoría de las bolsas asiáticas subieron el martes, lideradas por la tecnología: el Kospi avanzó 2,8 % y el Índice Ponderado de Taiwán 2,1 %. Los economistas esperan que la inflación general de la eurozona en noviembre se modere a 3,8 % interanual desde 4 % en octubre, con la subyacente estable en 2,6 %. Según la nota, los mercados monetarios descuentan otra subida del BCE el 17 de diciembre y los operadores ven prácticamente segura una subida de la Fed el 9 de diciembre, con FedWatch de CME mostrando cerca de 8 % de probabilidad de un aumento de medio punto. Los futuros del Brent subían 1,1 % hasta US$91,40 por barril y los del WTI 1,1 % hasta US$83,27.",
+    "actors": [
+     {
+      "name": "Bolsas europeas (Stoxx 600)",
+      "reason": "Las acciones abrieron diciembre al alza, pero el dato de inflación y la subida esperada del BCE podrían cambiar las expectativas de tasas a corto plazo."
+     },
+     {
+      "name": "Sector tecnológico",
+      "reason": "La fuente indica que un periodo más largo de tasas altas golpea con especial dureza la expansión tecnológica financiada con deuda, aunque la demanda de chips impulsó las acciones tecnológicas asiáticas."
+     },
+     {
+      "name": "Exportadores surcoreanos",
+      "reason": "Las exportaciones de noviembre alcanzaron un récord de US$121.600 millones, con envíos de semiconductores que subieron 259 % hasta US$62.980 millones."
+     },
+     {
+      "name": "Participantes del mercado petrolero",
+      "reason": "Los nuevos ataques a buques en el estrecho de Ormuz elevaron las preocupaciones de suministro, mientras que mayores exportaciones del Golfo y de Rusia apuntan a un excedente en el cuarto trimestre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del IPC preliminar de noviembre de la eurozona frente a lo esperado: 3,8 % general y 2,6 % subyacente",
+      "note": "Comparar la estimación preliminar de Eurostat con el consenso citado en la fuente."
+     },
+     {
+      "text": "Informe de empleo de EE. UU. de noviembre, con pronóstico de 90.000 empleos adicionales y desempleo de 4,1 %",
+      "note": "Revisar la publicación del BLS frente al pronóstico y al aumento de 165.000 en octubre."
+     },
+     {
+      "text": "Decisión de la Fed el 9 de diciembre y reunión del BCE el 17 de diciembre",
+      "note": "Comparar las decisiones oficiales con las subidas que descuentan los mercados, según la fuente."
+     }
+    ],
+    "unknowns": [
+     "¿El IPC preliminar de la eurozona coincidirá con lo esperado: 3,8 % general y 2,6 % subyacente?",
+     "¿De qué tamaño será el movimiento de la Fed el 9 de diciembre, dada la probabilidad cercana a 8 % de un alza de medio punto?",
+     "¿Los ataques a buques en Ormuz pesarán más que el excedente de petróleo previsto para el cuarto trimestre?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi",
+   "title": "Fed Board finalizes rule letting banks and credit unions use intermediaries on FedNow",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-01",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve Board",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+   },
+   "summary": "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service. The final rule is consistent with the proposal issued in April 2026. The Board says it would, for example, allow FedNow participants to transact with correspondent banks for the international portion of a cross-border payment. Before the amendments, a FedNow transfer could include only two U.S. banks; the rule becomes effective 30 days after publication in the Federal Register.",
+   "actors": [
+    {
+     "name": "U.S. banks participating in FedNow",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They gain flexibility to route FedNow transfers through intermediaries, including correspondent banks, instead of being limited to two U.S. banks per transfer."
+    },
+    {
+     "name": "U.S. credit unions",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The rule explicitly extends the ability to use intermediaries to credit unions, widening the payment arrangements available to them on FedNow."
+    },
+    {
+     "name": "Correspondent banks",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They could be used by FedNow participants for the international portion of cross-border payments, but the source does not describe the effect on their business."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the final rule in the Federal Register, which starts the 30-day period before it takes effect",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Register for the Regulation J notice and its stated effective date."
+    },
+    {
+     "text": "Announcements of new private sector FedNow use cases involving intermediaries, including cross-border payments",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Federal Reserve Financial Services and participant announcements after the rule takes effect."
+    }
+   ],
+   "unknowns": [
+    "On what exact date will the rule take effect, given it depends on Federal Register publication?",
+    "Which intermediaries and participants will start using the new capability, and when?",
+    "What operational or eligibility requirements will apply to intermediaries?"
+   ],
+   "tags": [
+    "FedNow",
+    "Regulation J",
+    "instant payments",
+    "cross-border",
+    "credit unions",
+    "Federal Reserve"
+   ],
+   "es": {
+    "title": "La Fed finaliza regla que permite a bancos y cooperativas de crédito usar intermediarios en FedNow",
+    "summary": "La Junta de la Reserva Federal finalizó el martes una regla que permitirá a los bancos y cooperativas de crédito de EE. UU. usar intermediarios para transferir fondos a través del servicio FedNow. La regla final es coherente con la propuesta emitida en abril de 2026. Según la Junta, permitiría, por ejemplo, que los participantes de FedNow operen con bancos corresponsales para facilitar el tramo internacional de un pago transfronterizo. Antes de las modificaciones, una transferencia por FedNow solo podía incluir dos bancos estadounidenses; la regla entrará en vigor 30 días después de su publicación en el Federal Register.",
+    "actors": [
+     {
+      "name": "Bancos de EE. UU. participantes en FedNow",
+      "reason": "Ganan flexibilidad para enrutar transferencias de FedNow mediante intermediarios, incluidos bancos corresponsales, en lugar de limitarse a dos bancos estadounidenses por transferencia."
+     },
+     {
+      "name": "Cooperativas de crédito de EE. UU.",
+      "reason": "La regla extiende expresamente a las cooperativas de crédito la posibilidad de usar intermediarios, ampliando los esquemas de pago disponibles en FedNow."
+     },
+     {
+      "name": "Bancos corresponsales",
+      "reason": "Podrían ser utilizados por los participantes de FedNow para el tramo internacional de pagos transfronterizos, pero la fuente no describe el efecto sobre su negocio."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de la regla final en el Federal Register, que inicia el plazo de 30 días antes de su entrada en vigor",
+      "note": "Revisar en el Federal Register el aviso sobre la Regulación J y la fecha de vigencia indicada."
+     },
+     {
+      "text": "Anuncios de nuevos casos de uso privados de FedNow con intermediarios, incluidos los pagos transfronterizos",
+      "note": "Revisar los anuncios de Federal Reserve Financial Services y de los participantes una vez la regla entre en vigor."
+     }
+    ],
+    "unknowns": [
+     "¿En qué fecha exacta entrará en vigor la regla, dado que depende de su publicación en el Federal Register?",
+     "¿Qué intermediarios y participantes empezarán a usar la nueva capacidad y cuándo?",
+     "¿Qué requisitos operativos o de elegibilidad se aplicarán a los intermediarios?"
+    ]
+   }
+  },
+  {
    "id": "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top",
    "title": "BOJ's Ueda says monthly core inflation could top 3% by end of fiscal year to March 2027",
    "category": "Central banks",
@@ -3149,7 +3360,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-01T00:12:32.037875+00:00",
+ "updatedAt": "2026-12-02T09:12:47.642365+00:00",
  "retracted": [
   "2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-"
  ],
@@ -3910,14 +4121,87 @@
      "Qué cambiaría la lectura"
     ]
    }
+  },
+  "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi": {
+   "tease": "The Fed has loosened a design limit on FedNow. Until now, a transfer could include only two U.S. banks. Under the final rule, banks and credit unions can bring in intermediaries, such as correspondent banks handling the international portion of a cross-border payment. It is a rule change for the system. It does not yet show any new payment product.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If participants and intermediaries build services once the rule takes effect, FedNow tends to see more varied payment uses, cross-border ones included. If operating requirements for intermediaries prove heavy, uptake tends to be slower and narrower. If the rule is adopted without much private sector interest, the practical change tends to stay small."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [],
+   "checked": 32,
+   "es": {
+    "tease": "La Fed flexibilizó un límite de diseño de FedNow. Hasta ahora, una transferencia podía incluir solo dos bancos de EE. UU. Con la regla final, los bancos y las cooperativas de crédito pueden incorporar intermediarios, como bancos corresponsales que gestionen el tramo internacional de un pago transfronterizo. Es un cambio de reglas del sistema. Todavía no muestra ningún producto de pago nuevo.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si los participantes y los intermediarios desarrollan servicios cuando la regla entre en vigor, FedNow tiende a ver usos de pago más variados, incluidos los transfronterizos. Si los requisitos operativos para los intermediarios resultan pesados, la adopción tiende a ser más lenta y limitada. Si hay poco interés del sector privado, el cambio práctico tiende a ser pequeño."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
+  },
+  "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p": {
+   "tease": "Markets are waiting for the eurozone's November CPI, expected to ease to 3.8% from 4% in October, with core steady at 2.6%. A Fed hike on December 9 is seen as practically certain, and another ECB hike on December 17 is priced in. The source calls higher-for-longer rates a direct threat to stock confidence, especially debt-financed tech.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the eurozone print matches or comes in above expectations, rate-hike pricing tends to stay firm, keeping pressure on rate-sensitive stocks. If it comes in softer, hike expectations could ease a little. Historically, the S&P 500 was higher 20 trading days after a Fed hike in 23 of 41 past cases (56%), but that is not reliable and could be chance; the past is mixed."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    },
+    {
+     "event": "brent_up",
+     "n": 285,
+     "en": "Brent rises 2.5% or more in a day",
+     "es": "El Brent sube 2,5% o más en un día"
+    }
+   ],
+   "checked": 18,
+   "es": {
+    "tease": "Los mercados esperan el IPC de noviembre de la eurozona, previsto en 3,8 % frente a 4 % en octubre, con la subyacente estable en 2,6 %. Una subida de la Fed el 9 de diciembre se ve prácticamente segura y otra del BCE el 17 de diciembre ya está descontada. La fuente llama amenaza directa para la confianza en las acciones a las tasas altas por más tiempo, sobre todo para la tecnología financiada con deuda.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el dato de la eurozona coincide con lo esperado o lo supera, el descuento de alzas de tasas tiende a mantenerse, presionando a las acciones sensibles a las tasas. Si resulta más suave, las expectativas de alzas podrían moderarse un poco. Históricamente, el S&P 500 estaba al alza 20 ruedas después de una subida de la Fed en 23 de 41 casos (56 %), pero no es fiable y podría ser azar; el pasado es mixto."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
   }
  },
  "track": {
-  "open": 4,
-  "closed": 0,
+  "open": 3,
+  "closed": 1,
   "held": 0,
-  "expected": null,
-  "updatedAt": "2026-12-01",
-  "recent": []
+  "expected": 66,
+  "updatedAt": "2026-12-02",
+  "recent": [
+   {
+    "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
+    "event": "colo_jump",
+    "asset": "usdcop",
+    "h": 5,
+    "dir": "down",
+    "share": 34,
+    "realized": 0.98,
+    "held": false,
+    "closedOn": "2026-12-01"
+   }
+  ]
  }
 }
