@@ -853,8 +853,6 @@ body.ck-open{overflow:hidden}
 .s15-h{font-family:var(--display);font-size:20px;line-height:1.2;letter-spacing:-.02em;margin:14px 0 2px}.s15-h small{font:inherit;font-size:14px;font-weight:400;letter-spacing:0;color:var(--muted)}
 .slip.s15-card h3{font-size:17px;margin:6px 0 8px}.s15-card .note,.s15-row .note{max-width:none}.slip.s15-card[aria-current="true"]{border-color:#2F5BFF}
 .slip.s15-card .meta::before{display:none}.s15-card .meta,.s15-row .meta{overflow-wrap:anywhere}
-.s15-you{margin:0 0 8px;font-size:14.5px;line-height:1.45;color:var(--ink);overflow-wrap:anywhere}.s15-you b{color:var(--accent)}
-.paper .s15-you{background:#EEF2FF;border-radius:12px;padding:12px 14px;font-size:16px;margin:16px 0 0;max-width:62ch}
 .s15-by{margin:0;font-size:12.5px;color:var(--muted);overflow-wrap:anywhere}
 .s15-list{background:var(--surface);border:2px solid #E6E9F2;border-radius:20px;overflow:hidden}
 .s15-row{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:12px 16px;min-height:44px}.s15-row:first-child{border-top:0}
@@ -1383,60 +1381,20 @@ function slip(b){
     (b.private?'<span class="star">Yours</span>':"")+(S.autoIds&&S.autoIds[b.id]?'<span class="autotag" title="'+T("Written with AI from the cited source and checked by an automatic editor; audited afterwards.","Redactada con IA a partir de la fuente citada y revisada por un editor autom\u00e1tico; se audita despu\u00e9s.")+'">'+T("AI · auto-checked","IA · revisi\u00f3n autom\u00e1tica")+"</span>":"")+(matchWl(b)?'<span class="star">★ '+T("Reaches you","Te toca")+'</span>':"")+"</div>"+
     "<h3>"+esc(b.title)+"</h3>"+numbersChip(b)+(matchWl(b)?'<p class="note">'+T("Keyword match: ","Coincide con: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+'<div class="tags">'+(b.actors||[]).slice(0,4).map(impChip).join("")+"</div></button>";
 }
-/* News (S15). "This affects you if…" names groups of people a brief already lists, with the impact it already states. When in doubt, nothing:
-   the line appears only if every actor is either one of these groups or a public institution or currency (S15_INST, never turned into people),
-   the reason given is not conditional (S15_COND), and the story is not about a market price or someone's stock picks (s15Price, s15Picks).
-   Companies, shares, whole sectors and groups that cover everyone are left out on purpose.
-   Columns: pattern on the English actor name, theme, English, Spanish. {p}: place, from the actor or the brief's single region. */
-var S15_WHO=[
- [/^minimum wage (?:workers|earners)\b/i,"wage","you earn the minimum wage{p}","ganas el salario mínimo{p}"],
- [/^employers$/i,"biz","you employ people{p}","le das empleo a otras personas{p}"],
- [/^small and medium-sized businesses$/i,"biz","you run a small or medium-sized business{p}","tienes un negocio pequeño o mediano{p}"],
- [/^importers and dollar borrowers$/i,"fx","you import or owe in dollars","importas o debes en dólares"],
- [/^exporters and holders of dollars$/i,"fx","you export or hold dollars","exportas o tienes dólares"],
- [/^consumer borrowers$/i,"debt","you have consumer credit{p}","tienes un crédito de consumo{p}"],
- [/^borrowers in pesos$/i,"debt","you owe in pesos","tienes deudas en pesos"],
- [/^(?:us |u\.s\. )?(?:rate-sensitive borrowers|borrowers exposed to the policy rate)$/i,"debt","you have credit that depends on interest rates{p}","tienes un crédito que depende de las tasas de interés{p}"],
- [/^new fixed-rate borrowers$/i,"debt","you are about to borrow at a fixed rate{p}","vas a pedir un crédito a tasa fija{p}"],
- [/^savers in cdts and peso deposits$/i,"save","you save in CDTs or peso deposits","ahorras en CDT o en depósitos en pesos"],
- [/^savers in cdts$/i,"save","you save in CDTs","ahorras en CDT"]
-];
-var S15_INST=/^(?:colombian government(?: \([^)]*\))?|ministry of labor(?: \(government\))?|banco de la república|(?:us )?federal reserve|federal open market committee|colombian peso|colombian public finances)$/i;
-var S15_COND=/\b(?:if|could|may|might|would|possib\w+|potential\w*|inference|when|depends?|unless|expect\w*|project\w*|forecast\w*|likely|risks?|proposal\w*|does not|no data)\b/i;
-function s15En(b){return b.__en||b}
-function s15Price(b){return /\b(?:dollar|peso|colcap|shares?|stocks?|crude|brent|futures|yields?|usd\/cop|bitcoin|gold price|markets? await)\b/i.test(String(s15En(b).title||b.title))}
-function s15Picks(b){return /\b(?:top picks?|recommend\w*|model portfolio|price targets?|overweight|underweight|upgrades?|downgrades?|analyst)\b/i.test([s15En(b).title||b.title].concat(arr(b.tags)).join(" "))}
-var S15_PLACE={"Colombia":["Colombia","Colombia"],"US":["the US","EE. UU."],"UK":["the UK","el Reino Unido"],"Japan":["Japan","Japón"],"Eurozone":["Eurozone","Eurozona"],"Europe":["Europe","Europa"],"China":["China","China"],"Asia":["Asia","Asia"],"Global":["World","Mundo"],"Middle East":["Middle East","Medio Oriente"]};
-var S15_EFFECT={favorable:["in your favor","a favor"],adverse:["against you","en contra"],mixed:["pros and cons","con pros y contras"],undetermined:["effect not clear yet","aún no se sabe el efecto"]};
+/* News (S15). What may lead the page is decided on the English title, so it is the same in both languages.
+   Wide on purpose: a story about a market price, or a preview of one, goes out of date in a day. Leaving one out only moves it to the list below. */
+var S15_PRICE=/\b(?:trm|exchange rates?|currenc(?:y|ies)|forex|dollar|peso|euro|yen|yuan|usd|eur|cop(?!\s*\d)|colcap|nasdaq|dow|s&p 500|stoxx|nikkei|stock index|index(?:es)? (?:rises?|falls?|jumps?|drops?|closes?|opens?|hits?|gains?|loses?)|indices|wall street|markets? (?:await|open|close|rise|fall|rally|slide|drop)s?|shares?|stocks?|equities|brent|wti|crude|oil(?! and gas)|gold|silver|copper|coffee price|futures|bitcoin|ether(?:eum)?|crypto\w*|yields?|treasur(?:y|ies)|bonds?|tes|rally|rallies|sell-?off|(?:opens?|closes?|closed) (?:at|above|below|higher|lower|up|down))\b/i;
+function s15Title(b){return String((b.__en||b).title||b.title||"")}
+function s15Price(b){return S15_PRICE.test(s15Title(b))}
+function s15Picks(b){return /\b(?:top picks?|recommend\w*|model portfolio|price targets?|overweight|underweight|upgrades?|downgrades?|analyst)\b/i.test([s15Title(b)].concat(arr(b.tags)).join(" "))}
+var S15_PLACE={"Colombia":["Colombia","Colombia"],"US":["US","EE. UU."],"UK":["UK","Reino Unido"],"Japan":["Japan","Japón"],"Eurozone":["Eurozone","Eurozona"],"Europe":["Europe","Europa"],"China":["China","China"],"Asia":["Asia","Asia"],"Global":["World","Mundo"],"Middle East":["Middle East","Medio Oriente"]};
 var S15_IMP={favorable:["In their favor","A favor"],adverse:["Against them","En contra"],mixed:["Pros and cons","Pros y contras"],undetermined:["Not clear yet","Aún no se sabe"]};
-function s15Region(b){return String(b.region||"").split(/\s*\/\s*/).filter(Boolean).map(function(r){var p=S15_PLACE[r];return p?T(p[0],p[1]).replace(/^(?:the|el) /,""):r}).join(" / ")}
-function s15Place(name,b){
-  var k=/^colombian /i.test(name)?"Colombia":/^(?:us|u\.s\.) /i.test(name)?"US":/^u\.k\. /i.test(name)?"UK":/^japanese /i.test(name)?"Japan":["Colombia","US","UK","Japan"].indexOf(b.region)>=0?b.region:"";
-  return k?T(" in "+S15_PLACE[k][0]," en "+S15_PLACE[k][1]):"";
-}
-function s15Touch(b){
-  var out=[],placed=false,list=arr(s15En(b).actors||b.actors);
-  if(s15Price(b)||s15Picks(b))return out;
-  var sure=list.every(function(a){
-    var name=String(a&&a.name||"").trim(),r=S15_WHO.filter(function(x){return x[0].test(name)})[0];
-    if(!r)return S15_INST.test(name);
-    if(S15_COND.test(String(a.reason||"")))return false;
-    var t=T(r[2],r[3]),pl=s15Place(name,b);
-    if(t.indexOf("{p}")>=0){t=t.replace("{p}",placed?"":pl);if(pl)placed=true}
-    out.push({t:t,k:r[1],e:(S15_EFFECT[a.impact]||S15_EFFECT.undetermined)[S.lang==="es"?1:0]});
-    return true;
-  });
-  return sure?out:[];
-}
-function s15You(b){
-  var l=s15Touch(b).map(function(o){return esc(o.t)+" ("+esc(o.e)+")"});if(!l.length)return"";
-  return '<p class="s15-you"><b>'+T("This affects you if","Te toca si")+"</b> "+(l.length>1?l.slice(0,-1).join(", ")+T(" or "," o "):"")+l[l.length-1]+".</p>";
-}
+function s15Region(b){return String(b.region||"").split(/\s*\/\s*/).filter(Boolean).map(function(r){var p=S15_PLACE[r];return p?T(p[0],p[1]):r}).join(" / ")}
 function s15Auto(b){return !!(S.autoIds&&S.autoIds[b.id])}
 function s15Meta(b,tail){return '<span class="meta"><span>'+fmtDate(b.eventDate)+"</span>"+(b.region?"<span>"+esc(s15Region(b))+"</span>":"")+(b.private?"<span>"+T("Yours","Tuya")+"</span>":"")+(tail?"<span>"+tail+"</span>":"")+"</span>"}
 function s15Card(b){
   var src=(b.source||{}).name;
-  return '<button class="slip s15-card" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+s15You(b)+numbersChip(b)+
+  return '<button class="slip s15-card" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+numbersChip(b)+
     (matchWl(b)?'<p class="note">★ '+T("Matches your keywords: ","Coincide con tus palabras clave: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+
     '<p class="s15-by">'+(src?T("Source: ","Fuente: ")+esc(src)+". ":"")+(b.private?"":s15Auto(b)?T("AI, no human review.","IA, sin revisión humana."):T("AI.","IA."))+"</p></button>";
 }
@@ -1451,13 +1409,13 @@ function s15Country(){
 function s15In(b,c){return String(b.region||"").split(/\s*\/\s*/).indexOf(c==="co"?"Colombia":"US")>=0}
 /* Keywords first, then date, then id: the title is translated, so it cannot break ties. */
 function s15Rank(items){return items.slice().sort(function(a,b){return matchingTerms(b).length-matchingTerms(a).length||String(b.eventDate).localeCompare(String(a.eventDate))||(a.id<b.id?-1:a.id>b.id?1:0)})}
-/* Up to three to start with: the reader's country, last 14 days, one per subject. First the ones that say whom they affect, then economic data, then central banks and rules, then the rest.
+/* Up to three to start with: the reader's country, last 14 days, one per subject. First economic data, then central banks and rules, then the rest.
    Market prices go out of date in a day and stock picks are someone else's advice: neither leads. */
 function s15Top(list,c){
   var pick=[],own=s15Rank(list.filter(function(b){var d=dayDiff(String(b.eventDate||"").slice(0,10));return d<=1&&d>=-14&&s15In(b,c)&&!s15Price(b)&&!s15Picks(b)}));
   var tags=function(b){return arr(b.tags).map(function(t){return String(t).toLowerCase()}).filter(function(t){return["colombia","us","united states"].indexOf(t)<0})};
-  var lvl=function(b){return matchWl(b)?0:s15Touch(b).length?1:b.category==="Macro data"?2:b.category==="Central banks"||b.category==="Regulation"?3:4};
-  [0,1,2,3,4].forEach(function(n){own.forEach(function(b){
+  var lvl=function(b){return matchWl(b)?0:b.category==="Macro data"?1:b.category==="Central banks"||b.category==="Regulation"?2:3};
+  [0,1,2,3].forEach(function(n){own.forEach(function(b){
     if(pick.length>=3||lvl(b)!==n)return;
     var g=tags(b);if(!pick.some(function(p){var h=tags(p);return g.filter(function(t){return h.indexOf(t)>=0}).length>1}))pick.push(b);
   })});
@@ -1592,7 +1550,7 @@ function paper(b,opts){
   var deep=pub?hxBlock(b)+insightBlock(b)+lensBlock(b)+askBlock(b):"";
   return '<article class="paper">'+
     '<div class="meta"><span>'+s15Day(b.eventDate)+"</span>"+(b.region?"<span>"+esc(s15Region(b))+"</span>":"")+"</div>"+
-    "<h2>"+esc(b.title)+"</h2>"+s15You(b)+
+    "<h2>"+esc(b.title)+"</h2>"+
     '<p class="s15-src">'+T("Source: ","Fuente: ")+link+(kind?" · "+kind:"")+(b.private?"":" · "+(s15Auto(b)?T("written by AI, no human review before publishing","escrita por IA, sin revisión humana previa"):T("written with AI","escrita con IA")))+"</p>"+
     '<section class="sec s15-sec"><h4>'+T("What happened","Qué pasó")+"</h4>"+s15Paras(b.summary).map(function(p){return '<p class="s15-p">'+esc(p)+"</p>"}).join("")+"</section>"+
     '<section class="sec s15-sec"><h4>'+T("What it means, and for whom","Qué significa y para quién")+'</h4><p class="note implegend">'+T("The effect on each group, for the reason given. It is not a forecast of a share price.","El efecto sobre cada grupo, por la razón que se explica. No es un pronóstico del precio de una acción.")+'</p><div class="actors">'+(arr(b.actors).map(function(a){var i=imp(a.impact),w=S15_IMP[a.impact]||S15_IMP.undetermined;return '<div class="actor"><div><span class="who">'+esc(a.name)+"</span>"+(a.ticker?'<span class="tk">'+esc(a.ticker)+"</span>":"")+'</div><div><span class="imp '+i[0]+'">'+i[1]+" "+T(w[0],w[1])+"</span></div><p>"+esc(a.reason)+"</p></div>"}).join("")||'<p class="note">'+T("The source does not say enough to tell who is affected.","La fuente no alcanza para decir a quién afecta.")+"</p>")+"</div></section>"+(pub?numbersBlock(b):"")+
@@ -1640,7 +1598,7 @@ function vBriefing(){
   var O=S.s15o||{},fOpen=O.f==null?S.cat!=="All"||S.mine:O.f;
   var topHtml=!S.loaded?'<div class="skel"></div><div class="skel"></div><div class="skel"></div>':!list.length?'<div class="empty">'+esc(S.loadNote||"No briefs published yet.")+"</div>":
     '<h2 class="s15-h">'+T("Start here: "+home,"Para empezar: "+home)+"</h2>"+
-    (top.length?'<p class="note" style="margin:0">'+T("From the last 14 days, one per subject","De los últimos 14 días, una por tema")+(S.wl.length?T("; your keywords go first","; primero, tus palabras clave"):"")+".</p>"+top.map(s15Card).join(""):'<p class="note">'+T("Nothing from "+home+" in the last 14 days to start with. The rest is below.","No hay noticias de "+home+" de los últimos 14 días para empezar. Abajo está el resto.")+"</p>");
+    (top.length?'<p class="note" style="margin:0">'+T("From the last 14 days, one per subject","De los últimos 14 días, una por tema")+(S.wl.length?T("; your keywords go first","; primero, tus palabras clave"):"")+".</p>"+top.map(s15Card).join(""):'<p class="note">'+T("No featured story from "+home+" right now. The full list is below.","Ahora no hay ninguna noticia destacada de "+home+". La lista completa está abajo.")+"</p>");
   var pick='<div class="s15-pick" role="group" aria-label="'+T("Country to show first","País que va primero")+'"><b>'+T("Show first:","Ver primero:")+"</b>"+[["co","Colombia"],["us",T("US","EE. UU.")]].map(function(o){return '<button class="chip" id="s15-'+o[0]+'" data-s15c="'+o[0]+'" aria-pressed="'+(c===o[0])+'">'+o[1]+"</button>"}).join("")+"</div>";
   var tools='<div class="tools s15-tools"><input class="search" id="q" type="search" placeholder="'+T("Search by company or topic","Busca por empresa o tema")+'" value="'+esc(S.q)+'" aria-label="Search events"><details class="s15-f" data-s15o="f"'+(fOpen?" open":"")+"><summary>"+T("Filter by topic","Filtrar por tema")+'</summary><div class="chips">'+cats.map(function(k){return '<button class="chip" data-cat="'+esc(k)+'" aria-pressed="'+(S.cat===k)+'">'+esc(k)+"</button>"}).join("")+
     (S.wl.length?'<button class="chip" id="mine" aria-pressed="'+S.mine+'">★ My exposure</button>':"")+"</div></details></div>";
@@ -1648,7 +1606,7 @@ function vBriefing(){
     group("near",T("More from "+home,"Más de "+home),near)+group("far",c==="co"?T("The US and the world","EE. UU. y el mundo"):T("Colombia and the world","Colombia y el mundo"),far);
   var intro=!S.heroIntro;if(intro)S.heroIntro=1;
   var live=heroLive(),ix=S.shownIds.indexOf(S.sel),n=S.shownIds.length;
-  return (SP_BOLD?boldHero(intro):"")+'<div id="bh-next"></div><div class="strip s15-top"><h1>'+T("The news","Las noticias")+" <em>"+T("behind the numbers.","detrás de los números.")+'</em></h1><div class="facts">'+T("What happened, whom it affects and what is not known yet, with the source one click away.","Qué pasó, a quién le toca y qué falta por saber, con la fuente a un clic.")+"</div>"+(live?live+'<p class="note">'+T("Latest close of each market and its change from the previous one.","Último cierre de cada mercado y su cambio frente al anterior.")+"</p>":"")+statusLine()+"</div>"+
+  return (SP_BOLD?boldHero(intro):"")+'<div id="bh-next"></div><div class="strip s15-top"><h1>'+T("The news","Las noticias")+" <em>"+T("behind the numbers.","detrás de los números.")+'</em></h1><div class="facts">'+T("What happened, whom it affects and what is not known yet, with the source one click away.","Qué pasó, a quién afecta y qué falta por saber, con la fuente a un clic.")+"</div>"+(live?live+'<p class="note">'+T("Latest close of each market and its change from the previous one.","Último cierre de cada mercado y su cambio frente al anterior.")+"</p>":"")+statusLine()+"</div>"+
     '<div class="desk'+(S.sel&&byId(S.sel)?" open":"")+'"><div class="rail">'+pick+'<p class="note s15-ai">'+T("AI writes every story from the cited source. Where it says “no human review”, nobody checked it before publishing.","Una IA escribe todas las noticias a partir de la fuente citada. Donde dice «sin revisión humana», nadie la revisó antes de publicarse.")+' <button class="linkish" data-view="method">'+T("How it works","Cómo funciona")+"</button></p>"+topHtml+(S.loaded&&list.length?tools+body:"")+
     (S.liveIds&&Object.keys(S.liveIds).length?'<p class="note"><a href="'+(S.lang==="en"?"en/brief/":"brief/")+'">'+T("All briefs","Todas las notas")+" →</a></p>":"")+"</div>"+
     '<div class="paperwrap"><div class="rd-bar s15-bar"><span class="rd-grab" aria-hidden="true"></span><button class="btn ghost back" id="back">← '+T("Back","Volver")+"</button>"+(ix<0?"":'<span class="rd-pos">'+(ix+1)+" / "+n+'</span><span class="rd-nav"><button class="btn ghost" data-rdstep="-1" aria-label="'+T("Previous story","Noticia anterior")+'"'+(ix<=0?" disabled":"")+'>‹</button><button class="btn ghost" data-rdstep="1" aria-label="'+T("Next story","Noticia siguiente")+'"'+(ix>=n-1?" disabled":"")+">›</button></span>")+"</div>"+paper(byId(S.sel))+"</div></div>"+weekBlock();
