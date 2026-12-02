@@ -2699,15 +2699,13 @@ function pfRead(u){
 }
 function pfVer(b){return b.v||b.ts||((b.practice||b.real)?1:0)}
 function pfSlots(){var o=[];try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k===PFKEY||k.indexOf(PFKEY+".")===0)o.push(k.slice(PFKEY.length+1))}}catch(e){}return o}
-/* Prices are public and the same for everyone, so they live in one place that no portfolio change, sign-out or deletion empties: that is what keeps a starting point fixed. */
+/* Board prices this browser has seen: public, the same for everyone, the last 400 of each market and nothing tied to a person. Starting and journal dates stay in the owner's slot (pfTrim). */
 var PFPX="signalpoint.pfpx";
 function pfPxRead(){try{return JSON.parse(localStorage.getItem(PFPX)||"null")||{}}catch(e){return {}}}
-function pfPx(x,b){var px={};pfSerJoin(px,pfPxRead());if(!pfSerJoin(px,x))return;var all=b?[b]:[];if(Object.keys(px).some(function(id){return px[id].length>400}))all=all.concat(pfSlots().map(pfRead));
-  var ps=[];all.forEach(function(s){[s.practice,s.real].concat(s.aside.map(function(y){return y.p})).forEach(function(p){if(p)ps.push({p:p})})});pfTrim({ser:px,practice:null,real:null,aside:ps});
-  try{localStorage.setItem(PFPX,JSON.stringify(px))}catch(e){}}
+function pfPx(x){var px={};pfSerJoin(px,pfPxRead());var ch=pfSerJoin(px,x);Object.keys(px).forEach(function(id){if(px[id].length>400){px[id]=px[id].slice(-400);ch=true}});if(ch)try{localStorage.setItem(PFPX,JSON.stringify(px))}catch(e){}}
 function pfGone(set){try{if(set)localStorage.setItem("signalpoint.pfgone",JSON.stringify(set));return JSON.parse(localStorage.getItem("signalpoint.pfgone")||"null")||{}}catch(e){return {}}}
 function pfWrite(u,b){
-  var k=pfKey(u);var none=!b.practice&&!b.real&&!b.aside.length;if(none)b.ser={};else pfPx(b.ser,b);pfTrim(b);
+  var k=pfKey(u);var none=!b.practice&&!b.real&&!b.aside.length;if(none)b.ser={};pfTrim(b);
   if(!u&&none){delete PFMEM[k];b.ts=b.v=0;try{localStorage.removeItem(k)}catch(e){}return}
   var s=JSON.stringify(b);
   try{localStorage.setItem(k,s);delete PFMEM[k]}catch(e){PFMEM[k]=s}
@@ -2781,7 +2779,7 @@ function pfPull(){
     if(pfNow()!==S.pfOwner){pfInit();ch=true}
     if(S.pfOwner===u&&u){var first=S.pfSync!==st,b=pfRead(u);if(pfVer(b)!==S.pfVer)ch=true;
       if(ch&&S.pfEdit)S.pfMsg=T("Your account brought a different version while you were editing, so the form was closed without saving.","Tu cuenta trajo otra versión mientras editabas, así que el formulario se cerró sin guardar.");
-      if(ch&&S.pfTry&&b.ts===S.pfTry&&b.base===b.ts&&/no confirmó|did not confirm/.test(S.pfMsg))S.pfMsg=T("Your account has now confirmed the deletion: it is gone from this device and from your account.","Tu cuenta ya confirmó el borrado: no está en este dispositivo ni en tu cuenta.");if(ch)pfCloseForms();pfShow(b);S.pfSync=st;if(first&&(S.view==="exposure")&&!S.pfEdit&&!pfTyping())ch=true}
+      if(ch&&S.pfTry&&b.ts===S.pfTry&&b.base===b.ts&&/no confirmó|did not confirm/.test(S.pfMsg))S.pfMsg=T("Your account has now confirmed the deletion: it is gone from your account and from its copy on this device.","Tu cuenta ya confirmó el borrado: no está en tu cuenta ni en su copia de este dispositivo.")+pfLeft(u);if(ch)pfCloseForms();pfShow(b);S.pfSync=st;if(first&&(S.view==="exposure")&&!S.pfEdit&&!pfTyping())ch=true}
     if(S.pfAgain){S.pfAgain=false;pfPull()}
     if(ch)render();else refreshPfSync();
   })();
@@ -2798,6 +2796,8 @@ async function pfRound(t,u){
     if(!same)L.ts=L.base=R.ts;
     var G=pfGone(),gg=false;PFM.forEach(function(m){if(G[m]&&R[m]){L.back[m]=1;delete G[m];gg=ch=true}});if(gg)pfGone(G);
   }
+  /* The same portfolio saved here without an owner brings the prices that fix its starting point. */
+  var O=pfRead("");if(PFM.some(function(m){return L[m]&&O[m]&&L[m].cap===O[m].cap&&L[m].start===O[m].start&&pfSame(L[m].holds,O[m].holds)}))pfSerJoin(L.ser,O.ser);
   pfTrim(L);
   var more=(L.practice||L.real)&&R&&Object.keys(L.ser).some(function(id){var o={};(Array.isArray(R.ser[id])?R.ser[id]:[]).forEach(function(q){o[q[0]]=1});return L.ser[id].some(function(q){return !o[q[0]]})});
   var put=R?L.ts!==R.ts||more:!!(L.practice||L.real),ts=L.ts;if(put)L.sent=ts;pfWrite(u,L);
@@ -2808,12 +2808,22 @@ async function pfRound(t,u){
   return {again:L.ts!==ts,ch:ch};
 }
 /* Delete. Without a session: only here. With a session: the account first, and here only after it confirms. No retries later. */
-async function pfDelete(){
+function pfNm(x){return x==="real"?T("a real portfolio","una cartera real"):T("a practice portfolio","un portafolio de práctica")}
+/* What is still stored after a deletion, copy by copy. */
+function pfLeft(u){
+  var b=pfRead(u),A=u?pfRead(""):b,o=[];
+  if(u)PFM.forEach(function(m){if(b[m])o.push(pfNm(m)+T(" of your account"," de tu cuenta"))});
+  b.aside.forEach(function(x){o.push(pfNm(x.m)+T(" kept aside on this device"," guardado aparte en este dispositivo"))});
+  PFM.forEach(function(m){if(A[m])o.push(pfNm(m)+T(" without an owner in this browser, visible without signing in"," sin dueño en este navegador, visible sin iniciar sesión"))});
+  if(!u&&pfSlots().some(function(k){return !!k}))o.push(T("the copies of accounts in this browser, which are not shown without a session","las copias de cuentas en este navegador, que no se muestran sin sesión"));
+  return o.length?" "+T("Still stored: ","Queda: ")+o.join("; ")+".":"";
+}
+async function pfDelete(both){
   var m=S.pfMode==="real"?"real":"practice",u=S.pfOwner||"",t=authToken(),now=t?pfUidOf(t):"",b,msg;
-  if(!pfGuard())return; /* same person, same session and same version as when the question was asked */
+  var askV=S.pfAskAnon;if(!pfGuard())return; /* same person, same session and same version as when the question was asked */
   if(!now){
     b=pfRead(u);b[m]=null;b.ts=1;b.v=pfStamp(b.v);pfWrite(u,b);var G=pfGone();G[m]=1;pfGone(G);pfShow(b);pfCloseForms();
-    S.pfMsg="<b>"+T("Deleted from this device only.","Borrado solo de este dispositivo.")+"</b> "+T("If you also have it in an account, that copy is still there. You will see it when you sign in and you can delete it.","Si también lo tienes en una cuenta, esa copia sigue allá. La verás al entrar y podrás borrarla.");
+    S.pfMsg="<b>"+T("Deleted from this device only.","Borrado solo de este dispositivo.")+"</b> "+T("If you also have it in an account, that copy is still there. You will see it when you sign in and you can delete it.","Si también lo tienes en una cuenta, esa copia sigue allá. La verás al entrar y podrás borrarla.")+pfLeft("");
     return render();
   }
   var want=S.pfTs,other=T("Your account has a different version from the one you saw, so we did not delete anything. Review it and decide again.","Tu cuenta tiene una versión distinta de la que viste, así que no borramos nada. Revísala y decide de nuevo.");
@@ -2827,8 +2837,10 @@ async function pfDelete(){
     S.pfTry=ts;if(R&&!await pfPut(t,u,R,nb)){msg=other;throw 0}
     b=pfRead(u);if(b.ts!==want){msg=T("Your account deleted its copy, but the portfolio changed in another tab. That change is kept on this device.","Tu cuenta borró su copia, pero el portafolio cambió en otra pestaña. Ese cambio se conserva en este dispositivo.");throw 0}
     b[m]=null;delete b.back[m];b.ts=ts;if(R)b.base=ts;pfWrite(u,b);
-    msg=R?T("Deleted from this device and from your account.","Borrado de este dispositivo y de tu cuenta."):T("Deleted from this device. Your account had no copy.","Borrado de este dispositivo. Tu cuenta no tenía copia.");
+    var A=pfRead(""),had=!!A[m],an=false;if(both&&had&&pfVer(A)===askV){A[m]=null;A.ts=1;A.v=pfStamp(A.v);pfWrite("",A);an=!pfRead("")[m]}
+    msg=(had&&!an?(R?T("Deleted from your account and from its copy on this device: ","Borrado de tu cuenta y de su copia en este dispositivo: "):T("Deleted from your account’s copy on this device (your account had none): ","Borrado de la copia de tu cuenta en este dispositivo (tu cuenta no tenía): ")):(R?T("Deleted from this device and from your account: ","Borrado de este dispositivo y de tu cuenta: "):T("Deleted from this device (your account had no copy): ","Borrado de este dispositivo (tu cuenta no tenía copia): ")))+pfNm(m)+(an?T(", and also the copy without an owner",", y también la copia sin dueño"):"")+"."+(both&&had&&!an?" "+T("The copy without an owner changed after the question, so we did not delete it.","La copia sin dueño cambió después de la pregunta, así que no la borramos."):"")+pfLeft(u);
   }catch(e){if(!msg)msg="<b>"+T("Your account did not confirm the deletion.","Tu cuenta no confirmó el borrado.")+"</b> "+T("We kept the portfolio on this device and the copy in your account may still be there. You can try again with the same button.","Conservamos el portafolio en este dispositivo y la copia de tu cuenta puede seguir allá. Puedes intentarlo otra vez con el mismo botón.")}
+  if(both&&msg&&/no confirmó|did not confirm|no borramos nada|did not delete anything|otra pestaña|another tab/.test(msg)&&pfRead("")[m])msg+=" "+T("The copy without an owner was not deleted either.","La copia sin dueño tampoco se borró.");
   S.pfLock=false;S.pfAgain=false;
   if(pfNow()===u&&S.pfOwner===u){pfShow(pfRead(u));pfCloseForms();S.pfMsg=msg}
   render();pfPull();
@@ -2846,7 +2858,7 @@ function pfDrop(k){if(S.pfAskDrop!==k){S.pfAskDrop=k;return render()}S.pfAskDrop
 function pfFlag(k){var b=pfRead(S.pfOwner);if(k.indexOf("skip:")===0)b.skip[k.slice(5)]=pfVer(pfRead(""));else b.back={};pfWrite(S.pfOwner,b);pfShow(b);render()}
 function pfDesc(p){return esc(pfMoney(p.cap))+" ("+Object.keys(p.holds).filter(function(k){return p.holds[k]>0}).map(function(k){return esc(k==="cdt"?"CDT":pfName(k))+" "+Math.round(p.holds[k]*100)+"%"}).join(", ")+"), "+T("since ","desde el ")+pfD(p.start)}
 function pfNotice(){
-  var m=S.pfMode==="real"?"real":"practice",b=S.pfMeta||pfRead(S.pfOwner),u=S.pfOwner,out="",nm=function(x){return x==="real"?T("a real portfolio","una cartera real"):T("a practice portfolio","un portafolio de práctica")};
+  var m=S.pfMode==="real"?"real":"practice",b=S.pfMeta||pfRead(S.pfOwner),u=S.pfOwner,out="",nm=pfNm;
   var box=function(x,btn){return '<section class="paper s14-c" role="status"><div class="s14-fix">'+x+"</div>"+(btn?'<div class="row">'+btn+"</div>":"")+"</section>"},bt=function(a,x){return '<button class="btn ghost" '+a+">"+x+"</button>"};
   if(S.pfMsg)out+=box(S.pfMsg);
   if(!u){try{for(var i=0;i<localStorage.length;i++)if(localStorage.key(i).indexOf(PFKEY+".")===0){out+=box(T("If you saved a portfolio with your account, sign in to see it. It is not shown without a session.","Si guardaste un portafolio con tu cuenta, entra para verlo. Sin sesión no se muestra."),bt('data-pflogin="1"',T("Sign in","Iniciar sesión")));break}}catch(e){}return out}
@@ -2900,7 +2912,7 @@ function pfDataQ(open){
   return pfQ(T("What is saved, where, and who sees it","Qué se guarda, dónde y quién lo ve"),'<ul class="s14-ul">'+
     "<li>"+T("<b>What:</b> your mix or the amounts you write, the start date, your journal, and the market prices needed to do the math. Those prices are public and stay in this browser even if you delete the portfolio.","<b>Qué:</b> tu mezcla o los montos que escribas, la fecha de inicio, tu diario y los precios de mercado que hacen falta para la cuenta. Esos precios son públicos y quedan en este navegador aunque borres el portafolio.")+"</li>"+
     "<li>"+T("<b>Without signing in:</b> it stays in this browser, without an owner, and the page does not send its amounts or notes anywhere. Anyone who uses this browser without signing in can see it. If someone signs in, the page tells them it exists and asks before saving it in their account. If you clear the browser’s data, it is lost.","<b>Sin iniciar sesión:</b> queda en este navegador, sin dueño, y la página no envía sus montos ni sus notas a ninguna parte. Quien use este navegador sin iniciar sesión puede verlo. Si alguien inicia sesión, la página le dice que existe y le pregunta antes de guardarlo en su cuenta. Si borras los datos del navegador, se pierde.")+"</li>"+
-    "<li>"+T("<b>If you sign in:</b> a copy goes to SignalPoint’s database (hosted by Supabase), tied to your account, and another stays in this browser. When the session ends, the page stops showing it and does not let anyone edit it, and other accounts do not see it on this page. One exception: portfolios saved here before this version may also have a copy without an owner, which is visible without signing in until you delete it. But that copy is still stored in the browser, without encryption: someone with access to this computer and technical knowledge could read it. Clearing the browser’s data removes it. Whoever runs SignalPoint could have technical access to the database.","<b>Si inicias sesión:</b> una copia va a la base de datos de SignalPoint (alojada en Supabase), unida a tu cuenta, y otra queda en este navegador. Al terminar la sesión, la página deja de mostrarla y no permite editarla, y otras cuentas no la ven en esta página. Una excepción: lo guardado aquí antes de esta versión puede tener además una copia sin dueño, que se ve sin iniciar sesión hasta que la borres. Pero esa copia sigue guardada en el navegador, sin cifrar: alguien con acceso a este computador y conocimientos técnicos podría leerla. Se quita borrando los datos del navegador. Quien administra SignalPoint podría tener acceso técnico a la base de datos.")+"</li>"+
+    "<li>"+T("<b>If you sign in:</b> a copy goes to SignalPoint’s database (hosted by Supabase), tied to your account, and another stays in this browser. When the session ends, the page stops showing it and does not let anyone edit it, and other accounts do not see it on this page. One exception: portfolios saved here before this version may also have a copy without an owner, which is visible without signing in until you delete it. Your account’s copy that stays in this browser is still stored, without encryption: someone with access to this computer and technical knowledge could read it. Clearing the browser’s data removes it. Whoever runs SignalPoint could have technical access to the database.","<b>Si inicias sesión:</b> una copia va a la base de datos de SignalPoint (alojada en Supabase), unida a tu cuenta, y otra queda en este navegador. Al terminar la sesión, la página deja de mostrarla y no permite editarla, y otras cuentas no la ven en esta página. Una excepción: lo guardado aquí antes de esta versión puede tener además una copia sin dueño, que se ve sin iniciar sesión hasta que la borres. La copia de tu cuenta que queda en este navegador sigue guardada, sin cifrar: alguien con acceso a este computador y conocimientos técnicos podría leerla. Se quita borrando los datos del navegador. Quien administra SignalPoint podría tener acceso técnico a la base de datos.")+"</li>"+
     "<li>"+T("<b>If this device and your account differ:</b> the account’s copy is kept, and anything changed here that the account does not have is kept on this device with a notice, so you can choose.","<b>Si este dispositivo y tu cuenta tienen cosas distintas:</b> se conserva la copia de la cuenta, y lo que se cambió aquí y la cuenta no tiene queda en este dispositivo con un aviso, para que elijas.")+"</li>"+
     "<li>"+T("<b>Usage count:</b> when you start from a template we count that it happened, without amounts, mix or notes.","<b>Conteo de uso:</b> cuando empiezas con una plantilla contamos que pasó, sin montos, mezcla ni notas.")+"</li>"+
     "<li>"+T("<b>Banks:</b> nothing connects to your bank or broker.","<b>Bancos:</b> nada se conecta con tu banco ni tu comisionista.")+"</li></ul>",open)+
@@ -2959,7 +2971,11 @@ function pfBackChart(p){
   return pfQ(T("What would have happened before (not your gain)","Qué habría pasado antes (no es ganancia tuya)"),"<p>"+T("If you had held this same mix between ","Si hubieras tenido esta misma mezcla entre el ")+pfD(c.days[0])+T(" and "," y el ")+pfD(c.days[n-1])+T(", before your count started. It is history, not a forecast, and it does not count in your result.",", antes de que empezara tu cuenta. Es historia, no un pronóstico, y no entra en tu resultado.")+"</p>"+pfLines(c.days,[{lab:T("This mix","Esta mezcla"),col:"#2F5BFF",w:2.6,vals:c.vals}].concat(pfAlts(c,p)),T("What this mix would have done before your count started","Qué habría hecho esta mezcla antes de que empezara tu cuenta")));
 }
 function pfAskBox(){
-  return S.pfAsk?'<div class="s14-ask" role="alert"><b>'+T("Delete this portfolio and its journal?","¿Borrar este portafolio y su diario?")+"</b><p>"+(pfNow()?T("We ask your account to delete its copy. Only when it confirms do we delete it here too. This cannot be undone.","Le pedimos a tu cuenta que borre su copia. Solo cuando lo confirme lo borramos también aquí. No se puede deshacer."):T("It is deleted from this device only, because there is no open session. If there is a copy in an account, it stays there. This cannot be undone.","Se borra solo de este dispositivo, porque no hay una sesión abierta. Si hay una copia en una cuenta, sigue allá. No se puede deshacer."))+'</p><div class="row"><button class="btn" data-pfreset="1">'+T("Yes, delete","Sí, borrar")+'</button><button class="btn ghost" data-pfcancel="1">'+T("Cancel","Cancelar")+"</button></div></div>":"";
+  if(!S.pfAsk)return"";
+  var m=S.pfMode==="real"?"real":"practice",u=pfNow(),A=u?pfRead(""):{},an=u&&A[m];
+  return '<div class="s14-ask" role="alert"><b>'+T("Delete this portfolio and its journal?","¿Borrar este portafolio y su diario?")+"</b><p>"+(u?T("We ask your account to delete its copy. Only when it confirms do we delete your account’s copy on this device. This cannot be undone.","Le pedimos a tu cuenta que borre su copia. Solo cuando lo confirme borramos también la copia de tu cuenta en este dispositivo. No se puede deshacer."):T("It is deleted from this device only, because there is no open session. If there is a copy in an account, it stays there. This cannot be undone.","Se borra solo de este dispositivo, porque no hay una sesión abierta. Si hay una copia en una cuenta, sigue allá. No se puede deshacer."))+"</p>"+
+    (an?"<p><b>"+T("This browser also has a copy without an owner","En este navegador queda además una copia sin dueño")+"</b>: "+pfDesc(A[m])+". "+T("Anyone who uses this browser can see it without signing in. It is deleted only if you choose to delete both.","Quien use este navegador puede verla sin iniciar sesión. Solo se borra si eliges borrar las dos.")+"</p>":"")+
+    '<div class="row"><button class="btn" data-pfreset="1">'+(an?T("Delete only my account’s","Borrar solo la de mi cuenta"):T("Yes, delete","Sí, borrar"))+"</button>"+(an?'<button class="btn" data-pfreset="both">'+T("Delete both","Borrar las dos")+"</button>":"")+'<button class="btn ghost" data-pfcancel="1">'+T("Cancel","Cancelar")+"</button></div></div>";
 }
 function pfJournal(p){
   var J=(p.journal||[]),today=pfToday();
@@ -3098,9 +3114,9 @@ document.addEventListener("click",function(e){
   if(t.dataset.pfverdict){var pv=t.dataset.pfverdict.split("|"),cp=pfCur();if(cp&&cp.journal&&cp.journal[+pv[0]]){cp.journal[+pv[0]].verdict=pv[1];pfSave()}return render()}
   if(t.dataset.pfcustom||t.dataset.pfedit){S.pfAsk=false;S.pfEdit=true;S.pfErr="";return render()}
   if(t.dataset.pfcancel){S.pfAsk=false;S.pfAskDrop="";S.pfEdit=false;S.pfDraft=null;S.pfErr="";return render()}
-  if(t.dataset.pfreset==="ask"){S.pfAsk=true;return render()}
+  if(t.dataset.pfreset==="ask"){S.pfAsk=true;S.pfAskAnon=pfVer(pfRead(""));return render()}
   if(t.dataset.pfretry){S.pfSync="";render();pfPull();return}
-  if(t.dataset.pfreset){pfDelete();return}
+  if(t.dataset.pfreset){pfDelete(t.dataset.pfreset==="both");return}
   if(t.dataset.pfmk){S.view="markets";S.msel=t.dataset.market;render();var md=$("mdetail");if(md)md.scrollIntoView({block:"start"});return}
   if(t.dataset.bhgo){var nx=document.getElementById("bh-next");if(nx)nx.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
   if(t.dataset.ics){return icsDownload(t.dataset.ics)}
