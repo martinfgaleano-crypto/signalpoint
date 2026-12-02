@@ -851,8 +851,8 @@ body.ck-open{overflow:hidden}
 .s15-top{padding:34px 0 22px}.s15-top h1{font-size:clamp(30px,4.6vw,46px)}.s15-top .facts{font-size:17px;margin:12px 0 0}.s15-top .hlive{margin-top:16px;max-width:640px}.s15-top .hlive+.note{margin:8px 0 0}
 .s15-pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 4px}.s15-pick b{font-size:14px;margin-right:4px}.s15-pick .chip{min-height:40px;padding:6px 16px}
 .s15-h{font-family:var(--display);font-size:20px;line-height:1.2;letter-spacing:-.02em;margin:14px 0 2px}.s15-h small{font:inherit;font-size:14px;font-weight:400;letter-spacing:0;color:var(--muted)}
-.rail .slip h3{font-size:17px;margin:6px 0 8px}.slip .note,.s15-row .note{max-width:none}
-.slip .meta::before,.s15-row .meta::before{display:none}.slip .meta,.s15-row .meta{overflow-wrap:anywhere}
+.slip.s15-card h3{font-size:17px;margin:6px 0 8px}.s15-card .note,.s15-row .note{max-width:none}.slip.s15-card[aria-current="true"]{border-color:#2F5BFF}
+.slip.s15-card .meta::before{display:none}.s15-card .meta,.s15-row .meta{overflow-wrap:anywhere}
 .s15-you{margin:0 0 8px;font-size:14.5px;line-height:1.45;color:var(--ink);overflow-wrap:anywhere}.s15-you b{color:var(--accent)}
 .paper .s15-you{background:#EEF2FF;border-radius:12px;padding:12px 14px;font-size:16px;margin:16px 0 0;max-width:62ch}
 .s15-by{margin:0;font-size:12.5px;color:var(--muted);overflow-wrap:anywhere}
@@ -862,11 +862,11 @@ body.ck-open{overflow:hidden}
 @media (hover:hover){.s15-row:hover{background:#F5F6FA}}
 .s15-all{display:block;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:13px 16px;min-height:44px;color:var(--accent);font-weight:600;text-align:left}
 .s15-f summary,.s15-old summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;padding:8px 0;min-height:36px}.s15-f .chips{padding-top:6px}
-.rail .tools{margin:0}
+.tools.s15-tools{margin:0}
 .s15-src{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--muted);max-width:62ch}.s15-src a{color:var(--accent);font-weight:600}
 .paper .sec.s15-sec{margin-top:30px}.paper .s15-sec h4{font-size:19px;font-weight:700;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
 .s15-sec .s15-p{margin:0 0 12px;font-size:16.5px;line-height:1.6;max-width:62ch}.s15-sec .s15-p:first-of-type{font-weight:600}
-.s15-sec .imp,.slip .imp{white-space:normal;max-width:100%;overflow-wrap:anywhere}.s15-sec .actor>*{min-width:0}
+.s15-sec .imp{white-space:normal;max-width:100%;overflow-wrap:anywhere}.s15-sec .actor>*{min-width:0}
 .s15-sec .cp{grid-template-columns:auto minmax(0,1fr);overflow-wrap:anywhere}.s15-sec .due{display:block;white-space:normal;margin-top:2px}
 .s15-how{margin-top:30px;background:#F5F6FA;border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.55}.s15-how p{margin:0;max-width:65ch}.s15-how p+p{margin-top:8px}
 .s15-deep{margin:40px 0 0;padding-top:22px;border-top:1px solid var(--line);font-family:var(--display);font-size:15px;color:var(--muted)}
@@ -1376,43 +1376,36 @@ function stOf(w){var v=w&&w.status;return v==="confirmed"?"observed":v==="refute
 function checkpoints(){var out=[];all().forEach(function(b){(b.watch||[]).forEach(function(w){out.push({b:b,w:w})})});return out}
 
 /* ---------- rendering ---------- */
-/* News (S15). "This affects you if…" is built only from the actors a brief already names, with the impact it already states.
-   A group no rule recognises adds nothing; a brief without a recognised group shows no line.
-   Columns: pattern on the English actor name, theme, everyday money (1) or investments (2), English, Spanish.
-   {p}: place named by the actor or the brief's single region. {P}: same, and required. $1: name captured from the actor. */
+function impChip(a){var i=imp(a.impact);return '<span class="imp '+i[0]+'" title="'+impL(i[2])+'">'+i[1]+" "+esc(a.ticker||a.name)+"</span>"}
+function slip(b){
+  return '<button class="slip s-'+lead(b)+'" data-id="'+esc(b.id)+'" aria-selected="'+(S.sel===b.id)+'">'+
+    '<div class="meta"><span>'+fmtDate(b.eventDate)+"</span><span>"+esc(b.category||"")+"</span>"+(b.region?"<span>"+esc(b.region)+"</span>":"")+
+    (b.private?'<span class="star">Yours</span>':"")+(S.autoIds&&S.autoIds[b.id]?'<span class="autotag" title="'+T("Written with AI from the cited source and checked by an automatic editor; audited afterwards.","Redactada con IA a partir de la fuente citada y revisada por un editor autom\u00e1tico; se audita despu\u00e9s.")+'">'+T("AI · auto-checked","IA · revisi\u00f3n autom\u00e1tica")+"</span>":"")+(matchWl(b)?'<span class="star">★ '+T("Reaches you","Te toca")+'</span>':"")+"</div>"+
+    "<h3>"+esc(b.title)+"</h3>"+numbersChip(b)+(matchWl(b)?'<p class="note">'+T("Keyword match: ","Coincide con: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+'<div class="tags">'+(b.actors||[]).slice(0,4).map(impChip).join("")+"</div></button>";
+}
+/* News (S15). "This affects you if…" names groups of people a brief already lists, with the impact it already states. When in doubt, nothing:
+   the line appears only if every actor is either one of these groups or a public institution or currency (S15_INST, never turned into people),
+   the reason given is not conditional (S15_COND), and the story is not about a market price or someone's stock picks (s15Price, s15Picks).
+   Companies, shares, whole sectors and groups that cover everyone are left out on purpose.
+   Columns: pattern on the English actor name, theme, English, Spanish. {p}: place, from the actor or the brief's single region. */
 var S15_WHO=[
- [/^minimum wage (?:workers|earners)\b/i,"wage",1,"you earn the minimum wage{p}","ganas el salario mínimo{p}"],
- [/^formal-sector workers$/i,"wage",1,"you have a formal job{p}","tienes un empleo formal{p}"],
- [/^service and white-collar workers$/i,"wage",1,"you work in services or in an office{p}","trabajas en servicios o en una oficina{p}"],
- [/^small and medium-sized businesses$/i,"biz",1,"you run a small or medium-sized business{p}","tienes un negocio pequeño o mediano{p}"],
- [/^employers(?: \/ businesses)?$/i,"biz",1,"you have people on your payroll{p}","tienes empleados a cargo{p}"],
- [/^consumer-facing businesses$/i,"biz",1,"your business sells to consumers{p}","tu negocio le vende al público{p}"],
- [/^fuel-intensive businesses$/i,"biz",1,"your business uses a lot of fuel{p}","tu negocio gasta mucho combustible{p}"],
- [/^business purchasers$/i,"biz",1,"you buy supplies for a business{p}","compras insumos para un negocio{p}"],
- [/^importers and dollar borrowers$/i,"fx",1,"you import or owe in dollars","importas o debes en dólares"],
- [/^exporters and holders of dollars$/i,"fx",1,"you export or hold dollars","exportas o tienes dólares"],
- [/^colombian peso(?: market)?$/i,"fx",1,"you exchange Colombian pesos for another currency","cambias pesos colombianos por otra moneda"],
- [/^(?:colombian |us |u\.s\. )?borrowers and consumers$/i,"debt",1,"you borrow or buy{p}","tienes créditos o haces compras{p}"],
- [/^consumer borrowers$/i,"debt",1,"you have consumer credit{p}","tienes un crédito de consumo{p}"],
- [/^borrowers in pesos$/i,"debt",1,"you owe in pesos","tienes deudas en pesos"],
- [/^(?:us |u\.s\. )?(?:rate-sensitive borrowers|borrowers exposed to the policy rate)$/i,"debt",1,"you have credit that depends on interest rates{p}","tienes un crédito que depende de las tasas de interés{p}"],
- [/^new fixed-rate borrowers$/i,"debt",1,"you are about to borrow at a fixed rate{p}","vas a pedir un crédito a tasa fija{p}"],
- [/^savers in cdts and peso deposits$/i,"save",1,"you save in CDTs or peso deposits","ahorras en CDT o en depósitos en pesos"],
- [/^savers in cdts$/i,"save",1,"you save in CDTs","ahorras en CDT"],
- [/^households with peso incomes$/i,"live",1,"your income is in pesos","recibes tus ingresos en pesos"],
- [/^(?:(?:colombian|us|u\.s\.|u\.k\.|japanese) )?(?:motorists and households|households and consumers|households)$/i,"live",1,"you live{P}","vives{P}"],
- [/^TES(?: government bond)? holders$/i,"inv",2,"you hold TES, Colombian government bonds","tienes TES, los bonos del gobierno de Colombia"],
- [/^holders of long-dated treasuries$/i,"inv",2,"you hold long-term US Treasury bonds","tienes bonos del Tesoro de EE. UU. a largo plazo"],
- [/^treasury market investors$/i,"inv",2,"you invest in US Treasury bonds","inviertes en bonos del Tesoro de EE. UU."],
- [/^japanese government bond holders$/i,"inv",2,"you hold Japanese government bonds","tienes bonos del gobierno de Japón"],
- [/^holders of chip stocks$/i,"inv",2,"you own shares of chip makers","tienes acciones de fabricantes de chips"],
- [/^holders of broad us index funds$/i,"inv",2,"you own funds that follow the US market","tienes fondos que siguen a la bolsa de EE. UU."],
- [/^holders of colcap shares$/i,"inv",2,"you own shares in the Colcap, the Colombian index","tienes acciones del Colcap, el índice de la bolsa colombiana"],
- [/^(.+) preferred shareholders$/i,"inv",2,"you own preferred shares of $1","tienes acciones preferenciales de $1"],
- [/^(?!(?:minority|majority|existing|retail|individual|small|large|foreign|us|colombian) )(.+) shareholders$/i,"inv",2,"you own shares of $1","tienes acciones de $1"],
- [/^(.+) \(preferred(?: share)?\)$/i,"inv",2,"you own preferred shares of $1","tienes acciones preferenciales de $1"],
- [/^(.+) \(ordinary(?: share)?\)$/i,"inv",2,"you own ordinary shares of $1","tienes acciones ordinarias de $1"]
+ [/^minimum wage (?:workers|earners)\b/i,"wage","you earn the minimum wage{p}","ganas el salario mínimo{p}"],
+ [/^employers$/i,"biz","you employ people{p}","le das empleo a otras personas{p}"],
+ [/^small and medium-sized businesses$/i,"biz","you run a small or medium-sized business{p}","tienes un negocio pequeño o mediano{p}"],
+ [/^importers and dollar borrowers$/i,"fx","you import or owe in dollars","importas o debes en dólares"],
+ [/^exporters and holders of dollars$/i,"fx","you export or hold dollars","exportas o tienes dólares"],
+ [/^consumer borrowers$/i,"debt","you have consumer credit{p}","tienes un crédito de consumo{p}"],
+ [/^borrowers in pesos$/i,"debt","you owe in pesos","tienes deudas en pesos"],
+ [/^(?:us |u\.s\. )?(?:rate-sensitive borrowers|borrowers exposed to the policy rate)$/i,"debt","you have credit that depends on interest rates{p}","tienes un crédito que depende de las tasas de interés{p}"],
+ [/^new fixed-rate borrowers$/i,"debt","you are about to borrow at a fixed rate{p}","vas a pedir un crédito a tasa fija{p}"],
+ [/^savers in cdts and peso deposits$/i,"save","you save in CDTs or peso deposits","ahorras en CDT o en depósitos en pesos"],
+ [/^savers in cdts$/i,"save","you save in CDTs","ahorras en CDT"]
 ];
+var S15_INST=/^(?:colombian government(?: \([^)]*\))?|ministry of labor(?: \(government\))?|banco de la república|(?:us )?federal reserve|federal open market committee|colombian peso|colombian public finances)$/i;
+var S15_COND=/\b(?:if|could|may|might|would|possib\w+|potential\w*|inference|when|depends?|unless|expect\w*|project\w*|forecast\w*|likely|risks?|proposal\w*|does not|no data)\b/i;
+function s15En(b){return b.__en||b}
+function s15Price(b){return /\b(?:dollar|peso|colcap|shares?|stocks?|crude|brent|futures|yields?|usd\/cop|bitcoin|gold price|markets? await)\b/i.test(String(s15En(b).title||b.title))}
+function s15Picks(b){return /\b(?:top picks?|recommend\w*|model portfolio|price targets?|overweight|underweight|upgrades?|downgrades?|analyst)\b/i.test([s15En(b).title||b.title].concat(arr(b.tags)).join(" "))}
 var S15_PLACE={"Colombia":["Colombia","Colombia"],"US":["the US","EE. UU."],"UK":["the UK","el Reino Unido"],"Japan":["Japan","Japón"],"Eurozone":["Eurozone","Eurozona"],"Europe":["Europe","Europa"],"China":["China","China"],"Asia":["Asia","Asia"],"Global":["World","Mundo"],"Middle East":["Middle East","Medio Oriente"]};
 var S15_EFFECT={favorable:["in your favor","a favor"],adverse:["against you","en contra"],mixed:["pros and cons","con pros y contras"],undetermined:["effect not clear yet","aún no se sabe el efecto"]};
 var S15_IMP={favorable:["In their favor","A favor"],adverse:["Against them","En contra"],mixed:["Pros and cons","Pros y contras"],undetermined:["Not clear yet","Aún no se sabe"]};
@@ -1422,19 +1415,18 @@ function s15Place(name,b){
   return k?T(" in "+S15_PLACE[k][0]," en "+S15_PLACE[k][1]):"";
 }
 function s15Touch(b){
-  var out=[],placed=false;
-  arr(b.__en&&b.__en.actors||b.actors).forEach(function(a,ix){
-    var name=String(a&&a.name||"").trim(),i,m=null,r;
-    for(i=0;i<S15_WHO.length&&!m;i++){r=S15_WHO[i];m=r[0].exec(name)}
-    if(!m||out.length>=3)return;
-    var t=T(r[3],r[4]),pl=s15Place(name,b);
-    if(t.indexOf("{P}")>=0){if(!pl)return;t=t.replace("{P}",pl);placed=true}
+  var out=[],placed=false,list=arr(s15En(b).actors||b.actors);
+  if(s15Price(b)||s15Picks(b))return out;
+  var sure=list.every(function(a){
+    var name=String(a&&a.name||"").trim(),r=S15_WHO.filter(function(x){return x[0].test(name)})[0];
+    if(!r)return S15_INST.test(name);
+    if(S15_COND.test(String(a.reason||"")))return false;
+    var t=T(r[2],r[3]),pl=s15Place(name,b);
     if(t.indexOf("{p}")>=0){t=t.replace("{p}",placed?"":pl);if(pl)placed=true}
-    t=t.replace("$1",function(){var own=arr(b.actors)[ix];return /\)$/.test(name)&&own?String(own.name).replace(/\s*\([^()]*\)$/,""):m[1]||""});
-    if(out.some(function(o){return o.t===t}))return;
-    out.push({t:t,k:r[1],tier:r[2],e:(S15_EFFECT[a.impact]||S15_EFFECT.undetermined)[S.lang==="es"?1:0]});
+    out.push({t:t,k:r[1],e:(S15_EFFECT[a.impact]||S15_EFFECT.undetermined)[S.lang==="es"?1:0]});
+    return true;
   });
-  return out;
+  return sure?out:[];
 }
 function s15You(b){
   var l=s15Touch(b).map(function(o){return esc(o.t)+" ("+esc(o.e)+")"});if(!l.length)return"";
@@ -1442,13 +1434,13 @@ function s15You(b){
 }
 function s15Auto(b){return !!(S.autoIds&&S.autoIds[b.id])}
 function s15Meta(b,tail){return '<span class="meta"><span>'+fmtDate(b.eventDate)+"</span>"+(b.region?"<span>"+esc(s15Region(b))+"</span>":"")+(b.private?"<span>"+T("Yours","Tuya")+"</span>":"")+(tail?"<span>"+tail+"</span>":"")+"</span>"}
-function slip(b){
+function s15Card(b){
   var src=(b.source||{}).name;
-  return '<button class="slip" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+s15You(b)+numbersChip(b)+
+  return '<button class="slip s15-card" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+s15You(b)+numbersChip(b)+
     (matchWl(b)?'<p class="note">★ '+T("Matches your keywords: ","Coincide con tus palabras clave: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+
-    '<p class="s15-by">'+(src?T("Source: ","Fuente: ")+esc(src)+". ":"")+(b.private?"":s15Auto(b)?T("Written by AI; no person reviewed it before publishing.","Escrita por IA; ninguna persona la revisó antes de publicarse."):T("Written with AI.","Escrita con IA."))+"</p></button>";
+    '<p class="s15-by">'+(src?T("Source: ","Fuente: ")+esc(src)+". ":"")+(b.private?"":s15Auto(b)?T("AI, no human review.","IA, sin revisión humana."):T("AI.","IA."))+"</p></button>";
 }
-function s15Row(b){return '<button class="s15-row" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b,b.private?"":T("AI","IA"))+"<strong>"+esc(b.title)+"</strong>"+numbersChip(b)+(matchWl(b)?'<span class="note">★ '+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</span>":"")+"</button>"}
+function s15Row(b){return '<button class="s15-row" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b,b.private?"":s15Auto(b)?T("AI, no human review","IA, sin revisión humana"):T("AI","IA"))+"<strong>"+esc(b.title)+"</strong>"+numbersChip(b)+(matchWl(b)?'<span class="note">★ '+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</span>":"")+"</button>"}
 /* Reader's country: a choice kept in this browser only. Without one, the time zone decides, then the language. */
 function s15Country(){
   if(S.s15c)return S.s15c;
@@ -1457,20 +1449,22 @@ function s15Country(){
   return S.lang==="es"?"co":"us";
 }
 function s15In(b,c){return String(b.region||"").split(/\s*\/\s*/).indexOf(c==="co"?"Colombia":"US")>=0}
-function s15Daily(b){return matchWl(b)||s15Touch(b).some(function(o){return o.tier===1})}
-/* Up to three: from the reader's country, of the last 14 days, about everyday money (or matching the reader's own keywords), newest first, without repeating a subject. */
+/* Keywords first, then date, then id: the title is translated, so it cannot break ties. */
+function s15Rank(items){return items.slice().sort(function(a,b){return matchingTerms(b).length-matchingTerms(a).length||String(b.eventDate).localeCompare(String(a.eventDate))||(a.id<b.id?-1:a.id>b.id?1:0)})}
+/* Up to three to start with: the reader's country, last 14 days, one per subject. First the ones that say whom they affect, then economic data, then central banks and rules, then the rest.
+   Market prices go out of date in a day and stock picks are someone else's advice: neither leads. */
 function s15Top(list,c){
-  var pick=[],own=rankEvents(list.filter(function(b){var d=dayDiff(String(b.eventDate||"").slice(0,10));return d<=1&&d>=-14&&s15In(b,c)}));
-  var tags=function(b){return arr(b.__en&&b.__en.tags||b.tags).map(function(t){return String(t).toLowerCase()}).filter(function(t){return["colombia","us","united states"].indexOf(t)<0})};
-  var keys=function(b){return s15Touch(b).map(function(o){return o.k})};
-  own.forEach(function(b){
-    if(pick.length>=3||!s15Daily(b))return;
-    var g=tags(b),ks=keys(b);
-    if(pick.some(function(p){var h=tags(p),pk=keys(p);return g.filter(function(t){return h.indexOf(t)>=0}).length>1||(ks.length&&ks.every(function(k){return k!=="live"&&pk.indexOf(k)>=0}))}))return;
-    pick.push(b);
-  });
-  return pick.length?pick:own.slice(0,3);
+  var pick=[],own=s15Rank(list.filter(function(b){var d=dayDiff(String(b.eventDate||"").slice(0,10));return d<=1&&d>=-14&&s15In(b,c)&&!s15Price(b)&&!s15Picks(b)}));
+  var tags=function(b){return arr(b.tags).map(function(t){return String(t).toLowerCase()}).filter(function(t){return["colombia","us","united states"].indexOf(t)<0})};
+  var lvl=function(b){return matchWl(b)?0:s15Touch(b).length?1:b.category==="Macro data"?2:b.category==="Central banks"||b.category==="Regulation"?3:4};
+  [0,1,2,3,4].forEach(function(n){own.forEach(function(b){
+    if(pick.length>=3||lvl(b)!==n)return;
+    var g=tags(b);if(!pick.some(function(p){var h=tags(p);return g.filter(function(t){return h.indexOf(t)>=0}).length>1}))pick.push(b);
+  })});
+  return pick;
 }
+/* An open filter or edition stays open when the page repaints. */
+document.addEventListener("toggle",function(e){var k=e.target&&e.target.dataset&&e.target.dataset.s15o;if(k&&e.target.isConnected){S.s15o=S.s15o||{};S.s15o[k]=e.target.open}},true);
 document.addEventListener("click",function(e){
   var t=e.target.closest&&e.target.closest("[data-s15c],[data-s15x]");if(!t)return;
   if(t.dataset.s15c){S.s15c=t.dataset.s15c==="us"?"us":"co";S.s15x={};S.sel=null;S.selectionTouched=false;try{localStorage.setItem("signalpoint.news.country",S.s15c)}catch(x){}return render()}
@@ -1633,9 +1627,8 @@ function vBriefing(){
   list.forEach(function(b){if(b.category&&cats.indexOf(b.category)<0)cats.push(b.category)});
   var q=S.q.trim().toLowerCase(),filtering=!!q||S.cat!=="All"||S.mine;
   var found=filtering?list.filter(function(b){return(S.cat==="All"||b.category===S.cat||(S.cat==="Colombia"&&b.region==="Colombia"))&&(!q||hay(b).indexOf(q)>=0)&&(!S.mine||matchWl(b))}):[];
-  if(S.wl.length)found=rankEvents(found);
-  var top=s15Top(list,c),rest=list.filter(function(b){return top.indexOf(b)<0});
-  if(S.wl.length)rest=rankEvents(rest);
+  found=s15Rank(found);
+  var top=s15Top(list,c),rest=s15Rank(list.filter(function(b){return top.indexOf(b)<0}));
   var near=rest.filter(function(b){return s15In(b,c)}),far=rest.filter(function(b){return !s15In(b,c)});
   /* Reading order for the previous and next buttons: what the page shows, top to bottom. The three on top stay selectable while filtering. */
   var order=filtering?found.concat(top.filter(function(b){return found.indexOf(b)<0})):top.concat(near,far);
@@ -1644,20 +1637,19 @@ function vBriefing(){
   if((!S.sel||!S.selectionTouched)&&order[0]&&window.matchMedia("(min-width:881px)").matches)S.sel=order[0].id;
   var group=function(k,title,items){var n=5,open=!!X[k];if(!items.length)return"";
     return '<h2 class="s15-h">'+title+" <small>("+items.length+')</small></h2><div class="s15-list">'+(open?items:items.slice(0,n)).map(s15Row).join("")+(items.length>n?'<button class="s15-all" data-s15x="'+k+'" aria-expanded="'+open+'">'+(open?T("Show fewer","Ver menos"):T("See all "+items.length,"Ver las "+items.length))+"</button>":"")+"</div>"};
-  var daily=top.some(s15Daily);
+  var O=S.s15o||{},fOpen=O.f==null?S.cat!=="All"||S.mine:O.f;
   var topHtml=!S.loaded?'<div class="skel"></div><div class="skel"></div><div class="skel"></div>':!list.length?'<div class="empty">'+esc(S.loadNote||"No briefs published yet.")+"</div>":
-    '<h2 class="s15-h">'+(daily?T("What affects your money in "+home,"Lo que toca tu bolsillo en "+home):T("Latest from "+home,"Lo más reciente de "+home))+"</h2>"+
-    (top.length?'<p class="note" style="margin:0">'+(daily?T("From the last 14 days, one per subject","De los últimos 14 días, una por tema")+(S.wl.length?T("; your keywords go first","; primero, tus palabras clave"):""):T("From the last 14 days","De los últimos 14 días"))+".</p>"+top.map(slip).join(""):'<p class="note">'+T("There are no stories from "+home+" in the last 14 days. Earlier ones are below.","No hay noticias de "+home+" en los últimos 14 días. Abajo están las anteriores.")+"</p>");
+    '<h2 class="s15-h">'+T("Start here: "+home,"Para empezar: "+home)+"</h2>"+
+    (top.length?'<p class="note" style="margin:0">'+T("From the last 14 days, one per subject","De los últimos 14 días, una por tema")+(S.wl.length?T("; your keywords go first","; primero, tus palabras clave"):"")+".</p>"+top.map(s15Card).join(""):'<p class="note">'+T("Nothing from "+home+" in the last 14 days to start with. The rest is below.","No hay noticias de "+home+" de los últimos 14 días para empezar. Abajo está el resto.")+"</p>");
   var pick='<div class="s15-pick" role="group" aria-label="'+T("Country to show first","País que va primero")+'"><b>'+T("Show first:","Ver primero:")+"</b>"+[["co","Colombia"],["us",T("US","EE. UU.")]].map(function(o){return '<button class="chip" id="s15-'+o[0]+'" data-s15c="'+o[0]+'" aria-pressed="'+(c===o[0])+'">'+o[1]+"</button>"}).join("")+"</div>";
-  var tools='<div class="tools"><input class="search" id="q" type="search" placeholder="'+T("Search by company or topic","Busca por empresa o tema")+'" value="'+esc(S.q)+'" aria-label="Search events"><details class="s15-f"'+(S.cat!=="All"||S.mine?" open":"")+"><summary>"+T("Filter by topic","Filtrar por tema")+'</summary><div class="chips">'+cats.map(function(k){return '<button class="chip" data-cat="'+esc(k)+'" aria-pressed="'+(S.cat===k)+'">'+esc(k)+"</button>"}).join("")+
+  var tools='<div class="tools s15-tools"><input class="search" id="q" type="search" placeholder="'+T("Search by company or topic","Busca por empresa o tema")+'" value="'+esc(S.q)+'" aria-label="Search events"><details class="s15-f" data-s15o="f"'+(fOpen?" open":"")+"><summary>"+T("Filter by topic","Filtrar por tema")+'</summary><div class="chips">'+cats.map(function(k){return '<button class="chip" data-cat="'+esc(k)+'" aria-pressed="'+(S.cat===k)+'">'+esc(k)+"</button>"}).join("")+
     (S.wl.length?'<button class="chip" id="mine" aria-pressed="'+S.mine+'">★ My exposure</button>':"")+"</div></details></div>";
   var body=filtering?'<h2 class="s15-h">'+T("Results","Resultados")+" <small>("+found.length+")</small></h2>"+(found.length?'<div class="s15-list">'+found.map(s15Row).join("")+"</div>":'<div class="empty">'+T("No story matches this search.","Ninguna noticia coincide con esta búsqueda.")+"</div>"):
     group("near",T("More from "+home,"Más de "+home),near)+group("far",c==="co"?T("The US and the world","EE. UU. y el mundo"):T("Colombia and the world","Colombia y el mundo"),far);
   var intro=!S.heroIntro;if(intro)S.heroIntro=1;
   var live=heroLive(),ix=S.shownIds.indexOf(S.sel),n=S.shownIds.length;
   return (SP_BOLD?boldHero(intro):"")+'<div id="bh-next"></div><div class="strip s15-top"><h1>'+T("The news","Las noticias")+" <em>"+T("behind the numbers.","detrás de los números.")+'</em></h1><div class="facts">'+T("What happened, whom it affects and what is not known yet, with the source one click away.","Qué pasó, a quién le toca y qué falta por saber, con la fuente a un clic.")+"</div>"+(live?live+'<p class="note">'+T("Latest close of each market and its change from the previous one.","Último cierre de cada mercado y su cambio frente al anterior.")+"</p>":"")+statusLine()+"</div>"+
-    '<div class="desk'+(S.sel&&byId(S.sel)?" open":"")+'"><div class="rail">'+pick+topHtml+(S.loaded&&list.length?tools+body:"")+
-    '<p class="note">'+T("“AI”: every story is written with AI from the cited source. The newest ones are published after an automatic check, without a person reviewing them first; each story says which case it is.","«IA»: todas las noticias se escriben con IA a partir de la fuente citada. Las más nuevas se publican tras una revisión automática, sin que una persona las revise antes; cada noticia dice cuál es su caso.")+' <button class="linkish" data-view="method">'+T("How it works","Cómo funciona")+"</button></p>"+
+    '<div class="desk'+(S.sel&&byId(S.sel)?" open":"")+'"><div class="rail">'+pick+'<p class="note s15-ai">'+T("AI writes every story from the cited source. Where it says “no human review”, nobody checked it before publishing.","Una IA escribe todas las noticias a partir de la fuente citada. Donde dice «sin revisión humana», nadie la revisó antes de publicarse.")+' <button class="linkish" data-view="method">'+T("How it works","Cómo funciona")+"</button></p>"+topHtml+(S.loaded&&list.length?tools+body:"")+
     (S.liveIds&&Object.keys(S.liveIds).length?'<p class="note"><a href="'+(S.lang==="en"?"en/brief/":"brief/")+'">'+T("All briefs","Todas las notas")+" →</a></p>":"")+"</div>"+
     '<div class="paperwrap"><div class="rd-bar s15-bar"><span class="rd-grab" aria-hidden="true"></span><button class="btn ghost back" id="back">← '+T("Back","Volver")+"</button>"+(ix<0?"":'<span class="rd-pos">'+(ix+1)+" / "+n+'</span><span class="rd-nav"><button class="btn ghost" data-rdstep="-1" aria-label="'+T("Previous story","Noticia anterior")+'"'+(ix<=0?" disabled":"")+'>‹</button><button class="btn ghost" data-rdstep="1" aria-label="'+T("Next story","Noticia siguiente")+'"'+(ix>=n-1?" disabled":"")+">›</button></span>")+"</div>"+paper(byId(S.sel))+"</div></div>"+weekBlock();
 }
@@ -2172,8 +2164,8 @@ function insightBlock(b){
 function weekBlock(){
   var w=SP_CONTENT.week;if(!w)return"";
   var full=isPro()&&S.prem.week,cur=full||w,end=(/(\d{4}-\d{2}-\d{2})$/.exec(String(cur.id||w.id||""))||[])[1];
-  /* Seven days after the week it covers, it is an archive: closed, dated, and no longer used to offer Pro. */
-  if(!end||dayDiff(end)<-7)return '<details class="s15-old"><summary>'+T("Earlier edition · ","Edición anterior · ")+esc(cur.title)+"</summary><p><b>"+(end?T("It covers the week that ended on "+s15Day(end)+". It does not describe this week.","Cubre la semana que terminó el "+s15Day(end)+". No describe esta semana."):T("This edition has no date, so do not read it as current.","Esta edición no tiene fecha; no la leas como actual."))+"</b> "+T("There is no newer edition here yet.","Aquí todavía no hay una edición más nueva.")+"</p>"+(full?full.sections.map(function(s){return "<h3>"+esc(s.h)+"</h3><p>"+esc(s.p)+"</p>"}).join(""):"<p>"+esc(w.tease)+"</p>")+"</details>";
+  /* Current up to seven days after the week it covers; from day eight, an archive: closed, dated, and no longer used to offer Pro. Plans uses the same limit. */
+  if(!end||dayDiff(end)<-7)return '<details class="s15-old" data-s15o="w"'+(S.s15o&&S.s15o.w?" open":"")+'><summary>'+T("Earlier edition · ","Edición anterior · ")+esc(cur.title)+"</summary><p><b>"+(end?T("It covers the week that ended on "+s15Day(end)+". It does not describe this week.","Cubre la semana que terminó el "+s15Day(end)+". No describe esta semana."):T("This edition has no date, so do not read it as current.","Esta edición no tiene fecha; no la leas como actual."))+"</b> "+T("There is no newer edition here yet.","Aquí todavía no hay una edición más nueva.")+"</p>"+(full?full.sections.map(function(s){return "<h3>"+esc(s.h)+"</h3><p>"+esc(s.p)+"</p>"}).join(""):"<p>"+esc(w.tease)+"</p>")+"</details>";
   var when='<p class="note">'+T("Covers the week that ended on ","Cubre la semana que terminó el ")+s15Day(end)+".</p>";
   if(full)return '<section class="week"><div class="ins-h"><h2>'+esc(full.title)+'</h2><span class="protag">Pro</span></div>'+when+full.sections.map(function(s){return "<h5>"+esc(s.h)+"</h5><p>"+esc(s.p)+"</p>"}).join("")+"</section>";
   return '<section class="week"><div class="ins-h"><h2>'+esc(w.title)+'</h2><span class="protag">Pro</span></div>'+when+'<p>'+esc(w.tease)+'</p><div class="ins-lock" aria-hidden="true">'+w.parts.map(function(p){return '<div class="ins-ghost"><b>'+esc(p)+"</b><i></i><i class=\"s\"></i></div>"}).join("")+"</div>"+proCta("The full weekly reading")+"</section>";
