@@ -803,6 +803,23 @@ footer{background:#fff;border-top:2px solid #E6E9F2}
 .cal-ev{text-align:left;background:none;border:0;padding:0;font:inherit;font-size:.85rem;color:#2F5BFF;cursor:pointer}
 .cal-ev:hover{text-decoration:underline}
 @media (max-width:600px){.cal-day{grid-template-columns:48px 1fr;gap:10px}.cal-items{grid-template-columns:1fr}}
+/* S19 calendar: dates first, follow-ups folded */
+.s19-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 4px}.s19-chips .chip{min-height:40px}
+.s19-sec{margin:26px 0 0}.s19-sec h2{font-family:var(--display);font-size:22px;font-weight:650;letter-spacing:-.03em;margin:0 0 10px}
+.s19-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px;align-items:start}
+.s19-ev{background:#fff;border:2px solid #E6E9F2;border-bottom-width:5px;border-radius:20px;padding:16px;min-width:0}
+.s19-top{display:grid;grid-template-columns:60px 1fr;gap:14px;align-items:start}
+.s19-d{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:62px;border-radius:14px;background:#111;color:#fff;font-size:.75rem;text-align:center;line-height:1.2}.s19-d b{font-family:var(--display);font-size:1.6rem;line-height:1}.s19-d.tbd{background:#EEF0F5;color:#2B3345;padding:4px}
+.s19-k{font-size:.8rem;font-weight:700;color:#5B6478}.s19-ev h3{font-family:var(--display);font-size:1.06rem;line-height:1.25;letter-spacing:-.015em;margin:2px 0 0}
+.s19-why{margin:12px 0 0;line-height:1.45}.s19-src{margin:8px 0 0;font-size:.82rem;color:#5B6478;line-height:1.4}.s19-src a{color:#2F5BFF}
+.s19-ev details{margin-top:4px;font-size:.9rem}.s19-ev summary{cursor:pointer;color:#2F5BFF;font-weight:600;padding:8px 0}.s19-ev .linkish{text-align:left}
+.s19-ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}.s19-ul p{margin:0;line-height:1.4}.s19-ul .note{margin-top:2px}
+.s19-ev,.s19-fold{overflow-wrap:anywhere}.s19-add.linkish{min-height:36px;font-size:.9rem}
+.s19-fold{background:#fff;border:2px solid #E6E9F2;border-bottom-width:5px;border-radius:20px;margin:14px 0 0;padding:0 16px}
+.s19-fold>summary{cursor:pointer;font-weight:700;font-size:1.02rem;padding:16px 0;line-height:1.35}.s19-fold>div{padding:0 0 18px}.s19-fold>div>.note{margin:0 0 12px}
+.s19-b{border-top:1px solid #EEF0F5}.s19-b>summary{cursor:pointer;padding:12px 0;line-height:1.35;font-weight:600}.s19-b>summary small{display:block;font-weight:400;color:#5B6478;margin-top:2px}.s19-b>div{padding:0 0 16px}.s19-b .s19-ul{margin-bottom:12px}
+.s19-past li{display:grid;grid-template-columns:60px 1fr;gap:12px;border-top:1px solid #EEF0F5;padding-top:12px}.s19-past li>b{font-size:.88rem}.s19-past .linkish{font-size:.85rem;text-align:left}
+.s19-fold summary:focus-visible,.s19-ev summary:focus-visible{outline:2px solid #2F5BFF;outline-offset:2px;border-radius:8px}
 .plhero .btn.big{background:#2F5BFF;color:#fff;border:0;box-shadow:0 5px 0 #1C3BB8}
 .pl-card.pro .btn[disabled]{background:#EEF2FF;color:#2F5BFF;opacity:1;border:2px dashed #B9C7FF}
 .mhero{background:radial-gradient(1200px 400px at 85% -10%,rgba(47,91,255,.35),transparent 60%),#000}
@@ -1527,21 +1544,35 @@ function vBriefing(){
 var CALSAME=[[/FOMC minutes/i,"fomc-minutes"],[/\b(Fed|Committee)\b.*\braises\b.*December 8-9/i,"fed-dec-hike"],[/Nvidia reports fiscal Q3 2027 results/i,"nvda-q3"],[/(Banco de la Rep\u00fablica|\bBoard\b)\s+(changes|raises)\s+(its|the)\b.*\brate\b.*December/i,"banrep-dec"]];
 function calTopic(t){for(var i=0;i<CALSAME.length;i++)if(CALSAME[i][0].test(t))return CALSAME[i][1];return ""}
 function vCheckpoints(){
-  var cps=checkpoints(),t={open:0,observed:0,not_observed:0,inconclusive:0},tu={};
-  cps.forEach(function(c){var s=stOf(c.w),en=String(c.w.en||c.w.text),k=(c.w.due||"")+"|"+(calTopic(en)||en.toLowerCase().trim())+"|"+s;if(tu[k])return;tu[k]=1;t[s]=(t[s]||0)+1});
-  cps.sort(function(a,b){var sa=stOf(a.w)==="open"?0:1,sb=stOf(b.w)==="open"?0:1;return sa-sb||String(a.w.due||"9").localeCompare(String(b.w.due||"9"))});
-  
-  return '<div class="strip"><h1>Calendar and follow-ups</h1><div class="facts"><span>Every brief names what to watch next. Each item is closed only on dated evidence, and recorded as observed, not observed or inconclusive.</span></div></div>'+
-    '<p class="note calkey">'+T("Open: not known yet. Observed: it happened. Not observed: it did not happen by the date. Inconclusive: the evidence is not enough to say.","Abierto: a\u00fan no se sabe. Observado: pas\u00f3. No observado: no pas\u00f3 en la fecha. Inconcluso: la evidencia no alcanza para decirlo.")+'</p><div class="ledger">'+ring(t)+'<div class="tally">'+[["open","Open"],["observed","Observed"],["not_observed","Not observed"],["inconclusive","Inconclusive"]].map(function(p){return '<div class="tile"><b>'+t[p[0]]+"</b><span>"+p[1]+"</span></div>"}).join("")+"</div></div>"+
-    (cps.length?(function(){var groups=[],by={};cps.forEach(function(c){var k=c.w.due||"";if(!by[k]){by[k]=[];groups.push(k)}by[k].push(c)});
-      return '<div class="cal">'+groups.map(function(k){var d=k?new Date(k+"T12:00:00Z"):null,dd=k?dayDiff(k):null;
-        var cats=[],cby={};by[k].forEach(function(c){var ak=aKind(c.w.en||c.w.text);if(!cby[ak]){cby[ak]=[];cats.push(ak)}cby[ak].push(c)});
-        return '<section class="cal-day"><div class="cal-date">'+(d?'<b>'+d.getUTCDate()+'</b><span>'+esc(d.toLocaleDateString("en-US",{month:"short",timeZone:"UTC"}))+"</span>":"<b>\u2014</b>")+'</div><div class="cal-items">'+(dd!=null?'<p class="cal-when">'+(dd===0?"Today":dd===1?"Tomorrow":dd>1?"In "+dd+" days":"Date passed, awaiting confirmation")+"</p>":'<p class="cal-when">'+T("No fixed date","Sin fecha fija")+"</p>")+cats.map(function(ak){var kd=ACAT[ak]||ACAT.other,its=[],seen={},briefs=[],bseen={};
-          cby[ak].forEach(function(c){var en=String(c.w.en||c.w.text),key=calTopic(en)||en.toLowerCase().trim();if(!bseen[c.b.id]){bseen[c.b.id]=1;briefs.push(c.b)}if(seen[key]){seen[key].n++;if(String(seen[key].c.w.en||seen[key].c.w.text).length<en.length&&stOf(c.w)===stOf(seen[key].c.w))seen[key].c=c;return}seen[key]={c:c,n:1};its.push(seen[key])});
-          return '<article class="cal-grp" style="--c:'+kd.col+'"><div class="cal-top"><span class="cal-k">'+esc(kd.label)+'</span><span class="cal-n">'+its.length+" "+(its.length===1?T("thing to watch","punto a vigilar"):T("things to watch","puntos a vigilar"))+'</span></div><ul class="cal-list">'+its.map(function(x){var c=x.c,s=stOf(c.w),cl=s==="observed"?"obs":s==="inconclusive"?"mix":"und";
-            return '<li class="cal-it"><p class="cal-t">'+esc(c.w.text)+(s!=="open"?' <span class="imp '+cl+'">'+esc(S.lang==="es"?({observed:"observado",not_observed:"no observado",inconclusive:"inconcluso"}[s]||s):s.replace("_"," "))+"</span>":"")+"</p>"+((c.w.outcome||c.w.note)?'<p class="note">'+esc(c.w.outcome||c.w.note)+"</p>":"")+"</li>"}).join("")+'</ul><div class="cal-from"><span>'+T("From","Viene de")+'</span>'+briefs.map(function(b){return '<button class="cal-ev" data-open="'+esc(b.id)+'">'+esc(b.title)+"</button>"}).join("")+"</div></article>"}).join("")+"</div></section>";
-      }).join("")+"</div>"})():'<div class="empty">No follow-ups yet.</div>');
+  var U=S.s19||(S.s19={cc:"all",st:"all",n:8,open:{}}),all19=aEvents(),ev=all19.filter(function(e){return e.topic&&(U.cc==="all"||e.cc===U.cc)}),sure=ev.filter(function(e){return e.due&&!e.approx&&dayDiff(e.due)>=0});
+  var end=6-(new Date().getDay()+6)%7,wk=[[],[],[]];sure.forEach(function(e){var dd=dayDiff(e.due);wk[dd<=end?0:dd<=end+7?1:2].push(e)});
+  var tbd=ev.filter(function(e){return !e.due||(e.approx&&dayDiff(e.due)>=0)});
+  var sec=function(t,list,none){return list.length||none?'<section class="s19-sec"><h2>'+t+"</h2>"+(list.length?'<div class="s19-grid">'+list.map(s19Card).join("")+"</div>":'<p class="note">'+none+"</p>")+"</section>":""};
+  var chip=function(k,v,l){return '<button class="chip" data-s19="'+k+"|"+v+'" aria-pressed="'+(U[k]===v)+'">'+l+"</button>"};
+  var fold=function(id,t,body){return '<details class="s19-fold" data-s19o="'+id+'"'+(U.open[id]?" open":"")+"><summary>"+t+"</summary><div>"+body+"</div></details>"};
+  var rest=[],past=[],pk={};
+  checkpoints().forEach(function(c){if(U.cc!=="all"&&s19Cc(c.b)!==U.cc)return;if(stOf(c.w)!=="open"||!c.w.due||dayDiff(c.w.due)>=0)return rest.push(c);
+    var en=s19En(c),k=c.w.due+"|"+(calTopic(en)||en.toLowerCase().trim());if(pk[k]){if(pk[k].bs.indexOf(c.b)<0)pk[k].bs.push(c.b);return}past.push(pk[k]={w:c.w,bs:[c.b]})});
+  past.sort(function(a,b){return a.w.due.localeCompare(b.w.due)});
+  var evBy={};all19.forEach(function(e){if(e.due&&!e.approx&&!e.topic&&dayDiff(e.due)>=0)e.items.forEach(function(c){evBy[c.b.id+"|"+s19En(c)]=e})});
+  var want={all:function(){return true},dated:function(c){return stOf(c.w)==="open"&&!!c.w.due},undated:function(c){return stOf(c.w)==="open"&&!c.w.due},done:function(c){return stOf(c.w)!=="open"}}[U.st];
+  var gs=[],by={};rest.filter(want).forEach(function(c){if(!by[c.b.id]){by[c.b.id]={b:c.b,cs:[]};gs.push(by[c.b.id])}by[c.b.id].cs.push(c)});
+  var CC={co:"Colombia",us:T("United States","Estados Unidos"),ot:T("Other countries","Otros pa\u00edses")},ST={observed:T("It happened","Ya pas\u00f3"),not_observed:T("It did not happen","No pas\u00f3"),inconclusive:T("Not clear","No qued\u00f3 claro")};
+  var list=gs.slice(0,U.n).map(function(g){return '<details class="s19-b" data-s19o="b-'+esc(g.b.id)+'"'+(U.open["b-"+g.b.id]?" open":"")+"><summary>"+esc(g.b.title)+"<small>"+CC[s19Cc(g.b)]+" \u00b7 "+g.cs.length+" "+(g.cs.length===1?T("thing to watch","punto por vigilar"):T("things to watch","puntos por vigilar"))+'</small></summary><div><ul class="s19-ul">'+g.cs.map(function(c){var s=stOf(c.w),e=evBy[c.b.id+"|"+s19En(c)];
+    return "<li><p>"+esc(c.w.text)+'</p><p class="note">'+(s!=="open"?"<b>"+ST[s]+".</b> "+esc(c.w.outcome||""):T("Not known yet","Todav\u00eda no se sabe")+" \u00b7 "+(!c.w.due?T("no date","sin fecha"):s19Approx(c)?T("no exact day","sin d\u00eda exacto")+" ("+s19Month(c.w.due)+")":s19Day(c.w.due)))+"</p>"+(e&&pfPro()?'<button class="linkish s19-add" data-ics="'+esc(e.id)+'">'+T("Add to my calendar","A\u00f1adir a mi calendario")+"</button>":"")+"</li>"}).join("")+"</ul>"+(g.b.private?"":'<button class="linkish" data-open="'+esc(g.b.id)+'">'+T("Read the story","Leer la noticia")+" \u2192</button>")+"</div></details>"}).join("");
+  return '<div class="strip"><h1>'+T("Coming dates","Fechas que vienen")+'</h1><div class="facts"><span>'+T("The days when something comes out that can touch your loans, your savings, your pay or prices.","Los d\u00edas en que sale algo que puede tocar tus cr\u00e9ditos, tus ahorros, tu sueldo o los precios.")+"</span></div></div>"+
+    '<div class="s19-chips" role="group" aria-label="'+T("Country","Pa\u00eds")+'">'+chip("cc","all",T("All","Todo"))+chip("cc","co","Colombia")+chip("cc","us",T("United States","Estados Unidos"))+"</div>"+
+    sec(T("This week","Esta semana"),wk[0],T("No dates of this kind noted for the rest of this week.","No hay fechas de este tipo anotadas para lo que queda de esta semana."))+sec(T("Next week","La pr\u00f3xima semana"),wk[1],T("No dates of this kind noted for next week.","No hay fechas de este tipo anotadas para la pr\u00f3xima semana."))+
+    sec(T("Later","M\u00e1s adelante"),wk[2])+
+    (sure.length?'<p class="row" style="margin-top:18px;flex-wrap:wrap">'+(pfPro()?'<button class="btn" data-ics="all|'+U.cc+'">'+T("Add these dates to my calendar","A\u00f1adir estas fechas a mi calendario")+'</button><span class="note">'+T("Your calendar app reminds you the day before and that morning. Works with Google, Apple and Outlook.","Tu app de calendario te avisa el d\u00eda anterior y esa ma\u00f1ana. Funciona con Google, Apple y Outlook.")+"</span>":proLock("An alert before this date"))+"</p>":"")+
+    sec(T("No exact day yet","Todav\u00eda sin d\u00eda exacto"),tbd)+
+    '<p class="note" style="margin:16px 0 26px">'+T("These dates come from the stories we publish. It is not a complete calendar, and dates can change. They are not predictions.","Estas fechas salen de las noticias que publicamos. No es un calendario completo y las fechas pueden cambiar. No son pron\u00f3sticos.")+"</p>"+
+    (past.length?fold("past",T("Dates that passed and we still have to review","Fechas que ya pasaron y nos falta revisar")+" ("+past.length+")",'<p class="note">'+T("These are things to check, not facts. The date arrived and we have not yet recorded the result with a dated source. That does not mean it happened, nor that it did not.","Son cosas por comprobar, no hechos. La fecha lleg\u00f3 y todav\u00eda no hemos anotado el resultado con una fuente fechada. Eso no quiere decir que haya pasado, ni que no.")+'</p><ul class="s19-ul s19-past">'+past.map(function(p){return "<li><b>"+s19Day(p.w.due)+"</b><div><p>"+esc(p.w.text)+"</p>"+p.bs.map(function(b){return b.private?esc(b.title):'<button class="linkish" data-open="'+esc(b.id)+'">'+esc(b.title)+"</button>"}).join("<br>")+"</div></li>"}).join("")+"</ul>"):"")+
+    fold("list",T("What each story told us to watch","Lo que cada noticia dej\u00f3 por vigilar"),'<p class="note">'+T("Each story ends with what to look at next. We record the result only with a dated source.","Cada noticia termina con lo que hay que mirar despu\u00e9s. Anotamos el resultado solo con una fuente fechada.")+'</p><div class="s19-chips" role="group" aria-label="'+T("Filter","Filtrar")+'">'+chip("st","all",T("All","Todo"))+chip("st","dated",T("With a date","Con fecha"))+chip("st","undated",T("No date","Sin fecha"))+chip("st","done",T("Already reviewed","Ya revisado"))+"</div>"+(list||'<p class="note" style="margin-top:12px">'+T("Nothing here with this filter.","No hay nada con este filtro.")+"</p>")+(gs.length>U.n?'<button class="btn ghost" data-s19="n|'+(U.n+12)+'">'+T("Show more stories","Ver m\u00e1s noticias")+" ("+(gs.length-U.n)+")</button>":""));
 }
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-s19]");if(!t||!S.s19)return;var p=t.dataset.s19.split("|"),n=S.s19.n;if(p[0]==="n")S.s19.n=+p[1];else{S.s19[p[0]]=p[1];S.s19.n=8}render();
+  var f=p[0]==="n"?document.querySelectorAll(".s19-b>summary")[n]:document.querySelector('[data-s19="'+t.dataset.s19+'"]');if(f)f.focus({preventScroll:true})});
+document.addEventListener("toggle",function(e){var k=e.target.dataset&&e.target.dataset.s19o;if(k&&S.s19)S.s19.open[k]=e.target.open},true);
 /* ---------- In your numbers: measured moves x amounts the reader entered. Arithmetic only, done on this page. ---------- */
 var KINDS={
   usd_pay:{driver:"USDCOP",market:"usdcop",label:"Yearly payments in dollars (imports, travel, study)",label_es:"Pagos en d\u00f3lares al a\u00f1o (importaciones, viajes, estudio)",per:"a year, in pesos",per_es:"al a\u00f1o, en pesos",assume:"you buy dollars at a rate that moved like the official exchange rate",assume_es:"compras los d\u00f3lares a una tasa que se movi\u00f3 igual que la TRM",limit:"Your bank, card or exchange office rate is not the TRM, and the rate moves every day.",limit_es:"La tasa de tu banco, tarjeta o casa de cambio no es la TRM, y la tasa cambia cada d\u00eda."},
@@ -1945,44 +1976,86 @@ var ACAT={
  other:{label:"Follow-up",col:"#6B6B70",why:"A development the briefs are tracking. It will be marked as observed or not with a dated source.",moves:[]}
 };
 function aKind(t){t=String(t);if(/Banco de la Rep|\bBoard\b|directors voting|Ecopetrol|FEPC|November inflation, due in December|\bDANE\b|Colcap|pesos\b|\bTRM\b/i.test(t))return"colombia";if(/\bEIA\b|crude|Brent|WTI|\boil\b/i.test(t))return"energy";if(/\bCPI\b|\bPPI\b|inflation/i.test(t)&&!/meeting|minutes/i.test(t))return"inflation";if(/minutes|FOMC|\bFed\b|Committee|federal funds|target range|dissent/i.test(t))return"fed";if(/reports .*results|earnings/i.test(t))return"earnings";return"other"}
-function aTitle(k,items){
-  var t=items.map(function(c){return c.w.en||c.w.text}).join(" ");
-  if(k==="colombia")return /Ecopetrol|FEPC/i.test(t)?"Ecopetrol: next report":/GDP/i.test(t)?"Colombia GDP report (DANE)":/Colcap/i.test(t)?"Colombian stocks (Colcap)":/pesos|TRM/i.test(t)?"The dollar in pesos":/inflation/i.test(t)?"Colombia inflation report (IPC)":"Banco de la Rep\u00fablica rate decision";
-  if(k==="fed")return /minutes/i.test(t)?"Fed minutes from the October meeting":"Federal Reserve rate decision";
-  if(k==="inflation")return /\bCPI\b/.test(t)?"US consumer inflation report (CPI)":"US producer prices report (PPI)";
-  if(k==="earnings"){var m=t.match(/([A-Z][A-Za-z&.]+(?: [A-Z][A-Za-z&.]+)?) reports/);return (m?m[1]:"Company")+" quarterly results"}
-  if(k==="energy")return "Official oil price data (EIA)";
-  return items[0].w.text;
+/* Topics a person in Colombia or the US feels directly. Each "w" (why) restates ACAT, the glossary or the story itself; no new facts.
+   id is also the reminder's UID; "one" = a single release or decision, so nearby conflicting dates are the same event. */
+var S19T=[
+ {id:"wagefin",cc:"co",kind:"other",undated:1,re:/minimum wage decision|Setting of the 20\d\d minimum wage|consensus on the 20\d\d adjustment/i,t:["Minimum wage: final decision","Salario m\u00ednimo: decisi\u00f3n final"],w:["The size of the increase decides how much purchasing power minimum-wage workers keep, and it changes what employers pay.","De cu\u00e1nto suba depende el poder de compra de quien gana el m\u00ednimo, y cambia lo que paga quien emplea."]},
+ {id:"wagedl",cc:"co",kind:"other",re:/proposals by employers|deadline for an agreement/i,t:["Minimum wage: first deadline to agree","Salario m\u00ednimo: primer plazo para un acuerdo"],w:["The size of the increase decides how much purchasing power minimum-wage workers keep, and it changes what employers pay.","De cu\u00e1nto suba depende el poder de compra de quien gana el m\u00ednimo, y cambia lo que paga quien emplea."]},
+ {id:"wage",cc:"co",kind:"other",re:/wage (talks|negotiation)|Wage and Labor Policy/i,t:["Minimum wage: the talks continue","Salario m\u00ednimo: sigue la negociaci\u00f3n"],w:["The size of the increase decides how much purchasing power minimum-wage workers keep, and it changes what employers pay.","De cu\u00e1nto suba depende el poder de compra de quien gana el m\u00ednimo, y cambia lo que paga quien emplea."]},
+ {id:"usury",cc:"co",kind:"other",undated:1,re:/Next usury rate/i,t:["Next usury rate (the legal ceiling on loan interest)","Pr\u00f3xima tasa de usura (el tope legal de inter\u00e9s)"],w:["It limits the interest you can be charged on a loan.","Limita el inter\u00e9s que te pueden cobrar en un cr\u00e9dito."]},
+ {id:"colombia",cc:"co",kind:"colombia",one:1,auth:/banrep\.gov\.co/,re:/Banco de la Rep|BanRep|\bBoard\b|directors voting/i,t:["Banco de la Rep\u00fablica decides its interest rate","El Banco de la Rep\u00fablica decide su tasa de inter\u00e9s"],w:["That rate influences loan and deposit rates across the economy.","Esa tasa influye en las tasas de cr\u00e9ditos y dep\u00f3sitos de toda la econom\u00eda."]},
+ {id:"cocpi",cc:"co",kind:"colombia",one:1,auth:/dane\.gov\.co/,re:/inflation|\bCPI\b|\bIPC\b/i,t:["Colombia inflation (IPC)","Inflaci\u00f3n de Colombia (IPC)"],w:["Inflation is the general rise in prices: it reduces what each peso can buy.","La inflaci\u00f3n es el aumento general de los precios: reduce lo que puedes comprar con cada peso."]},
+ {id:"cogdp",cc:"co",kind:"colombia",one:1,auth:/dane\.gov\.co/,re:/\bGDP\b/,t:["Colombia's economic growth (GDP)","Crecimiento de la econom\u00eda de Colombia (PIB)"],w:["Peso rates, the dollar in pesos and Colombian stocks tend to react.","Las tasas en pesos, el d\u00f3lar en pesos y las acciones colombianas suelen reaccionar."]},
+ {id:"jobs",cc:"us",kind:"other",one:1,auth:/bls\.gov/,re:/\bjobs report|nonfarm|payrolls/i,t:["US jobs report","Informe de empleo de EE. UU."],w:["Maximum employment is one of the goals the US central bank (the Fed) has when it sets interest rates.","El m\u00e1ximo empleo es uno de los objetivos del banco central de EE. UU. (la Fed) cuando fija las tasas de inter\u00e9s."]},
+ {id:"fed",cc:"us",kind:"fed",one:1,auth:/federalreserve\.gov/,re:/\bFed\b.*(decision|meeting|raises|cuts|holds)|Federal Reserve decision|\bCommittee (raises|cuts|holds|lowers|changes)|dissents/i,t:["The US central bank (the Fed) decides interest rates","El banco central de EE. UU. (la Fed) decide las tasas de inter\u00e9s"],w:["Rates, the dollar and stocks often react within minutes.","Las tasas, el d\u00f3lar y las acciones suelen reaccionar en minutos."]},
+ {id:"pce",cc:"us",kind:"inflation",one:1,auth:/bea\.gov/,re:/\bPCE\b|Personal Income and Outlays/i,t:["US inflation, the PCE measure","Inflaci\u00f3n de EE. UU., medida PCE"],w:["A figure above what was expected tends to push interest rates up; below, the opposite.","Un dato por encima de lo esperado tiende a subir las tasas de inter\u00e9s; por debajo, lo contrario."]},
+ {id:"inflation",cc:"us",kind:"inflation",one:1,auth:/bls\.gov/,re:/\bCPI\b|consumer price/i,t:["US consumer inflation (CPI)","Inflaci\u00f3n al consumidor de EE. UU. (CPI)"],w:["A figure above what was expected tends to push interest rates up; below, the opposite.","Un dato por encima de lo esperado tiende a subir las tasas de inter\u00e9s; por debajo, lo contrario."]}
+];
+function s19EnW(c){var a=c.b.__en&&c.b.__en.watch,i=(c.b.watch||[]).indexOf(c.w);return (a&&a[i])||c.w}
+function s19En(c){return String(s19EnW(c).text)}
+function s19Cc(b){var r=String(b.region||"");return /^Colombia/.test(r)?"co":/^US\b/.test(r)?"us":"ot"}
+function s19Topic(c){
+  var t=s19En(c),cc=s19Cc(c.b);
+  if(/minutes|^eurozone|\bFrance|\bUK\b|\bONS\b|Japan|\bBOJ\b|Tokyo|China/i.test(t))return null;
+  return S19T.filter(function(x){return x.re.test(t)&&(!!c.w.due||!!x.undated)&&(x.cc==="co"?cc==="co":cc==="us"||(cc==="ot"&&(x.id==="fed"||x.id==="jobs"&&/\bUS\b|U\.S\./.test(t))))})[0]||null;
 }
+/* A due date is only a placeholder when the story says so, or when it is a month end the text never names. */
+function s19Approx(c){
+  var w=s19EnW(c),x=String(w.text)+" "+(w.note||""),d=c.w.due;if(!d)return false;
+  if(/date is approximate|by month end|due in [A-Z][a-z]+\b(?! \d)|end of 20\d\d|first (quarter|two months) of/i.test(x))return true;
+  var n=new Date(d+"T12:00:00Z");return new Date(+n+864e5).getUTCDate()===1&&!new RegExp("\\b"+n.getUTCDate()+"\\b").test(x);
+}
+function s19Fmt(d,o){o.timeZone="UTC";return esc(new Date(d+"T12:00:00Z").toLocaleDateString(S.lang==="es"?"es-CO":"en-US",o))}
+function s19Day(d){return s19Fmt(d,{day:"numeric",month:"short"})}
+function s19Month(d){return s19Fmt(d,{month:"long",year:"numeric"})}
+/* 3 = the story reads the authority's own page; 2 = it cites the authority's calendar; 1 = press; 0 = placeholder date. */
+function s19Rank(c,t){return s19Approx(c)?0:t&&t.auth&&t.auth.test((c.b.source||{}).url||"")?3:/calendar schedules|report page lists/.test(s19EnW(c).note||"")?2:1}
 function aEvents(){
   var g={},order=[];
-  checkpoints().forEach(function(c){if(!c.w.due||stOf(c.w)!=="open"||c.b.private||dayDiff(c.w.due)>60)return;var k=aKind(c.w.en||c.w.text),key=c.w.due+"|"+k+(k==="colombia"?"|"+aTitle(k,[c]):"");if(!g[key]){g[key]={due:c.w.due,kind:k,items:[]};order.push(key)}g[key].items.push(c)});
-  return order.map(function(k){var e=g[k],seen={};e.items=e.items.filter(function(c){var x=String(c.w.text).toLowerCase().replace(/[^a-z0-9]+/g," ").split(" ").slice(0,4).join(" ");if(seen[x])return false;seen[x]=1;return true});e.title=aTitle(e.kind,e.items);return e}).sort(function(a,b){return a.due.localeCompare(b.due)});
+  checkpoints().forEach(function(c){
+    if(stOf(c.w)!=="open"||c.b.private||(c.w.due&&dayDiff(c.w.due)>60))return;
+    var t=s19Topic(c);if(!c.w.due&&!t)return;
+    var en=s19En(c),k=t?t.kind:aKind(en);if(!t&&s19Cc(c.b)==="ot"&&k!=="energy"&&k!=="earnings")k="other";
+    var key=c.w.due+"|"+(t?t.id:calTopic(en)||en.toLowerCase().trim());
+    if(!g[key]){g[key]={due:c.w.due||"",kind:k,cc:t?t.cc:s19Cc(c.b),topic:t,items:[],alt:[]};order.push(g[key])}g[key].items.push(c)});
+  order.forEach(function(e){e.rank=Math.max.apply(null,e.items.map(function(c){return s19Rank(c,e.topic)}));e.approx=!!e.due&&e.rank===0});
+  /* Same release with dates up to three days apart: show one (official source first, then the most repeated) and say so. */
+  order.slice().sort(function(a,b){return b.rank-a.rank||b.items.length-a.items.length}).forEach(function(e,i,s){if(e.gone||!e.due||!e.topic||!e.topic.one)return;
+    s.slice(i+1).forEach(function(o){if(!o.gone&&o.topic===e.topic&&o.due&&Math.abs(dayDiff(o.due)-dayDiff(e.due))<=3){o.gone=1;e.alt.push(o.due);e.items=e.items.concat(o.items)}})});
+  return order.filter(function(e){return !e.gone}).map(function(e){
+    var seen={};e.items.sort(function(a,b){return s19Rank(b,e.topic)-s19Rank(a,e.topic)});
+    e.items=e.items.filter(function(c){var en=s19En(c),x=calTopic(en)||en.toLowerCase().trim();if(seen[x])return false;seen[x]=1;return true});
+    e.title=e.topic?T(e.topic.t[0],e.topic.t[1]):e.items[0].w.text;e.why=e.topic?T(e.topic.w[0],e.topic.w[1]):e.kind==="other"?T("A date our stories are following.","Una fecha que siguen nuestras noticias."):"";
+    e.id=e.due+"|"+(e.topic?e.topic.id:s19En(e.items[0]).toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,32));return e;
+  }).sort(function(a,b){return (a.due||"9").localeCompare(b.due||"9")});
+}
+function s19Card(e){
+  var dd=e.due?dayDiff(e.due):null,ok=e.due&&!e.approx,src=e.items[0].b.source||{},url=safeUrl(src.url),nm=url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(src.name)+"</a>":esc(src.name||"");
+  var from=!ok?T("Our stories give no confirmed day. Source: ","Nuestras noticias no dan un d\u00eda confirmado. Fuente: "):e.rank===3?T("Date from a story based on the official source: ","Fecha de una noticia basada en la fuente oficial: "):e.rank===2?T("Date from the official calendar, as cited in our story. Source: ","Fecha del calendario oficial, citado en nuestra noticia. Fuente: "):T("Date reported by the press: ","Fecha que da la prensa: ");
+  var alts=e.alt.map(s19Day).join(", "),alt=alts?'<p class="s19-src">'+T("Another of our stories notes "+alts+" for this. We show "+(e.rank>1?"the date from the story based on the official source.":"the best supported date."),"Otra de nuestras noticias anota "+alts+" para esto. Mostramos "+(e.rank>1?"la de la noticia basada en la fuente oficial.":"la fecha mejor respaldada."))+"</p>":"";
+  return '<article class="s19-ev"><div class="s19-top">'+(ok?'<span class="s19-d"><span>'+s19Fmt(e.due,{weekday:"short"})+"</span><b>"+(+e.due.slice(8))+"</b><span>"+s19Fmt(e.due,{month:"short"})+"</span></span>":'<span class="s19-d tbd">'+(e.due?s19Fmt(e.due,{month:"short"}):T("No date","Sin fecha"))+"</span>")+
+    '<div><span class="s19-k">'+(e.cc==="co"?"Colombia":T("United States","Estados Unidos"))+(ok?" \u00b7 "+(dd===0?T("today","hoy"):dd===1?T("tomorrow","ma\u00f1ana"):T("in "+dd+" days","en "+dd+" d\u00edas")):"")+"</span><h3>"+esc(e.title)+'</h3></div></div><p class="s19-why">'+esc(e.why)+"</p>"+(ok&&e.rank<2?'<p class="s19-src">'+T("Date reported by the press, not checked against an official calendar.","Fecha que da la prensa, sin comprobar en un calendario oficial.")+"</p>":"")+
+    "<details><summary>"+T("What to look at and the source","Qu\u00e9 mirar y la fuente")+'</summary><p class="s19-src" style="margin:0 0 10px">'+T("To be checked that day. These are not facts yet:","Por comprobar ese d\u00eda. Todav\u00eda no son hechos:")+'</p><ul class="s19-ul">'+e.items.map(function(c){return '<li><button class="linkish" data-open="'+esc(c.b.id)+'">'+esc(c.w.text)+"</button></li>"}).join("")+'</ul><p class="s19-src">'+from+nm+"</p>"+alt+"</details>"+
+    (ok?(pfPro()?'<button class="linkish s19-add" data-ics="'+esc(e.id)+'">'+T("Add to my calendar","A\u00f1adir a mi calendario")+"</button>":proLock("An alert before this date")):"")+"</article>";
 }
 /* Calendar alerts without a server: an .ics file with reminders the day before and the morning of each date. */
-function icsEsc(t){return String(t||"").replace(/\\/g,"\\\\").replace(/;/g,"\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n")}
+function icsEsc(t){return String(t||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n")}
 function icsFile(evs){
   var now=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//SignalPoint//Calendar//"+(S.lang==="es"?"ES":"EN"),"CALSCALE:GREGORIAN","METHOD:PUBLISH"];
   evs.forEach(function(e){var c=ACAT[e.kind]||{},d=e.due.replace(/-/g,""),nx=new Date(Date.parse(e.due+"T12:00:00Z")+864e5).toISOString().slice(0,10).replace(/-/g,"");
-    var desc=(c.why||"")+"\n\n"+e.items.slice(0,3).map(function(x){return "- "+x.w.text}).join("\n")+"\n\n"+T("Read it on SignalPoint: ","L\u00e9elo en SignalPoint: ")+"https://martinfgaleano-crypto.github.io/signalpoint/#calendar";
-    L.push("BEGIN:VEVENT","UID:"+d+"-"+e.kind+"@signalpoint","DTSTAMP:"+now,"DTSTART;VALUE=DATE:"+d,"DTEND;VALUE=DATE:"+nx,"SUMMARY:"+icsEsc("SignalPoint \u00b7 "+((S.lang==="es"&&typeof UI_ES!=="undefined"&&UI_ES[e.title])||e.title)),"DESCRIPTION:"+icsEsc(desc),
+    var desc=(e.why||c.why||"")+"\n\n"+(e.items.length?T("To be checked that day:","Por comprobar ese d\u00eda:")+"\n":"")+e.items.slice(0,3).map(function(x){return "- "+x.w.text}).join("\n")+"\n\n"+T("Read it on SignalPoint: ","L\u00e9elo en SignalPoint: ")+"https://martinfgaleano-crypto.github.io/signalpoint/#checkpoints";
+    L.push("BEGIN:VEVENT","UID:"+d+"-"+(e.id?e.id.split("|")[1]:e.kind)+"@signalpoint","DTSTAMP:"+now,"DTSTART;VALUE=DATE:"+d,"DTEND;VALUE=DATE:"+nx,"SUMMARY:"+icsEsc("SignalPoint \u00b7 "+((S.lang==="es"&&typeof UI_ES!=="undefined"&&UI_ES[e.title])||e.title)),"DESCRIPTION:"+icsEsc(desc),
       "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(e.title),"TRIGGER:-PT15H","END:VALARM","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(e.title),"TRIGGER:PT8H","END:VALARM","END:VEVENT")});
-  L.push("END:VCALENDAR");return L.join("\r\n");
+  /* RFC 5545: lines over 75 bytes are folded. */
+  L.push("END:VCALENDAR");return L.map(function(l){return unescape(encodeURIComponent(l)).length<=75?l:l.match(/(?:[\ud800-\udbff][\udc00-\udfff]|[\s\S]){1,24}/g).join("\r\n ")}).join("\r\n");
 }
 function icsDownload(key){
-  var ev=aEvents(),pick=key==="all"?ev.filter(function(e){return dayDiff(e.due)>=0}):ev.filter(function(e){return e.due+"|"+e.kind===key});if(!pick.length)return;
-  try{var blob=new Blob([icsFile(pick)],{type:"text/calendar;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=key==="all"?"signalpoint-fechas.ics":"signalpoint-"+pick[0].due+".ics";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);track("ics");toast(T("Calendar file downloaded. Open it to add the dates.","Archivo de calendario descargado. \u00c1brelo para a\u00f1adir las fechas."))}catch(x){}
+  var ev=aEvents(),cc=key.indexOf("all|")===0?key.slice(4):"",pick=ev.filter(function(e){return e.due&&!e.approx&&dayDiff(e.due)>=0&&(cc?e.topic&&(cc==="all"||e.cc===cc):e.id===key)});if(!pick.length)return;
+  try{var blob=new Blob([icsFile(pick)],{type:"text/calendar;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=cc?"signalpoint-fechas.ics":"signalpoint-"+pick[0].due+".ics";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);track("ics");toast(T("Calendar file downloaded. Open it to add the dates.","Archivo de calendario descargado. \u00c1brelo para a\u00f1adir las fechas."))}catch(x){}
 }
 function mAhead(){
-  var ev=aEvents();if(!ev.length)return"";
-  var first=dayDiff(ev[0].due),lastD=dayDiff(ev[ev.length-1].due),span=Math.max(1,lastD-Math.min(0,first)),base=Math.min(0,first);
-  var dates={};ev.forEach(function(e){(dates[e.due]=dates[e.due]||[]).push(e)});
-  var line='<div class="atl" aria-hidden="true"><div class="atl-bar"></div><span class="atl-now" style="left:0%">Today</span>'+Object.keys(dates).map(function(d){var x=(dayDiff(d)-base)/span*100,dd=new Date(d+"T12:00:00Z");return '<span class="atl-pt'+(Object.keys(dates).indexOf(d)%2?" hi":"")+'" style="left:'+x.toFixed(1)+'%">'+dates[d].map(function(e){return '<i style="background:'+ACAT[e.kind].col+'"></i>'}).join("")+'<em>'+esc(dd.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"}))+"</em></span>"}).join("")+"</div>";
-  var legend='<div class="alg">'+Object.keys(ACAT).filter(function(k){return ev.some(function(e){return e.kind===k})}).map(function(k){return '<span><i style="background:'+ACAT[k].col+'"></i>'+esc(ACAT[k].label)+"</span>"}).join("")+"</div>";
-  return '<section class="ahead" aria-labelledby="ah-h"><div class="heat-head"><h2 id="ah-h">What is coming</h2>'+legend+"</div>"+line+'<div class="ahead-grid">'+ev.map(function(e){
-    var c=ACAT[e.kind],dd=dayDiff(e.due),d=new Date(e.due+"T12:00:00Z"),when=dd===0?"Today":dd===1?"Tomorrow":dd>1?"In "+dd+" days":"Date passed, awaiting confirmation";
-    var mv=c.moves.filter(function(id){return S.markets[id]}).map(function(id){return '<button class="amv" data-market="'+esc(id)+'">'+esc(S.markets[id].name)+"</button>"}).join("");
-    return '<article class="aev" style="--c:'+c.col+'"><div class="aev-top"><span class="aev-d"><b>'+d.getUTCDate()+"</b>"+esc(d.toLocaleDateString("en-US",{month:"short",timeZone:"UTC"}))+'</span><div><span class="aev-k">'+esc(c.label)+'</span><h3>'+esc(e.title)+'</h3><span class="aev-w">'+esc(when)+'</span></div></div><p class="aev-why">'+esc(c.why)+'</p>'+(mv?'<p class="aev-h">Can move</p><div class="amvs">'+mv+"</div>":"")+'<details class="aev-more"><summary>What the news is watching for ('+Math.min(3,e.items.length)+')</summary><ul>'+e.items.slice(0,3).map(function(x){return '<li><button class="linkish" data-open="'+esc(x.b.id)+'">'+esc(x.w.text)+"</button></li>"}).join("")+'</ul></details><div class="aev-alert">'+((typeof pfPro==="function"&&pfPro())?'<button class="btn ghost" data-ics="'+esc(e.due+"|"+e.kind)+'">'+T("Add to my calendar","A\u00f1adir a mi calendario")+"</button>":proLock("An alert before this date")+"<span>Alert me before this date</span>")+'</div></article>'}).join("")+'</div>'+((typeof pfPro==="function"&&pfPro())?'<p class="row" style="margin-top:12px"><button class="btn ghost" data-ics="all">'+T("Add all these dates to my calendar","A\u00f1adir todas estas fechas a mi calendario")+'</button><span class="note">'+T("Your calendar app reminds you the day before and the morning of each date. Works with Google, Apple and Outlook.","Tu app de calendario te avisa el d\u00eda anterior y la ma\u00f1ana de cada fecha. Funciona con Google, Apple y Outlook.")+"</span></p>":"")+'<p class="note" style="margin-top:12px">These are scheduled dates and open questions, not predictions. Each is closed later with a dated source.</p></section>';
+  var ev=aEvents().filter(function(e){return e.topic&&e.due&&!e.approx&&dayDiff(e.due)>=0}).slice(0,3);if(!ev.length)return"";
+  return '<section class="ahead" aria-labelledby="ah-h"><h2 id="ah-h">'+T("Coming dates","Fechas que vienen")+'</h2><div class="s19-grid">'+ev.map(s19Card).join("")+'</div><p class="row" style="margin-top:14px"><button class="btn ghost" data-view="checkpoints">'+T("See all the dates","Ver todas las fechas")+'</button></p><p class="note">'+T("Dates taken from the stories we publish. They can change, and they are not predictions.","Fechas tomadas de las noticias que publicamos. Pueden cambiar y no son pron\u00f3sticos.")+"</p></section>";
 }
 /* ---------- Plans: what is free, what Pro adds. Nothing is sold yet. ---------- */
 var WAITLIST_URL="";
