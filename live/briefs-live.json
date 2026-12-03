@@ -1,6 +1,122 @@
 {
  "briefs": [
   {
+   "id": "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no",
+   "title": "ADP: US private employers added 76,000 jobs in November, 1,000 above consensus",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-02",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+   },
+   "summary": "ADP reported that US private-sector employment rose by 76,000 in November, up from a downwardly revised 67,000 in October and 1,000 above the Dow Jones consensus. Education and health services led with 40,000 jobs, followed by leisure and hospitality (18,000), financial activities (13,000) and construction (12,000). Professional and business services and manufacturing each lost 5,000 jobs, and natural resources and mining lost 4,000. ADP said base pay rose 3.3% from a year earlier and gross pay rose 4.8%, both up 0.1 percentage point.",
+   "actors": [
+    {
+     "name": "Education and health services employers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The sector led November hiring with 40,000 new jobs, according to ADP."
+    },
+    {
+     "name": "Manufacturing and professional and business services",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each sector lost 5,000 jobs in November in the ADP data."
+    },
+    {
+     "name": "Large companies (more than 500 workers)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Job gains tilted away from large firms, which added just 13,000 positions."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Officials have described the jobs picture as solid and have shifted their attention to inflation, which has been above the 2% target for about 5½ years."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BLS November nonfarm payrolls release, with consensus at 86,000 jobs",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the BLS headline figure with the 86,000 consensus and with ADP's 76,000."
+    },
+    {
+     "text": "US unemployment rate in the BLS report, expected to hold at 4.1%",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the November unemployment rate in the BLS release against the 4.1% expectation."
+    },
+    {
+     "text": "Next ADP report and any revision to the November figure",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the 76,000 estimate is revised in ADP's next monthly release."
+    }
+   ],
+   "unknowns": [
+    "Will the BLS payrolls count confirm the pace shown by ADP?",
+    "Will the low-fire, low-hire pattern persist, given that hiring remains below prior trends?",
+    "Will wage growth stay modest enough not to add to inflation pressure?"
+   ],
+   "tags": [
+    "ADP",
+    "US jobs",
+    "private payrolls",
+    "labor market",
+    "Federal Reserve",
+    "wages"
+   ],
+   "es": {
+    "title": "ADP: empleadores privados de EE. UU. sumaron 76.000 empleos en noviembre, 1.000 más que el consenso",
+    "summary": "ADP informó que el empleo del sector privado de EE. UU. aumentó en 76.000 en noviembre, frente a 67.000 en octubre (revisado a la baja) y 1.000 por encima del consenso de Dow Jones. Educación y servicios de salud lideraron con 40.000 empleos, seguidos por ocio y hostelería (18.000), actividades financieras (13.000) y construcción (12.000). Servicios profesionales y empresariales y manufactura perdieron 5.000 empleos cada uno, y recursos naturales y minería perdió 4.000. ADP indicó que el salario base subió 3,3 % anual y el salario bruto 4,8 %, ambos 0,1 punto porcentual más que en la lectura previa.",
+    "actors": [
+     {
+      "name": "Empleadores de educación y servicios de salud",
+      "reason": "El sector lideró la contratación de noviembre con 40.000 empleos nuevos, según ADP."
+     },
+     {
+      "name": "Manufactura y servicios profesionales y empresariales",
+      "reason": "Cada sector perdió 5.000 empleos en noviembre según los datos de ADP."
+     },
+     {
+      "name": "Grandes empresas (más de 500 trabajadores)",
+      "reason": "Las ganancias de empleo se inclinaron lejos de las grandes empresas, que sumaron solo 13.000 puestos."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Sus funcionarios han descrito el panorama laboral como sólido y han centrado su atención en la inflación, que lleva unos 5,5 años por encima de la meta de 2 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del BLS de nóminas no agrícolas de noviembre, con consenso de 86.000 empleos",
+      "note": "Comparar la cifra del BLS con el consenso de 86.000 y con los 76.000 de ADP."
+     },
+     {
+      "text": "Tasa de desempleo de EE. UU. en el informe del BLS, que se espera se mantenga en 4,1 %",
+      "note": "Verificar la tasa de desempleo de noviembre en el reporte del BLS frente a la expectativa de 4,1 %."
+     },
+     {
+      "text": "Próximo informe de ADP y posible revisión de la cifra de noviembre",
+      "note": "Revisar si la estimación de 76.000 se modifica en la próxima publicación mensual de ADP."
+     }
+    ],
+    "unknowns": [
+     "¿Confirmará el conteo de nóminas del BLS el ritmo que muestra ADP?",
+     "¿Persistirá el patrón de pocos despidos y pocas contrataciones, con la contratación por debajo de las tendencias previas?",
+     "¿Seguirá el crecimiento salarial siendo lo bastante moderado para no añadir presión inflacionaria?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
    "title": "Markets await eurozone November CPI as traders price in Fed and ECB rate hikes",
    "category": "Macro data",
@@ -3360,7 +3476,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-02T09:12:47.642365+00:00",
+ "updatedAt": "2026-12-03T13:39:09.340022+00:00",
  "retracted": [
   "2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-"
  ],
@@ -4182,14 +4298,38 @@
      "Qué cambiaría la lectura"
     ]
    }
+  },
+  "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no": {
+   "tease": "ADP's 76,000 private jobs for November is a steady, modest gain, just 1,000 above consensus and up from a downwardly revised 67,000 in October. Hiring is concentrated in healthcare and hospitality, while manufacturing and professional services shrank. Pay growth edged up 0.1 point to 3.3% for base pay. The picture is stable rather than strong.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the BLS count on Friday lands near the 86,000 consensus with unemployment at 4.1%, the low-fire, low-hire reading tends to hold and the Fed's focus stays on inflation. If it comes in well below ADP's 76,000, concern about weakening hiring tends to grow. A much stronger print would tend to shift attention back to wages."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [],
+   "checked": 20,
+   "es": {
+    "tease": "Los 76.000 empleos privados de noviembre según ADP muestran un avance estable y modesto: 1.000 por encima del consenso y más que los 67.000 de octubre, revisados a la baja. La contratación se concentra en salud y hostelería, mientras manufactura y servicios profesionales retrocedieron. El salario base subió 0,1 punto, a 3,3 %. El panorama es estable, no fuerte.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el dato del BLS del viernes queda cerca del consenso de 86.000 y el desempleo en 4,1 %, la lectura de pocos despidos y pocas contrataciones tiende a mantenerse y la Fed seguiría centrada en la inflación. Si resulta muy inferior a los 76.000 de ADP, tendería a crecer la preocupación por una contratación débil. Un dato mucho más fuerte devolvería la atención a los salarios."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
   }
  },
  "track": {
-  "open": 3,
-  "closed": 1,
-  "held": 0,
-  "expected": 66,
-  "updatedAt": "2026-12-02",
+  "open": 0,
+  "closed": 4,
+  "held": 3,
+  "expected": 67,
+  "updatedAt": "2026-12-03",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -4201,6 +4341,39 @@
     "realized": 0.98,
     "held": false,
     "closedOn": "2026-12-01"
+   },
+   {
+    "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
+    "event": "colo_jump",
+    "asset": "colo",
+    "h": 5,
+    "dir": "up",
+    "share": 64,
+    "realized": 5.68,
+    "held": true,
+    "closedOn": "2026-12-01"
+   },
+   {
+    "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
+    "event": "colo_jump",
+    "asset": "ec",
+    "h": 5,
+    "dir": "up",
+    "share": 68,
+    "realized": 4.72,
+    "held": true,
+    "closedOn": "2026-12-01"
+   },
+   {
+    "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
+    "event": "colo_jump",
+    "asset": "brent",
+    "h": 5,
+    "dir": "up",
+    "share": 69,
+    "realized": 8.7,
+    "held": true,
+    "closedOn": "2026-11-30"
    }
   ]
  }

@@ -1,0 +1,867 @@
+{
+ "generatedAt": "2026-12-03T13:35:56.539664+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "Federal Reserve": "1 (first date: Tue, 1 Dec 2026 21:00:00 GMT)",
+  "US Bureau of Labor Statistics": "error: <HTTPError 403: 'Forbidden'>",
+  "US Energy Information Administration": "3 (first date: Wed, 2 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-03 13:00:00)",
+  "Portafolio": "10 (first date: 2026-12-03T08:20:49-05:00)",
+  "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Wed, 02 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Wed, 02 Dec 2026 13:15:00 -0500)",
+  "US Census Bureau (economic indicators)": "1 (first date: Tue, 01 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "9 (first date: Thu, 03 Dec 2026 02:44:30 GMT)",
+  "CNBC Finance": "7 (first date: Thu, 03 Dec 2026 12:00:01 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-02-bea-real-gdp-rose-in-2-131-us-counties-and-fell-",
+   "title": "BEA: Real GDP rose in 2,131 US counties and fell in 947 in 2025",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-02",
+   "evidence": "A",
+   "source": {
+    "name": "US Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+   },
+   "summary": "BEA estimates that real GDP increased in 2,131 US counties, decreased in 947 and was unchanged in 37 in 2025. The change ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS. Personal income in current dollars increased in 3,087 counties and decreased in 28, with changes from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS. The release also revised county GDP estimates for 2013 through 2024 and personal income estimates for 2009 through 2024.",
+   "actors": [
+    {
+     "name": "Counties with real GDP growth in 2025",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "BEA reports that real GDP rose in 2,131 counties, with a top increase of 127.2 percent in Esmeralda County, NV."
+    },
+    {
+     "name": "Counties with real GDP declines in 2025",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Real GDP fell in 947 counties, with the largest decline of 32.4 percent in Haskell County, KS."
+    },
+    {
+     "name": "Haskell County, KS",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "It had the largest real GDP decline (32.4 percent) and the largest personal income decline (16.9 percent) among counties cited."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BEA releases 2026 GDP and personal income by county statistics, which will supersede the 2025 data",
+     "due": "2027-12-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BEA's news release schedule and the CAGDP1 and CAINC1 tables in its Interactive Data Application."
+    },
+    {
+     "text": "Further revisions to the 2025 county figures in the next annual update",
+     "due": "2027-12-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare 2025 values in the new release with those in the archived December 2, 2026 release."
+    }
+   ],
+   "unknowns": [
+    "What drove the extreme swings in Esmeralda County, NV, and Haskell County, KS, which the release does not explain?",
+    "Which industries accounted for the county-level gains and declines in real GDP?",
+    "How large were the revisions to earlier years compared with previously published estimates?"
+   ],
+   "tags": [
+    "BEA",
+    "county GDP",
+    "personal income",
+    "US regional data",
+    "2025"
+   ],
+   "es": {
+    "title": "BEA: el PIB real subió en 2.131 condados de EE. UU. y cayó en 947 en 2025",
+    "summary": "La BEA estima que el PIB real aumentó en 2.131 condados de EE. UU., disminuyó en 947 y no cambió en 37 durante 2025. La variación fue desde un aumento de 127,2 % en el condado de Esmeralda (NV) hasta una caída de 32,4 % en el condado de Haskell (KS). El ingreso personal en dólares corrientes aumentó en 3.087 condados y disminuyó en 28, con variaciones desde un alza de 49,5 % en el condado de Cochran (TX) hasta una caída de 16,9 % en el de Haskell (KS). La publicación también revisó las estimaciones del PIB por condado de 2013 a 2024 y las del ingreso personal de 2009 a 2024.",
+    "actors": [
+     {
+      "name": "Condados con crecimiento del PIB real en 2025",
+      "reason": "La BEA reporta que el PIB real subió en 2.131 condados, con un aumento máximo de 127,2 % en el condado de Esmeralda (NV)."
+     },
+     {
+      "name": "Condados con caídas del PIB real en 2025",
+      "reason": "El PIB real cayó en 947 condados, con la mayor disminución, de 32,4 %, en el condado de Haskell (KS)."
+     },
+     {
+      "name": "Condado de Haskell (KS)",
+      "reason": "Registró la mayor caída del PIB real (32,4 %) y la mayor caída del ingreso personal (16,9 %) entre los condados citados."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La BEA publica las estadísticas de PIB e ingreso personal por condado de 2026, que reemplazarán los datos de 2025",
+      "note": "Revisar el calendario de publicaciones de la BEA y las tablas CAGDP1 y CAINC1 de su aplicación de datos interactivos."
+     },
+     {
+      "text": "Posibles revisiones adicionales de las cifras de 2025 en la próxima actualización anual",
+      "note": "Comparar los valores de 2025 de la nueva publicación con los del comunicado archivado del 2 de diciembre de 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Qué explica las variaciones extremas en los condados de Esmeralda (NV) y Haskell (KS), que la publicación no aclara?",
+     "¿Qué industrias explicaron los aumentos y las caídas del PIB real a nivel de condado?",
+     "¿Qué tan grandes fueron las revisiones de años anteriores frente a las estimaciones publicadas antes?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-02-msci-colcap-falls-2-43-to-2-361-93-points-on-dec",
+   "title": "MSCI Colcap falls 2.43% to 2,361.93 points on Dec 2; ISA posts biggest drop at 5.15%",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-02",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/msci-colcap-cayo-243-e-isa-registro-el-mayor-retroceso-de-la-jornada/"
+   },
+   "summary": "The MSCI Colcap of the Bolsa de Colombia closed the December 2, 2026 session at 2,361.93 points, down 2.43%, with a year-to-date gain of 14.21%. Trading volume in equities was COP 202,176 million, up 7.65% from COP 187,814 million in the prior session. The largest decliners were ISA (-5.15%), Grupo Sura preferred (-4.07%) and Terpel (-4.00%), while Banco de Occidente rose 4.76%. Valora Analitik's technical view is a bearish daily trend, with support at 2,300 points and resistance at 2,425.",
+   "actors": [
+    {
+     "name": "ISA",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Its shares fell 5.15%, the largest decline among the index constituents reported by Valora Analitik."
+    },
+    {
+     "name": "Ecopetrol",
+     "ticker": "EC",
+     "impact": "adverse",
+     "reason": "It was the most traded stock by volume (COP 48,166 million) and fell 2.27% on the day."
+    },
+    {
+     "name": "Grupo Sura (preferred shares)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The preferred shares fell 4.07%, the second-largest decline of the session."
+    },
+    {
+     "name": "Banco de Occidente",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Its shares rose 4.76%, the best performance of the session according to the source."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the MSCI Colcap holds above the 2,300-point support level cited by Valora Analitik in the next sessions.",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily closes published by the Bolsa de Colombia or Valora Analitik with the 2,300 and 2,425 levels."
+    },
+    {
+     "text": "Whether equity trading volume stays above the COP 202,176 million recorded on December 2.",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily volume figures reported for the Colombian equity market in the next sessions."
+    },
+    {
+     "text": "Whether ISA, Grupo Sura preferred and Terpel recover part of their declines of 5.15%, 4.07% and 4.00%.",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare their closing prices in the next sessions with the December 2 close."
+    }
+   ],
+   "unknowns": [
+    "What caused the broad decline, since the text gives no explanation for the 2.43% fall.",
+    "Whether the decline in ISA is linked to any specific news, which the text does not say.",
+    "Whether the drop and the higher volume mark the start of a trend or a one-day move."
+   ],
+   "tags": [
+    "MSCI Colcap",
+    "Bolsa de Colombia",
+    "ISA",
+    "Ecopetrol",
+    "equities",
+    "Colombia"
+   ],
+   "es": {
+    "title": "MSCI Colcap cae 2,43 % a 2.361,93 puntos el 2 de dic.; ISA registra la mayor baja, de 5,15 %",
+    "summary": "El MSCI Colcap de la Bolsa de Colombia cerró la jornada del 2 de diciembre de 2026 en 2.361,93 puntos, con una caída de 2,43 % y un acumulado anual de 14,21 %. El volumen de negociación de acciones fue de $202.176 millones, 7,65 % más que los $187.814 millones de la jornada anterior. Las mayores bajas fueron ISA (-5,15 %), Grupo Sura preferencial (-4,07 %) y Terpel (-4,00 %), mientras que el Banco de Occidente subió 4,76 %. El análisis técnico de Valora Analitik señala una tendencia bajista diaria, con soporte en 2.300 puntos y resistencia en 2.425.",
+    "actors": [
+     {
+      "name": "ISA",
+      "reason": "Sus acciones cayeron 5,15 %, la mayor baja entre los activos reportados por Valora Analitik."
+     },
+     {
+      "name": "Ecopetrol",
+      "reason": "Fue la acción más negociada por volumen ($48.166 millones) y cayó 2,27 % en la jornada."
+     },
+     {
+      "name": "Grupo Sura (acciones preferenciales)",
+      "reason": "Las acciones preferenciales cayeron 4,07 %, la segunda mayor baja de la jornada."
+     },
+     {
+      "name": "Banco de Occidente",
+      "reason": "Sus acciones subieron 4,76 %, el mejor desempeño de la jornada según la fuente."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el MSCI Colcap se mantiene por encima del soporte de 2.300 puntos citado por Valora Analitik en las próximas sesiones.",
+      "note": "Comparar los cierres diarios publicados por la Bolsa de Colombia o Valora Analitik con los niveles de 2.300 y 2.425."
+     },
+     {
+      "text": "Si el volumen de negociación de acciones se mantiene por encima de los $202.176 millones registrados el 2 de diciembre.",
+      "note": "Revisar las cifras diarias de volumen del mercado accionario colombiano en las próximas sesiones."
+     },
+     {
+      "text": "Si ISA, Grupo Sura preferencial y Terpel recuperan parte de sus caídas de 5,15 %, 4,07 % y 4,00 %.",
+      "note": "Comparar sus precios de cierre en las próximas sesiones con el cierre del 2 de diciembre."
+     }
+    ],
+    "unknowns": [
+     "Qué causó la caída generalizada, pues el texto no explica el descenso de 2,43 %.",
+     "Si la baja de ISA responde a alguna noticia específica, algo que el texto no indica.",
+     "Si la caída y el mayor volumen marcan el inicio de una tendencia o fueron un movimiento de un solo día."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-02-eia-nevada-relies-on-california-and-utah-pipelin",
+   "title": "EIA: Nevada relies on California and Utah pipelines for gasoline and diesel supply",
+   "category": "Commodities",
+   "region": "US",
+   "eventDate": "2026-12-02",
+   "evidence": "A",
+   "source": {
+    "name": "U.S. Energy Information Administration (Today in Energy)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546"
+   },
+   "summary": "The EIA says Nevada depends on neighboring states for transportation fuels such as gasoline and distillate fuel oil. Its only operating refinery has a capacity of 2,000 barrels per calendar day and mainly produces asphalt and small volumes of heavy fuel oil. Most fuels arrive by pipeline from California, with some supply from Salt Lake City, Utah, via the UNEV pipeline. The EIA notes this reliance can leave the state susceptible to supply disruptions and price spikes as California refinery capacity has decreased.",
+   "actors": [
+    {
+     "name": "Nevada fuel consumers (Las Vegas Valley, Reno-Sparks)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Dependence on pipeline shipments from California can expose them to supply disruptions and price spikes, according to the EIA."
+    },
+    {
+     "name": "California refineries (Bay Area and Los Angeles)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They supply most of Nevada's fuels, but decreased California refinery capacity raises concern about reliability of supply."
+    },
+    {
+     "name": "HF Sinclair",
+     "ticker": "DINO",
+     "impact": "undetermined",
+     "reason": "It announced in October 2025 it was evaluating a 35,000 barrels per day UNEV expansion and a possible Salt Lake City to Reno lateral to ship product to Nevada."
+    },
+    {
+     "name": "Nevada distillate users (mining, logistics, aviation, services)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "These industries raise distillate demand, and per capita consumption in 2024 was estimated as the second highest in PADD 5 after Alaska."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Any further announcement or decision by HF Sinclair on the UNEV pipeline expansion or the Salt Lake City to Reno lateral",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check HF Sinclair company announcements and EIA coverage of West Coast pipeline projects."
+    },
+    {
+     "text": "Changes in California refinery capacity and in West Coast fuel imports",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the EIA West Coast Transportation Fuels Markets report and later EIA updates."
+    },
+    {
+     "text": "Signs of supply disruptions or price spikes in Nevada transportation fuel markets",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track EIA retail price data and Petroleum Marketing Monthly for the region."
+    }
+   ],
+   "unknowns": [
+    "Whether the HF Sinclair expansion projects will move ahead, and on what timeline",
+    "How much further California refinery capacity may decline",
+    "How large any price effect in Nevada would be if California supply were disrupted"
+   ],
+   "tags": [
+    "Nevada",
+    "gasoline",
+    "diesel",
+    "pipelines",
+    "PADD 5",
+    "EIA"
+   ],
+   "es": {
+    "title": "EIA: Nevada depende de oleoductos de California y Utah para el suministro de gasolina y diésel",
+    "summary": "La EIA indica que Nevada depende de estados vecinos para sus combustibles de transporte, como la gasolina y el destilado (principalmente diésel). Su única refinería en operación tiene una capacidad de 2.000 barriles por día calendario y produce sobre todo asfalto y pequeños volúmenes de fuel oil pesado. La mayor parte de los combustibles llega por oleoducto desde California, con algo de suministro desde Salt Lake City, Utah, a través del oleoducto UNEV. La EIA señala que esta dependencia puede dejar al estado expuesto a interrupciones de suministro y alzas de precios, pues la capacidad de refinación de California ha disminuido.",
+    "actors": [
+     {
+      "name": "Consumidores de combustibles de Nevada (Valle de Las Vegas, Reno-Sparks)",
+      "reason": "Según la EIA, la dependencia de los envíos por oleoducto desde California puede exponerlos a interrupciones de suministro y alzas de precios."
+     },
+     {
+      "name": "Refinerías de California (Área de la Bahía y Los Ángeles)",
+      "reason": "Abastecen la mayor parte de los combustibles de Nevada, pero la menor capacidad de refinación de California genera preocupación por la confiabilidad del suministro."
+     },
+     {
+      "name": "HF Sinclair",
+      "reason": "Anunció en octubre de 2025 que evaluaba una ampliación de 35.000 barriles por día del UNEV y un posible ramal desde Salt Lake City hasta Reno para enviar producto a Nevada."
+     },
+     {
+      "name": "Usuarios de destilados en Nevada (minería, logística, aviación, servicios)",
+      "reason": "Estas industrias elevan la demanda de destilados, y el consumo per cápita de 2024 se estimó como el segundo más alto del PADD 5, después de Alaska."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cualquier nuevo anuncio o decisión de HF Sinclair sobre la ampliación del UNEV o el ramal de Salt Lake City a Reno",
+      "note": "Revisar los comunicados de HF Sinclair y la cobertura de la EIA sobre proyectos de oleoductos en la Costa Oeste."
+     },
+     {
+      "text": "Cambios en la capacidad de refinación de California y en las importaciones de combustibles de la Costa Oeste",
+      "note": "Consultar el informe West Coast Transportation Fuels Markets de la EIA y sus actualizaciones posteriores."
+     },
+     {
+      "text": "Señales de interrupciones de suministro o alzas de precios en los mercados de combustibles de transporte de Nevada",
+      "note": "Seguir los datos de precios minoristas de la EIA y el Petroleum Marketing Monthly para la región."
+     }
+    ],
+    "unknowns": [
+     "Si los proyectos de ampliación de HF Sinclair avanzarán y en qué plazo",
+     "Cuánto más podría disminuir la capacidad de refinación de California",
+     "Qué tan grande sería el efecto en precios en Nevada si el suministro de California se interrumpiera"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-03-colombia-s-trm-set-at-cop-3-468-37-for-dec-3-dow",
+   "title": "Colombia's TRM set at COP 3,468.37 for Dec 3, down from 3,490.60, Portafolio reports",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-03",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/precio-del-dolar-en-colombia-hoy-3-de-diciembre-trm-baja-a-3-468-507632"
+   },
+   "summary": "Portafolio reports, citing the Superfinanciera, that the TRM for Dec 3, 2026 is COP 3,468.37. That is COP 22.23 (about 0.6%) below the previous day's COP 3,490.60. Citing a Banco de Bogotá report on the Dec 1 session, it says the peso was Latin America's best-performing currency, with an intraday appreciation of more than 1.7%, as Brent rose 4.0% to above US$94.5 per barrel on attacks in the Middle East. The same report says the dollar strengthened globally after Fed rate expectations rose following an ISM manufacturing reading of 55.4 and JOLTS job openings up 333,000 to 7.52 million.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The TRM fell to COP 3,468.37, and Banco de Bogotá describes the peso as the best-performing regional currency on Dec 1."
+    },
+    {
+     "name": "US dollar (global)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It strengthened globally on higher Fed rate expectations after the ISM and JOLTS data, but it weakened against the Colombian peso."
+    },
+    {
+     "name": "Brent crude market",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Brent rose 4.0% to above US$94.5 per barrel on Middle East attacks, which the report links to the peso's gains and to greater regional risk appetite."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the downward trend in the dollar holds once trading begins at 8:00 a.m. on Dec 3",
+     "due": "2026-12-03",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the intraday average dollar price with the TRM of COP 3,468.37 in Portafolio or Superfinanciera data."
+    },
+    {
+     "text": "The TRM published for Dec 4 relative to COP 3,468.37",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Superfinanciera's official TRM for that day."
+    },
+    {
+     "text": "Brent price direction while Middle East attacks continue",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track Brent quotes against the reported level of above US$94.5 per barrel."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar's decline be sustained once the market opens on Dec 3?",
+    "How long will the oil-driven risk appetite last?",
+    "How will higher Fed rate expectations affect the peso in coming sessions?"
+   ],
+   "tags": [
+    "TRM",
+    "Colombian peso",
+    "dollar",
+    "Brent",
+    "Fed",
+    "Superfinanciera"
+   ],
+   "es": {
+    "title": "La TRM en Colombia baja a $3.468,37 el 3 de diciembre desde $3.490,60, según Portafolio",
+    "summary": "Portafolio informa, citando a la Superfinanciera, que la TRM del 3 de diciembre de 2026 es de $3.468,37. Esto es $22,23 (cerca de 0,6%) menos que los $3.490,60 del día anterior. Citando un informe del Banco de Bogotá sobre la sesión del 1 de diciembre, señala que el peso fue la moneda de mejor desempeño de América Latina, con una apreciación intradía de más de 1,7%, mientras el Brent subió 4,0% hasta superar los US$94,5 por barril por ataques en Medio Oriente. El mismo informe indica que el dólar se fortaleció a nivel global tras el alza de las expectativas de tasa de la Fed, luego de un ISM manufacturero de 55,4 y de vacantes JOLTS que aumentaron en 333.000 hasta 7,52 millones.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "La TRM bajó a $3.468,37 y el Banco de Bogotá describe al peso como la moneda de mejor desempeño de la región el 1 de diciembre."
+     },
+     {
+      "name": "Dólar estadounidense (global)",
+      "reason": "Se fortaleció a nivel global por las mayores expectativas de tasa de la Fed tras los datos del ISM y JOLTS, pero se debilitó frente al peso colombiano."
+     },
+     {
+      "name": "Mercado del petróleo Brent",
+      "reason": "El Brent subió 4,0% hasta superar los US$94,5 por barril por ataques en Medio Oriente, lo que el informe vincula con las ganancias del peso y con un mayor apetito por riesgo regional."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la tendencia bajista del dólar se sostiene cuando inicie la negociación a las 8:00 a. m. del 3 de diciembre",
+      "note": "Comparar el precio promedio intradía del dólar con la TRM de $3.468,37 en Portafolio o en datos de la Superfinanciera."
+     },
+     {
+      "text": "La TRM publicada para el 4 de diciembre frente a $3.468,37",
+      "note": "Revisar la TRM oficial de la Superfinanciera para ese día."
+     },
+     {
+      "text": "La dirección del precio del Brent mientras continúen los ataques en Medio Oriente",
+      "note": "Seguir las cotizaciones del Brent frente al nivel reportado de más de US$94,5 por barril."
+     }
+    ],
+    "unknowns": [
+     "¿Se sostendrá la caída del dólar cuando abra el mercado el 3 de diciembre?",
+     "¿Cuánto durará el apetito por riesgo impulsado por el petróleo?",
+     "¿Cómo afectarán al peso las mayores expectativas de tasa de la Fed en las próximas sesiones?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no",
+   "title": "ADP: US private employers added 76,000 jobs in November, 1,000 above consensus",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-02",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+   },
+   "summary": "ADP reported that US private-sector employment rose by 76,000 in November, up from a downwardly revised 67,000 in October and 1,000 above the Dow Jones consensus. Education and health services led with 40,000 jobs, followed by leisure and hospitality (18,000), financial activities (13,000) and construction (12,000). Professional and business services and manufacturing each lost 5,000 jobs, and natural resources and mining lost 4,000. ADP said base pay rose 3.3% from a year earlier and gross pay rose 4.8%, both up 0.1 percentage point.",
+   "actors": [
+    {
+     "name": "Education and health services employers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The sector led November hiring with 40,000 new jobs, according to ADP."
+    },
+    {
+     "name": "Manufacturing and professional and business services",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each sector lost 5,000 jobs in November in the ADP data."
+    },
+    {
+     "name": "Large companies (more than 500 workers)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Job gains tilted away from large firms, which added just 13,000 positions."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Officials have described the jobs picture as solid and have shifted their attention to inflation, which has been above the 2% target for about 5½ years."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BLS November nonfarm payrolls release, with consensus at 86,000 jobs",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the BLS headline figure with the 86,000 consensus and with ADP's 76,000."
+    },
+    {
+     "text": "US unemployment rate in the BLS report, expected to hold at 4.1%",
+     "due": "2026-12-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the November unemployment rate in the BLS release against the 4.1% expectation."
+    },
+    {
+     "text": "Next ADP report and any revision to the November figure",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the 76,000 estimate is revised in ADP's next monthly release."
+    }
+   ],
+   "unknowns": [
+    "Will the BLS payrolls count confirm the pace shown by ADP?",
+    "Will the low-fire, low-hire pattern persist, given that hiring remains below prior trends?",
+    "Will wage growth stay modest enough not to add to inflation pressure?"
+   ],
+   "tags": [
+    "ADP",
+    "US jobs",
+    "private payrolls",
+    "labor market",
+    "Federal Reserve",
+    "wages"
+   ],
+   "es": {
+    "title": "ADP: empleadores privados de EE. UU. sumaron 76.000 empleos en noviembre, 1.000 más que el consenso",
+    "summary": "ADP informó que el empleo del sector privado de EE. UU. aumentó en 76.000 en noviembre, frente a 67.000 en octubre (revisado a la baja) y 1.000 por encima del consenso de Dow Jones. Educación y servicios de salud lideraron con 40.000 empleos, seguidos por ocio y hostelería (18.000), actividades financieras (13.000) y construcción (12.000). Servicios profesionales y empresariales y manufactura perdieron 5.000 empleos cada uno, y recursos naturales y minería perdió 4.000. ADP indicó que el salario base subió 3,3 % anual y el salario bruto 4,8 %, ambos 0,1 punto porcentual más que en la lectura previa.",
+    "actors": [
+     {
+      "name": "Empleadores de educación y servicios de salud",
+      "reason": "El sector lideró la contratación de noviembre con 40.000 empleos nuevos, según ADP."
+     },
+     {
+      "name": "Manufactura y servicios profesionales y empresariales",
+      "reason": "Cada sector perdió 5.000 empleos en noviembre según los datos de ADP."
+     },
+     {
+      "name": "Grandes empresas (más de 500 trabajadores)",
+      "reason": "Las ganancias de empleo se inclinaron lejos de las grandes empresas, que sumaron solo 13.000 puestos."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Sus funcionarios han descrito el panorama laboral como sólido y han centrado su atención en la inflación, que lleva unos 5,5 años por encima de la meta de 2 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del BLS de nóminas no agrícolas de noviembre, con consenso de 86.000 empleos",
+      "note": "Comparar la cifra del BLS con el consenso de 86.000 y con los 76.000 de ADP."
+     },
+     {
+      "text": "Tasa de desempleo de EE. UU. en el informe del BLS, que se espera se mantenga en 4,1 %",
+      "note": "Verificar la tasa de desempleo de noviembre en el reporte del BLS frente a la expectativa de 4,1 %."
+     },
+     {
+      "text": "Próximo informe de ADP y posible revisión de la cifra de noviembre",
+      "note": "Revisar si la estimación de 76.000 se modifica en la próxima publicación mensual de ADP."
+     }
+    ],
+    "unknowns": [
+     "¿Confirmará el conteo de nóminas del BLS el ritmo que muestra ADP?",
+     "¿Persistirá el patrón de pocos despidos y pocas contrataciones, con la contratación por debajo de las tendencias previas?",
+     "¿Seguirá el crecimiento salarial siendo lo bastante moderado para no añadir presión inflacionaria?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-02-colombian-peso-opens-at-cop-3-440-per-dollar-as-",
+   "title": "Colombian peso opens at COP 3,440 per dollar as oil rises and tax reform report awaited",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-02",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-en-3-440-con-sesgo-bajista-ante-el-repunte-del-petroleo-y-a-la-espera-de-la-tributaria/"
+   },
+   "summary": "The Colombian dollar opened at COP 3,440 (+3.70) versus the previous close of COP 3,436.30. Analysts cited by Valora Analitik expect downward pressure on the exchange rate during the session, with Credicorp Capital's Andrés Sánchez giving a technical range of COP 3,412 to COP 3,534. Brent rose 1.50% to US$96.18 and WTI rose 1.40% to US$87.58 after a gain of more than 4.8% on Tuesday, following an unverified claim by Iran's Revolutionary Guard that three tankers hit naval mines leaving the Strait of Hormuz. The majority report on the tax reform bill was expected to be filed before 11:00 a.m., and strong US jobs and ISM data lifted the odds of a 50 basis point Fed hike to about 12%, per CME FedWatch.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Analysts expect downward pressure on the dollar rate in Colombia, helped by the rise in international oil prices."
+    },
+    {
+     "name": "Colombian Congress and tax reform bill",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The filing of the majority report was postponed on Tuesday and its timing and content are still pending, which keeps the market waiting."
+    },
+    {
+     "name": "Brent and WTI crude prices",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Fears of supply disruption in the Persian Gulf push prices up, while expectations of a global crude surplus offset part of the move."
+    },
+    {
+     "name": "US equity valuations",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Strong US data keep sovereign yields high, which the source says pressures equity valuations."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Formal filing of the majority report on the tax reform bill in Congress, expected before 11:00 a.m.",
+     "due": "2026-12-02",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Congress announcements and press coverage of the joint economic committees' session."
+    },
+    {
+     "text": "Start of legislative debates on the bill, planned for Thursday",
+     "due": "2026-12-03",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the legislative agenda and reports from the Senate and House committees."
+    },
+    {
+     "text": "Independent verification of the reported tanker incidents in the Strait of Hormuz and the effect on Brent and WTI",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare later reporting and Brent/WTI quotes with the levels cited in the source."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar rate close within the COP 3,412 to COP 3,534 range cited by the analyst?",
+    "Will the Iranian claim about tankers hitting mines be independently confirmed?",
+    "What will the tax reform report contain, and when will it actually be filed?"
+   ],
+   "tags": [
+    "Colombian peso",
+    "USD/COP",
+    "Oil",
+    "Strait of Hormuz",
+    "Tax reform",
+    "Fed"
+   ],
+   "es": {
+    "title": "Dólar en Colombia abre en $3.440 ante repunte del petróleo y a la espera de la ponencia tributaria",
+    "summary": "El dólar en Colombia abrió en $3.440 (+$3,70) frente al cierre anterior de $3.436,30. Según Valora Analitik, los analistas esperan presión bajista sobre la tasa de cambio durante la sesión, y Andrés Sánchez, de Credicorp Capital, delimita un rango técnico entre $3.412 y $3.534. El Brent subió 1,50 % a US$96,18 y el WTI 1,40 % a US$87,58, tras un avance de más de 4,8 % el martes, luego de que la Guardia Revolucionaria de Irán afirmara, sin verificación independiente, que tres petroleros chocaron con minas navales al salir del Estrecho de Ormuz. Se esperaba radicar la ponencia mayoritaria de la reforma tributaria antes de las 11:00 a. m., y los sólidos datos de empleo e ISM en EE. UU. elevaron a cerca de 12 % la probabilidad de un alza de 50 puntos básicos de la Fed, según FedWatch de CME.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Los analistas esperan presión bajista sobre el dólar en Colombia, apoyada en el alza de los precios internacionales del petróleo."
+     },
+     {
+      "name": "Congreso de Colombia y proyecto de reforma tributaria",
+      "reason": "La radicación de la ponencia se aplazó el martes y su momento y contenido siguen pendientes, lo que mantiene al mercado a la espera."
+     },
+     {
+      "name": "Precios del crudo Brent y WTI",
+      "reason": "Los temores de interrupciones del suministro en el Golfo Pérsico presionan los precios al alza, mientras las expectativas de un excedente global de crudo compensan parte del movimiento."
+     },
+     {
+      "name": "Valoraciones accionarias en EE. UU.",
+      "reason": "Los sólidos datos estadounidenses mantienen elevados los rendimientos de la deuda soberana, lo que según la fuente presiona a la baja las valoraciones."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Radicación formal de la ponencia mayoritaria de la reforma tributaria en el Congreso, prevista antes de las 11:00 a. m.",
+      "note": "Revisar los anuncios del Congreso y la cobertura de prensa de la sesión de las comisiones económicas conjuntas."
+     },
+     {
+      "text": "Inicio de los debates legislativos del proyecto, previsto para el jueves",
+      "note": "Revisar la agenda legislativa y los reportes de las comisiones del Senado y la Cámara."
+     },
+     {
+      "text": "Verificación independiente de los incidentes reportados con petroleros en el Estrecho de Ormuz y su efecto en el Brent y el WTI",
+      "note": "Comparar la información posterior y las cotizaciones del Brent y el WTI con los niveles citados en la fuente."
+     }
+    ],
+    "unknowns": [
+     "¿Cerrará el dólar dentro del rango de $3.412 a $3.534 citado por el analista?",
+     "¿Se confirmará de forma independiente la versión iraní sobre los petroleros que chocaron con minas?",
+     "¿Qué contendrá la ponencia de la reforma tributaria y cuándo se radicará efectivamente?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 84,
+  "after_filter": 27,
+  "sample": [
+   "GDP by County and Personal Income by County, 2025",
+   "Video | MSCI Colcap cayó 2,43 % e ISA registró el mayor retroceso de la jornada",
+   "Nevada relies on neighboring states for its transport fuels",
+   "Precio del dólar en Colombia hoy 3 de diciembre: TRM baja a $3,468.37",
+   "Private companies added 76,000 jobs in November, close to expectations",
+   "Dólar en Colombia abre en $3.440 con sesgo bajista ante el repunte del petróleo y a la esp",
+   "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "Hasta $3 millones costaría emplear a un trabajador formal si sube esto el salario mínimo e"
+  ],
+  "dropped": {
+   "seen": 4,
+   "skip": 0,
+   "no_topic": 51
+  },
+  "raw_sample": [
+   [
+    "A",
+    0,
+    "Federal Reserve Board finalizes rule that will allow U.S. banks and cr"
+   ],
+   [
+    "A",
+    0,
+    "Nevada relies on neighboring states for its transport fuels"
+   ],
+   [
+    "A",
+    1,
+    "Hawaii imports fuel to supplement its lone oil refinery"
+   ],
+   [
+    "A",
+    0,
+    "California is a large and changing fuel market"
+   ],
+   [
+    "B",
+    2,
+    "Hasta $3 millones costaría emplear a un trabajador formal si sube esto"
+   ],
+   [
+    "B",
+    4,
+    "Video | MSCI Colcap cayó 2,43 % e ISA registró el mayor retroceso de l"
+   ]
+  ]
+ },
+ "audit": [
+  {
+   "id": "2026-12-02-bea-real-gdp-rose-in-2-131-us-counties-and-fell-",
+   "title": "BEA: Real GDP rose in 2,131 US counties and fell in 947 in 2025",
+   "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-02-msci-colcap-falls-2-43-to-2-361-93-points-on-dec",
+   "title": "MSCI Colcap falls 2.43% to 2,361.93 points on Dec 2; ISA posts biggest drop at 5.15%",
+   "url": "https://www.valoraanalitik.com/msci-colcap-cayo-243-e-isa-registro-el-mayor-retroceso-de-la-jornada/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Ecopetrol is given the ticker \"EC\". That is the NYSE ADR ticker and does not appear in the source. The 2.27% fall and the COP 48,166 million volume refer to the Bolsa de Colombia share (listed as \"Ecopetrol\"), so pairing them with \"EC\" implies an ADR move the source does not report. Use the local ticker or leave it blank, as for the other actors.",
+     "Tickers are inconsistent. The source gives local tickers for ISA (ISA), Grupo Sura preferred (PFGrupsura) and Banco de Occidente (Occidente), but the draft leaves these blank and fills in an unsourced one for Ecopetrol.",
+     "The ISA actor reason says the drop was 'the largest decline among the index constituents', while the Spanish version says 'entre los activos reportados'. The source only lists the three biggest decliners of the session. Align both versions with the source's wording (biggest decline of the session).",
+     "Category 'Other' is inappropriate for a daily stock index report. It should be markets/equities.",
+     "Minor: the source's 'Recomendado' link mentions a government decision on selling part of Ecopetrol and ISA. The draft rightly does not attribute ISA's fall to it, but the unknown about ISA could note that the source gives no causal link."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-02-eia-nevada-relies-on-california-and-utah-pipelin",
+   "title": "EIA: Nevada relies on California and Utah pipelines for gasoline and diesel supply",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "The actor 'Nevada distillate users (mining, logistics, aviation, services)' is marked 'adverse', but the source does not support an adverse impact on these industries. The stated reason (they raise distillate demand; per capita consumption second highest in PADD 5 after Alaska) describes demand, not harm. Change the impact to 'undetermined' or tie it to the EIA's supply-disruption risk.",
+     "The same actor misattributes distillate demand. The source says mining and logistics increase distillate fuel oil demand. Tourism and hospitality drive commercial aviation and service-sector fuel demand, which the source does not specify as distillate. The draft says aviation and services raise distillate demand, in both English and Spanish.",
+     "The actor 'California refineries (Bay Area and Los Angeles)' is marked 'mixed' without support. The source states no impact on these refineries. The concern it describes is Nevada's exposure to supply disruptions and price spikes, not refinery reliability or refinery outcomes. Use 'undetermined' or rephrase the reason.",
+     "Minor: the Spanish summary adds 'principalmente diésel' for distillate, which the English summary omits. This is supported by the source, but the two versions should match."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-03-colombia-s-trm-set-at-cop-3-468-37-for-dec-3-dow",
+   "title": "Colombia's TRM set at COP 3,468.37 for Dec 3, down from 3,490.60, Portafolio reports",
+   "url": "https://www.portafolio.co/economia/precio-del-dolar-en-colombia-hoy-3-de-diciembre-trm-baja-a-3-468-507632",
+   "gate": "pass",
+   "numbers_missing": [
+    "333,000",
+    "333.000"
+   ],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The 'Brent crude market' actor is rated 'mixed', but the source supports no negative or offsetting effect on Brent. It only reports that Brent rose 4.0% to above US$94.5 per barrel because of Middle East attacks. The stated reason (links to the peso's gains and to regional risk appetite) describes only positive associations, so the 'mixed' impact is asserted without support.",
+     "The unknown 'How long will the oil-driven risk appetite last?' / '¿Cuánto durará el apetito por riesgo impulsado por el petróleo?' frames the regional risk appetite as caused by oil. The Banco de Bogotá report only places the oil rally within an environment of 'mayor apetito por riesgo en la región' (VIX falling to 19.3) and does not say oil drove it. Rephrase to avoid the unsupported causal link."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no",
+   "title": "ADP: US private employers added 76,000 jobs in November, 1,000 above consensus",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-03T13:39:08.458292+00:00"
+  },
+  {
+   "id": "2026-12-02-colombian-peso-opens-at-cop-3-440-per-dollar-as-",
+   "title": "Colombian peso opens at COP 3,440 per dollar as oil rises and tax reform report awaited",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-en-3-440-con-sesgo-bajista-ante-el-repunte-del-petroleo-y-a-la-espera-de-la-tributaria/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'Brent and WTI crude prices' (EN and ES) misreads the source and has an unsupported impact. The source says the unverified Hormuz reports are 'compensando las expectativas de un excedente global de crudo', meaning supply fears offset surplus expectations. It does not say surplus expectations offset part of the price move. The source describes only a rise (a second straight session of gains), so the 'mixed' impact and the claim that surplus expectations offset part of the move are not supported. Change the impact to reflect upward pressure on prices and rewrite the reason in both languages."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "insight_checks": [
+  {
+   "id": "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 20,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 7,
+   "review": 7
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}
