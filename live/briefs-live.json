@@ -1,6 +1,440 @@
 {
  "briefs": [
   {
+   "id": "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000",
+   "title": "US payrolls fell 6,000 in November versus 86,000 gain expected; jobless rate 4%",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   },
+   "summary": "The Bureau of Labor Statistics reported that nonfarm payrolls fell a seasonally adjusted 6,000 in November, against a Dow Jones consensus estimate of a gain of 86,000. The unemployment rate moved down to 4% as the labor force contracted by 178,000, and average hourly earnings rose 0.2% on the month and 3% from a year earlier. October was revised lower to 144,000 and September to a gain of 3,000, leaving the three-month average at 47,000. The report came less than a week before the Federal Open Market Committee meets, with a quarter-point rate increase widely expected, according to CNBC.",
+   "actors": [
+    {
+     "name": "Federal Reserve (FOMC)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Weak payrolls and above-target inflation point in different directions for the rate decision, and analysts quoted by CNBC disagree on the outcome."
+    },
+    {
+     "name": "Transportation, warehousing and retail sectors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Transportation and warehousing lost 13,000 jobs and retail lost 6,000 heading into the holiday shopping season."
+    },
+    {
+     "name": "Healthcare and manufacturing sectors",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Healthcare added 17,000 jobs and manufacturing added 13,000 in November."
+    },
+    {
+     "name": "US equity and Treasury investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The S&P 500 and Nasdaq were down after the release while Treasury yields moved lower."
+    }
+   ],
+   "watch": [
+    {
+     "text": "FOMC rate decision and quarterly projections following the jobs report",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Reserve's policy statement and Summary of Economic Projections released after the Wednesday meeting."
+    },
+    {
+     "text": "Market pricing for a quarter-point versus half-point move",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare CME Group FedWatch probabilities before and after the decision."
+    },
+    {
+     "text": "Further BLS revisions to September–November payrolls",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the revised figures in the next BLS employment situation release."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed proceed with a rate increase in December given the weak payroll reading?",
+    "How much of the weakness reflects a shrinking labor force and demographics rather than falling labor demand?",
+    "Will prior months be revised down further?"
+   ],
+   "tags": [
+    "jobs report",
+    "nonfarm payrolls",
+    "unemployment",
+    "Federal Reserve",
+    "FOMC",
+    "revisions"
+   ],
+   "es": {
+    "title": "Nómina no agrícola de EE. UU. cayó 6.000 en noviembre frente a un alza esperada de 86.000",
+    "summary": "La Oficina de Estadísticas Laborales (BLS) informó que la nómina no agrícola cayó 6.000 empleos en noviembre, ajustada estacionalmente, frente a un consenso de Dow Jones de un aumento de 86.000. La tasa de desempleo bajó a 4 % mientras la fuerza laboral se contrajo en 178.000 personas, y el salario promedio por hora subió 0,2 % en el mes y 3 % frente al año anterior. Octubre se revisó a la baja a 144.000 y septiembre a un aumento de 3.000, con lo que el promedio de tres meses quedó en 47.000. El informe llegó a menos de una semana de la reunión del Comité Federal de Mercado Abierto, en la que, según CNBC, se espera ampliamente un alza de un cuarto de punto.",
+    "actors": [
+     {
+      "name": "Reserva Federal (FOMC)",
+      "reason": "La débil nómina y la inflación por encima de la meta apuntan en direcciones distintas para la decisión de tasas, y los analistas citados por CNBC discrepan sobre el resultado."
+     },
+     {
+      "name": "Sectores de transporte, almacenamiento y comercio minorista",
+      "reason": "Transporte y almacenamiento perdieron 13.000 empleos y el comercio minorista 6.000, de cara a la temporada de compras navideñas."
+     },
+     {
+      "name": "Sectores de salud y manufactura",
+      "reason": "El sector salud sumó 17.000 empleos y la manufactura 13.000 en noviembre."
+     },
+     {
+      "name": "Inversionistas en acciones y bonos del Tesoro de EE. UU.",
+      "reason": "El S&P 500 y el Nasdaq cayeron tras la publicación, mientras que los rendimientos de los bonos del Tesoro bajaron."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de tasas del FOMC y proyecciones trimestrales tras el informe de empleo",
+      "note": "Revisar el comunicado de política de la Reserva Federal y el Resumen de Proyecciones Económicas publicados tras la reunión del miércoles."
+     },
+     {
+      "text": "Precios de mercado para un alza de un cuarto de punto frente a uno de medio punto",
+      "note": "Comparar las probabilidades de la herramienta FedWatch del CME Group antes y después de la decisión."
+     },
+     {
+      "text": "Nuevas revisiones de la BLS a la nómina de septiembre a noviembre",
+      "note": "Verificar las cifras revisadas en el próximo informe de empleo de la BLS."
+     }
+    ],
+    "unknowns": [
+     "¿Procederá la Fed con un alza de tasas en diciembre dada la débil nómina?",
+     "¿Qué parte de la debilidad refleja una fuerza laboral en contracción y factores demográficos, y no una menor demanda de trabajo?",
+     "¿Se revisarán a la baja de nuevo los meses anteriores?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-anif-says-colombia-s-dollar-rise-in-november-ref",
+   "title": "ANIF says Colombia's dollar rise in November reflects external and local factors",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-genera-fuerte-incertidumbre-por-este-escenario-de-riesgo/"
+   },
+   "summary": "A new ANIF report says the dollar's jump in Colombia in November reflects both external and local factors. Externally, higher US inflation expectations led the market to price in about 75 basis points of Federal Reserve hikes during 2027, to a range of 4.50% to 4.75%. Locally, ANIF points to a peso appreciation beyond what fundamentals suggested and to uncertainty over fiscal adjustment. It says that without the Economic Rescue Law the 2027 deficit would approach 9.4% of GDP, and that Colombia's five-year CDS averaged a 75 bp gap versus Latin American peers in November.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ANIF says fiscal uncertainty and a higher risk premium could add upward pressure on the exchange rate if no substantial measures are adopted by year-end."
+    },
+    {
+     "name": "Colombian government and Congress (Economic Rescue Law)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The law holds most of the planned 2027 consolidation, but ANIF says the tight timetable and changes in Congress could yield a smaller adjustment than needed."
+    },
+    {
+     "name": "Colombian sovereign debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ANIF notes a wider CDS gap versus regional peers, which reflects higher perceived country risk."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Economic Rescue Law is finalized before year-end so spending cuts apply from January",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional records and government announcements on the law's approval."
+    },
+    {
+     "text": "Evolution of Colombia's five-year CDS gap versus Latin American peers after the 75 bp November average",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare Colombia's CDS with the regional average in market data."
+    },
+    {
+     "text": "Market pricing of Federal Reserve rate hikes for 2027 relative to the 4.50% to 4.75% range cited by ANIF",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review fed funds futures and Fed communications."
+    }
+   ],
+   "unknowns": [
+    "What final content will the Economic Rescue Law have after the changes presented in Congress?",
+    "Will the adjustment approved be enough to stabilize net public debt?",
+    "How much of the dollar's move comes from external versus local factors?"
+   ],
+   "tags": [
+    "Colombia",
+    "dollar",
+    "ANIF",
+    "fiscal adjustment",
+    "CDS",
+    "Federal Reserve"
+   ],
+   "es": {
+    "title": "ANIF: el salto del dólar en Colombia en noviembre responde a factores externos y locales",
+    "summary": "Un nuevo informe de ANIF señala que el salto del dólar en Colombia en noviembre responde tanto a factores externos como locales. En el frente externo, el aumento de las expectativas de inflación en Estados Unidos llevó al mercado a anticipar alzas de cerca de 75 puntos básicos de la Reserva Federal durante 2027, hasta un rango entre 4,50 % y 4,75 %. En el frente local, ANIF destaca una apreciación del peso mayor a la que sugerían sus fundamentales y la incertidumbre sobre el ajuste fiscal. Indica que sin la Ley de Rescate Económico el déficit de 2027 se acercaría al 9,4 % del PIB y que los CDS a cinco años de Colombia tuvieron en noviembre una brecha promedio de 75 puntos básicos frente a sus pares latinoamericanos.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "ANIF afirma que la incertidumbre fiscal y una mayor prima de riesgo podrían añadir presión alcista a la tasa de cambio si no se adoptan medidas sustanciales antes de fin de año."
+     },
+     {
+      "name": "Gobierno y Congreso de Colombia (Ley de Rescate Económico)",
+      "reason": "La ley concentra la mayor parte de la consolidación prevista para 2027, pero ANIF dice que el estrecho cronograma y los cambios en el Congreso podrían llevar a un ajuste menor al necesario."
+     },
+     {
+      "name": "Deuda soberana de Colombia",
+      "reason": "ANIF señala una brecha mayor de los CDS frente a sus pares regionales, lo que refleja una mayor percepción de riesgo del país."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Ley de Rescate Económico queda en firme antes de fin de año para que los recortes de gasto rijan desde enero",
+      "note": "Revisar los registros del Congreso y los anuncios del Gobierno sobre la aprobación de la ley."
+     },
+     {
+      "text": "Evolución de la brecha de los CDS a cinco años de Colombia frente a sus pares latinoamericanos tras el promedio de 75 pb de noviembre",
+      "note": "Comparar los CDS de Colombia con el promedio regional en datos de mercado."
+     },
+     {
+      "text": "Precios de mercado de las alzas de tasas de la Reserva Federal para 2027 frente al rango de 4,50 % a 4,75 % citado por ANIF",
+      "note": "Revisar los futuros de fondos federales y las comunicaciones de la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál será el contenido final de la Ley de Rescate Económico tras los cambios presentados en el Congreso?",
+     "¿Será suficiente el ajuste aprobado para estabilizar la deuda pública neta?",
+     "¿Qué parte del movimiento del dólar se debe a factores externos y cuál a factores locales?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
+   "title": "Deutsche Bank projects Colombian peso at 3,900 per dollar by end-2027 and rate cuts from June",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/deutsche-bank-dolar-tasas-2027-colombia/"
+   },
+   "summary": "Deutsche Bank projects the dollar at 3,900 pesos at end-2027 and 4,100 at end-2028, citing fiscal and external imbalances. It expects Banco de la República to start cutting rates in June 2027 and to end 2027 at 10.75%, below the 12.25% it says the market implies. It forecasts inflation of 4.9% at end-2027, versus 6.8% for 2026. It also warns that the fiscal adjustment may fall short, projecting a fiscal deficit of 7.4% of GDP in 2027.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Deutsche Bank expects gradual depreciation as fiscal and external imbalances persist and the interest rate differential narrows."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Falling inflation and slower growth would give the central bank room to start cutting its policy rate in June 2027, according to the bank."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The bank expects Congress to water down the fiscal package and sees rigid spending limiting the adjustment, with debt rising to 64.9% of GDP in 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República's December 2026 decision, which Deutsche Bank says could include an additional 25 basis point increase.",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's policy rate announcement against the projected 12.5% year-end rate."
+    },
+    {
+     "text": "Congressional handling of the economic rescue bill, which seeks a correction of about four points of GDP.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review reports on the bill's passage and whether its scope is reduced, as Deutsche Bank expects."
+    },
+    {
+     "text": "Start of the rate-cutting cycle, which Deutsche Bank expects in June 2027.",
+     "due": "2027-06-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the central bank's decisions with the projected three 25 basis point cuts from June."
+    }
+   ],
+   "unknowns": [
+    "Will Congress approve the fiscal package in full or in a reduced form?",
+    "Will talks with multilateral bodies, including the IMF, produce a favorable outcome?",
+    "How much will El Niño and wage and price indexation slow disinflation?"
+   ],
+   "tags": [
+    "Deutsche Bank",
+    "Colombian peso",
+    "Banco de la República",
+    "interest rates",
+    "fiscal deficit",
+    "inflation"
+   ],
+   "es": {
+    "title": "Deutsche Bank proyecta dólar en $3.900 al cierre de 2027 y recortes de tasas desde junio en Colombia",
+    "summary": "Deutsche Bank proyecta el dólar en $3.900 al cierre de 2027 y en $4.100 al cierre de 2028, por los desequilibrios fiscales y externos. Espera que el Banco de la República empiece a recortar tasas en junio de 2027 y que cierre ese año en 10,75 %, por debajo del 12,25 % que, según el informe, refleja el mercado. Prevé una inflación de 4,9 % al cierre de 2027, frente a 6,8 % en 2026. También advierte que el ajuste fiscal podría quedarse corto, con un déficit fiscal de 7,4 % del PIB en 2027.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Deutsche Bank espera una depreciación gradual mientras persisten los desequilibrios fiscales y externos y se reduce el diferencial de tasas."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Según el banco, la menor inflación y el menor crecimiento darían espacio al Emisor para empezar a recortar su tasa en junio de 2027."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "El banco espera que el Congreso reduzca el alcance del paquete fiscal y ve que la rigidez del gasto limita el ajuste, con la deuda subiendo a 64,9 % del PIB en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión del Banco de la República en diciembre de 2026, que según Deutsche Bank podría incluir un aumento adicional de 25 puntos básicos.",
+      "note": "Revisar el anuncio de la tasa de política monetaria frente al 12,5 % proyectado para el cierre del año."
+     },
+     {
+      "text": "Trámite en el Congreso del proyecto de rescate económico, que busca una corrección cercana a cuatro puntos del PIB.",
+      "note": "Revisar las noticias sobre su aprobación y si se reduce su alcance, como espera Deutsche Bank."
+     },
+     {
+      "text": "Inicio del ciclo de recortes de tasas, que Deutsche Bank espera en junio de 2027.",
+      "note": "Comparar las decisiones del Emisor con los tres recortes iniciales de 25 puntos básicos proyectados desde junio."
+     }
+    ],
+    "unknowns": [
+     "¿Aprobará el Congreso el paquete fiscal completo o en una versión reducida?",
+     "¿Las conversaciones con organismos multilaterales, incluido el FMI, tendrán un resultado favorable?",
+     "¿Cuánto frenarán la desinflación el fenómeno de El Niño y la indexación de precios y salarios?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing",
+   "title": "SEC: Nasdaq to pay US$8 million to settle listing-rule charge over microcap IPO reviews",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-04",
+   "evidence": "A",
+   "source": {
+    "name": "US Securities and Exchange Commission",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+   },
+   "summary": "The SEC announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an US$8 million civil penalty. The payment settles the SEC's charge that Nasdaq failed to comply with a Nasdaq listing rule when reviewing microcap IPO applications. The excerpt provided does not give further details on the rule or the period involved.",
+   "actors": [
+    {
+     "name": "Nasdaq Stock Market LLC",
+     "ticker": "NDAQ",
+     "impact": "adverse",
+     "reason": "It pays an US$8 million civil penalty and is charged with failing to comply with its own listing rule."
+    },
+    {
+     "name": "Microcap IPO applicants",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Nasdaq's review of their applications is the subject of the charge, but the excerpt does not say how they are affected."
+    },
+    {
+     "name": "Investors in microcap listings",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The case concerns the quality of listing reviews, but the excerpt does not describe any effect on investors."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the SEC order or further details describing the rule and the review failures",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the SEC press release and the related administrative order on sec.gov."
+    },
+    {
+     "text": "Any change by Nasdaq to its microcap IPO review procedures or listing standards",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Nasdaq announcements and rule filings for amendments."
+    },
+    {
+     "text": "Any Nasdaq public statement or filing on the settlement",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Nasdaq's press releases and regulatory filings."
+    }
+   ],
+   "unknowns": [
+    "Which Nasdaq listing rule was not complied with, and over what period?",
+    "How many microcap IPO applications were affected?",
+    "Did Nasdaq admit or deny the findings, and what other undertakings apply?"
+   ],
+   "tags": [
+    "SEC",
+    "Nasdaq",
+    "microcap",
+    "IPO",
+    "listing rules",
+    "civil penalty"
+   ],
+   "es": {
+    "title": "SEC: Nasdaq pagará US$8 millones por cargo de incumplir regla de listado en revisión de OPI microcap",
+    "summary": "La SEC anunció que The Nasdaq Stock Market LLC, una bolsa de valores nacional, pagará una multa civil de US$8 millones. El pago resuelve el cargo de la SEC de que Nasdaq incumplió una regla de listado propia al revisar solicitudes de OPI de empresas de microcapitalización. El extracto disponible no ofrece más detalles sobre la regla ni sobre el periodo involucrado.",
+    "actors": [
+     {
+      "name": "Nasdaq Stock Market LLC",
+      "reason": "Paga una multa civil de US$8 millones y enfrenta el cargo de incumplir su propia regla de listado."
+     },
+     {
+      "name": "Solicitantes de OPI de microcapitalización",
+      "reason": "La revisión de sus solicitudes por parte de Nasdaq es objeto del cargo, pero el extracto no indica cómo los afecta."
+     },
+     {
+      "name": "Inversionistas en listados de microcapitalización",
+      "reason": "El caso se refiere a la calidad de las revisiones de listado, pero el extracto no describe efectos sobre los inversionistas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de la orden de la SEC o de más detalles sobre la regla y las fallas en las revisiones",
+      "note": "Consultar el comunicado de la SEC y la orden administrativa relacionada en sec.gov."
+     },
+     {
+      "text": "Cualquier cambio de Nasdaq en sus procedimientos de revisión de OPI microcap o en sus estándares de listado",
+      "note": "Revisar los anuncios de Nasdaq y sus presentaciones regulatorias sobre modificaciones."
+     },
+     {
+      "text": "Cualquier pronunciamiento o presentación pública de Nasdaq sobre el acuerdo",
+      "note": "Consultar los comunicados y las presentaciones regulatorias de Nasdaq."
+     }
+    ],
+    "unknowns": [
+     "¿Qué regla de listado de Nasdaq se incumplió y durante qué periodo?",
+     "¿Cuántas solicitudes de OPI de microcapitalización se vieron afectadas?",
+     "¿Nasdaq admitió o negó los hallazgos y qué otros compromisos se aplican?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no",
    "title": "ADP: US private employers added 76,000 jobs in November, 1,000 above consensus",
    "category": "Macro data",
@@ -3476,7 +3910,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-03T13:39:09.340022+00:00",
+ "updatedAt": "2026-12-04T19:53:32.166366+00:00",
  "retracted": [
   "2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-"
  ],
@@ -4322,6 +4756,92 @@
      "Qué cambiaría la lectura"
     ]
    }
+  },
+  "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p": {
+   "tease": "Deutsche Bank expects a gradually weaker peso, at 3,900 per dollar at end-2027 and 4,100 at end-2028, even as Banco de la República starts cutting rates in June 2027. Its argument is that fiscal and external imbalances outweigh a narrowing rate gap. This is one bank's forecast, not a certainty, and its 10.75% year-end rate sits below the 12.25% it says the market implies.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If Congress waters down the fiscal package and spending stays rigid, pressure on the peso tends to persist, as the bank assumes. If the adjustment passes largely intact and talks with multilateral bodies go well, the currency case could improve. In 28 of 62 past Banco de la República cuts, the dollar in pesos was higher 20 trading days later (45%). That is not reliable and could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [
+    {
+     "event": "banrep_cut",
+     "n": 62,
+     "en": "Banco de la República cuts its rate",
+     "es": "El Banco de la República baja su tasa"
+    }
+   ],
+   "checked": 18,
+   "es": {
+    "tease": "Deutsche Bank espera un peso que se deprecia gradualmente, con el dólar en $3.900 al cierre de 2027 y en $4.100 al cierre de 2028, aun cuando el Banco de la República empiece a recortar tasas en junio de 2027. Su argumento es que los desequilibrios fiscales y externos pesan más que un menor diferencial de tasas. Es el pronóstico de un banco, no una certeza, y su tasa de 10,75 % está por debajo del 12,25 % que dice reflejar el mercado.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el Congreso reduce el alcance del paquete fiscal y el gasto sigue rígido, la presión sobre el peso tiende a persistir, como supone el banco. Si el ajuste pasa casi completo y las conversaciones con organismos multilaterales salen bien, el panorama de la moneda podría mejorar. En 28 de 62 recortes pasados del Banco de la República, el dólar en pesos estaba más alto 20 días hábiles después (45 %). Esto no es confiable y podría ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
+  },
+  "2026-12-04-anif-says-colombia-s-dollar-rise-in-november-ref": {
+   "tease": "ANIF reads November's dollar jump in Colombia as a mix of outside and local pressure. Abroad, higher US inflation expectations led the market to price about 75 basis points of Federal Reserve hikes during 2027. At home, the peso had strengthened more than fundamentals justified, and doubts over fiscal adjustment added risk. ANIF sees that fiscal doubt as perhaps the more decisive local factor.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the Economic Rescue Law is finalized before year-end, spending cuts can apply from January, and the risk premium tends to ease. If it stalls, or is cut back below what is needed to stabilize net public debt, perceived risk tends to rise, capital flows tend to weaken, and upward pressure on the exchange rate tends to build."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [],
+   "checked": 17,
+   "es": {
+    "tease": "ANIF interpreta el salto del dólar en Colombia en noviembre como una mezcla de presiones externas y locales. Afuera, las mayores expectativas de inflación en Estados Unidos llevaron al mercado a anticipar cerca de 75 puntos básicos de alzas de la Reserva Federal durante 2027. Adentro, el peso se había apreciado más de lo que sugerían sus fundamentales y la duda fiscal sumó riesgo, factor que ANIF ve como quizá más determinante.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la Ley de Rescate Económico queda en firme antes de fin de año, los recortes de gasto pueden regir desde enero y la prima de riesgo tiende a moderarse. Si se frena, o se reduce por debajo de lo necesario para estabilizar la deuda pública neta, la percepción de riesgo tiende a subir, los flujos de capital a debilitarse y la presión alcista sobre la tasa de cambio a aumentar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
+  },
+  "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000": {
+   "tease": "Payrolls fell 6,000 in November when a gain of 86,000 was expected, yet unemployment slipped to 4% because the labor force shrank by 178,000. October and September were also revised lower, leaving the three-month average at 47,000. Inflation has run above the 2% target for some 5½ years, so the data pulls the Fed in two directions.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the Fed raises a quarter point as widely expected, the move would tend to read as inflation outweighing the weak jobs data. If it signals caution instead, labor weakness would be gaining weight. History is no guide: in 104 of 217 past Fed meetings the dollar in pesos was higher five trading days later (48%), and that is not reliable, could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [
+    {
+     "event": "fed_meeting",
+     "n": 217,
+     "en": "Any Fed meeting, whatever the decision",
+     "es": "Reunión de la Fed, cualquiera que sea la decisión"
+    }
+   ],
+   "checked": 40,
+   "es": {
+    "tease": "La nómina cayó 6.000 empleos en noviembre cuando se esperaba un aumento de 86.000, pero el desempleo bajó a 4 % porque la fuerza laboral se redujo en 178.000 personas. Octubre y septiembre también se revisaron a la baja, y el promedio de tres meses quedó en 47.000. La inflación lleva unos cinco años y medio por encima de la meta de 2 %, así que los datos tiran a la Fed en dos direcciones.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la Fed sube un cuarto de punto, como se espera ampliamente, tendería a leerse como que la inflación pesa más que la debilidad del empleo. Si en cambio muestra cautela, la debilidad laboral estaría ganando peso. El pasado no sirve de guía: en 104 de 217 reuniones pasadas de la Fed, el dólar en pesos estaba más alto cinco días hábiles después (48 %), y eso no es confiable, podría ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
   }
  },
  "track": {
@@ -4329,7 +4849,7 @@
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",

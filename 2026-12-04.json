@@ -1,0 +1,943 @@
+{
+ "generatedAt": "2026-12-04T19:48:00.943414+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "Federal Reserve": "1 (first date: Tue, 1 Dec 2026 21:00:00 GMT)",
+  "US Bureau of Labor Statistics": "error: <HTTPError 403: 'Forbidden'>",
+  "US Energy Information Administration": "2 (first date: Thu, 3 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-04 19:30:00)",
+  "Portafolio": "10 (first date: 2026-12-04T14:35:47-05:00)",
+  "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Wed, 02 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "4 (first date: Fri, 04 Dec 2026 08:55:00 -0500)",
+  "US Census Bureau (economic indicators)": "1 (first date: Thu, 03 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "10 (first date: Fri, 04 Dec 2026 13:57:27 GMT)",
+  "CNBC Finance": "11 (first date: Fri, 04 Dec 2026 18:58:12 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing",
+   "title": "SEC: Nasdaq to pay US$8 million to settle listing-rule charge over microcap IPO reviews",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-04",
+   "evidence": "A",
+   "source": {
+    "name": "US Securities and Exchange Commission",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+   },
+   "summary": "The SEC announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an US$8 million civil penalty. The payment settles the SEC's charge that Nasdaq failed to comply with a Nasdaq listing rule when reviewing microcap IPO applications. The excerpt provided does not give further details on the rule or the period involved.",
+   "actors": [
+    {
+     "name": "Nasdaq Stock Market LLC",
+     "ticker": "NDAQ",
+     "impact": "adverse",
+     "reason": "It pays an US$8 million civil penalty and is charged with failing to comply with its own listing rule."
+    },
+    {
+     "name": "Microcap IPO applicants",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Nasdaq's review of their applications is the subject of the charge, but the excerpt does not say how they are affected."
+    },
+    {
+     "name": "Investors in microcap listings",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The case concerns the quality of listing reviews, but the excerpt does not describe any effect on investors."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the SEC order or further details describing the rule and the review failures",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the SEC press release and the related administrative order on sec.gov."
+    },
+    {
+     "text": "Any change by Nasdaq to its microcap IPO review procedures or listing standards",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Nasdaq announcements and rule filings for amendments."
+    },
+    {
+     "text": "Any Nasdaq public statement or filing on the settlement",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Nasdaq's press releases and regulatory filings."
+    }
+   ],
+   "unknowns": [
+    "Which Nasdaq listing rule was not complied with, and over what period?",
+    "How many microcap IPO applications were affected?",
+    "Did Nasdaq admit or deny the findings, and what other undertakings apply?"
+   ],
+   "tags": [
+    "SEC",
+    "Nasdaq",
+    "microcap",
+    "IPO",
+    "listing rules",
+    "civil penalty"
+   ],
+   "es": {
+    "title": "SEC: Nasdaq pagará US$8 millones por cargo de incumplir regla de listado en revisión de OPI microcap",
+    "summary": "La SEC anunció que The Nasdaq Stock Market LLC, una bolsa de valores nacional, pagará una multa civil de US$8 millones. El pago resuelve el cargo de la SEC de que Nasdaq incumplió una regla de listado propia al revisar solicitudes de OPI de empresas de microcapitalización. El extracto disponible no ofrece más detalles sobre la regla ni sobre el periodo involucrado.",
+    "actors": [
+     {
+      "name": "Nasdaq Stock Market LLC",
+      "reason": "Paga una multa civil de US$8 millones y enfrenta el cargo de incumplir su propia regla de listado."
+     },
+     {
+      "name": "Solicitantes de OPI de microcapitalización",
+      "reason": "La revisión de sus solicitudes por parte de Nasdaq es objeto del cargo, pero el extracto no indica cómo los afecta."
+     },
+     {
+      "name": "Inversionistas en listados de microcapitalización",
+      "reason": "El caso se refiere a la calidad de las revisiones de listado, pero el extracto no describe efectos sobre los inversionistas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de la orden de la SEC o de más detalles sobre la regla y las fallas en las revisiones",
+      "note": "Consultar el comunicado de la SEC y la orden administrativa relacionada en sec.gov."
+     },
+     {
+      "text": "Cualquier cambio de Nasdaq en sus procedimientos de revisión de OPI microcap o en sus estándares de listado",
+      "note": "Revisar los anuncios de Nasdaq y sus presentaciones regulatorias sobre modificaciones."
+     },
+     {
+      "text": "Cualquier pronunciamiento o presentación pública de Nasdaq sobre el acuerdo",
+      "note": "Consultar los comunicados y las presentaciones regulatorias de Nasdaq."
+     }
+    ],
+    "unknowns": [
+     "¿Qué regla de listado de Nasdaq se incumplió y durante qué periodo?",
+     "¿Cuántas solicitudes de OPI de microcapitalización se vieron afectadas?",
+     "¿Nasdaq admitió o negó los hallazgos y qué otros compromisos se aplican?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
+   "title": "Deutsche Bank projects Colombian peso at 3,900 per dollar by end-2027 and rate cuts from June",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/deutsche-bank-dolar-tasas-2027-colombia/"
+   },
+   "summary": "Deutsche Bank projects the dollar at 3,900 pesos at end-2027 and 4,100 at end-2028, citing fiscal and external imbalances. It expects Banco de la República to start cutting rates in June 2027 and to end 2027 at 10.75%, below the 12.25% it says the market implies. It forecasts inflation of 4.9% at end-2027, versus 6.8% for 2026. It also warns that the fiscal adjustment may fall short, projecting a fiscal deficit of 7.4% of GDP in 2027.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Deutsche Bank expects gradual depreciation as fiscal and external imbalances persist and the interest rate differential narrows."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Falling inflation and slower growth would give the central bank room to start cutting its policy rate in June 2027, according to the bank."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The bank expects Congress to water down the fiscal package and sees rigid spending limiting the adjustment, with debt rising to 64.9% of GDP in 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República's December 2026 decision, which Deutsche Bank says could include an additional 25 basis point increase.",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's policy rate announcement against the projected 12.5% year-end rate."
+    },
+    {
+     "text": "Congressional handling of the economic rescue bill, which seeks a correction of about four points of GDP.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review reports on the bill's passage and whether its scope is reduced, as Deutsche Bank expects."
+    },
+    {
+     "text": "Start of the rate-cutting cycle, which Deutsche Bank expects in June 2027.",
+     "due": "2027-06-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the central bank's decisions with the projected three 25 basis point cuts from June."
+    }
+   ],
+   "unknowns": [
+    "Will Congress approve the fiscal package in full or in a reduced form?",
+    "Will talks with multilateral bodies, including the IMF, produce a favorable outcome?",
+    "How much will El Niño and wage and price indexation slow disinflation?"
+   ],
+   "tags": [
+    "Deutsche Bank",
+    "Colombian peso",
+    "Banco de la República",
+    "interest rates",
+    "fiscal deficit",
+    "inflation"
+   ],
+   "es": {
+    "title": "Deutsche Bank proyecta dólar en $3.900 al cierre de 2027 y recortes de tasas desde junio en Colombia",
+    "summary": "Deutsche Bank proyecta el dólar en $3.900 al cierre de 2027 y en $4.100 al cierre de 2028, por los desequilibrios fiscales y externos. Espera que el Banco de la República empiece a recortar tasas en junio de 2027 y que cierre ese año en 10,75 %, por debajo del 12,25 % que, según el informe, refleja el mercado. Prevé una inflación de 4,9 % al cierre de 2027, frente a 6,8 % en 2026. También advierte que el ajuste fiscal podría quedarse corto, con un déficit fiscal de 7,4 % del PIB en 2027.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Deutsche Bank espera una depreciación gradual mientras persisten los desequilibrios fiscales y externos y se reduce el diferencial de tasas."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Según el banco, la menor inflación y el menor crecimiento darían espacio al Emisor para empezar a recortar su tasa en junio de 2027."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "El banco espera que el Congreso reduzca el alcance del paquete fiscal y ve que la rigidez del gasto limita el ajuste, con la deuda subiendo a 64,9 % del PIB en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión del Banco de la República en diciembre de 2026, que según Deutsche Bank podría incluir un aumento adicional de 25 puntos básicos.",
+      "note": "Revisar el anuncio de la tasa de política monetaria frente al 12,5 % proyectado para el cierre del año."
+     },
+     {
+      "text": "Trámite en el Congreso del proyecto de rescate económico, que busca una corrección cercana a cuatro puntos del PIB.",
+      "note": "Revisar las noticias sobre su aprobación y si se reduce su alcance, como espera Deutsche Bank."
+     },
+     {
+      "text": "Inicio del ciclo de recortes de tasas, que Deutsche Bank espera en junio de 2027.",
+      "note": "Comparar las decisiones del Emisor con los tres recortes iniciales de 25 puntos básicos proyectados desde junio."
+     }
+    ],
+    "unknowns": [
+     "¿Aprobará el Congreso el paquete fiscal completo o en una versión reducida?",
+     "¿Las conversaciones con organismos multilaterales, incluido el FMI, tendrán un resultado favorable?",
+     "¿Cuánto frenarán la desinflación el fenómeno de El Niño y la indexación de precios y salarios?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-03-us-natural-gas-power-generation-hit-summer-recor",
+   "title": "US natural gas power generation hit summer record of 722 BkWh in 2026, EIA says",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-03",
+   "evidence": "A",
+   "source": {
+    "name": "US Energy Information Administration (Today in Energy)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564"
+   },
+   "summary": "The EIA reports that US natural gas-fired generation reached a record 722 BkWh in summer 2026 (June–September), up 4% (30.2 BkWh) from summer 2025. Renewable generation rose 13% to 380 BkWh, also a summer high. Gas held a 44% share of combined generation from gas, renewables, coal and nuclear in both summers, while renewables' share rose from 21% to 23%. The EIA's November STEO forecasts renewable generation up 10% in summer 2027 and gas-fired generation 1% lower.",
+   "actors": [
+    {
+     "name": "Natural gas-fired power generators",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Output set a summer record in 2026, but the EIA forecasts gas-fired generation 1% lower in summer 2027 on milder weather."
+    },
+    {
+     "name": "Wind and solar operators",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Wind generation rose 15% and utility-scale solar capacity reached 167 GW, up 19% from a year earlier, lifting renewables' share to 23%."
+    },
+    {
+     "name": "Commercial and industrial electricity users, including data centers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The EIA cites data center and manufacturing growth as contributing to higher demand, but the source gives no cost or price effects."
+    },
+    {
+     "name": "Conventional hydropower producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The EIA says conventional hydropower generation decreased slightly while wind and solar drove renewables' growth."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Next EIA Short-Term Energy Outlook update on the summer 2027 forecasts (renewables up 10%, gas-fired generation down 1%)",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the new STEO figures with those cited in the November STEO."
+    },
+    {
+     "text": "Further Natural Gas Monthly releases on gas-fired generation levels",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check EIA Natural Gas Monthly data for revisions to the 722 BkWh summer 2026 figure."
+    },
+    {
+     "text": "Growth in US utility-scale solar capacity beyond the 167 GW reached by August 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review EIA capacity data for year-over-year changes."
+    }
+   ],
+   "unknowns": [
+    "How much of the higher demand came from weather versus data centers and manufacturing?",
+    "Will summer 2027 weather be as mild as the EIA assumes?",
+    "How will coal and nuclear generation shares change, given the source gives no figures for them?"
+   ],
+   "tags": [
+    "natural gas",
+    "renewables",
+    "electricity",
+    "EIA",
+    "solar",
+    "summer demand"
+   ],
+   "es": {
+    "title": "Generación con gas natural en EE. UU. marcó récord de verano de 722 BkWh en 2026, según la EIA",
+    "summary": "La EIA reporta que la generación eléctrica con gas natural en EE. UU. alcanzó un récord de 722 BkWh en el verano de 2026 (junio–septiembre), un 4% (30,2 BkWh) más que en el verano de 2025. La generación renovable subió 13% hasta 380 BkWh, también un máximo para el verano. El gas mantuvo una participación de 44% en la generación combinada de gas, renovables, carbón y nuclear en ambos veranos, mientras que la de las renovables pasó de 21% a 23%. El STEO de noviembre de la EIA proyecta que la generación renovable aumente 10% en el verano de 2027 y que la generación con gas sea 1% menor.",
+    "actors": [
+     {
+      "name": "Generadores eléctricos a gas natural",
+      "reason": "La producción marcó un récord de verano en 2026, pero la EIA proyecta una generación con gas 1% menor en el verano de 2027 por un clima más moderado."
+     },
+     {
+      "name": "Operadores de energía eólica y solar",
+      "reason": "La generación eólica subió 15% y la capacidad solar a escala de servicios públicos llegó a 167 GW, 19% más que un año antes, lo que elevó la participación de las renovables a 23%."
+     },
+     {
+      "name": "Usuarios comerciales e industriales de electricidad, incluidos los centros de datos",
+      "reason": "La EIA cita el crecimiento de los centros de datos y la manufactura como factor de mayor demanda, pero la fuente no da efectos en costos ni precios."
+     },
+     {
+      "name": "Productores de hidroelectricidad convencional",
+      "reason": "La EIA indica que la generación hidroeléctrica convencional disminuyó levemente, mientras la eólica y la solar impulsaron el crecimiento renovable."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Próxima actualización del Short-Term Energy Outlook de la EIA sobre las proyecciones del verano de 2027 (renovables +10%, generación con gas -1%)",
+      "note": "Comparar las nuevas cifras del STEO con las citadas en el STEO de noviembre."
+     },
+     {
+      "text": "Nuevas publicaciones del Natural Gas Monthly sobre los niveles de generación con gas",
+      "note": "Revisar los datos del Natural Gas Monthly de la EIA por si cambia la cifra de 722 BkWh del verano de 2026."
+     },
+     {
+      "text": "Crecimiento de la capacidad solar a escala de servicios públicos más allá de los 167 GW de agosto de 2026",
+      "note": "Revisar los datos de capacidad de la EIA para ver los cambios interanuales."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del aumento de la demanda se debió al clima y cuánto a los centros de datos y la manufactura?",
+     "¿El clima del verano de 2027 será tan moderado como supone la EIA?",
+     "¿Cómo cambiarán las participaciones del carbón y la nuclear, si la fuente no da cifras sobre ellas?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-anif-says-colombia-s-dollar-rise-in-november-ref",
+   "title": "ANIF says Colombia's dollar rise in November reflects external and local factors",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-genera-fuerte-incertidumbre-por-este-escenario-de-riesgo/"
+   },
+   "summary": "A new ANIF report says the dollar's jump in Colombia in November reflects both external and local factors. Externally, higher US inflation expectations led the market to price in about 75 basis points of Federal Reserve hikes during 2027, to a range of 4.50% to 4.75%. Locally, ANIF points to a peso appreciation beyond what fundamentals suggested and to uncertainty over fiscal adjustment. It says that without the Economic Rescue Law the 2027 deficit would approach 9.4% of GDP, and that Colombia's five-year CDS averaged a 75 bp gap versus Latin American peers in November.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ANIF says fiscal uncertainty and a higher risk premium could add upward pressure on the exchange rate if no substantial measures are adopted by year-end."
+    },
+    {
+     "name": "Colombian government and Congress (Economic Rescue Law)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The law holds most of the planned 2027 consolidation, but ANIF says the tight timetable and changes in Congress could yield a smaller adjustment than needed."
+    },
+    {
+     "name": "Colombian sovereign debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ANIF notes a wider CDS gap versus regional peers, which reflects higher perceived country risk."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Economic Rescue Law is finalized before year-end so spending cuts apply from January",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional records and government announcements on the law's approval."
+    },
+    {
+     "text": "Evolution of Colombia's five-year CDS gap versus Latin American peers after the 75 bp November average",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare Colombia's CDS with the regional average in market data."
+    },
+    {
+     "text": "Market pricing of Federal Reserve rate hikes for 2027 relative to the 4.50% to 4.75% range cited by ANIF",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review fed funds futures and Fed communications."
+    }
+   ],
+   "unknowns": [
+    "What final content will the Economic Rescue Law have after the changes presented in Congress?",
+    "Will the adjustment approved be enough to stabilize net public debt?",
+    "How much of the dollar's move comes from external versus local factors?"
+   ],
+   "tags": [
+    "Colombia",
+    "dollar",
+    "ANIF",
+    "fiscal adjustment",
+    "CDS",
+    "Federal Reserve"
+   ],
+   "es": {
+    "title": "ANIF: el salto del dólar en Colombia en noviembre responde a factores externos y locales",
+    "summary": "Un nuevo informe de ANIF señala que el salto del dólar en Colombia en noviembre responde tanto a factores externos como locales. En el frente externo, el aumento de las expectativas de inflación en Estados Unidos llevó al mercado a anticipar alzas de cerca de 75 puntos básicos de la Reserva Federal durante 2027, hasta un rango entre 4,50 % y 4,75 %. En el frente local, ANIF destaca una apreciación del peso mayor a la que sugerían sus fundamentales y la incertidumbre sobre el ajuste fiscal. Indica que sin la Ley de Rescate Económico el déficit de 2027 se acercaría al 9,4 % del PIB y que los CDS a cinco años de Colombia tuvieron en noviembre una brecha promedio de 75 puntos básicos frente a sus pares latinoamericanos.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "ANIF afirma que la incertidumbre fiscal y una mayor prima de riesgo podrían añadir presión alcista a la tasa de cambio si no se adoptan medidas sustanciales antes de fin de año."
+     },
+     {
+      "name": "Gobierno y Congreso de Colombia (Ley de Rescate Económico)",
+      "reason": "La ley concentra la mayor parte de la consolidación prevista para 2027, pero ANIF dice que el estrecho cronograma y los cambios en el Congreso podrían llevar a un ajuste menor al necesario."
+     },
+     {
+      "name": "Deuda soberana de Colombia",
+      "reason": "ANIF señala una brecha mayor de los CDS frente a sus pares regionales, lo que refleja una mayor percepción de riesgo del país."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Ley de Rescate Económico queda en firme antes de fin de año para que los recortes de gasto rijan desde enero",
+      "note": "Revisar los registros del Congreso y los anuncios del Gobierno sobre la aprobación de la ley."
+     },
+     {
+      "text": "Evolución de la brecha de los CDS a cinco años de Colombia frente a sus pares latinoamericanos tras el promedio de 75 pb de noviembre",
+      "note": "Comparar los CDS de Colombia con el promedio regional en datos de mercado."
+     },
+     {
+      "text": "Precios de mercado de las alzas de tasas de la Reserva Federal para 2027 frente al rango de 4,50 % a 4,75 % citado por ANIF",
+      "note": "Revisar los futuros de fondos federales y las comunicaciones de la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál será el contenido final de la Ley de Rescate Económico tras los cambios presentados en el Congreso?",
+     "¿Será suficiente el ajuste aprobado para estabilizar la deuda pública neta?",
+     "¿Qué parte del movimiento del dólar se debe a factores externos y cuál a factores locales?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000",
+   "title": "US payrolls fell 6,000 in November versus 86,000 gain expected; jobless rate 4%",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+   },
+   "summary": "The Bureau of Labor Statistics reported that nonfarm payrolls fell a seasonally adjusted 6,000 in November, against a Dow Jones consensus estimate of a gain of 86,000. The unemployment rate moved down to 4% as the labor force contracted by 178,000, and average hourly earnings rose 0.2% on the month and 3% from a year earlier. October was revised lower to 144,000 and September to a gain of 3,000, leaving the three-month average at 47,000. The report came less than a week before the Federal Open Market Committee meets, with a quarter-point rate increase widely expected, according to CNBC.",
+   "actors": [
+    {
+     "name": "Federal Reserve (FOMC)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Weak payrolls and above-target inflation point in different directions for the rate decision, and analysts quoted by CNBC disagree on the outcome."
+    },
+    {
+     "name": "Transportation, warehousing and retail sectors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Transportation and warehousing lost 13,000 jobs and retail lost 6,000 heading into the holiday shopping season."
+    },
+    {
+     "name": "Healthcare and manufacturing sectors",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Healthcare added 17,000 jobs and manufacturing added 13,000 in November."
+    },
+    {
+     "name": "US equity and Treasury investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The S&P 500 and Nasdaq were down after the release while Treasury yields moved lower."
+    }
+   ],
+   "watch": [
+    {
+     "text": "FOMC rate decision and quarterly projections following the jobs report",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Reserve's policy statement and Summary of Economic Projections released after the Wednesday meeting."
+    },
+    {
+     "text": "Market pricing for a quarter-point versus half-point move",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare CME Group FedWatch probabilities before and after the decision."
+    },
+    {
+     "text": "Further BLS revisions to September–November payrolls",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the revised figures in the next BLS employment situation release."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed proceed with a rate increase in December given the weak payroll reading?",
+    "How much of the weakness reflects a shrinking labor force and demographics rather than falling labor demand?",
+    "Will prior months be revised down further?"
+   ],
+   "tags": [
+    "jobs report",
+    "nonfarm payrolls",
+    "unemployment",
+    "Federal Reserve",
+    "FOMC",
+    "revisions"
+   ],
+   "es": {
+    "title": "Nómina no agrícola de EE. UU. cayó 6.000 en noviembre frente a un alza esperada de 86.000",
+    "summary": "La Oficina de Estadísticas Laborales (BLS) informó que la nómina no agrícola cayó 6.000 empleos en noviembre, ajustada estacionalmente, frente a un consenso de Dow Jones de un aumento de 86.000. La tasa de desempleo bajó a 4 % mientras la fuerza laboral se contrajo en 178.000 personas, y el salario promedio por hora subió 0,2 % en el mes y 3 % frente al año anterior. Octubre se revisó a la baja a 144.000 y septiembre a un aumento de 3.000, con lo que el promedio de tres meses quedó en 47.000. El informe llegó a menos de una semana de la reunión del Comité Federal de Mercado Abierto, en la que, según CNBC, se espera ampliamente un alza de un cuarto de punto.",
+    "actors": [
+     {
+      "name": "Reserva Federal (FOMC)",
+      "reason": "La débil nómina y la inflación por encima de la meta apuntan en direcciones distintas para la decisión de tasas, y los analistas citados por CNBC discrepan sobre el resultado."
+     },
+     {
+      "name": "Sectores de transporte, almacenamiento y comercio minorista",
+      "reason": "Transporte y almacenamiento perdieron 13.000 empleos y el comercio minorista 6.000, de cara a la temporada de compras navideñas."
+     },
+     {
+      "name": "Sectores de salud y manufactura",
+      "reason": "El sector salud sumó 17.000 empleos y la manufactura 13.000 en noviembre."
+     },
+     {
+      "name": "Inversionistas en acciones y bonos del Tesoro de EE. UU.",
+      "reason": "El S&P 500 y el Nasdaq cayeron tras la publicación, mientras que los rendimientos de los bonos del Tesoro bajaron."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de tasas del FOMC y proyecciones trimestrales tras el informe de empleo",
+      "note": "Revisar el comunicado de política de la Reserva Federal y el Resumen de Proyecciones Económicas publicados tras la reunión del miércoles."
+     },
+     {
+      "text": "Precios de mercado para un alza de un cuarto de punto frente a uno de medio punto",
+      "note": "Comparar las probabilidades de la herramienta FedWatch del CME Group antes y después de la decisión."
+     },
+     {
+      "text": "Nuevas revisiones de la BLS a la nómina de septiembre a noviembre",
+      "note": "Verificar las cifras revisadas en el próximo informe de empleo de la BLS."
+     }
+    ],
+    "unknowns": [
+     "¿Procederá la Fed con un alza de tasas en diciembre dada la débil nómina?",
+     "¿Qué parte de la debilidad refleja una fuerza laboral en contracción y factores demográficos, y no una menor demanda de trabajo?",
+     "¿Se revisarán a la baja de nuevo los meses anteriores?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-03-msci-colcap-falls-1-07-to-2-336-76-points-on-col",
+   "title": "MSCI Colcap falls 1.07% to 2,336.76 points on Colombia's stock exchange on Dec 3",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-03",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/msci-colcap-completo-otra-jornada-en-terreno-negativo-en-la-bolsa-de-colombia/"
+   },
+   "summary": "The MSCI Colcap closed on December 3, 2026 at 2,336.76 points, a change of –1.07%, while its year-to-date gain stood at 13.00%. Equity trading volume was COP 217,585 million, up 7.62% from COP 202,176 million the previous session. Valora Analitik's technical view is a daily bearish trend, with first support at 2,300 points and resistance at 2,425 points. Banco de Occidente (–6.57%) and Banco de Bogotá (–4.35%) had the largest declines, while Davivienda Group preferred shares rose 4.19%.",
+   "actors": [
+    {
+     "name": "Ecopetrol",
+     "ticker": "EC",
+     "impact": "adverse",
+     "reason": "It was the second most traded stock (COP 56,262 million) and the source lists it with a –2.96% change on the day."
+    },
+    {
+     "name": "Banco de Occidente and Banco de Bogotá",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They were the two largest decliners in the session, at –6.57% and –4.35% respectively."
+    },
+    {
+     "name": "Grupo Cibest preferred shares",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They were the most traded stock (COP 65,775 million) and are listed with a –2.49% change."
+    },
+    {
+     "name": "Davivienda Group preferred shares",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They rose 4.19% and were the best performer of the session according to the source."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the MSCI Colcap holds the 2,300-point support level cited by Valora Analitik in coming sessions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily closing levels of the index published by the exchange or Valora Analitik with 2,300."
+    },
+    {
+     "text": "Whether the index recovers toward the 2,425-point resistance zone or the daily bearish trend persists",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review subsequent daily close reports for the MSCI Colcap."
+    },
+    {
+     "text": "Whether equity trading volume stays above the COP 217,585 million recorded on December 3",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the daily volume figures in the next market reports."
+    }
+   ],
+   "unknowns": [
+    "What drove the declines in Banco de Occidente and Banco de Bogotá, which the source does not explain?",
+    "How can iCOLCAP be listed with a –3.46% change when the index fell 1.07%, and is the sign shown reliable?",
+    "Will the increase in trading volume continue or was it specific to this session?"
+   ],
+   "tags": [
+    "MSCI Colcap",
+    "Bolsa de Colombia",
+    "Ecopetrol",
+    "Banks",
+    "Equities",
+    "Trading volume"
+   ],
+   "es": {
+    "title": "MSCI Colcap cae 1,07 % a 2.336,76 puntos en la Bolsa de Colombia el 3 de diciembre",
+    "summary": "El MSCI Colcap cerró el 3 de diciembre de 2026 en 2.336,76 puntos, con una variación de –1,07 %, mientras que su acumulado anual se ubicó en 13,00 %. El volumen de negociación de acciones fue de $217.585 millones, un 7,62 % más que los $202.176 millones de la jornada anterior. La perspectiva técnica de Valora Analitik indica una tendencia bajista diaria, con un primer soporte en 2.300 puntos y una resistencia en 2.425 puntos. Banco de Occidente (–6,57 %) y Banco de Bogotá (–4,35 %) tuvieron las mayores caídas, mientras que las acciones preferenciales de Davivienda Group subieron 4,19 %.",
+    "actors": [
+     {
+      "name": "Ecopetrol",
+      "reason": "Fue la segunda acción más negociada ($56.262 millones) y la fuente la registra con una variación de –2,96 % en el día."
+     },
+     {
+      "name": "Banco de Occidente y Banco de Bogotá",
+      "reason": "Fueron las dos mayores caídas de la jornada, con –6,57 % y –4,35 %, respectivamente."
+     },
+     {
+      "name": "Acciones preferenciales de Grupo Cibest",
+      "reason": "Fueron la acción más negociada ($65.775 millones) y aparecen con una variación de –2,49 %."
+     },
+     {
+      "name": "Acciones preferenciales de Davivienda Group",
+      "reason": "Subieron 4,19 % y fueron el activo con mejor desempeño de la jornada, según la fuente."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el MSCI Colcap mantiene el soporte de 2.300 puntos citado por Valora Analitik en las próximas jornadas",
+      "note": "Comparar los cierres diarios del índice publicados por la bolsa o Valora Analitik con 2.300."
+     },
+     {
+      "text": "Si el índice se recupera hacia la zona de resistencia de 2.425 puntos o persiste la tendencia bajista diaria",
+      "note": "Revisar los reportes de cierre diario posteriores del MSCI Colcap."
+     },
+     {
+      "text": "Si el volumen de negociación de acciones se mantiene por encima de los $217.585 millones registrados el 3 de diciembre",
+      "note": "Comparar con las cifras de volumen diario en los próximos reportes de mercado."
+     }
+    ],
+    "unknowns": [
+     "¿Qué explica las caídas de Banco de Occidente y Banco de Bogotá, que la fuente no detalla?",
+     "¿Cómo puede el iCOLCAP aparecer con una variación de –3,46 % si el índice cayó 1,07 %, y es confiable el signo mostrado?",
+     "¿Continuará el aumento del volumen de negociación o fue algo propio de esta jornada?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 90,
+  "after_filter": 45,
+  "sample": [
+   "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO A",
+   "Deutsche Bank ve dólar cerca de $4.000 y tasas a la baja en 2027 en Colombia; advierte rie",
+   "Natural gas generation set summer record as renewables gained market share",
+   "Dólar en Colombia genera fuerte incertidumbre por este escenario de riesgo",
+   "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture f",
+   "MSCI Colcap completó otra jornada en terreno negativo en la Bolsa de Colombia",
+   "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation r",
+   "Bancóldex es la primera entidad pública en colocar bonos en Bolsa de Colombia bajo mecanis"
+  ],
+  "dropped": {
+   "seen": 5,
+   "skip": 0,
+   "no_topic": 37
+  },
+  "raw_sample": [
+   [
+    "A",
+    0,
+    "Federal Reserve Board finalizes rule that will allow U.S. banks and cr"
+   ],
+   [
+    "A",
+    0,
+    "Natural gas generation set summer record as renewables gained market s"
+   ],
+   [
+    "A",
+    0,
+    "Nevada relies on neighboring states for its transport fuels"
+   ],
+   [
+    "B",
+    2,
+    "Air-e enfrenta embargo judicial de $260.924 millones por deudas con IS"
+   ],
+   [
+    "B",
+    1,
+    "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en "
+   ],
+   [
+    "B",
+    2,
+    "BlackRock favorece las acciones de Estados Unidos y mercados emergente"
+   ]
+  ]
+ },
+ "audit": [
+  {
+   "id": "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing",
+   "title": "SEC: Nasdaq to pay US$8 million to settle listing-rule charge over microcap IPO reviews",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [
+     "Ticker 'NDAQ' belongs to the listed parent Nasdaq, Inc., not to The Nasdaq Stock Market LLC named in the source. The source does not mention the ticker. Consider clarifying the parent relationship or leaving the ticker empty.",
+     "The source excerpt is cut off after 'when reviewing…'. The 'microcap IPO applications' detail is supported only by the press-release URL slug, not the visible text. It is acceptable, but the summary should not imply the excerpt states it explicitly."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-04T19:50:51.592758+00:00"
+  },
+  {
+   "id": "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
+   "title": "Deutsche Bank projects Colombian peso at 3,900 per dollar by end-2027 and rate cuts from June",
+   "url": "https://www.valoraanalitik.com/deutsche-bank-dolar-tasas-2027-colombia/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-04T19:51:17.330044+00:00"
+  },
+  {
+   "id": "2026-12-03-us-natural-gas-power-generation-hit-summer-recor",
+   "title": "US natural gas power generation hit summer record of 722 BkWh in 2026, EIA says",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-04-anif-says-colombia-s-dollar-rise-in-november-ref",
+   "title": "ANIF says Colombia's dollar rise in November reflects external and local factors",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-genera-fuerte-incertidumbre-por-este-escenario-de-riesgo/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-04T19:51:38.545142+00:00"
+  },
+  {
+   "id": "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000",
+   "title": "US payrolls fell 6,000 in November versus 86,000 gain expected; jobless rate 4%",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the Spanish title leaves out the 4% unemployment rate that appears in the English title. This is an omission, not a contradiction, but the titles should match."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-04T19:52:37.145912+00:00"
+  },
+  {
+   "id": "2026-12-03-msci-colcap-falls-1-07-to-2-336-76-points-on-col",
+   "title": "MSCI Colcap falls 1.07% to 2,336.76 points on Colombia's stock exchange on Dec 3",
+   "url": "https://www.valoraanalitik.com/msci-colcap-completo-otra-jornada-en-terreno-negativo-en-la-bolsa-de-colombia/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The adverse impact for Ecopetrol and Grupo Cibest preferred is not clearly supported. In the source's 'most active' list, the '–' in '(Ecopetrol – 2,96 %)' and '(PFCibest – 2,49 %)' may be a separator rather than a minus sign. The draft's own unknowns question the same notation for iCOLCAP (–3.46% vs. an index drop of 1.07%), yet the draft treats the Ecopetrol and Cibest signs as reliable negative changes. This is inconsistent, and the 'adverse' labels for these two actors rest on an ambiguous reading.",
+     "The source says it will list 'the three assets with the largest declines' but names only two (Occidente and Bogotá). If Ecopetrol had fallen 2.96%, it would likely appear as the third decliner, which further weakens the negative-sign interpretation.",
+     "Ecopetrol ticker 'EC' is not in the source. The source uses the local symbol 'Ecopetrol'; EC is the NYSE ADR ticker, which the source does not mention.",
+     "Category 'Other' is inappropriate for a daily equity index close report; it should be a markets/equities category.",
+     "Minor: the actor 'Banco de Occidente and Banco de Bogotá' combines two companies in one entry with an empty ticker. The source gives the local symbols 'Occidente' and 'Bogotá'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "insight_checks": [
+  {
+   "id": "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
+   "events": [
+    "banrep_cut"
+   ],
+   "rounds": [
+    {
+     "claims": 18,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-04-anif-says-colombia-s-dollar-rise-in-november-ref",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 17,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000",
+   "events": [
+    "fed_meeting"
+   ],
+   "rounds": [
+    {
+     "claims": 32,
+     "unsupported": [
+      {
+       "text": "Colombian assets would feel it mainly through US rates and growth expectations, which are indirect channels.",
+       "why": "Neither the source nor the brief mentions how Colombian assets would be affected or through which channels; this is an unbacked causal claim."
+      },
+      {
+       "text": "Los activos colombianos lo sentirían sobre todo por las tasas y el crecimiento de EE. UU., canales indirectos.",
+       "why": "Same unbacked claim about how Colombian assets would be affected; neither the source nor the brief supports it."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 24,
+     "unsupported": [
+      {
+       "text": "Unemployment fell to 4%, but only because the labor force shrank by 178,000. / El desempleo bajó a 4 %, pero solo porque la fuerza laboral se contrajo en 178.000.",
+       "why": "The source says the rate fell 'as' the labor force contracted, not 'only because' of it. It also reports household employment up 22,000 and the number of unemployed down 200,000, so the exclusive cause is unsupported."
+      },
+      {
+       "text": "También la evidencia de que la debilidad refleja una fuerza laboral menor y no menos demanda",
+       "why": "The Spanish presents it as given that the weakness reflects a smaller labor force. The English only asks 'whether' it does, and the brief lists this as an open unknown."
+      }
+     ],
+     "numbers_missing": []
+    }
+   ],
+   "result": "rejected"
+  },
+  {
+   "id": "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000",
+   "events": [
+    "fed_meeting"
+   ],
+   "rounds": [
+    {
+     "claims": 21,
+     "unsupported": [
+      {
+       "text": "If the Fed raises a quarter point and signals more tightening because inflation has run above 2% for some 5½ years, then yields tend to react to the projections more than to this report. / Si la Fed sube un cuarto de punto y anuncia más ajustes... los rendimientos tienden a reaccionar más a las proyecciones que a este informe.",
+       "why": "Says yields react more to the projections than to the jobs report. The source and brief don't back this, and it is not a widely accepted general mechanism."
+      },
+      {
+       "text": "Colombian assets would feel it mainly through the dollar and global risk appetite. / Los activos colombianos lo sentirían sobre todo por el dólar y el apetito global por riesgo.",
+       "why": "Neither the source nor the brief mentions Colombian assets or these channels, and 'mainly' asserts an outcome without backing."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 40,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 12,
+   "review": 12
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}
