@@ -2502,7 +2502,7 @@ var WAITLIST_URL="";
 var FREE_LIST=3;
 function proLock(what){return '<button class="prolock" data-view="plans" aria-label="'+esc(what)+' is part of Pro. See plans"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pro</button>'}
 /* Prices by market: COP for visitors in Colombia, USD for everyone else. */
-function priceCOP(){try{if((Intl.DateTimeFormat().resolvedOptions().timeZone||"")==="America/Bogota")return true}catch(e){}var L=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();return L==="es-co"}
+function priceCOP(){return S.lang==="es"}
 function priceMain(){return priceCOP()?T("COP 14,900","COP 14.900"):"US$5.99"}
 function priceNote(){return priceCOP()?T("or COP 119,000 a year (two months free). Students: COP 9,900 a month.","o COP 119.000 al año (dos meses gratis). Estudiantes: COP 9.900 al mes."):T("or US$49 a year (about two months free). Students: US$3.99 a month.","o US$49 al año (cerca de dos meses gratis). Estudiantes: US$3,99 al mes.")}
 function vPlans(){
