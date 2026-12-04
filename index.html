@@ -847,6 +847,29 @@ body.ck-open{overflow:hidden}
  .desk.open .rd-bar{position:sticky;top:0;z-index:2;background:#F5F6FA;margin:0 -14px 10px;padding:12px 14px;border-bottom:1px solid #E6E9F2}
  .desk.open .paperwrap .paper{padding:22px 18px}
 }
+/* News (S15): country first, three stories on top, a compact list for the rest, and a calmer story page */
+.s15-top{padding:34px 0 22px}.s15-top h1{font-size:clamp(30px,4.6vw,46px)}.s15-top .facts{font-size:17px;margin:12px 0 0}.s15-top .hlive{margin-top:16px;max-width:640px}.s15-top .hlive+.note{margin:8px 0 0}
+.s15-pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 4px}.s15-pick b{font-size:14px;margin-right:4px}.s15-pick .chip{min-height:40px;padding:6px 16px}
+.s15-h{font-family:var(--display);font-size:20px;line-height:1.2;letter-spacing:-.02em;margin:14px 0 2px}.s15-h small{font:inherit;font-size:14px;font-weight:400;letter-spacing:0;color:var(--muted)}
+.slip.s15-card h3{font-size:17px;margin:6px 0 8px}.s15-card .note,.s15-row .note{max-width:none}.slip.s15-card[aria-current="true"]{border-color:#2F5BFF}
+.slip.s15-card .meta::before{display:none}.s15-card .meta,.s15-row .meta{overflow-wrap:anywhere}
+.s15-by{margin:0;font-size:12.5px;color:var(--muted);overflow-wrap:anywhere}
+.s15-list{background:var(--surface);border:2px solid #E6E9F2;border-radius:20px;overflow:hidden}
+.s15-row{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:12px 16px;min-height:44px}.s15-row:first-child{border-top:0}
+.s15-row strong{display:block;font-weight:600;font-size:15px;line-height:1.35;margin-top:3px;overflow-wrap:anywhere}.s15-row[aria-current="true"]{background:#EEF2FF}.s15-row:focus-visible{outline-offset:-3px}
+@media (hover:hover){.s15-row:hover{background:#F5F6FA}}
+.s15-all{display:block;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:13px 16px;min-height:44px;color:var(--accent);font-weight:600;text-align:left}
+.s15-f summary,.s15-old summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;padding:8px 0;min-height:36px}.s15-f .chips{padding-top:6px}
+.tools.s15-tools{margin:0}
+.s15-src{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--muted);max-width:62ch}.s15-src a{color:var(--accent);font-weight:600}
+.paper .sec.s15-sec{margin-top:30px}.paper .s15-sec h4{font-size:19px;font-weight:700;letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+.s15-sec .s15-p{margin:0 0 12px;font-size:16.5px;line-height:1.6;max-width:62ch}.s15-sec .s15-p:first-of-type{font-weight:600}
+.s15-sec .imp{white-space:normal;max-width:100%;overflow-wrap:anywhere}.s15-sec .actor>*{min-width:0}
+.s15-sec .cp{grid-template-columns:auto minmax(0,1fr);overflow-wrap:anywhere}.s15-sec .due{display:block;white-space:normal;margin-top:2px}
+.s15-how{margin-top:30px;background:#F5F6FA;border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.55}.s15-how p{margin:0;max-width:65ch}.s15-how p+p{margin-top:8px}
+.s15-deep{margin:40px 0 0;padding-top:22px;border-top:1px solid var(--line);font-family:var(--display);font-size:15px;color:var(--muted)}
+.s15-bar .rd-pos{white-space:nowrap}.s15-old{margin:26px 0 0;padding:6px 18px;border:2px solid #E6E9F2;border-radius:16px;background:var(--surface)}.s15-old p{margin:4px 0 10px;line-height:1.6;max-width:70ch}
+@media (max-width:880px){.s15-top{padding:22px 0 14px}.s15-top .facts{font-size:16px}.s15-top .hlive,.s15-top .hlive+.note{display:none}}
 /* board v3: one grid, groups packed densely, every tile the same size */
 .hc{min-height:132px;width:auto}
 .hc-n{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -1358,6 +1381,53 @@ function slip(b){
     (b.private?'<span class="star">Yours</span>':"")+(S.autoIds&&S.autoIds[b.id]?'<span class="autotag" title="'+T("Written with AI from the cited source and checked by an automatic editor; audited afterwards.","Redactada con IA a partir de la fuente citada y revisada por un editor autom\u00e1tico; se audita despu\u00e9s.")+'">'+T("AI · auto-checked","IA · revisi\u00f3n autom\u00e1tica")+"</span>":"")+(matchWl(b)?'<span class="star">★ '+T("Reaches you","Te toca")+'</span>':"")+"</div>"+
     "<h3>"+esc(b.title)+"</h3>"+numbersChip(b)+(matchWl(b)?'<p class="note">'+T("Keyword match: ","Coincide con: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+'<div class="tags">'+(b.actors||[]).slice(0,4).map(impChip).join("")+"</div></button>";
 }
+/* News (S15). What may lead the page is decided on the English title, so it is the same in both languages.
+   Wide on purpose: a story about a market price, or a preview of one, goes out of date in a day. Leaving one out only moves it to the list below. */
+var S15_PRICE=/\b(?:trm|exchange rates?|currenc(?:y|ies)|forex|dollar|peso|euro|yen|yuan|usd|eur|cop(?!\s*\d)|colcap|nasdaq|dow|s&p 500|stoxx|nikkei|stock index|index(?:es)? (?:rises?|falls?|jumps?|drops?|closes?|opens?|hits?|gains?|loses?)|indices|wall street|markets? (?:await|open|close|rise|fall|rally|slide|drop)s?|shares?|stocks?|equities|brent|wti|crude|oil(?! and gas)|gold|silver|copper|coffee price|futures|bitcoin|ether(?:eum)?|crypto\w*|yields?|treasur(?:y|ies)|bonds?|tes|rally|rallies|sell-?off|(?:opens?|closes?|closed) (?:at|above|below|higher|lower|up|down))\b/i;
+function s15Title(b){return String((b.__en||b).title||b.title||"")}
+function s15Price(b){return S15_PRICE.test(s15Title(b))}
+function s15Picks(b){return /\b(?:top picks?|recommend\w*|model portfolio|price targets?|overweight|underweight|upgrades?|downgrades?|analyst)\b/i.test([s15Title(b)].concat(arr(b.tags)).join(" "))}
+var S15_PLACE={"Colombia":["Colombia","Colombia"],"US":["US","EE. UU."],"UK":["UK","Reino Unido"],"Japan":["Japan","Japón"],"Eurozone":["Eurozone","Eurozona"],"Europe":["Europe","Europa"],"China":["China","China"],"Asia":["Asia","Asia"],"Global":["World","Mundo"],"Middle East":["Middle East","Medio Oriente"]};
+var S15_IMP={favorable:["In their favor","A favor"],adverse:["Against them","En contra"],mixed:["Pros and cons","Pros y contras"],undetermined:["Not clear yet","Aún no se sabe"]};
+function s15Region(b){return String(b.region||"").split(/\s*\/\s*/).filter(Boolean).map(function(r){var p=S15_PLACE[r];return p?T(p[0],p[1]):r}).join(" / ")}
+function s15Auto(b){return !!(S.autoIds&&S.autoIds[b.id])}
+function s15Meta(b,tail){return '<span class="meta"><span>'+fmtDate(b.eventDate)+"</span>"+(b.region?"<span>"+esc(s15Region(b))+"</span>":"")+(b.private?"<span>"+T("Yours","Tuya")+"</span>":"")+(tail?"<span>"+tail+"</span>":"")+"</span>"}
+function s15Card(b){
+  var src=(b.source||{}).name;
+  return '<button class="slip s15-card" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+numbersChip(b)+
+    (matchWl(b)?'<p class="note">★ '+T("Matches your keywords: ","Coincide con tus palabras clave: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+
+    '<p class="s15-by">'+(src?T("Source: ","Fuente: ")+esc(src)+". ":"")+(b.private?"":s15Auto(b)?T("AI, no human review.","IA, sin revisión humana."):T("AI.","IA."))+"</p></button>";
+}
+function s15Row(b){return '<button class="s15-row" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b,b.private?"":s15Auto(b)?T("AI, no human review","IA, sin revisión humana"):T("AI","IA"))+"<strong>"+esc(b.title)+"</strong>"+numbersChip(b)+(matchWl(b)?'<span class="note">★ '+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</span>":"")+"</button>"}
+/* Reader's country: a choice kept in this browser only. Without one, the time zone decides, then the language. */
+function s15Country(){
+  if(S.s15c)return S.s15c;
+  try{var v=localStorage.getItem("signalpoint.news.country");if(v==="co"||v==="us")return S.s15c=v}catch(e){}
+  try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||"";if(z==="America/Bogota")return"co";if(/^(?:America\/(?:New_York|Chicago|Denver|Los_Angeles|Phoenix|Detroit|Anchorage)|Pacific\/Honolulu)$/.test(z))return"us"}catch(e){}
+  return S.lang==="es"?"co":"us";
+}
+function s15In(b,c){return String(b.region||"").split(/\s*\/\s*/).indexOf(c==="co"?"Colombia":"US")>=0}
+/* Keywords first, then date, then id: the title is translated, so it cannot break ties. */
+function s15Rank(items){return items.slice().sort(function(a,b){return matchingTerms(b).length-matchingTerms(a).length||String(b.eventDate).localeCompare(String(a.eventDate))||(a.id<b.id?-1:a.id>b.id?1:0)})}
+/* Up to three to start with: the reader's country, last 14 days, one per subject. First economic data, then central banks and rules, then the rest.
+   Market prices go out of date in a day and stock picks are someone else's advice: neither leads. */
+function s15Top(list,c){
+  var pick=[],own=s15Rank(list.filter(function(b){var d=dayDiff(String(b.eventDate||"").slice(0,10));return d<=1&&d>=-14&&s15In(b,c)&&!s15Price(b)&&!s15Picks(b)}));
+  var tags=function(b){return arr(b.tags).map(function(t){return String(t).toLowerCase()}).filter(function(t){return["colombia","us","united states"].indexOf(t)<0})};
+  var lvl=function(b){return matchWl(b)?0:b.category==="Macro data"?1:b.category==="Central banks"||b.category==="Regulation"?2:3};
+  [0,1,2,3].forEach(function(n){own.forEach(function(b){
+    if(pick.length>=3||lvl(b)!==n)return;
+    var g=tags(b);if(!pick.some(function(p){var h=tags(p);return g.filter(function(t){return h.indexOf(t)>=0}).length>1}))pick.push(b);
+  })});
+  return pick;
+}
+/* An open filter or edition stays open when the page repaints. */
+document.addEventListener("toggle",function(e){var k=e.target&&e.target.dataset&&e.target.dataset.s15o;if(k&&e.target.isConnected){S.s15o=S.s15o||{};S.s15o[k]=e.target.open}},true);
+document.addEventListener("click",function(e){
+  var t=e.target.closest&&e.target.closest("[data-s15c],[data-s15x]");if(!t)return;
+  if(t.dataset.s15c){S.s15c=t.dataset.s15c==="us"?"us":"co";S.s15x={};S.sel=null;S.selectionTouched=false;try{localStorage.setItem("signalpoint.news.country",S.s15c)}catch(x){}return render()}
+  S.s15x=S.s15x||{};S.s15x[t.dataset.s15x]=!S.s15x[t.dataset.s15x];render();
+});
 /* ---------- What happened the other times: event studies on public daily series (tools/event_study.py). History, not a forecast. ---------- */
 var HXMAP={
  "2026-11-09-colcap-jump":{ev:"colo_jump",as:["colo","ec","usdcop","sp500"]},
@@ -1454,21 +1524,43 @@ async function askSend(id,q){
   }catch(e){st.err=T("No connection. Try again.","Sin conexión. Intenta de nuevo.")}
   st.busy=false;render();
 }
+/* Short paragraphs: the published text is never changed, only split after a sentence end. Abbreviations ("EE. UU.", "U.S.", "Inc.") do not end a sentence. */
+function s15Paras(txt){
+  var t=String(txt||"").trim(),out=[],from=0,re=/[.!?][»”")]?\s+(?=[A-ZÁÉÍÓÚÑ¿¡«“"(])/g,m,n=0;
+  while((m=re.exec(t))){
+    var w=t.slice(0,m.index).split(/[\s(«“"]/).pop();
+    if(/^(?:[A-Za-z]|EE|UU|[A-Za-z](?:\.[A-Za-z])+|Inc|Corp|Co|Ltd|St|Jr|Sr|Sra|Dr|Dra|Mr|Mrs|Ms|No|Nos|vs|art|Gov|Sen|Rep|Gen|aprox|approx)$/.test(w))continue;
+    n++;if(n%2===1){out.push(t.slice(from,m.index+m[0].length).trim());from=m.index+m[0].length}
+  }
+  if(from<t.length)out.push(t.slice(from));
+  return out;
+}
+function s15Day(iso){var d=new Date(String(iso).slice(0,10)+"T12:00:00Z");return isNaN(d)?esc(iso||""):d.toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})}
+function s15How(b){
+  var g={A:T("Level A, the strongest of three: the original document (official or from the company) was read.","Nivel A, el más firme de tres: se leyó el documento original (oficial o de la empresa)."),B:T("Level B, the middle of three: it comes from a press report that says where its information comes from.","Nivel B, el intermedio de tres: viene de una nota de prensa que dice de dónde sacó la información."),C:T("Level C, the weakest of three: a single report, not confirmed.","Nivel C, el más débil de tres: un solo reporte, sin confirmar.")}[b.evidence]||"";
+  return '<div class="s15-how">'+(g?"<p><b>"+T("How solid is the source? ","¿Qué tan firme es la fuente? ")+"</b>"+g+T(" The level grades the source; it does not make every reading certain."," El nivel califica la fuente; no vuelve segura cada interpretación.")+"</p>":"")+
+    (b.private?"":"<p><b>"+(s15Auto(b)?T("AI · auto-checked. ","IA · revisión automática. ")+"</b>"+T("An AI wrote this story from the cited source. A program checked that its figures are in the source and a second AI reviewed it. No person reviewed it before publishing, and it can be wrong.","Una IA escribió esta noticia a partir de la fuente citada. Un programa comprobó que sus cifras estén en la fuente y una segunda IA la revisó. Ninguna persona la revisó antes de publicarse, y puede tener errores."):T("Written with AI. ","Escrita con IA. ")+"</b>"+T("This story was written with AI from the cited source and can be wrong.","Esta noticia se escribió con IA a partir de la fuente citada y puede tener errores."))+" "+T("If you are going to use a figure, open the source first.","Si vas a usar una cifra, abre antes la fuente.")+"</p>")+"</div>";
+}
 function paper(b,opts){
   opts=opts||{};
   if(!b)return '<div class="empty">Select an event to read its brief.</div>';
-  var src=b.source||{},u=safeUrl(src.url);
-  var gradeTxt={A:"A · primary document",B:"B · reported by press",C:"C · single unconfirmed report"}[b.evidence]||"";
+  var src=b.source||{},u=safeUrl(src.url),pub=!(opts.save||b.private);
+  var link=u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(src.name||u)+" ↗</a>":esc(src.name||T("Pasted text","Texto pegado"));
+  var kind={A:T("original document","documento original"),B:T("press report","nota de prensa"),C:T("single unconfirmed report","un solo reporte sin confirmar")}[b.evidence];
+  var deep=pub?hxBlock(b)+insightBlock(b)+lensBlock(b)+askBlock(b):"";
   return '<article class="paper">'+
-    '<div class="meta"><span>'+fmtDate(b.eventDate)+"</span><span>"+esc(b.category||"")+"</span>"+(b.region?"<span>"+esc(b.region)+"</span>":"")+(gradeTxt?'<span class="grade">Evidence '+esc(gradeTxt)+'</span><button class="ev-q" data-evq="1" aria-label="'+T("What the evidence grade means","Qu\u00e9 significa el nivel de evidencia")+'">?</button>':"")+(S.evq?'<span class="ev-x">'+T("A: the primary document was read. B: press reporting with attribution. C: a single unconfirmed report.","A: se ley\u00f3 el documento original. B: prensa que cita su fuente. C: un solo reporte sin confirmar.")+"</span>":"")+"</div>"+
+    '<div class="meta"><span>'+s15Day(b.eventDate)+"</span>"+(b.region?"<span>"+esc(s15Region(b))+"</span>":"")+"</div>"+
     "<h2>"+esc(b.title)+"</h2>"+
-    '<p class="lede">'+esc(b.summary)+"</p>"+(opts.save||b.private?"":insightBlock(b)+hxBlock(b)+lensBlock(b)+numbersBlock(b))+
-    '<section class="sec"><h4>Impact by actor</h4><p class="note implegend">'+T("\u25b2 favorable \u00b7 \u25bc adverse \u00b7 \u25c6 mixed \u00b7 \u25cb undetermined: the effect on that actor through the channel described, not a call on its share price.","\u25b2 favorable \u00b7 \u25bc desfavorable \u00b7 \u25c6 mixto \u00b7 \u25cb indeterminado: el efecto sobre ese actor por el canal descrito, no una predicci\u00f3n del precio de su acci\u00f3n.")+'</p>'+((b.actors||[]).length?'<div class="bar" aria-hidden="true">'+(b.actors||[]).map(function(a){return '<i class="'+imp(a.impact)[0]+'" style="flex:1"></i>'}).join("")+"</div>":"")+'<div class="actors">'+((b.actors||[]).map(function(a){var i=imp(a.impact);return '<div class="actor"><div><span class="who">'+esc(a.name)+"</span>"+(a.ticker?'<span class="tk">'+esc(a.ticker)+"</span>":"")+'</div><div><span class="imp '+i[0]+'">'+i[1]+" "+impL(i[2])+"</span></div><p>"+esc(a.reason)+"</p></div>"}).join("")||'<p class="note">No actor could be assessed from the source.</p>')+"</div></section>"+
-    '<section class="sec"><h4>What to watch · observable follow-ups</h4><ul class="plain">'+((b.watch||[]).map(function(w){var st=stOf(w);return '<li class="cp"><span class="box '+esc(st)+'" title="'+esc(st)+'">'+(st==="observed"?"✓":st==="not_observed"?"✕":"")+"</span><span>"+esc(w.text)+((w.outcome||w.note)?'<br><span class="note">'+esc(w.outcome||w.note)+"</span>":"")+'</span><span class="due">'+(w.due?"by "+fmtDate(w.due):"")+"</span></li>"}).join("")||"<li class=\"note\">None stated.</li>")+"</ul></section>"+
-    '<section class="sec"><h4>What we do not know</h4><ul class="plain unk">'+((b.unknowns||[]).map(function(x){return"<li>"+esc(x)+"</li>"}).join("")||"<li>Nothing flagged.</li>")+"</ul></section>"+(opts.save||b.private?"":askBlock(b))+
-    '<div class="src"><span>Source: '+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(src.name||u)+"</a>":esc(src.name||"Pasted text"))+"</span>"+(S.liveIds&&S.liveIds[b.id]?'<a class="linkish" href="'+(S.lang==="en"?"en/brief/":"brief/")+esc(b.id)+'/">'+T("Permalink","Enlace permanente")+"</a>":"")+
+    '<p class="s15-src">'+T("Source: ","Fuente: ")+link+(kind?" · "+kind:"")+(b.private?"":" · "+(s15Auto(b)?T("written by AI, no human review before publishing","escrita por IA, sin revisión humana previa"):T("written with AI","escrita con IA")))+"</p>"+
+    '<section class="sec s15-sec"><h4>'+T("What happened","Qué pasó")+"</h4>"+s15Paras(b.summary).map(function(p){return '<p class="s15-p">'+esc(p)+"</p>"}).join("")+"</section>"+
+    '<section class="sec s15-sec"><h4>'+T("What it means, and for whom","Qué significa y para quién")+'</h4><p class="note implegend">'+T("The effect on each group, for the reason given. It is not a forecast of a share price.","El efecto sobre cada grupo, por la razón que se explica. No es un pronóstico del precio de una acción.")+'</p><div class="actors">'+(arr(b.actors).map(function(a){var i=imp(a.impact),w=S15_IMP[a.impact]||S15_IMP.undetermined;return '<div class="actor"><div><span class="who">'+esc(a.name)+"</span>"+(a.ticker?'<span class="tk">'+esc(a.ticker)+"</span>":"")+'</div><div><span class="imp '+i[0]+'">'+i[1]+" "+T(w[0],w[1])+"</span></div><p>"+esc(a.reason)+"</p></div>"}).join("")||'<p class="note">'+T("The source does not say enough to tell who is affected.","La fuente no alcanza para decir a quién afecta.")+"</p>")+"</div></section>"+(pub?numbersBlock(b):"")+
+    '<section class="sec s15-sec"><h4>'+T("What to watch","Qué vigilar")+'</h4><ul class="plain">'+(arr(b.watch).map(function(w){var st=stOf(w),past=st==="open"&&w.due&&dayDiff(w.due)<0;
+      return '<li class="cp"><span class="box '+esc(st)+'" aria-hidden="true">'+(st==="observed"?"✓":st==="not_observed"?"✕":"")+"</span><span>"+esc(w.text)+((w.outcome||w.note)?'<br><span class="note">'+esc(w.outcome||w.note)+"</span>":"")+'<span class="due">'+(st==="observed"?T("Observed. ","Se observó. "):st==="not_observed"?T("Not observed. ","No se observó. "):st==="inconclusive"?T("Inconclusive. ","Sin conclusión. "):"")+(w.due?T("Date: ","Fecha: ")+s15Day(w.due):"")+(past?T(" · already past; the result has not been recorded here"," · ya pasó; aquí no se ha anotado el resultado"):"")+"</span></span></li>"}).join("")||'<li class="note">'+T("The story names nothing to watch.","La noticia no indica nada que vigilar.")+"</li>")+"</ul></section>"+
+    '<section class="sec s15-sec"><h4>'+T("What is not known","Qué no se sabe")+'</h4><ul class="plain unk">'+(arr(b.unknowns).map(function(x){return"<li>"+esc(x)+"</li>"}).join("")||"<li>"+T("No open question was noted.","No se anotó ninguna pregunta abierta.")+"</li>")+"</ul></section>"+s15How(b)+
+    '<div class="src"><span>'+T("Source: ","Fuente: ")+link+"</span>"+(S.liveIds&&S.liveIds[b.id]?'<a class="linkish" href="'+(S.lang==="en"?"en/brief/":"brief/")+esc(b.id)+'/">'+T("Permalink","Enlace permanente")+"</a>":"")+
     (opts.save?'<button class="btn" id="save" '+(S.canSave?"":"disabled")+">Save to my briefs</button>":"")+
-    (b.private&&!opts.save?'<button class="btn ghost" data-del="'+esc(b.id)+'">Delete</button>':"")+"</div></article>";
+    (b.private&&!opts.save?'<button class="btn ghost" data-del="'+esc(b.id)+'">Delete</button>':"")+"</div>"+
+    (deep?'<h3 class="s15-deep">'+T("If you want more detail","Si quieres más detalle")+"</h3>"+deep:"")+"</article>";
 }
 function fmtStamp(iso){var d=new Date(iso);if(isNaN(d))return"";return d.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+", "+d.toISOString().slice(11,16)+" UTC"}
 function statusLine(){
@@ -1482,46 +1574,42 @@ function statusLine(){
   var warn=!ok?"Briefs shown may be out of date.":hrs>=6?"No update for "+hrs+" hours. Events since then are not covered.":!active?"New events appear only after a manual run.":"";
   return '<div class="status'+(warn&&(!ok||hrs>=6)?" stale":"")+'" role="status"><span>'+parts.map(esc).join("</span><span>")+"</span>"+(warn?"<span><b>"+esc(warn)+"</b></span>":"")+"</div>";
 }
-function pulse(){
-  var bs=S.briefs.filter(function(b){return /^\d{4}-\d{2}-\d{2}/.test(b.eventDate||"")});
-  if(!bs.length)return"";
-  var day=864e5,T=function(d){return Date.parse(d.slice(0,10)+"T12:00:00Z")};
-  var latest=Math.max.apply(null,bs.map(function(b){return T(b.eventDate)})),max=T(new Date().toISOString()),min=max-13*day,stack={},dots="",n=0;
-  bs.slice().sort(function(a,b){return T(a.eventDate)-T(b.eventDate)}).forEach(function(b){
-    var t=T(b.eventDate);if(t<min||t>max)return;
-    var k=stack[t]=(stack[t]||0)+1,x=20+(t-min)/(max-min)*600,y=96-k*20;
-    dots+='<circle cx="'+x.toFixed(1)+'" cy="'+y+'" r="7.5" style="fill:var(--'+lead(b)+');--i:'+(n++)+'"><title>'+esc(b.title)+"</title></circle>";
-  });
-  var iso=function(t){return new Date(t).toISOString().slice(0,10)};
-  return '<div class="pulse"><h5>'+n+" event"+(n===1?"":"s")+' in the last 14 days</h5><svg viewBox="0 0 640 130" role="img" aria-label="Timeline of briefed events by day"><line class="axis" x1="20" y1="96" x2="620" y2="96"/>'+dots+'<text x="20" y="122">'+fmtDate(iso(min))+'</text><text x="620" y="122" text-anchor="end">'+fmtDate(iso(max))+"</text></svg>"+
-    '<div class="legend"><span><i style="background:var(--fav)"></i>Favorable</span><span><i style="background:var(--adv)"></i>Adverse</span><span><i style="background:var(--mix)"></i>Mixed</span><span><i style="background:var(--und)"></i>Undetermined</span><span>Latest event briefed: '+fmtDate(iso(latest))+"</span>"+'<span>Colour shows the first actor in each brief</span></div></div>';
-}
 function ring(t){
   var C=339.29,tot=t.open+t.observed+t.not_observed+t.inconclusive,off=0,g="";
   [["observed","accent"],["not_observed","muted"],["inconclusive","mix"]].forEach(function(p){var len=tot?C*t[p[0]]/tot:0;if(len>0){g+='<circle class="seg" cx="75" cy="75" r="54" style="stroke:var(--'+p[1]+');--len:'+len.toFixed(1)+';stroke-dasharray:'+len.toFixed(1)+' 340;stroke-dashoffset:'+(-off).toFixed(1)+'"/>';off+=len}});
   return '<svg class="ring" viewBox="0 0 150 150" role="img" aria-label="'+t.open+" open, "+t.observed+" observed, "+t.not_observed+" not observed, "+t.inconclusive+' inconclusive"><circle class="track" cx="75" cy="75" r="54"/><g transform="rotate(-90 75 75)">'+g+'</g><text x="75" y="76" text-anchor="middle" font-size="28" font-weight="600">'+t.open+'</text><text x="75" y="95" text-anchor="middle" font-size="11" style="fill:var(--muted)">open</text></svg>';
 }
 function vBriefing(){
-  var cats=["All"],list=all();
+  var cats=["All"],list=all(),c=s15Country(),home=c==="co"?"Colombia":T("the US","EE. UU."),X=S.s15x||{};
   if(list.some(function(b){return b.region==="Colombia"}))cats.push("Colombia");
   list.forEach(function(b){if(b.category&&cats.indexOf(b.category)<0)cats.push(b.category)});
-  var q=S.q.trim().toLowerCase();
-  var shown=list.filter(function(b){return(S.cat==="All"||b.category===S.cat||(S.cat==="Colombia"&&b.region==="Colombia"))&&(!q||hay(b).indexOf(q)>=0)&&(!S.mine||matchWl(b))});
-  if(S.wl.length)shown=rankEvents(shown);
-  S.shownIds=shown.map(function(b){return b.id});
-  if(S.sel&&!shown.some(function(b){return b.id===S.sel}))S.sel=null;
-  if(!S.sel&&shown[0]&&window.matchMedia("(min-width:881px)").matches)S.sel=shown[0].id;
-  var open=checkpoints().filter(function(c){return stOf(c.w)==="open"}).length;
-  var prim=S.briefs.filter(function(b){return b.evidence==="A"}).length;
-  var rail=!S.loaded?'<div class="skel"></div><div class="skel"></div><div class="skel"></div>':
-    shown.length?shown.map(slip).join(""):'<div class="empty">'+(list.length?"No events match these filters.":esc(S.loadNote||"No briefs published yet."))+"</div>";
-  var intro=!S.heroIntro;if(intro){S.heroIntro=1;setTimeout(heroCount,60)}else if(S.loaded&&!S.heroCounted)setTimeout(heroCount,0);
-  return (SP_BOLD?boldHero(intro):"")+'<div id="bh-next"></div><div class="hero'+(intro?" intro":"")+(SP_BOLD?" nb":"")+'"><div class="strip"><h1><span class="hl"><span>'+T("The news","Las noticias")+'</span></span> <span class="hl"><span class="hl2">'+T("behind the numbers.","detr\u00e1s de los n\u00fameros.")+'</span></span></h1><div class="facts">Who is affected, what would prove the reading wrong, and what nobody knows yet.</div>'+heroLive()+'<div class="stats"><div class="stat"><b data-n="'+S.briefs.length+'">'+S.briefs.length+"</b><span>events briefed</span></div><div class=\"stat\"><b data-n=\""+prim+"\">"+prim+"</b><span>from primary documents</span></div><div class=\"stat\"><b data-n=\""+open+"\">"+open+"</b><span>open checkpoints</span></div></div>"+statusLine()+"</div>"+pulse()+"</div>"+
-    weekBlock()+'<div class="desk'+(S.sel&&byId(S.sel)?" open":"")+'"><div class="rail"><div class="tools"><input class="search" id="q" type="search" placeholder="Search company, ticker or theme" value="'+esc(S.q)+'" aria-label="Search events">'+
-    '<div class="chips">'+cats.map(function(c){return '<button class="chip" data-cat="'+esc(c)+'" aria-pressed="'+(S.cat===c)+'">'+esc(c)+"</button>"}).join("")+
-    (S.wl.length?'<button class="chip" id="mine" aria-pressed="'+S.mine+'">★ My exposure</button>':"")+"</div></div>"+
-    (S.wl.length?'<p class="note">Keyword matches first. Open an event for a source-based reading.</p>':"")+'<div id="rail" style="display:flex;flex-direction:column;gap:10px">'+rail+"</div>"+(S.liveIds&&Object.keys(S.liveIds).length?'<p class="note"><a href="'+(S.lang==="en"?"en/brief/":"brief/")+'">'+T("All briefs","Todas las notas")+" \u2192</a></p>":"")+"</div>"+
-    '<div class="paperwrap"><div class="rd-bar"><span class="rd-grab" aria-hidden="true"></span><button class="btn ghost back" id="back">← All events</button>'+(function(){var ix=(S.shownIds||[]).indexOf(S.sel),n=(S.shownIds||[]).length;return ix<0?"":'<span class="rd-pos">'+(ix+1)+" / "+n+'</span><span class="rd-nav"><button class="btn ghost" data-rdstep="-1" aria-label="'+T("Previous event","Evento anterior")+'"'+(ix<=0?" disabled":"")+'>\u2039</button><button class="btn ghost" data-rdstep="1" aria-label="'+T("Next event","Siguiente evento")+'"'+(ix>=n-1?" disabled":"")+">\u203a</button></span>"})()+"</div>"+paper(byId(S.sel))+"</div></div>";
+  var q=S.q.trim().toLowerCase(),filtering=!!q||S.cat!=="All"||S.mine;
+  var found=filtering?list.filter(function(b){return(S.cat==="All"||b.category===S.cat||(S.cat==="Colombia"&&b.region==="Colombia"))&&(!q||hay(b).indexOf(q)>=0)&&(!S.mine||matchWl(b))}):[];
+  found=s15Rank(found);
+  var top=s15Top(list,c),rest=s15Rank(list.filter(function(b){return top.indexOf(b)<0}));
+  var near=rest.filter(function(b){return s15In(b,c)}),far=rest.filter(function(b){return !s15In(b,c)});
+  /* Reading order for the previous and next buttons: what the page shows, top to bottom. The three on top stay selectable while filtering. */
+  var order=filtering?found.concat(top.filter(function(b){return found.indexOf(b)<0})):top.concat(near,far);
+  S.shownIds=order.map(function(b){return b.id});
+  if(S.sel&&S.shownIds.indexOf(S.sel)<0)S.sel=null;
+  if((!S.sel||!S.selectionTouched)&&order[0]&&window.matchMedia("(min-width:881px)").matches)S.sel=order[0].id;
+  var group=function(k,title,items){var n=5,open=!!X[k];if(!items.length)return"";
+    return '<h2 class="s15-h">'+title+" <small>("+items.length+')</small></h2><div class="s15-list">'+(open?items:items.slice(0,n)).map(s15Row).join("")+(items.length>n?'<button class="s15-all" data-s15x="'+k+'" aria-expanded="'+open+'">'+(open?T("Show fewer","Ver menos"):T("See all "+items.length,"Ver las "+items.length))+"</button>":"")+"</div>"};
+  var O=S.s15o||{},fOpen=O.f==null?S.cat!=="All"||S.mine:O.f;
+  var topHtml=!S.loaded?'<div class="skel"></div><div class="skel"></div><div class="skel"></div>':!list.length?'<div class="empty">'+esc(S.loadNote||"No briefs published yet.")+"</div>":
+    '<h2 class="s15-h">'+T("Start here: "+home,"Para empezar: "+home)+"</h2>"+
+    (top.length?'<p class="note" style="margin:0">'+T("From the last 14 days, one per subject","De los últimos 14 días, una por tema")+(S.wl.length?T("; your keywords go first","; primero, tus palabras clave"):"")+".</p>"+top.map(s15Card).join(""):'<p class="note">'+T("No featured story from "+home+" right now. The full list is below.","Ahora no hay ninguna noticia destacada de "+home+". La lista completa está abajo.")+"</p>");
+  var pick='<div class="s15-pick" role="group" aria-label="'+T("Country to show first","País que va primero")+'"><b>'+T("Show first:","Ver primero:")+"</b>"+[["co","Colombia"],["us",T("US","EE. UU.")]].map(function(o){return '<button class="chip" id="s15-'+o[0]+'" data-s15c="'+o[0]+'" aria-pressed="'+(c===o[0])+'">'+o[1]+"</button>"}).join("")+"</div>";
+  var tools='<div class="tools s15-tools"><input class="search" id="q" type="search" placeholder="'+T("Search by company or topic","Busca por empresa o tema")+'" value="'+esc(S.q)+'" aria-label="Search events"><details class="s15-f" data-s15o="f"'+(fOpen?" open":"")+"><summary>"+T("Filter by topic","Filtrar por tema")+'</summary><div class="chips">'+cats.map(function(k){return '<button class="chip" data-cat="'+esc(k)+'" aria-pressed="'+(S.cat===k)+'">'+esc(k)+"</button>"}).join("")+
+    (S.wl.length?'<button class="chip" id="mine" aria-pressed="'+S.mine+'">★ My exposure</button>':"")+"</div></details></div>";
+  var body=filtering?'<h2 class="s15-h">'+T("Results","Resultados")+" <small>("+found.length+")</small></h2>"+(found.length?'<div class="s15-list">'+found.map(s15Row).join("")+"</div>":'<div class="empty">'+T("No story matches this search.","Ninguna noticia coincide con esta búsqueda.")+"</div>"):
+    group("near",T("More from "+home,"Más de "+home),near)+group("far",c==="co"?T("The US and the world","EE. UU. y el mundo"):T("Colombia and the world","Colombia y el mundo"),far);
+  var intro=!S.heroIntro;if(intro)S.heroIntro=1;
+  var live=heroLive(),ix=S.shownIds.indexOf(S.sel),n=S.shownIds.length;
+  return (SP_BOLD?boldHero(intro):"")+'<div id="bh-next"></div><div class="strip s15-top"><h1>'+T("The news","Las noticias")+" <em>"+T("behind the numbers.","detrás de los números.")+'</em></h1><div class="facts">'+T("What happened, whom it affects and what is not known yet, with the source one click away.","Qué pasó, a quién afecta y qué falta por saber, con la fuente a un clic.")+"</div>"+(live?live+'<p class="note">'+T("Latest close of each market and its change from the previous one.","Último cierre de cada mercado y su cambio frente al anterior.")+"</p>":"")+statusLine()+"</div>"+
+    '<div class="desk'+(S.sel&&byId(S.sel)?" open":"")+'"><div class="rail">'+pick+'<p class="note s15-ai">'+T("AI writes every story from the cited source. Where it says “no human review”, nobody checked it before publishing.","Una IA escribe todas las noticias a partir de la fuente citada. Donde dice «sin revisión humana», nadie la revisó antes de publicarse.")+' <button class="linkish" data-view="method">'+T("How it works","Cómo funciona")+"</button></p>"+topHtml+(S.loaded&&list.length?tools+body:"")+
+    (S.liveIds&&Object.keys(S.liveIds).length?'<p class="note"><a href="'+(S.lang==="en"?"en/brief/":"brief/")+'">'+T("All briefs","Todas las notas")+" →</a></p>":"")+"</div>"+
+    '<div class="paperwrap"><div class="rd-bar s15-bar"><span class="rd-grab" aria-hidden="true"></span><button class="btn ghost back" id="back">← '+T("Back","Volver")+"</button>"+(ix<0?"":'<span class="rd-pos">'+(ix+1)+" / "+n+'</span><span class="rd-nav"><button class="btn ghost" data-rdstep="-1" aria-label="'+T("Previous story","Noticia anterior")+'"'+(ix<=0?" disabled":"")+'>‹</button><button class="btn ghost" data-rdstep="1" aria-label="'+T("Next story","Noticia siguiente")+'"'+(ix>=n-1?" disabled":"")+">›</button></span>")+"</div>"+paper(byId(S.sel))+"</div></div>"+weekBlock();
 }
 /* Follow-ups from different briefs that watch the same thing are shown once in the calendar (each brief keeps its own list). */
 var CALSAME=[[/FOMC minutes/i,"fomc-minutes"],[/\b(Fed|Committee)\b.*\braises\b.*December 8-9/i,"fed-dec-hike"],[/Nvidia reports fiscal Q3 2027 results/i,"nvda-q3"],[/(Banco de la Rep\u00fablica|\bBoard\b)\s+(changes|raises)\s+(its|the)\b.*\brate\b.*December/i,"banrep-dec"]];
@@ -1671,14 +1759,6 @@ function heroLive(){
   var ids=["usdcop","colcap","sp500","brent"],SH={usdcop:"TRM",colcap:"Colcap",sp500:"S&P 500",brent:"Brent"},out=ids.map(function(id){var m=S.markets&&S.markets[id];if(!m||m.kind==="stat"||!m.series||m.series.length<2)return"";var c=mChange(m,m.series.length-2),d=mDir(c.v);
     return '<button class="hlv" data-market="'+esc(id)+'"><span class="hlv-n" title="'+esc(m.name)+'">'+esc(SH[id])+'</span><span class="hlv-v">'+esc(mNum(mLast(m)[1],m))+'</span><span class="hlv-c '+d+'">'+esc(c.text)+"</span></button>"}).filter(Boolean);
   return out.length?'<div class="hlive" aria-label="'+T("Last close of four reference markets","\u00daltimo cierre de cuatro mercados de referencia")+'">'+out.join("")+"</div>":"";
-}
-function heroCount(){
-  if(!S.loaded)return;S.heroCounted=1;
-  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  var els=[].slice.call(document.querySelectorAll(".hero .stat b[data-n]"));if(!els.length)return;
-  var t0=null,D=900;function ease(x){return 1-Math.pow(1-x,4)}
-  function step(t){if(t0===null)t0=t;var k=Math.min(1,(t-t0)/D);els.forEach(function(e){var n=+e.dataset.n||0;e.textContent=String(Math.round(n*ease(k)))});if(k<1)requestAnimationFrame(step)}
-  requestAnimationFrame(step);
 }
 /* Heatmap text: white or ink, whichever has more contrast on the blended tile colour */
 function hcInk(c,a){function L(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}var b=c.map(function(x){return 255-a*(255-x)}),l=.2126*L(b[0])+.7152*L(b[1])+.0722*L(b[2]);return (1.05/(l+.05))>((l+.05)/.05)?"#fff":"var(--ink)"}
@@ -2041,9 +2121,12 @@ function insightBlock(b){
 }
 function weekBlock(){
   var w=SP_CONTENT.week;if(!w)return"";
-  var full=isPro()&&S.prem.week;
-  if(full)return '<section class="week"><div class="ins-h"><h2>'+esc(full.title)+'</h2><span class="protag">Pro</span></div>'+full.sections.map(function(s){return "<h5>"+esc(s.h)+"</h5><p>"+esc(s.p)+"</p>"}).join("")+"</section>";
-  return '<section class="week"><div class="ins-h"><h2>'+esc(w.title)+'</h2><span class="protag">Pro</span></div><p>'+esc(w.tease)+'</p><div class="ins-lock" aria-hidden="true">'+w.parts.map(function(p){return '<div class="ins-ghost"><b>'+esc(p)+"</b><i></i><i class=\"s\"></i></div>"}).join("")+"</div>"+proCta("The full weekly reading")+"</section>";
+  var full=isPro()&&S.prem.week,cur=full||w,end=(/(\d{4}-\d{2}-\d{2})$/.exec(String(cur.id||w.id||""))||[])[1];
+  /* Current up to seven days after the week it covers; from day eight, an archive: closed, dated, and no longer used to offer Pro. Plans uses the same limit. */
+  if(!end||dayDiff(end)<-7)return '<details class="s15-old" data-s15o="w"'+(S.s15o&&S.s15o.w?" open":"")+'><summary>'+T("Earlier edition · ","Edición anterior · ")+esc(cur.title)+"</summary><p><b>"+(end?T("It covers the week that ended on "+s15Day(end)+". It does not describe this week.","Cubre la semana que terminó el "+s15Day(end)+". No describe esta semana."):T("This edition has no date, so do not read it as current.","Esta edición no tiene fecha; no la leas como actual."))+"</b> "+T("There is no newer edition here yet.","Aquí todavía no hay una edición más nueva.")+"</p>"+(full?full.sections.map(function(s){return "<h3>"+esc(s.h)+"</h3><p>"+esc(s.p)+"</p>"}).join(""):"<p>"+esc(w.tease)+"</p>")+"</details>";
+  var when='<p class="note">'+T("Covers the week that ended on ","Cubre la semana que terminó el ")+s15Day(end)+".</p>";
+  if(full)return '<section class="week"><div class="ins-h"><h2>'+esc(full.title)+'</h2><span class="protag">Pro</span></div>'+when+full.sections.map(function(s){return "<h5>"+esc(s.h)+"</h5><p>"+esc(s.p)+"</p>"}).join("")+"</section>";
+  return '<section class="week"><div class="ins-h"><h2>'+esc(w.title)+'</h2><span class="protag">Pro</span></div>'+when+'<p>'+esc(w.tease)+'</p><div class="ins-lock" aria-hidden="true">'+w.parts.map(function(p){return '<div class="ins-ghost"><b>'+esc(p)+"</b><i></i><i class=\"s\"></i></div>"}).join("")+"</div>"+proCta("The full weekly reading")+"</section>";
 }
 /* ---------- Accounts: magic-link sign-in, ready for a Supabase project. Off until SP_AUTH is set. ---------- */
 var SKEY="signalpoint.session";
