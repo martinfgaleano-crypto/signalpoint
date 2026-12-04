@@ -1391,6 +1391,18 @@ body.mn-on{overflow:hidden}
 .pf-modes button:not([aria-selected="true"]) i{color:#0B6E99}
 .pf-news{background:#E6FAF7;border-radius:12px;padding:10px 12px}
 .mn-fire:before,.mn-flame:before{content:""!important;display:inline-block;width:1em;height:1em;vertical-align:-.12em;background:linear-gradient(180deg,#FFB224,#FF5A1F);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c.8 3.6 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.8 1.6-4.2 2.6-6.4.9 1.7 1.7 2.6 2.7 2.8.2-2.6-.6-4.6.2-7.4z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c.8 3.6 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.8 1.6-4.2 2.6-6.4.9 1.7 1.7 2.6 2.7 2.8.2-2.6-.6-4.6.2-7.4z'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* Mi portafolio: three choices (4 dic) */
+.pf-modes{grid-template-columns:repeat(3,1fr)!important}
+.pf-nv>.strip{display:none}
+.pf-calc .tools .heat-head h2{display:none}
+.pc-links{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.pc-lk{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;background:var(--surface);border:0;border-radius:16px;padding:12px 14px;box-shadow:var(--lift);font:inherit;color:var(--ink);cursor:pointer;position:relative;padding-right:30px}
+.pc-lk small{font-size:12px;font-weight:600;color:var(--muted)}.pc-lk b{font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-lk>span{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:700}
+@media (max-width:860px){.pf-modes{grid-template-columns:1fr!important}}
+@media (max-width:600px){.pc-links{grid-template-columns:1fr}}
+@media (max-width:600px){.pf-modes{gap:8px!important}.pf-modes button{display:grid!important;grid-template-columns:28px 1fr;column-gap:10px;row-gap:2px;align-items:center;padding:10px 14px!important}.pf-modes button i{grid-row:1/3}.pf-modes button>b,.pf-modes button>span{grid-column:2}.pf-modes button:not([aria-selected="true"])>span{display:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -1875,7 +1887,7 @@ function vCheckpoints(){
   return '<div class="strip"><h1>'+T("Coming dates","Fechas que vienen")+'</h1><div class="facts"><span>'+T("The days when something comes out that can touch your loans, your savings, your pay or prices.","Los d\u00edas en que sale algo que puede tocar tus cr\u00e9ditos, tus ahorros, tu sueldo o los precios.")+"</span></div></div>"+
     '<div class="s19-chips" role="group" aria-label="'+T("Country","Pa\u00eds")+'">'+chip("cc","all",T("All","Todo"))+chip("cc","co","Colombia")+chip("cc","us",T("United States","Estados Unidos"))+"</div>"+
     sec(T("This week","Esta semana"),wk[0],T("No dates of this kind noted for the rest of this week.","No hay fechas de este tipo anotadas para lo que queda de esta semana."))+sec(T("Next week","La pr\u00f3xima semana"),wk[1],T("No dates of this kind noted for next week.","No hay fechas de este tipo anotadas para la pr\u00f3xima semana."))+
-    sec(T("Later","M\u00e1s adelante"),wk[2])+
+    sec(T("Later","M\u00e1s adelante"),wk[2])+(function(){var h=stkAhead();return h?'<section class="s19-sec">'+h+"</section>":""})()+
     (sure.length?'<p class="row" style="margin-top:18px;flex-wrap:wrap">'+(pfPro()?'<button class="btn" data-ics="all|'+U.cc+'">'+T("Add these dates to my calendar","A\u00f1adir estas fechas a mi calendario")+'</button><span class="note">'+T("Your calendar app reminds you the day before and that morning. Works with Google, Apple and Outlook.","Tu app de calendario te avisa el d\u00eda anterior y esa ma\u00f1ana. Funciona con Google, Apple y Outlook.")+"</span>":proLock("An alert before this date"))+"</p>":"")+
     sec(T("No exact day yet","Todav\u00eda sin d\u00eda exacto"),tbd)+
     '<p class="note" style="margin:16px 0 26px">'+T("These dates come from the stories we publish. It is not a complete calendar, and dates can change. They are not predictions.","Estas fechas salen de las noticias que publicamos. No es un calendario completo y las fechas pueden cambiar. No son pron\u00f3sticos.")+"</p>"+
@@ -2240,6 +2252,10 @@ function pcTile(id,f){var m=S.markets[id];m.id=id;var name=PC_NAME[id]?pcT(PC_NA
   var i0=pcIdx(m,f),c=pcChg(m,i0),n=m.series.length,d=pcChg(m,n-2);
   return '<button class="pc-tile" data-market="'+esc(id)+'"'+sel+'><span class="pc-n">'+esc(name)+sub+'</span><span class="pc-v">'+esc(pcNum(mNum(mLast(m)[1],m)))+'</span><span class="pc-l">'+T("Since ","Desde el ")+(s19Day(f))+'</span><span class="pc-pill '+mDir(c.v)+'">'+esc(c.text)+"</span>"+pcSpark(m,i0,140,34)+'<span class="pc-ax"><span>'+(s19Day(f))+"</span><span>"+(s19Day(mLast(m)[0]))+'</span></span><span class="pc-l">'+T("Latest change: ","Último dato: ")+'<b class="'+mDir(d.v)+'">'+esc(d.text)+"</b></span>"+(m.live?"":'<span class="pc-l">'+T("Saved figure: the automatic update did not load.","Dato guardado: no cargó la actualización automática.")+"</span>")+'<span class="pc-pk">'+esc(pcT(PC_POCKET[id]))+"</span></button>"}
 function pcLine(b){var s=String(b.summary||""),m=s.match(/^.*?[^A-Z]\.(?=\s+[A-ZÁÉÍÓÚÑ¿«"]|$)/);return m?m[0]:s}
+function pcLinks(news,ev){var e=ev&&ev[0],o="";
+  o+='<button class="pc-lk" data-view="briefing"><small>'+T("News","Noticias")+(news?" · "+esc(s19Day(news.eventDate)):"")+"</small><b>"+(news?esc(news.title):T("Read the news","Ver las noticias"))+'</b><span aria-hidden="true">→</span></button>';
+  o+='<button class="pc-lk" data-view="checkpoints"><small>'+T("Next date","Próxima fecha")+(e?" · "+s19Fmt(e.due,{day:"numeric",month:"short"}):"")+"</small><b>"+(e?esc(e.title):T("See the calendar","Ver el calendario"))+'</b><span aria-hidden="true">→</span></button>';
+  return '<div class="pc-links">'+o+"</div>"}
 function pcHome(){
   var c=s15Country(),rows=pcRows(),f=pcFrom(),h=S.markets[PC[c].hero],hl="";
   if(S.pcPick&&PC[c].rows.indexOf(S.msel)<0)S.pcPick=false;
@@ -2252,7 +2268,7 @@ function pcHome(){
   if(ev.length)dt='<p class="pc-sec">'+T("Coming up","Lo próximo")+"</p>"+ev.slice(0,2).map(function(e){var dd=dayDiff(e.due);return '<div class="pc-date"><span class="pc-db"><b>'+(+e.due.slice(8))+"</b>"+s19Fmt(e.due,{month:"short"})+"</span><div><b>"+esc(e.title)+"</b>"+(dd<=14?' <span class="pc-soon">'+(dd===0?T("today","hoy"):dd===1?T("tomorrow","mañana"):T("in "+dd+" days","en "+dd+" días"))+"</span>":"")+'<p class="pc-l">'+esc(e.why)+"</p></div></div>"}).join("")+'<button class="linkish pc-more" data-view="checkpoints">'+(ev.length>2?T("See the "+ev.length+" dates","Ver las "+ev.length+" fechas"):T("See the calendar","Ver el calendario"))+" →</button>";
   return '<section class="pc" aria-labelledby="pc-h"><h1 id="pc-h" class="sr">'+T("Today, in plain words","Hoy, en palabras simples")+'</h1>'+pcPickHtml()+pcStories()+hl+
     '<div class="pc-grid">'+rows.map(function(id){return pcTile(id,f)}).join("")+'</div><p class="pc-note">'+(f?T("Every change counts from the same day, "+s19Day(f)+". ","Todos los cambios cuentan desde el mismo día, el "+s19Day(f)+". "):"")+T("Not real time. Tap a card for what it is and its source.","No es tiempo real. Toca una tarjeta para ver qué es y la fuente.")+' <button class="linkish" data-view="method">'+T("Correction, Dec 2: headline dates","Corrección del 2 de diciembre: fechas del titular")+"</button></p>"+
-    (S.pcPick?'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>":"")+nw+dt+
+    (S.pcPick?'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>":"")+pcLinks(news,ev)+
     '<button class="pc-who" data-view="method"><b>'+T("Who makes SignalPoint, and how is it checked?","¿Quién hace SignalPoint y cómo se revisa?")+"</b><span>"+T("Sources, review and corrections →","Fuentes, revisión y correcciones →")+"</span></button></section>";
 }
 /* ---------- Daily minute (PROTOTYPE, Dec 3): one minute a day with the day's figure, what it means, one question and a streak.
@@ -2346,12 +2362,10 @@ function vMarkets(){
   if(S.msel&&!S.markets[S.msel])S.msel=null;
   if(!S.msel)S.msel=(watched()[0])||[s15Country()==="co"?"usdcop":"sp500"].filter(function(id){return S.markets[id]})[0]||list[0].id;
   /* The country's day first, in cards; the full board, search and dense blocks folded below. Nothing is removed. */
-  return pcHome()+mFold("tudia",T("Your day","Tu día"),T("The markets you follow, with their latest story and next date.","Los mercados que sigues, con su última noticia y su próxima fecha."),tuDia())+pfHome()+
+  return pcHome()+
     mFold("all",T("All markets, search and the board","Todos los mercados, buscador y tablero"),T("The full board by group, the headline across markets and the search.","El tablero completo por grupos, el titular de varios mercados y el buscador."),mHero()+mBoard()+(S.pcPick?"":'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>"))+
-    dailyBlock()+stocksBlock()+
-    mFold("ahead",T("What is coming","Lo que viene"),T("Dates and questions the news is following, and which markets they can move. Not predictions.","Fechas y preguntas que siguen las noticias, y qu\u00e9 mercados pueden mover. No son predicciones."),mAhead())+
-    mFold("stkah",T("Stock dates","Fechas de acciones"),T("Upcoming company results and dividends.","Pr\u00f3ximos resultados y dividendos de las empresas."),stkAhead())+
-    hxSimilar()+mFold("trk",T("Did the historical patterns hold?","\u00bfSe cumplieron los patrones hist\u00f3ricos?"),T("How SignalPoint checks whether the past was useful. Not a forecast.","C\u00f3mo revisa SignalPoint si el pasado sirvi\u00f3 de algo. No es un pron\u00f3stico."),trackBlock())+toolsBlock();
+    stocksBlock()+
+    hxSimilar()+mFold("trk",T("Did the historical patterns hold?","\u00bfSe cumplieron los patrones hist\u00f3ricos?"),T("How SignalPoint checks whether the past was useful. Not a forecast.","C\u00f3mo revisa SignalPoint si el pasado sirvi\u00f3 de algo. No es un pron\u00f3stico."),trackBlock());
 }
 /* ---------- My list, What if, Learn, The week ahead ---------- */
 var MHEAD={usdcop:{head:"The dollar in pesos",up:"rose",down:"fell"},colcap:{head:"Colombian stocks",up:"rose",down:"fell"},sp500:{head:"Stocks",up:"rose",down:"fell"},nasdaq:{head:"Tech stocks",up:"rose",down:"fell"},dow:{head:"The Dow",up:"rose",down:"fell"},us2y:{head:"Short-term rates",up:"climbed",down:"eased"},us10y:{head:"Long-term rates",up:"climbed",down:"eased"},us30y:{head:"30-year rates",up:"climbed",down:"eased"},eurusd:{head:"The dollar",up:"gained",down:"lost",tail:" on the euro",invert:true},usdcop:{head:"The dollar",up:"gained",down:"lost",tail:" against the peso"},brent:{head:"Oil",up:"rose",down:"fell"},btc:{head:"Bitcoin",up:"rose",down:"fell"}};
@@ -3544,7 +3558,7 @@ function pfLines(days,rows,label){
 }
 function pfTabs(){
   var tag=PF_PILOT_OPEN&&!isPro()?T("Pro · free today","Pro · hoy gratis"):"Pro";
-  return '<div class="pf-tabs pf-modes" role="tablist" aria-label="'+T("What do you want to do?","¿Qué quieres hacer?")+'"><button role="tab" data-pfmode="practice" aria-selected="'+(S.pfMode!=="real")+'"><i aria-hidden="true">'+IC("play")+'</i><b>'+T("Practise","Practicar")+(S.pf?" · "+esc(pfMoney(S.pf.cap)):"")+'</b><span>'+T("With pretend money, to learn. Free.","Con plata de mentira, para aprender. Gratis.")+'</span></button><button role="tab" data-pfmode="real" aria-selected="'+(S.pfMode==="real")+'"><i aria-hidden="true">'+IC("case")+'</i><b>'+T("Follow what I own","Seguir lo que ya tengo")+' <span class="protag">'+tag+'</span></b><span>'+T("You write what you really hold; each day we match it with the news.","Escribes lo que tienes de verdad y cada día lo cruzamos con las noticias.")+'</span></button></div>'
+  return '<div class="pf-tabs pf-modes" role="tablist" aria-label="'+T("What do you want to do?","¿Qué quieres hacer?")+'"><button role="tab" data-pfmode="practice" aria-selected="'+(S.pfMode!=="real"&&S.pfMode!=="news")+'"><i aria-hidden="true">'+IC("play")+'</i><b>'+T("Practise","Practicar")+(S.pf?" · "+esc(pfMoney(S.pf.cap)):"")+'</b><span>'+T("With pretend money, to learn. Free.","Con plata de mentira, para aprender. Gratis.")+'</span></button><button role="tab" data-pfmode="real" aria-selected="'+(S.pfMode==="real")+'"><i aria-hidden="true">'+IC("case")+'</i><b>'+T("Follow what I own","Seguir lo que ya tengo")+' <span class="protag">'+tag+'</span></b><span>'+T("You write what you really hold; each day we match it with the news.","Escribes lo que tienes de verdad y cada día lo cruzamos con las noticias.")+'</span></button><button role="tab" data-pfmode="news" aria-selected="'+(S.pfMode==="news")+'"><i aria-hidden="true">'+IC("news")+'</i><b>'+T("What news touches me","Qué noticias me tocan")+'</b><span>'+T("Mark what you owe, save or pay in dollars, and see the news that affects you. Free.","Marca si tienes créditos, CDT o gastos en dólares y ve las noticias que te afectan. Gratis.")+'</span></button></div>'
 }
 function pfReview(p,j,idx){
   var c=pfCalc(p.holds,j.d,p.cap);
@@ -3682,7 +3696,10 @@ function pfEditor(){
   var real=S.pfMode==="real",p=pfCur(),h=S.pfDraft||(real?pfNowAmts(p):(p&&p.holds))||{};
   return '<section class="paper pf-ed s14-c"><h2>'+(real?T("What is each thing worth today?","¿Cuánto vale hoy cada cosa?"):T("How much goes in each?","¿Cuánto va en cada cosa?"))+"</h2><p>"+(real?T("In pesos. Leave empty what you do not hold.","En pesos. Deja vacío lo que no tienes."):T("Out of every 100 pesos, how many go in each one. They must add up to 100. With $10,000,000, each 10% is $1,000,000.","De cada 100 pesos, cuántos van en cada una. Deben sumar 100. Con $10.000.000, cada 10% es $1.000.000."))+"</p>"+(p?'<p class="s14-fix">'+T("If you save a change, the count starts again at zero today. Your journal is kept.","Si guardas un cambio, la cuenta vuelve a empezar en cero hoy. Tu diario se conserva.")+"</p>":"")+'<form id="pf-ef">'+Object.keys(PFA).filter(function(k){return k==="cdt"||(pfMkt(k)&&pfMkt(k).series)}).map(function(k){var val=real?(h[k]||""):Math.round((h[k]||0)*100);return '<label class="pf-w"><span>'+esc(pfName(k))+'<br><small class="note">'+esc(pfWhat(k))+'</small></span><input class="search" type="number" min="0" '+(real?'step="1" placeholder="0"':'max="100" step="1"')+' data-pfw="'+k+'" value="'+val+'">'+(real?"":"%")+"</label>"}).join("")+(real&&S.stocks?'<details class="pf-stk"'+(Object.keys(h).some(function(k){return S.stocks[k]})?" open":"")+'><summary>'+T("Individual stocks","Acciones individuales")+'</summary><p class="note">'+T("Value today in pesos of the shares you own.","Valor hoy en pesos de las acciones que tienes.")+"</p>"+Object.keys(S.stocks).map(function(k){var x=S.stocks[k];return '<label class="pf-w"><span>'+esc(x.name)+' <small class="note">'+esc(x.ticker)+'</small></span><input class="search" type="number" min="0" step="1" placeholder="0" data-pfw="'+esc(k)+'" value="'+(h[k]||"")+'"></label>'}).join("")+"</details>":"")+(S.pfErr?'<p class="note problem" role="alert">'+esc(S.pfErr)+"</p>":"")+'<div class="row"><button class="btn" type="submit">'+T("Save","Guardar")+'</button><button class="btn ghost" type="button" data-pfcancel="1">'+T("Cancel","Cancelar")+"</button></div></form></section>"+(real?'<section class="paper s14-c">'+pfDataQ(true)+"</section>":"");
 }
-function vExposure(){return vPortfolio()+'<details class="pf-more s14-more"'+(hasProfile()?" open":"")+'><summary>'+T("Extra: which news touches what you have","Extra: qué noticias tocan lo que tienes")+'<small>'+T("Tell us what you owe, earn or buy, and each news item is read against it.","Dinos qué debes, ganas o compras, y cada noticia se lee frente a eso.")+"</small></summary>"+vExposureBase()+"</details>"}
+function vExposure(){
+  if(S.pfMode==null&&!S.pf&&typeof hasProfile==="function"&&hasProfile())S.pfMode="news";
+  if(S.pfMode!=="news")return vPortfolio();
+  return '<div class="strip"><h1>'+T("What news touches me","Qué noticias me tocan")+'</h1><div class="facts">'+T("Mark what applies to you. SignalPoint shows the news that reaches you and, if you want, what it means in your pesos.","Marca lo que te toca. SignalPoint te muestra las noticias que te afectan y, si quieres, cuánto significa en tus pesos.")+"</div></div>"+pfTabs()+'<div class="pf-nv">'+vExposureBase()+'<details class="s14-q pf-calc"><summary>'+T("Calculate: what happened and what if, on your amount","Calcular: qué pasó y qué pasaría con tu monto")+"</summary><div>"+toolsBlock()+"</div></details></div>"}
 var PROFS=[
  {k:"debt",en:"I have loans or debt",es:"Tengo cr\u00e9ditos o deudas",ic:IC("card"),terms:["borrowers","rates","Banrep","tasa de inter\u00e9s"]},
  {k:"save",en:"I save in CDTs or a savings account",es:"Ahorro en CDT o cuenta de ahorros",ic:IC("bank"),terms:["CDT","Banrep","IPC","inflation"]},
