@@ -1384,6 +1384,13 @@ body.mn-on{overflow:hidden}
 .pf-n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--g-exposure);color:#fff;font-size:.95rem;margin-right:10px;vertical-align:2px}
 .pf-more>summary small{display:block;font-weight:500;font-size:.85rem;color:#5B6478;margin-top:2px}
 @media (max-width:600px){.pf-modes{grid-template-columns:1fr}.pf-steps{grid-template-columns:1fr}.pf-bign{font-size:38px!important}}
+
+/* line icons instead of emoji (4 dic) */
+.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
+.ck-i .ic,.fy-ic .ic{width:20px;height:20px}.rv-i .ic,.xc-medal .ic{width:30px;height:30px}.pnode .ic{width:30px;height:30px}.pf-modes button i .ic{width:26px;height:26px}
+.pf-modes button:not([aria-selected="true"]) i{color:#0B6E99}
+.pf-news{background:#E6FAF7;border-radius:12px;padding:10px 12px}
+.mn-fire:before,.mn-flame:before{content:""!important;display:inline-block;width:1em;height:1em;vertical-align:-.12em;background:linear-gradient(180deg,#FFB224,#FF5A1F);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c.8 3.6 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.8 1.6-4.2 2.6-6.4.9 1.7 1.7 2.6 2.7 2.8.2-2.6-.6-4.6.2-7.4z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c.8 3.6 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.8 1.6-4.2 2.6-6.4.9 1.7 1.7 2.6 2.7 2.8.2-2.6-.6-4.6.2-7.4z'/%3E%3C/svg%3E") center/contain no-repeat}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2200,7 +2207,7 @@ function stockCard(x,id){
   var news=stkNews(x),why=STK_WHY[x.sector],w=S.watch||[],on=w.indexOf(id)>=0;
   return '<article class="stk-card" aria-label="'+esc(x.name)+'"><div class="sc-top"><div><span class="stk-t big">'+esc(x.ticker)+'</span><h3>'+esc(x.name)+'</h3><small>'+esc(T(x.sector,x.sector_es))+" · "+(x.currency==="COP"?T("in pesos","en pesos"):T("in dollars","en dólares"))+'</small></div><button class="lp-x" data-stock="" aria-label="'+T("Close","Cerrar")+'">×</button></div>'+
     '<div class="sc-px"><b>'+esc(stkPx(x,last))+'</b><em class="'+(c1>=0?"up":"down")+'">'+stkPct(c1)+" "+T("last day","último día")+"</em></div>"+
-    '<div class="sc-ch"><span>'+T("1 month","1 mes")+" <b class=\""+(c22>=0?"up":"down")+'">'+stkPct(c22)+'</b></span><span>'+T("3 months","3 meses")+" <b class=\""+(c63>=0?"up":"down")+'">'+stkPct(c63)+'</b></span><span>'+T("1 year","1 año")+" <b class=\""+(cy>=0?"up":"down")+'">'+(full?stkPct(cy):"🔒")+"</b></span></div>"+
+    '<div class="sc-ch"><span>'+T("1 month","1 mes")+" <b class=\""+(c22>=0?"up":"down")+'">'+stkPct(c22)+'</b></span><span>'+T("3 months","3 meses")+" <b class=\""+(c63>=0?"up":"down")+'">'+stkPct(c63)+'</b></span><span>'+T("1 year","1 año")+" <b class=\""+(cy>=0?"up":"down")+'">'+(full?stkPct(cy):IC("lock"))+"</b></span></div>"+
     '<svg class="sc-chart '+(up?"up":"down")+'" viewBox="0 0 '+W+" "+H+'" preserveAspectRatio="none" role="img" aria-label="'+esc(x.name)+" · "+(full?T("one year","un año"):T("one month","un mes"))+'"><polyline points="'+pts+'" fill="none" stroke="currentColor" stroke-width="2.4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>'+
     '<p class="note sc-range">'+(full?T("One year of daily closes","Un año de cierres diarios"):T("Last month. The full year is part of Pro.","Último mes. El año completo es parte de Pro."))+(STK_PILOT_OPEN&&!isPro()?' <span class="protag">'+T("Pro · open in the pilot","Pro · abierto en el piloto")+"</span>":"")+"</p>"+
     stkCmp(x,id)+
@@ -2750,7 +2757,7 @@ function dayWord(){return streakNow()===1?T("day","día"):T("days","días")}
 
 function unitHead(id,n,title,blurb,count,done,pro,open){
   var col=UCOL[id]||"#2F5BFF";
-  var inner='<span class="u-k">'+(medals()[id]?"\uD83C\uDFC5 ":"")+T("Unit","Unidad")+" "+n+(pro&&isPro()?' <span class="protag">Pro · unlocked</span>':' <span class="freetag">'+(pro?T("1st lesson free","1.ª lección gratis"):T("Free","Gratis"))+"</span>")+'</span><b>'+esc(title)+'</b><span class="u-b">'+esc(blurb)+'</span><span class="u-p"><i style="width:'+(count?done/count*100:0)+'%"></i></span><span class="u-c">'+done+"/"+count+"</span>";
+  var inner='<span class="u-k">'+(medals()[id]?IC("medal")+" ":"")+T("Unit","Unidad")+" "+n+(pro&&isPro()?' <span class="protag">Pro · unlocked</span>':' <span class="freetag">'+(pro?T("1st lesson free","1.ª lección gratis"):T("Free","Gratis"))+"</span>")+'</span><b>'+esc(title)+'</b><span class="u-b">'+esc(blurb)+'</span><span class="u-p"><i style="width:'+(count?done/count*100:0)+'%"></i></span><span class="u-c">'+done+"/"+count+"</span>";
   inner+='<span class="u-ic">'+uIcon(id,30)+"</span>";
   if(id==="basics")return '<div class="unit-h" style="--u:'+col+'">'+inner+"</div>";
   return '<button class="unit-h ccard'+(open?" on":"")+'" style="--u:'+col+'" data-course="'+esc(id)+'" aria-expanded="'+open+'">'+inner+'<span class="u-t" aria-hidden="true">'+(open?"−":"+")+"</span></button>";
@@ -2768,7 +2775,7 @@ function pathNodes(unit,list){
   var cur=null;list.forEach(function(x){if(!cur&&x.full&&!S.learned[x.l.id])cur=x.l.id});
   return '<div class="path" style="--u:'+(UCOL[unit]||"#2F5BFF")+'">'+pathLine(list)+list.map(function(x,i){
     var l=x.l,ok=!!S.learned[l.id],off=ZZ[i%ZZ.length]*46;
-    if(!x.full)return '<section class="lesson locked pn-wrap" style="--x:'+off+'px"><div class="lesson-h pnode lockd" title="'+esc(l.title)+'"><span aria-hidden="true">🔒</span></div><div class="pn-l"><span class="ltitle">'+esc(l.title)+"<small>"+esc(l.summary||"")+"</small></span>"+proLock(l.title)+"</div></section>";
+    if(!x.full)return '<section class="lesson locked pn-wrap" style="--x:'+off+'px"><div class="lesson-h pnode lockd" title="'+esc(l.title)+'"><span aria-hidden="true">'+IC("lock")+'</span></div><div class="pn-l"><span class="ltitle">'+esc(l.title)+"<small>"+esc(l.summary||"")+"</small></span>"+proLock(l.title)+"</div></section>";
     return '<section class="lesson pn-wrap'+(ok?" ok":"")+'" style="--x:'+off+'px">'+(cur===l.id?'<span class="pn-start">'+T("Start","Empieza")+"</span>":"")+'<button class="lesson-h pnode'+(ok?" done":"")+(cur===l.id?" cur":(!ok?" todo":""))+'" data-lesson="'+l.id+'" aria-label="'+esc(l.title)+'"><span aria-hidden="true">'+(ok?"✓":(lIcon(l.id)||(i+1)))+'</span></button><div class="pn-l"><span class="ltitle">'+esc(l.title)+'</span><span class="lmin">'+(l.free&&!isPro()&&!l.basic?'<span class="freetag">'+T("Free","Gratis")+"</span> ":"")+l.min+" min</span></div></section>";
   }).join("")+examNode(unit)+"</div>";
 }
@@ -2776,7 +2783,7 @@ function player(){
   if(!S.lesson)return"";var r=lessonRef(S.lesson);if(!r||!r.full)return"";
   var l=r.full,st=lStep(l.id),total=l.steps.length+(LTRY[l.id]?1:0)+1,ok=!!S.learned[l.id],col=UCOL[r.course||"basics"]||"#2F5BFF";
   var win=ok&&S.lq[l.id]!=null&&S.lq[l.id]===(quizFor(l.id)||{}).a;
-  return '<div class="lplayer'+(win?" won":"")+'" role="dialog" aria-modal="true" aria-label="'+esc(l.title)+'" style="--u:'+col+'"><div class="lp-top"><button class="lp-x" data-lclose="1" aria-label="'+T("Close","Cerrar")+'">×</button><div class="lp-bar"><i style="width:'+(win?100:(st)/total*100)+'%"></i></div><button class="lp-snd" data-soundtoggle="1" aria-label="'+(soundOn()?T("Mute sounds","Silenciar sonidos"):T("Turn sounds on","Activar sonidos"))+'">'+(soundOn()?"\uD83D\uDD0A":"\uD83D\uDD07")+'</button></div><div class="lp-body"><h2 class="lp-t">'+esc(l.title)+"</h2>"+lBody(l)+
+  return '<div class="lplayer'+(win?" won":"")+'" role="dialog" aria-modal="true" aria-label="'+esc(l.title)+'" style="--u:'+col+'"><div class="lp-top"><button class="lp-x" data-lclose="1" aria-label="'+T("Close","Cerrar")+'">×</button><div class="lp-bar"><i style="width:'+(win?100:(st)/total*100)+'%"></i></div><button class="lp-snd" data-soundtoggle="1" aria-label="'+(soundOn()?T("Mute sounds","Silenciar sonidos"):T("Turn sounds on","Activar sonidos"))+'">'+(soundOn()?IC("vol"):IC("mute"))+'</button></div><div class="lp-body"><h2 class="lp-t">'+esc(l.title)+"</h2>"+lBody(l)+
     (win?lWin(l):"")+"</div></div>";
 }
 /* After a lesson: the chosen need, then the same course, then another need that includes it. Never an unrelated lesson. */
@@ -2804,7 +2811,7 @@ function examReady(unit){var ids=unitLessons(unit);return ids.length&&ids.every(
 function medals(){return prog().medals||{}}
 function examNode(unit){
   var ready=examReady(unit),won=!!medals()[unit];
-  return '<section class="pn-wrap exam-wrap" style="--x:0px"><button class="pnode exam'+(won?" won":"")+(ready?"":" off")+'" '+(ready?'data-exam="'+esc(unit)+'"':"disabled")+' aria-label="'+T("Unit exam","Examen de la unidad")+'"><span aria-hidden="true">'+(won?"🏅":"🏆")+'</span></button><div class="pn-l"><span class="ltitle">'+T("Unit exam","Examen de la unidad")+'</span><span class="lmin">'+(won?T("Medal earned · retake any time","Medalla ganada · repítelo cuando quieras"):ready?T("Every question until all are right","Todas las preguntas hasta acertarlas"):T("Finish every lesson to unlock","Termina todas las lecciones para desbloquearlo"))+"</span></div></section>";
+  return '<section class="pn-wrap exam-wrap" style="--x:0px"><button class="pnode exam'+(won?" won":"")+(ready?"":" off")+'" '+(ready?'data-exam="'+esc(unit)+'"':"disabled")+' aria-label="'+T("Unit exam","Examen de la unidad")+'"><span aria-hidden="true">'+(won?IC("medal"):IC("trophy"))+'</span></button><div class="pn-l"><span class="ltitle">'+T("Unit exam","Examen de la unidad")+'</span><span class="lmin">'+(won?T("Medal earned · retake any time","Medalla ganada · repítelo cuando quieras"):ready?T("Every question until all are right","Todas las preguntas hasta acertarlas"):T("Finish every lesson to unlock","Termina todas las lecciones para desbloquearlo"))+"</span></div></section>";
 }
 function startExam(unit,given){
   var ids=(given||unitLessons(unit)).filter(function(id){return quizFor(id)});
@@ -2817,11 +2824,11 @@ function examView(){
     var first=Math.max(0,e.total-(e.missIds||[]).length),pc=e.total?Math.round(first/e.total*100):0,rev=e.unit==="review",uname=rev?T("Review","Repaso"):(e.unit==="basics"?T("Market basics","Lo básico del mercado"):((SP_CONTENT.courses.filter(function(c){return c.id===e.unit})[0]||{}).title||""));
     var miss=(e.missIds||[]).map(function(id){var r=lessonRef(id);return r&&r.full?'<li><span class="xc-x" aria-hidden="true">✕</span><button class="linkish" data-examclose="1" data-lesson="'+esc(id)+'">'+esc(r.full.title)+"</button></li>":""}).join("");
     return '<div class="lplayer won xclose-wrap" role="dialog" aria-modal="true" style="--u:'+col+'"><div class="lp-top"><button class="lp-x" data-examclose="1" aria-label="'+T("Close","Cerrar")+'">×</button><div class="lp-bar"><i style="width:100%"></i></div></div><div class="lp-body">'+
-      '<section class="xclose"><div class="xc-top"><span class="xc-ic">'+uIcon(rev?"basics":e.unit,26)+'</span><div><small>'+T("Unit close","Cierre de la unidad")+'</small><b>'+esc(uname)+'</b></div><span class="xc-medal" aria-hidden="true">'+(rev?"🧠":"🏅")+"</span></div>"+
+      '<section class="xclose"><div class="xc-top"><span class="xc-ic">'+uIcon(rev?"basics":e.unit,26)+'</span><div><small>'+T("Unit close","Cierre de la unidad")+'</small><b>'+esc(uname)+'</b></div><span class="xc-medal" aria-hidden="true">'+(rev?IC("review"):IC("medal"))+"</span></div>"+
       '<div class="xc-main"><div class="xc-big"><span class="'+(pc>=80?"up":pc>=50?"mid":"down")+'">'+(pc>=50?"▲":"▼")+" "+first+"/"+e.total+'</span><small>'+T("right on the first try","correctas al primer intento")+'</small></div><div class="xc-gauge"><i style="width:'+pc+'%"></i></div></div>'+
       '<p class="note s17-xc">+'+(rev?15:30)+" XP · "+T("streak: ","racha: ")+streakNow()+" "+dayWord()+"</p>"+
       (miss?'<div class="xc-miss"><small>'+T("Worth another look","Vale la pena repasar")+'</small><ul>'+miss+"</ul></div>":'<p class="xc-clean">'+T("Clean close: every answer right the first time.","Cierre limpio: todas bien al primer intento.")+"</p>")+
-      '</section><div class="lp-win xc-cta"><button class="btn big" data-examclose="1">'+T("Continue","Continuar")+"</button>"+shareBtn(T("I closed a unit on SignalPoint: ","Cerré una unidad en SignalPoint: ")+first+"/"+e.total+" 🏅")+"</div></div></div>"}
+      '</section><div class="lp-win xc-cta"><button class="btn big" data-examclose="1">'+T("Continue","Continuar")+"</button>"+shareBtn(T("I closed a unit on SignalPoint: ","Cerré una unidad en SignalPoint: ")+first+"/"+e.total)+"</div></div></div>"}
   var id=e.queue[0],z=quizFor(id),ref=lessonRef(id),pick=e.pick,answered=pick!=null,ok=answered&&pick===z.a;
   return '<div class="lplayer" role="dialog" aria-modal="true" style="--u:'+col+'"><div class="lp-top"><button class="lp-x" data-examclose="1" aria-label="'+T("Close","Cerrar")+'">×</button><div class="lp-bar"><i style="width:'+(e.right/e.total*100)+'%"></i></div><span class="lp-xp">'+e.right+"/"+e.total+'</span></div><div class="lp-body"><p class="exam-k">'+(e.unit==="review"?T("Today’s review","Repaso de hoy"):T("Unit exam","Examen de la unidad"))+(e.misses&&!answered&&e.queue.length<=e.misses?" · "+T("Review","Repaso"):"")+'</p><p class="note">'+esc(ref?ref.meta.title:"")+'</p><div class="lquiz"><p class="lq-q">'+esc(z.q)+'</p><div class="lq-o">'+z.o.map(function(o,i){var st=!answered?"":i===z.a?"right":i===pick?"wrong":"";return '<button data-examans="'+i+'" class="'+st+'"'+(answered?" disabled":"")+">"+esc(o)+"</button>"}).join("")+"</div>"+
     (answered?'<p class="lq-f '+(ok?"ok":"no")+'" role="status"><b>'+(ok?T("Right.","Correcto."):T("Not quite. It comes back at the end.","No exactamente. Volverá al final."))+"</b> "+esc(z.why)+"</p>":"")+'</div><div class="row lnav">'+(answered?'<button class="btn" data-examnext="1">'+T("Continue","Continuar")+"</button>":"")+"</div></div></div>";
@@ -2850,10 +2857,10 @@ function calcNum(k,raw){var v=String(raw).replace(/[\s$%]/g,""),dec=CDEC.test(k)
   else return NaN;
   return /^(lr|rm|cr)$/.test(k)||n>0?n:NaN}
 var CALCS=[
- {id:"loan",i:"💳",en:"Loan payment",es:"Cuota de un crédito"},
- {id:"rate",i:"🔁",en:"Monthly rate ↔ EA",es:"Tasa mensual ↔ EA"},
- {id:"cdtc",i:"🏦",en:"CDT and inflation",es:"CDT e inflación"},
- {id:"gmf",i:"🧾",en:"4x1000 (GMF)",es:"4x1000 (GMF)"}
+ {id:"loan",i:IC("card"),en:"Loan payment",es:"Cuota de un crédito"},
+ {id:"rate",i:IC("review"),en:"Monthly rate ↔ EA",es:"Tasa mensual ↔ EA"},
+ {id:"cdtc",i:IC("bank"),en:"CDT and inflation",es:"CDT e inflación"},
+ {id:"gmf",i:IC("receipt"),en:"4x1000 (GMF)",es:"4x1000 (GMF)"}
 ];
 function calcBody(id){
   var c=S.calc||{};
@@ -2889,14 +2896,14 @@ function calcBlock(){
   return '<h2 class="lsec" id="tools">'+T("Calculators","Calculadoras")+' <span class="freetag">'+T("Free","Gratis")+'</span></h2><div class="calc"><div class="calc-tabs" role="tablist">'+CALCS.map(function(x){return '<button role="tab" aria-selected="'+(open===x.id)+'" data-calctab="'+x.id+'"><span aria-hidden="true">'+x.i+"</span> "+esc(T(x.en,x.es))+"</button>"}).join("")+'</div><div class="calc-b" id="calc-b">'+calcShow(open)+'</div><p class="sr" id="calc-live" role="status"></p><p class="note s17-ex">'+T("The starting figures are examples. Change them for yours.","Las cifras iniciales son ejemplos. Cámbialas por las tuyas.")+"</p></div>";
 }
 function reviewIds(){var done=Object.keys(S.learned).filter(function(id){var r=lessonRef(id);return r&&r.full&&quizFor(id)});if(done.length<3)return [];var seed=+todayISO().replace(/-/g,"")%997;done.sort();var out=[];for(var i=0;i<3;i++)out.push(done[(seed+i)%done.length]);return out.filter(function(x,i,a){return a.indexOf(x)===i})}
-function reviewBlock(){var ids=reviewIds();if(!ids.length)return"";var did=!!(prog().reviewed||{})[todayISO()];return '<section class="review'+(did?" did":"")+'"><span class="rv-i" aria-hidden="true">'+(did?"✅":"🧠")+'</span><div><b>'+T("Today’s review","Repaso de hoy")+'</b><p class="note">'+(did?T("Done for today. Come back tomorrow.","Listo por hoy. Vuelve mañana."):ids.length+" "+T("questions from lessons you finished","preguntas de lecciones que ya hiciste"))+"</p></div>"+(did?"":'<button class="btn" data-review="1">'+T("Start","Empezar")+"</button>")+"</section>"}
+function reviewBlock(){var ids=reviewIds();if(!ids.length)return"";var did=!!(prog().reviewed||{})[todayISO()];return '<section class="review'+(did?" did":"")+'"><span class="rv-i" aria-hidden="true">'+(did?IC("done"):IC("review"))+'</span><div><b>'+T("Today’s review","Repaso de hoy")+'</b><p class="note">'+(did?T("Done for today. Come back tomorrow.","Listo por hoy. Vuelve mañana."):ids.length+" "+T("questions from lessons you finished","preguntas de lecciones que ya hiciste"))+"</p></div>"+(did?"":'<button class="btn" data-review="1">'+T("Start","Empezar")+"</button>")+"</section>"}
 /* ---------- Command palette: one search for everything (⌘K, Ctrl+K or /) ---------- */
 function cmdItems(){
   var out=[];
-  mList().forEach(function(m){out.push({g:T("Markets","Mercados"),i:"\uD83D\uDCC8",t:m.name,s:m.kind==="stat"?m.valueText:mNum(mLast(m)[1],m),k:(m.name+" "+(m.aliases||[]).join(" ")).toLowerCase(),a:{market:m.id}})});
-  all().filter(function(b){return !b.private}).forEach(function(b){out.push({g:T("News","Noticias"),i:"\uD83D\uDCF0",t:b.title,s:fmtDate(b.eventDate),k:(b.title+" "+(b.tags||[]).join(" ")+" "+b.summary).toLowerCase(),a:{open:b.id}})});
-  allLessonRefs().forEach(function(r){out.push({g:T("Lessons","Lecciones"),i:r.full?"\uD83C\uDF93":"\uD83D\uDD12",t:r.meta.title,s:r.full?(r.meta.min||3)+" min":"Pro",k:(r.meta.title+" "+(r.meta.summary||"")).toLowerCase(),a:{golesson:r.id}})});
-  GLOSSARY.forEach(function(g){var e=S.lang==="es"&&g.es?g.es:g;out.push({g:T("Glossary","Glosario"),i:"\uD83D\uDCD6",t:e.term,s:"",k:(e.term+" "+e.def).toLowerCase(),a:{gloss:e.term}})});
+  mList().forEach(function(m){out.push({g:T("Markets","Mercados"),i:IC("chart"),t:m.name,s:m.kind==="stat"?m.valueText:mNum(mLast(m)[1],m),k:(m.name+" "+(m.aliases||[]).join(" ")).toLowerCase(),a:{market:m.id}})});
+  all().filter(function(b){return !b.private}).forEach(function(b){out.push({g:T("News","Noticias"),i:IC("news"),t:b.title,s:fmtDate(b.eventDate),k:(b.title+" "+(b.tags||[]).join(" ")+" "+b.summary).toLowerCase(),a:{open:b.id}})});
+  allLessonRefs().forEach(function(r){out.push({g:T("Lessons","Lecciones"),i:r.full?IC("cap"):IC("lock"),t:r.meta.title,s:r.full?(r.meta.min||3)+" min":"Pro",k:(r.meta.title+" "+(r.meta.summary||"")).toLowerCase(),a:{golesson:r.id}})});
+  GLOSSARY.forEach(function(g){var e=S.lang==="es"&&g.es?g.es:g;out.push({g:T("Glossary","Glosario"),i:IC("book"),t:e.term,s:"",k:(e.term+" "+e.def).toLowerCase(),a:{gloss:e.term}})});
   CALCS.forEach(function(c){out.push({g:T("Calculators","Calculadoras"),i:c.i,t:T(c.en,c.es),s:"",k:(c.en+" "+c.es).toLowerCase(),a:{calc:c.id}})});
   return out;
 }
@@ -2915,7 +2922,7 @@ function cmdList(){
 }
 function cmdView(){
   if(!S.cmd)return"";
-  return '<div class="ck-back" data-ckclose="1"></div><div class="ck" role="dialog" aria-modal="true" aria-label="'+T("Search SignalPoint","Buscar en SignalPoint")+'"><div class="ck-in"><span aria-hidden="true">\uD83D\uDD0D</span><input id="ckq" autocomplete="off" placeholder="'+T("Search markets, news, lessons, terms\u2026","Busca mercados, noticias, lecciones, t\u00e9rminos\u2026")+'" value="'+esc(S.cq||"")+'"><kbd>esc</kbd></div><div class="ck-list" id="ck-list" role="listbox">'+cmdList()+'</div><div class="ck-foot">\u2191\u2193 '+T("move","moverte")+" \u00b7 \u21b5 "+T("open","abrir")+" \u00b7 esc "+T("close","cerrar")+"</div></div>";
+  return '<div class="ck-back" data-ckclose="1"></div><div class="ck" role="dialog" aria-modal="true" aria-label="'+T("Search SignalPoint","Buscar en SignalPoint")+'"><div class="ck-in"><span aria-hidden="true">'+IC("search")+'</span><input id="ckq" autocomplete="off" placeholder="'+T("Search markets, news, lessons, terms\u2026","Busca mercados, noticias, lecciones, t\u00e9rminos\u2026")+'" value="'+esc(S.cq||"")+'"><kbd>esc</kbd></div><div class="ck-list" id="ck-list" role="listbox">'+cmdList()+'</div><div class="ck-foot">\u2191\u2193 '+T("move","moverte")+" \u00b7 \u21b5 "+T("open","abrir")+" \u00b7 esc "+T("close","cerrar")+"</div></div>";
 }
 function cmdOpen(){S.cmd=true;S.cq="";S.cidx=0;drawCmd();var q=$("ckq");if(q)q.focus()}
 function cmdClose(){S.cmd=false;drawCmd()}
@@ -3167,7 +3174,7 @@ function certBlock(id,title,ids){
   if(!ids.length||!ids.every(function(x){return S.learned[x]}))return"";
   var nm=certName(),d=new Date();
   var date=d.toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{day:"numeric",month:"long",year:"numeric"});
-  return '<section class="cert" id="cert-'+esc(id)+'"><div class="cert-in"><div class="cert-k">SignalPoint · '+T("Certificate of completion","Certificado de finalización")+'</div><div class="cert-n">'+esc(nm||T("Your name","Tu nombre"))+'</div><p>'+T("completed every lesson and quiz of","completó todas las lecciones y quizzes de")+'</p><div class="cert-c">'+esc(title)+'</div><p class="cert-d">'+esc(date)+" · "+ids.length+" "+T("lessons","lecciones")+'</p></div><form class="row cert-f" data-certform="'+esc(id)+'"><label class="sr" for="cn-'+esc(id)+'">'+T("Name on the certificate","Nombre en el certificado")+'</label><input class="search" id="cn-'+esc(id)+'" value="'+esc(nm)+'" placeholder="'+T("Name on the certificate","Nombre en el certificado")+'" maxlength="60"><button class="btn ghost" type="submit">'+T("Save name","Guardar nombre")+'</button><button class="btn" type="button" data-certprint="'+esc(id)+'">'+T("Print or save as PDF","Imprimir o guardar en PDF")+"</button>"+shareBtn(T("I completed \u201c","Complet\u00e9 \u201c")+title+T("\u201d on SignalPoint \uD83C\uDF93","\u201d en SignalPoint \uD83C\uDF93"))+"</form></section>";
+  return '<section class="cert" id="cert-'+esc(id)+'"><div class="cert-in"><div class="cert-k">SignalPoint · '+T("Certificate of completion","Certificado de finalización")+'</div><div class="cert-n">'+esc(nm||T("Your name","Tu nombre"))+'</div><p>'+T("completed every lesson and quiz of","completó todas las lecciones y quizzes de")+'</p><div class="cert-c">'+esc(title)+'</div><p class="cert-d">'+esc(date)+" · "+ids.length+" "+T("lessons","lecciones")+'</p></div><form class="row cert-f" data-certform="'+esc(id)+'"><label class="sr" for="cn-'+esc(id)+'">'+T("Name on the certificate","Nombre en el certificado")+'</label><input class="search" id="cn-'+esc(id)+'" value="'+esc(nm)+'" placeholder="'+T("Name on the certificate","Nombre en el certificado")+'" maxlength="60"><button class="btn ghost" type="submit">'+T("Save name","Guardar nombre")+'</button><button class="btn" type="button" data-certprint="'+esc(id)+'">'+T("Print or save as PDF","Imprimir o guardar en PDF")+"</button>"+shareBtn(T("I completed \u201c","Complet\u00e9 \u201c")+title+T("\u201d on SignalPoint","\u201d en SignalPoint"))+"</form></section>";
 }
 function glossaryBlock(){
   if(!GLOSSARY.length)return"";
@@ -3537,7 +3544,7 @@ function pfLines(days,rows,label){
 }
 function pfTabs(){
   var tag=PF_PILOT_OPEN&&!isPro()?T("Pro · free today","Pro · hoy gratis"):"Pro";
-  return '<div class="pf-tabs pf-modes" role="tablist" aria-label="'+T("What do you want to do?","¿Qué quieres hacer?")+'"><button role="tab" data-pfmode="practice" aria-selected="'+(S.pfMode!=="real")+'"><i aria-hidden="true">\uD83C\uDFAE</i><b>'+T("Practise","Practicar")+(S.pf?" · "+esc(pfMoney(S.pf.cap)):"")+'</b><span>'+T("With pretend money, to learn. Free.","Con plata de mentira, para aprender. Gratis.")+'</span></button><button role="tab" data-pfmode="real" aria-selected="'+(S.pfMode==="real")+'"><i aria-hidden="true">\uD83D\uDCBC</i><b>'+T("Follow what I own","Seguir lo que ya tengo")+' <span class="protag">'+tag+'</span></b><span>'+T("You write what you really hold and see what moved it.","Escribes lo que tienes de verdad y ves qué lo movió.")+'</span></button></div>'
+  return '<div class="pf-tabs pf-modes" role="tablist" aria-label="'+T("What do you want to do?","¿Qué quieres hacer?")+'"><button role="tab" data-pfmode="practice" aria-selected="'+(S.pfMode!=="real")+'"><i aria-hidden="true">'+IC("play")+'</i><b>'+T("Practise","Practicar")+(S.pf?" · "+esc(pfMoney(S.pf.cap)):"")+'</b><span>'+T("With pretend money, to learn. Free.","Con plata de mentira, para aprender. Gratis.")+'</span></button><button role="tab" data-pfmode="real" aria-selected="'+(S.pfMode==="real")+'"><i aria-hidden="true">'+IC("case")+'</i><b>'+T("Follow what I own","Seguir lo que ya tengo")+' <span class="protag">'+tag+'</span></b><span>'+T("You write what you really hold; each day we match it with the news.","Escribes lo que tienes de verdad y cada día lo cruzamos con las noticias.")+'</span></button></div>'
 }
 function pfReview(p,j,idx){
   var c=pfCalc(p.holds,j.d,p.cap);
@@ -3594,13 +3601,36 @@ function pfJournal(p){
   var J=(p.journal||[]),today=pfToday();
   return pfPro()?'<p>'+T("A notebook for your decisions: write what you did and why. After 30 days, come back here and compare your reason with what happened. Example: “I moved $1,000,000 from the S&P 500 to the CDT because I need that money in January.”","Un cuaderno de tus decisiones: anota qué hiciste y por qué. A los 30 días vuelves aquí y comparas tu razón con lo que pasó. Ejemplo: «Pasé $1.000.000 del S&P 500 al CDT porque necesito esa plata en enero».")+'</p><ul class="pf-j">'+J.map(function(j,i){return {j:j,i:i}}).reverse().map(function(o){var j=o.j,due=j.review<=today,open=S.pfRev===o.i;return '<li><b><span>'+esc(fmtDate(j.d))+"</span> · "+esc(j.text)+'</b> <span class="pill'+(due?" due":"")+'">'+(due?T("Review now","Revisar ahora"):T("Review ","Revisar ")+"<span>"+esc(fmtDate(j.review))+"</span>")+"</span>"+(j.verdict?' <span class="pill vd">'+esc({again:T("Would do again","Lo volvería a hacer"),differ:T("Would do differently","Lo haría distinto"),unsure:T("Too early","Aún es pronto")}[j.verdict]||"")+"</span>":"")+(j.why?"<br><small>“"+esc(j.why)+"”</small>":"")+(j.lesson?'<br><small class="pf-les">'+T("Learned: ","Aprendí: ")+esc(j.lesson)+"</small>":"")+'<br><button class="linkish" data-pfrev="'+o.i+'">'+(open?T("Hide review","Ocultar revisión"):T("See how it went","Ver cómo va"))+"</button>"+(open?pfReview(p,j,o.i):"")+"</li>"}).join("")+'</ul><form id="pf-jform" class="pf-jf"><input class="search" id="pf-jt" maxlength="120" required aria-label="'+T("Decision","Decisión")+'" placeholder="'+T("Decision (e.g. I kept Colcap)","Decisión (ej.: mantuve el Colcap)")+'"><input class="search" id="pf-jw" maxlength="160" aria-label="'+T("Reason","Razón")+'" placeholder="'+T("Why, in one line","Por qué, en una línea")+'"><button class="btn ghost" type="submit">'+T("Write it down","Anotar")+"</button></form>":'<p>'+T("Write down each decision and why. After 30 days, compare your reason with what happened.","Anota cada decisión y por qué. A los 30 días, compara tu razón con lo que pasó.")+"</p>"+proCta(T("Decision journal with 30-day review","Diario de decisiones con revisión a 30 días"));
 }
+function IC_P(){return IC_P.o||(IC_P.o={
+lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+medal:'<circle cx="12" cy="15" r="5"/><path d="M8.5 3 10.5 10M15.5 3l-2 7M12 13v4"/>',
+trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3.5 4M16 6h3a3 3 0 0 1-3.5 4M12 13v4M8 20h8"/>',
+review:'<path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5"/>',
+done:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+cap:'<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/>',
+news:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+book:'<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM5 18a2 2 0 0 1 2-2h12"/>',
+search:'<circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/>',
+chart:'<path d="m3 17 6-6 4 4 8-8M15 7h6v6"/>',
+card:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/>',
+bank:'<path d="M3 9l9-5 9 5zM5 10v7M10 10v7M14 10v7M19 10v7M3 20h18"/>',
+receipt:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/>',
+plane:'<path d="M21 4 3 11l6 2 2 6 3-4 4 3z"/>',
+cash:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.01M18 15v.01"/>',
+pin:'<path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+fuel:'<path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M4 21h12M5 10h10M15 8l3 3v6a1.5 1.5 0 0 0 3 0V9l-3-3"/>',
+vol:'<path d="M4 10v4h4l5 4V6l-5 4zM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>',
+mute:'<path d="M4 10v4h4l5 4V6l-5 4zM17 10l4 4M21 10l-4 4"/>',
+play:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="m7 13 3-3 3 2 4-4M9 21h6M12 17v4"/>',
+case:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/>'})}
+function IC(n){return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">'+(IC_P()[n]||"")+"</svg>"}
 var PF_COL={cdt:"#16A34A",sp500:"#2F5BFF",nasdaq:"#7B2CBF",colcap:"#F59E0B"};
 var PF_MOVE={conservador:1,balanceado:2,colombia:2,eeuu:3};
 function pfBar(h){return '<span class="pf-bar" aria-hidden="true">'+Object.keys(h).map(function(k){return '<i style="width:'+(h[k]*100)+'%;background:'+(PF_COL[k]||"#94A3B8")+'"></i>'}).join("")+"</span>"}
 function pfSteps(){return '<section class="pf-why"><h2>'+T("Learn to invest without risking money","Aprende a invertir sin arriesgar plata")+'</h2><ol class="pf-steps"><li><b>'+T("Pick a mix","Elige una mezcla")+"</b><span>"+T("Split $10 million of pretend pesos.","Repartes $10 millones de mentira.")+"</span></li><li><b>"+T("Watch it every day","Míralo cada día")+"</b><span>"+T("Real prices show how much it rises or falls, and which news moved it.","Con precios reales ves cuánto sube o baja y qué noticia lo movió.")+"</span></li><li><b>"+T("Compare","Compáralo")+"</b><span>"+T("Would a CDT or leaving it still have done better?","¿Te habría ido mejor con un CDT o dejando la plata quieta?")+"</span></li></ol></section>"}
 function pfSpark(v){var lo=Math.min.apply(null,v),hi=Math.max.apply(null,v),r=hi-lo||1,w=300,h=80;var pts=v.map(function(x,i){return (i/Math.max(1,v.length-1)*w).toFixed(1)+","+(h-2-(x-lo)/r*(h-4)).toFixed(1)}).join(" ");return '<svg class="pc-bgsp '+(v[v.length-1]>=v[0]?"up":"down")+'" viewBox="0 0 '+w+" "+h+'" preserveAspectRatio="none" aria-hidden="true"><polyline points="'+pts+'" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>'}
 function pfStart(real){
-  if(real)return '<section class="paper s14-c"><h2>'+T("Follow what you already hold","Sigue lo que ya tienes")+"</h2><p>"+T("For people who already have dollars, funds or stocks and want to see what moved them. You write by hand what each one is worth today, in pesos, and the count starts at zero today.","Para quien ya tiene dólares, fondos o acciones y quiere ver qué los movió. Escribes a mano cuánto vale hoy cada cosa, en pesos, y la cuenta empieza en cero hoy.")+'</p><p class="note">'+T("It does not track your own CDT or loan: the CDT here uses an example rate of 11.5% a year, not yours.","No sirve para seguir tu CDT o tu crédito: el CDT de aquí usa una tasa de ejemplo de 11,5% anual, no la tuya.")+'</p><div class="row"><button class="btn" data-pfcustom="1">'+T("Write what I hold","Escribir lo que tengo")+"</button></div></section>";
+  if(real)return '<section class="paper s14-c"><h2>'+T("Follow what you already hold","Sigue lo que ya tienes")+"</h2><p>"+T("For people who already have dollars, funds or stocks and want to see what moved them. You write by hand what each one is worth today, in pesos, and the count starts at zero today.","Para quien ya tiene dólares, fondos o acciones y quiere ver qué los movió. Escribes a mano cuánto vale hoy cada cosa, en pesos, y la cuenta empieza en cero hoy.")+'</p><p class="pf-news"><b>'+T("Your portfolio, read with the news.","Tu portafolio, leído con las noticias.")+"</b> "+T("Each time the board updates, “What moved it” shows how much each thing you own rose or fell, and the latest news related to it, with its source. The news is related; it is not always the cause.","Cada vez que el tablero se actualiza, «Qué lo movió» te muestra cuánto subió o bajó cada cosa que tienes y la noticia más reciente relacionada, con su fuente. La noticia está relacionada; no siempre es la causa.")+'</p><p class="note">'+T("It does not track your own CDT or loan: the CDT here uses an example rate of 11.5% a year, not yours.","No sirve para seguir tu CDT o tu crédito: el CDT de aquí usa una tasa de ejemplo de 11,5% anual, no la tuya.")+'</p><div class="row"><button class="btn" data-pfcustom="1">'+T("Write what I hold","Escribir lo que tengo")+"</button></div></section>";
   return pfSteps()+'<section class="paper s14-c"><h2>'+T("Choose a mix to start","Elige una mezcla para empezar")+"</h2><p>"+T("You get $10,000,000 of pretend pesos. Pick how to split them; you can change it later.","Recibes $10.000.000 de mentira. Elige cómo repartirlos; después lo puedes cambiar.")+'</p><div class="s14-tpl">'+PFT.map(function(t){var mv=PF_MOVE[t[0]]||1;return '<button class="pf-t" data-pft="'+t[0]+'"><b class="pf-tn">'+esc(T(t[2],t[3]))+"</b>"+pfBar(t[1])+"<span>"+Object.keys(t[1]).map(function(k){return esc(pfMoney(t[1][k]*1e7)+T(" in "," en ")+{cdt:"CDT",sp500:"S&P 500",nasdaq:"Nasdaq",colcap:"Colcap"}[k])}).join(" · ")+'</span><em class="pf-mvl">'+T("Moves ","Se mueve ")+'<i class="pf-dots m'+mv+'" aria-hidden="true"><u></u><u></u><u></u></i>'+[T("little","poco"),T("medium","medio"),T("a lot","mucho")][mv-1]+"</em></button>"}).join("")+'<button class="pf-t ghost" data-pfcustom="1">'+T("My own mix","Mi propia mezcla")+"<span>"+T("You decide how much goes in each","Tú decides cuánto va en cada cosa")+'</span></button></div><p class="note">'+T("S&P 500: ","S&P 500: ")+pfWhat("sp500")+" · Nasdaq: "+pfWhat("nasdaq")+" · Colcap: "+pfWhat("colcap")+'.</p><p class="note">'+T("The count starts at zero today. None of these mixes is a recommendation.","La cuenta empieza en cero hoy. Ninguna de estas mezclas es una recomendación.")+"</p>"+pfCdtQ()+pf6040Q()+"</section>";
 }
 function vPortfolio(){
@@ -3654,13 +3684,13 @@ function pfEditor(){
 }
 function vExposure(){return vPortfolio()+'<details class="pf-more s14-more"'+(hasProfile()?" open":"")+'><summary>'+T("Extra: which news touches what you have","Extra: qué noticias tocan lo que tienes")+'<small>'+T("Tell us what you owe, earn or buy, and each news item is read against it.","Dinos qué debes, ganas o compras, y cada noticia se lee frente a eso.")+"</small></summary>"+vExposureBase()+"</details>"}
 var PROFS=[
- {k:"debt",en:"I have loans or debt",es:"Tengo cr\u00e9ditos o deudas",ic:"\ud83d\udcb3",terms:["borrowers","rates","Banrep","tasa de inter\u00e9s"]},
- {k:"save",en:"I save in CDTs or a savings account",es:"Ahorro en CDT o cuenta de ahorros",ic:"\ud83c\udfe6",terms:["CDT","Banrep","IPC","inflation"]},
- {k:"earnusd",en:"I earn in dollars",es:"Recibo ingresos en d\u00f3lares",ic:"\ud83d\udcb5",terms:["USD","dollar","d\u00f3lar","exporters","exportador"]},
- {k:"payusd",en:"I pay in dollars (imports, travel, study)",es:"Pago en d\u00f3lares (importo, viajo, estudio)",ic:"\u2708\ufe0f",terms:["USD","dollar","d\u00f3lar","importers","importador"]},
- {k:"costocks",en:"I own Colombian stocks",es:"Tengo acciones colombianas",ic:"\ud83c\udde8\ud83c\uddf4",terms:["Colcap","Ecopetrol","BVC","acciones colombianas"]},
- {k:"usstocks",en:"I own US stocks or funds",es:"Tengo acciones o fondos de EE. UU.",ic:"\ud83d\udcc8",terms:["S&P 500","Nasdaq","SPY","NVDA"]},
- {k:"fuel",en:"I spend a lot on fuel or transport",es:"Gasto mucho en gasolina o transporte",ic:"\u26fd",terms:["oil","crude","Brent"]}
+ {k:"debt",en:"I have loans or debt",es:"Tengo cr\u00e9ditos o deudas",ic:IC("card"),terms:["borrowers","rates","Banrep","tasa de inter\u00e9s"]},
+ {k:"save",en:"I save in CDTs or a savings account",es:"Ahorro en CDT o cuenta de ahorros",ic:IC("bank"),terms:["CDT","Banrep","IPC","inflation"]},
+ {k:"earnusd",en:"I earn in dollars",es:"Recibo ingresos en d\u00f3lares",ic:IC("cash"),terms:["USD","dollar","d\u00f3lar","exporters","exportador"]},
+ {k:"payusd",en:"I pay in dollars (imports, travel, study)",es:"Pago en d\u00f3lares (importo, viajo, estudio)",ic:IC("plane"),terms:["USD","dollar","d\u00f3lar","importers","importador"]},
+ {k:"costocks",en:"I own Colombian stocks",es:"Tengo acciones colombianas",ic:IC("pin"),terms:["Colcap","Ecopetrol","BVC","acciones colombianas"]},
+ {k:"usstocks",en:"I own US stocks or funds",es:"Tengo acciones o fondos de EE. UU.",ic:IC("chart"),terms:["S&P 500","Nasdaq","SPY","NVDA"]},
+ {k:"fuel",en:"I spend a lot on fuel or transport",es:"Gasto mucho en gasolina o transporte",ic:IC("fuel"),terms:["oil","crude","Brent"]}
 ];
 function profOn(p){var have=S.wl.map(function(w){return String(w).toLowerCase()});return p.terms.every(function(t){return have.indexOf(t.toLowerCase())>=0})}
 function toggleProf(k){
