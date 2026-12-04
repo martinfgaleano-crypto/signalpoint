@@ -1403,6 +1403,34 @@ body.mn-on{overflow:hidden}
 @media (max-width:860px){.pf-modes{grid-template-columns:1fr!important}}
 @media (max-width:600px){.pc-links{grid-template-columns:1fr}}
 @media (max-width:600px){.pf-modes{gap:8px!important}.pf-modes button{display:grid!important;grid-template-columns:28px 1fr;column-gap:10px;row-gap:2px;align-items:center;padding:10px 14px!important}.pf-modes button i{grid-row:1/3}.pf-modes button>b,.pf-modes button>span{grid-column:2}.pf-modes button:not([aria-selected="true"])>span{display:none}}
+
+.hs-h{font-size:26px!important}
+
+/* minute + stories as two round bubbles (4 dic) */
+.pc-duo{display:flex;gap:22px;align-items:flex-start;margin:16px 0 8px;padding:2px 2px 0}
+.pc-bub{display:flex;flex-direction:column;align-items:center;gap:6px;width:84px;background:none;border:0;padding:0;font:inherit;color:var(--ink);cursor:pointer;text-align:center}
+.pb-ring{position:relative;width:78px;height:78px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,#FFB224,#FF5A1F,#E1306C,#8B3DF0,#FFB224);transition:transform .15s}
+.pc-bub:active .pb-ring{transform:scale(.94)}
+.pc-bub.pb-h .pb-ring{background:conic-gradient(from 210deg,var(--hc),#FFB224,#E1306C,var(--hc))}
+.pc-bub.seen .pb-ring{background:#C9CFDA}
+.pb-in{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;border:3px solid #F5F6FA;color:#fff;font-size:30px;overflow:hidden}
+.pc-bub.pb-m .pb-in{background:radial-gradient(90% 90% at 70% 20%,#2B3F96,#0B1026)}
+.pc-bub.pb-h .pb-in{background:radial-gradient(90% 90% at 70% 20%,color-mix(in srgb,var(--hc) 75%,#fff),color-mix(in srgb,var(--hc) 70%,#0B1026))}
+.pb-in .ic{width:30px;height:30px;stroke:#fff}
+.pb-in .mn-fire{font-size:34px}
+.pb-lab{font-size:13px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.pb-sub{font-size:11.5px;color:var(--muted);line-height:1.2;margin-top:-3px}
+.pb-cnt,.pb-streak{position:absolute;right:-2px;bottom:-2px;min-width:22px;height:22px;padding:0 6px;border-radius:999px;border:2px solid #F5F6FA;background:#E1306C;color:#fff;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:2px;box-sizing:border-box}
+.pc-bub.pb-h .pb-cnt{background:var(--hc)}
+.pb-streak{background:#0B1026}
+.pc-bub.seen .pb-cnt{background:#98A1B3}
+/* each story keeps its topic colour */
+.mn-a.hs{background:radial-gradient(120% 70% at 100% 0%,color-mix(in srgb,var(--hc) 90%,#fff) 0%,rgba(0,0,0,0) 55%),linear-gradient(170deg,var(--hc),color-mix(in srgb,var(--hc) 30%,#070B1C) 70%)!important}
+.hs-cat{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.04em;background:rgba(255,255,255,.2);border-radius:999px;padding:4px 10px;margin-bottom:12px}
+.mn-a.hs .mn-cta{color:#111}
+
+.mn-a.hs .mn-in{position:relative;z-index:2;pointer-events:none}.mn-a.hs .mn-in button,.mn-a.hs .mn-in a{pointer-events:auto}
+.hs-tip{position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));text-align:center;font-size:12.5px;opacity:.7;pointer-events:none;margin:0}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2261,7 +2289,7 @@ function pcHome(){
   if(S.pcPick&&PC[c].rows.indexOf(S.msel)<0)S.pcPick=false;
   if(h&&h.series&&f){h.id=PC[c].hero;var i=pcIdx(h,f),cl=mClause(h,i),up=cl.dir==="up";
     var why=h.id==="usdcop"?T("What you pay in dollars costs "+(up?"more":"less")+" in pesos than on "+s19Day(f)+".","Lo que pagas en dólares hoy cuesta "+(up?"más":"menos")+" en pesos que el "+s19Day(f)+"."):T("A typical US stock fund moved about the same.","Un fondo típico de acciones de EE. UU. se movió parecido.");
-    hl='<div class="pc-one pc-hero '+cl.dir+'">'+pcSpark(h,i,300,90).replace('class="pc-sp','class="pc-bgsp pc-sp')+'<p class="pc-k">'+T("In one sentence · ","En una frase · ")+T("from ","del ")+(s19Day(f))+T(" to "," al ")+(s19Day(mLast(h)[0]))+'</p><div class="pc-bign">'+(cl.dir==="up"?"+":cl.dir==="down"?"−":"")+esc(pcNum(cl.num))+'</div><p class="pc-h">'+esc(cl.lead)+esc(cl.tail||"")+'.</p><p class="pc-why">'+esc(why)+'</p><button class="pc-play" data-mnopen="0"><span class="mn-fire sm" aria-hidden="true"></span>'+T("Your minute of the day","Tu minuto del día")+" →</button></div>"}
+    hl='<div class="pc-one pc-hero '+cl.dir+'">'+pcSpark(h,i,300,90).replace('class="pc-sp','class="pc-bgsp pc-sp')+'<p class="pc-k">'+T("In one sentence · ","En una frase · ")+T("from ","del ")+(s19Day(f))+T(" to "," al ")+(s19Day(mLast(h)[0]))+'</p><div class="pc-bign">'+(cl.dir==="up"?"+":cl.dir==="down"?"−":"")+esc(pcNum(cl.num))+'</div><p class="pc-h">'+esc(cl.lead)+esc(cl.tail||"")+'.</p><p class="pc-why">'+esc(why)+'</p></div>'}
   var news=all().filter(function(b){return !b.private&&s15In(b,c)})[0],nw="";
   if(news)nw='<p class="pc-sec">'+(c==="co"?T("The Colombia story","La noticia de Colombia"):T("The US story","La noticia de EE. UU."))+'</p><div class="pc-news"><button data-open="'+esc(news.id)+'"><span class="pc-d">'+(s19Day(news.eventDate))+"</span><b>"+esc(news.title)+'</b><span class="pc-sum">'+esc(pcLine(news))+'</span></button><p class="pc-l">'+esc((news.source||{}).name||"")+" · "+(news.private?"":T("Written by AI","Escrita por IA"))+'</p><details class="pc-ai"><summary>'+T("What does “written by AI” mean?","¿Qué quiere decir «escrita por IA»?")+"</summary><p>"+T("An AI writes each story from the source it cites. New stories go through an automatic check of most figures in the summary and a second AI. No person reviews each one before it is published, so the source is always one tap away. When we find an error, we correct it in the open, with its date.","Una IA escribe cada noticia a partir de la fuente que cita. Las nuevas pasan por una revisión automática de casi todas las cifras del resumen y por una segunda IA. Ninguna persona revisa cada una antes de publicarla; por eso la fuente está siempre a un toque. Si encontramos un error, lo corregimos a la vista y con fecha.")+' <button class="linkish" data-s18go="corrections">'+T("Corrections","Correcciones")+"</button></p></details></div>";
   var ev=aEvents().filter(function(e){return e.topic&&e.topic.cc===c&&e.due&&!e.approx&&dayDiff(e.due)>=0}),dt="";
@@ -2321,7 +2349,7 @@ function mnSteps(){var c=s15Country(),f=pcFrom(),h=S.markets[PC[c].hero],st=[];
   if(rm)st.push({t:"rate",name:pcT(PC_NAME[rk]),val:rm.valueText,asOf:s19Day(rm.asOf),next:pcNext(rk),why:pcT(PC_POCKET[rk]),id:rk});
   var nw=all().filter(function(b){return !b.private&&s15In(b,c)})[0];if(nw)st.push({t:"news",b:nw});
   st.push({t:"done"});return st}
-function mnOpen(i){MN.open=true;MN.i=i||0;MN.ans=null;document.body.classList.add("mn-on");mnRender();if(typeof track==="function")track("view","minuto")}
+function mnOpen(i,mode){MN.mode=mode||"mn";if(MN.mode==="hs")try{localStorage.setItem("sp-hs-seen",mnToday())}catch(e){}MN.open=true;MN.i=i||0;MN.ans=null;document.body.classList.add("mn-on");mnRender();if(typeof track==="function")track("view","minuto")}
 function mnClose(){MN.open=false;document.body.classList.remove("mn-on");var el=$("mn");if(el)el.innerHTML="";render()}
 function mnBar(n){return '<div class="mn-bars">'+Array.apply(null,Array(n)).map(function(_,j){return '<i class="'+(j<MN.i?"done":j===MN.i?"on":"")+'"></i>'}).join("")+"</div>"}
 function mnQuiz(s,cls){var q=s.q,a=MN.ans;return '<p class="mn-k">'+T("Question of the day","Pregunta del día")+'</p><h3 class="mn-q">'+esc(pcT(q[0]))+'</h3><div class="mn-opts">'+q[1].map(function(o,j){var st=a===null?"":j===q[2]?" ok":j===a?" bad":" dim";return '<button class="mn-opt'+st+'" data-mna="'+j+'"'+(a!==null?" disabled":"")+">"+esc(pcT(o))+"</button>"}).join("")+"</div>"+(a!==null?'<div class="mn-fb '+(a===q[2]?"ok":"bad")+'"><b>'+(a===q[2]?T("Correct!","¡Correcto!"):T("Not quite.","Casi."))+"</b> "+esc(pcT(q[3]))+"</div>":"")}
@@ -2335,26 +2363,45 @@ function mnBody(s){var r=mnStreak();
     return '<div class="mn-flame" aria-hidden="true"></div><h2 class="mn-h">'+d.n+" "+(d.n===1?T("day in a row","día seguido"):T("days in a row","días seguidos"))+'</h2><p class="mn-p">'+T("Done for today. Come back tomorrow to keep your streak.","Listo por hoy. Vuelve mañana para no perder la racha.")+"</p>"+(nx?'<p class="mn-p">'+T("Coming up: ","Lo que viene: ")+"<b>"+esc(nx.title)+"</b> · "+esc(s19Day(nx.due))+"</p>":"")}
   return ""}
 function mnRender(){var el=$("mn");if(!el){el=document.createElement("div");el.id="mn";document.body.appendChild(el)}if(!MN.open){el.innerHTML="";return}
-  var st=mnSteps(),s=st[Math.min(MN.i,st.length-1)],last=MN.i>=st.length-1,needAns=s.t==="quiz"&&MN.ans===null;
+  var hs=MN.mode==="hs",st=mnCur(),s=st[Math.min(MN.i,st.length-1)],last=MN.i>=st.length-1,needAns=s.t==="quiz"&&MN.ans===null;
   var close='<button class="mn-x" data-mnx="1" aria-label="'+T("Close","Cerrar")+'">×</button>';
-  var nextLbl=last?T("Finish","Terminar"):s.t==="intro"?T("Start","Empezar"):T("Continue","Continuar");
+  var nextLbl=last?T("Finish","Terminar"):s.t==="intro"?T("Start","Empezar"):hs?T("Next story","Siguiente historia"):T("Continue","Continuar");
   var q=s.t==="quiz",fb=q&&MN.ans!==null?(MN.ans===s.q[2]?" ok":" bad"):"";
-  var html='<div class="mn mn-a" role="dialog" aria-modal="true" aria-label="'+T("Your minute","Tu minuto")+'">'+mnBar(st.length)+'<div class="mn-top"><span class="mn-logo">SignalPoint</span><span class="mn-cnt"><span class="mn-fire sm" aria-hidden="true"></span>'+mnStreak().n+"</span>"+close+'</div><div class="mn-slide">'+(needAns||q?"":'<div class="mn-tap"><button data-mnp="1" aria-label="'+T("Back","Atrás")+'"></button><button data-mnn="1" aria-label="'+T("Next","Siguiente")+'"></button></div>')+'<div class="mn-in">'+mnBody(s)+"</div></div>"+(needAns?"":'<div class="mn-foot'+fb+'"><button class="mn-cta" data-'+(last?"mnx":"mnn")+'="1">'+nextLbl+"</button></div>")+"</div>";
+  var html='<div class="mn mn-a'+(hs?" hs":"")+'"'+(hs&&s.b?' style="--hc:'+hsCol(s.b)+'"':"")+' role="dialog" aria-modal="true" aria-label="'+(hs?T("Today's stories","Historias de hoy"):T("Your minute","Tu minuto"))+'">'+mnBar(st.length)+'<div class="mn-top"><span class="mn-logo">'+(hs?T("Stories","Historias")+" · "+esc(s19Day(mnToday())):"SignalPoint")+"</span>"+(hs?'<span class="mn-cnt">'+(MN.i+1)+"/"+st.length+"</span>":'<span class="mn-cnt"><span class="mn-fire sm" aria-hidden="true"></span>'+mnStreak().n+"</span>")+close+'</div><div class="mn-slide">'+(needAns||q?"":'<div class="mn-tap"><button data-mnp="1" aria-label="'+T("Back","Atrás")+'"></button><button data-mnn="1" aria-label="'+T("Next","Siguiente")+'"></button></div>')+'<div class="mn-in">'+(hs?hsBody(s,st.length):mnBody(s))+"</div>"+(hs?hsTip():"")+"</div>"+(needAns||hs?"":'<div class="mn-foot'+fb+'"><button class="mn-cta" data-'+(last?"mnx":"mnn")+'="1">'+nextLbl+"</button></div>")+"</div>";
   el.innerHTML=html;
   var f=el.querySelector(".mn-cta,.mn-reply,.mn-opt");if(f&&f.focus)try{f.focus({preventScroll:true})}catch(e){}}
-document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-mnopen],[data-mnx],[data-mnn],[data-mnp],[data-mna],[data-mngo],[data-mnread]");if(!t)return;e.stopPropagation();
-  if(t.dataset.mnopen!=null)return mnOpen(+t.dataset.mnopen||0);
-  if(t.dataset.mnx){if(MN.i>=mnSteps().length-1)mnDone();return mnClose()}
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-hsopen],[data-mnopen],[data-mnx],[data-mnn],[data-mnp],[data-mna],[data-mngo],[data-mnread]");if(!t)return;e.stopPropagation();
+  if(t.dataset.hsopen!=null)return mnOpen(0,"hs");if(t.dataset.mnopen!=null)return mnOpen(+t.dataset.mnopen||0);
+  if(t.dataset.mnx){if(MN.mode!=="hs"&&MN.i>=mnSteps().length-1)mnDone();return mnClose()}
   if(t.dataset.mna!=null){if(MN.ans===null){MN.ans=+t.dataset.mna;MN.lastAns=MN.ans}return mnRender()}
   if(t.dataset.mnp){MN.i=Math.max(0,MN.i-1);MN.ans=null;return mnRender()}
-  if(t.dataset.mnn){var n=mnSteps().length;MN.i=Math.min(n-1,MN.i+1);MN.ans=null;return mnRender()}
+  if(t.dataset.mnn){var n=mnCur().length;if(MN.mode==="hs"&&MN.i>=n-1)return mnClose();MN.i=Math.min(n-1,MN.i+1);MN.ans=null;return mnRender()}
   if(t.dataset.mngo){var id=t.dataset.mngo;mnClose();S.msel=id;S.pcPick=true;render();var md=$("mdetail");if(md)md.scrollIntoView({block:"start"});return}
   if(t.dataset.mnread){var bid=t.dataset.mnread;mnClose();S.sel=bid;S.selectionTouched=true;return go("briefing")}},true);
-document.addEventListener("keydown",function(e){if(!MN.open)return;if(e.key==="Escape")mnClose();else if(e.key==="ArrowRight"&&!(mnSteps()[MN.i].t==="quiz"&&MN.ans===null)){MN.i=Math.min(mnSteps().length-1,MN.i+1);MN.ans=null;mnRender()}else if(e.key==="ArrowLeft"){MN.i=Math.max(0,MN.i-1);MN.ans=null;mnRender()}});
+(function(){var x0=null,y0=null;document.addEventListener("touchstart",function(e){if(!MN.open||!e.touches[0])return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  document.addEventListener("touchend",function(e){if(!MN.open||x0==null||!e.changedTouches[0])return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=y0=null;
+    if(dy>90&&Math.abs(dy)>Math.abs(dx)*1.3){return mnClose()}
+    if(Math.abs(dx)<45||Math.abs(dx)<Math.abs(dy))return;var st=mnCur();if(st[MN.i]&&st[MN.i].t==="quiz"&&MN.ans===null)return;
+    if(dx<0){if(MN.mode==="hs"&&MN.i>=st.length-1)return mnClose();MN.i=Math.min(st.length-1,MN.i+1)}else MN.i=Math.max(0,MN.i-1);MN.ans=null;mnRender()},{passive:true})})();
+document.addEventListener("keydown",function(e){if(!MN.open)return;if(e.key==="Escape")mnClose();else if(e.key==="ArrowRight"&&!(mnCur()[MN.i].t==="quiz"&&MN.ans===null)){MN.i=Math.min(mnCur().length-1,MN.i+1);MN.ans=null;mnRender()}else if(e.key==="ArrowLeft"){MN.i=Math.max(0,MN.i-1);MN.ans=null;mnRender()}});
 /* Stories row on the home: the minute first, then one circle per figure; seen today = grey ring. */
-function pcStories(){var c=s15Country(),seen=mnStreak().last===mnToday(),items=[{i:0,lab:T("Your minute","Tu minuto"),ico:'<span class="mn-fire sm" aria-hidden="true"></span>',main:1}];
-  var st=mnSteps();st.forEach(function(s,j){if(s.t==="num")items.push({i:j,lab:pcT(PC_NAME[s.id]),ico:'<b class="'+s.dir+'">'+esc(s.big.replace(/,\d+%$/,"%"))+"</b>"});if(s.t==="rate")items.push({i:j,lab:T("Rate","Tasa"),ico:"<b>"+esc(String(s.val).split(" ")[0])+"</b>"});if(s.t==="quiz")items.push({i:j,lab:T("Question","Pregunta"),ico:"<b>?</b>"});if(s.t==="news")items.push({i:j,lab:T("Story","Noticia"),ico:"<b>¶</b>"})});
-  return '<div class="pc-st" role="list" aria-label="'+T("Your minute of the day","Tu minuto del día")+'">'+items.map(function(x){return '<button role="listitem" class="pc-sti'+(x.main?" main":"")+(seen?" seen":"")+'" data-mnopen="'+x.i+'"><span class="pc-ring"><span>'+x.ico+'</span></span><span class="pc-stl">'+esc(x.lab)+"</span></button>"}).join("")+"</div>"}
+function mnCur(){return MN.mode==="hs"?hsSteps():mnSteps()}
+/* Stories: today's economic news for your country, one per slide. */
+function hsSteps(){var c=s15Country(),l=all().filter(function(b){return !b.private&&s15In(b,c)}).sort(function(a,b){return a.eventDate<b.eventDate?1:a.eventDate>b.eventDate?-1:0});
+  if(l.length){var d0=l[0].eventDate,rec=l.filter(function(b){return dayDiff(b.eventDate)>=-3||b.eventDate===d0});l=rec.length>=3?rec:l}
+  l=l.slice(0,6);return l.length?l.map(function(b){return {t:"hs",b:b}}):[{t:"hs0"}]}
+function hsBody(s,n){if(s.t==="hs0")return '<h2 class="mn-h">'+T("No stories yet today.","Todavía no hay historias hoy.")+'</h2><p class="mn-p">'+T("Check the news section.","Mira la sección de noticias.")+"</p>";
+  var b=s.b,src=(b.source||{}).name||"";
+  return (b.category?'<span class="hs-cat">'+esc(hsCat(b))+"</span>":"")+'<p class="mn-k">'+esc(s19Day(b.eventDate))+'</p><h2 class="mn-h hs-h">'+esc(b.title)+'</h2><p class="mn-p">'+esc(pcLine(b))+'</p><p class="mn-src">'+T("Source: ","Fuente: ")+esc(src)+" · "+T("written by AI from the source","escrita por IA a partir de la fuente")+'</p><button class="mn-link" data-mnread="'+esc(b.id)+'">'+T("Read the full story","Leer la noticia completa")+" →</button>"}
+function hsTip(){return '<p class="hs-tip">'+T("Tap or swipe for the next one · swipe down to close","Toca o desliza para pasar · desliza hacia abajo para cerrar")+"</p>"}
+var HS_COL={"Central banks":"#2F5BFF","Macro data":"#C98A00","Earnings":"#137A52","M&A":"#8B3DF0","Corporate":"#0B7A76","Regulation":"#5B4BDB","Commodities":"#D9661A","Geopolitics":"#D93636"};
+function hsCol(b){return (b&&HS_COL[b.category])||"#3F5B8C"}
+function hsCat(b){return b&&b.category?T(b.category,(typeof UI_ES!=="undefined"&&UI_ES[b.category])||b.category):""}
+function pcStories(){var seen=mnStreak().last===mnToday(),hseen=false,k=mnStreak().n;try{hseen=localStorage.getItem("sp-hs-seen")===mnToday()}catch(e){}
+  var hl=hsSteps().filter(function(x){return x.t==="hs"}),b=hl[0]&&hl[0].b,n=hl.length;
+  var mn='<button class="pc-bub pb-m'+(seen?" seen":"")+'" data-mnopen="0" aria-label="'+T("Your minute","Tu minuto")+(seen?" · "+T("done today","hecho hoy"):"")+'"><span class="pb-ring"><span class="pb-in"><span class="mn-fire" aria-hidden="true"></span></span>'+(k?'<span class="pb-streak" title="'+T("Streak","Racha")+'">'+k+"</span>":"")+'</span><span class="pb-lab">'+T("Your minute","Tu minuto")+'</span><span class="pb-sub">'+(seen?T("Done","Hecho")+" ✓":T("1 min","1 min"))+"</span></button>";
+  var hs='<button class="pc-bub pb-h'+(hseen?" seen":"")+'" data-hsopen="1" style="--hc:'+hsCol(b)+'" aria-label="'+T("Stories","Historias")+(n?" · "+n:"")+'"><span class="pb-ring"><span class="pb-in">'+IC("news")+"</span>"+(n?'<span class="pb-cnt">'+n+"</span>":"")+'</span><span class="pb-lab">'+T("Stories","Historias")+'</span><span class="pb-sub">'+(hseen?T("Seen","Vistas"):T("Today's news","Noticias de hoy"))+"</span></button>";
+  return '<div class="pc-duo" role="group" aria-label="'+T("Today","Hoy")+'">'+mn+hs+"</div>"}
 function vMarkets(){
   var list=mList();
   if(!S.loaded||(S.db&&!S.marketsReady))return '<section class="mhero mwait" aria-busy="true"><div class="mh-in"><div class="mh-l"><h1>The market in plain words.</h1>'+heroIntro()+'<p class="mwhen">Loading the latest closing values…</p></div></div></section><div class="skel"></div><div class="skel"></div>';
