@@ -1435,7 +1435,14 @@ body.mn-on{overflow:hidden}
 .mn-a.hs .mn-in{position:relative;z-index:2;pointer-events:none}.mn-a.hs .mn-in button,.mn-a.hs .mn-in a{pointer-events:auto}
 .hs-tip{position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));text-align:center;font-size:12.5px;opacity:.7;pointer-events:none;margin:0}
 
+/* no flash of the page behind when moving inside a lesson or the reader (4 dic) */
+.lplayer.lp-still,.paperwrap.lp-still{animation:none!important}
 /* compact pass (4 dic): less padding, same content */
+.bh.bh-c{min-height:0!important;width:auto!important;margin:12px 0 14px!important;padding:12px 16px 10px!important;border-radius:20px;display:block;overflow:hidden}
+.bh.bh-c .bh-live{margin:0 0 8px;font-size:12.5px}
+.bh.bh-c .bh-strip{margin:0!important;padding:0!important;border:0!important;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+@media (max-width:600px){.bh.bh-c .bh-strip{display:flex;overflow-x:auto;scrollbar-width:none;margin:0 -16px!important;padding:0 16px!important}.bh.bh-c .bh-strip::-webkit-scrollbar{display:none}.bh.bh-c .bh-m{flex:0 0 auto;min-width:118px}.bh.bh-c{padding:10px 16px 10px!important;margin:8px 0 10px!important}}
+.bh.bh-c .bh-m{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin:0!important;min-height:0;padding:6px 8px!important;border:0!important;border-radius:12px;background:rgba(255,255,255,.06);text-align:left}
 body[data-view] .strip{padding:20px 20px 18px!important;margin:10px 0 14px;border-radius:24px;gap:8px}
 body[data-view] .strip h1{font-size:26px!important}
 body[data-view] .strip .facts,body[data-view] .strip>p{font-size:15px;line-height:1.4}
@@ -1458,6 +1465,15 @@ body[data-view] .strip .facts,body[data-view] .strip>p{font-size:15px;line-heigh
 .pc-tile{padding:12px;gap:3px}
 .pc-who{margin-top:14px;padding:12px 14px}
 .s17-chips button{min-height:38px;padding:6px 12px}
+
+/* readability pass (4 dic): full stock names, larger fine print */
+.s15-ai1{margin:6px 0 10px;padding:8px 12px;border-radius:14px;background:#EEF2FF;color:#2A3350;font-size:13.5px;line-height:1.45}
+.stk-n b{white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.2}
+@media (min-width:601px){.stk-list{grid-template-columns:repeat(auto-fill,minmax(440px,1fr))!important}}
+.stk-n small{white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.stk-t{font-size:.6rem!important;letter-spacing:0!important;padding:4px 3px!important;text-overflow:clip!important}
+.note,.pc-note,.stk .note{font-size:14px!important;line-height:1.45;color:#4A5468!important}
+.pc-l,.pc-ax{font-size:12.5px}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -1704,9 +1720,9 @@ function s15Card(b){
   var src=(b.source||{}).name;
   return '<button class="slip s15-card" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+(b.summary?'<p class="pc-sum">'+esc(pcLine(b))+"</p>":"")+numbersChip(b)+
     (matchWl(b)?'<p class="note">★ '+T("Matches your keywords: ","Coincide con tus palabras clave: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+
-    '<p class="s15-by">'+(src?T("Source: ","Fuente: ")+esc(src)+". ":"")+(b.private?"":s15Auto(b)?T("AI, no human review.","IA, sin revisión humana."):T("AI.","IA."))+"</p></button>";
+    '<p class="s15-by">'+(src?T("Source: ","Fuente: ")+esc(src)+". ":"")+(b.private||s15Auto(b)?"":T("Reviewed by a person.","Revisada por una persona."))+"</p></button>";
 }
-function s15Row(b){return '<button class="s15-row" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b,b.private?"":s15Auto(b)?T("AI, no human review","IA, sin revisión humana"):T("AI","IA"))+"<strong>"+esc(b.title)+"</strong>"+numbersChip(b)+(matchWl(b)?'<span class="note">★ '+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</span>":"")+"</button>"}
+function s15Row(b){return '<button class="s15-row" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b,b.private||s15Auto(b)?"":T("Reviewed by a person","Revisada por una persona"))+"<strong>"+esc(b.title)+"</strong>"+numbersChip(b)+(matchWl(b)?'<span class="note">★ '+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</span>":"")+"</button>"}
 /* Reader's country: a choice kept in this browser only. Without one, the time zone decides, then the language. */
 function s15Country(){
   if(S.s15c)return S.s15c;
@@ -1915,7 +1931,7 @@ function vBriefing(){
   var intro=!S.heroIntro;if(intro)S.heroIntro=1;
   var live=heroLive(),ix=S.shownIds.indexOf(S.sel),n=S.shownIds.length;
   return (SP_BOLD?boldHero(intro):"")+'<div id="bh-next"></div><div class="strip s15-top"><h1>'+T("The news","Las noticias")+" <em>"+T("behind the numbers.","detrás de los números.")+'</em></h1><div class="facts">'+T("What happened, whom it affects and what is not known yet, with the source one click away.","Qué pasó, a quién afecta y qué falta por saber, con la fuente a un clic.")+"</div>"+(live?live+'<p class="note">'+T("Latest close of each market and its change from the previous one.","Último cierre de cada mercado y su cambio frente al anterior.")+"</p>":"")+statusLine()+"</div>"+
-    '<div class="desk'+(S.sel&&byId(S.sel)?" open":"")+'"><div class="rail">'+pick+'<details class="pc-ai s15-ai"><summary>'+T("Written by AI: what that means","Escritas por IA: qué quiere decir")+"</summary><p>"+T("AI writes every story from the cited source. Where it says “no human review”, nobody checked it before publishing.","Una IA escribe todas las noticias a partir de la fuente citada. Donde dice «sin revisión humana», nadie la revisó antes de publicarse.")+' <button class="linkish" data-view="method">'+T("How it works","Cómo funciona")+'</button> · <button class="linkish" data-s18go="corrections">'+T("Corrections","Correcciones")+"</button></p></details>"+topHtml+(S.loaded&&list.length?tools+body:"")+
+    '<div class="desk'+(S.sel&&byId(S.sel)?" open":"")+'"><div class="rail">'+pick+'<p class="s15-ai1"><b>'+T("Written by AI","Escritas por IA")+'.</b> '+T("From the cited source; no person reviews them before publishing unless marked “reviewed”. Errors are corrected in plain sight. ","A partir de la fuente citada; nadie las revisa antes de publicar, salvo las marcadas «revisada». Los errores se corrigen a la vista. ")+'<button class="linkish" data-view="method">'+T("How it works","Cómo funciona")+'</button></p>'+topHtml+(S.loaded&&list.length?tools+body:"")+
     (S.liveIds&&Object.keys(S.liveIds).length?'<p class="note"><a href="'+(S.lang==="en"?"en/brief/":"brief/")+'">'+T("All briefs","Todas las notas")+" →</a></p>":"")+"</div>"+
     '<div class="paperwrap"><div class="rd-bar s15-bar"><span class="rd-grab" aria-hidden="true"></span><button class="btn ghost back" id="back">← '+T("Back","Volver")+"</button>"+(ix<0?"":'<span class="rd-pos">'+(ix+1)+" / "+n+'</span><span class="rd-nav"><button class="btn ghost" data-rdstep="-1" aria-label="'+T("Previous story","Noticia anterior")+'"'+(ix<=0?" disabled":"")+'>‹</button><button class="btn ghost" data-rdstep="1" aria-label="'+T("Next story","Noticia siguiente")+'"'+(ix>=n-1?" disabled":"")+">›</button></span>")+"</div>"+paper(byId(S.sel))+"</div></div>"+weekBlock();
 }
@@ -2064,18 +2080,14 @@ function spark(m,w,h){
 /* Bold home (preview at /nuevo/): a full-screen night hero drawn from the board's own three-month lines. */
 var SP_BOLD=/\/nuevo\/?$/.test(location.pathname)||/[?&]bold=1/.test(location.search);
 function boldHero(intro){
-  var ids=["sp500","nasdaq","colcap","usdcop","brent","us10y","btc"],W=1200,H=520,lines=[];
-  ids.forEach(function(id,ix){var m=S.markets&&S.markets[id];if(!m||m.kind==="stat"||!m.series||m.series.length<10)return;var v=m.series.slice(-90).map(function(p){return p[1]}),lo=Math.min.apply(null,v),hi=Math.max.apply(null,v),r=hi-lo||1,band=H*0.62,top=H*0.08+ix*(H*0.035);
-    var d=v.map(function(x,i){return (i?"L":"M")+(i/(v.length-1)*W).toFixed(1)+" "+(top+band-(x-lo)/r*band).toFixed(1)}).join(" ");lines.push({id:id,d:d,hot:id==="usdcop"})});
-  var svg='<svg class="bh-lines" viewBox="0 0 '+W+" "+H+'" preserveAspectRatio="none" aria-hidden="true">'+lines.map(function(l,i){return '<path d="'+l.d+'" pathLength="1" class="'+(l.hot?"hot":"")+'" style="--i:'+i+'"/>'}).join("")+"</svg>";
-  var sh={usdcop:"TRM",colcap:"Colcap",sp500:"S&P 500",brent:"Brent"},strip=["usdcop","colcap","sp500","brent"].map(function(id){var m=S.markets&&S.markets[id];if(!m||!m.series||m.series.length<2)return"";var c=mChange(m,m.series.length-2);return '<button class="bh-m" data-market="'+id+'"><span>'+sh[id]+"</span><b>"+esc(mNum(mLast(m)[1],m))+'</b><em class="'+mDir(c.v)+'">'+esc(c.text)+"</em></button>"}).join("");
-  var lastIso="";Object.keys(S.markets||{}).forEach(function(k){var m=S.markets[k];if(m&&m.series&&m.series.length){var d=mLast(m)[0];if(d>lastIso)lastIso=d}});
+  /* Compact band (4 dic): the news list comes right after; markets follow the chosen country. */
+  var us=typeof s15Country==="function"&&s15Country()==="us";
+  var ids=us?["sp500","nasdaq","us10y","brent"]:["usdcop","colcap","sp500","brent"];
+  var sh={usdcop:T("Dollar (TRM)","Dólar (TRM)"),colcap:"Colcap",sp500:"S&P 500",nasdaq:"Nasdaq",us10y:T("10-yr bond","Bono 10 años"),brent:T("Oil (Brent)","Petróleo (Brent)")};
+  var strip=ids.map(function(id){var m=S.markets&&S.markets[id];if(!m||!m.series||m.series.length<2)return"";var c=mChange(m,m.series.length-2);return '<button class="bh-m" data-market="'+id+'"><span>'+sh[id]+"</span><b>"+esc(mNum(mLast(m)[1],m))+'</b><em class="'+mDir(c.v)+'">'+esc(c.text)+"</em></button>"}).join("");
+  var lastIso="";ids.forEach(function(k){var m=S.markets&&S.markets[k];if(m&&m.series&&m.series.length){var d=mLast(m)[0];if(d>lastIso)lastIso=d}});
   var last=lastIso?new Date(lastIso+"T12:00:00Z").toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{day:"numeric",month:"long",timeZone:"UTC"}):"";
-  return '<section class="bh'+(intro?" intro":"")+'" aria-label="SignalPoint"><div class="bh-bg">'+svg+'</div><div class="bh-grain" aria-hidden="true"></div>'+
-'<div class="bh-top"><p class="bh-live"><i></i>'+T("Last close ","Último cierre ")+esc(last)+'</p><p class="bh-key"><span class="k1"></span>'+T("The dollar in pesos","El dólar en pesos")+'<span class="k2"></span>'+T("Other markets on the board","Otros mercados del tablero")+"</p></div>"+
-    '<div class="bh-main"><h1 class="bh-h"><span class="hl"><span>'+T("The news","Las noticias")+'</span></span><span class="hl"><span class="bh-dim">'+T("behind the numbers.","detrás de los números.")+'</span></span></h1>'+
-    '<div class="bh-side"><p>'+T("Every move on the board, explained in plain words: who it affects, what history says, and what nobody knows yet.","Cada movimiento del tablero explicado en palabras simples: a quién afecta, qué dice la historia y qué no sabe nadie todavía.")+'</p><div class="bh-cta"><button class="bh-btn" data-bhgo="1">'+T("Read today’s news","Leer las noticias de hoy")+'</button><button class="bh-btn ghost" data-view="markets">'+T("See the board","Ver el tablero")+"</button></div></div></div>"+
-    '<div class="bh-strip">'+strip+"</div></section>";
+  return '<section class="bh bh-c" aria-label="'+T("Markets at the last close","Mercados al último cierre")+'"><p class="bh-live"><i></i>'+T("Last close ","Último cierre ")+esc(last)+" · "+T("change vs. the previous close","cambio frente al cierre anterior")+'</p><div class="bh-strip">'+strip+"</div></section>";
 }
 function heroLive(){
   var ids=["usdcop","colcap","sp500","brent"],SH={usdcop:"TRM",colcap:"Colcap",sp500:"S&P 500",brent:"Brent"},out=ids.map(function(id){var m=S.markets&&S.markets[id];if(!m||m.kind==="stat"||!m.series||m.series.length<2)return"";var c=mChange(m,m.series.length-2),d=mDir(c.v);
@@ -2305,7 +2317,7 @@ function pcNext(id){var tp=PC[s15Country()].topic[id];if(!tp)return null;var e=a
 function pcTile(id,f){var m=S.markets[id];m.id=id;var name=PC_NAME[id]?pcT(PC_NAME[id]):m.name,sub=PC_SUB[id]?'<i>'+esc(pcT(PC_SUB[id]))+"</i>":"",sel=S.pcPick&&S.msel===id?' aria-current="true"':"";
   if(m.kind==="stat"){var nx=pcNext(id);return '<button class="pc-tile" data-market="'+esc(id)+'"'+sel+'><span class="pc-n">'+esc(name)+sub+'</span><span class="pc-v'+(String(m.valueText).length>9?" long":"")+'">'+esc(m.valueText)+'</span><span class="pc-l">'+T("Figure as of ","Dato al ")+(s19Day(m.asOf))+"</span>"+(nx?'<span class="pc-nx">'+T("Next: ","Próximo dato: ")+"<b>"+(s19Day(nx))+"</b></span>":"")+'<span class="pc-pk">'+esc(pcT(PC_POCKET[id]))+"</span></button>"}
   var i0=pcIdx(m,f),c=pcChg(m,i0),n=m.series.length,d=pcChg(m,n-2);
-  return '<button class="pc-tile" data-market="'+esc(id)+'"'+sel+'><span class="pc-n">'+esc(name)+sub+'</span><span class="pc-v">'+esc(pcNum(mNum(mLast(m)[1],m)))+'</span><span class="pc-l">'+T("Since ","Desde el ")+(s19Day(f))+'</span><span class="pc-pill '+mDir(c.v)+'">'+esc(c.text)+"</span>"+pcSpark(m,i0,140,34)+'<span class="pc-ax"><span>'+(s19Day(f))+"</span><span>"+(s19Day(mLast(m)[0]))+'</span></span><span class="pc-l">'+T("Latest change: ","Último dato: ")+'<b class="'+mDir(d.v)+'">'+esc(d.text)+"</b></span>"+(m.live?"":'<span class="pc-l">'+T("Saved figure: the automatic update did not load.","Dato guardado: no cargó la actualización automática.")+"</span>")+'<span class="pc-pk">'+esc(pcT(PC_POCKET[id]))+"</span></button>"}
+  return '<button class="pc-tile" data-market="'+esc(id)+'"'+sel+'><span class="pc-n">'+esc(name)+sub+'</span><span class="pc-v">'+esc(pcNum(mNum(mLast(m)[1],m)))+'</span><span class="pc-l">'+T("Total since ","Acumulado desde el ")+(s19Day(f))+'</span><span class="pc-pill '+mDir(c.v)+'">'+esc(c.text)+"</span>"+pcSpark(m,i0,140,34)+'<span class="pc-ax"><span>'+(s19Day(f))+"</span><span>"+(s19Day(mLast(m)[0]))+'</span></span><span class="pc-l">'+T("Last day only (","Solo el último día (")+s19Day(mLast(m)[0])+"): "+'<b class="'+mDir(d.v)+'">'+esc(d.text)+"</b></span>"+(m.live?"":'<span class="pc-l">'+T("Saved figure: the automatic update did not load.","Dato guardado: no cargó la actualización automática.")+"</span>")+'<span class="pc-pk">'+esc(pcT(PC_POCKET[id]))+"</span></button>"}
 function pcLine(b){var s=String(b.summary||""),m=s.match(/^.*?[^A-Z]\.(?=\s+[A-ZÁÉÍÓÚÑ¿«"]|$)/);return m?m[0]:s}
 function pcLinks(news,ev){var e=ev&&ev[0],o="";
   o+='<button class="pc-lk" data-view="briefing"><small>'+T("News","Noticias")+(news?" · "+esc(s19Day(news.eventDate)):"")+"</small><b>"+(news?esc(news.title):T("Read the news","Ver las noticias"))+'</b><span aria-hidden="true">→</span></button>';
@@ -2316,7 +2328,7 @@ function pcHome(){
   if(S.pcPick&&PC[c].rows.indexOf(S.msel)<0)S.pcPick=false;
   if(h&&h.series&&f){h.id=PC[c].hero;var i=pcIdx(h,f),cl=mClause(h,i),up=cl.dir==="up";
     var why=h.id==="usdcop"?T("What you pay in dollars costs "+(up?"more":"less")+" in pesos than on "+s19Day(f)+".","Lo que pagas en dólares hoy cuesta "+(up?"más":"menos")+" en pesos que el "+s19Day(f)+"."):T("A typical US stock fund moved about the same.","Un fondo típico de acciones de EE. UU. se movió parecido.");
-    hl='<div class="pc-one pc-hero '+cl.dir+'">'+pcSpark(h,i,300,90).replace('class="pc-sp','class="pc-bgsp pc-sp')+'<p class="pc-k">'+T("In one sentence · ","En una frase · ")+T("from ","del ")+(s19Day(f))+T(" to "," al ")+(s19Day(mLast(h)[0]))+'</p><div class="pc-bign">'+(cl.dir==="up"?"+":cl.dir==="down"?"−":"")+esc(pcNum(cl.num))+'</div><p class="pc-h">'+esc(cl.lead)+esc(cl.tail||"")+'.</p><p class="pc-why">'+esc(why)+'</p></div>'}
+    hl='<div class="pc-one pc-hero '+cl.dir+'">'+pcSpark(h,i,300,90).replace('class="pc-sp','class="pc-bgsp pc-sp')+'<p class="pc-k">'+T("In one sentence · ","En una frase · ")+T("total change from ","cambio acumulado del ")+(s19Day(f))+T(" to "," al ")+(s19Day(mLast(h)[0]))+'</p><div class="pc-bign">'+(cl.dir==="up"?"+":cl.dir==="down"?"−":"")+esc(pcNum(cl.num))+'</div><p class="pc-h">'+esc(cl.lead)+esc(cl.tail||"")+'.</p><p class="pc-why">'+esc(why)+'</p></div>'}
   var news=all().filter(function(b){return !b.private&&s15In(b,c)})[0],nw="";
   if(news)nw='<p class="pc-sec">'+(c==="co"?T("The Colombia story","La noticia de Colombia"):T("The US story","La noticia de EE. UU."))+'</p><div class="pc-news"><button data-open="'+esc(news.id)+'"><span class="pc-d">'+(s19Day(news.eventDate))+"</span><b>"+esc(news.title)+'</b><span class="pc-sum">'+esc(pcLine(news))+'</span></button><p class="pc-l">'+esc((news.source||{}).name||"")+" · "+(news.private?"":T("Written by AI","Escrita por IA"))+'</p><details class="pc-ai"><summary>'+T("What does “written by AI” mean?","¿Qué quiere decir «escrita por IA»?")+"</summary><p>"+T("An AI writes each story from the source it cites. New stories go through an automatic check of most figures in the summary and a second AI. No person reviews each one before it is published, so the source is always one tap away. When we find an error, we correct it in the open, with its date.","Una IA escribe cada noticia a partir de la fuente que cita. Las nuevas pasan por una revisión automática de casi todas las cifras del resumen y por una segunda IA. Ninguna persona revisa cada una antes de publicarla; por eso la fuente está siempre a un toque. Si encontramos un error, lo corregimos a la vista y con fecha.")+' <button class="linkish" data-s18go="corrections">'+T("Corrections","Correcciones")+"</button></p></details></div>";
   var ev=aEvents().filter(function(e){return e.topic&&e.topic.cc===c&&e.due&&!e.approx&&dayDiff(e.due)>=0}),dt="";
@@ -3837,10 +3849,13 @@ function render(){
   document.body.dataset.view=S.view;
   var v={markets:vMarkets,briefing:vBriefing,checkpoints:vCheckpoints,exposure:vExposure,learn:vLearn,plans:vPlans,method:vMethod,account:vAccount}[S.view]();
   var keep=document.activeElement&&document.activeElement.id,pos=keep&&document.activeElement.selectionStart;
+  var lpWas=document.body.classList.contains("lp-open"),rdWas=document.body.classList.contains("rd-open");
   $("view").innerHTML=v;$("view").className="wrap"+(S.anim==="view"?" enter":S.anim==="paper"?" enter-paper":"");S.anim=null;
   if(keep&&$(keep)){$(keep).focus();try{$(keep).setSelectionRange(pos,pos)}catch(e){}}
   document.body.classList.toggle("lp-open",S.view==="learn"&&!!document.querySelector(".lplayer"));
   document.body.classList.toggle("rd-open",S.view==="briefing"&&!!document.querySelector(".desk.open")&&!window.matchMedia("(min-width:881px)").matches);
+  if(lpWas)[].forEach.call(document.querySelectorAll(".lplayer"),function(x){x.classList.add("lp-still")});
+  if(rdWas&&document.body.classList.contains("rd-open"))[].forEach.call(document.querySelectorAll(".desk.open .paperwrap"),function(x){x.classList.add("lp-still")});
   if($("tosign"))$("tosign").textContent=S.user?(S.plan==="pro"?"Pro account":"Account"):"Sign in";
   if($("s18-corr"))$("s18-corr").textContent=T("Corrections","Correcciones");
   document.querySelectorAll("nav button,.topro,.tosign").forEach(function(b){if(b.dataset.view===S.view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
