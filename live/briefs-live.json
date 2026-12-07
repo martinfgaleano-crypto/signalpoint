@@ -1,6 +1,228 @@
 {
  "briefs": [
   {
+   "id": "2026-12-07-banrep-s-villar-says-minimum-wage-rise-must-exce",
+   "title": "BanRep's Villar says minimum wage rise must exceed inflation; rate cuts possible in H2 2027",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/banco-de-la-republica-se-destapa-revela-de-cuanto-debe-ser-el-aumento-del-salario-minimo-y-cuando-bajarian-las-tasas-de-interes/"
+   },
+   "summary": "In an interview with El Colombiano, Banco de la República governor Leonardo Villar declined to give a specific figure for the 2027 minimum wage increase. He said it must exceed observed inflation, which he said was 6.3% and possibly somewhat higher by year-end, and must take into account productivity, formal employment and price risks. He said that if inflation keeps moderating in the first half of 2027, rate cuts could be considered in the second half, with no commitment from the board. The policy rate is 12.25% and the next board decision is scheduled for December 18.",
+   "actors": [
+    {
+     "name": "Minimum-wage workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Villar says the increase must exceed inflation, which would support purchasing power, but he also warns against pass-through to prices and risks to formalization."
+    },
+    {
+     "name": "Employers and formal employment",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Business proposals of 8% to 9.5% and the Consejo Gremial's 7% reference sit far from union demands, and Villar flags formalization as a constraint."
+    },
+    {
+     "name": "Households and firms with credit",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A policy rate of 12.25% keeps borrowing costs high, while possible cuts in H2 2027 depend on inflation moderating."
+    },
+    {
+     "name": "Public finances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Villar said the 2026 wage increase raised state obligations, particularly pension payments, at a time of pressure on public finances."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República board decision on the policy rate, currently 12.25%",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's official statement after the December 18 meeting."
+    },
+    {
+     "text": "Outcome of the 2027 minimum wage negotiation, which began on November 18, against the 7% to 9.5% employer references and the unions' double-digit demand",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official announcement or decree and compare the percentage with inflation at 6.3%."
+    },
+    {
+     "text": "Core inflation and medium-term inflation expectations in the first half of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE inflation releases and Banco de la República expectations surveys."
+    }
+   ],
+   "unknowns": [
+    "What increase will be agreed or decreed for the 2027 minimum wage?",
+    "Will inflation moderate enough in the first half of 2027 for the board to consider cuts?",
+    "How will El Niño and international conflicts affect food and energy prices?"
+   ],
+   "tags": [
+    "Banco de la República",
+    "minimum wage",
+    "interest rates",
+    "inflation",
+    "Colombia",
+    "Leonardo Villar"
+   ],
+   "es": {
+    "title": "Villar: el salario mínimo debe subir más que la inflación; recortes de tasas, posibles en 2S de 2027",
+    "summary": "En una entrevista con El Colombiano, el gerente del Banco de la República, Leonardo Villar, evitó dar una cifra concreta para el aumento del salario mínimo de 2027. Dijo que debe superar la inflación observada, que según él es de 6,3 % y posiblemente algo mayor al cierre del año, y que debe considerar la productividad, la formalización del empleo y los riesgos sobre los precios. Señaló que, si la inflación sigue moderándose en el primer semestre de 2027, podrían considerarse recortes de tasas en el segundo semestre, sin compromiso de la Junta Directiva. La tasa de política es de 12,25 % y la próxima decisión de la Junta está prevista para el 18 de diciembre.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "Villar afirma que el aumento debe superar la inflación, lo que apoyaría el poder adquisitivo, pero también advierte sobre el traslado a precios y los riesgos para la formalización."
+     },
+     {
+      "name": "Empleadores y empleo formal",
+      "reason": "Las propuestas empresariales de 8 % a 9,5 % y la referencia de 7 % del Consejo Gremial están lejos de lo que piden las centrales obreras, y Villar señala la formalización como una restricción."
+     },
+     {
+      "name": "Hogares y empresas con crédito",
+      "reason": "Una tasa de política de 12,25 % mantiene altos los costos de financiación, y los posibles recortes en el segundo semestre de 2027 dependen de que la inflación se modere."
+     },
+     {
+      "name": "Finanzas públicas",
+      "reason": "Villar dijo que el aumento de 2026 elevó obligaciones del Estado, en particular los pagos de pensiones, en un momento de presión sobre las finanzas públicas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Junta Directiva del Banco de la República sobre la tasa de política, hoy en 12,25 %",
+      "note": "Revisar el comunicado oficial del banco central tras la reunión del 18 de diciembre."
+     },
+     {
+      "text": "Resultado de la negociación del salario mínimo de 2027, iniciada el 18 de noviembre, frente a las referencias empresariales de 7 % a 9,5 % y la exigencia de dos dígitos de las centrales",
+      "note": "Revisar el anuncio oficial o el decreto y comparar el porcentaje con la inflación de 6,3 %."
+     },
+     {
+      "text": "Inflación básica y expectativas de inflación a mediano plazo en el primer semestre de 2027",
+      "note": "Consultar los reportes de inflación del DANE y las encuestas de expectativas del Banco de la República."
+     }
+    ],
+    "unknowns": [
+     "¿Qué aumento se acordará o decretará para el salario mínimo de 2027?",
+     "¿Se moderará la inflación lo suficiente en el primer semestre de 2027 para que la Junta considere recortes?",
+     "¿Cómo afectarán el fenómeno de El Niño y los conflictos internacionales los precios de alimentos y energía?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t",
+   "title": "Citi survey sees Colombia's rate held at 12.25% through 2026 and 2026 GDP growth at 2.1%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-06",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/crecimiento-economico-de-colombia-se-moderaria-y-el-banrep-mantendria-las-tasas-inalteradas-lo-que-queda-del-ano/"
+   },
+   "summary": "Citi's November expectations survey shows analysts now expect the Banco de la República to hold its policy rate at 12.25% through the end of 2026, compared with 12.50% expected in October. Citi projects the rate at 11.25% at the end of 2027, while the BanRep survey and Fedesarrollo see possible hikes of up to 50 basis points in early 2027. Citi's median inflation forecast for end-2026 is 6.79% (from 6.81%) and for end-2027 is 5.32% (from 5.22%). Citi forecasts GDP growth of 2.1% for 2026 and 2.0% for 2027, while Fedesarrollo cut its forecasts to 2.3% and 2.2%.",
+   "actors": [
+    {
+     "name": "Colombian borrowers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The article says a stable 12.25% rate eases pressure on borrowing costs through year-end, though restrictive policy is expected to persist."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation expectations remain above the 2%–4% target range through 2027, which per the survey supports a cautious, restrictive stance."
+    },
+    {
+     "name": "Colombian economic activity",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Analysts trimmed growth forecasts for 2026 and 2027, and DANE reported Q3 growth of only 0.5% year over year."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República's next policy rate decision, to see whether it keeps the rate at 12.25%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's policy statement after its next board meeting."
+    },
+    {
+     "text": "December 2026 CPI inflation versus the 6.70%–6.78% expected by the BanRep survey and Fedesarrollo",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the DANE inflation release with the survey medians cited."
+    },
+    {
+     "text": "Next Citi expectations survey for changes in 2027 rate and GDP forecasts",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the new survey's 2027 rate (11.25%) and GDP (2.0%) forecasts with the November values."
+    }
+   ],
+   "unknowns": [
+    "Will the BanRep hike in early 2027, as some surveys project, or hold as Citi expects?",
+    "Will inflation expectations for 2027 keep rising above the 5.32% median?",
+    "Is the Q3 slowdown to 0.5% year over year a one-off or the start of a longer slowdown?"
+   ],
+   "tags": [
+    "Colombia",
+    "BanRep",
+    "interest rates",
+    "inflation",
+    "GDP",
+    "Citi survey"
+   ],
+   "es": {
+    "title": "Encuesta de Citi: analistas prevén tasa del BanRep estable en 12,25 % en 2026 y PIB de 2,1 %",
+    "summary": "La encuesta de expectativas de noviembre de Citi muestra que los analistas ahora esperan que el Banco de la República mantenga su tasa de política en 12,25 % hasta fin de 2026, frente al 12,50 % que esperaban en octubre. Citi proyecta la tasa en 11,25 % al cierre de 2027, mientras que la encuesta del BanRep y Fedesarrollo ven posibles alzas de hasta 50 puntos básicos a comienzos de 2027. La mediana de inflación de Citi para fin de 2026 es 6,79 % (desde 6,81 %) y para fin de 2027 es 5,32 % (desde 5,22 %). Citi proyecta un crecimiento del PIB de 2,1 % para 2026 y 2,0 % para 2027, mientras que Fedesarrollo recortó sus previsiones a 2,3 % y 2,2 %.",
+    "actors": [
+     {
+      "name": "Deudores en Colombia",
+      "reason": "El artículo indica que una tasa estable en 12,25 % alivia la presión sobre el costo del endeudamiento hasta fin de año, aunque se espera que la política restrictiva persista."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Las expectativas de inflación siguen por encima del rango meta de 2 % a 4 % durante 2027, lo que según la encuesta respalda una postura cauta y restrictiva."
+     },
+     {
+      "name": "Actividad económica de Colombia",
+      "reason": "Los analistas recortaron sus proyecciones de crecimiento para 2026 y 2027, y el DANE reportó un crecimiento de solo 0,5 % anual en el tercer trimestre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Próxima decisión de tasa del Banco de la República, para ver si mantiene la tasa en 12,25 %",
+      "note": "Revisar el comunicado de política monetaria tras la próxima reunión de la junta."
+     },
+     {
+      "text": "Inflación (IPC) de diciembre de 2026 frente al 6,70 %–6,78 % esperado por la encuesta del BanRep y Fedesarrollo",
+      "note": "Comparar el dato de inflación del DANE con las medianas de las encuestas citadas."
+     },
+     {
+      "text": "Próxima encuesta de expectativas de Citi, para ver cambios en las proyecciones de tasa y PIB de 2027",
+      "note": "Comparar las proyecciones de tasa (11,25 %) y PIB (2,0 %) para 2027 con las de noviembre."
+     }
+    ],
+    "unknowns": [
+     "¿Subirá el BanRep las tasas a comienzos de 2027, como proyectan algunas encuestas, o las mantendrá como espera Citi?",
+     "¿Seguirán subiendo las expectativas de inflación para 2027 por encima de la mediana de 5,32 %?",
+     "¿Es la desaceleración a 0,5 % anual en el tercer trimestre un hecho aislado o el inicio de una moderación más prolongada?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000",
    "title": "US payrolls fell 6,000 in November versus 86,000 gain expected; jobless rate 4%",
    "category": "Macro data",
@@ -551,122 +773,6 @@
    }
   },
   {
-   "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
-   "title": "Markets await eurozone November CPI as traders price in Fed and ECB rate hikes",
-   "category": "Macro data",
-   "region": "Eurozone / US / Global",
-   "eventDate": "2026-12-01",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/premercado-inversores-atentos-a-ipc-de-eurozona-mientras-anticipan-subida-de-tasas-de-la-fed/"
-   },
-   "summary": "Most Asian stocks rose on Tuesday, led by technology, with the Kospi up 2.8% and Taiwan's weighted index up 2.1%. Economists expect eurozone headline inflation for November to ease to 3.8% year on year from 4% in October, with core steady at 2.6%. According to the report, money markets price another ECB hike on December 17, and traders see a Fed hike on December 9 as practically certain, with CME FedWatch showing about an 8% chance of a half-point move. Brent futures rose 1.1% to US$91.40 a barrel and WTI rose 1.1% to US$83.27.",
-   "actors": [
-    {
-     "name": "European equities (Stoxx 600)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Stocks opened December higher, but the inflation print and the expected ECB hike could shift short-term rate expectations."
-    },
-    {
-     "name": "Technology sector",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The source says a longer period of higher rates hits debt-financed tech expansion especially hard, even as chip demand lifted Asian tech shares."
-    },
-    {
-     "name": "South Korean exporters",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "November exports reached a record US$121,600 million, with semiconductor shipments up 259% to US$62,980 million."
-    },
-    {
-     "name": "Oil market participants",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Renewed attacks on ships in the Strait of Hormuz raised supply concerns, while higher Gulf and Russian exports point to a surplus in the fourth quarter."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Eurozone preliminary November CPI release versus the expected 3.8% headline and 2.6% core",
-     "due": "2026-12-01",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the Eurostat flash estimate with the consensus cited in the source."
-    },
-    {
-     "text": "US November jobs report, forecast at 90,000 new jobs with unemployment at 4.1%",
-     "due": "2026-12-04",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the BLS release against the forecast and the 165,000 gain in October."
-    },
-    {
-     "text": "Fed policy decision on December 9 and ECB meeting on December 17",
-     "due": "2026-12-09",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the official decisions with the hikes that markets are pricing, per the source."
-    }
-   ],
-   "unknowns": [
-    "Will the eurozone flash CPI match the 3.8% headline and 2.6% core expectations?",
-    "How large will the Fed move be on December 9, given the roughly 8% odds of a half-point hike?",
-    "Will Hormuz shipping attacks outweigh the expected fourth-quarter oil surplus?"
-   ],
-   "tags": [
-    "eurozone CPI",
-    "Fed",
-    "ECB",
-    "Brent",
-    "semiconductors",
-    "premarket"
-   ],
-   "es": {
-    "title": "Mercados atentos al IPC de la eurozona mientras descuentan alzas de tasas de la Fed y el BCE",
-    "summary": "La mayoría de las bolsas asiáticas subieron el martes, lideradas por la tecnología: el Kospi avanzó 2,8 % y el Índice Ponderado de Taiwán 2,1 %. Los economistas esperan que la inflación general de la eurozona en noviembre se modere a 3,8 % interanual desde 4 % en octubre, con la subyacente estable en 2,6 %. Según la nota, los mercados monetarios descuentan otra subida del BCE el 17 de diciembre y los operadores ven prácticamente segura una subida de la Fed el 9 de diciembre, con FedWatch de CME mostrando cerca de 8 % de probabilidad de un aumento de medio punto. Los futuros del Brent subían 1,1 % hasta US$91,40 por barril y los del WTI 1,1 % hasta US$83,27.",
-    "actors": [
-     {
-      "name": "Bolsas europeas (Stoxx 600)",
-      "reason": "Las acciones abrieron diciembre al alza, pero el dato de inflación y la subida esperada del BCE podrían cambiar las expectativas de tasas a corto plazo."
-     },
-     {
-      "name": "Sector tecnológico",
-      "reason": "La fuente indica que un periodo más largo de tasas altas golpea con especial dureza la expansión tecnológica financiada con deuda, aunque la demanda de chips impulsó las acciones tecnológicas asiáticas."
-     },
-     {
-      "name": "Exportadores surcoreanos",
-      "reason": "Las exportaciones de noviembre alcanzaron un récord de US$121.600 millones, con envíos de semiconductores que subieron 259 % hasta US$62.980 millones."
-     },
-     {
-      "name": "Participantes del mercado petrolero",
-      "reason": "Los nuevos ataques a buques en el estrecho de Ormuz elevaron las preocupaciones de suministro, mientras que mayores exportaciones del Golfo y de Rusia apuntan a un excedente en el cuarto trimestre."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Publicación del IPC preliminar de noviembre de la eurozona frente a lo esperado: 3,8 % general y 2,6 % subyacente",
-      "note": "Comparar la estimación preliminar de Eurostat con el consenso citado en la fuente."
-     },
-     {
-      "text": "Informe de empleo de EE. UU. de noviembre, con pronóstico de 90.000 empleos adicionales y desempleo de 4,1 %",
-      "note": "Revisar la publicación del BLS frente al pronóstico y al aumento de 165.000 en octubre."
-     },
-     {
-      "text": "Decisión de la Fed el 9 de diciembre y reunión del BCE el 17 de diciembre",
-      "note": "Comparar las decisiones oficiales con las subidas que descuentan los mercados, según la fuente."
-     }
-    ],
-    "unknowns": [
-     "¿El IPC preliminar de la eurozona coincidirá con lo esperado: 3,8 % general y 2,6 % subyacente?",
-     "¿De qué tamaño será el movimiento de la Fed el 9 de diciembre, dada la probabilidad cercana a 8 % de un alza de medio punto?",
-     "¿Los ataques a buques en Ormuz pesarán más que el excedente de petróleo previsto para el cuarto trimestre?"
-    ]
-   }
-  },
-  {
    "id": "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi",
    "title": "Fed Board finalizes rule letting banks and credit unions use intermediaries on FedNow",
    "category": "Regulation",
@@ -864,122 +970,6 @@
      "¿Cuánto del aumento esperado de la inflación subyacente depende del petróleo y del yen frente a la demanda interna?",
      "¿Subirá el BOJ las tasas por encima de 1,5 % después de diciembre y en qué plazo?",
      "¿Cómo influirán los subsidios del gobierno en los precios al consumidor en adelante?"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
-   "title": "Asian and European stocks rise as AI shares rebound; Brent up 1.1% to US$97.66",
-   "category": "Other",
-   "region": "Global",
-   "eventDate": "2026-11-27",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/premercado-mercados-suben-ante-recuperacion-del-sector-de-ia-petroleo-repunta-y-europa-espera-datos-clave/"
-   },
-   "summary": "Most Asian markets rose on Friday, with China's CSI 300 up 3.5% and South Korea's Kospi up 4.1%, after China's State Council pledged more capital-market support and AI-related tech stocks recovered. The Stoxx 600 was up 0.9% in the morning session but was still on course for a 1.5% monthly decline in November, while European bond yields rose after ECB minutes with a hawkish tone. Brent futures rose 1.1% to US$97.66 and WTI gained 2.7% to US$85.97, as reported attacks on Saudi energy infrastructure and shipping near the Strait of Hormuz fueled supply concerns. Spot gold rose 3% to US$3,672.19. Tokyo core inflation reached 2.9% in November, up from 2.6% in October.",
-   "actors": [
-    {
-     "name": "Chinese equity market",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "The State Council pledged additional capital-market policies and state-backed investor support, and exchanges are cutting the minimum margin for leveraged share purchases from 100% to 80%."
-    },
-    {
-     "name": "AI and tech-sector stocks",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Shares rebounded on Friday, but the source says doubts persist over whether debt-financed AI spending is sustainable as interest rates rise."
-    },
-    {
-     "name": "European bond investors",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Yields rose, especially at short maturities, after ECB minutes pointed to a restrictive tone and traders priced in more rate hikes."
-    },
-    {
-     "name": "Crude oil market",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Prices rose on concerns that escalating Middle East hostilities could disrupt the recovery of regional crude supplies, but the source gives no confirmed supply impact."
-    }
-   ],
-   "watch": [
-    {
-     "text": "France's November CPI and the final eurozone consumer confidence reading for November, both scheduled for Friday.",
-     "due": "2026-11-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the published figures with the market reaction in European rates and equities."
-    },
-    {
-     "text": "Entry into force of the lower minimum margin requirement (80%) for leveraged share purchases on the Shanghai, Shenzhen and Beijing exchanges.",
-     "due": "2026-11-30",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check exchange notices and Chinese equity market moves after the change takes effect."
-    },
-    {
-     "text": "Whether the Bank of Japan moves toward a rate hike in December, as Tokyo inflation data reinforced expectations.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review Bank of Japan statements and its December meeting outcome."
-    }
-   ],
-   "unknowns": [
-    "What the scope and timing of China's additional capital-market support will be, since officials gave no details.",
-    "Whether the rebound in AI-related stocks will hold after a month of heavy losses.",
-    "How far the reported attacks on Saudi energy infrastructure and Hormuz shipping will affect actual crude supplies."
-   ],
-   "tags": [
-    "markets",
-    "AI stocks",
-    "China",
-    "ECB",
-    "oil",
-    "gold"
-   ],
-   "es": {
-    "title": "Bolsas de Asia y Europa suben con el rebote de acciones de IA; el Brent sube 1,1 % hasta US$97,66",
-    "summary": "La mayoría de los mercados asiáticos subieron el viernes: el CSI 300 de China avanzó 3,5 % y el Kospi de Corea del Sur 4,1 %, tras el compromiso del Consejo de Estado chino de ofrecer más apoyo a los mercados de capitales y la recuperación de las acciones tecnológicas ligadas a la IA. El Stoxx 600 subía 0,9 % en la sesión matinal, aunque seguía en camino de una caída mensual de 1,5 % en noviembre, mientras los rendimientos de los bonos europeos subían tras unas actas del BCE de tono restrictivo. Los futuros del Brent subieron 1,1 % hasta US$97,66 y el WTI ganó 2,7 % hasta US$85,97, en medio de ataques reportados contra infraestructura energética saudí y el tráfico marítimo cerca del estrecho de Ormuz. El oro al contado subió 3 % hasta US$3.672,19. La inflación subyacente de Tokio en noviembre llegó a 2,9 %, frente a 2,6 % en octubre.",
-    "actors": [
-     {
-      "name": "Mercado accionario chino",
-      "reason": "El Consejo de Estado prometió políticas adicionales en los mercados de capitales y apoyo de inversores respaldados por el Estado, y las bolsas reducirán el margen mínimo para compras apalancadas de acciones de 100 % a 80 %."
-     },
-     {
-      "name": "Acciones de IA y del sector tecnológico",
-      "reason": "Las acciones rebotaron el viernes, pero la fuente indica que persisten las dudas sobre si el gasto en IA financiado con deuda es sostenible a medida que suben los tipos de interés."
-     },
-     {
-      "name": "Inversores en bonos europeos",
-      "reason": "Los rendimientos subieron, sobre todo en los plazos cortos, tras unas actas del BCE de tono restrictivo, y los traders descontaron más alzas de tipos."
-     },
-     {
-      "name": "Mercado de petróleo crudo",
-      "reason": "Los precios subieron por la preocupación de que la escalada de hostilidades en Oriente Medio interrumpa la recuperación del suministro regional de crudo, pero la fuente no confirma un impacto real en la oferta."
-     }
-    ],
-    "watch": [
-     {
-      "text": "IPC de noviembre de Francia y lectura final de la confianza del consumidor de la eurozona para noviembre, ambos programados para el viernes.",
-      "note": "Comparar las cifras publicadas con la reacción de los mercados europeos de tasas y acciones."
-     },
-     {
-      "text": "Entrada en vigor del menor requisito mínimo de margen (80 %) para compras apalancadas de acciones en las bolsas de Shanghái, Shenzhen y Pekín.",
-      "note": "Revisar los avisos de las bolsas y el comportamiento del mercado accionario chino tras el cambio."
-     },
-     {
-      "text": "Si el Banco de Japón avanza hacia una subida de tipos en diciembre, como refuerzan los datos de inflación de Tokio.",
-      "note": "Revisar los comunicados del Banco de Japón y el resultado de su reunión de diciembre."
-     }
-    ],
-    "unknowns": [
-     "Cuál será el alcance y el calendario del apoyo adicional de China a los mercados de capitales, ya que los funcionarios no dieron detalles.",
-     "Si el rebote de las acciones ligadas a la IA se sostendrá tras un mes de fuertes pérdidas.",
-     "Hasta qué punto los ataques reportados contra infraestructura energética saudí y el tráfico en Ormuz afectarán el suministro real de crudo."
     ]
    }
   },
@@ -1318,122 +1308,6 @@
      "Cuánto más tendrá que subir tasas la Fed en 2027 para llevar la inflación de nuevo a 2 %.",
      "Si los efectos de los aranceles y de los choques de oferta se están arraigando en el resto de la economía.",
      "Cómo afectará la nueva ronda de aranceles a los precios y a los flujos comerciales."
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
-   "title": "Dollar opens at COP 3,534 in Colombia in Next Day session on US Thanksgiving holiday",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-11-26",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-a-la-baja-en-3-534-en-jornada-next-day-por-el-festivo-de-accion-de-gracias-en-ee-uu/"
-   },
-   "summary": "Colombia's FX market traded Next Day on Thursday, with no local spot trading, because of the US Thanksgiving holiday. The dollar opened at COP 3,534, down COP 21 from yesterday's close of COP 3,555, after a sharp pullback from resistance near COP 3,700. The DXY index reached the 104.4 technical target and began a moderate correction, per the report. Brent rose 0.36% to around US$91 a barrel, extending a rebound of almost 6% over the previous two sessions.",
-   "actors": [
-    {
-     "name": "Colombian peso market",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The peso gained on the dollar's pullback, but liquidity is limited to Next Day operations while the spot market is closed."
-    },
-    {
-     "name": "Brazilian real and Mexican peso",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The dollar remains close to its 52-week highs against both currencies despite the global pause, according to the source."
-    },
-    {
-     "name": "Oil-market participants",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Renewed attacks on ships and energy infrastructure threaten to slow the normalization of Gulf shipments and sustain a risk premium on supply."
-    },
-    {
-     "name": "Colombian minimum wage negotiations",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "DANE's Q3 2026 total factor productivity data is a central input in the talks on the 2027 minimum wage."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the dollar holds below COP 3,700 resistance when local spot trading resumes",
-     "due": "2026-11-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the first spot session's opening and closing rates with the COP 3,534 Next Day open."
-    },
-    {
-     "text": "Brent direction around US$91 amid reported attacks near the Strait of Hormuz and Saudi Arabia",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Brent quotes and UK Maritime Trade Operations updates on vessel incidents."
-    },
-    {
-     "text": "Use of DANE's productivity data in the 2027 minimum wage talks",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow official statements from the minimum wage negotiating table."
-    }
-   ],
-   "unknowns": [
-    "How much of the dollar's pullback reflects thin holiday liquidity rather than a lasting shift?",
-    "Will attacks on shipping and energy infrastructure disrupt Gulf oil supplies further?",
-    "How will the less disruptive US tariff proposals affect emerging-market currencies?"
-   ],
-   "tags": [
-    "Colombian peso",
-    "Next Day",
-    "DXY",
-    "Brent",
-    "DANE",
-    "tariffs"
-   ],
-   "es": {
-    "title": "Dólar en Colombia abre en $3.534 en jornada Next Day por el festivo de Acción de Gracias en EE. UU.",
-    "summary": "El mercado cambiario colombiano operó este jueves bajo la modalidad Next Day, sin negociación en el spot local, por el Día de Acción de Gracias en Estados Unidos. El dólar abrió en $3.534, con un retroceso de $21 frente al cierre de ayer de $3.555, tras una fuerte corrección desde la resistencia cercana a $3.700. El índice DXY alcanzó el objetivo técnico de 104,4 puntos e inició una corrección moderada, según el reporte. El Brent subió 0,36 % hasta cerca de US$91 por barril, extendiendo un rebote de casi 6 % en las dos sesiones anteriores.",
-    "actors": [
-     {
-      "name": "Mercado cambiario colombiano",
-      "reason": "El peso ganó terreno frente al dólar por el retroceso de la divisa, pero la liquidez se limita a operaciones Next Day mientras el spot está cerrado."
-     },
-     {
-      "name": "Real brasileño y peso mexicano",
-      "reason": "El dólar sigue cerca de sus máximos de 52 semanas frente a ambas monedas pese al respiro global, según la fuente."
-     },
-     {
-      "name": "Participantes del mercado petrolero",
-      "reason": "Los renovados ataques a embarcaciones e infraestructura energética amenazan con frenar la normalización de los envíos del Golfo y sostienen una prima de riesgo sobre el suministro."
-     },
-     {
-      "name": "Concertación del salario mínimo en Colombia",
-      "reason": "El dato de productividad total de los factores del tercer trimestre de 2026 del DANE es un insumo central en la discusión del salario mínimo de 2027."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si el dólar se mantiene por debajo de la resistencia de $3.700 cuando se reanude el spot local",
-      "note": "Comparar la apertura y el cierre de la primera sesión spot con la apertura Next Day de $3.534."
-     },
-     {
-      "text": "Dirección del Brent en torno a US$91 ante los ataques reportados cerca del Estrecho de Ormuz y en Arabia Saudí",
-      "note": "Revisar las cotizaciones del Brent y los reportes de UK Maritime Trade Operations sobre incidentes con buques."
-     },
-     {
-      "text": "Uso del dato de productividad del DANE en la concertación del salario mínimo de 2027",
-      "note": "Seguir los pronunciamientos oficiales de la mesa de concertación."
-     }
-    ],
-    "unknowns": [
-     "¿Qué parte del retroceso del dólar refleja la baja liquidez del festivo y no un cambio duradero?",
-     "¿Los ataques a embarcaciones e infraestructura energética afectarán más el suministro de crudo del Golfo?",
-     "¿Cómo influirán las propuestas arancelarias de EE. UU., menos disruptivas de lo temido, en las monedas emergentes?"
     ]
    }
   },
@@ -2304,122 +2178,6 @@
    }
   },
   {
-   "id": "2026-11-20-msci-colcap-falls-6-24-in-the-week-to-nov-20-and",
-   "title": "MSCI Colcap falls 6.24% in the week to Nov 20 and closes at 2,299.41 points",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-11-20",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/video-el-indice-msci-colcap-retrocede-624-en-su-acumulado-semanal/"
-   },
-   "summary": "The MSCI Colcap closed at 2,299.41 points on Nov 20, 2026, a weekly change of -6.24%, while the year-to-date change is +11.19%. Mineros fell 19.21%, ISA 15.33% and preferred Grupo Aval 12.61%, while Grupo Sura rose 7.15%, the best performer of the week. Weekly traded volume was COP 1.2 trillion, up 19.80% from COP 1 trillion the previous week. In its technical view, Valora Analitik places weekly resistance at 2,630 points and support at 2,240 points.",
-   "actors": [
-    {
-     "name": "Mineros",
-     "ticker": "MINEROS",
-     "impact": "adverse",
-     "reason": "The stock fell 19.21% over the week, the largest decline among Colcap constituents cited by the source."
-    },
-    {
-     "name": "ISA",
-     "ticker": "ISA",
-     "impact": "adverse",
-     "reason": "The shares dropped 15.33% in the weekly tally, the second-largest decline listed."
-    },
-    {
-     "name": "Grupo Aval (preferred)",
-     "ticker": "PFAVAL",
-     "impact": "adverse",
-     "reason": "The preferred shares lost 12.61% over the week, the third-largest decline listed."
-    },
-    {
-     "name": "Grupo Sura (ordinary)",
-     "ticker": "GRUPOSURA",
-     "impact": "favorable",
-     "reason": "The shares rose 7.15%, the best weekly performance, against a falling index."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the MSCI Colcap holds above the 2,240-point weekly support level cited by Valora Analitik at the next weekly close",
-     "due": "2026-11-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the Nov 27 weekly close published by the Bolsa de Valores de Colombia or Valora Analitik with 2,240."
-    },
-    {
-     "text": "Weekly traded volume in the Colcap relative to the COP 1.2 trillion recorded this week",
-     "due": "2026-11-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Valora Analitik's next weekly summary for accumulated volume and its change."
-    },
-    {
-     "text": "Whether the five biggest decliners (Mineros, ISA, PF Aval, El Cóndor, Cemargos) keep falling or recover",
-     "due": "2026-11-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review the next weekly ranking of Colcap gainers and decliners."
-    }
-   ],
-   "unknowns": [
-    "What caused the 6.24% weekly decline is not explained in the text.",
-    "Whether the higher traded volume reflects selling pressure or broader participation is not stated.",
-    "The reasons for the divergent moves of individual stocks, such as Grupo Sura rising, are not given."
-   ],
-   "tags": [
-    "MSCI Colcap",
-    "Bolsa de Colombia",
-    "weekly change",
-    "Mineros",
-    "ISA",
-    "Grupo Sura"
-   ],
-   "es": {
-    "title": "El MSCI Colcap cae 6,24 % en la semana al 20 de noviembre y cierra en 2.299,41 puntos",
-    "summary": "El MSCI Colcap cerró en 2.299,41 puntos el 20 de noviembre de 2026, con una variación semanal de -6,24 %, mientras que en lo corrido del año suma +11,19 %. Mineros cayó 19,21 %, ISA 15,33 % y Grupo Aval preferencial 12,61 %, mientras que Grupo Sura subió 7,15 %, el mejor desempeño de la semana. El volumen semanal negociado fue de $1,2 billones, un 19,80 % más que el billón de la semana anterior. En su análisis técnico, Valora Analitik ubica la resistencia semanal en 2.630 puntos y el soporte en 2.240 puntos.",
-    "actors": [
-     {
-      "name": "Mineros",
-      "reason": "La acción cayó 19,21 % en la semana, la mayor baja entre los componentes del Colcap citados por la fuente."
-     },
-     {
-      "name": "ISA",
-      "reason": "Los títulos descendieron 15,33 % en el balance semanal, la segunda mayor caída del listado."
-     },
-     {
-      "name": "Grupo Aval (preferencial)",
-      "reason": "Las acciones preferenciales perdieron 12,61 % en la semana, la tercera mayor caída del listado."
-     },
-     {
-      "name": "Grupo Sura (ordinaria)",
-      "reason": "Los títulos subieron 7,15 %, el mejor desempeño semanal, frente a un índice a la baja."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si el MSCI Colcap se mantiene por encima del soporte semanal de 2.240 puntos citado por Valora Analitik en el próximo cierre semanal",
-      "note": "Comparar el cierre semanal del 27 de noviembre publicado por la Bolsa de Valores de Colombia o Valora Analitik con 2.240."
-     },
-     {
-      "text": "El volumen semanal negociado del Colcap frente a los $1,2 billones registrados esta semana",
-      "note": "Revisar el próximo resumen semanal de Valora Analitik para ver el volumen acumulado y su variación."
-     },
-     {
-      "text": "Si las cinco mayores caídas (Mineros, ISA, PF Aval, El Cóndor, Cemargos) continúan bajando o se recuperan",
-      "note": "Revisar el próximo ranking semanal de alzas y bajas del Colcap."
-     }
-    ],
-    "unknowns": [
-     "El texto no explica qué causó la caída semanal de 6,24 %.",
-     "No se indica si el mayor volumen negociado refleja presión vendedora o mayor participación.",
-     "No se dan las razones de los movimientos dispares entre acciones, como el alza de Grupo Sura."
-    ]
-   }
-  },
-  {
    "id": "2026-11-23-bessent-softens-opposition-to-huang-s-return-at-",
    "title": "Bessent softens opposition to Huang's return at Nvidia, CNBC analysis says",
    "category": "Geopolitics",
@@ -3191,100 +2949,6 @@
    }
   },
   {
-   "id": "2026-11-18-fed-releases-minutes-of-the-october-27-28-2026-f",
-   "title": "Fed releases minutes of the October 27-28, 2026 FOMC meeting",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-11-18",
-   "evidence": "A",
-   "source": {
-    "name": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
-   },
-   "summary": "The Federal Reserve released the minutes of the Federal Open Market Committee meeting held on October 27-28, 2026, at 2:00 p.m. EST on November 18, 2026. The Fed says minutes for regularly scheduled meetings are generally published three weeks after the policy decision. It also says the descriptions of economic and financial conditions are based solely on information available to the Committee at the time of the meeting. The press release text provided does not include the content of the minutes.",
-   "actors": [
-    {
-     "name": "Federal Open Market Committee",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The minutes document the Committee's October meeting, but the release text gives no details on discussions or decisions."
-    },
-    {
-     "name": "US financial market participants",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The minutes may inform views on the policy outlook, but their content is not in the text provided."
-    },
-    {
-     "name": "Analysts of Fed policy",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "They can review the full HTML or PDF minutes, which the release links, to assess the Committee's discussion."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Review of the full minutes (HTML or PDF) for the Committee's assessment of economic conditions and policy",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Read the minutes linked from the Federal Reserve press release and compare them with the October policy statement."
-    },
-    {
-     "text": "Public comments by Fed officials after the minutes release",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check official Federal Reserve speeches and statements published after November 18, 2026."
-    }
-   ],
-   "unknowns": [
-    "What did the minutes say about the policy outlook and the Committee's views on the economy?",
-    "Did participants express differing views at the October 27-28 meeting?",
-    "How did financial markets react to the release?"
-   ],
-   "tags": [
-    "Fed",
-    "FOMC",
-    "minutes",
-    "monetary policy",
-    "United States"
-   ],
-   "es": {
-    "title": "La Fed publica las actas de la reunión del FOMC del 27 y 28 de octubre de 2026",
-    "summary": "La Reserva Federal publicó, a las 2:00 p. m. (hora del este) del 18 de noviembre de 2026, las actas de la reunión del Comité Federal de Mercado Abierto realizada el 27 y 28 de octubre de 2026. La Fed indica que las actas de las reuniones ordinarias se publican, por lo general, tres semanas después de la decisión de política. También señala que las descripciones de las condiciones económicas y financieras se basan únicamente en la información disponible para el Comité en el momento de la reunión. El texto del comunicado no incluye el contenido de las actas.",
-    "actors": [
-     {
-      "name": "Comité Federal de Mercado Abierto",
-      "reason": "Las actas documentan la reunión de octubre del Comité, pero el comunicado no da detalles sobre las discusiones ni las decisiones."
-     },
-     {
-      "name": "Participantes de los mercados financieros de EE. UU.",
-      "reason": "Las actas pueden orientar la visión sobre la política monetaria, pero su contenido no está en el texto disponible."
-     },
-     {
-      "name": "Analistas de la política de la Fed",
-      "reason": "Pueden revisar las actas completas en HTML o PDF, enlazadas en el comunicado, para evaluar la discusión del Comité."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Revisión de las actas completas (HTML o PDF) para conocer la evaluación del Comité sobre la economía y la política",
-      "note": "Leer las actas enlazadas en el comunicado de la Reserva Federal y compararlas con el comunicado de política de octubre."
-     },
-     {
-      "text": "Comentarios públicos de funcionarios de la Fed después de la publicación de las actas",
-      "note": "Consultar los discursos y declaraciones oficiales de la Reserva Federal publicados después del 18 de noviembre de 2026."
-     }
-    ],
-    "unknowns": [
-     "¿Qué dijeron las actas sobre la perspectiva de política y la visión del Comité sobre la economía?",
-     "¿Los participantes expresaron opiniones divergentes en la reunión del 27 y 28 de octubre?",
-     "¿Cómo reaccionaron los mercados financieros a la publicación?"
-    ]
-   }
-  },
-  {
    "id": "2026-11-17-grupo-argos-ceo-outlines-partial-cementos-argos-",
    "title": "Grupo Argos CEO outlines partial Cementos Argos stake sale, to keep about 51.5%",
    "category": "Corporate",
@@ -3387,207 +3051,6 @@
      "A qué precio y mediante qué mecanismo se venderían las acciones.",
      "Si cumplir el requisito de flotante bastará para que MSCI incluya a Cementos Argos en el índice Standard.",
      "Qué tamaño y calendario definitivos tendrá la venta, dada la referencia del CEO al cierre del primer trimestre de 2027."
-    ]
-   }
-  },
-  {
-   "id": "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
-   "title": "Colombia's October usury cap: 28.59% for ordinary consumer loans, 66.66% for low-amount ones",
-   "category": "Regulation",
-   "region": "Colombia",
-   "eventDate": "2026-11-17",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/tasa-de-usura-en-colombia-asi-puede-saber-si-le-cobran-intereses-por-encima-del-limite-legal/"
-   },
-   "summary": "Citing Superintendencia Financiera de Colombia figures relayed by the university IBERO, Valora Analitik reports that the usury limit for October 2026 was 28.59% effective annual for ordinary consumer loans and 66.66% for low-amount consumer loans. The cap equals 1.5 times the current bank interest rate certified by the regulator, so a rate above 60% is not necessarily illegal if the loan qualifies as low-amount. As an illustration on a constant $1 million balance, 28.59% annual is roughly 2.12% monthly (about $21,200 in interest), while 66.66% is roughly 4.35% monthly (about $43,500). IBERO's Mauricio Sabogal advises checking the loan category, the effective annual rate, whether the rate is fixed or variable, and extra charges.",
-   "actors": [
-    {
-     "name": "Consumer borrowers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The cap limits the interest they can be charged, but a higher ceiling applies to low-amount loans, so the category determines the cost."
-    },
-    {
-     "name": "Banks and credit institutions",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The cap is a ceiling, so each lender may price below it according to its policies and the applicant's profile."
-    },
-    {
-     "name": "Lenders and apps offering small loans",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "A loan is not low-amount just because the sum is small, so the rate they may charge depends on meeting that category's requirements."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Next usury rate certified by the Superintendencia Financiera for each credit modality",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the regulator's published certification of the current bank interest rate and the resulting usury limit."
-    },
-    {
-     "text": "Whether the ordinary consumer and low-amount caps change from the October 2026 levels",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare future Superfinanciera figures with 28.59% and 66.66% effective annual."
-    }
-   ],
-   "unknowns": [
-    "What the usury limits are for months after October 2026?",
-    "What requirements exactly define a low-amount consumer loan?",
-    "How widely are rates close to the cap actually charged in the market?"
-   ],
-   "tags": [
-    "usury rate",
-    "Colombia",
-    "consumer credit",
-    "Superfinanciera",
-    "interest rates",
-    "household debt"
-   ],
-   "es": {
-    "title": "Tasa de usura en Colombia en octubre: 28,59 % en consumo ordinario y 66,66 % en bajo monto",
-    "summary": "Con cifras de la Superintendencia Financiera de Colombia citadas por la IBERO, Valora Analitik informa que el límite de usura para octubre de 2026 fue de 28,59 % efectivo anual para créditos de consumo ordinario y de 66,66 % para créditos de consumo de bajo monto. El tope equivale a 1,5 veces el interés bancario corriente que certifica la Superfinanciera, por lo que una tasa superior al 60 % no es necesariamente ilegal si el crédito califica como de bajo monto. A modo de ejemplo sobre un saldo constante de $1 millón, 28,59 % anual equivale a cerca de 2,12 % mensual (unos $21.200 de intereses) y 66,66 % a cerca de 4,35 % mensual (unos $43.500). Mauricio Sabogal, de la IBERO, recomienda revisar la modalidad del crédito, la tasa efectiva anual, si la tasa es fija o variable y los cobros adicionales.",
-    "actors": [
-     {
-      "name": "Usuarios de crédito de consumo",
-      "reason": "El tope limita los intereses que se les pueden cobrar, pero para los créditos de bajo monto rige un límite más alto, así que la modalidad determina el costo."
-     },
-     {
-      "name": "Bancos y establecimientos de crédito",
-      "reason": "El límite es un techo, por lo que cada entidad puede fijar una tasa menor según sus políticas y el perfil del solicitante."
-     },
-     {
-      "name": "Prestamistas y aplicaciones de préstamos pequeños",
-      "reason": "Un préstamo no es de bajo monto solo por ser pequeño, así que la tasa que pueden cobrar depende de cumplir los requisitos de esa categoría."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Próxima tasa de usura certificada por la Superintendencia Financiera para cada modalidad de crédito",
-      "note": "Revisar la certificación publicada por el regulador sobre el interés bancario corriente y el límite de usura resultante."
-     },
-     {
-      "text": "Si los topes de consumo ordinario y de bajo monto cambian frente a los niveles de octubre de 2026",
-      "note": "Comparar las futuras cifras de la Superfinanciera con 28,59 % y 66,66 % efectivo anual."
-     }
-    ],
-    "unknowns": [
-     "¿Cuáles serán los límites de usura en los meses posteriores a octubre de 2026?",
-     "¿Qué requisitos definen exactamente un crédito de consumo de bajo monto?",
-     "¿Qué tan frecuente es que el mercado cobre tasas cercanas al tope?"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
-   "title": "Colombian peso closes at COP 3,303.40 per dollar as DANE reports 0.5% Q3 GDP growth",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-11-17",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-a-la-baja-en-3-30340-tras-conocerse-debil-crecimiento-del-pib-en-colombia/"
-   },
-   "summary": "The dollar closed at COP 3,303.40 in Colombia's interbank market, down COP 12.16 from the prior close of COP 3,315.56, with an intraday range of COP 3,293 to COP 3,327.40. Trading volume was US$1,195.6 million, according to JP Tactical. DANE reported that GDP grew 0.5% year on year in July-September 2026, with mining and quarrying up 7.8% and growth of 2.1% over the first nine months. Globally, the DXY index fell 0.14% to 103.40, while Brent rose 0.75% to US$93.13 and WTI rose 0.60% to US$84.98.",
-   "actors": [
-    {
-     "name": "Colombian peso market",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The dollar eased slightly but stayed above COP 3,300 for a third session, so the local currency was only marginally stronger as weak growth data arrived."
-    },
-    {
-     "name": "Mining and quarrying sector",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "According to DANE, it led sector growth with a 7.8% annual expansion, supporting overall GDP in the third quarter."
-    },
-    {
-     "name": "TES government bond holders",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The 2028 yield fell to 12.300% while the 2033 and 2036 yields rose to 12.780% and 12.720%, and the Global X index lost 0.20%."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the dollar closes below COP 3,300 in upcoming sessions, relative to the support at COP 3,240 cited by JP Tactical.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check daily interbank closing rates published by Valora Analitik or the Colombian financial regulator."
-    },
-    {
-     "text": "Direction of Brent and WTI after the reported incidents in Oman and Bahrain.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare daily Brent and WTI closes with US$93.13 and US$84.98."
-    },
-    {
-     "text": "Whether the DXY holds near 103.40 after reaching 19-month highs.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check daily DXY closes in market data."
-    }
-   ],
-   "unknowns": [
-    "How much of the peso's move is attributable to the GDP data versus global dollar and oil moves?",
-    "Which non-mining sectors drove the slowdown to 0.5% annual growth?",
-    "How long will the Middle East incidents keep oil prices supported?"
-   ],
-   "tags": [
-    "USD/COP",
-    "Colombia GDP",
-    "DANE",
-    "DXY",
-    "Brent",
-    "TES"
-   ],
-   "es": {
-    "title": "Dólar en Colombia cierra en $3.303,40 tras PIB del tercer trimestre de 0,5 % anual según el DANE",
-    "summary": "El dólar cerró en $3.303,40 en el mercado interbancario colombiano, $12,16 menos que el cierre previo de $3.315,56, con un rango intradiario de $3.293 a $3.327,40. El monto negociado fue de US$1.195,6 millones, según JP Tactical. El DANE reportó que el PIB creció 0,5 % anual entre julio y septiembre de 2026, con minas y canteras en 7,8 % y un acumulado de 2,1 % en los primeros nueve meses. A nivel global, el índice DXY cedió 0,14 % hasta 103,40, mientras el Brent subió 0,75 % a US$93,13 y el WTI 0,60 % a US$84,98.",
-    "actors": [
-     {
-      "name": "Mercado cambiario colombiano",
-      "reason": "El dólar cedió levemente pero se mantuvo por encima de $3.300 por tercera jornada, por lo que el peso solo se fortaleció de forma marginal mientras llegaban datos débiles de crecimiento."
-     },
-     {
-      "name": "Sector de minas y canteras",
-      "reason": "Según el DANE, lideró el crecimiento sectorial con una expansión anual de 7,8 %, lo que respaldó el PIB del tercer trimestre."
-     },
-     {
-      "name": "Tenedores de TES",
-      "reason": "La tasa del TES 2028 bajó a 12,300 %, mientras las de 2033 y 2036 subieron a 12,780 % y 12,720 %, y el índice de Global X perdió 0,20 %."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si el dólar cierra por debajo de $3.300 en las próximas sesiones, frente al soporte de $3.240 citado por JP Tactical.",
-      "note": "Revisar los cierres diarios del mercado interbancario publicados por Valora Analitik o el regulador financiero colombiano."
-     },
-     {
-      "text": "Dirección del Brent y el WTI tras los incidentes reportados en Omán y Bahréin.",
-      "note": "Comparar los cierres diarios del Brent y el WTI con US$93,13 y US$84,98."
-     },
-     {
-      "text": "Si el DXY se mantiene cerca de 103,40 tras tocar máximos de 19 meses.",
-      "note": "Revisar los cierres diarios del DXY en datos de mercado."
-     }
-    ],
-    "unknowns": [
-     "¿Qué parte del movimiento del peso se debe a los datos del PIB y qué parte al dólar global y al petróleo?",
-     "¿Qué sectores distintos de la minería explicaron la desaceleración a un crecimiento anual de 0,5 %?",
-     "¿Cuánto tiempo seguirán los incidentes en Oriente Medio sosteniendo los precios del petróleo?"
     ]
    }
   },
@@ -3910,9 +3373,16 @@
    }
   }
  ],
- "updatedAt": "2026-12-04T19:53:32.166366+00:00",
+ "updatedAt": "2026-12-07T17:22:16.123847+00:00",
  "retracted": [
-  "2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-"
+  "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
+  "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
+  "2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-",
+  "2026-11-18-fed-releases-minutes-of-the-october-27-28-2026-f",
+  "2026-11-20-msci-colcap-falls-6-24-in-the-week-to-nov-20-and",
+  "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
+  "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
+  "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p"
  ],
  "insights": {
   "2026-11-16-fed-chair-warsh-convenes-ai-task-force-conferenc": {
@@ -4027,30 +3497,6 @@
     ]
    }
   },
-  "2026-11-20-msci-colcap-falls-6-24-in-the-week-to-nov-20-and": {
-   "tease": "The Colcap closed at 2,299.41 points on Nov 20, down 6.24% on the week, yet it is still up 11.19% year to date. The drop is sharp, but the year's gain remains positive. The source gives no cause for the fall, so this reads as a description of price action, not an explanation.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the index holds above the 2,240-point weekly support that Valora Analitik cites, the drop tends to look like a pause inside a positive year. If it closes below that level, the weekly picture tends to look weaker, with the 2,630-point resistance farther away. Higher volume could back either path."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 17,
-   "es": {
-    "tease": "El Colcap cerró en 2.299,41 puntos el 20 de noviembre, con una caída semanal de 6,24 %, pero todavía suma 11,19 % en lo corrido del año. La baja es fuerte, aunque la ganancia anual sigue siendo positiva. La fuente no da una causa de la caída, así que esto describe el movimiento de precios, no lo explica.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el índice se mantiene por encima del soporte semanal de 2.240 puntos que cita Valora Analitik, la caída tiende a verse como una pausa dentro de un año positivo. Si cierra por debajo de ese nivel, el panorama semanal tiende a verse más débil, con la resistencia de 2.630 puntos más lejos. Un mayor volumen podría respaldar cualquiera de los dos caminos."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-23-ecopetrol-reportedly-plans-to-sell-non-core-asse": {
    "tease": "Reports based on unnamed sources say Ecopetrol's new management wants to sell assets outside oil and gas and buy hydrocarbon assets over four years. That would point capital toward its core business. Nothing is official yet. The assets are not named, and it is not confirmed that the 51.4% ISA stake is part of the plan.",
    "first": {
@@ -4092,37 +3538,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el gasto público se mantiene cerca de su ritmo más lento, el crecimiento tiende a depender más de la demanda de los hogares, que ya pasó de 2,8 % a 1,7 %. Si las tasas de interés siguen altas, los sectores sensibles al crédito, como la construcción, que creció 0,6 %, tienden a seguir débiles. Si el peso sigue fuerte, las importaciones tienden a quitarle espacio a la producción local."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-18-fed-releases-minutes-of-the-october-27-28-2026-f": {
-   "tease": "The Fed published the minutes of its October 27-28, 2026 meeting on November 18, 2026. The release text only explains timing and says the descriptions rely on information available to the Committee at the meeting. It does not include what was discussed, so the release alone does not show whether the policy outlook shifted.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the full minutes show a Committee leaning clearly one way on policy, views of the outlook may adjust; if they show little new, the release may pass quietly. The past is mixed: after any Fed meeting, the dollar in pesos was up 5 trading days later in 104 of 217 cases (48%), which could be chance. Those cases cover meetings, not minutes."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "fed_meeting",
-     "n": 217,
-     "en": "Any Fed meeting, whatever the decision",
-     "es": "Reunión de la Fed, cualquiera que sea la decisión"
-    }
-   ],
-   "checked": 24,
-   "es": {
-    "tease": "La Fed publicó el 18 de noviembre de 2026 las actas de su reunión del 27 y 28 de octubre de 2026. El texto del comunicado solo explica el calendario y dice que las descripciones se basan en la información que el Comité tenía en la reunión. No incluye lo discutido, así que por sí solo no muestra si cambió la perspectiva de política.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si las actas completas muestran un Comité que se inclina claramente hacia un lado en política, las opiniones sobre la perspectiva pueden ajustarse; si muestran poco nuevo, la publicación puede pasar sin ruido. El pasado es mixto: tras cualquier reunión de la Fed, el dólar en pesos subió 5 ruedas después en 104 de 217 casos (48 %), lo que podría ser azar. Esos casos son reuniones, no actas."
     },
     "parts": [
      "Quién lo siente primero",
@@ -4257,61 +3672,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el portafolio más simple atrae nuevos usuarios, incluidas personas sin historial crediticio mediante Más Propósitos, el crecimiento de la cartera tiende a apoyar la recuperación de utilidades del banco. Si la acogida es débil, o si se relajan los criterios de crédito para crecer, los resultados tienden a quedar por debajo de la meta. La administración espera utilidades de $70.000 millones a $75.000 millones en 2026."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-": {
-   "tease": "The usury limit for October 2026 was 28.59% effective annual for ordinary consumer loans and 66.66% for low-amount consumer loans. The cap is 1.5 times the current bank interest rate that the Superintendencia Financiera certifies. So a rate above 60% is not automatically illegal; the loan's category decides which ceiling applies.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If a loan truly qualifies as low-amount, a rate above 60% tends to stay within the law, while the same rate on an ordinary consumer loan would exceed 28.59%. If the regulator certifies a different current bank interest rate, the caps tend to move with it, since they are 1.5 times that rate."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 12,
-   "es": {
-    "tease": "El límite de usura para octubre de 2026 fue de 28,59 % efectivo anual para los créditos de consumo ordinario y de 66,66 % para los de consumo de bajo monto. El tope equivale a 1,5 veces el interés bancario corriente que certifica la Superintendencia Financiera. Por eso, una tasa superior al 60 % no es ilegal de forma automática; la modalidad del crédito define qué techo aplica.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si un crédito realmente califica como de bajo monto, una tasa superior al 60 % tiende a quedar dentro de la ley, mientras que esa misma tasa en un crédito de consumo ordinario superaría el 28,59 %. Si el regulador certifica un interés bancario corriente distinto, los topes tienden a moverse con él, pues equivalen a 1,5 veces esa tasa."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar": {
-   "tease": "The dollar eased to COP 3,303.40, down COP 12.16 from COP 3,315.56, but stayed above COP 3,300 for a third session. DANE reported GDP growth of only 0.5% year on year in July-September, and 2.1% over nine months. The peso is only marginally stronger, and how much of that comes from the GDP data is still unknown.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the dollar closes below COP 3,300 for several sessions, the peso's small gain tends to look more durable. If the DXY climbs again from 103.40, pressure above COP 3,300 tends to persist. After Brent rose 2.5% or more in a day, the dollar in pesos was higher five trading days later in 109 of 225 past cases (48%). That is not a reliable pattern."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "brent_up",
-     "n": 285,
-     "en": "Brent rises 2.5% or more in a day",
-     "es": "El Brent sube 2,5% o más en un día"
-    }
-   ],
-   "checked": 17,
-   "es": {
-    "tease": "El dólar cedió a $3.303,40, es decir $12,16 menos que el cierre previo de $3.315,56, pero se mantuvo por encima de $3.300 por tercera jornada. El DANE reportó un crecimiento del PIB de solo 0,5 % anual entre julio y septiembre, y de 2,1 % en nueve meses. El peso solo se fortalece de forma marginal, y no se sabe cuánto se debe a los datos del PIB.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el dólar cierra por debajo de $3.300 durante varias sesiones, la leve ganancia del peso tiende a verse más duradera. Si el DXY vuelve a subir desde 103,40, la presión por encima de $3.300 tiende a persistir. Tras subidas del Brent de 2,5 % o más en un día, el dólar en pesos estaba más alto cinco ruedas después en 109 de 225 casos pasados (48 %). No es un patrón confiable."
     },
     "parts": [
      "Quién lo siente primero",
@@ -4500,37 +3860,6 @@
     ]
    }
   },
-  "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da": {
-   "tease": "The dollar opened at COP 3,534, down COP 21 from yesterday's close of COP 3,555. It traded Next Day only, with no local spot trading, because of the US Thanksgiving holiday. Thin liquidity may exaggerate the move. The DXY hit its 104.4 target, while Brent, around US$91, extends a rebound of almost 6%.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If local spot trading resumes and the dollar stays below the COP 3,700 resistance, the pullback tends to look more lasting. If holiday thinness drove it, it could fade. After Brent daily jumps of 2.5% or more, the peso dollar was up 5 days later in 109 of 225 past cases (48%), median -0.09%. That is not reliable and could be chance; the past is mixed."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "brent_up",
-     "n": 285,
-     "en": "Brent rises 2.5% or more in a day",
-     "es": "El Brent sube 2,5% o más en un día"
-    }
-   ],
-   "checked": 16,
-   "es": {
-    "tease": "El dólar abrió en $3.534, con una baja de $21 frente al cierre de ayer de $3.555. Operó solo Next Day, sin negociación en el spot local, por el Día de Acción de Gracias en Estados Unidos. La poca liquidez puede exagerar el movimiento. El DXY alcanzó su objetivo de 104,4 y el Brent, cerca de US$91, extiende un rebote de casi 6 %.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el spot local se reanuda y el dólar se mantiene bajo la resistencia de $3.700, el retroceso tiende a verse más duradero. Si lo explicó la poca liquidez del festivo, podría diluirse. Tras saltos diarios del Brent de 2,5 % o más, el dólar en pesos estaba más alto 5 días después en 109 de 225 casos pasados (48 %), mediana -0,09 %. No es confiable y podría ser azar; el pasado es mixto."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-": {
    "tease": "Inflation at 3.8% is nearly twice the Fed's 2% target, and core PCE at 3.3% came in 0.1 percentage point above forecast. With third-quarter GDP revised to a 4.3% annualized rate, there is little sign policy is holding growth back. The December quarter-point hike is already fully priced, so the open question is how much more 2027 requires.",
    "first": {
@@ -4610,37 +3939,6 @@
     ]
    }
   },
-  "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo": {
-   "tease": "Markets rebounded on Friday: China's CSI 300 rose 3.5%, the Kospi 4.1% and the Stoxx 600 0.9%, though the Stoxx 600 is still on course for a 1.5% fall in November. Brent rose 1.1% to US$97.66 on reported attacks on Saudi energy infrastructure and Hormuz shipping. The source gives no confirmed supply impact.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the attacks start to cut real crude supply, Brent tends to stay firm; if supply proves unaffected, the rise may fade. Past days with Brent up 2.5% or more, a bigger jump than today's, give a mixed record: Ecopetrol's ADR was up 20 trading days later in 90 of 174 cases (52%; any period 52%)."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "brent_up",
-     "n": 285,
-     "en": "Brent rises 2.5% or more in a day",
-     "es": "El Brent sube 2,5% o más en un día"
-    }
-   ],
-   "checked": 18,
-   "es": {
-    "tease": "Los mercados rebotaron el viernes: el CSI 300 de China subió 3,5 %, el Kospi 4,1 % y el Stoxx 600 0,9 %, aunque el Stoxx 600 sigue en camino de una caída de 1,5 % en noviembre. El Brent subió 1,1 % hasta US$97,66 por ataques reportados contra infraestructura energética saudí y el tráfico en Ormuz. La fuente no confirma un impacto real en el suministro.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si los ataques empiezan a recortar el suministro real de crudo, el Brent tiende a mantenerse firme; si el suministro no se afecta, el alza podría diluirse. Los días pasados con Brent al alza de 2,5 % o más, un salto mayor al de hoy, dejan un registro mixto: el ADR de Ecopetrol subía 20 ruedas después en 90 de 174 casos (52 %; cualquier período 52 %)."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top": {
    "tease": "Ueda is signaling that price pressure is moving from producers to shops. Monthly core inflation could top 3% toward the end of the year to March 2027, up from 2.2% in October. That supports the expected 25 basis point hike to 1.5% on Dec. 18 and keeps further tightening on the table.",
    "first": {
@@ -4689,43 +3987,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si los participantes y los intermediarios desarrollan servicios cuando la regla entre en vigor, FedNow tiende a ver usos de pago más variados, incluidos los transfronterizos. Si los requisitos operativos para los intermediarios resultan pesados, la adopción tiende a ser más lenta y limitada. Si hay poco interés del sector privado, el cambio práctico tiende a ser pequeño."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p": {
-   "tease": "Markets are waiting for the eurozone's November CPI, expected to ease to 3.8% from 4% in October, with core steady at 2.6%. A Fed hike on December 9 is seen as practically certain, and another ECB hike on December 17 is priced in. The source calls higher-for-longer rates a direct threat to stock confidence, especially debt-financed tech.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the eurozone print matches or comes in above expectations, rate-hike pricing tends to stay firm, keeping pressure on rate-sensitive stocks. If it comes in softer, hike expectations could ease a little. Historically, the S&P 500 was higher 20 trading days after a Fed hike in 23 of 41 past cases (56%), but that is not reliable and could be chance; the past is mixed."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    },
-    {
-     "event": "brent_up",
-     "n": 285,
-     "en": "Brent rises 2.5% or more in a day",
-     "es": "El Brent sube 2,5% o más en un día"
-    }
-   ],
-   "checked": 18,
-   "es": {
-    "tease": "Los mercados esperan el IPC de noviembre de la eurozona, previsto en 3,8 % frente a 4 % en octubre, con la subyacente estable en 2,6 %. Una subida de la Fed el 9 de diciembre se ve prácticamente segura y otra del BCE el 17 de diciembre ya está descontada. La fuente llama amenaza directa para la confianza en las acciones a las tasas altas por más tiempo, sobre todo para la tecnología financiada con deuda.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el dato de la eurozona coincide con lo esperado o lo supera, el descuento de alzas de tasas tiende a mantenerse, presionando a las acciones sensibles a las tasas. Si resulta más suave, las expectativas de alzas podrían moderarse un poco. Históricamente, el S&P 500 estaba al alza 20 ruedas después de una subida de la Fed en 23 de 41 casos (56 %), pero no es fiable y podría ser azar; el pasado es mixto."
     },
     "parts": [
      "Quién lo siente primero",
@@ -4842,6 +4103,61 @@
      "Qué cambiaría la lectura"
     ]
    }
+  },
+  "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t": {
+   "tease": "Citi's November survey now sees the Banco de la República holding its policy rate at 12.25% through the end of 2026, instead of the 12.50% expected in October. Inflation is still seen above the 2%–4% target through 2027, so policy is expected to stay restrictive while growth forecasts are trimmed.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the board keeps 12.25% and 2027 inflation expectations keep rising from 5.32%, restrictive policy tends to last longer. If the other surveys prove right and the rate rises by up to 50 basis points in early 2027, borrowing costs tend to tighten again. If growth stays weak, that tends to weigh on activity."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [],
+   "checked": 14,
+   "es": {
+    "tease": "La encuesta de noviembre de Citi ahora ve al Banco de la República manteniendo su tasa de política en 12,25 % hasta fin de 2026, en lugar del 12,50 % que se esperaba en octubre. Se sigue viendo la inflación por encima de la meta de 2 %–4 % hasta 2027, así que se espera una política restrictiva, mientras se recortan las proyecciones de crecimiento.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la junta mantiene 12,25 % y las expectativas de inflación para 2027 siguen subiendo desde 5,32 %, la política restrictiva tiende a durar más. Si las otras encuestas aciertan y la tasa sube hasta 50 puntos básicos a inicios de 2027, el costo del crédito tiende a apretarse otra vez. Si el crecimiento sigue débil, eso tiende a pesar sobre la actividad."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
+  },
+  "2026-12-07-banrep-s-villar-says-minimum-wage-rise-must-exce": {
+   "tease": "Villar signals that the central bank will stay restrictive for now. The policy rate is 12.25%, inflation is 6.3% against a 3% target, and he says the minimum wage rise must exceed inflation without feeding prices. Rate cuts are only a possibility for the second half of 2027, with no board commitment.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If inflation, including core inflation, keeps easing in the first half of 2027, talk of cuts in the second half tends to become more plausible. If the wage rise is large or food and energy prices jump, rates tend to stay high longer. In 28 of 62 past cuts, the dollar was higher 20 trading days later (45%); the past is mixed and could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [
+    {
+     "event": "banrep_cut",
+     "n": 62,
+     "en": "Banco de la República cuts its rate",
+     "es": "El Banco de la República baja su tasa"
+    }
+   ],
+   "checked": 19,
+   "es": {
+    "tease": "Villar indica que el banco central seguirá con una política restrictiva por ahora. La tasa de política es de 12,25 %, la inflación es de 6,3 % frente a una meta de 3 %, y dice que el aumento del salario mínimo debe superar la inflación sin alimentar los precios. Los recortes solo son una posibilidad para el segundo semestre de 2027, sin compromiso de la Junta.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la inflación, incluida la básica, sigue moderándose en el primer semestre de 2027, la discusión de recortes en el segundo semestre tiende a ser más plausible. Si el aumento salarial es grande o los precios de alimentos y energía suben, las tasas tienden a seguir altas por más tiempo. En 28 de 62 recortes pasados, el dólar estaba más alto 20 días hábiles después (45 %); el pasado es mixto y podría ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
   }
  },
  "track": {
@@ -4849,7 +4165,7 @@
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-07",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -4896,5 +4212,49 @@
     "closedOn": "2026-11-30"
    }
   ]
- }
+ },
+ "expired": [
+  {
+   "id": "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
+   "date": "2026-12-07",
+   "kind": "month",
+   "reason": "This rate was valid for one month only, and that month is over.",
+   "reason_es": "Esta tasa regía solo para un mes, y ese mes ya terminó."
+  },
+  {
+   "id": "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
+   "date": "2026-12-07",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-11-20-msci-colcap-falls-6-24-in-the-week-to-nov-20-and",
+   "date": "2026-12-07",
+   "kind": "weekly",
+   "reason": "Weekly summary; the week it describes is over.",
+   "reason_es": "Resumen semanal: la semana que describe ya terminó."
+  },
+  {
+   "id": "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
+   "date": "2026-12-07",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
+   "date": "2026-12-07",
+   "kind": "premarket",
+   "reason": "Pre-market note for a single day; that session is over.",
+   "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+  },
+  {
+   "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+   "date": "2026-12-07",
+   "kind": "premarket",
+   "reason": "Pre-market note for a single day; that session is over.",
+   "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+  }
+ ]
 }

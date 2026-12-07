@@ -1,0 +1,938 @@
+{
+ "generatedAt": "2026-12-07T17:18:28.325191+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
+  "Federal Reserve": "1 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Mon, 7 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-07 17:00:00)",
+  "Portafolio": "10 (first date: 2026-12-07T11:51:57-05:00)",
+  "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 02 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "1 (first date: Mon, 07 Dec 2026 12:09:00 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Mon, 07 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "2 (first date: Mon, 07 Dec 2026 00:52:54 GMT)",
+  "CNBC Finance": "3 (first date: Mon, 07 Dec 2026 00:52:54 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-04-fed-board-approves-first-bancorp-s-application-t",
+   "title": "Fed Board approves First Bancorp's application to merge with First Carolina Bancshares",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-04",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+   },
+   "summary": "The Federal Reserve Board announced on Friday its approval of the application by First Bancorp, of Southern Pines, North Carolina, to merge with First Carolina Bancshares Corporation, of Florence, South Carolina. First Bancorp would thereby indirectly acquire Carolina Bank & Trust, of Lamar, South Carolina. The Board also approved the merger of First Bank, of Southern Pines, with Carolina Bank & Trust, and the establishment and operation of branches at the locations of Carolina Bank & Trust.",
+   "actors": [
+    {
+     "name": "First Bancorp",
+     "ticker": "FBNC",
+     "impact": "favorable",
+     "reason": "The Board's approval allows it to merge with First Carolina Bancshares and indirectly acquire Carolina Bank & Trust."
+    },
+    {
+     "name": "First Bank",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "It received approval to merge with Carolina Bank & Trust and to operate branches at that bank's locations."
+    },
+    {
+     "name": "First Carolina Bancshares Corporation and Carolina Bank & Trust",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They are the merger targets; the release does not describe terms or effects on them."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Completion of the merger of First Bancorp with First Carolina Bancshares and of First Bank with Carolina Bank & Trust",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check company announcements and Federal Reserve or other regulatory records for a closing notice."
+    },
+    {
+     "text": "Publication of the Board's Order and Board votes linked to the press release",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the Order (PDF) on the Federal Reserve website for the conditions and the vote."
+    },
+    {
+     "text": "Opening of branches at the former Carolina Bank & Trust locations under the First Bank name",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check First Bank announcements and the Federal Reserve's later records."
+    }
+   ],
+   "unknowns": [
+    "What are the financial terms and the expected closing date of the transaction?",
+    "Does the Order attach any conditions to the approval?",
+    "How many branches are involved and what effect will the merger have on customers?"
+   ],
+   "tags": [
+    "Federal Reserve",
+    "bank merger",
+    "First Bancorp",
+    "North Carolina",
+    "South Carolina",
+    "approval"
+   ],
+   "es": {
+    "title": "La Fed aprueba la solicitud de First Bancorp para fusionarse con First Carolina Bancshares",
+    "summary": "La Junta de la Reserva Federal anunció el viernes la aprobación de la solicitud de First Bancorp, de Southern Pines, Carolina del Norte, para fusionarse con First Carolina Bancshares Corporation, de Florence, Carolina del Sur. Con ello, First Bancorp adquiriría indirectamente Carolina Bank & Trust, de Lamar, Carolina del Sur. La Junta también aprobó la fusión de First Bank, de Southern Pines, con Carolina Bank & Trust, y el establecimiento y la operación de sucursales en las ubicaciones de Carolina Bank & Trust.",
+    "actors": [
+     {
+      "name": "First Bancorp",
+      "reason": "La aprobación de la Junta le permite fusionarse con First Carolina Bancshares y adquirir indirectamente Carolina Bank & Trust."
+     },
+     {
+      "name": "First Bank",
+      "reason": "Recibió aprobación para fusionarse con Carolina Bank & Trust y operar sucursales en las ubicaciones de ese banco."
+     },
+     {
+      "name": "First Carolina Bancshares Corporation y Carolina Bank & Trust",
+      "reason": "Son las entidades objeto de la fusión; el comunicado no describe las condiciones ni los efectos sobre ellas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cierre de la fusión de First Bancorp con First Carolina Bancshares y de First Bank con Carolina Bank & Trust",
+      "note": "Revisar los anuncios de las compañías y los registros de la Reserva Federal u otros reguladores para ver un aviso de cierre."
+     },
+     {
+      "text": "Publicación de la Orden de la Junta y de los votos de la Junta vinculados al comunicado",
+      "note": "Consultar la Orden (PDF) en el sitio web de la Reserva Federal para conocer las condiciones y la votación."
+     },
+     {
+      "text": "Apertura de sucursales en las antiguas ubicaciones de Carolina Bank & Trust bajo el nombre de First Bank",
+      "note": "Revisar los anuncios de First Bank y los registros posteriores de la Reserva Federal."
+     }
+    ],
+    "unknowns": [
+     "¿Cuáles son los términos financieros y la fecha prevista de cierre de la transacción?",
+     "¿La Orden impone condiciones a la aprobación?",
+     "¿Cuántas sucursales están involucradas y qué efecto tendrá la fusión sobre los clientes?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t",
+   "title": "Citi survey sees Colombia's rate held at 12.25% through 2026 and 2026 GDP growth at 2.1%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-06",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/crecimiento-economico-de-colombia-se-moderaria-y-el-banrep-mantendria-las-tasas-inalteradas-lo-que-queda-del-ano/"
+   },
+   "summary": "Citi's November expectations survey shows analysts now expect the Banco de la República to hold its policy rate at 12.25% through the end of 2026, compared with 12.50% expected in October. Citi projects the rate at 11.25% at the end of 2027, while the BanRep survey and Fedesarrollo see possible hikes of up to 50 basis points in early 2027. Citi's median inflation forecast for end-2026 is 6.79% (from 6.81%) and for end-2027 is 5.32% (from 5.22%). Citi forecasts GDP growth of 2.1% for 2026 and 2.0% for 2027, while Fedesarrollo cut its forecasts to 2.3% and 2.2%.",
+   "actors": [
+    {
+     "name": "Colombian borrowers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The article says a stable 12.25% rate eases pressure on borrowing costs through year-end, though restrictive policy is expected to persist."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation expectations remain above the 2%–4% target range through 2027, which per the survey supports a cautious, restrictive stance."
+    },
+    {
+     "name": "Colombian economic activity",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Analysts trimmed growth forecasts for 2026 and 2027, and DANE reported Q3 growth of only 0.5% year over year."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República's next policy rate decision, to see whether it keeps the rate at 12.25%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's policy statement after its next board meeting."
+    },
+    {
+     "text": "December 2026 CPI inflation versus the 6.70%–6.78% expected by the BanRep survey and Fedesarrollo",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the DANE inflation release with the survey medians cited."
+    },
+    {
+     "text": "Next Citi expectations survey for changes in 2027 rate and GDP forecasts",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the new survey's 2027 rate (11.25%) and GDP (2.0%) forecasts with the November values."
+    }
+   ],
+   "unknowns": [
+    "Will the BanRep hike in early 2027, as some surveys project, or hold as Citi expects?",
+    "Will inflation expectations for 2027 keep rising above the 5.32% median?",
+    "Is the Q3 slowdown to 0.5% year over year a one-off or the start of a longer slowdown?"
+   ],
+   "tags": [
+    "Colombia",
+    "BanRep",
+    "interest rates",
+    "inflation",
+    "GDP",
+    "Citi survey"
+   ],
+   "es": {
+    "title": "Encuesta de Citi: analistas prevén tasa del BanRep estable en 12,25 % en 2026 y PIB de 2,1 %",
+    "summary": "La encuesta de expectativas de noviembre de Citi muestra que los analistas ahora esperan que el Banco de la República mantenga su tasa de política en 12,25 % hasta fin de 2026, frente al 12,50 % que esperaban en octubre. Citi proyecta la tasa en 11,25 % al cierre de 2027, mientras que la encuesta del BanRep y Fedesarrollo ven posibles alzas de hasta 50 puntos básicos a comienzos de 2027. La mediana de inflación de Citi para fin de 2026 es 6,79 % (desde 6,81 %) y para fin de 2027 es 5,32 % (desde 5,22 %). Citi proyecta un crecimiento del PIB de 2,1 % para 2026 y 2,0 % para 2027, mientras que Fedesarrollo recortó sus previsiones a 2,3 % y 2,2 %.",
+    "actors": [
+     {
+      "name": "Deudores en Colombia",
+      "reason": "El artículo indica que una tasa estable en 12,25 % alivia la presión sobre el costo del endeudamiento hasta fin de año, aunque se espera que la política restrictiva persista."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Las expectativas de inflación siguen por encima del rango meta de 2 % a 4 % durante 2027, lo que según la encuesta respalda una postura cauta y restrictiva."
+     },
+     {
+      "name": "Actividad económica de Colombia",
+      "reason": "Los analistas recortaron sus proyecciones de crecimiento para 2026 y 2027, y el DANE reportó un crecimiento de solo 0,5 % anual en el tercer trimestre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Próxima decisión de tasa del Banco de la República, para ver si mantiene la tasa en 12,25 %",
+      "note": "Revisar el comunicado de política monetaria tras la próxima reunión de la junta."
+     },
+     {
+      "text": "Inflación (IPC) de diciembre de 2026 frente al 6,70 %–6,78 % esperado por la encuesta del BanRep y Fedesarrollo",
+      "note": "Comparar el dato de inflación del DANE con las medianas de las encuestas citadas."
+     },
+     {
+      "text": "Próxima encuesta de expectativas de Citi, para ver cambios en las proyecciones de tasa y PIB de 2027",
+      "note": "Comparar las proyecciones de tasa (11,25 %) y PIB (2,0 %) para 2027 con las de noviembre."
+     }
+    ],
+    "unknowns": [
+     "¿Subirá el BanRep las tasas a comienzos de 2027, como proyectan algunas encuestas, o las mantendrá como espera Citi?",
+     "¿Seguirán subiendo las expectativas de inflación para 2027 por encima de la mediana de 5,32 %?",
+     "¿Es la desaceleración a 0,5 % anual en el tercer trimestre un hecho aislado o el inicio de una moderación más prolongada?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-eia-five-puget-sound-refineries-hold-about-27-of",
+   "title": "EIA: Five Puget Sound refineries hold about 27% of West Coast refining capacity",
+   "category": "Other",
+   "region": "US",
+   "eventDate": "2026-12-07",
+   "evidence": "A",
+   "source": {
+    "name": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584"
+   },
+   "summary": "The EIA says the Pacific Northwest's five refineries, all along Washington's Puget Sound, have combined atmospheric distillation capacity of around 650,000 barrels per calendar day, about 27% of total West Coast refining capacity. They produce more gasoline, distillate fuel oil and jet fuel than the region consumes. The surplus is shipped by pipeline and barge within the region, by marine vessel to California and Alaska, and exported, primarily to Canada and Mexico.",
+   "actors": [
+    {
+     "name": "Puget Sound refiners",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They produce more fuel than the Pacific Northwest consumes, so they can supply other West Coast states and export markets."
+    },
+    {
+     "name": "California and Alaska fuel buyers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They receive transportation fuels from the PNW by marine vessel, which makes them dependent on that supply."
+    },
+    {
+     "name": "Olympic Pipeline and Kinder Morgan SFPP Oregon Line",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The EIA describes the Olympic Pipeline as the backbone of regional fuel supply, so the system is critical to distribution."
+    },
+    {
+     "name": "Fuel importers in Canada and Mexico",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The EIA says PNW exports go primarily to Canada and Mexico, but it gives no volumes."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Review the EIA's West Coast Transportation Fuels Markets report for supply, consumption and distribution details",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the report the EIA released on Dec 1, 2026 on eia.gov."
+    },
+    {
+     "text": "Track any EIA update on Puget Sound refinery capacity",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare future EIA refinery capacity data with the roughly 650,000 b/cd figure."
+    }
+   ],
+   "unknowns": [
+    "What volumes of fuel go to California, Alaska and export markets?",
+    "How would an outage at a refinery or the Olympic Pipeline affect supply?",
+    "How much fuel arrives from the Rocky Mountains refineries (PADD 4)?"
+   ],
+   "tags": [
+    "refineries",
+    "PADD 5",
+    "West Coast",
+    "gasoline",
+    "jet fuel",
+    "EIA"
+   ],
+   "es": {
+    "title": "EIA: cinco refinerías de Puget Sound tienen cerca del 27% de la capacidad de refinación de la Costa Oeste",
+    "summary": "La EIA indica que las cinco refinerías del noroeste del Pacífico, todas en Puget Sound (Washington), suman una capacidad de destilación atmosférica de cerca de 650.000 barriles por día calendario, alrededor del 27% de la capacidad total de refinación de la Costa Oeste. Producen más gasolina, destilados y combustible para aviones de lo que consume la región. El excedente se envía por oleoducto y barcaza dentro de la región, por buque a California y Alaska, y se exporta, principalmente a Canadá y México.",
+    "actors": [
+     {
+      "name": "Refinadores de Puget Sound",
+      "reason": "Producen más combustible del que consume el noroeste del Pacífico, por lo que pueden abastecer a otros estados de la Costa Oeste y a mercados de exportación."
+     },
+     {
+      "name": "Compradores de combustible en California y Alaska",
+      "reason": "Reciben combustibles para transporte desde el noroeste del Pacífico por vía marítima, lo que genera dependencia de ese suministro."
+     },
+     {
+      "name": "Oleoducto Olympic y línea Oregon de Kinder Morgan SFPP",
+      "reason": "La EIA describe el oleoducto Olympic como la columna vertebral del suministro regional de combustibles, por lo que el sistema es crítico para la distribución."
+     },
+     {
+      "name": "Importadores de combustible en Canadá y México",
+      "reason": "La EIA señala que las exportaciones del noroeste van principalmente a Canadá y México, pero no da volúmenes."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Revisar el informe West Coast Transportation Fuels Markets de la EIA sobre suministro, consumo y distribución",
+      "note": "Consultar el informe publicado por la EIA el 1 de diciembre de 2026 en eia.gov."
+     },
+     {
+      "text": "Seguir cualquier actualización de la EIA sobre la capacidad de las refinerías de Puget Sound",
+      "note": "Comparar los datos futuros de capacidad de la EIA con la cifra de unos 650.000 b/cd."
+     }
+    ],
+    "unknowns": [
+     "¿Qué volúmenes de combustible van a California, Alaska y a los mercados de exportación?",
+     "¿Cómo afectaría el suministro una interrupción en una refinería o en el oleoducto Olympic?",
+     "¿Cuánto combustible llega desde las refinerías de las Montañas Rocosas (PADD 4)?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-banrep-s-villar-says-minimum-wage-rise-must-exce",
+   "title": "BanRep's Villar says minimum wage rise must exceed inflation; rate cuts possible in H2 2027",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/banco-de-la-republica-se-destapa-revela-de-cuanto-debe-ser-el-aumento-del-salario-minimo-y-cuando-bajarian-las-tasas-de-interes/"
+   },
+   "summary": "In an interview with El Colombiano, Banco de la República governor Leonardo Villar declined to give a specific figure for the 2027 minimum wage increase. He said it must exceed observed inflation, which he said was 6.3% and possibly somewhat higher by year-end, and must take into account productivity, formal employment and price risks. He said that if inflation keeps moderating in the first half of 2027, rate cuts could be considered in the second half, with no commitment from the board. The policy rate is 12.25% and the next board decision is scheduled for December 18.",
+   "actors": [
+    {
+     "name": "Minimum-wage workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Villar says the increase must exceed inflation, which would support purchasing power, but he also warns against pass-through to prices and risks to formalization."
+    },
+    {
+     "name": "Employers and formal employment",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Business proposals of 8% to 9.5% and the Consejo Gremial's 7% reference sit far from union demands, and Villar flags formalization as a constraint."
+    },
+    {
+     "name": "Households and firms with credit",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A policy rate of 12.25% keeps borrowing costs high, while possible cuts in H2 2027 depend on inflation moderating."
+    },
+    {
+     "name": "Public finances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Villar said the 2026 wage increase raised state obligations, particularly pension payments, at a time of pressure on public finances."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República board decision on the policy rate, currently 12.25%",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's official statement after the December 18 meeting."
+    },
+    {
+     "text": "Outcome of the 2027 minimum wage negotiation, which began on November 18, against the 7% to 9.5% employer references and the unions' double-digit demand",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official announcement or decree and compare the percentage with inflation at 6.3%."
+    },
+    {
+     "text": "Core inflation and medium-term inflation expectations in the first half of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE inflation releases and Banco de la República expectations surveys."
+    }
+   ],
+   "unknowns": [
+    "What increase will be agreed or decreed for the 2027 minimum wage?",
+    "Will inflation moderate enough in the first half of 2027 for the board to consider cuts?",
+    "How will El Niño and international conflicts affect food and energy prices?"
+   ],
+   "tags": [
+    "Banco de la República",
+    "minimum wage",
+    "interest rates",
+    "inflation",
+    "Colombia",
+    "Leonardo Villar"
+   ],
+   "es": {
+    "title": "Villar: el salario mínimo debe subir más que la inflación; recortes de tasas, posibles en 2S de 2027",
+    "summary": "En una entrevista con El Colombiano, el gerente del Banco de la República, Leonardo Villar, evitó dar una cifra concreta para el aumento del salario mínimo de 2027. Dijo que debe superar la inflación observada, que según él es de 6,3 % y posiblemente algo mayor al cierre del año, y que debe considerar la productividad, la formalización del empleo y los riesgos sobre los precios. Señaló que, si la inflación sigue moderándose en el primer semestre de 2027, podrían considerarse recortes de tasas en el segundo semestre, sin compromiso de la Junta Directiva. La tasa de política es de 12,25 % y la próxima decisión de la Junta está prevista para el 18 de diciembre.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "Villar afirma que el aumento debe superar la inflación, lo que apoyaría el poder adquisitivo, pero también advierte sobre el traslado a precios y los riesgos para la formalización."
+     },
+     {
+      "name": "Empleadores y empleo formal",
+      "reason": "Las propuestas empresariales de 8 % a 9,5 % y la referencia de 7 % del Consejo Gremial están lejos de lo que piden las centrales obreras, y Villar señala la formalización como una restricción."
+     },
+     {
+      "name": "Hogares y empresas con crédito",
+      "reason": "Una tasa de política de 12,25 % mantiene altos los costos de financiación, y los posibles recortes en el segundo semestre de 2027 dependen de que la inflación se modere."
+     },
+     {
+      "name": "Finanzas públicas",
+      "reason": "Villar dijo que el aumento de 2026 elevó obligaciones del Estado, en particular los pagos de pensiones, en un momento de presión sobre las finanzas públicas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Junta Directiva del Banco de la República sobre la tasa de política, hoy en 12,25 %",
+      "note": "Revisar el comunicado oficial del banco central tras la reunión del 18 de diciembre."
+     },
+     {
+      "text": "Resultado de la negociación del salario mínimo de 2027, iniciada el 18 de noviembre, frente a las referencias empresariales de 7 % a 9,5 % y la exigencia de dos dígitos de las centrales",
+      "note": "Revisar el anuncio oficial o el decreto y comparar el porcentaje con la inflación de 6,3 %."
+     },
+     {
+      "text": "Inflación básica y expectativas de inflación a mediano plazo en el primer semestre de 2027",
+      "note": "Consultar los reportes de inflación del DANE y las encuestas de expectativas del Banco de la República."
+     }
+    ],
+    "unknowns": [
+     "¿Qué aumento se acordará o decretará para el salario mínimo de 2027?",
+     "¿Se moderará la inflación lo suficiente en el primer semestre de 2027 para que la Junta considere recortes?",
+     "¿Cómo afectarán el fenómeno de El Niño y los conflictos internacionales los precios de alimentos y energía?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-us-census-bureau-qfr-page-describes-its-quarterl",
+   "title": "US Census Bureau QFR page describes its quarterly survey of US corporate financial results",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-07",
+   "evidence": "A",
+   "source": {
+    "name": "US Census Bureau (economic indicators)",
+    "url": "https://www.census.gov/econ/qfr/"
+   },
+   "summary": "The Census Bureau's Quarterly Financial Report page says the QFR program has collected and published quarterly aggregate statistics on the financial results and position of U.S. corporations for over sixty years. Based on a sample survey, it presents estimated income and retained earnings statements, balance sheets, and related financial and operating ratios. The page links to the latest releases for manufacturing, mining, wholesale trade and selected service industries, and for retail trade. It also notes that FRED now incorporates the Census Bureau's 13 economic indicators. The captured text contains no new data values.",
+   "actors": [
+    {
+     "name": "U.S. corporations (survey population)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their aggregate financial results and positions are what the QFR sample survey estimates, but the page gives no figures."
+    },
+    {
+     "name": "Data users and analysts",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The page points to time series, charts and release schedules that make the aggregate statistics easier to find."
+    },
+    {
+     "name": "Federal Reserve Bank of St. Louis (FRED)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "FRED now incorporates the Census Bureau's 13 economic indicators, which adds a distribution channel for the data."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the next QFR release for manufacturing, mining, wholesale trade and selected services",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Release Schedule section on the QFR page for the announced date and the new figures."
+    },
+    {
+     "text": "Publication of the next QFR release for retail trade",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the retail trade release link and the Release Schedule on the Census Bureau site."
+    }
+   ],
+   "unknowns": [
+    "What do the latest QFR releases show for corporate income and balance sheets?",
+    "When exactly is the next QFR release scheduled?",
+    "How large is the survey sample and how much could estimates be revised?"
+   ],
+   "tags": [
+    "Census Bureau",
+    "QFR",
+    "US corporations",
+    "corporate profits",
+    "statistics"
+   ],
+   "es": {
+    "title": "Página del QFR del Censo de EE. UU. describe su encuesta trimestral de resultados financieros corporativos",
+    "summary": "La página del Informe Financiero Trimestral (QFR) de la Oficina del Censo indica que el programa recopila y publica estadísticas trimestrales agregadas sobre los resultados y la posición financiera de las corporaciones de EE. UU. desde hace más de sesenta años. Con base en una encuesta por muestreo, presenta estimaciones de estados de resultados y utilidades retenidas, balances generales y razones financieras y operativas relacionadas. La página enlaza a las últimas publicaciones de manufactura, minería, comercio mayorista y servicios selectos, y de comercio minorista. También señala que FRED ya incorpora los 13 indicadores económicos de la Oficina del Censo. El texto capturado no contiene nuevos valores de datos.",
+    "actors": [
+     {
+      "name": "Corporaciones de EE. UU. (población de la encuesta)",
+      "reason": "Sus resultados y posición financiera agregados son lo que estima la encuesta por muestreo del QFR, pero la página no da cifras."
+     },
+     {
+      "name": "Usuarios de datos y analistas",
+      "reason": "La página remite a series de tiempo, gráficos y calendarios de publicación que facilitan encontrar las estadísticas agregadas."
+     },
+     {
+      "name": "Banco de la Reserva Federal de St. Louis (FRED)",
+      "reason": "FRED ya incorpora los 13 indicadores económicos de la Oficina del Censo, lo que añade un canal de distribución de los datos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del próximo informe QFR de manufactura, minería, comercio mayorista y servicios selectos",
+      "note": "Revisar la sección de calendario de publicaciones de la página del QFR para ver la fecha anunciada y las nuevas cifras."
+     },
+     {
+      "text": "Publicación del próximo informe QFR de comercio minorista",
+      "note": "Revisar el enlace de la publicación de comercio minorista y el calendario en el sitio de la Oficina del Censo."
+     }
+    ],
+    "unknowns": [
+     "¿Qué muestran las últimas publicaciones del QFR sobre los resultados y los balances corporativos?",
+     "¿Cuál es la fecha exacta de la próxima publicación del QFR?",
+     "¿Qué tamaño tiene la muestra de la encuesta y cuánto podrían revisarse las estimaciones?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-analysts-expect-colombia-s-central-bank-to-hold-",
+   "title": "Analysts expect Colombia's central bank to hold rates at 12.25% in December: survey",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/se-viene-una-ultima-subida-de-las-tasas-de-interes-en-colombia-esto-haria-el-banco-de-la-republica/"
+   },
+   "summary": "Banco de la República left its policy rate unchanged at its October meeting, and the rate remains at 12.25%. Citing the latest Fedesarrollo and Bolsa de Valores de Colombia financial opinion survey, the article says analysts expect the rate to stay at 12.25% in December 2026, down from the 12.50% expected the month before. The same analysts forecast year-end 2026 inflation of 6.78%, against 6.87% in the October edition, within a range of 6.60% to 6.84%, still outside the central bank's 2%-4% target range. The article adds that the bank has said any rate cut would require a sustained slowdown in inflation, which it sees falling below 5% by the end of 2027.",
+   "actors": [
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Surveyed analysts expect it to keep the rate at 12.25% while inflation expectations stay above its 2%-4% target range."
+    },
+    {
+     "name": "Colombian borrowers and economic activity",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The article describes the 12.25% rate as high for economic activity, so a prolonged hold keeps financing costs elevated."
+    },
+    {
+     "name": "Survey analysts (Fedesarrollo and Bolsa de Valores de Colombia)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their rate and inflation expectations shape market views on the timing of any future policy easing."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República's December 2026 rate decision compared with the expected hold at 12.25%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's official statement after the December meeting."
+    },
+    {
+     "text": "Next Fedesarrollo and Bolsa de Valores de Colombia survey: year-end 2026 inflation expectation versus 6.78%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the new survey edition with the 6.78% median and the 6.60%-6.84% range cited in the article."
+    },
+    {
+     "text": "Central bank signals on inflation falling below 5% by the end of 2027 as a condition for cuts",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review board statements and the governor's remarks in upcoming communications."
+    }
+   ],
+   "unknowns": [
+    "The exact date of the December board meeting is not given in the source.",
+    "The article does not say how many analysts were surveyed or how the 6.78% figure was calculated.",
+    "It is unclear what the headline's 'last rate increase' refers to, since the text describes expectations of a hold."
+   ],
+   "tags": [
+    "Colombia",
+    "Banco de la República",
+    "interest rates",
+    "inflation",
+    "Fedesarrollo",
+    "survey"
+   ],
+   "es": {
+    "title": "Analistas esperan que el Banco de la República mantenga la tasa en 12,25 % en diciembre: encuesta",
+    "summary": "La Junta Directiva del Banco de la República dejó sin cambios las tasas en su reunión de octubre y la tasa sigue en 12,25 %. Según la más reciente encuesta de opinión financiera de Fedesarrollo y la Bolsa de Valores de Colombia, los analistas esperan que la tasa se mantenga en 12,25 % en diciembre de 2026, frente al 12,50 % esperado el mes anterior. Esos mismos analistas proyectan una inflación de 6,78 % al cierre de 2026, frente a 6,87 % en la edición de octubre, en un rango de 6,60 % a 6,84 %, aún por fuera del rango meta del banco (2 % – 4 %). El artículo agrega que el banco ha dicho que una baja de tasas requeriría una desaceleración sostenida de la inflación, que caería por debajo de 5 % a cierre de 2027.",
+    "actors": [
+     {
+      "name": "Banco de la República",
+      "reason": "Los analistas encuestados esperan que mantenga la tasa en 12,25 % mientras las expectativas de inflación siguen por encima de su rango meta de 2 % – 4 %."
+     },
+     {
+      "name": "Deudores colombianos y actividad económica",
+      "reason": "El artículo describe la tasa de 12,25 % como alta para la actividad económica, por lo que una pausa prolongada mantiene elevados los costos de financiamiento."
+     },
+     {
+      "name": "Analistas de la encuesta (Fedesarrollo y Bolsa de Valores de Colombia)",
+      "reason": "Sus expectativas de tasa e inflación influyen en la visión del mercado sobre el momento de una eventual flexibilización."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de tasas del Banco de la República en diciembre de 2026 frente a la pausa esperada en 12,25 %",
+      "note": "Revisar el comunicado oficial del banco central tras la reunión de diciembre."
+     },
+     {
+      "text": "Próxima encuesta de Fedesarrollo y la Bolsa de Valores de Colombia: expectativa de inflación a cierre de 2026 frente a 6,78 %",
+      "note": "Comparar la nueva edición con el 6,78 % y el rango de 6,60 % a 6,84 % citados en el artículo."
+     },
+     {
+      "text": "Señales del banco central sobre una inflación por debajo de 5 % a cierre de 2027 como condición para bajar tasas",
+      "note": "Revisar los comunicados de la Junta y las declaraciones del gerente en próximas intervenciones."
+     }
+    ],
+    "unknowns": [
+     "La fecha exacta de la reunión de la Junta en diciembre no aparece en la fuente.",
+     "El artículo no indica cuántos analistas fueron encuestados ni cómo se calculó el 6,78 %.",
+     "No es claro a qué se refiere el titular con una «última subida», pues el texto describe expectativas de mantener la tasa."
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 71,
+  "after_filter": 31,
+  "sample": [
+   "Federal Reserve Board announces approval of application by First Bancorp",
+   "Crecimiento económico de Colombia se moderaría y el BanRep mantendría las tasas inalterada",
+   "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "Banco de la República se destapa: revela de cuánto debe ser el aumento del salario mínimo ",
+   "Quarterly Financial Report",
+   "¿Se viene una última subida de las tasas de interés en Colombia?: Esto haría el Banco de l",
+   "AI is changing the labor market — even if it’s not killing jobs",
+   "Inversión privada y obras civiles sostendrán el crecimiento de la economía hasta 2028 en r"
+  ],
+  "dropped": {
+   "seen": 3,
+   "skip": 4,
+   "no_topic": 36,
+   "duplicate": 2
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board announces approval of application by First Banco"
+   ],
+   [
+    "A",
+    0,
+    "Pacific Northwest refineries supply transportation fuel across the Wes"
+   ],
+   [
+    "B",
+    0,
+    "Confianza sectorial en Colombia repunta en noviembre gracias a la expa"
+   ],
+   [
+    "B",
+    0,
+    "Milagro Week en Emiratos Árabes Unidos de 2027 ya tiene fecha; Gobiern"
+   ],
+   [
+    "B",
+    0,
+    "Felipe Saruma protagoniza la nueva campaña de Mattelsa, la marca paisa"
+   ]
+  ]
+ },
+ "duplicates_skipped": [
+  {
+   "title": "The Employment Situation: November 2026 (BLS data)",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm#2026-11",
+   "duplicate_of": "2026-12-04-us-payrolls-fell-6-000-in-november-versus-86-000",
+   "why": "same indicator and period (payrolls m11)"
+  },
+  {
+   "title": "Quarterly Financial Report - Retail",
+   "url": "https://www.census.gov/econ/qfr/",
+   "duplicate_of": "https://www.census.gov/econ/qfr/",
+   "why": "same source URL"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-04-fed-board-approves-first-bancorp-s-application-t",
+   "title": "Fed Board approves First Bancorp's application to merge with First Carolina Bancshares",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t",
+   "title": "Citi survey sees Colombia's rate held at 12.25% through 2026 and 2026 GDP growth at 2.1%",
+   "url": "https://www.valoraanalitik.com/crecimiento-economico-de-colombia-se-moderaria-y-el-banrep-mantendria-las-tasas-inalteradas-lo-que-queda-del-ano/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-07T17:21:53.923029+00:00"
+  },
+  {
+   "id": "2026-12-07-eia-five-puget-sound-refineries-hold-about-27-of",
+   "title": "EIA: Five Puget Sound refineries hold about 27% of West Coast refining capacity",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "Wrong date: the watch note in both versions says the EIA released the West Coast Transportation Fuels Markets report on Dec 1, 2026. The source's 'What's New' list dates it Nov 30, 2026; the Dec 01, 2026 entry is the Petroleum Marketing Monthly.",
+     "Unsupported impact: 'Puget Sound refiners' are labeled 'favorable'. The EIA article only describes capacity and distribution and does not say anything benefits the refiners.",
+     "Unsupported claim: 'California and Alaska fuel buyers' are labeled 'mixed' because the fuel 'makes them dependent on that supply' (ES: 'genera dependencia'). The source only says fuels are shipped to California and Alaska and says nothing about dependence.",
+     "Export attribution overstated: the summary and the Canada/Mexico actor say exports go 'primarily to Canada and Mexico' (ES: 'principalmente a Canadá y México'). The source says exports go 'primarily elsewhere in the Americas, particularly Canada and Mexico'.",
+     "Misleading framing: the summary says 'the surplus' is shipped by pipeline and barge within the region. The source says the refineries' products, not a surplus, are distributed within the region; only shipments to other West Coast states and exports reflect excess supply.",
+     "Missing context: the source says regional supply exceeds demand because of both Puget Sound production and inter-PADD shipments from the Rocky Mountains (PADD 4). The summary leaves out the PADD 4 contribution."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-banrep-s-villar-says-minimum-wage-rise-must-exce",
+   "title": "BanRep's Villar says minimum wage rise must exceed inflation; rate cuts possible in H2 2027",
+   "url": "https://www.valoraanalitik.com/banco-de-la-republica-se-destapa-revela-de-cuanto-debe-ser-el-aumento-del-salario-minimo-y-cuando-bajarian-las-tasas-de-interes/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-07T17:22:15.844491+00:00"
+  },
+  {
+   "id": "2026-12-07-us-census-bureau-qfr-page-describes-its-quarterl",
+   "title": "US Census Bureau QFR page describes its quarterly survey of US corporate financial results",
+   "url": "https://www.census.gov/econ/qfr/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": [
+     "Not a fail: the source is a static program landing page with no new data, release, or dated event, so the brief has little news value. The eventDate (2026-12-07) matches the feed publication date, which is acceptable, but nothing on the page happened on that date.",
+     "Not a fail: the 'favorable' impact for 'Data users and analysts' is a mild inference. The page does offer time series/trend charts, a release schedule, and a redesigned Economic Briefing Room, so it is reasonably supported."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-analysts-expect-colombia-s-central-bank-to-hold-",
+   "title": "Analysts expect Colombia's central bank to hold rates at 12.25% in December: survey",
+   "url": "https://www.valoraanalitik.com/se-viene-una-ultima-subida-de-las-tasas-de-interes-en-colombia-esto-haria-el-banco-de-la-republica/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "English watch item 2 note calls 6.78% 'the 6.78% median'. The source never says it is a median. This also contradicts the draft's own unknown that the article does not explain how 6.78% was calculated.",
+     "English/Spanish mismatch in watch item 2 note: the English says 'the 6.78% median', while the Spanish says only 'el 6,78 %'.",
+     "Actor 'Survey analysts (Fedesarrollo and Bolsa de Valores de Colombia)': the reason that their expectations 'shape market views on the timing of any future policy easing' is not supported by the source. Rewording or removing it is recommended.",
+     "Actor 'Colombian borrowers and economic activity': the source only says 12.25% is 'alto para la actividad económica'. The added point about prolonged holds keeping financing costs elevated is an inference beyond the text. Consider tightening it to the source wording."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [
+   {
+    "id": "2026-11-18-fed-releases-minutes-of-the-october-27-28-2026-f",
+    "date": "2026-12-07",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+    "reason": "Same source as a brief that was already withdrawn (2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-): one source, one brief.",
+    "reason_es": "Misma fuente que una nota que ya se había retirado (2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-): una fuente, una nota."
+   }
+  ],
+  "expired": [
+   {
+    "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+    "date": "2026-12-07",
+    "kind": "premarket",
+    "reason": "Pre-market note for a single day; that session is over.",
+    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+   },
+   {
+    "id": "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
+    "date": "2026-12-07",
+    "kind": "premarket",
+    "reason": "Pre-market note for a single day; that session is over.",
+    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+   },
+   {
+    "id": "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
+    "date": "2026-12-07",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   },
+   {
+    "id": "2026-11-20-msci-colcap-falls-6-24-in-the-week-to-nov-20-and",
+    "date": "2026-12-07",
+    "kind": "weekly",
+    "reason": "Weekly summary; the week it describes is over.",
+    "reason_es": "Resumen semanal: la semana que describe ya terminó."
+   },
+   {
+    "id": "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
+    "date": "2026-12-07",
+    "kind": "month",
+    "reason": "This rate was valid for one month only, and that month is over.",
+    "reason_es": "Esta tasa regía solo para un mes, y ese mes ya terminó."
+   },
+   {
+    "id": "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
+    "date": "2026-12-07",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   }
+  ],
+  "possible_duplicates": [
+   {
+    "id": "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-",
+    "other": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
+    "why": "same indicator and period (pce m10)"
+   }
+  ]
+ },
+ "insight_checks": [
+  {
+   "id": "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "If inflation keeps easing toward the 6.70%–6.78% range seen in other surveys, a steady rate tends to hold and cuts tend to come later.",
+       "why": "This is not a standard mechanism. Easing inflation usually brings cuts sooner, not later, and no source says cuts would be delayed."
+      },
+      {
+       "text": "The next Citi survey, with its 2027 rate of 11.25% and GDP of 2.0%",
+       "why": "The 11.25% rate and 2.0% GDP forecasts come from the current November Citi survey, not the next one."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 14,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-07-banrep-s-villar-says-minimum-wage-rise-must-exce",
+   "events": [
+    "banrep_cut"
+   ],
+   "rounds": [
+    {
+     "claims": 19,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 9,
+   "review": 9
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}
