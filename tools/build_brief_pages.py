@@ -6,6 +6,8 @@ Input is the robot's data (branch `drafts`): live/briefs-live.json, optionally r
   brief/index.html             Spanish index       en/brief/index.html        English index
   brief/brief.css              shared stylesheet   sitemap.xml                static entries kept + every brief page
 Retracted briefs that were published get a short "this brief was withdrawn" page (noindex, no brief text, not in the sitemap).
+Expired briefs (live["expired"]: their moment has passed, e.g. a one-day quote) keep their page and text, with a visible
+"expired" note and the reason; the home page no longer lists them.
 The brief text is AI-written from RSS sources: everything from the JSON is treated as untrusted and HTML-escaped.
 Python 3 standard library only; no network, no model calls.
 
@@ -48,7 +50,9 @@ L = {
             idx_desc="Every SignalPoint brief, newest first: market and economic events in plain words, with the source and an evidence grade.",
             retracted_h="This brief was withdrawn", retracted_p="SignalPoint withdrew this brief after publishing it, and its text is no longer shown.",
             retracted_when="Withdrawn", not_recorded="date not recorded", reason="Reason", retracted_list="Withdrawn briefs",
-            retracted_item="Brief of {d}, withdrawn", read="Read the brief", latest="Latest briefs on the home page"),
+            retracted_item="Brief of {d}, withdrawn", read="Read the brief", latest="Latest briefs on the home page",
+            expired_h="Expired brief", expired_p="This brief described a moment that has passed, so it is no longer on the home page. Its text is kept as it was published.",
+            expired_tag="expired"),
  "es": dict(home="Inicio", all="Todas las notas", glossary="Glosario", other="Read in English", event="Fecha del evento",
             published="Publicada", impact="Impacto por actor", watch="Qué vigilar · seguimientos observables",
             unknown="Lo que no sabemos", source="Fuente:", evidence="Evidencia", none_actor="No se pudo evaluar ningún actor a partir de la fuente.",
@@ -61,7 +65,9 @@ L = {
             idx_desc="Todas las notas de SignalPoint, de la más reciente a la más antigua: eventos del mercado y la economía en palabras simples, con la fuente y un nivel de evidencia.",
             retracted_h="Esta nota fue retirada", retracted_p="SignalPoint retiró esta nota después de publicarla y ya no muestra su texto.",
             retracted_when="Retirada", not_recorded="fecha no registrada", reason="Motivo", retracted_list="Notas retiradas",
-            retracted_item="Nota del {d}, retirada", read="Leer la nota", latest="Últimas notas en la página principal"),
+            retracted_item="Nota del {d}, retirada", read="Leer la nota", latest="Últimas notas en la página principal",
+            expired_h="Nota vencida", expired_p="Esta nota describía un momento que ya pasó, por eso ya no está en la página principal. Su texto se conserva tal como se publicó.",
+            expired_tag="vencida"),
 }
 
 def e(s): return html.escape("" if s is None else str(s), quote=True)
@@ -107,7 +113,15 @@ def retracted_map(raw):
         if isinstance(k, dict): k, v = k.get("id"), k
         if isinstance(k, str) and ID_RE.match(k):
             v = v if isinstance(v, dict) else {}
-            out[k] = {"date": day(v.get("date")), "reason": txt(v.get("reason"), 400)}
+            out[k] = {"date": day(v.get("date")), "reason": txt(v.get("reason"), 400), "reason_es": txt(v.get("reason_es"), 400)}
+    return out
+
+def expired_map(raw):
+    """live["expired"]: [{id, date, reason, reason_es}] written by tools/news_drafts.py."""
+    out = {}
+    for x in raw if isinstance(raw, list) else []:
+        if isinstance(x, dict) and isinstance(x.get("id"), str) and ID_RE.match(x["id"]):
+            out[x["id"]] = {"date": day(x.get("date")), "reason": txt(x.get("reason"), 400), "reason_es": txt(x.get("reason_es"), 400)}
     return out
 
 def valid_brief(b):
@@ -141,7 +155,7 @@ def collect(live, archive_dir, retracted):
         b = next((x for x in (live.get("briefs") or []) if isinstance(x, dict) and x.get("id") == i), None) if isinstance(live, dict) else None
         if b is None and i in arch and i in pub_at: b = arch[i]
         if b is None: continue                       # never published or no data: no page
-        gone.append({"id": i, "pub": pub_at.get(i) or i[:10], "event": day(b.get("eventDate")), "date": r["date"], "reason": r["reason"]})
+        gone.append({"id": i, "pub": pub_at.get(i) or i[:10], "event": day(b.get("eventDate")), "date": r["date"], "reason": r["reason"], "reason_es": r.get("reason_es", "")})
     briefs.sort(key=lambda b: (b["_pub"][:10], day(b.get("eventDate")), b["id"]), reverse=True)
     gone.sort(key=lambda g: g["pub"], reverse=True)
     return briefs, gone
@@ -224,6 +238,11 @@ def brief_page(b, lang):
     if v["event"]: dates.append('%s: <time datetime="%s">%s</time>' % (t["event"], v["event"], fmt(v["event"], lang)))
     dates.append('%s: <time datetime="%s">%s</time>' % (t["published"], e(pub[:10]), fmt(pub, lang)))
     out.append('<p class="dates">%s</p>' % " · ".join(dates))
+    x = b.get("_expired")
+    if x:
+        why = (x.get("reason_es") if lang == "es" else "") or x.get("reason") or ""
+        out.append('<p class="expired"><b>%s%s.</b> %s%s</p>' % (t["expired_h"], (" · " + fmt(x["date"], lang)) if x.get("date") else "", e(t["expired_p"]),
+                   (' <b>%s:</b> %s' % (t["reason"], e(why))) if why else ""))
     if v["grade"]: out.append('<p class="grade"><b>%s %s</b><span>%s</span></p>' % (t["evidence"], e(GRADE[lang][v["grade"]]), e(t["grades"])))
     out.append('<p class="lede">%s</p>' % e(v["summary"]))
     out.append('<section><h2>%s</h2><p class="note">%s</p>' % (t["impact"], e(t["legend"])))
@@ -259,7 +278,8 @@ def retracted_page(g, lang):
     bits = ["%s: %s" % (t["published"], fmt(g["pub"], lang))]
     bits.append("%s: %s" % (t["retracted_when"], fmt(g["date"], lang) if g["date"] else t["not_recorded"]))
     out.append(" · ".join(bits) + "</p>")
-    if g["reason"]: out.append('<p><b>%s:</b> %s</p>' % (t["reason"], e(g["reason"])))
+    why = (g.get("reason_es") if lang == "es" else "") or g["reason"]
+    if why: out.append('<p><b>%s:</b> %s</p>' % (t["reason"], e(why)))
     out.append("</article>" + foot(lang, root))
     return "".join(out)
 
@@ -276,8 +296,9 @@ def index_page(briefs, gone, lang):
     for b in briefs:
         v = view(b, lang)
         href = b["id"] + "/"
-        out.append('<li><p class="dates"><time datetime="%s">%s</time>%s</p><h2><a href="%s">%s</a></h2><p>%s</p></li>' % (
-            e(b["_pub"][:10]), fmt(b["_pub"], lang), (" · " + e(v["cat"])) if v["cat"] else "", e(href), e(v["title"]), e(clip(v["summary"], 120))))
+        out.append('<li><p class="dates"><time datetime="%s">%s</time>%s%s</p><h2><a href="%s">%s</a></h2><p>%s</p></li>' % (
+            e(b["_pub"][:10]), fmt(b["_pub"], lang), (" · " + e(v["cat"])) if v["cat"] else "", (" · " + t["expired_tag"]) if b.get("_expired") else "",
+            e(href), e(v["title"]), e(clip(v["summary"], 120))))
     out.append("</ol>")
     if gone:
         out.append('<h2 class="sub">%s</h2><ul class="gonelist">' % t["retracted_list"])
@@ -304,6 +325,7 @@ ul.actors p{margin:.2em 0}.who{font-weight:700}.tk{font-size:.8rem;color:var(--m
 ul.unk li{padding-left:1.1em;position:relative;margin:.4em 0}ul.unk li:before{content:"?";position:absolute;left:0;color:var(--accent);font-weight:700}
 .src{margin-top:2em;padding-top:1em;border-top:2px solid var(--line);overflow-wrap:anywhere}
 ol.list h2{font-size:1.05rem;margin:.1em 0 .3em;line-height:1.3}ol.list p{margin:.2em 0}ol.list li>p:last-child{font-size:.95rem}
+.expired{background:var(--card);border:2px solid var(--mix);border-radius:14px;padding:10px 14px;font-size:.92rem}
 h2.sub{font-size:1rem;color:var(--muted)}ul.gonelist li{margin:.3em 0;font-size:.9rem}
 a{color:var(--accent)}ol.list h2 a{color:var(--ink);text-decoration:none}ol.list h2 a:hover{color:var(--accent);text-decoration:underline}
 .more{margin-top:1.6em}footer{font-size:.8rem;color:var(--muted);max-width:720px;margin:0 auto;padding:0 20px 40px}
@@ -347,9 +369,13 @@ def main(argv=None):
     live = load_json(a.live, None)
     if not isinstance(live, dict) or not isinstance(live.get("briefs"), list):
         print("error: %s is not a briefs-live.json" % a.live, file=sys.stderr); return 2
+    exp = expired_map(live.get("expired"))
     ret = retracted_map(load_json(a.retracted, []))
-    ret.update({k: v for k, v in retracted_map(live.get("retracted") or []).items() if k not in ret})
+    # live["retracted"] is what the home page hides: withdrawn AND expired ids. Expired ones are not withdrawn.
+    ret.update({k: v for k, v in retracted_map(live.get("retracted") or []).items() if k not in ret and k not in exp})
     briefs, gone = collect(live, a.archive, ret)
+    for b in briefs:
+        if b["id"] in exp: b["_expired"] = exp[b["id"]]
     write(os.path.join(a.site, "brief", "brief.css"), CSS)
     for b in briefs:
         for l in ("es", "en"): write(os.path.join(a.site, path_for(l, b["id"]), "index.html"), brief_page(b, l))
