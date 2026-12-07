@@ -3,7 +3,11 @@ grounded ONLY in the fetched source text. Every draft goes through automated che
 check that every number in the summaries appears in the source, and a fact-check review by a second model (the "editor").
 Drafts that pass all three are PUBLISHED AUTOMATICALLY to live/briefs-live.json (at most SP_MAX_PUBLISH per run), which the
 site reads from the `drafts` branch. No person reviews a brief before it is published; the rest are held or rejected, and
-every decision is written to <date>.json and audit-summary.json. A published brief is withdrawn by adding its id to retracted.json."""
+every decision is written to <date>.json and audit-summary.json. A published brief is withdrawn by adding its id to retracted.json.
+Each run also applies the deterministic checks of tools/news_checks.py: a draft that tells the same story as a live brief is held;
+a live brief that shares its source with a withdrawn or an older brief is withdrawn (with its reason in retracted.json); a live
+brief whose moment has passed (a one-day quote, a weekly summary...) expires: it leaves the home page and its page says why.
+SP_LIFECYCLE=0 turns the automatic withdrawals and expiry off (duplicates are still held)."""
 import json, os, re, sys, time, html, subprocess, urllib.request, urllib.error, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 OUT = sys.argv[1] if len(sys.argv) > 1 else "drafts"
@@ -30,7 +34,6 @@ KEEP_LIVE = 40
 UA = {"User-Agent": "Mozilla/5.0 (SignalPoint news drafts; github.com/martinfgaleano-crypto/signalpoint)"}
 FEEDS = [
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml", "A"),
-    ("US Bureau of Labor Statistics", "https://www.bls.gov/feed/bls_latest.rss", "A"),
     ("US Energy Information Administration", "https://www.eia.gov/rss/todayinenergy.xml", "A"),
     ("Valora Analitik", "https://www.valoraanalitik.com/feed/", "B"),
     ("Portafolio", "https://www.portafolio.co/rss/economia.xml", "B"),
@@ -51,8 +54,15 @@ def text_of(raw):
     s = re.sub(r"(?is)<(script|style|nav|header|footer|aside)[^>]*>.*?</\1>", " ", s)
     s = re.sub(r"(?s)<[^>]+>", " ", s); s = html.unescape(s)
     return re.sub(r"\s+", " ", s).strip()
+import news_checks as NC
+LIFECYCLE = os.environ.get("SP_LIFECYCLE", "1") != "0"
 def items():
     out, log = [], {}
+    try:   # BLS through its official API (its website, and so its RSS feed, refuses programs: HTTP 403)
+        b = NC.bls_items(datetime.now(timezone.utc).date(), NC.bls_fetch(datetime.now(timezone.utc).date(), ua=UA))
+        out += b; log["US Bureau of Labor Statistics"] = "%d via api.bls.gov (%s)" % (len(b), ", ".join(x["title"] for x in b) or "no release from last month yet")
+    except Exception as e:
+        log["US Bureau of Labor Statistics"] = "error (api.bls.gov): " + repr(e)[:120]
     cutoff = datetime.now(timezone.utc) - timedelta(hours=72)
     for name, url, grade in FEEDS:
         try:
@@ -166,21 +176,34 @@ def main():
         if k in _seen_t: continue
         _seen_t.add(k); _dedup.append(c)
     cand = _dedup
+    # the same story already live (same source, near-identical title, or same indicator and period): no draft, no model call
+    lp0 = os.path.join(OUT, "live", "briefs-live.json")
+    _d0 = datetime.fromisoformat(today).date()   # briefs that expire today are not "already live" for a new story
+    live0 = [b for b in ((json.load(open(lp0)).get("briefs") or []) if os.path.exists(lp0) else []) if not NC.expiry(b, _d0)]
+    dup_drop, _kept = [], []
+    for c in cand:
+        d = NC.duplicate_of(c, live0 + _kept)
+        if d: dup_drop.append({"title": c["title"], "url": c["link"], "duplicate_of": d[0], "why": d[1]}); seen.add(c["link"])
+        else: _kept.append(c)
+    cand = _kept
     us_q = [c for c in cand if c["feed"] in US_FEEDS]; co_q = [c for c in cand if c["feed"] not in US_FEEDS]; mixed = []
     while us_q or co_q:   # alternate the two markets so each run covers the US and Colombia
         if us_q: mixed.append(us_q.pop(0))
         if co_q: mixed.append(co_q.pop(0))
     cand = mixed
     report = {"generatedAt": datetime.now(timezone.utc).isoformat(), "model": MODEL, "feeds": feedlog, "briefs": [], "rejected": []}
-    report["candidates"] = {"from_feeds": len(raw_cand), "after_filter": len(cand), "sample": [c["title"][:90] for c in cand[:8]], "dropped": {"seen": sum(1 for c in raw_cand if c["link"] in seen), "skip": sum(1 for c in raw_cand if SKIP.search(c["title"])), "no_topic": sum(1 for c in raw_cand if c["grade"] != "A" and score(c) < 1)}, "raw_sample": [[c["grade"], score(c), c["title"][:70]] for c in raw_cand[:6]]}
+    report["candidates"] = {"from_feeds": len(raw_cand), "after_filter": len(cand), "sample": [c["title"][:90] for c in cand[:8]], "dropped": {"seen": sum(1 for c in raw_cand if c["link"] in seen), "skip": sum(1 for c in raw_cand if SKIP.search(c["title"])), "no_topic": sum(1 for c in raw_cand if c["grade"] != "A" and score(c) < 1), "duplicate": len(dup_drop)}, "raw_sample": [[c["grade"], score(c), c["title"][:70]] for c in raw_cand[:6]]}
+    report["duplicates_skipped"] = dup_drop   # candidates not drafted because the story is already live
     if not KEY:
         report["note"] = "ANTHROPIC_API_KEY is not set: candidates listed, no drafts written."
         report["candidates"] = cand[:20]
     for c in (cand[:MAX_ITEMS] if KEY else []):
         # a new draft needs one writing call and one editor call; without both, stop here (the item stays unseen and comes back next run)
         if budget_left("draft") < 1 or budget_left("review") < 1: budget_note("drafting stopped"); break
-        try: src = text_of(get(c["link"]))[:9000]
-        except Exception as e: src = c["desc"]
+        if c.get("src"): src = c["src"][:9000]   # BLS: the official figures themselves (the website blocks programs)
+        else:
+            try: src = text_of(get(c["link"]))[:9000]
+            except Exception as e: src = c["desc"]
         prompt = f"{SCHEMA}\n\nSource: {c['feed']} (evidence grade suggested: {c['grade']})\nURL: {c['link']}\nPublished: {c['date']}\nHeadline: {c['title']}\n\nSOURCE TEXT:\n{src}"
         try:
             b = claude(prompt)
@@ -294,25 +317,81 @@ def _track_add(track, b, ins):
         k = (b["id"], p["asset"], p["h"])
         if any((q["id"], q["asset"], q["h"]) == k for q in track.get("open", []) + track.get("closed", [])): continue
         track.setdefault("open", []).append(dict(p, id=b["id"], date=(b.get("eventDate") or datetime.now(timezone.utc).date().isoformat())[:10]))
+def _source_urls():
+    """id -> source URL of every brief the robot ever drafted (dated run files), to withdraw by source and not only by id."""
+    out = {}
+    for f in sorted(os.listdir(OUT)) if os.path.isdir(OUT) else []:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f): continue
+        try: d = json.load(open(os.path.join(OUT, f)))
+        except Exception: continue
+        for a in d.get("audit") or []:
+            if isinstance(a, dict) and a.get("id") and a.get("url"): out.setdefault(a["id"], a["url"])
+        for b in d.get("briefs") or []:
+            if isinstance(b, dict) and b.get("id") and isinstance(b.get("source"), dict): out.setdefault(b["id"], b["source"].get("url"))
+    return out
+def lifecycle(live, ret_map, expired, today, report):
+    """Withdraw live briefs that repeat a source, and expire the ones whose moment has passed. Visible, never silent:
+    each one gets a dated reason in retracted.json or in live["expired"], and a line in the run's audit."""
+    now = datetime.now(timezone.utc).date().isoformat(); day = datetime.fromisoformat(today).date()
+    src = _source_urls()
+    for b in live["briefs"]: src.setdefault(b["id"], b["source"]["url"])
+    gone_urls = {NC.norm_url(src[i]): i for i in ret_map if src.get(i)}
+    log = report.setdefault("lifecycle", {"withdrawn": [], "expired": [], "possible_duplicates": []})
+    first_by_url = {}
+    for b in sorted(live["briefs"], key=lambda b: b["id"]):   # oldest id first: the first brief on a source is the one kept
+        u = NC.norm_url(b["source"]["url"])
+        if b["id"] in ret_map: continue
+        if u in gone_urls:
+            o = gone_urls[u]
+            ret_map[b["id"]] = {"id": b["id"], "date": now, "url": b["source"]["url"],
+                "reason": "Same source as a brief that was already withdrawn (%s): one source, one brief." % o,
+                "reason_es": "Misma fuente que una nota que ya se había retirado (%s): una fuente, una nota." % o}
+        elif u in first_by_url:
+            o = first_by_url[u]
+            ret_map[b["id"]] = {"id": b["id"], "date": now, "url": b["source"]["url"],
+                "reason": "Duplicate: same source as brief %s, which stays published." % o,
+                "reason_es": "Duplicada: misma fuente que la nota %s, que sigue publicada." % o}
+        else: first_by_url[u] = b["id"]; continue
+        log["withdrawn"].append(dict(ret_map[b["id"]]))
+    for b in live["briefs"]:
+        if b["id"] in ret_map or b["id"] in expired: continue
+        x = NC.expiry(b, day)
+        if x:
+            expired[b["id"]] = {"id": b["id"], "date": now, "kind": x[0], "reason": x[1], "reason_es": x[2]}
+            log["expired"].append(expired[b["id"]])
+    keep = [b for b in live["briefs"] if b["id"] not in ret_map and b["id"] not in expired]
+    for i, b in enumerate(keep):   # same story, different sources: reported for a person to judge, not withdrawn automatically
+        d = NC.duplicate_of(b, keep[i + 1:])
+        if d and d[1] != "same source URL": log["possible_duplicates"].append({"id": b["id"], "other": d[0], "why": d[1]})
+    live["briefs"] = keep
 def publish(report, today):
     """Automatic publication with self-review: only drafts that passed the gate, the number check and the editor review."""
     os.makedirs(os.path.join(OUT, "live"), exist_ok=True)
     lp = os.path.join(OUT, "live", "briefs-live.json")
     live = json.load(open(lp)) if os.path.exists(lp) else {"briefs": []}
-    retracted = set(json.load(open(os.path.join(OUT, "retracted.json")))) if os.path.exists(os.path.join(OUT, "retracted.json")) else set()
-    have = {b["id"] for b in live["briefs"]} | {b["source"]["url"] for b in live["briefs"]}
+    rp = os.path.join(OUT, "retracted.json")
+    ret_map = NC.load_retracted(json.load(open(rp))) if os.path.exists(rp) else {}
+    expired = {x["id"]: x for x in live.get("expired") or [] if isinstance(x, dict) and x.get("id")}
+    if LIFECYCLE: lifecycle(live, ret_map, expired, today, report)
+    retracted = set(ret_map)
+    have = {b["id"] for b in live["briefs"]} | {NC.norm_url(b["source"]["url"]) for b in live["briefs"]} | set(expired)
     ok_ids = [a["id"] for a in report.get("audit", []) if a.get("decision") == "publish"]
     byid = {b["id"]: b for b in report["briefs"]}
     added = 0
     tp = os.path.join(OUT, "live", "track.json"); track = json.load(open(tp)) if os.path.exists(tp) else {"open": [], "closed": []}
     for i in ok_ids:
         b = byid.get(i)
-        if not b or i in have or b["source"]["url"] in have or i in retracted: continue
+        if not b or i in have or NC.norm_url(b["source"]["url"]) in have or i in retracted: continue
+        dup = NC.duplicate_of(b, live["briefs"])   # also catches two drafts of one story in the same run (the Nov 18 Fed twin)
+        if dup:
+            for a in report["audit"]:
+                if a.get("id") == i and not a.get("publishedAt"): a["decision"] = "hold"; a["duplicate_of"] = {"id": dup[0], "why": dup[1]}
+            continue
         if added >= MAX_PUBLISH:   # passed every check but over the publish limit (always the case when SP_MAX_PUBLISH=0): held, not published
             for a in report["audit"]:
                 if a.get("id") == i and not a.get("publishedAt"): a["held"] = "publish limit (SP_MAX_PUBLISH=%d)" % MAX_PUBLISH
             continue
-        live["briefs"].insert(0, b); added += 1
+        live["briefs"].insert(0, b); added += 1; have |= {i, NC.norm_url(b["source"]["url"])}
         ins = make_insight(b)
         if ins: _track_add(track, b, ins); live.setdefault("insights", {})[i] = ins
         for a in report["audit"]:
@@ -331,7 +410,11 @@ def publish(report, today):
     live["track"] = dict(track.get("summary", {}), recent=[{k: p[k] for k in ("id", "event", "asset", "h", "dir", "share", "realized", "held", "closedOn")} for p in track.get("closed", [])[-8:]])
     report["insight_checks"] = INSIGHT_LOG
     report["budget"] = {"calls": dict(CALLS), "limits": dict(LIMITS), "max_publish": MAX_PUBLISH, "hit": list(BUDGET_HIT)}
-    live["updatedAt"] = datetime.now(timezone.utc).isoformat(); live["retracted"] = sorted(retracted)
+    # "retracted" is the list of ids the home page hides (index.html reads it): withdrawn AND expired briefs.
+    # Each brief page tells them apart (tools/build_brief_pages.py reads retracted.json and "expired").
+    live["expired"] = sorted(expired.values(), key=lambda x: x["id"])
+    live["updatedAt"] = datetime.now(timezone.utc).isoformat(); live["retracted"] = sorted(retracted | set(expired))
+    json.dump(NC.dump_retracted(ret_map), open(rp, "w"), ensure_ascii=False, indent=1)
     json.dump(live, open(lp, "w"), ensure_ascii=False, indent=1)
     json.dump(report, open(os.path.join(OUT, f"{today}.json"), "w"), ensure_ascii=False, indent=1)
     # running audit summary
@@ -350,7 +433,7 @@ def selftest():
         sent.append(json.loads(body)["model"]); m = json.loads(body)["messages"][0]["content"]
         if m.startswith(REVIEW): return json.dumps({"pass": True, "relevance": 5, "issues": []})
         n = re.search(r"Headline: T(\d+)", m).group(1)
-        return json.dumps({"title": "Test brief " + n, "eventDate": day, "summary": "Nothing with figures.", "source": {"name": "t", "url": ""}, "es": {"summary": "Nada con cifras."}})
+        return json.dumps({"title": "Test brief " + ["alpha", "bravo", "charlie", "delta"][int(n)], "eventDate": day, "summary": "Nothing with figures.", "source": {"name": "t", "url": ""}, "es": {"summary": "Nada con cifras."}})
     def fake_items(): return [{"feed": "Federal Reserve", "grade": "A", "title": "T%d" % i, "link": "https://example.test/%d" % i, "desc": "", "date": day} for i in range(4)], {}
     g.update(_http=fake_http, items=fake_items, get=lambda url, timeout=40: b"source text", validate=lambda b, today: {"ok": True, "errors": []}, KEY="selftest", SB_KEY="")
     time.sleep = lambda s: None; insight_ml.score = lambda t: t
@@ -371,7 +454,50 @@ def selftest():
     rep, live, summ = run(16, 12, 0)      # SP_MAX_PUBLISH=0: drafts and audit written, nothing goes live
     assert len(rep["briefs"]) == 4 and live["briefs"] == [] and summ["published"] == 0 and summ["held_by_publish_limit"] == 4, "max publish 0"
     assert all(a.get("held") and not a.get("publishedAt") for a in rep["audit"]), "held marks"
+    checks_selftest()
     print("selftest ok")
+def checks_selftest():
+    """Duplicates, expiry and BLS parsing (tools/news_checks.py), offline."""
+    from datetime import date
+    d = lambda s: date.fromisoformat(s)
+    fed = {"id": "2026-11-18-fed-releases-minutes-of-the-october-27-28-2026-f", "title": "Fed releases minutes of the October 27-28, 2026 FOMC meeting", "region": "US", "eventDate": "2026-11-18",
+           "source": {"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"}}
+    twin = dict(fed, id="2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-", title="Fed releases minutes of October 27-28, 2026 FOMC meeting")
+    assert NC.duplicate_of(twin, [fed])[1] == "same source URL", "same URL"
+    assert NC.duplicate_of(dict(twin, source={"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm?utm_source=x"}), [fed]), "tracking params"
+    pce1 = {"id": "a", "title": "US PCE inflation rose to 3.8% in October; core at 3.3%", "region": "US", "eventDate": "2026-11-25", "source": {"url": "https://www.cnbc.com/x"}}
+    pce2 = {"id": "b", "title": "US personal income up 0.7% in October; PCE prices rise", "region": "US", "eventDate": "2026-11-25", "source": {"url": "https://www.bea.gov/y"}}
+    assert NC.duplicate_of(pce1, [pce2]), "same indicator, same month"
+    cpi_sep = dict(pce2, title="US personal income up 0.4% in September", id="c")
+    assert not NC.duplicate_of(pce1, [cpi_sep]), "different month is a different story"
+    jobs = {"id": "j", "title": "US payrolls fell 6,000 in November versus 86,000", "region": "US", "eventDate": "2026-12-04", "source": {"url": "https://www.cnbc.com/j"}}
+    bls = {"title": "The Employment Situation: November 2026 (BLS data)", "link": "https://www.bls.gov/news.release/empsit.nr0.htm#2026-11", "date": "2026-12-07"}
+    adp = {"id": "p", "title": "ADP: US private employers added 76,000 jobs in November", "region": "US", "eventDate": "2026-12-02", "source": {"url": "https://www.cnbc.com/p"}}
+    assert NC.duplicate_of(bls, [jobs]) and not NC.duplicate_of(adp, [jobs]), "BLS candidate vs live jobs brief; ADP is not payrolls"
+    E = lambda t, ev, today, **k: NC.expiry(dict({"title": t, "eventDate": ev, "source": {"url": ""}}, **k), d(today))
+    assert E("Dollar opens at COP 3,534 in Colombia", "2026-11-26", "2026-11-27")[0] == "quote" and not E("Dollar opens at COP 3,534 in Colombia", "2026-11-26", "2026-11-26"), "one-day quote"
+    assert not E("Colombian peso closes at COP 3,303", "2026-11-20", "2026-11-22"), "Friday close still current on the weekend"
+    assert E("MSCI Colcap falls 6.24% in the week to Nov 20", "2026-11-20", "2026-11-27")[0] == "weekly" and not E("MSCI Colcap falls 6.24% in the week to Nov 20", "2026-11-20", "2026-11-26"), "weekly"
+    assert E("Colombia's October usury cap: 28.59%", "2026-11-17", "2026-12-07")[0] == "month" and not E("Colombia's December usury cap", "2026-11-28", "2026-12-07"), "usury month"
+    W = [{"due": "2026-12-01"}, {"due": "2026-12-04"}]
+    assert E("Something", "2026-12-01", "2026-12-08", watch=W)[0] == "watch" and not E("Something", "2026-12-01", "2026-12-07", watch=W) and not E("Something", "2026-12-01", "2027-01-01", watch=W + [{"due": ""}]), "watch dates"
+    assert E("Stocks fall after strong jobs report", "2026-12-04", "2026-12-07")[0] == "move", "a one-day move is not a pre-market note"
+    assert E("Asian and European stocks rise as AI shares rebound", "2026-11-27", "2026-11-30", source={"url": "https://www.valoraanalitik.com/premercado-x"})[0] == "premarket", "pre-market by its source"
+    assert not E("Stocks fall in the week to Dec 4", "2026-12-04", "2026-12-07"), "a weekly summary lasts a week"
+    q1 = {"id": "d1", "title": "Dollar opens at COP 3,534 in Colombia", "region": "Colombia", "eventDate": "2026-11-26", "source": {"url": "https://x.test/1"}}
+    q2 = {"title": "Dollar opens at COP 3,520 in Colombia", "link": "https://x.test/2", "date": "2026-11-27"}
+    assert not NC.duplicate_of(q2, [q1]), "next day's quote is a new story"
+    assert NC.duplicate_of(dict(q2, date="2026-11-26", title="Dollar opens at COP 3,534 in Colombia's market"), [q1]), "same day, same figure: duplicate"
+    assert not E("Banrep's Acosta says 2027 minimum wage rise should track inflation", "2026-11-27", "2027-01-01"), "ordinary brief does not expire"
+    row = lambda y, m, v, f=(): {"year": str(y), "period": "M%02d" % m, "value": str(v), "footnotes": [{"text": t} for t in f]}
+    api = {"status": "REQUEST_SUCCEEDED", "Results": {"series": [
+        {"seriesID": "CES0000000001", "data": [row(2026, 11, 159209, ["preliminary"]), row(2026, 10, 159215)]},
+        {"seriesID": "LNS14000000", "data": [row(2026, 11, 4.0), row(2026, 10, 4.1)]},
+        {"seriesID": "CUSR0000SA0", "data": [row(2026, 10, 337.476), row(2026, 9, 336.298)]}]}}
+    it = NC.bls_items(d("2026-12-07"), NC.bls_fetch(d("2026-12-07"), post=lambda body: api))
+    assert [x["link"] for x in it] == ["https://www.bls.gov/news.release/empsit.nr0.htm#2026-11"], "only last month's release is news"
+    assert "a change of -6 thousand" in it[0]["src"] and "4.0% in November 2026" in it[0]["src"], it[0]["src"]
+    rm = NC.load_retracted(["x-old", {"id": "y", "reason": "r"}]); assert NC.dump_retracted(rm) == ["x-old", {"id": "y", "reason": "r"}], "retracted.json round trip"
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
     else: main()
