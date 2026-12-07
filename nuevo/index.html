@@ -1518,6 +1518,16 @@ html.sp-bold .pc-mc .pc-more{border:0!important;background:none!important;color:
 @keyframes mnPop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.12);opacity:1}100%{transform:scale(1)}}
 .mn-pop{animation:mnPop .5s cubic-bezier(.3,1.6,.5,1) both}
 @media (prefers-reduced-motion:reduce){.mn-pop{animation:none}}
+html.sp-bold .pc-today{display:grid;gap:10px}
+@media (min-width:900px){html.sp-bold .pc-today{grid-template-columns:repeat(3,1fr)}}
+html.sp-bold .pc-tn{display:flex;flex-direction:column;gap:4px;text-align:left;background:#fff;border:2px solid rgba(15,23,42,.08);border-bottom:5px solid rgba(15,23,42,.16);border-radius:18px;padding:12px 14px;font:inherit;color:var(--ink);cursor:pointer;transition:transform .08s ease,border-bottom-width .08s ease}
+html.sp-bold .pc-tn:active{transform:translateY(3px);border-bottom-width:2px;margin-bottom:3px}
+html.sp-bold .pc-tn b{font-size:15.5px;line-height:1.3}
+html.sp-bold .pc-tn .pc-sum{font-size:13.5px;color:var(--muted,#5B6478);line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+html.sp-bold .pc-tn .pc-d{font-size:12px;color:var(--muted,#5B6478)}
+html.sp-bold .pc-tl{margin-top:6px}
+html.sp-bold .pc-les,html.sp-bold .pc-wait{margin-top:14px}
+html.sp-bold .pc-wait{background:#fff;border:2px solid rgba(15,23,42,.08);border-bottom:5px solid rgba(15,23,42,.16);border-radius:18px;padding:14px;margin-top:12px}
 @media (prefers-reduced-motion:reduce){html.sp-bold *{transition:none!important}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
@@ -1570,6 +1580,7 @@ html.sp-bold .pc-mc .pc-more{border:0!important;background:none!important;color:
 var S={lang:"es",prem:null,user:null,plan:null,course:null,authNote:"",authBusy:false,lstep:{},lw:{},lq:{},watch:[],learned:{},lesson:null,wiKind:"fixed_borrowing",wiAmount:"500000",wiMove:null,markets:{},msel:null,mq:"",tryKind:"fixed_borrowing",tryAmount:"500000",items:[],moves:{},itemErr:"",briefs:[],loaded:false,loadNote:"",sel:null,cat:"All",q:"",mine:false,view:"briefing",wl:[],saved:[],draft:"",result:null,busy:false,err:"",db:null,uid:null,sample:null,canSave:false,desc:"",descDraft:null,descBusy:false,lens:{},lensBusy:null,lensErr:"",lensFor:null,saveNote:"",runs:[],auto:null,runsLoaded:false,gone:{terms:[],briefs:[]}};
 var IMP={favorable:["fav","▲","Favorable"],adverse:["adv","▼","Adverse"],mixed:["mix","◆","Mixed"],undetermined:["und","○","Undetermined"]};
 var VIEWS=["markets","briefing","checkpoints","learn","exposure","plans","method","account"];
+function hView(h){return h==="fechas"?"checkpoints":h}function vHash(v){return v==="checkpoints"&&typeof SP_BOLD!=="undefined"&&SP_BOLD?"fechas":v}
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function imp(k){return IMP[k]||IMP.undetermined}
@@ -2379,6 +2390,12 @@ function pcHome(){
   if(news)nw='<p class="pc-sec">'+(c==="co"?T("The Colombia story","La noticia de Colombia"):T("The US story","La noticia de EE. UU."))+'</p><div class="pc-news"><button data-open="'+esc(news.id)+'"><span class="pc-d">'+(s19Day(news.eventDate))+"</span><b>"+esc(news.title)+'</b><span class="pc-sum">'+esc(pcLine(news))+'</span></button><p class="pc-l">'+esc((news.source||{}).name||"")+" · "+(news.private?"":T("Written by AI","Escrita por IA"))+'</p><details class="pc-ai"><summary>'+T("What does “written by AI” mean?","¿Qué quiere decir «escrita por IA»?")+"</summary><p>"+T("An AI writes each story from the source it cites. New stories go through an automatic check of most figures in the summary and a second AI. No person reviews each one before it is published, so the source is always one tap away. When we find an error, we correct it in the open, with its date.","Una IA escribe cada noticia a partir de la fuente que cita. Las nuevas pasan por una revisión automática de casi todas las cifras del resumen y por una segunda IA. Ninguna persona revisa cada una antes de publicarla; por eso la fuente está siempre a un toque. Si encontramos un error, lo corregimos a la vista y con fecha.")+' <button class="linkish" data-s18go="corrections">'+T("Corrections","Correcciones")+"</button></p></details></div>";
   var ev=aEvents().filter(function(e){return e.topic&&e.topic.cc===c&&e.due&&!e.approx&&dayDiff(e.due)>=0}),dt="";
   if(ev.length)dt='<p class="pc-sec">'+T("Coming up","Lo próximo")+"</p>"+ev.slice(0,2).map(function(e){var dd=dayDiff(e.due);return '<div class="pc-date"><span class="pc-db"><b>'+(+e.due.slice(8))+"</b>"+s19Fmt(e.due,{month:"short"})+"</span><div><b>"+esc(e.title)+"</b>"+(dd<=14?' <span class="pc-soon">'+(dd===0?T("today","hoy"):dd===1?T("tomorrow","mañana"):T("in "+dd+" days","en "+dd+" días"))+"</span>":"")+'<p class="pc-l">'+esc(e.why)+"</p></div></div>"}).join("")+'<button class="linkish pc-more" data-view="checkpoints">'+(ev.length>2?T("See the "+ev.length+" dates","Ver las "+ev.length+" fechas"):T("See the calendar","Ver el calendario"))+" →</button>";
+  if(SP_BOLD){
+    /* New order (Dec 7, outside review + panels): what touches you, today's 3 stories, dates, then markets as context. */
+    var on=S.personalReady&&profList().some(profOn),pool=on?rankEvents(all().filter(matchWl)):all().filter(function(b){return !b.private&&s15In(b,c)}),top=pool.slice(0,3);
+    var tf=top.length?'<p class="pc-sec">'+(on?T("Today it touches you","Hoy te afecta"):(c==="co"?T("Today in Colombia","Hoy en Colombia"):T("Today in the US","Hoy en EE. UU.")))+'</p><div class="pc-today">'+top.map(function(b){return '<button class="pc-tn" data-open="'+esc(b.id)+'"><span class="pc-d">'+esc(s19Day(b.eventDate))+(b.reviewed?" · "+T("reviewed","revisada"):"")+"</span><b>"+esc(b.title)+'</b><span class="pc-sum">'+esc(pcLine(b))+"</span></button>"}).join("")+'</div><p class="pc-l pc-tl">'+T("Written by AI from the cited source. ","Escritas por IA a partir de la fuente citada. ")+'<button class="linkish" data-view="briefing">'+(on?T("All that touch you","Todas las que te tocan"):T("All the news","Todas las noticias"))+" →</button></p>":"";
+    var dt3=ev.length?'<p class="pc-sec">'+T("Coming dates","Próximas fechas")+"</p>"+ev.slice(0,3).map(function(e){var dd=dayDiff(e.due);return '<div class="pc-date"><span class="pc-db"><b>'+(+e.due.slice(8))+"</b>"+s19Fmt(e.due,{month:"short"})+"</span><div><b>"+esc(e.title)+"</b>"+(dd<=14?' <span class="pc-soon">'+(dd===0?T("today","hoy"):dd===1?T("tomorrow","mañana"):T("in "+dd+" days","en "+dd+" días"))+"</span>":"")+'<p class="pc-l">'+esc(e.why)+"</p></div></div>"}).join("")+'<button class="linkish pc-more" data-view="checkpoints">'+(ev.length>3?T("See the "+ev.length+" dates","Ver las "+ev.length+" fechas"):T("See the calendar","Ver el calendario"))+" →</button>":"";
+    return '<section class="pc" aria-labelledby="pc-h"><h1 id="pc-h" class="sr">'+T("Today, in plain words","Hoy, en palabras simples")+'</h1>'+pcPickHtml()+pcStories()+hl+pcMine()+tf+dt3+'<p class="pc-sec">'+T("Markets","Mercados")+'</p><div class="pc-grid">'+rows.map(function(id){return pcTile(id,f)}).join("")+'</div><p class="pc-note">'+(f?T("Every change counts from the same day, "+s19Day(f)+". ","Todos los cambios cuentan desde el mismo día, el "+s19Day(f)+". "):"")+T("Not real time. Tap a card for what it is and its source.","No es tiempo real. Toca una tarjeta para ver qué es y la fuente.")+"</p>"+(S.pcPick?'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>":"")+"</section>"}
   return '<section class="pc" aria-labelledby="pc-h"><h1 id="pc-h" class="sr">'+T("Today, in plain words","Hoy, en palabras simples")+'</h1>'+pcPickHtml()+pcStories()+hl+pcMine()+
     '<div class="pc-grid">'+rows.map(function(id){return pcTile(id,f)}).join("")+'</div><p class="pc-note">'+(f?T("Every change counts from the same day, "+s19Day(f)+". ","Todos los cambios cuentan desde el mismo día, el "+s19Day(f)+". "):"")+T("Not real time. Tap a card for what it is and its source.","No es tiempo real. Toca una tarjeta para ver qué es y la fuente.")+' <button class="linkish" data-view="method">'+T("Correction, Dec 2: headline dates","Corrección del 2 de diciembre: fechas del titular")+"</button></p>"+
     (S.pcPick?'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>":"")+pcLinks(news,ev)+
@@ -2494,6 +2511,14 @@ function vMarkets(){
   if(S.msel&&!S.markets[S.msel])S.msel=null;
   if(!S.msel)S.msel=(watched()[0])||[s15Country()==="co"?"usdcop":"sp500"].filter(function(id){return S.markets[id]})[0]||list[0].id;
   /* The country's day first, in cards; the full board, search and dense blocks folded below. Nothing is removed. */
+  if(SP_BOLD){var ln=typeof lPick==="function"?lPick():null;
+    return pcHome()+
+    mFold("all",T("All markets, search and the board","Todos los mercados, buscador y tablero"),T("The full board by group, similar days, the headline across markets and the search.","El tablero completo por grupos, los días parecidos, el titular de varios mercados y el buscador."),mHero()+mBoard()+(S.pcPick?"":'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>")+hxSimilar())+
+    stocksBlock()+
+    (ln?'<section class="pc pc-les"><p class="pc-sec">'+T("Lesson of the day","Lección del día")+"</p>"+lHero(ln)+'<a class="linkish pc-more" href="glosario/">'+T("Glossary: words explained →","Glosario: palabras explicadas →")+"</a></section>":"")+
+    mFold("trk",T("Did the historical patterns hold?","\u00bfSe cumplieron los patrones hist\u00f3ricos?"),T("How SignalPoint checks whether the past was useful. Not a forecast.","C\u00f3mo revisa SignalPoint si el pasado sirvi\u00f3 de algo. No es un pron\u00f3stico."),trackBlock())+
+    '<section class="pc"><button class="pc-who" data-view="method"><b>'+T("Who makes SignalPoint, and how is it checked?","¿Quién hace SignalPoint y cómo se revisa?")+"</b><span>"+T("Sources, review and corrections →","Fuentes, revisión y correcciones →")+"</span></button>"+
+    '<div class="pc-wait"><p class="pc-sec">'+T("Pro waitlist","Lista de espera de Pro")+'</p><p class="pc-l">'+T("Free stays free. Pro is not on sale yet; leave your email and we will write when it opens.","Lo gratis sigue gratis. Pro aún no se vende; deja tu correo y te escribimos cuando abra.")+"</p>"+waitBlock()+"</div></section>"}
   return pcHome()+
     mFold("all",T("All markets, search and the board","Todos los mercados, buscador y tablero"),T("The full board by group, the headline across markets and the search.","El tablero completo por grupos, el titular de varios mercados y el buscador."),mHero()+mBoard()+(S.pcPick?"":'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>"))+
     stocksBlock()+
@@ -3423,10 +3448,6 @@ function saveProfile(){
   var v=(S.descDraft==null?S.desc:S.descDraft).trim().slice(0,600);
   var count=S.wl.length;addTerms(localTerms(v));if(count!==S.wl.length)invalidateReadings();setProfile(v,"");
 }
-function plansBlock(){
-  var plans=[["Free","Included in the pilot","General briefs, cited sources, evidence grades and the checkpoint ledger."],["Pro","Planned: $19 / month","One exposure profile, event readings, every measured move worked out on your amounts, alerts and a daily email of matching events."],["Team","Planned: $79 / month","Five seats and three exposure profiles for one company."],["Adviser","Planned: $199 / month","Twenty client profiles and exportable readings."]];
-  return '<section class="plans" aria-label="Planned offers"><h4>How SignalPoint could become a business</h4><p class="note">The pilot is free: nothing is charged. These are unvalidated offers and prices. Alerts, email, team seats, multiple profiles and exports are planned features, not available subscriptions.</p><div class="plan-grid">'+plans.map(function(p){return '<div class="plan"><b>'+p[0]+'</b><span class="plan-price">'+p[1]+'</span><p>'+p[2]+'</p></div>'}).join("")+"</div></section>";
-}
 /* ---------- Practice portfolio: virtual pesos, real prices from the board. No real money, no recommendations. ---------- */
 /* Portfolio assets: board markets plus individual stocks (stocks only in the real portfolio). */
 function pfMkt(id){return S.markets[id]||(S.stocks&&S.stocks[id])||null}
@@ -3942,7 +3963,7 @@ function render(){
   if($("n-learn"))$("n-learn").textContent=learnedCount()?learnedCount()+"/"+accessibleLessons().length:"";
   if(S.lang==="es"){trBusy=true;try{trDom($("view"));trDom(document.querySelector("header"))}finally{trBusy=false}}
 }
-function go(v){S.anim="view";S.view=VIEWS.indexOf(v)>=0?v:"briefing";if(location.hash.slice(1)!==S.view){try{location.hash=S.view}catch(e){}}render();window.scrollTo(0,0)}
+function go(v){S.anim="view";S.view=VIEWS.indexOf(v)>=0?v:"briefing";if(location.hash.slice(1)!==vHash(S.view)){try{location.hash=vHash(S.view)}catch(e){}}render();window.scrollTo(0,0)}
 
 /* ---------- events ---------- */
 document.addEventListener("click",function(e){
@@ -4100,7 +4121,7 @@ document.addEventListener("submit",function(e){
   }
   if(e.target.id==="wl-form"){var v=$("wl-in").value.trim();if(v&&S.wl.length<30&&S.wl.map(function(x){return x.toLowerCase()}).indexOf(v.toLowerCase())<0){S.wl.push(v);S.gone.terms=S.gone.terms.filter(function(x){return x!==v.toLowerCase()});invalidateReadings();persist()}render();var i=$("wl-in");if(i)i.focus()}
 });
-window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(VIEWS.indexOf(h)>=0&&h!==S.view){S.view=h;S.anim="view";render()}});
+window.addEventListener("hashchange",function(){var h=hView(location.hash.slice(1));if(VIEWS.indexOf(h)>=0&&h!==S.view){S.view=h;S.anim="view";render()}});
 
 /* ---------- personal state: private db subtree, else this browser ---------- */
 var LS="signalpoint.me";
@@ -4161,7 +4182,7 @@ function vd(d){if(!/^\d{4}-\d{2}-\d{2}$/.test(d||""))return false;var t=new Date
 function arr(x){return Array.isArray(x)?x:[]}
 function parse(t){var m=String(t).match(/\{[\s\S]*\}/);return JSON.parse(m?m[0]:t)}
 /* ---------- boot ---------- */
-S.lang=initLang();trWatch();(function(){var b=$("tolang");if(b){b.textContent=S.lang==="es"?"EN":"ES";b.setAttribute("aria-label",S.lang==="es"?"Read in English":"Leer en espa\u00f1ol")}if(S.lang==="es"){trBusy=true;try{trDom(document.querySelector("footer"));document.title=trText(document.title)||document.title}finally{trBusy=false}}})();authCatch();if(window.SP_PREMIUM)S.prem=mergedPremium(window.SP_PREMIUM);var h0=location.hash.slice(1);if(VIEWS.indexOf(h0)>=0)S.view=h0;else if(!h0&&!window.SP_HOME_BRIEFING)S.view="markets";S.anim="view";
+S.lang=initLang();trWatch();(function(){var b=$("tolang");if(b){b.textContent=S.lang==="es"?"EN":"ES";b.setAttribute("aria-label",S.lang==="es"?"Read in English":"Leer en espa\u00f1ol")}if(S.lang==="es"){trBusy=true;try{trDom(document.querySelector("footer"));document.title=trText(document.title)||document.title}finally{trBusy=false}}})();authCatch();if(window.SP_PREMIUM)S.prem=mergedPremium(window.SP_PREMIUM);var h0=hView(location.hash.slice(1));if(VIEWS.indexOf(h0)>=0)S.view=h0;else if(!h0&&!window.SP_HOME_BRIEFING)S.view="markets";S.anim="view";
 render();
 var timer=setTimeout(function(){if(!S.loaded){S.loaded=true;S.loadNote="Live briefs could not be reached. Sign in to Claude and reopen this page.";render()}},10000);
 (async function(){
