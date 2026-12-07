@@ -2134,7 +2134,7 @@ function spark(m,w,h){
 
 /* Home hero (MotionSites pass): the headline rises line by line once, the last closes of four reference markets sit under it, and the counts run up once. */
 /* Bold home (preview at /nuevo/): a full-screen night hero drawn from the board's own three-month lines. */
-var SP_BOLD=/\/nuevo\/?$/.test(location.pathname)||/[?&]bold=1/.test(location.search);if(SP_BOLD)document.documentElement.classList.add("sp-bold");
+var SP_BOLD=!/[?&]bold=0/.test(location.search);/* Dec 7: the /nuevo/ design is now the home everywhere; ?bold=0 shows the old one for comparison. */if(SP_BOLD)document.documentElement.classList.add("sp-bold");
 function bhDay(iso){return iso?new Date(iso+"T12:00:00Z").toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{day:"numeric",month:"short",timeZone:"UTC"}):""}
 function boldHero(intro){
   /* Compact band (4 dic): the news list comes right after; markets follow the chosen country. */
