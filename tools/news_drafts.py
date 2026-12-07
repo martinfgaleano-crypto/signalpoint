@@ -178,7 +178,8 @@ def main():
     cand = _dedup
     # the same story already live (same source, near-identical title, or same indicator and period): no draft, no model call
     lp0 = os.path.join(OUT, "live", "briefs-live.json")
-    live0 = (json.load(open(lp0)).get("briefs") or []) if os.path.exists(lp0) else []
+    _d0 = datetime.fromisoformat(today).date()   # briefs that expire today are not "already live" for a new story
+    live0 = [b for b in ((json.load(open(lp0)).get("briefs") or []) if os.path.exists(lp0) else []) if not NC.expiry(b, _d0)]
     dup_drop, _kept = [], []
     for c in cand:
         d = NC.duplicate_of(c, live0 + _kept)
@@ -480,6 +481,13 @@ def checks_selftest():
     assert E("Colombia's October usury cap: 28.59%", "2026-11-17", "2026-12-07")[0] == "month" and not E("Colombia's December usury cap", "2026-11-28", "2026-12-07"), "usury month"
     W = [{"due": "2026-12-01"}, {"due": "2026-12-04"}]
     assert E("Something", "2026-12-01", "2026-12-08", watch=W)[0] == "watch" and not E("Something", "2026-12-01", "2026-12-07", watch=W) and not E("Something", "2026-12-01", "2027-01-01", watch=W + [{"due": ""}]), "watch dates"
+    assert E("Stocks fall after strong jobs report", "2026-12-04", "2026-12-07")[0] == "move", "a one-day move is not a pre-market note"
+    assert E("Asian and European stocks rise as AI shares rebound", "2026-11-27", "2026-11-30", source={"url": "https://www.valoraanalitik.com/premercado-x"})[0] == "premarket", "pre-market by its source"
+    assert not E("Stocks fall in the week to Dec 4", "2026-12-04", "2026-12-07"), "a weekly summary lasts a week"
+    q1 = {"id": "d1", "title": "Dollar opens at COP 3,534 in Colombia", "region": "Colombia", "eventDate": "2026-11-26", "source": {"url": "https://x.test/1"}}
+    q2 = {"title": "Dollar opens at COP 3,520 in Colombia", "link": "https://x.test/2", "date": "2026-11-27"}
+    assert not NC.duplicate_of(q2, [q1]), "next day's quote is a new story"
+    assert NC.duplicate_of(dict(q2, date="2026-11-26", title="Dollar opens at COP 3,534 in Colombia's market"), [q1]), "same day, same figure: duplicate"
     assert not E("Banrep's Acosta says 2027 minimum wage rise should track inflation", "2026-11-27", "2027-01-01"), "ordinary brief does not expire"
     row = lambda y, m, v, f=(): {"year": str(y), "period": "M%02d" % m, "value": str(v), "footnotes": [{"text": t} for t in f]}
     api = {"status": "REQUEST_SUCCEEDED", "Results": {"series": [

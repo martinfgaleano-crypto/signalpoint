@@ -28,6 +28,7 @@ STOP = set("""a an the of in on at to for and or by with from as is are was were
 new us u.s. el la los las de del en y o por con para que se su sus un una al lo como más mas""".split())
 def words(t):
     return {w for w in re.findall(r"[a-záéíóúñ0-9][a-záéíóúñ0-9.,%-]*", (t or "").lower()) if w not in STOP and len(w) > 1}
+def nums(t): return set(re.findall(r"\d+(?:[.,]\d+)*", t or ""))
 def title_similarity(a, b):
     wa, wb = words(a), words(b)
     if not wa or not wb: return 0.0
@@ -91,8 +92,10 @@ def duplicate_of(b, others, window=4, sim=0.6):
         ourl = norm_url((o.get("source") or {}).get("url") or o.get("link") or "")
         if url and ourl and url == ourl: return oid, "same source URL"
         if _days(when, o.get("eventDate") or o.get("date") or "") > window: continue
+        other_day = _days(when, o.get("eventDate") or o.get("date") or "") >= 1
         for ta in all_titles(b):
             for tb in all_titles(o):
+                if other_day and nums(ta) != nums(tb): continue   # e.g. today's dollar open vs yesterday's: new figures, new story
                 s = title_similarity(ta, tb)
                 if s >= sim: return oid, "title %.0f%% the same" % (100 * s)
         okeys = set()
@@ -113,13 +116,16 @@ def business_days_after(d, today):
         if x.weekday() < 5: n += 1
     return n
 SNAPSHOT = re.compile(r"(dollar|d[oó]lar|peso|trm)\b.{0,50}\b(opens|closes|abre|cierra)\b|\b(opens|closes) at cop", re.I)
-PREMARKET = re.compile(r"premercado|pre-?market|\bstocks (rise|fall|climb|drop|slip|gain|edge)|\bbolsas? (suben|caen)|markets await", re.I)
+PREMARKET = re.compile(r"premercado|pre-?market|pre-?apertura|before the (open|bell)|markets await|futures (rise|fall|climb|drop|slip|gain|edge)", re.I)
+MOVE = re.compile(r"\b(stocks|shares|markets|indexes|indices) (rise|fall|climb|drop|slip|gain|edge|rally|sink|tumble|jump)|\b(bolsas?|acciones|mercados) (suben|caen|ganan|pierden|repuntan)", re.I)
 WEEKLY = re.compile(r"\bin the week\b|\bweek to\b|\bweekly\b|\bla semana\b|semanal|acumulado semanal", re.I)
 EXPIRY_TEXT = {
     "quote": ("Market price of a single day; it no longer describes the current price.",
               "Precio de mercado de un solo día: ya no describe el precio actual."),
     "premarket": ("Pre-market note for a single day; that session is over.",
                   "Nota previa a la apertura de un solo día: esa jornada ya terminó."),
+    "move": ("Market move of a single day; it no longer describes the current market.",
+             "Movimiento del mercado de un solo día: ya no describe el mercado actual."),
     "weekly": ("Weekly summary; the week it describes is over.",
                "Resumen semanal: la semana que describe ya terminó."),
     "month": ("This rate was valid for one month only, and that month is over.",
@@ -135,6 +141,7 @@ def expiry(b, today):
     kind = None
     if SNAPSHOT.search(text) and business_days_after(ev, today) >= 1: kind = "quote"
     elif PREMARKET.search(text) and business_days_after(ev, today) >= 1: kind = "premarket"
+    elif MOVE.search(text) and not WEEKLY.search(text) and business_days_after(ev, today) >= 1: kind = "move"
     elif WEEKLY.search(text) and (today - ev).days >= 7: kind = "weekly"
     elif re.search(r"usury|usura", text, re.I):
         m = month_in(b.get("title")) or month_in((b.get("es") or {}).get("title"))
