@@ -1,6 +1,122 @@
 {
  "briefs": [
   {
+   "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+   "title": "Asian stocks mostly fall, Europe is mixed and oil rises as investors await Fed meeting",
+   "category": "Other",
+   "region": "US / Global",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/premercado-bolsas-inician-semana-con-cautela-asia-retrocede-europa-opera-mixta-y-petroleo-sube/"
+   },
+   "summary": "Valora Analitik reports that markets began the week cautiously, with doubts about technology stocks and the interest-rate decisions of major central banks. In Asia, Japan's Nikkei 225 fell 0.54%, South Korea's Kospi lost 0.34% and the Shanghai Composite dropped 0.50%, while Hong Kong's Hang Seng rose 0.39%. In early European trading Germany's DAX was down 0.46% and the Stoxx Europe 600 was down 0.17%, while France's CAC 40 was up 0.06%. Futures (contracts that point to the market's opening) for the Nasdaq 100 were down about 0.39%, and Brent oil traded around US$92.42 (up 0.9%) and WTI around US$83.67 (up 0.6%) after reports of attacks on tankers near Fujairah.",
+   "actors": [
+    {
+     "name": "Technology and artificial intelligence companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Investor doubts about how sustainable the artificial intelligence boom is and how big firms in the sector are financed have put pressure on their shares."
+    },
+    {
+     "name": "Oil-exporting countries",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Higher Brent and WTI prices could affect their income, but the source does not say how far the rise will go."
+    },
+    {
+     "name": "Oil-importing economies",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Costlier crude can raise energy costs, though the source gives no estimate of the effect."
+    },
+    {
+     "name": "Investors in global stock markets",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Moves were small and in different directions across regions, and the Fed meeting and geopolitical tensions keep uncertainty high."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Decision and message from the Federal Reserve at its meeting this week",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official statement and press coverage of the meeting."
+    },
+    {
+     "text": "Whether tensions in the Middle East and attacks on tankers near Fujairah continue or escalate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow news reports and Brent and WTI price quotes."
+    },
+    {
+     "text": "Performance of technology shares and Nasdaq 100 futures at the next market opens",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily closes of the Nasdaq 100 and the S&P 500."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed's decision and message this week ease or increase the caution in markets?",
+    "How long will the oil price rise last if the tensions in the Middle East continue?",
+    "Will the doubts about artificial intelligence valuations deepen or fade?"
+   ],
+   "tags": [
+    "stocks",
+    "oil",
+    "Fed",
+    "technology",
+    "Asia",
+    "Europe"
+   ],
+   "es": {
+    "title": "Bolsas de Asia caen en su mayoría, Europa mixta y el petróleo sube antes de la reunión de la Fed",
+    "summary": "Valora Analitik informa que los mercados comenzaron la semana con cautela, por las dudas sobre las acciones tecnológicas y las decisiones de tasas de interés de los principales bancos centrales. En Asia, el Nikkei 225 de Japón cayó 0,54 %, el Kospi de Corea del Sur perdió 0,34 % y el Shanghai Composite bajó 0,50 %, mientras que el Hang Seng de Hong Kong subió 0,39 %. En las primeras horas de negociación en Europa, el DAX de Alemania retrocedía 0,46 % y el Stoxx Europe 600 bajaba 0,17 %, mientras que el CAC 40 de Francia avanzaba 0,06 %. Los futuros (contratos que anticipan la apertura del mercado) del Nasdaq 100 caían cerca de 0,39 %, y el Brent se negociaba alrededor de US$92,42 (alza de 0,9 %) y el WTI cerca de US$83,67 (alza de 0,6 %) tras reportes de ataques a buques petroleros cerca de Fujairah.",
+    "actors": [
+     {
+      "name": "Empresas de tecnología e inteligencia artificial",
+      "reason": "Las dudas de los inversionistas sobre la sostenibilidad del auge de la inteligencia artificial y la financiación de las grandes compañías del sector han presionado sus acciones."
+     },
+     {
+      "name": "Países exportadores de petróleo",
+      "reason": "Un mayor precio del Brent y del WTI podría afectar sus ingresos, pero la fuente no dice hasta dónde llegará el alza."
+     },
+     {
+      "name": "Economías importadoras de petróleo",
+      "reason": "Un crudo más caro puede elevar los costos de energía, aunque la fuente no estima el efecto."
+     },
+     {
+      "name": "Inversionistas en bolsas globales",
+      "reason": "Los movimientos fueron pequeños y en direcciones distintas según la región, y la reunión de la Fed y las tensiones geopolíticas mantienen la incertidumbre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión y mensaje de la Reserva Federal en su reunión de esta semana",
+      "note": "Revisar el comunicado oficial de la Fed y la cobertura de prensa de la reunión."
+     },
+     {
+      "text": "Si las tensiones en Oriente Medio y los ataques a buques petroleros cerca de Fujairah continúan o se intensifican",
+      "note": "Seguir los reportes de prensa y las cotizaciones del Brent y del WTI."
+     },
+     {
+      "text": "Comportamiento de las acciones tecnológicas y de los futuros del Nasdaq 100 en las próximas aperturas",
+      "note": "Comparar los cierres diarios del Nasdaq 100 y del S&P 500."
+     }
+    ],
+    "unknowns": [
+     "¿La decisión y el mensaje de la Fed esta semana aliviarán o aumentarán la cautela en los mercados?",
+     "¿Cuánto durará el alza del petróleo si continúan las tensiones en Oriente Medio?",
+     "¿Las dudas sobre las valoraciones de la inteligencia artificial se profundizarán o se disiparán?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
    "title": "MSCI Colcap ends week down 2.66% at 2,343.94 points, Valora Analitik reports",
    "category": "Macro data",
@@ -3913,7 +4029,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-08T06:27:37.445794+00:00",
+ "updatedAt": "2026-12-08T19:32:21.257044+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4819,6 +4935,43 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el índice se mantiene por encima del soporte semanal de 2.240 puntos citado por Valora Analitik, la caída tiende a verse como una pausa dentro de un año aún positivo. Si cierra por debajo de ese nivel, el panorama técnico tiende a verse más débil. Si el volumen se mantiene cerca de $1,19 billones, el movimiento tiende a pesar más que un retroceso con poca negociación."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
+  },
+  "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil": {
+   "tease": "Markets began the week with caution rather than alarm. Moves were small and pointed in different directions: Japan's Nikkei 225 fell 0.54%, Hong Kong's Hang Seng rose 0.39% and France's CAC 40 gained 0.06%. Doubts about artificial intelligence valuations, the coming Fed meeting and tanker attacks near Fujairah share attention, with Brent around US$92.42, up 0.9%.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the Fed's decision and message ease rate worries, the pressure on technology shares tends to lighten. If they raise doubts, caution may last. Past Fed meetings give a mixed guide: Colombian stocks (COLO ETF, in USD) were up 20 trading days later in 77 of 143 cases (54%), median +0.69%, but that is not reliable and could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [
+    {
+     "event": "fed_meeting",
+     "n": 217,
+     "en": "Any Fed meeting, whatever the decision",
+     "es": "Reunión de la Fed, cualquiera que sea la decisión"
+    },
+    {
+     "event": "brent_up",
+     "n": 286,
+     "en": "Brent rises 2.5% or more in a day",
+     "es": "El Brent sube 2,5% o más en un día"
+    }
+   ],
+   "checked": 16,
+   "es": {
+    "tease": "Los mercados comenzaron la semana con cautela más que con alarma. Los movimientos fueron pequeños y en direcciones distintas: el Nikkei 225 de Japón cayó 0,54 %, el Hang Seng de Hong Kong subió 0,39 % y el CAC 40 de Francia avanzó 0,06 %. Las dudas sobre las valoraciones de la inteligencia artificial, la reunión de la Fed y los ataques a buques cerca de Fujairah comparten la atención; el Brent rondaba US$92,42, con alza de 0,9 %.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la decisión y el mensaje de la Fed alivian las preocupaciones sobre tasas, la presión sobre las acciones tecnológicas tiende a ceder. Si generan dudas, la cautela puede prolongarse. El pasado de las reuniones de la Fed es mixto: las acciones colombianas (ETF COLO, en USD) subieron 20 ruedas después en 77 de 143 casos (54 %), mediana +0,69 %, pero no es fiable y podría ser azar."
     },
     "parts": [
      "Quién lo siente primero",

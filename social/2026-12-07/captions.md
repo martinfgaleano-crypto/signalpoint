@@ -46,3 +46,19 @@ nuam, the holding that integrates the stock exchanges of Colombia, Chile and Per
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil-es.png
+
+Bolsas de Asia caen en su mayoría, Europa mixta y el petróleo sube antes de la reunión de la Fed
+
+Valora Analitik informa que los mercados comenzaron la semana con cautela, por las dudas sobre las acciones tecnológicas y las decisiones de tasas de interés de los principales bancos centrales.
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil-en.png
+
+Asian stocks mostly fall, Europe is mixed and oil rises as investors await Fed meeting
+
+Valora Analitik reports that markets began the week cautiously, with doubts about technology stocks and the interest-rate decisions of major central banks.
+
+Not investment advice. #markets #investing #economy
+

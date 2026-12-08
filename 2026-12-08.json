@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-08T06:23:38.357218+00:00",
+ "generatedAt": "2026-12-08T19:28:45.659768+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
   "Federal Reserve": "error: <HTTPError 404: 'Not Found'>",
-  "US Energy Information Administration": "1 (first date: Mon, 7 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-08 01:40:00)",
-  "Portafolio": "10 (first date: 2026-12-07T20:18:24-05:00)",
+  "US Energy Information Administration": "2 (first date: Tue, 8 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-08 19:20:00)",
+  "Portafolio": "10 (first date: 2026-12-08T13:31:04-05:00)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "0 (first date: Wed, 02 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "2 (first date: Mon, 07 Dec 2026 12:58:00 -0500)",
-  "US Census Bureau (economic indicators)": "2 (first date: Mon, 07 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "2 (first date: Mon, 07 Dec 2026 00:52:54 GMT)",
-  "CNBC Finance": "4 (first date: Mon, 07 Dec 2026 20:42:19 GMT)"
+  "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Tue, 08 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "4 (first date: Tue, 08 Dec 2026 14:32:57 GMT)",
+  "CNBC Finance": "4 (first date: Tue, 08 Dec 2026 16:48:19 GMT)"
  },
  "briefs": [
   {
@@ -1209,6 +1209,682 @@
      "¿Por qué subieron las acciones ordinarias de Grupo Aval mientras las preferenciales cayeron?"
     ]
    }
+  },
+  {
+   "id": "2026-12-08-us-trade-deficit-widens-to-us-120-3-billion-in-o",
+   "title": "US trade deficit widens to US$120.3 billion in October as imports rise faster than exports, BEA says",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "A",
+   "source": {
+    "name": "U.S. Bureau of Economic Analysis (with U.S. Census Bureau)",
+    "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+   },
+   "summary": "The US trade deficit in goods and services, meaning imports exceed exports, was US$120.3 billion in October, up US$15.7 billion from US$104.5 billion in September (revised). Exports rose US$9.1 billion to US$331.4 billion, while imports rose US$24.8 billion to US$451.6 billion. Capital goods imports (machinery and equipment) rose US$14.5 billion, including computer accessories, up US$6.8 billion. The goods deficit with Vietnam rose US$8.3 billion to US$33.7 billion, while the deficit with the European Union fell US$3.3 billion to US$10.8 billion.",
+   "actors": [
+    {
+     "name": "US importers of capital goods and electronics",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Imports of capital goods rose US$14.5 billion in October, including computer accessories and semiconductors, but the source does not say how this affects these firms."
+    },
+    {
+     "name": "US exporters of oil and industrial supplies",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Exports of industrial supplies and materials rose US$5.0 billion, including crude oil, up US$2.0 billion."
+    },
+    {
+     "name": "Vietnam and Taiwan as trade partners",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The US goods deficit with Vietnam rose to US$33.7 billion and with Taiwan to US$25.3 billion, meaning more of their goods were sold to the US."
+    },
+    {
+     "name": "European Union exporters and importers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "US goods exports to the EU rose US$3.6 billion to US$42.6 billion, narrowing the US deficit with the bloc to US$10.8 billion."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Release of the November 2026 US trade report to see whether the deficit stays above US$120 billion",
+     "due": "2027-01-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BEA and Census Bureau release scheduled for January 7, 2027."
+    },
+    {
+     "text": "Whether the October jump in capital goods and computer accessories imports is revised or repeated in later months",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare import categories in the next monthly releases and revisions."
+    },
+    {
+     "text": "Whether the US deficit with Vietnam stays near US$33.7 billion",
+     "due": "2027-01-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the country table in the November release."
+    }
+   ],
+   "unknowns": [
+    "What drove the jump in imports of computer accessories and semiconductors?",
+    "Will the October increase prove temporary or continue in coming months?",
+    "How much will later revisions change the October figures?"
+   ],
+   "tags": [
+    "US trade deficit",
+    "imports",
+    "exports",
+    "BEA",
+    "Vietnam",
+    "capital goods"
+   ],
+   "es": {
+    "title": "El déficit comercial de EE. UU. sube a US$120.300 millones en octubre al crecer más las importaciones, según la BEA",
+    "summary": "El déficit comercial de bienes y servicios de EE. UU., es decir, el monto en que las importaciones superan a las exportaciones, fue de US$120.300 millones en octubre, US$15.700 millones más que los US$104.500 millones de septiembre (cifra revisada). Las exportaciones subieron US$9.100 millones, hasta US$331.400 millones, y las importaciones subieron US$24.800 millones, hasta US$451.600 millones. Las importaciones de bienes de capital (maquinaria y equipos) aumentaron US$14.500 millones, incluidos los accesorios de computadores, con un alza de US$6.800 millones. El déficit de bienes con Vietnam subió US$8.300 millones, hasta US$33.700 millones, mientras que el déficit con la Unión Europea bajó US$3.300 millones, hasta US$10.800 millones.",
+    "actors": [
+     {
+      "name": "Importadores estadounidenses de bienes de capital y electrónicos",
+      "reason": "Las importaciones de bienes de capital subieron US$14.500 millones en octubre, incluidos accesorios de computadores y semiconductores, pero la fuente no indica cómo afecta esto a estas empresas."
+     },
+     {
+      "name": "Exportadores estadounidenses de petróleo y suministros industriales",
+      "reason": "Las exportaciones de suministros y materiales industriales subieron US$5.000 millones, entre ellas el petróleo crudo, con un alza de US$2.000 millones."
+     },
+     {
+      "name": "Vietnam y Taiwán como socios comerciales",
+      "reason": "El déficit de bienes de EE. UU. con Vietnam subió a US$33.700 millones y con Taiwán a US$25.300 millones, lo que significa que se vendieron más bienes de esos países a EE. UU."
+     },
+     {
+      "name": "Exportadores e importadores de la Unión Europea",
+      "reason": "Las exportaciones estadounidenses de bienes a la UE subieron US$3.600 millones, hasta US$42.600 millones, lo que redujo el déficit de EE. UU. con el bloque a US$10.800 millones."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del informe de comercio de EE. UU. de noviembre de 2026 para ver si el déficit se mantiene por encima de US$120.000 millones",
+      "note": "Revisar el comunicado de la BEA y la Oficina del Censo previsto para el 7 de enero de 2027."
+     },
+     {
+      "text": "Si el salto de octubre en las importaciones de bienes de capital y accesorios de computadores se revisa o se repite en los meses siguientes",
+      "note": "Comparar las categorías de importaciones en los próximos informes mensuales y sus revisiones."
+     },
+     {
+      "text": "Si el déficit de EE. UU. con Vietnam se mantiene cerca de US$33.700 millones",
+      "note": "Revisar la tabla por países en el informe de noviembre."
+     }
+    ],
+    "unknowns": [
+     "¿Qué explica el salto en las importaciones de accesorios de computadores y semiconductores?",
+     "¿El aumento de octubre será temporal o continuará en los próximos meses?",
+     "¿Cuánto cambiarán las cifras de octubre en revisiones posteriores?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-corficolombiana-colombia-s-debt-would-stay-near-",
+   "title": "Corficolombiana: Colombia's debt would stay near its legal limit through 2030",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/la-encrucijada-de-la-deuda-publica-en-colombia-entre-la-urgencia-de-caja-y-la-sostenibilidad-fiscal/"
+   },
+   "summary": "Corficolombiana estimates that the central government's total deficit will reach 7.7% of GDP in 2026, with net debt at 60.3% of GDP. If nothing is done, it projects debt of 82% of GDP in 2030, well above the 71% limit in the fiscal rule, and interest payments taking 31.6% of government revenue in 2027. Its base case assumes Congress waters down the government's rescue bill to an adjustment of about 1.6% of GDP instead of the 2.39% requested, which would leave debt at 70.2% of GDP in 2030. Between August and November 2026, fixed-rate TES (government peso bond) rates rose by an average of 82 basis points (0.82 percentage points) and again topped 13% at the 10-year point.",
+   "actors": [
+    {
+     "name": "Colombian national government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher deficits and interest costs would reduce room for spending, and the firm says debt swaps manage cash needs but do not fix the structural problem."
+    },
+    {
+     "name": "Pension fund managers (AFP)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They made net purchases of 50.1 trillion pesos of government bonds in 2026 and raised their share to 31.5%, which concentrates exposure to public debt."
+    },
+    {
+     "name": "Congress",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Corficolombiana's base case assumes it will dilute the rescue bill, which determines how large the 2027 fiscal adjustment will be."
+    },
+    {
+     "name": "Colombian businesses",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The firm argues against overloading companies with more taxes and for conditions that restore confidence and encourage private investment."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Congressional treatment of the rescue bill and the size of the final 2027 fiscal adjustment versus the 2.39% of GDP requested",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the approved bill with the 2.39% of GDP proposed and Corficolombiana's estimate of about 1.6%."
+    },
+    {
+     "text": "Whether 10-year TES rates stay above 13% or move toward the 13.1% year-end figure the firm projects",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check TES market rates published by Colombian market data providers."
+    },
+    {
+     "text": "Start of interest rate cuts by Banco de la República, which the firm expects to push the 2-year TES rate down to 10.9%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Banco de la República's policy rate decisions and the 2-year TES rate."
+    }
+   ],
+   "unknowns": [
+    "Will Congress approve an adjustment closer to the government's 2.39% of GDP or to the firm's assumed 1.6%?",
+    "Will an agreement with the International Monetary Fund materialize, and under what conditions?",
+    "Can pension funds keep financing the government at the 2026 pace?"
+   ],
+   "tags": [
+    "Colombia",
+    "public debt",
+    "TES",
+    "fiscal rule",
+    "Corficolombiana",
+    "deficit"
+   ],
+   "es": {
+    "title": "Corficolombiana: la deuda de Colombia seguiría cerca del límite legal hasta 2030",
+    "summary": "Corficolombiana estima que el déficit total del Gobierno Nacional Central llegará a 7,7 % del PIB en 2026 y que la deuda neta se ubicará en 60,3 % del PIB. Si no se hace nada, proyecta una deuda de 82 % del PIB en 2030, muy por encima del límite de 71 % de la regla fiscal, y pagos de intereses que absorberían 31,6 % de los ingresos del Gobierno en 2027. Su escenario base supone que el Congreso diluirá el proyecto de rescate económico a un ajuste de cerca de 1,6 % del PIB, en lugar del 2,39 % solicitado, lo que dejaría la deuda en 70,2 % del PIB en 2030. Entre agosto y noviembre de 2026, las tasas de los TES (bonos de deuda pública en pesos) de tasa fija subieron en promedio 82 puntos básicos (0,82 puntos porcentuales) y volvieron a superar 13 % en el plazo a 10 años.",
+    "actors": [
+     {
+      "name": "Gobierno nacional de Colombia",
+      "reason": "Mayores déficits y costos de intereses reducirían el margen de gasto, y la firma señala que los canjes de deuda manejan la caja pero no resuelven el problema estructural."
+     },
+     {
+      "name": "Administradoras de fondos de pensiones (AFP)",
+      "reason": "Hicieron compras netas de $50,1 billones de bonos públicos en 2026 y elevaron su participación a 31,5 %, lo que concentra su exposición a la deuda pública."
+     },
+     {
+      "name": "Congreso de la República",
+      "reason": "El escenario base de Corficolombiana supone que diluirá el proyecto de rescate, lo que define el tamaño del ajuste fiscal de 2027."
+     },
+     {
+      "name": "Empresas colombianas",
+      "reason": "La firma plantea no sobrecargarlas con más impuestos y crear condiciones que restablezcan la confianza e impulsen la inversión privada."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Trámite del proyecto de rescate en el Congreso y tamaño del ajuste fiscal final de 2027 frente al 2,39 % del PIB solicitado",
+      "note": "Comparar el texto aprobado con el 2,39 % del PIB propuesto y el cálculo de Corficolombiana de cerca de 1,6 %."
+     },
+     {
+      "text": "Si las tasas de los TES a 10 años se mantienen por encima de 13 % o se acercan al 13,1 % que la firma proyecta al cierre del año",
+      "note": "Revisar las tasas de mercado de los TES publicadas por proveedores de datos del mercado colombiano."
+     },
+     {
+      "text": "Inicio de recortes de tasas por parte del Banco de la República, que la firma espera lleve el TES a 2 años a 10,9 %",
+      "note": "Revisar las decisiones de tasa de política del Banco de la República y la tasa del TES a 2 años."
+     }
+    ],
+    "unknowns": [
+     "¿Aprobará el Congreso un ajuste más cercano al 2,39 % del PIB del Gobierno o al 1,6 % que supone la firma?",
+     "¿Se concretará un acuerdo con el Fondo Monetario Internacional y bajo qué condiciones?",
+     "¿Podrán los fondos de pensiones seguir financiando al Gobierno al ritmo de 2026?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-us-census-bureau-to-add-monthly-detail-on-servic",
+   "title": "US Census Bureau to add monthly detail on services trade to its trade report from March 2027",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "A",
+   "source": {
+    "name": "US Census Bureau (economic indicators)",
+    "url": "https://www.census.gov/foreign-trade/index.html"
+   },
+   "summary": "The Census Bureau's International Trade page says that, starting with the March 9, 2027 release covering January 2027, new tables 3 and 4 will show monthly trade in services by type. The release will also be streamlined to focus on the main totals. The page also notes that an adjustment for September gold imports raised the goods trade deficit on the Census basis but lowered it on the balance-of-payments basis (the measure used in the national international accounts). It also cites 2025 data showing that trade between related companies was 42.8 percent (US$2,384.5 billion) of total goods trade (US$5,571.1 billion).",
+   "actors": [
+    {
+     "name": "US Census Bureau",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It is changing the layout and content of its monthly trade release, which affects how it presents its data."
+    },
+    {
+     "name": "Users of US trade data (analysts, businesses, researchers)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They get more monthly detail on services but a shorter release centered on major totals."
+    },
+    {
+     "name": "Bureau of Economic Analysis (BEA)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its balance-of-payments treatment of gold imports explains the gap between the two goods deficit measures cited on the page."
+    }
+   ],
+   "watch": [
+    {
+     "text": "First release with the new tables 3 and 4 on services trade, covering January 2027",
+     "due": "2027-03-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Census Bureau release of March 9, 2027 for the new tables and the streamlined format."
+    },
+    {
+     "text": "Publication of the revised text and table templates in PDF and Excel",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the templates linked on the Census International Trade page."
+    },
+    {
+     "text": "How the September gold adjustment shows up in later trade releases",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Census-basis and balance-of-payments goods deficits in the next trade reports."
+    }
+   ],
+   "unknowns": [
+    "Which types of services will be shown in the new monthly tables?",
+    "How large was the September gold adjustment in dollar terms?",
+    "Which items will be cut from the streamlined release?"
+   ],
+   "tags": [
+    "US trade",
+    "Census Bureau",
+    "services trade",
+    "goods deficit",
+    "gold",
+    "data release"
+   ],
+   "es": {
+    "title": "Censo de EE. UU. añadirá detalle mensual del comercio de servicios a su informe desde marzo de 2027",
+    "summary": "La página de Comercio Internacional de la Oficina del Censo indica que, desde la publicación del 9 de marzo de 2027 (datos de enero de 2027), las nuevas tablas 3 y 4 mostrarán el comercio de servicios mensual por tipo. El informe también se simplificará para centrarse en los grandes totales. La página señala además que un ajuste por las importaciones de oro de septiembre aumentó el déficit comercial de bienes en la base del Censo, pero lo redujo en la base de balanza de pagos (la medida de las cuentas internacionales nacionales). También cita datos de 2025: el comercio entre empresas relacionadas fue 42,8 % (US$2.384,5 miles de millones) del comercio total de bienes (US$5.571,1 miles de millones).",
+    "actors": [
+     {
+      "name": "Oficina del Censo de EE. UU.",
+      "reason": "Cambia el formato y el contenido de su informe mensual de comercio, lo que afecta cómo presenta sus datos."
+     },
+     {
+      "name": "Usuarios de datos de comercio de EE. UU. (analistas, empresas, investigadores)",
+      "reason": "Tendrán más detalle mensual sobre servicios, pero un informe más corto centrado en los grandes totales."
+     },
+     {
+      "name": "Oficina de Análisis Económico (BEA)",
+      "reason": "Su tratamiento del oro importado en la balanza de pagos explica la diferencia entre las dos medidas del déficit de bienes citadas en la página."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Primer informe con las nuevas tablas 3 y 4 sobre comercio de servicios, con datos de enero de 2027",
+      "note": "Revisar la publicación del Censo del 9 de marzo de 2027 para ver las nuevas tablas y el formato simplificado."
+     },
+     {
+      "text": "Publicación de las plantillas revisadas de texto y tablas en PDF y Excel",
+      "note": "Consultar las plantillas enlazadas en la página de Comercio Internacional del Censo."
+     },
+     {
+      "text": "Cómo se refleja el ajuste del oro de septiembre en los próximos informes de comercio",
+      "note": "Comparar los déficits de bienes en base Censo y en base de balanza de pagos en los siguientes informes."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tipos de servicios se mostrarán en las nuevas tablas mensuales?",
+     "¿Qué tan grande fue el ajuste del oro de septiembre en dólares?",
+     "¿Qué elementos se eliminarán en el informe simplificado?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+   "title": "Asian stocks mostly fall, Europe is mixed and oil rises as investors await Fed meeting",
+   "category": "Other",
+   "region": "US / Global",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/premercado-bolsas-inician-semana-con-cautela-asia-retrocede-europa-opera-mixta-y-petroleo-sube/"
+   },
+   "summary": "Valora Analitik reports that markets began the week cautiously, with doubts about technology stocks and the interest-rate decisions of major central banks. In Asia, Japan's Nikkei 225 fell 0.54%, South Korea's Kospi lost 0.34% and the Shanghai Composite dropped 0.50%, while Hong Kong's Hang Seng rose 0.39%. In early European trading Germany's DAX was down 0.46% and the Stoxx Europe 600 was down 0.17%, while France's CAC 40 was up 0.06%. Futures (contracts that point to the market's opening) for the Nasdaq 100 were down about 0.39%, and Brent oil traded around US$92.42 (up 0.9%) and WTI around US$83.67 (up 0.6%) after reports of attacks on tankers near Fujairah.",
+   "actors": [
+    {
+     "name": "Technology and artificial intelligence companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Investor doubts about how sustainable the artificial intelligence boom is and how big firms in the sector are financed have put pressure on their shares."
+    },
+    {
+     "name": "Oil-exporting countries",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Higher Brent and WTI prices could affect their income, but the source does not say how far the rise will go."
+    },
+    {
+     "name": "Oil-importing economies",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Costlier crude can raise energy costs, though the source gives no estimate of the effect."
+    },
+    {
+     "name": "Investors in global stock markets",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Moves were small and in different directions across regions, and the Fed meeting and geopolitical tensions keep uncertainty high."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Decision and message from the Federal Reserve at its meeting this week",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official statement and press coverage of the meeting."
+    },
+    {
+     "text": "Whether tensions in the Middle East and attacks on tankers near Fujairah continue or escalate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow news reports and Brent and WTI price quotes."
+    },
+    {
+     "text": "Performance of technology shares and Nasdaq 100 futures at the next market opens",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily closes of the Nasdaq 100 and the S&P 500."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed's decision and message this week ease or increase the caution in markets?",
+    "How long will the oil price rise last if the tensions in the Middle East continue?",
+    "Will the doubts about artificial intelligence valuations deepen or fade?"
+   ],
+   "tags": [
+    "stocks",
+    "oil",
+    "Fed",
+    "technology",
+    "Asia",
+    "Europe"
+   ],
+   "es": {
+    "title": "Bolsas de Asia caen en su mayoría, Europa mixta y el petróleo sube antes de la reunión de la Fed",
+    "summary": "Valora Analitik informa que los mercados comenzaron la semana con cautela, por las dudas sobre las acciones tecnológicas y las decisiones de tasas de interés de los principales bancos centrales. En Asia, el Nikkei 225 de Japón cayó 0,54 %, el Kospi de Corea del Sur perdió 0,34 % y el Shanghai Composite bajó 0,50 %, mientras que el Hang Seng de Hong Kong subió 0,39 %. En las primeras horas de negociación en Europa, el DAX de Alemania retrocedía 0,46 % y el Stoxx Europe 600 bajaba 0,17 %, mientras que el CAC 40 de Francia avanzaba 0,06 %. Los futuros (contratos que anticipan la apertura del mercado) del Nasdaq 100 caían cerca de 0,39 %, y el Brent se negociaba alrededor de US$92,42 (alza de 0,9 %) y el WTI cerca de US$83,67 (alza de 0,6 %) tras reportes de ataques a buques petroleros cerca de Fujairah.",
+    "actors": [
+     {
+      "name": "Empresas de tecnología e inteligencia artificial",
+      "reason": "Las dudas de los inversionistas sobre la sostenibilidad del auge de la inteligencia artificial y la financiación de las grandes compañías del sector han presionado sus acciones."
+     },
+     {
+      "name": "Países exportadores de petróleo",
+      "reason": "Un mayor precio del Brent y del WTI podría afectar sus ingresos, pero la fuente no dice hasta dónde llegará el alza."
+     },
+     {
+      "name": "Economías importadoras de petróleo",
+      "reason": "Un crudo más caro puede elevar los costos de energía, aunque la fuente no estima el efecto."
+     },
+     {
+      "name": "Inversionistas en bolsas globales",
+      "reason": "Los movimientos fueron pequeños y en direcciones distintas según la región, y la reunión de la Fed y las tensiones geopolíticas mantienen la incertidumbre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión y mensaje de la Reserva Federal en su reunión de esta semana",
+      "note": "Revisar el comunicado oficial de la Fed y la cobertura de prensa de la reunión."
+     },
+     {
+      "text": "Si las tensiones en Oriente Medio y los ataques a buques petroleros cerca de Fujairah continúan o se intensifican",
+      "note": "Seguir los reportes de prensa y las cotizaciones del Brent y del WTI."
+     },
+     {
+      "text": "Comportamiento de las acciones tecnológicas y de los futuros del Nasdaq 100 en las próximas aperturas",
+      "note": "Comparar los cierres diarios del Nasdaq 100 y del S&P 500."
+     }
+    ],
+    "unknowns": [
+     "¿La decisión y el mensaje de la Fed esta semana aliviarán o aumentarán la cautela en los mercados?",
+     "¿Cuánto durará el alza del petróleo si continúan las tensiones en Oriente Medio?",
+     "¿Las dudas sobre las valoraciones de la inteligencia artificial se profundizarán o se disiparán?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-cnbc-survey-all-29-respondents-expect-a-fed-rate",
+   "title": "CNBC survey: all 29 respondents expect a Fed rate rise this week, two-thirds see another",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+   },
+   "summary": "All 29 respondents to the CNBC Fed Survey, who include fund managers, analysts and economists, expect the Federal Reserve to raise its key interest rate by 0.25 percentage points this week. Two-thirds expect another increase in January or March. Of the respondents, 72% said inflation is worrying because it goes beyond energy prices, while 28% said it is mostly energy. On average, they forecast the Fed's key rate at 4.3% at the end of 2027 and 3.87% in 2028, and consumer price inflation at 3.7% this year, 2.6% next year and 2.4% in 2028.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Respondents expect it to raise rates, but some argue falling oil prices and AI-related risks could limit further increases."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A majority of respondents see stocks as fairly priced or underpriced and expect the S&P 500 to rise, but worries about an AI bubble remain."
+    },
+    {
+     "name": "Companies tied to AI investment",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Respondents expect AI to raise productivity, yet some fear that a bursting AI bubble could weigh on the economy."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed decision at its December meeting on whether it raises rates by 0.25 percentage points",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official statement after the meeting."
+    },
+    {
+     "text": "Whether the Fed raises rates again at its January or March meeting, as two-thirds of respondents expect",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed statements after those meetings."
+    },
+    {
+     "text": "Whether oil prices fall from about $82 a barrel toward the $77 respondents forecast within six months",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare later oil price quotes with the survey forecast."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed actually raise rates this week by the 0.25 percentage points respondents expect?",
+    "Will falling oil prices and AI-related concerns lead the Fed to stop raising rates sooner than expected?",
+    "How representative are 29 respondents of wider market opinion?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "CNBC survey",
+    "oil",
+    "AI"
+   ],
+   "es": {
+    "title": "Encuesta CNBC: los 29 consultados ven alza de tasas de la Fed esta semana; dos tercios, otra más",
+    "summary": "Los 29 participantes de la Encuesta de la Fed de CNBC, entre ellos gestores de fondos, analistas y economistas, esperan que la Reserva Federal suba su tasa de interés de referencia en 0,25 puntos porcentuales esta semana. Dos tercios prevén otra alza en enero o marzo. El 72% dijo que la inflación preocupa porque va más allá de la energía, mientras que el 28% dijo que es principalmente energía. En promedio, proyectan la tasa de la Fed en 4,3% a fines de 2027 y en 3,87% en 2028, y la inflación al consumidor en 3,7% este año, 2,6% el próximo y 2,4% en 2028.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Los consultados esperan que suba tasas, pero algunos sostienen que la caída del petróleo y los riesgos ligados a la IA podrían limitar nuevas alzas."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Una mayoría de los consultados ve las acciones bien valoradas o baratas y espera que el S&P 500 suba, aunque persiste la preocupación por una burbuja de la IA."
+     },
+     {
+      "name": "Empresas ligadas a la inversión en IA",
+      "reason": "Los consultados esperan que la IA aumente la productividad, pero algunos temen que el estallido de una burbuja de IA pese sobre la economía."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Fed en su reunión de diciembre sobre si sube las tasas en 0,25 puntos porcentuales",
+      "note": "Revisar el comunicado oficial de la Fed tras la reunión."
+     },
+     {
+      "text": "Si la Fed vuelve a subir tasas en su reunión de enero o marzo, como esperan dos tercios de los consultados",
+      "note": "Revisar los comunicados de la Fed tras esas reuniones."
+     },
+     {
+      "text": "Si el petróleo baja desde unos US$82 el barril hacia los US$77 que proyectan los consultados en seis meses",
+      "note": "Comparar cotizaciones posteriores del petróleo con la proyección de la encuesta."
+     }
+    ],
+    "unknowns": [
+     "¿Subirá realmente la Fed las tasas esta semana en los 0,25 puntos porcentuales que esperan los consultados?",
+     "¿Llevarán la caída del petróleo y las preocupaciones por la IA a la Fed a detener las alzas antes de lo previsto?",
+     "¿Qué tan representativos son 29 consultados de la opinión más amplia del mercado?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-colombia-starts-2027-minimum-wage-talks-on-dec-1",
+   "title": "Colombia starts 2027 minimum wage talks on Dec. 11 as unions show divisions",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/salario-minimo-2027-gobierno-alista-propuestas-para-iniciar-concertacion-en-medio-de-divisiones-sindicales/"
+   },
+   "summary": "Proposals for the 2027 minimum wage increase are to be presented on Thursday, Dec. 10, and talks among the government, employers and labor federations begin on Friday, Dec. 11. Labor Minister Natalia López Fuentes says the government has no figure to impose and wants an agreement so the increase does not have to be set by decree. The government also wants to bring in workers who do not directly receive minimum wage raises, such as rural women, informal workers, domestic workers and platform delivery workers, under a proposed «salario solidario 2027». DANE reported that from January to September 2026 the economy grew 2.1%, unemployment fell from 9.3% to 8.8%, and 12.6 million employed people earned less than a minimum wage (53.4% of the population in this measurement).",
+   "actors": [
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The size of the 2027 increase will be set in these talks, and the source gives no figure yet."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They must weigh higher labor costs; the source notes that agriculture (-4.1%) and construction (-0.7%) contracted."
+    },
+    {
+     "name": "Labor federations (unions)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Internal divisions may keep them from presenting a single position on the increase."
+    },
+    {
+     "name": "Informal and rural workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The government wants to include them in the debate, but they do not directly receive minimum wage raises."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Presentation of the proposed increases for the 2027 minimum wage",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Ministry of Labor announcements and press coverage of the figures presented."
+    },
+    {
+     "text": "Start of the negotiation among the government, employers and labor federations, and whether unions arrive with a unified position",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review press reports on the opening session and the percentages each labor federation proposes."
+    },
+    {
+     "text": "Whether the increase is agreed in the talks or has to be set by decree",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements on the final 2027 minimum wage and how it was defined."
+    }
+   ],
+   "unknowns": [
+    "What percentage increase will the government, employers and unions propose?",
+    "Will the labor federations manage to present a unified position?",
+    "How would the «salario solidario 2027» work for workers outside formal contracts?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "2027",
+    "unions",
+    "DANE",
+    "informality"
+   ],
+   "es": {
+    "title": "Salario mínimo 2027: la negociación arranca el 11 de diciembre con sindicatos divididos",
+    "summary": "Las propuestas de incremento del salario mínimo de 2027 se presentarán el jueves 10 de diciembre, y el viernes 11 comienza la concertación entre el Gobierno, los empresarios y las centrales obreras. La ministra del Trabajo, Natalia López Fuentes, afirma que el Gobierno no llega con una cifra para imponer y busca un acuerdo para que el aumento no se tenga que fijar por decreto. El Gobierno también quiere incluir a trabajadores que no reciben directamente los aumentos del mínimo, como mujeres rurales, informales, empleadas domésticas y repartidores de plataformas, con un llamado «salario solidario 2027». El DANE reportó que entre enero y septiembre de 2026 la economía creció 2,1 %, el desempleo bajó de 9,3 % a 8,8 % y 12,6 millones de personas ocupadas recibieron ingresos inferiores a un salario mínimo (53,4 % de la población de esta medición).",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "El tamaño del aumento de 2027 se definirá en esta negociación y la fuente aún no da una cifra."
+     },
+     {
+      "name": "Empresarios",
+      "reason": "Deben evaluar mayores costos laborales; la fuente señala que la agricultura (-4,1 %) y la construcción (-0,7 %) se contrajeron."
+     },
+     {
+      "name": "Centrales obreras (sindicatos)",
+      "reason": "Las divisiones internas podrían impedir que presenten una posición única sobre el aumento."
+     },
+     {
+      "name": "Trabajadores informales y rurales",
+      "reason": "El Gobierno quiere incluirlos en la discusión, pero no reciben directamente los aumentos del mínimo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Presentación de las propuestas de incremento del salario mínimo de 2027",
+      "note": "Revisar comunicados del Ministerio del Trabajo y la prensa sobre las cifras presentadas."
+     },
+     {
+      "text": "Inicio de la negociación entre Gobierno, empresarios y centrales obreras, y si los sindicatos llegan con una posición unificada",
+      "note": "Revisar la cobertura de la sesión inaugural y los porcentajes que propone cada central."
+     },
+     {
+      "text": "Si el aumento se acuerda en la concertación o se debe fijar por decreto",
+      "note": "Verificar los anuncios oficiales sobre el salario mínimo de 2027 y cómo se definió."
+     }
+    ],
+    "unknowns": [
+     "¿Qué porcentaje de aumento propondrán el Gobierno, los empresarios y los sindicatos?",
+     "¿Lograrán las centrales obreras presentar una posición unificada?",
+     "¿Cómo funcionaría el «salario solidario 2027» para quienes no tienen contrato formal?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -1221,22 +1897,22 @@
   }
  ],
  "candidates": {
-  "from_feeds": 72,
-  "after_filter": 22,
+  "from_feeds": 79,
+  "after_filter": 24,
   "sample": [
-   "Renta variable podría superar a la renta fija en Colombia en 2027; Aval Asset Management r",
-   "Inversión privada y obras civiles sostendrán el crecimiento de la economía hasta 2028 en r",
-   "Peso colombiano se depreció 8,6 % en noviembre: ¿qué impulsó su caída?",
-   "Utilidad de nuam a septiembre superó la reportada en todo 2025; reveló avances en integrac",
-   "Dólar abre a la baja y no alcanza los $3.500, a la espera del dato de inflación en Colombi",
-   "Video | El índice MSCI Colcap cae 2,66 % en su acumulado semanal",
+   "U.S. International Trade in Goods and Services, October 2026",
+   "La encrucijada de la deuda pública en Colombia: entre la urgencia de caja y la sostenibili",
+   "U.S. International Trade in Goods and Services",
    "Premercado | Bolsas inician semana con cautela: Asia retrocede, Europa opera mixta y petró",
-   "Reforma tributaria llegará debilitada a las plenarias: analistas estiman un ajuste fiscal "
+   "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "Salario mínimo 2027: Gobierno alista propuestas para iniciar concertación en medio de divi",
+   "Peterson: Why this could be the last boring Fed meeting",
+   "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar lo"
   ],
   "dropped": {
-   "seen": 12,
-   "skip": 4,
-   "no_topic": 35,
+   "seen": 18,
+   "skip": 2,
+   "no_topic": 33,
    "duplicate": 0
   },
   "raw_sample": [
@@ -1248,27 +1924,27 @@
    [
     "A",
     0,
+    "Without any operating refineries, Arizona's fuel market depends on int"
+   ],
+   [
+    "A",
+    0,
     "Pacific Northwest refineries supply transportation fuel across the Wes"
    ],
    [
     "B",
-    0,
-    "Prima de Navidad de 2026 tendrá cambios en su pago: tome nota al diner"
+    1,
+    "Nubank cumple cinco años en Wall Street y revela cómo pasó de pérdidas"
    ],
    [
     "B",
-    2,
-    "Confirmado: Salario mínimo en Colombia debe aumentar al menos este mon"
+    1,
+    "Estos son los planes de crecimiento de Kapital en Colombia, tras US$15"
    ],
    [
     "B",
-    0,
-    "Galán logra aprobación de presupuesto de Bogotá para 2027 por $42,65 b"
-   ],
-   [
-    "B",
-    3,
-    "Inflación en Colombia llegó al 6,62 % anual en noviembre y superó la p"
+    1,
+    "Nubank revela su plan para expandirse fuera de América Latina: esta es"
    ]
   ]
  },
@@ -1475,6 +2151,139 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-08T06:27:37.342505+00:00"
+  },
+  {
+   "id": "2026-12-08-us-trade-deficit-widens-to-us-120-3-billion-in-o",
+   "title": "US trade deficit widens to US$120.3 billion in October as imports rise faster than exports, BEA says",
+   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "gate": "pass",
+   "numbers_missing": [
+    "10.800",
+    "104.500",
+    "120.300",
+    "14.500",
+    "15.700",
+    "24.800",
+    "3.300",
+    "33.700",
+    "331.400",
+    "451.600",
+    "6.800",
+    "8.300",
+    "9.100"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Actor 'US exporters of oil and industrial supplies' is rated 'favorable', but the source only reports that aggregate export values rose (industrial supplies +US$5.0 billion, crude oil +US$2.0 billion, seasonally adjusted but not adjusted for prices). It says nothing about how this affects exporting firms. The rise could reflect prices rather than volumes or profits, so the impact is asserted without support. The draft is also inconsistent: the parallel importer actor is correctly rated 'undetermined' because 'the source does not say how this affects these firms'.",
+     "Actor 'Vietnam and Taiwan as trade partners' is rated 'mixed', but the source gives no basis for a mixed impact. The reason cites only rising US imports from them, and nothing in the source describes any offsetting negative effect.",
+     "Actor 'European Union exporters and importers' is rated 'mixed', but the reason only cites higher US goods exports to the EU (+US$3.6 billion to US$42.6 billion) and the narrower deficit (US$10.8 billion). The source does not assess the impact on EU firms, so the rating should be 'undetermined'.",
+     "All figures, the eventDate (2026-12-08), the next-release date (2027-01-07), evidence grade A for an official BEA/Census release, and the ES/EN consistency were checked and are supported."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-corficolombiana-colombia-s-debt-would-stay-near-",
+   "title": "Corficolombiana: Colombia's debt would stay near its legal limit through 2030",
+   "url": "https://www.valoraanalitik.com/la-encrucijada-de-la-deuda-publica-en-colombia-entre-la-urgencia-de-caja-y-la-sostenibilidad-fiscal/",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,82",
+    "0.82"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'Pension fund managers (AFP)': the source supports only the figures (net purchases of $50.1 trillion and a 31.5% share of the outstanding stock). It does not say this 'concentrates exposure to public debt' and gives no assessment of how this affects the AFPs. The 'mixed' impact and its reasoning are editorial inference, not source content. Mirror the source wording or set impact to 'undetermined' in both versions.",
+     "Watch item on 10-year TES: the draft says the firm projects a 13.1% 'year-end' figure (ES: 'al cierre del año'), which reads as end-2026. The source places this projection in its 2027 outlook ('Perspectivas Económicas 2027'), where the 10-year TES 'cerraría en 13,1 %'. Specify end-2027 in both versions, or state that the horizon is the 2027 outlook.",
+     "Minor precision: the source says the 82 bp average rise applied to the medium and long part of the fixed-rate TES curve. The summary (EN and ES) omits this qualifier and implies all fixed-rate TES. Suggest adding 'in the medium and long part of the curve'.",
+     "Minor: the title says debt would stay near the limit 'through 2030'. The source's base case gives 65.3% in 2027 and 70.2% in 2030, described as 'cerca del límite' only for that trajectory. Consider 'by 2030' to match the source more closely."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-us-census-bureau-to-add-monthly-detail-on-servic",
+   "title": "US Census Bureau to add monthly detail on services trade to its trade report from March 2027",
+   "url": "https://www.census.gov/foreign-trade/index.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "The second watch item ('Publication of the revised text and table templates in PDF and Excel', status open) treats the templates as a future event. The source says the templates 'are available' now. The Spanish watch item has the same error.",
+     "The 'mixed' impact for 'Users of US trade data' is not supported by the source. It rests on the claim of a 'shorter release' (es: 'informe más corto'), but the source only says the release will be 'streamlined to emphasize major aggregates'. It says nothing about length or any downside for users.",
+     "Minor wording problem: the summary says the gold adjustment 'raised the goods trade deficit on the Census basis' (es: 'aumentó el déficit... en la base del Censo'). The source says the BOP adjustment 'led to' the Census Basis nominal goods deficit increasing while the BOP nominal goods deficit decreased. A BOP adjustment does not itself change Census-basis figures, so the wording should stay closer to the source. The draft also drops 'nominal'.",
+     "The gloss on the balance-of-payments basis ('the measure used in the national international accounts') is loosely sourced. The source only refers to 'BEA's International Economic Accounts'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+   "title": "Asian stocks mostly fall, Europe is mixed and oil rises as investors await Fed meeting",
+   "url": "https://www.valoraanalitik.com/premercado-bolsas-inician-semana-con-cautela-asia-retrocede-europa-opera-mixta-y-petroleo-sube/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor, non-blocking: category 'Other' is a weak fit for a global markets brief covering equities, oil and the Fed; a markets category would be more appropriate."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T19:32:21.133563+00:00"
+  },
+  {
+   "id": "2026-12-08-cnbc-survey-all-29-respondents-expect-a-fed-rate",
+   "title": "CNBC survey: all 29 respondents expect a Fed rate rise this week, two-thirds see another",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25",
+    "0.25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor wording: the 'US stock investors' actor reason (EN and ES) says a majority of respondents 'expect the S&P 500 to rise'. The source reports a majority only for stocks being fairly priced or underpriced. The rising S&P path (north of 7,400 this year, nearing 7,900 next year, above 8,500 in 2028) is the survey's forecast, with no majority stated. The source also says only 'S&P'. Suggest: 'A majority see stocks as fairly priced or underpriced, and the survey forecasts the S&P rising through 2028.'"
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-colombia-starts-2027-minimum-wage-talks-on-dec-1",
+   "title": "Colombia starts 2027 minimum wage talks on Dec. 11 as unions show divisions",
+   "url": "https://www.valoraanalitik.com/salario-minimo-2027-gobierno-alista-propuestas-para-iniciar-concertacion-en-medio-de-divisiones-sindicales/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The 'Informal and rural workers' actor is rated 'mixed', but the source does not support this. It says only that the government wants to include them in the discussion and that they do not necessarily benefit directly from minimum wage increases. Neither point is a positive or negative impact. The rating should be 'undetermined', or the reason must cite supported effects.",
+     "Minor framing point: the title and summary say talks 'start' on Dec. 11, but the source says the negotiating table was formally installed on Nov. 27. Dec. 11 is when the concertation sessions begin. Consider saying 'concertation sessions begin Dec. 11' for precision."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
   }
  ],
  "lifecycle": {
@@ -1490,33 +2299,14 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 18,
-     "unsupported": [
-      {
-       "text": "Market participants in Colombia, Chile and Peru are affected later, as equity integration and the clearing house change infrastructure",
-       "why": "Stated as a definite future outcome. The brief only says the integration may change infrastructure, and the Spanish version is conditional ('lo sentirían')."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 17,
-     "unsupported": [],
-     "numbers_missing": []
-    }
+   "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+   "events": [
+    "fed_meeting",
+    "brent_up"
    ],
-   "result": "published"
-  },
-  {
-   "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
-   "events": [],
    "rounds": [
     {
-     "claims": 30,
+     "claims": 16,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -1526,8 +2316,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 9,
-   "review": 8
+   "draft": 7,
+   "review": 7
   },
   "limits": {
    "draft": 24,
