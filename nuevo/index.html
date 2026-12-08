@@ -1591,6 +1591,35 @@ html.sp-bold .pc-tl{margin-top:6px}
 html.sp-bold .pc-les,html.sp-bold .pc-wait{margin-top:14px}
 html.sp-bold .pc-wait{background:#fff;border:2px solid rgba(15,23,42,.08);border-bottom:5px solid rgba(15,23,42,.16);border-radius:18px;padding:14px;margin-top:12px}
 @media (prefers-reduced-motion:reduce){html.sp-bold *{transition:none!important}}
+
+/* Clarity pass (7 dic): Inicio says what SignalPoint is; Mi portafolio one title; Aprende one path */
+.hm-what{margin:8px 0 0;font-size:15.5px;line-height:1.45;color:rgba(255,255,255,.92);max-width:560px}
+.hm-val{margin-top:14px;padding:16px 16px 12px;border-radius:22px;background:#fff;box-shadow:0 1px 0 rgba(15,23,42,.04),0 10px 26px -20px rgba(15,23,42,.4)}
+.hm-val h2{margin:0 0 10px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#475569}
+.hm-vg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hm-v{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:12px;border-radius:16px;border:1.5px solid #E5E9F2;background:#F8FAFD;cursor:pointer;font:inherit;color:#0F172A}
+.hm-v:hover{border-color:#2F5BFF}
+.hm-v .hm-ic{margin-bottom:2px}
+.hm-v b{font-size:15px;line-height:1.2}
+.hm-v small{font-size:13px;line-height:1.35;color:#475569}
+.hm-vn{margin:10px 2px 0;font-size:12.5px;color:#64748B}
+@media(min-width:881px){.hm-vg{grid-template-columns:repeat(4,1fr)}}
+.pf-modes [data-pfmode][aria-selected=false] > span{display:none}
+.fy-num{margin-top:12px;border-radius:18px;background:#fff;border:1.5px solid #E5E9F2}
+.fy-num > summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.fy-num > summary::-webkit-details-marker{display:none}
+.fy-num > summary b::after{content:" ▾";color:#64748B}
+.fy-num[open] > summary b::after{content:" ▴"}
+.fy-num > summary span{font-size:13px;color:#64748B}
+.fy-num > .paper{margin:0;box-shadow:none;border-top:1px solid #EEF1F6;border-radius:0 0 18px 18px}
+.fy-leg{margin:6px 0 4px;font-size:12.5px;color:#64748B}
+.fy-all{width:100%;margin-top:8px}
+.lib-n{margin:2px 0 10px;font-size:13.5px;color:#475569}
+html.sp-bold .lib .s17-tag{display:none}
+.l-need{margin:14px 0 4px}
+.lfold{margin-top:12px}
+.lfold .lsec{display:none}
+.lfold .daily,.lfold .chal{margin-top:0}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -1658,6 +1687,10 @@ function matchingTerms(b){
   var tags=(b.tags||[]).map(function(t){return String(t).toLowerCase()}),h=hay(b).replace(OTHER_RATES," ");
   return S.wl.filter(function(w){var t=String(w).trim().toLowerCase();return t&&(tags.indexOf(t)>=0||termRe(t).test(h))});
 }
+/* Why a news item showed up, in the reader's words: the situations they marked, else their own terms. */
+function matchWhy(b){var m=matchingTerms(b).map(function(w){return String(w).toLowerCase()}),on=(typeof profList==="function"?profList():[]).filter(function(p){return profOn(p)&&p.terms.some(function(t){return m.indexOf(String(t).toLowerCase())>=0})});
+  return on.length?T("Because you marked: ","Porque marcaste: ")+on.slice(0,2).map(function(p){return esc(T(p.en,p.es).toLowerCase())}).join(" · "):T("Matches your terms: ","Coincide con tus palabras: ")+matchingTerms(b).slice(0,3).map(function(w){var k=String(w).toLowerCase();return esc(S.lang==="es"&&TERM_ES[k]||w)}).join(", ")}
+var TERM_ES={"interest rates":"tasas de interés",rates:"tasas",inflation:"inflación",cpi:"inflación de EE. UU. (CPI)",ppi:"precios al productor (PPI)",borrowers:"deudores",dollar:"dólar",oil:"petróleo",crude:"crudo",mortgage:"hipotecas",savings:"ahorros",stocks:"acciones",exporters:"exportadores",importers:"importadores",remittances:"remesas",fed:"Fed (banco central de EE. UU.)"};
 function matchWl(b){return matchingTerms(b).length>0}
 function rankEvents(items){return items.slice().sort(function(a,b){return matchingTerms(b).length-matchingTerms(a).length||String(b.eventDate).localeCompare(String(a.eventDate))||a.title.localeCompare(b.title)})}
 function all(){return S.saved.filter(validBrief).concat(S.briefs).sort(function(a,b){return String(b.eventDate||"").localeCompare(String(a.eventDate||""))})}
@@ -1822,7 +1855,7 @@ function slip(b){
   return '<button class="slip s-'+lead(b)+'" data-id="'+esc(b.id)+'" aria-selected="'+(S.sel===b.id)+'">'+
     '<div class="meta"><span>'+fmtDate(b.eventDate)+"</span><span>"+esc(b.category||"")+"</span>"+(b.region?"<span>"+esc(b.region)+"</span>":"")+
     (b.private?'<span class="star">Yours</span>':"")+(S.autoIds&&S.autoIds[b.id]?'<span class="autotag" title="'+T("Written with AI from the cited source and checked by an automatic editor; audited afterwards.","Redactada con IA a partir de la fuente citada y revisada por un editor autom\u00e1tico; se audita despu\u00e9s.")+'">'+T("AI · auto-checked","IA · revisi\u00f3n autom\u00e1tica")+"</span>":"")+(matchWl(b)?'<span class="star">★ '+T("Reaches you","Te toca")+'</span>':"")+"</div>"+
-    "<h3>"+esc(b.title)+"</h3>"+numbersChip(b)+(matchWl(b)?'<p class="note">'+T("Keyword match: ","Coincide con: ")+matchingTerms(b).slice(0,3).map(esc).join(", ")+"</p>":"")+'<div class="tags">'+(b.actors||[]).slice(0,4).map(impChip).join("")+"</div></button>";
+    "<h3>"+esc(b.title)+"</h3>"+numbersChip(b)+(matchWl(b)?'<p class="note">'+matchWhy(b)+"</p>":"")+'<div class="tags">'+(b.actors||[]).slice(0,4).map(impChip).join("")+"</div></button>";
 }
 /* News (S15). What may lead the page is decided on the English title, so it is the same in both languages.
    Wide on purpose: a story about a market price, or a preview of one, goes out of date in a day. Leaving one out only moves it to the list below. */
@@ -2574,6 +2607,8 @@ function hmNext(c){return aEvents().filter(function(e){return e.topic&&e.topic.c
 function hmFig(id){var m=S.markets[id];if(!m)return "";if(m.kind==="stat")return m.valueText?esc(m.valueText):"";if(!m.series||m.series.length<2)return "";var c=pcChg(m,m.series.length-2),d=mDir(c.v);
   return esc(pcNum(mNum(mLast(m)[1],m)))+' <span class="hm-ch">'+(d==="up"?"▲":d==="down"?"▼":"")+esc(c.text)+"</span>"}
 var HM_IC={markets:'<path d="M3 17l5-6 4 3 6-8 3 3"/>',briefing:'<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 9h8M8 13h8M8 17h5"/>',checkpoints:'<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',learn:'<path d="M3.5 7.5L12 4l8.5 3.5L12 11z"/><path d="M7 9.5v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/>',exposure:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 4"/>',mine:'<path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/>'};
+function hmValue(){var it=[["briefing",T("Understand the news","Entiende la noticia"),T("What happened, in one minute, with its source.","Qué pasó, en un minuto y con su fuente.")],["exposure",T("See if it touches you","Mira si te toca"),T("Mark your loans, savings or dollars and see only your news.","Marca tus créditos, ahorros o dólares y ve solo lo tuyo.")],["learn",T("Learn step by step","Aprende paso a paso"),T("Two-minute lessons to read the economy yourself.","Lecciones de 2 minutos para leer la economía tú mismo.")],["exposure",T("Practise investing","Practica a invertir"),T("Pretend money, real prices, no risk.","Plata de mentira, precios reales, sin riesgo."),"practice"]];
+  return '<section class="hm-val" aria-labelledby="hm-vh"><h2 id="hm-vh">'+T("What SignalPoint gives you","Qué te da SignalPoint")+'</h2><div class="hm-vg">'+it.map(function(x){return '<button class="hm-v" data-view="'+x[0]+'"'+(x[3]?' data-pfmode="'+x[3]+'"':"")+">"+hmIc(x[3]?"markets":x[0])+"<b>"+x[1]+"</b><small>"+x[2]+"</small></button>"}).join("")+'</div><p class="hm-vn">'+T("Free. It is not investment advice: we never tell you what to buy or sell.","Gratis. No es asesoría de inversión: nunca te decimos qué comprar o vender.")+"</p></section>"}
 function hmIc(k){return '<span class="hm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+HM_IC[k]+"</svg></span>"}
 function hmActs(){var st=mnStreak(),k=st.n,seen=st.last===mnToday(),hseen=false;try{hseen=localStorage.getItem("sp-hs-seen")===mnToday()}catch(e){}
   var hl=hsSteps().filter(function(x){return x.t==="hs"}),b=hl[0]&&hl[0].b,n=hl.length;
@@ -2588,7 +2623,7 @@ function hmTicks(c,hid){return '<div class="hm-ticks">'+PC[c].rows.filter(functi
 function vHome(){
   var c=s15Country(),hid=PC[c].hero,h=S.markets[hid],f=pcFrom(),news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=news[0],ev=hmNext(c),k=mnStreak().n;
   var today=new Date().toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{weekday:"long",day:"numeric",month:"long"});
-  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("The economy that touches you, in plain words.","La economía que te toca, en palabras simples.")+"</h1>"+pcPickHtml()+hmActs()+"</div>";
+  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("The economy that touches you, in plain words.","La economía que te toca, en palabras simples.")+"</h1><p class=\"hm-what\">"+T("SignalPoint tells you each day what happened in the economy, who it touches and what comes next, with the source one tap away. And it teaches you to read it yourself.","SignalPoint te cuenta cada día qué pasó en la economía, a quién le toca y qué viene, con la fuente a un clic. Y te enseña a entenderlo tú mismo.")+"</p>"+pcPickHtml()+hmActs()+"</div>";
   var idea="";
   if(h&&h.series&&h.series.length>1&&f){h.id=hid;var i=pcIdx(h,f),cl=mClause(h,i),up=cl.dir==="up",last=mLast(h)[0],days=Math.round((Date.parse(last)-Date.parse(f))/864e5);
     var why=hid==="usdcop"?T("What you pay in dollars costs "+(up?"more":"less")+" in pesos than on "+s19Day(f)+".","Lo que pagas en dólares cuesta "+(up?"más":"menos")+" en pesos que el "+s19Day(f)+"."):T("A typical US stock fund moved about the same.","Un fondo típico de acciones de EE. UU. se movió parecido.");
@@ -2608,7 +2643,7 @@ function vHome(){
   if(k)vis.learn='<span class="hm-ic hm-fire" aria-hidden="true"><span class="mn-fire"></span><b>'+k+"</b></span>";
   var list='<div class="hm-list">'+rows.map(function(x){var ic=x[0]==="checkpoints"&&vis.checkpoints||x[0]==="learn"&&vis.learn||hmIc(x[0]);return '<button class="hm-row" data-view="'+x[0]+'">'+ic+'<span class="hm-at"><b>'+x[1]+"</b><small>"+x[2]+"</small></span>"+(x[0]==="markets"&&vis.markets?vis.markets:'<span class="hm-go" aria-hidden="true">→</span>')+"</button>"}).join("")+"</div>";
   return '<section class="hm" aria-labelledby="hm-h">'+band+
-    '<div class="hm-today">'+idea+hmTicks(c,hid)+story+"</div>"+mineBar+
+    hmValue()+'<div class="hm-today">'+idea+hmTicks(c,hid)+story+"</div>"+mineBar+
     '<p class="pc-sec">'+T("Today in each section","Hoy en cada sección")+"</p>"+list+
     '<p class="hm-trust">'+T("Every figure has its source and date. Written by AI, with corrections in plain sight. We never tell you what to buy or sell.","Cada cifra con su fuente y su fecha. Escrito por IA, con las correcciones a la vista. Nunca te decimos qué comprar o vender.")+' <button class="linkish" data-view="method">'+T("Who makes SignalPoint","Quién hace SignalPoint")+'</button> · <button class="linkish" data-view="plans">'+T("Pro waitlist","Lista de espera de Pro")+"</button></p></section>";
 }
@@ -3250,6 +3285,8 @@ function libRow(id,title,ls,on,basic){
 var COURSE_CC={colombia:"co",credit:"co",taxes:"co",stocktax:"co",dollar:"co",usstart:"us",fedpath:"us",investing:"",results:""};
 function lCourses(){var cc=s15Country(),row=function(x){return libRow(x.id,x.title,x.lessons,S.course===x.id,false)},mine=[],rest=[];
   SP_CONTENT.courses.forEach(function(x){var k=COURSE_CC[x.id];(!k||k===cc||S.course===x.id?mine:rest).push(x)});
+  if(SP_BOLD){var vis=mine.filter(function(x,i){return i<3||S.course===x.id}),more=mine.filter(function(x){return vis.indexOf(x)<0}).concat(rest);
+    return vis.map(row).join("")+(more.length?'<details class="s16-fold lc-more"'+(S.lcMore?" open":"")+' data-lcmore="1"><summary><b>'+T("See "+more.length+" more courses","Ver "+more.length+" cursos más")+"</b><span>"+more.map(function(x){return x.title}).slice(0,3).join(" · ")+"…</span></summary><div class=\"s16-in\">"+more.map(row).join("")+"</div></details>":"")}
   return '<p class="pc-l" style="margin:4px 0 8px">'+(cc==="co"?T("Courses for Colombia first.","Primero los cursos para Colombia."):T("Courses for the US first.","Primero los cursos para EE. UU."))+"</p>"+mine.map(row).join("")+(rest.length?'<details class="s16-fold lc-more"'+(S.lcMore?" open":"")+' data-lcmore="1"><summary><b>'+T("See "+rest.length+" more courses","Ver "+rest.length+" cursos más")+"</b><span>"+(cc==="co"?T("For the US","Para EE. UU."):T("For Colombia","Para Colombia"))+'</span></summary><div class="s16-in">'+rest.map(row).join("")+"</div></details>":"")}
 document.addEventListener("toggle",function(e){if(e.target&&e.target.dataset&&e.target.dataset.lcmore&&e.target.isConnected)S.lcMore=e.target.open},true);
 function pcPickHtml(){var c=s15Country(),hint="";
@@ -3257,6 +3294,8 @@ function pcPickHtml(){var c=s15Country(),hint="";
   else if(c==="co"&&S.lang==="en")hint='<button class="pc-lang" data-setlang="es">Ver en español</button>';
   return '<div class="pc-pickrow"><div class="pc-pick" role="group" aria-label="'+T("Your country","Tu país")+'">'+[["co","Colombia"],["us",T("US","EE. UU.")]].map(function(o){return '<button data-s15c="'+o[0]+'" aria-pressed="'+(c===o[0])+'">'+o[1]+"</button>"}).join("")+"</div>"+hint+"</div>"}
 document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-setlang]");if(t)setLang(t.dataset.setlang)});
+function lFold(k,t,sub,body,force){if(!body)return"";S.lfold=S.lfold||{};return '<details class="s16-fold lfold"'+(S.lfold[k]||force?" open":"")+' data-lfold="'+k+'"><summary><b>'+t+"</b><span>"+sub+'</span></summary><div class="s16-in">'+body+"</div></details>"}
+document.addEventListener("toggle",function(e){var d=e.target&&e.target.dataset;if(!d||!e.target.isConnected)return;if(d.lfold){S.lfold=S.lfold||{};S.lfold[d.lfold]=e.target.open;if(d.lfold==="calc"&&!e.target.open)S.calcOpen=null}if(d.fynum)S.fyNum=e.target.open},true);
 function vLearn(){
   var c=null;SP_CONTENT.courses.forEach(function(x){if(x.id===S.course)c=x});
   var basics=LESSONS.map(function(l){return {l:Object.assign({free:true,basic:true},l),full:Object.assign({quiz:LQUIZ[l.id]},l)}});
@@ -3264,8 +3303,13 @@ function vLearn(){
   if(c){var k=SP_CONTENT.courses.indexOf(c),list=c.lessons.map(function(l){return {l:l,full:l.free?l:(isPro()&&S.prem.lessons[l.id]?Object.assign({},l,S.prem.lessons[l.id]):null)}}),dn=c.lessons.filter(function(l){return S.learned[l.id]}).length;
     main='<div class="unit">'+unitHead(c.id,k+2,c.title,c.blurb,c.lessons.length,dn,true,true).replace('<button class="unit-h ccard on"','<div class="unit-h on"').replace(/<span class="u-t"[^>]*>.<\/span><\/button>$/,"</div>")+'<div class="lessons course-open" id="course-'+esc(c.id)+'"><p class="s17-outc">'+lOut(c.id)+"</p>"+pathNodes(c.id,list)+(isPro()?"":proCta("Unlock every lesson in all nine courses"))+certBlock(c.id,c.title,c.lessons.map(function(l){return l.id}))+"</div></div>";
   }else main='<div class="unit">'+unitHead("basics",1,T("Market basics","Lo básico del mercado"),T("Six short lessons tied to the board.","Seis lecciones cortas ligadas al tablero."),basics.length,bdone,false,true)+'<p class="s17-outc">'+lOut("basics")+"</p>"+pathNodes("basics",basics)+certBlock("basics",T("Market basics","Lo básico del mercado"),LESSONS.map(function(l){return l.id}))+"</div>";
-  var lib='<aside class="lib" aria-labelledby="lib-h"><h2 id="lib-h">'+T("Courses","Cursos")+"</h2>"+libRow("basics",T("Market basics","Lo básico del mercado"),LESSONS,!c,true)+lCourses()+"</aside>";
+  var lib='<aside class="lib" aria-labelledby="lib-h"><h2 id="lib-h">'+T("Courses","Cursos")+"</h2>"+(SP_BOLD?'<p class="lib-n">'+(isPro()?T("All courses are open to you.","Tienes abiertos todos los cursos."):T("The first lesson of each course is free. The rest is Pro.","La primera lección de cada curso es gratis. El resto es Pro."))+"</p>":"")+(SP_BOLD&&!c?"":libRow("basics",T("Market basics","Lo básico del mercado"),LESSONS,!c,true))+lCourses()+"</aside>";
   var nx=lPick(),nf=SP_CONTENT.courses.reduce(function(a,x){return a+x.lessons.filter(function(l){return l.free}).length},0);
+  if(SP_BOLD)return '<div class="strip lhead">'+pcPickHtml()+'<h1>'+T("Understand your money in short lessons.","Entiende tu plata en lecciones cortas.")+'</h1><div class="facts">'+T("Two-minute lessons with a question at the end. Start with the next one, or pick a topic.","Lecciones de 2 minutos con una pregunta al final. Sigue con la próxima o elige un tema.")+"</div>"+lHero(nx)+statsBar()+"</div>"+reviewBlock()+'<div class="l-need">'+needPicker()+needList(nx&&nx.id)+"</div>"+'<div class="lgrid"><div class="units lmain">'+main+"</div>"+lib+"</div>"+
+    lFold("daily",T("Lesson tied to the news","Lección ligada a una noticia"),T("A lesson that explains a recent news item.","Una lección que explica una noticia reciente."),dailyBlock(nx&&nx.id))+
+    lFold("ch",T("History challenge","Reto de historia"),T("Guess what a market did after a real event.","Adivina qué hizo un mercado después de un hecho real."),typeof chBlock==="function"?chBlock():"")+
+    lFold("calc",T("Calculators","Calculadoras"),T("Loan payment, monthly vs annual rate, CDT vs inflation, 4x1000.","Cuota de un crédito, tasa mensual y anual, CDT contra inflación, 4x1000."),calcBlock(),!!S.calcOpen)+
+    lFold("gl",T("Glossary","Glosario"),T("Words from the news, explained.","Palabras de las noticias, explicadas."),glossaryBlock(),!!S.gq)+(S.exam?examView():player());
   return '<div class="strip lhead">'+pcPickHtml()+'<h1>'+T("Understand your money in short lessons.","Entiende tu plata en lecciones cortas.")+'</h1><div class="facts">'+(isPro()?T("All your lessons are open.","Tienes abiertas todas tus lecciones."):T((LESSONS.length+nf)+" free lessons: the "+LESSONS.length+" market basics and the first one of each course. The rest is Pro.",(LESSONS.length+nf)+" lecciones gratis: las "+LESSONS.length+" de lo básico del mercado y la primera de cada curso. El resto es Pro."))+"</div>"+needPicker()+lHero(nx)+needList(nx&&nx.id)+statsBar()+"</div>"+reviewBlock()+'<div class="lgrid"><div class="units lmain">'+main+"</div>"+lib+"</div>"+dailyBlock(nx&&nx.id)+(typeof chBlock==="function"?chBlock():"")+calcBlock()+glossaryBlock()+(S.exam?examView():player());
 }
 /* ---------- Language: Spanish by default, English on request ---------- */
@@ -3832,9 +3876,10 @@ function pfLines(days,rows,label){
   return '<svg viewBox="0 0 '+W+" "+H+'" preserveAspectRatio="none" class="pf-ch" role="img" aria-label="'+esc(label)+'">'+rows.slice().reverse().map(function(r){return '<polyline points="'+r.vals.map(function(x,i){return ((Date.parse(days[i])-t0)/((t1-t0)||1)*W).toFixed(1)+","+(H-10-(x-lo)/((hi-lo)||1)*(H-30)).toFixed(1)}).join(" ")+'" fill="none" stroke="'+r.col+'" stroke-width="'+r.w+'"'+(r.dash?' stroke-dasharray="5 4"':"")+' vector-effect="non-scaling-stroke" stroke-linejoin="round"/>'}).join("")+'</svg><div class="s14-ax">'+pfD(days[0])+pfD(days[days.length-1])+"</div>"+
     '<ul class="s14-alt">'+rows.map(function(r){var e=r.vals[r.vals.length-1],g=e-r.vals[0];return '<li><i style="background:'+r.col+'"></i><span>'+esc(r.lab)+"</span><div><b>"+esc(pfMoney(e))+'</b> <em class="'+pfCls(g)+'">'+pfPct((e/r.vals[0]-1)*100)+"</em></div></li>"}).join("")+"</ul>";
 }
+function pfHead(){return '<div class="strip pf-head"><h1>'+T("My portfolio","Mi portafolio")+'</h1><div class="facts">'+T("Two ways to use it: practise investing with pretend money, or see which news touches your money. Pick one below.","Dos formas de usarlo: practicar a invertir con plata de mentira, o ver qué noticias tocan tu plata. Elige una abajo.")+"</div></div>"}
 function pfTabs(){
   var tag=PF_PILOT_OPEN&&!isPro()?T("Pro · free today","Pro · hoy gratis"):"Pro";
-  return '<div class="pf-tabs pf-modes" role="tablist" aria-label="'+T("What do you want to do?","¿Qué quieres hacer?")+'"><button role="tab" data-pfmode="practice" aria-selected="'+(S.pfMode!=="real"&&S.pfMode!=="news")+'"><i aria-hidden="true">'+IC("play")+'</i><b>'+T("Practise","Practicar")+(S.pf?" · "+esc(pfMoney(S.pf.cap)):"")+'</b><span>'+T("With pretend money, to learn. Free.","Con plata de mentira, para aprender. Gratis.")+'</span></button><button role="tab" data-pfmode="real" aria-selected="'+(S.pfMode==="real")+'"><i aria-hidden="true">'+IC("case")+'</i><b>'+T("Follow what I own","Seguir lo que ya tengo")+' <span class="protag">'+tag+'</span></b><span>'+T("You write what you really hold; each day we match it with the news.","Escribes lo que tienes de verdad y cada día lo cruzamos con las noticias.")+'</span></button><button role="tab" data-pfmode="news" aria-selected="'+(S.pfMode==="news")+'"><i aria-hidden="true">'+IC("news")+'</i><b>'+T("What touches you?","¿Qué te toca?")+'</b><span>'+T("Mark what you owe, save or pay in dollars, and see the news that affects you. Free.","Marca si tienes créditos, CDT o gastos en dólares y ve las noticias que te afectan. Gratis.")+'</span></button></div>'
+  return '<div class="pf-tabs pf-modes" role="tablist" aria-label="'+T("What do you want to do?","¿Qué quieres hacer?")+'"><button role="tab" data-pfmode="practice" aria-selected="'+(S.pfMode!=="real"&&S.pfMode!=="news")+'"><i aria-hidden="true">'+IC("play")+'</i><b>'+T("Practise","Practicar")+(S.pf?" · "+esc(pfMoney(S.pf.cap)):"")+'</b><span>'+T("With pretend money, to learn. Free.","Con plata de mentira, para aprender. Gratis.")+'</span></button><button role="tab" data-pfmode="real" aria-selected="'+(S.pfMode==="real")+'"><i aria-hidden="true">'+IC("case")+'</i><b>'+T("What I really own","Lo que ya tengo")+' <span class="protag">'+tag+'</span></b><span>'+T("You write what you really hold; each day we match it with the news.","Escribes lo que tienes de verdad y cada día lo cruzamos con las noticias.")+'</span></button><button role="tab" data-pfmode="news" aria-selected="'+(S.pfMode==="news")+'"><i aria-hidden="true">'+IC("news")+'</i><b>'+T("My news","Mis noticias")+'</b><span>'+T("Mark what you owe, save or pay in dollars, and see only the news that affects you. Free.","Marca si tienes créditos, CDT o gastos en dólares y ve solo las noticias que te afectan. Gratis.")+'</span></button></div>'
 }
 function pfReview(p,j,idx){
   var c=pfCalc(p.holds,j.d,p.cap);
@@ -3927,7 +3972,7 @@ function vPortfolio(){
   pfInit();
   pfKeep();
   var real=S.pfMode==="real",p=pfCur();
-  var intro='<div class="strip"><h1>'+(real?T("My real portfolio","Mi cartera real"):T("My practice portfolio","Mi portafolio de práctica"))+'</h1><div class="facts">'+(real?T("What you hold, written by you, followed with the board’s prices.","Lo que tienes, escrito por ti y seguido con los precios del tablero."):T("Practise investing with pretend money and real prices, or follow what you already own.","Practica a invertir con plata de mentira y precios reales, o sigue lo que ya tienes."))+"</div></div>"+pfTabs()+pfNotice();
+  var intro=pfHead()+pfTabs()+pfNotice();
   if(real&&!pfPro())return intro+'<section class="paper"><p>'+T("Follow your own investments next to the news: see what moved them and how they compare with simple alternatives.","Sigue tus propias inversiones junto a las noticias: mira qué las movió y cómo van frente a alternativas simples.")+"</p>"+proCta(T("Your real portfolio, followed with the news","Tu cartera real, seguida con las noticias"))+"</section>";
   if(S.pfEdit)return intro+pfEditor();
   var about='<section class="paper s14-c">'+pfDataQ(real&&!p)+"</section>";
@@ -3975,7 +4020,7 @@ function pfEditor(){
 function vExposure(){
   if(S.pfMode==null&&!S.pf&&typeof hasProfile==="function"&&hasProfile())S.pfMode="news";
   if(S.pfMode!=="news")return vPortfolio();
-  return '<div class="strip"><h1>'+T("What touches you?","¿Qué te toca?")+'</h1><div class="facts">'+(typeof s15Country==="function"&&s15Country()==="us"?T("Mark what applies to you. SignalPoint shows the news that reaches you and, if you want, what it means for your money.","Marca lo que te toca. SignalPoint te muestra las noticias que te afectan y, si quieres, cuánto significa para tu plata."):T("Mark what applies to you. SignalPoint shows the news that reaches you and, if you want, what it means in your pesos.","Marca lo que te toca. SignalPoint te muestra las noticias que te afectan y, si quieres, cuánto significa en tus pesos."))+"</div></div>"+pfTabs()+'<div class="pf-nv">'+vExposureBase()+'<details class="s14-q pf-calc"><summary>'+T("Calculate: what happened and what if, on your amount","Calcular: qué pasó y qué pasaría con tu monto")+"</summary><div>"+toolsBlock()+"</div></details></div>"}
+  return pfHead()+pfTabs()+'<div class="pf-nv">'+vExposureBase()+'<details class="s14-q pf-calc"><summary>'+T("Calculate: what happened and what if, on your amount","Calcular: qué pasó y qué pasaría con tu monto")+"</summary><div>"+toolsBlock()+"</div></details></div>"}
 var PROFS=[
  {k:"debt",en:"I have loans or debt",es:"Tengo cr\u00e9ditos o deudas",ic:IC("card"),terms:["borrowers","rates","Banrep","tasa de inter\u00e9s"]},
  {k:"save",en:"I save in CDTs or a savings account",es:"Ahorro en CDT o cuenta de ahorros",ic:IC("bank"),terms:["CDT","Banrep","IPC","inflation"]},
@@ -4012,7 +4057,7 @@ function vExposureBase(){
   return '<div class="strip"><h2>Your exposure</h2><div class="facts">'+(s15Country()==="us"?T("Mark what applies to you. SignalPoint shows the news that reaches you.","Marca lo que te toca. SignalPoint te muestra las noticias que te afectan."):T("Mark what applies to you. SignalPoint shows the news that reaches you and, if you want, what it means in your pesos.","Marca lo que te toca. SignalPoint te muestra las noticias que te afectan y, si quieres, cu\u00e1nto significa en tus pesos."))+'</div></div>'+
     '<div class="fy"><div class="fy-l">'+
     '<section class="paper fy-step"><h4 role="heading" aria-level="3"><span class="fy-n">1</span>'+T("What applies to you?","\u00bfQu\u00e9 te toca?")+'</h4><p class="note">'+T("Pick everything that applies. You can change it any time.","Elige todo lo que aplique. Puedes cambiarlo cuando quieras.")+'</p><div class="fy-opts">'+profList().map(function(p){var a=profOn(p);return '<button class="fy-o" data-prof="'+p.k+'" aria-pressed="'+a+'"><span class="fy-ic" aria-hidden="true">'+p.ic+'</span><span>'+esc(T(p.en,p.es))+'</span><span class="fy-ck" aria-hidden="true">'+(a?"\u2713":"")+"</span></button>"}).join("")+"</div>"+(hits.length?'<button class="btn fy-jump" data-fyjump="1">'+T("See the "+hits.length+" events that reach you \u2193","Ver las "+hits.length+" noticias que te tocan \u2193")+"</button>":"")+"</section>"+
-    numbersCard()+
+    '<details class="fy-num"'+(S.fyNum?" open":"")+' data-fynum="1"><summary><b>'+T("Optional: what it means in your money","Opcional: cuánto significa en tu plata")+"</b><span>"+T("Type an amount and each news item that measures a move does the math for you.","Escribe un monto y cada noticia que mide un movimiento te hace la cuenta.")+"</span></summary>"+numbersCard()+"</details>"+
     '<details class="paper fy-more"'+(S.desc||S.example?" open":"")+'><summary>'+T("Fine-tune: describe your situation, add your own terms or try an example","Afinar: describe tu situaci\u00f3n, agrega tus propios t\u00e9rminos o mira un ejemplo")+'</summary>'+
     '<p class="note" style="margin-top:12px">'+T("Fictional examples:","Ejemplos ficticios:")+'</p><div class="row">'+Object.keys(EXAMPLES).map(function(k){return '<button class="btn ghost" data-example="'+k+'">'+esc(EXAMPLES[k].label)+"</button>"}).join("")+'</div><p class="note">'+(S.example?"Example profile selected. This does not describe your actual holdings.":"")+'</p>'+
     '<label for="desc">What are you exposed to?</label><textarea id="desc" maxlength="600" style="min-height:150px" placeholder="Example: Electronics importer paying suppliers in USD, with floating-rate debt.">'+esc(S.descDraft==null?S.desc:S.descDraft)+'</textarea>'+
@@ -4020,7 +4065,7 @@ function vExposureBase(){
     '<section class="sec"><h4>Terms that flag an event for you</h4><form id="wl-form" class="row"><input class="search" id="wl-in" style="max-width:260px" placeholder="Add a ticker, currency or theme" aria-label="Add term" maxlength="40"><button class="btn ghost" type="submit">Add</button></form>'+
     '<div class="wl">'+(S.wl.map(function(w,i){return '<span class="chip">'+esc(w)+'<button data-rm="'+i+'" aria-label="Remove '+esc(w)+'">✕</button></span>'}).join("")||'<span class="note">None yet. Add a term or choose an example.</span>')+'</div><p class="note">Matching uses these keywords, not a financial assessment. Edit them to improve your feed.</p></section>'+
     "</details></div>"+
-    '<div class="fy-r" id="fy-r"><div class="rail"><div class="sec" style="margin-top:0"><h4>Events that reach you · '+hits.length+"</h4></div>"+(hits.map(slip).join("")||'<div class="empty">'+(hasProfile()?"No current event matches your terms.":T("Mark at least one option on the left to see the news that reaches you.","Marca al menos una opci\u00f3n para ver las noticias que te tocan."))+"</div>")+"</div></div></div>";
+    '<div class="fy-r" id="fy-r"><div class="rail"><div class="sec" style="margin-top:0"><h4>Events that reach you · '+hits.length+"</h4>"+(hits.length?'<p class="fy-leg">'+T("Next to each name: ▲ in their favour · ▼ against them · ◆ pros and cons · ○ not clear yet","Junto a cada nombre: ▲ a favor · ▼ en contra · ◆ pros y contras · ○ aún no se sabe")+"</p>":"")+"</div>"+(hits.slice(0,S.fyAll?hits.length:3).map(slip).join("")+(!S.fyAll&&hits.length>3?'<button class="btn ghost fy-all" data-fyall="1">'+T("See the other "+(hits.length-3),"Ver las otras "+(hits.length-3))+"</button>":"")||'<div class="empty">'+(hasProfile()?"No current event matches your terms.":T("Mark at least one option on the left to see the news that reaches you.","Marca al menos una opci\u00f3n para ver las noticias que te tocan."))+"</div>")+"</div></div></div>";
 }
 function vMethod(){
   var jump=function(id,en,es){return '<button class="btn ghost" data-s18go="'+id+'">'+T(en,es)+"</button>"};
@@ -4073,7 +4118,7 @@ function go(v){S.anim="view";S.view=VIEWS.indexOf(v)>=0?v:"briefing";if(location
 /* ---------- events ---------- */
 document.addEventListener("click",function(e){
   var t=e.target.closest("button");if(!t)return;
-  if(t.dataset.view)return go(t.dataset.view);
+  if(t.dataset.view){if(t.dataset.pfmode)S.pfMode=t.dataset.pfmode;return go(t.dataset.view)}
   if(t.dataset.s18go){if(S.view!=="method")go("method");var s18=$(t.dataset.s18go);if(s18){s18.tabIndex=-1;s18.scrollIntoView();s18.focus({preventScroll:true})}return}
   if(t.dataset.example)return useExample(t.dataset.example);
   if(t.dataset.prof)return toggleProf(t.dataset.prof);
@@ -4122,7 +4167,8 @@ document.addEventListener("click",function(e){
   if(t.id==="tosearch")return cmdOpen();
   if(t.dataset.ckclose)return cmdClose();
   if(t.dataset.ck!=null&&S.cmd)return cmdGo(+t.dataset.ck);
-  if(t.dataset.calctab){var inC=!!t.closest(".calc");S.calcOpen=t.dataset.calctab;render();if(!inC&&$("tools"))$("tools").scrollIntoView({block:"start"});return}
+  if(t.dataset.fyall){S.fyAll=true;return render()}
+  if(t.dataset.calctab){var inC=!!t.closest(".calc");S.calcOpen=t.dataset.calctab;render();if(!inC&&$("tools"))($("tools").closest(".lfold")||$("tools")).scrollIntoView({block:"start"});return}
   if(t.dataset.share)return doShare(t.dataset.share);
   if(t.dataset.need){var pn=prog();pn.need=pn.need===t.dataset.need?"":t.dataset.need;saveProg(pn);return render()}
   if(t.dataset.lprog){S.lprog=!S.lprog;return render()}
