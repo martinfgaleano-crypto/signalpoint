@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T19:28:45.659768+00:00",
+ "generatedAt": "2026-12-08T22:28:41.471062+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
-  "Federal Reserve": "error: <HTTPError 404: 'Not Found'>",
+  "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
   "US Energy Information Administration": "2 (first date: Tue, 8 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-08 19:20:00)",
-  "Portafolio": "10 (first date: 2026-12-08T13:31:04-05:00)",
+  "Valora Analitik": "50 (first date: 2026-12-08 22:20:00)",
+  "Portafolio": "10 (first date: 2026-12-08T15:47:05-05:00)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
@@ -1885,6 +1885,450 @@
      "¿Cómo funcionaría el «salario solidario 2027» para quienes no tienen contrato formal?"
     ]
    }
+  },
+  {
+   "id": "2026-12-08-fed-chair-warsh-wants-to-rethink-publishing-full",
+   "title": "Fed chair Warsh wants to rethink publishing full meeting transcripts, a CNBC column says",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+   },
+   "summary": "A CNBC opinion column by Peterson says Fed Chairman Kevin Warsh wants the Fed to consider changing its practice of publishing full meeting transcripts after a five-year delay. Warsh has argued that recording every discussion can lead officials to read prepared remarks instead of listening to each other. The column says he must show that his changes would improve interest-rate decisions, at a time when the personal consumption expenditures price index (a measure of inflation) rose 3.8% in October from a year earlier. It also notes that a November conference he organized on artificial intelligence was attended by only one other member of the rate-setting committee, besides Warsh and the host.",
+   "actors": [
+    {
+     "name": "Federal Reserve rate-setting committee (FOMC)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its 19 participants could change how they prepare for and conduct meetings if transcript practices change."
+    },
+    {
+     "name": "Kevin Warsh, Fed chairman",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The column says he must persuade colleagues and skeptics, or his reforms may look like avoiding accountability."
+    },
+    {
+     "name": "Public and researchers who read Fed records",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Releasing less text, such as only the second day of a meeting, would change how much of the discussion becomes public."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Report from the Fed task force on minutes and transcripts, which the column says is due in the next few weeks",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed announcements and news coverage for the task force findings."
+    },
+    {
+     "text": "Whether the Fed formally proposes changing its five-year transcript release practice",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for official Fed statements or committee decisions on transcripts."
+    },
+    {
+     "text": "Outcome of the December Fed meeting, which the column describes as possibly the last 'boring' one",
+     "due": "2026-12-08",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Fed's decision statement and later records with the column's expectations."
+    }
+   ],
+   "unknowns": [
+    "What exactly will the task force recommend on minutes and transcripts?",
+    "Will other committee members support changing the transcript practice?",
+    "Would releasing only the decision-making day satisfy demands for transparency?"
+   ],
+   "tags": [
+    "Fed",
+    "Warsh",
+    "transcripts",
+    "transparency",
+    "inflation",
+    "FOMC"
+   ],
+   "es": {
+    "title": "Warsh quiere revisar la publicación de transcripciones de la Fed, según una columna de CNBC",
+    "summary": "Una columna de opinión de Peterson en CNBC dice que el presidente de la Fed, Kevin Warsh, quiere que la entidad considere cambiar su práctica de publicar las transcripciones completas de sus reuniones con cinco años de retraso. Warsh ha argumentado que grabar cada discusión puede llevar a los funcionarios a leer textos preparados en lugar de escucharse entre sí. La columna señala que debe demostrar que sus cambios mejorarían las decisiones sobre tasas de interés, en un momento en que el índice de precios del gasto de consumo personal (una medida de inflación) subió 3,8 % en octubre frente a un año antes. También indica que una conferencia sobre inteligencia artificial que organizó en noviembre contó con la asistencia de solo otro miembro del comité que fija las tasas, además de Warsh y la anfitriona.",
+    "actors": [
+     {
+      "name": "Comité que fija las tasas de la Fed (FOMC)",
+      "reason": "Sus 19 participantes podrían cambiar la forma de preparar y llevar las reuniones si cambian las prácticas sobre transcripciones."
+     },
+     {
+      "name": "Kevin Warsh, presidente de la Fed",
+      "reason": "La columna dice que debe persuadir a sus colegas y a los escépticos, o sus reformas podrían verse como una forma de evadir la rendición de cuentas."
+     },
+     {
+      "name": "Público e investigadores que leen los registros de la Fed",
+      "reason": "Publicar menos texto, por ejemplo solo el segundo día de una reunión, cambiaría cuánto de la discusión se hace público."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Informe del grupo de trabajo de la Fed sobre actas y transcripciones, que según la columna llegará en las próximas semanas",
+      "note": "Revisar los anuncios de la Fed y la prensa para conocer las conclusiones del grupo."
+     },
+     {
+      "text": "Si la Fed propone formalmente cambiar su práctica de publicar transcripciones a los cinco años",
+      "note": "Buscar comunicados oficiales de la Fed o decisiones del comité sobre las transcripciones."
+     },
+     {
+      "text": "Resultado de la reunión de diciembre de la Fed, que la columna describe como posiblemente la última «aburrida»",
+      "note": "Comparar la decisión de la Fed y los registros posteriores con lo que anticipa la columna."
+     }
+    ],
+    "unknowns": [
+     "¿Qué recomendará exactamente el grupo de trabajo sobre actas y transcripciones?",
+     "¿Apoyarán otros miembros del comité el cambio en la práctica de transcripciones?",
+     "¿Bastaría publicar solo el día de las decisiones para satisfacer la demanda de transparencia?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-dollar-swings-raise-colombian-shipping-and-stora",
+   "title": "Dollar swings raise Colombian shipping and storage costs, a university lecturer says",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/la-volatilidad-del-dolar-tambien-impacta-en-la-cadena-logistica-y-va-mas-alla-de-las-importaciones-507941"
+   },
+   "summary": "Portafolio reports that exchange-rate swings affect transport, spare parts, storage and distribution in Colombia, not only imports. Martha Piedad Ramos Aranda, a lecturer at Areandina, says companies should build the dollar into their logistics planning. The article says ocean freight, cargo insurance and port services are usually priced in dollars, so a stronger dollar can raise costs for importers. Exporters may receive more pesos for their sales. Small and medium-sized businesses are described as among the most exposed, and part of the cost increase can pass to consumers.",
+   "actors": [
+    {
+     "name": "Importers and transport companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Freight, insurance, port services and imported spare parts are often priced in dollars, so a stronger dollar raises their peso costs."
+    },
+    {
+     "name": "Exporters",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "According to the article, they can receive more pesos for international sales when the dollar strengthens."
+    },
+    {
+     "name": "Small and medium-sized businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The article says they often have fewer tools to protect against currency swings or have fixed-price contracts that limit passing on costs."
+    },
+    {
+     "name": "Consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher logistics and imported-input costs can pass along the supply chain to store prices."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the dollar stays above the 3,500-peso level mentioned by Portafolio",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official daily exchange rate (TRM) and Portafolio's market indicators."
+    },
+    {
+     "text": "Whether Colombian transport and logistics firms report higher costs for spare parts, freight or storage",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review sector association statements and press coverage."
+    },
+    {
+     "text": "Whether consumer prices of imported goods and foods rise in coming inflation releases",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare upcoming DANE CPI reports by category."
+    }
+   ],
+   "unknowns": [
+    "How large the cost increase is for logistics firms, since the article gives no figures.",
+    "How much of the added cost is passed on to consumers.",
+    "How many companies actually use hedging tools or advance purchasing."
+   ],
+   "tags": [
+    "dollar",
+    "logistics",
+    "exchange rate",
+    "Colombia",
+    "imports",
+    "costs"
+   ],
+   "es": {
+    "title": "Vaivenes del dólar encarecen transporte y almacenamiento en Colombia, dice docente de Areandina",
+    "summary": "Portafolio informa que las fluctuaciones de la tasa de cambio afectan el transporte, los repuestos, el almacenamiento y la distribución en Colombia, y no solo las importaciones. Martha Piedad Ramos Aranda, docente de Areandina, afirma que las empresas deben incorporar el dólar en su planeación logística. El artículo señala que los fletes marítimos, los seguros de carga y los servicios portuarios suelen negociarse en dólares, por lo que un dólar más fuerte puede encarecer los costos de los importadores. Los exportadores pueden recibir más pesos por sus ventas. Las pequeñas y medianas empresas aparecen entre las más expuestas, y parte del aumento de costos puede llegar al consumidor.",
+    "actors": [
+     {
+      "name": "Importadores y empresas de transporte",
+      "reason": "Fletes, seguros, servicios portuarios y repuestos importados suelen estar en dólares, así que un dólar más fuerte eleva sus costos en pesos."
+     },
+     {
+      "name": "Exportadores",
+      "reason": "Según el artículo, pueden recibir más pesos por sus ventas internacionales cuando el dólar se fortalece."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "El artículo indica que suelen tener menos herramientas para cubrirse de los vaivenes cambiarios o contratos a precio fijo que limitan trasladar costos."
+     },
+     {
+      "name": "Consumidores",
+      "reason": "Mayores costos logísticos y de insumos importados pueden trasladarse por la cadena hasta los precios en tiendas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el dólar se mantiene por encima de los $3.500 que menciona Portafolio",
+      "note": "Revisar la TRM oficial diaria y los indicadores de mercado de Portafolio."
+     },
+     {
+      "text": "Si empresas de transporte y logística en Colombia reportan mayores costos de repuestos, fletes o almacenamiento",
+      "note": "Revisar comunicados de gremios del sector y la cobertura de prensa."
+     },
+     {
+      "text": "Si los precios al consumidor de bienes importados y alimentos suben en los próximos reportes de inflación",
+      "note": "Comparar los próximos informes del IPC del DANE por categoría."
+     }
+    ],
+    "unknowns": [
+     "Qué tan grande es el aumento de costos para las empresas de logística, pues el artículo no da cifras.",
+     "Qué parte del costo adicional se traslada a los consumidores.",
+     "Cuántas empresas usan realmente herramientas de cobertura o compras anticipadas."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-kalshi-and-s-p-dow-jones-indices-launch-indexes-",
+   "title": "Kalshi and S&P Dow Jones Indices launch indexes tied to all 30 NBA teams' performance",
+   "category": "Corporate",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Finance",
+    "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
+   },
+   "summary": "Kalshi and S&P Dow Jones Indices announced indexes tied to the performance of all 30 NBA teams. They track Kalshi's basketball event contracts, which are bets on outcomes, and show how a team's projected season performance changes over time. CME Group says it plans to launch NBA team futures on Dec. 15, pending regulatory approval, after similar products for MLB and NHL teams. Use of CME's existing sports futures has been light, and many of its NHL futures have zero volume, according to the exchange's website.",
+   "actors": [
+    {
+     "name": "Kalshi",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It wants to build futures and funds tracking the new indexes, but for now they have no tradable product tied to them."
+    },
+    {
+     "name": "CME Group",
+     "ticker": "CME",
+     "impact": "mixed",
+     "reason": "It is expanding sports futures to the NBA, but trading in its existing sports contracts has been slight."
+    },
+    {
+     "name": "Broadcasters, sponsors and hospitality businesses",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Proponents say these firms could use the products to offset revenue swings tied to team results, but how much demand exists is unclear."
+    },
+    {
+     "name": "FutureSports",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its indexes underpin CME's futures, whose adoption its CEO says will take years."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether CME launches NBA team futures on Dec. 15 as planned, subject to regulatory approval",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check CME Group announcements and its website for the contract listing."
+    },
+    {
+     "text": "Whether Kalshi and S&P announce a tradable futures contract or fund tied to the NBA indexes",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Kalshi and S&P Dow Jones Indices press releases."
+    },
+    {
+     "text": "Trading volume in CME's MLB, NHL and NBA team futures",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review volume data on the CME website."
+    }
+   ],
+   "unknowns": [
+    "How many businesses will actually use these indexes to hedge?",
+    "When will a tradable product tied to the Kalshi and S&P indexes be available?",
+    "Will regulators approve CME's NBA futures on schedule?"
+   ],
+   "tags": [
+    "Kalshi",
+    "S&P Dow Jones Indices",
+    "CME",
+    "NBA",
+    "sports derivatives",
+    "hedging"
+   ],
+   "es": {
+    "title": "Kalshi y S&P Dow Jones Indices lanzan índices sobre el rendimiento de los 30 equipos de la NBA",
+    "summary": "Kalshi y S&P Dow Jones Indices anunciaron índices ligados al rendimiento de los 30 equipos de la NBA. Siguen los contratos de eventos de baloncesto de Kalshi, que son apuestas sobre resultados, y muestran cómo cambia con el tiempo el desempeño proyectado de un equipo en la temporada. CME Group dice que planea lanzar contratos de futuros sobre equipos de la NBA el 15 de diciembre, sujeto a aprobación regulatoria, tras productos similares para equipos de MLB y NHL. El uso de los futuros deportivos actuales de CME ha sido bajo, y muchos de sus futuros de la NHL no registran volumen, según el sitio web de la bolsa.",
+    "actors": [
+     {
+      "name": "Kalshi",
+      "reason": "Quiere crear futuros y fondos que sigan los nuevos índices, pero por ahora no tienen un producto negociable asociado."
+     },
+     {
+      "name": "CME Group",
+      "reason": "Amplía los futuros deportivos a la NBA, pero la negociación de sus contratos deportivos actuales ha sido escasa."
+     },
+     {
+      "name": "Emisoras, patrocinadores y negocios de hospitalidad",
+      "reason": "Los defensores dicen que podrían usar estos productos para compensar variaciones de ingresos ligadas a los resultados de los equipos, pero no está claro cuánta demanda hay."
+     },
+     {
+      "name": "FutureSports",
+      "reason": "Sus índices sirven de base a los futuros de CME, cuya adopción, según su director ejecutivo, tomará años."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si CME lanza los futuros de equipos de la NBA el 15 de diciembre como está previsto, sujeto a aprobación regulatoria",
+      "note": "Revisar los anuncios de CME Group y su sitio web para ver el listado del contrato."
+     },
+     {
+      "text": "Si Kalshi y S&P anuncian un contrato de futuros o un fondo negociable ligado a los índices de la NBA",
+      "note": "Revisar los comunicados de Kalshi y S&P Dow Jones Indices."
+     },
+     {
+      "text": "El volumen de negociación de los futuros de equipos de MLB, NHL y NBA en CME",
+      "note": "Consultar los datos de volumen en el sitio web de CME."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántas empresas usarán realmente estos índices para cubrir riesgos?",
+     "¿Cuándo habrá un producto negociable ligado a los índices de Kalshi y S&P?",
+     "¿Aprobarán los reguladores los futuros de la NBA de CME a tiempo?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "title": "Colombia's annual inflation rose to 6.62% in November, led by restaurants, food and rent",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937"
+   },
+   "summary": "Colombia's annual inflation reached 6.62% in November, up from 6.3% in October and 5.3% in November 2025, according to figures from the statistics office DANE cited by Portafolio. Prices rose 0.37% over the month and 6.33% so far in 2026. Restaurants and hotels had the highest yearly increase among spending groups at 9.65%, followed by food and non-alcoholic drinks at 8.27%. The consulting firm Qnomos said housing and utilities, together with restaurants and hotels, explained 89% of the monthly increase, and that electricity rose 4.01% in the month.",
+   "actors": [
+    {
+     "name": "Lower-income households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "DANE figures cited in the article show annual inflation of 6.80% for the lowest-income group versus 6.46% for high-income households."
+    },
+    {
+     "name": "Banco de la República (BanRep)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Portafolio says rising inflation puts pressure on the central bank ahead of its last meeting of the year, but the text does not say what it will decide."
+    },
+    {
+     "name": "Restaurants and hotels",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The group had the highest annual price increase, 9.65%, but the article does not say how demand or sales are affected."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BanRep's last interest rate decision of the year, which Portafolio says comes under pressure from this inflation data",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's official announcement after its December meeting."
+    },
+    {
+     "text": "Whether El Niño weather conditions keep pushing up food and electricity prices through the end of the year, as Qnomos warned",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next DANE inflation release for food and electricity with the November figures."
+    },
+    {
+     "text": "The debate over the 2027 minimum wage amid persistent high inflation",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow official government announcements and statements from business groups such as Andi."
+    }
+   ],
+   "unknowns": [
+    "How much El Niño will affect food and electricity prices in the coming months?",
+    "What will BanRep decide at its next meeting?",
+    "How much of the 9.9% rise in the dollar in November will reach consumer prices?"
+   ],
+   "tags": [
+    "Colombia",
+    "inflation",
+    "DANE",
+    "food prices",
+    "rent",
+    "El Niño"
+   ],
+   "es": {
+    "title": "Inflación anual en Colombia llegó a 6,62% en noviembre por restaurantes, alimentos y arriendos",
+    "summary": "La inflación anual de Colombia llegó a 6,62% en noviembre, frente a 6,3% en octubre y 5,3% en noviembre de 2025, según cifras del Dane citadas por Portafolio. Los precios subieron 0,37% en el mes y 6,33% en lo corrido de 2026. Restaurantes y hoteles tuvieron el mayor aumento anual entre los grupos de gasto, con 9,65%, seguidos por alimentos y bebidas no alcohólicas, con 8,27%. La firma Qnomos indicó que vivienda y servicios públicos, junto con restaurantes y hoteles, explicaron el 89% del aumento mensual, y que la electricidad subió 4,01% en el mes.",
+    "actors": [
+     {
+      "name": "Hogares de menores ingresos",
+      "reason": "Las cifras del Dane citadas en el artículo muestran una inflación anual de 6,80% para el grupo de menores ingresos, frente a 6,46% para los hogares de ingresos altos."
+     },
+     {
+      "name": "Banco de la República (BanRep)",
+      "reason": "Portafolio señala que el aumento de la inflación presiona al banco central antes de su última reunión del año, pero el texto no dice qué decidirá."
+     },
+     {
+      "name": "Restaurantes y hoteles",
+      "reason": "El grupo tuvo el mayor aumento anual de precios, 9,65%, pero el artículo no explica cómo se afectan la demanda o las ventas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La última decisión de tasas de interés de BanRep en el año, que según Portafolio enfrenta presión por estas cifras de inflación",
+      "note": "Revisar el comunicado oficial del banco central tras su reunión de diciembre."
+     },
+     {
+      "text": "Si las condiciones de El Niño siguen impulsando los precios de alimentos y electricidad hasta fin de año, como advirtió Qnomos",
+      "note": "Comparar el próximo reporte de inflación del Dane en alimentos y electricidad con las cifras de noviembre."
+     },
+     {
+      "text": "El debate sobre el salario mínimo de 2027 en medio de la inflación alta y persistente",
+      "note": "Seguir los anuncios oficiales del Gobierno y los pronunciamientos de gremios como la Andi."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto afectará El Niño los precios de alimentos y electricidad en los próximos meses?",
+     "¿Qué decidirá BanRep en su próxima reunión?",
+     "¿Cuánto del alza de 9,9% del dólar en noviembre llegará a los precios al consumidor?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -1894,25 +2338,39 @@
    "errors": [
     "event is outside freshness window"
    ]
+  },
+  {
+   "title": "Inflación en Colombia: estos son los alimentos que más subieron y bajaron de precio en 2026",
+   "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estos-son-los-alimentos-que-mas-subieron-y-bajaron-de-precio-en-2026/",
+   "errors": [
+    "title exceeds 110 characters"
+   ]
+  },
+  {
+   "title": "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar los $4.000",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-tendria-fuerte-presion-en-2027-expertos-advierten-que-podria-superar-los-4-000/",
+   "errors": [
+    "invalid translation"
+   ]
   }
  ],
  "candidates": {
   "from_feeds": 79,
-  "after_filter": 24,
+  "after_filter": 20,
   "sample": [
-   "U.S. International Trade in Goods and Services, October 2026",
-   "La encrucijada de la deuda pública en Colombia: entre la urgencia de caja y la sostenibili",
-   "U.S. International Trade in Goods and Services",
-   "Premercado | Bolsas inician semana con cautela: Asia retrocede, Europa opera mixta y petró",
-   "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "Salario mínimo 2027: Gobierno alista propuestas para iniciar concertación en medio de divi",
    "Peterson: Why this could be the last boring Fed meeting",
-   "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar lo"
+   "La volatilidad del dólar también impacta en la cadena logística y va más allá de las impor",
+   "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage ris",
+   "Hacer mercado, salir a comer y pagar arriendo: los gastos que están detrás del repunte de ",
+   "Inflación en Colombia: estos son los alimentos que más subieron y bajaron de precio en 202",
+   "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar lo",
+   "Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
+   "Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza con trasladarse a en"
   ],
   "dropped": {
-   "seen": 18,
+   "seen": 23,
    "skip": 2,
-   "no_topic": 33,
+   "no_topic": 32,
    "duplicate": 0
   },
   "raw_sample": [
@@ -1933,18 +2391,18 @@
    ],
    [
     "B",
-    1,
-    "Nubank cumple cinco años en Wall Street y revela cómo pasó de pérdidas"
+    2,
+    "Inflación en Colombia: estos son los alimentos que más subieron y baja"
    ],
    [
     "B",
-    1,
-    "Estos son los planes de crecimiento de Kapital en Colombia, tras US$15"
+    0,
+    "Estas son las empresas mejor preparadas para enfrentar los retos de 20"
    ],
    [
     "B",
-    1,
-    "Nubank revela su plan para expandirse fuera de América Latina: esta es"
+    0,
+    "Coco Gauff, la deportista mejor pagada del mundo por cuarto año consec"
    ]
   ]
  },
@@ -2284,11 +2742,112 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-fed-chair-warsh-wants-to-rethink-publishing-full",
+   "title": "Fed chair Warsh wants to rethink publishing full meeting transcripts, a CNBC column says",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Watch item 'Outcome of the December Fed meeting' has due date 2026-12-08, but the source never gives the meeting date. It only says December could be the last boring meeting and refers to a 'looming rate increase'. 2026-12-08 is the column's publication date, so this due date is unsupported and should be left empty.",
+     "Spanish summary calls the host 'la anfitriona' (feminine). The source says only 'the San Francisco Fed president who hosted the event' and gives no gender. The English 'the host' is neutral, so the versions differ on an unsupported detail. Use a neutral phrasing such as 'el presidente de la Fed de San Francisco, que fue el anfitrión' only if supported, or 'quien organizó el evento como anfitrión'.",
+     "Minor: the summary says the conference was attended by one other 'member' of the rate-setting committee. The source says Warsh invited all FOMC 'participants' and only one attended. 'Participant' is the more accurate term, since FOMC participants include non-voting members."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-dollar-swings-raise-colombian-shipping-and-stora",
+   "title": "Dollar swings raise Colombian shipping and storage costs, a university lecturer says",
+   "url": "https://www.portafolio.co/economia/finanzas/la-volatilidad-del-dolar-tambien-impacta-en-la-cadena-logistica-y-va-mas-alla-de-las-importaciones-507941",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Title overstates and misattributes the claim. The lecturer says exchange-rate variations 'affect' (afectan) transport, storage, inventories and distribution. She does not say they 'raise' shipping and storage costs. The article itself only says costs 'can' increase (pueden incrementarse) when the dollar rises. The English 'raise ... costs, a university lecturer says' and the Spanish 'encarecen transporte y almacenamiento ..., dice docente de Areandina' turn a conditional, partly unattributed point into a definitive quote from her.",
+     "Watch item 'Whether the dollar stays above the 3,500-peso level mentioned by Portafolio' is not supported. The 3,500 figure appears only in the headline of a separate linked article ('superó la barrera de los $3.500'), not in this article's reporting. The page's own indicators show the dollar at $3,494.15 and the TRM at $3,490.52, both below 3,500. 'Stays above' therefore rests on a premise the source contradicts. The Spanish version ('se mantiene por encima de los $3.500') repeats the error."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-kalshi-and-s-p-dow-jones-indices-launch-indexes-",
+   "title": "Kalshi and S&P Dow Jones Indices launch indexes tied to all 30 NBA teams' performance",
+   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": [
+     "Minor: the summary calls Kalshi's event contracts 'bets on outcomes' (ES: 'apuestas sobre resultados'). The source describes them only as event contracts on a prediction market platform. Consider 'contracts on game outcomes' to avoid adding a characterization the source does not make.",
+     "Minor: the source discloses that CNBC and Kalshi have a commercial relationship, including a minority investment. Consider noting this, since the brief relies on a CNBC article about Kalshi."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "title": "Colombia's annual inflation rose to 6.62% in November, led by restaurants, food and rent",
+   "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor attribution looseness: the summary credits the 4.01% monthly electricity rise to Qnomos. The source places it within the Qnomos-based section but does not explicitly attribute it to the firm. Consider 'electricity rose 4.01% in the month' without the Qnomos attribution.",
+     "The BanRep pressure claim and the 2027 minimum wage debate come from Portafolio 'LEA TAMBIÉN' related-article headlines, not the article body. They are acceptable as Portafolio statements, but thinly sourced.",
+     "The watch note refers to a 'December meeting'. The source only says 'last meeting of the year', so the month is inferred."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T22:31:25.096419+00:00"
+  },
+  {
+   "title": "Inflación en Colombia: estos son los alimentos que más subieron y bajaron de precio en 2026",
+   "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estos-son-los-alimentos-que-mas-subieron-y-bajaron-de-precio-en-2026/",
+   "gate": "fail",
+   "errors": [
+    "title exceeds 110 characters"
+   ],
+   "decision": "reject"
+  },
+  {
+   "title": "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar los $4.000",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-tendria-fuerte-presion-en-2027-expertos-advierten-que-podria-superar-los-4-000/",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [],
+  "expired": [
+   {
+    "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+    "date": "2026-12-08",
+    "kind": "premarket",
+    "reason": "Pre-market note for a single day; that session is over.",
+    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+   }
+  ],
   "possible_duplicates": [
    {
     "id": "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-",
@@ -2299,14 +2858,11 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
-   "events": [
-    "fed_meeting",
-    "brent_up"
-   ],
+   "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "events": [],
    "rounds": [
     {
-     "claims": 16,
+     "claims": 32,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -2317,7 +2873,7 @@
  "budget": {
   "calls": {
    "draft": 7,
-   "review": 7
+   "review": 5
   },
   "limits": {
    "draft": 24,

@@ -1,118 +1,108 @@
 {
  "briefs": [
   {
-   "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
-   "title": "Asian stocks mostly fall, Europe is mixed and oil rises as investors await Fed meeting",
-   "category": "Other",
-   "region": "US / Global",
-   "eventDate": "2026-12-07",
+   "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "title": "Colombia's annual inflation rose to 6.62% in November, led by restaurants, food and rent",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
    "evidence": "B",
    "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/premercado-bolsas-inician-semana-con-cautela-asia-retrocede-europa-opera-mixta-y-petroleo-sube/"
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937"
    },
-   "summary": "Valora Analitik reports that markets began the week cautiously, with doubts about technology stocks and the interest-rate decisions of major central banks. In Asia, Japan's Nikkei 225 fell 0.54%, South Korea's Kospi lost 0.34% and the Shanghai Composite dropped 0.50%, while Hong Kong's Hang Seng rose 0.39%. In early European trading Germany's DAX was down 0.46% and the Stoxx Europe 600 was down 0.17%, while France's CAC 40 was up 0.06%. Futures (contracts that point to the market's opening) for the Nasdaq 100 were down about 0.39%, and Brent oil traded around US$92.42 (up 0.9%) and WTI around US$83.67 (up 0.6%) after reports of attacks on tankers near Fujairah.",
+   "summary": "Colombia's annual inflation reached 6.62% in November, up from 6.3% in October and 5.3% in November 2025, according to figures from the statistics office DANE cited by Portafolio. Prices rose 0.37% over the month and 6.33% so far in 2026. Restaurants and hotels had the highest yearly increase among spending groups at 9.65%, followed by food and non-alcoholic drinks at 8.27%. The consulting firm Qnomos said housing and utilities, together with restaurants and hotels, explained 89% of the monthly increase, and that electricity rose 4.01% in the month.",
    "actors": [
     {
-     "name": "Technology and artificial intelligence companies",
+     "name": "Lower-income households",
      "ticker": "",
      "impact": "adverse",
-     "reason": "Investor doubts about how sustainable the artificial intelligence boom is and how big firms in the sector are financed have put pressure on their shares."
+     "reason": "DANE figures cited in the article show annual inflation of 6.80% for the lowest-income group versus 6.46% for high-income households."
     },
     {
-     "name": "Oil-exporting countries",
+     "name": "Banco de la República (BanRep)",
      "ticker": "",
      "impact": "undetermined",
-     "reason": "Higher Brent and WTI prices could affect their income, but the source does not say how far the rise will go."
+     "reason": "Portafolio says rising inflation puts pressure on the central bank ahead of its last meeting of the year, but the text does not say what it will decide."
     },
     {
-     "name": "Oil-importing economies",
+     "name": "Restaurants and hotels",
      "ticker": "",
      "impact": "undetermined",
-     "reason": "Costlier crude can raise energy costs, though the source gives no estimate of the effect."
-    },
-    {
-     "name": "Investors in global stock markets",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Moves were small and in different directions across regions, and the Fed meeting and geopolitical tensions keep uncertainty high."
+     "reason": "The group had the highest annual price increase, 9.65%, but the article does not say how demand or sales are affected."
     }
    ],
    "watch": [
     {
-     "text": "Decision and message from the Federal Reserve at its meeting this week",
+     "text": "BanRep's last interest rate decision of the year, which Portafolio says comes under pressure from this inflation data",
      "due": "",
      "status": "open",
      "kind": "observation",
-     "note": "Check the Fed's official statement and press coverage of the meeting."
+     "note": "Check the central bank's official announcement after its December meeting."
     },
     {
-     "text": "Whether tensions in the Middle East and attacks on tankers near Fujairah continue or escalate",
+     "text": "Whether El Niño weather conditions keep pushing up food and electricity prices through the end of the year, as Qnomos warned",
      "due": "",
      "status": "open",
      "kind": "observation",
-     "note": "Follow news reports and Brent and WTI price quotes."
+     "note": "Compare the next DANE inflation release for food and electricity with the November figures."
     },
     {
-     "text": "Performance of technology shares and Nasdaq 100 futures at the next market opens",
+     "text": "The debate over the 2027 minimum wage amid persistent high inflation",
      "due": "",
      "status": "open",
      "kind": "observation",
-     "note": "Compare daily closes of the Nasdaq 100 and the S&P 500."
+     "note": "Follow official government announcements and statements from business groups such as Andi."
     }
    ],
    "unknowns": [
-    "Will the Fed's decision and message this week ease or increase the caution in markets?",
-    "How long will the oil price rise last if the tensions in the Middle East continue?",
-    "Will the doubts about artificial intelligence valuations deepen or fade?"
+    "How much El Niño will affect food and electricity prices in the coming months?",
+    "What will BanRep decide at its next meeting?",
+    "How much of the 9.9% rise in the dollar in November will reach consumer prices?"
    ],
    "tags": [
-    "stocks",
-    "oil",
-    "Fed",
-    "technology",
-    "Asia",
-    "Europe"
+    "Colombia",
+    "inflation",
+    "DANE",
+    "food prices",
+    "rent",
+    "El Niño"
    ],
    "es": {
-    "title": "Bolsas de Asia caen en su mayoría, Europa mixta y el petróleo sube antes de la reunión de la Fed",
-    "summary": "Valora Analitik informa que los mercados comenzaron la semana con cautela, por las dudas sobre las acciones tecnológicas y las decisiones de tasas de interés de los principales bancos centrales. En Asia, el Nikkei 225 de Japón cayó 0,54 %, el Kospi de Corea del Sur perdió 0,34 % y el Shanghai Composite bajó 0,50 %, mientras que el Hang Seng de Hong Kong subió 0,39 %. En las primeras horas de negociación en Europa, el DAX de Alemania retrocedía 0,46 % y el Stoxx Europe 600 bajaba 0,17 %, mientras que el CAC 40 de Francia avanzaba 0,06 %. Los futuros (contratos que anticipan la apertura del mercado) del Nasdaq 100 caían cerca de 0,39 %, y el Brent se negociaba alrededor de US$92,42 (alza de 0,9 %) y el WTI cerca de US$83,67 (alza de 0,6 %) tras reportes de ataques a buques petroleros cerca de Fujairah.",
+    "title": "Inflación anual en Colombia llegó a 6,62% en noviembre por restaurantes, alimentos y arriendos",
+    "summary": "La inflación anual de Colombia llegó a 6,62% en noviembre, frente a 6,3% en octubre y 5,3% en noviembre de 2025, según cifras del Dane citadas por Portafolio. Los precios subieron 0,37% en el mes y 6,33% en lo corrido de 2026. Restaurantes y hoteles tuvieron el mayor aumento anual entre los grupos de gasto, con 9,65%, seguidos por alimentos y bebidas no alcohólicas, con 8,27%. La firma Qnomos indicó que vivienda y servicios públicos, junto con restaurantes y hoteles, explicaron el 89% del aumento mensual, y que la electricidad subió 4,01% en el mes.",
     "actors": [
      {
-      "name": "Empresas de tecnología e inteligencia artificial",
-      "reason": "Las dudas de los inversionistas sobre la sostenibilidad del auge de la inteligencia artificial y la financiación de las grandes compañías del sector han presionado sus acciones."
+      "name": "Hogares de menores ingresos",
+      "reason": "Las cifras del Dane citadas en el artículo muestran una inflación anual de 6,80% para el grupo de menores ingresos, frente a 6,46% para los hogares de ingresos altos."
      },
      {
-      "name": "Países exportadores de petróleo",
-      "reason": "Un mayor precio del Brent y del WTI podría afectar sus ingresos, pero la fuente no dice hasta dónde llegará el alza."
+      "name": "Banco de la República (BanRep)",
+      "reason": "Portafolio señala que el aumento de la inflación presiona al banco central antes de su última reunión del año, pero el texto no dice qué decidirá."
      },
      {
-      "name": "Economías importadoras de petróleo",
-      "reason": "Un crudo más caro puede elevar los costos de energía, aunque la fuente no estima el efecto."
-     },
-     {
-      "name": "Inversionistas en bolsas globales",
-      "reason": "Los movimientos fueron pequeños y en direcciones distintas según la región, y la reunión de la Fed y las tensiones geopolíticas mantienen la incertidumbre."
+      "name": "Restaurantes y hoteles",
+      "reason": "El grupo tuvo el mayor aumento anual de precios, 9,65%, pero el artículo no explica cómo se afectan la demanda o las ventas."
      }
     ],
     "watch": [
      {
-      "text": "Decisión y mensaje de la Reserva Federal en su reunión de esta semana",
-      "note": "Revisar el comunicado oficial de la Fed y la cobertura de prensa de la reunión."
+      "text": "La última decisión de tasas de interés de BanRep en el año, que según Portafolio enfrenta presión por estas cifras de inflación",
+      "note": "Revisar el comunicado oficial del banco central tras su reunión de diciembre."
      },
      {
-      "text": "Si las tensiones en Oriente Medio y los ataques a buques petroleros cerca de Fujairah continúan o se intensifican",
-      "note": "Seguir los reportes de prensa y las cotizaciones del Brent y del WTI."
+      "text": "Si las condiciones de El Niño siguen impulsando los precios de alimentos y electricidad hasta fin de año, como advirtió Qnomos",
+      "note": "Comparar el próximo reporte de inflación del Dane en alimentos y electricidad con las cifras de noviembre."
      },
      {
-      "text": "Comportamiento de las acciones tecnológicas y de los futuros del Nasdaq 100 en las próximas aperturas",
-      "note": "Comparar los cierres diarios del Nasdaq 100 y del S&P 500."
+      "text": "El debate sobre el salario mínimo de 2027 en medio de la inflación alta y persistente",
+      "note": "Seguir los anuncios oficiales del Gobierno y los pronunciamientos de gremios como la Andi."
      }
     ],
     "unknowns": [
-     "¿La decisión y el mensaje de la Fed esta semana aliviarán o aumentarán la cautela en los mercados?",
-     "¿Cuánto durará el alza del petróleo si continúan las tensiones en Oriente Medio?",
-     "¿Las dudas sobre las valoraciones de la inteligencia artificial se profundizarán o se disiparán?"
+     "¿Cuánto afectará El Niño los precios de alimentos y electricidad en los próximos meses?",
+     "¿Qué decidirá BanRep en su próxima reunión?",
+     "¿Cuánto del alza de 9,9% del dólar en noviembre llegará a los precios al consumidor?"
     ]
    }
   },
@@ -4029,7 +4019,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-08T19:32:21.257044+00:00",
+ "updatedAt": "2026-12-08T22:31:25.172802+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4038,7 +4028,8 @@
   "2026-11-20-msci-colcap-falls-6-24-in-the-week-to-nov-20-and",
   "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
   "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
-  "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p"
+  "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+  "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil"
  ],
  "insights": {
   "2026-11-16-fed-chair-warsh-convenes-ai-task-force-conferenc": {
@@ -4942,36 +4933,23 @@
     ]
    }
   },
-  "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil": {
-   "tease": "Markets began the week with caution rather than alarm. Moves were small and pointed in different directions: Japan's Nikkei 225 fell 0.54%, Hong Kong's Hang Seng rose 0.39% and France's CAC 40 gained 0.06%. Doubts about artificial intelligence valuations, the coming Fed meeting and tanker attacks near Fujairah share attention, with Brent around US$92.42, up 0.9%.",
+  "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove": {
+   "tease": "Annual inflation reached 6.62% in November, up from 6.3% in October and 5.3% a year earlier. The pressure is broad rather than tied to one product. Restaurants and hotels rose 9.65% over twelve months and food rose 8.27%. Qnomos says 76 of every 100 pesos households spend go to goods and services rising more than 4% a year.",
    "first": {
     "h": "Scenarios",
-    "p": "If the Fed's decision and message ease rate worries, the pressure on technology shares tends to lighten. If they raise doubts, caution may last. Past Fed meetings give a mixed guide: Colombian stocks (COLO ETF, in USD) were up 20 trading days later in 77 of 143 cases (54%), median +0.69%, but that is not reliable and could be chance."
+    "p": "If El Niño keeps hurting farm output and reservoir levels, food and electricity prices tend to stay high, and the return toward the inflation target may take longer. If the 9.9% rise in the dollar passes into consumer prices, imported goods could add pressure. If these factors fade, monthly readings near 0.37% could ease."
    },
    "parts": [
     "Who feels it first",
     "What would change the reading"
    ],
-   "basis": [
-    {
-     "event": "fed_meeting",
-     "n": 217,
-     "en": "Any Fed meeting, whatever the decision",
-     "es": "Reunión de la Fed, cualquiera que sea la decisión"
-    },
-    {
-     "event": "brent_up",
-     "n": 286,
-     "en": "Brent rises 2.5% or more in a day",
-     "es": "El Brent sube 2,5% o más en un día"
-    }
-   ],
-   "checked": 16,
+   "basis": [],
+   "checked": 32,
    "es": {
-    "tease": "Los mercados comenzaron la semana con cautela más que con alarma. Los movimientos fueron pequeños y en direcciones distintas: el Nikkei 225 de Japón cayó 0,54 %, el Hang Seng de Hong Kong subió 0,39 % y el CAC 40 de Francia avanzó 0,06 %. Las dudas sobre las valoraciones de la inteligencia artificial, la reunión de la Fed y los ataques a buques cerca de Fujairah comparten la atención; el Brent rondaba US$92,42, con alza de 0,9 %.",
+    "tease": "La inflación anual llegó a 6,62% en noviembre, frente a 6,3% en octubre y 5,3% un año antes. La presión es amplia y no depende de un solo producto. Restaurantes y hoteles subieron 9,65% en doce meses y los alimentos 8,27%. Qnomos indica que de cada 100 pesos que gastan los hogares, 76 van a bienes y servicios que suben más de 4% al año.",
     "first": {
      "h": "Escenarios",
-     "p": "Si la decisión y el mensaje de la Fed alivian las preocupaciones sobre tasas, la presión sobre las acciones tecnológicas tiende a ceder. Si generan dudas, la cautela puede prolongarse. El pasado de las reuniones de la Fed es mixto: las acciones colombianas (ETF COLO, en USD) subieron 20 ruedas después en 77 de 143 casos (54 %), mediana +0,69 %, pero no es fiable y podría ser azar."
+     "p": "Si El Niño sigue afectando la producción agrícola y el nivel de los embalses, los precios de alimentos y electricidad tienden a mantenerse altos, y el regreso a la meta de inflación podría tardar más. Si el alza de 9,9% del dólar llega a los precios al consumidor, los bienes importados podrían sumar presión. Si estos factores ceden, datos mensuales cercanos a 0,37% podrían moderarse."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5072,6 +5050,13 @@
   {
    "id": "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
    "date": "2026-12-07",
+   "kind": "premarket",
+   "reason": "Pre-market note for a single day; that session is over.",
+   "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+  },
+  {
+   "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+   "date": "2026-12-08",
    "kind": "premarket",
    "reason": "Pre-market note for a single day; that session is over.",
    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
