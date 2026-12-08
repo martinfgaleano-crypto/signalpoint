@@ -90,13 +90,16 @@ def items():
     return out, log
 SCHEMA = """Number format: in English fields use English notation (US$2,540 million, 144.7); in Spanish fields use Colombian notation (US$2.540 millones, 144,7). Never copy Spanish number notation into English text.
 Return ONE JSON object, no prose, with exactly these keys:
-{"title": English headline of at most 95 characters (count them; Spanish title also at most 105), factual, no hype, attribute claims to who made them (say "some workers", not "workers", when the source says only part of a group),
+{"title": English headline of at most 95 characters (count them; Spanish title also at most 105), factual, no hype, attribute claims to who made them (say "some workers", not "workers", when the source says only part of a group);
+   written for a reader with no finance training: say what happened in everyday words (subject + plain verb + figure), e.g. "Investors expect the Fed to raise rates this week" not "Markets price Fed hike";
+   no market jargon in either title (no "price in"/"descuentan", "tightening"/"ajuste", "hawkish", "dovish", "consensus"/"consenso", "nonfarm payrolls"/"nómina no agrícola", "H2"/"2S", "IPO"/"OPI", "EBITDA", "basis points"/"puntos básicos", "yield"/"rendimiento");
+   spell out what an acronym stands for or use a common word instead, except Fed, DANE, BanRep, PIB/GDP, IPC/CPI, S&P 500 and Colcap,
  "category": one of "Central banks","Macro data","Earnings","M&A","Corporate","Regulation","Commodities","Geopolitics","Other",
  "region": e.g. "Colombia", "US", "US / Global",
  "eventDate": "YYYY-MM-DD" (the day the event happened, not in the future),
  "evidence": "A" if the source is the primary document (central bank, statistics office, company filing), "B" if attributed press reporting, "C" if a single unconfirmed report,
  "source": {"name": who published it, "url": the exact source URL given},
- "summary": 2-4 English sentences with only figures that appear in the source text,
+ "summary": 2-4 English sentences with only figures that appear in the source text, in plain words; if a technical term is unavoidable, explain it in the same sentence,
  "actors": 2-4 items {"name": who is affected, "ticker": "" or a real ticker, "impact": "favorable"|"adverse"|"mixed"|"undetermined", "reason": one sentence on the channel},
  "watch": 2-3 items {"text": an observable follow-up, "due": "YYYY-MM-DD" or "", "status": "open", "kind": "observation", "note": how it will be checked},
  "unknowns": 2-3 short open questions the source leaves unanswered,
@@ -147,6 +150,9 @@ def numbers_supported(b, src):
                 vv = v.rstrip("0").rstrip(".") if "." in v else v
                 if v not in pool and vv not in pool: missing.append(m.group(1))
     return sorted(set(missing))
+# Words a reader without finance training does not know. Not a gate: listed in the audit so the editor of record can see them.
+JARGON = re.compile(r"\b(price[sd]? in|pricing in|descuenta[n]?|tightening|hawkish|dovish|consensus|consenso|nonfarm|n[óo]mina no agr[íi]cola|H[12]|[12]S|IPO|OPI|EBITDA|basis points?|puntos b[áa]sicos|yields?)\b", re.I)
+def jargon(b): return sorted({m.group(0) for t in (b.get("title", ""), (b.get("es") or {}).get("title", "")) for m in JARGON.finditer(t or "")})
 REVIEW = """You are SignalPoint's fact-checking editor. Compare the DRAFT brief with the SOURCE TEXT.
 Return ONE JSON object: {"pass": true|false, "relevance": 1-5, "issues": ["..."]}.
 Fail ("pass": false) if ANY of these is true: a fact, number, date, name or attribution in the draft is not supported by the source;
@@ -226,7 +232,7 @@ def main():
             except Exception as e: rv = {"pass": False, "relevance": 0, "issues": ["review failed: " + repr(e)[:120]]}
             ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= 3
             report["briefs"].append(dict({"id": bid}, **b))
-            report.setdefault("audit", []).append({"id": bid, "title": b["title"], "url": c["link"], "gate": "pass", "numbers_missing": miss,
+            report.setdefault("audit", []).append({"id": bid, "title": b["title"], "url": c["link"], "gate": "pass", "numbers_missing": miss, "jargon": jargon(b),
                 "review": rv, "decision": "publish" if ok else "hold", "reviewModel": REVIEW_MODEL})
         else:
             report["rejected"].append({"title": c["title"], "url": c["link"], "errors": v["errors"][:6]})
@@ -461,6 +467,8 @@ def selftest():
     print("selftest ok")
 def checks_selftest():
     """Duplicates, expiry and BLS parsing (tools/news_checks.py), offline."""
+    assert set(jargon({"title": "Markets price in a Fed hike; tightening ahead", "es": {"title": "Los mercados descuentan un alza; recortes en 2S de 2027"}})) == {"price in", "tightening", "descuentan", "2S"}, "jargon"
+    assert jargon({"title": "Colombia's inflation rises to 6.62% in November, DANE says", "es": {"title": "La inflación en Colombia sube a 6,62 % en noviembre, según el DANE"}}) == [], "plain title"
     from datetime import date
     d = lambda s: date.fromisoformat(s)
     fed = {"id": "2026-11-18-fed-releases-minutes-of-the-october-27-28-2026-f", "title": "Fed releases minutes of the October 27-28, 2026 FOMC meeting", "region": "US", "eventDate": "2026-11-18",
