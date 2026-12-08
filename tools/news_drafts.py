@@ -50,8 +50,11 @@ FEEDS = [
     ("CNBC Finance", "https://www.cnbc.com/id/10000664/device/rss/rss.html", "B"),
     ("NPR Business", "https://feeds.npr.org/1006/rss.xml", "B"),
     ("NPR Economy", "https://feeds.npr.org/1017/rss.xml", "B"),
+    ("PBS NewsHour (economy)", "https://www.pbs.org/newshour/feeds/rss/economy", "B"),
+    ("CBS MoneyWatch", "https://www.cbsnews.com/latest/rss/moneywatch", "B"),
 ]
-US_FEEDS = {"Federal Reserve", "US Bureau of Labor Statistics", "US Energy Information Administration", "Federal Reserve (monetary policy)", "US Bureau of Economic Analysis", "US Securities and Exchange Commission", "US Census Bureau (economic indicators)", "CNBC Economy", "CNBC Finance", "NPR Business", "NPR Economy"}
+US_FEEDS = {"Federal Reserve", "US Bureau of Labor Statistics", "US Energy Information Administration", "Federal Reserve (monetary policy)", "US Bureau of Economic Analysis", "US Securities and Exchange Commission", "US Census Bureau (economic indicators)", "CNBC Economy", "CNBC Finance", "NPR Business", "NPR Economy", "PBS NewsHour (economy)", "CBS MoneyWatch"}
+US_MEDIA = {"CNBC Economy", "CNBC Finance", "NPR Business", "NPR Economy", "PBS NewsHour (economy)", "CBS MoneyWatch"}
 PRIORITY = re.compile(r"\bstocks?\b|\byields?\b|treasur|earnings|inflation|\bjobs\b|payrolls|unemployment|tariffs?|\bdollar\b|\bgdp\b|recession|interest rates?|rate (cut|hike)|nasdaq|s&p|dow\b|oil prices?|consumer spending|retail sales|housing starts|salario m[ií]nimo|econom[ií]a|bolsas?\b|premercado|mercados?\b|aranceles?|d[eé]ficit|deuda|fiscal|desempleo|exportaciones|importaciones|remesas|tasas?\b|recesi[oó]n|crecimiento|banrep|banco de la rep|\bdane\b|\bipc\b|inflaci|\btrm\b|d[oó]lar|peso colombiano|colcap|\bbvc\b|bolsa de valores|acci[oó]n(es)? de|ecopetrol|bancolombia|cibest|grupo argos|grupo sura|\bisa\b|\btes\b|tasa de (inter[eé]s|pol[ií]tica)|\bfed\b|fomc|\bcpi\b|\bppi\b|petr[oó]leo|brent|crude|treasury|bonos?|utilidad(es)?|resultados (trimestrales|financieros)|pib\b|calificaci[oó]n|fitch|moody|s&p", re.I)
 # Bloomberg Línea covers all of Latin America: keep only what touches Colombia or the markets a Colombian reader follows.
 # (Bloomberg's English site refuses programs, HTTP 403, and is behind a paywall, so the robot cannot read its articles.)
@@ -59,9 +62,39 @@ LATAM_FEEDS = {"Bloomberg Línea"}
 COLOMBIA_ANGLE = re.compile(r"colombi|colcap|banrep|banco de la rep|ecopetrol|bancolombia|peso colombiano|\bfed\b|reserva federal|wall street|petr[oó]leo|brent", re.I)
 # Stories about another Latin American country only, with no Colombian angle, are not for this reader.
 OTHER_LATAM = re.compile(r"urugua|argentin|chile|\bper[uú]\b|brasil|brazil|m[eé]xic|ecuador|venezuel|bolivia|paragua|panam[aá]", re.I)
+# What touches a household's money comes first: prices, the dollar, rates, jobs, wages, fuel, rent, taxes.
+POCKET = re.compile(r"inflaci|inflation|\bcpi\b|\bipc\b|d[oó]lar|dollar|salario m[ií]nimo|minimum wage|wages?\b|tasas? de inter|interest rates?|rate (cut|hike)|\bfed\b|banrep|banco de la rep|empleo|desempleo|\bjobs?\b|jobless|unemployment|payrolls?|petr[oó]leo|\boil\b|gasolin|gas prices|arriendo|\brent\b|mortgage|hipotec|precios|prices|impuestos?|\btax(es)?\b|\bpib\b|\bgdp\b|cr[eé]dito|\bcdt\b|tariffs?|aranceles?", re.I)
+def pocket(c): return len(POCKET.findall(c["title"] + " " + c["desc"][:300]))
+# A US outlet headline that starts with one name and a colon ("Peterson: Why ...") is a columnist's view, not news.
+COLUMN = re.compile(r"^[A-Z][a-z]+:\s")
 def off_topic(c):
     t = c["title"] + " " + c["desc"]
+    if c["feed"] in US_MEDIA and COLUMN.search(c["title"]): return True
     return c["feed"] not in US_FEEDS and bool(OTHER_LATAM.search(c["title"])) and not re.search(r"colombi", t, re.I)
+TOPICS = [("dollar", r"d[oó]lar|dollar|\btrm\b|peso colombiano"), ("prices", r"inflaci|inflation|\bcpi\b|\bipc\b|precios|prices"),
+          ("wage", r"salario m[ií]nimo|minimum wage|wages?\b"), ("rates", r"\bfed\b|federal reserve|banrep|banco de la rep|tasas?\b|interest rates?"),
+          ("jobs", r"empleo|desempleo|\bjobs?\b|jobless|unemployment|payrolls?"), ("oil", r"petr[oó]leo|\boil\b|gasolin|crude|brent"),
+          ("taxes", r"impuesto|reforma tributaria|\btax(es)?\b|fiscal")]
+def topic(c):
+    for name, rx in TOPICS:
+        if re.search(rx, c["title"], re.I): return name
+    return None
+def first_run(mixed, n):
+    """The n drafts of one run come from n different media outlets; the rest wait for a later run.
+    Official releases (grade A) are not capped: each is a distinct dataset."""
+    head, rest, used, topics, per_market = [], [], set(), set(), {True: 0, False: 0}
+    for c in mixed:
+        us = c["feed"] in US_FEEDS
+        media = c.get("grade") != "A"
+        tp = topic(c)
+        # one outlet and one topic per run for media; US media must touch a household's money (no market-mechanics filler)
+        ok = not media or (house(c["feed"]) not in used and (tp is None or (tp, c["feed"] in US_FEEDS) not in topics)
+                           and not (c["feed"] in US_MEDIA and pocket(c) == 0) and per_market[us] < max(1, n // 2))   # half the run per market: better 4 good drafts than 6 with filler
+        if len(head) < n and ok:
+            head.append(c)
+            if media: used.add(house(c["feed"])); per_market[us] += 1; tp and topics.add((tp, us))
+        else: rest.append(c)
+    return head, rest
 def house(feed): return feed.split(" (")[0].replace(" Economy", "").replace(" Finance", "").replace(" Business", "")   # CNBC Economy and CNBC Finance are one outlet
 def event_key(title):
     """Same release from two agencies (BEA and Census both publish the trade report): same key."""
@@ -82,7 +115,7 @@ def by_source(q):
         for g in lists:
             if g: out.append(g.pop(0))
     return out
-SKIP = re.compile(r"entrevista|festival|\bexpo\b|vacantes|navide|concierto|turismo|viajeros|quarterly financial report|kalshi|sports?\b|deport|f[uú]tbol|opini[oó]n|columna", re.I)
+SKIP = re.compile(r"entrevista|festival|\bexpo\b|vacantes|navide|concierto|turismo|viajeros|quarterly financial report|kalshi|sports?\b|deport|f[uú]tbol|opini[oó]n|columna|commentary|op-ed|prefiere|potencial de alza|top picks|stocks? to buy|acciones favoritas|recomienda|^watch(\s+live)?:", re.I)   # the last ones read as buy advice
 def get(url, timeout=40):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r: return r.read()
 def text_of(raw):
@@ -212,7 +245,7 @@ def main():
     raw_cand = list(cand)
     def score(c): return len(PRIORITY.findall(c["title"] + " " + c["desc"]))
     cand = [c for c in cand if c["link"] not in seen and not SKIP.search(c["title"]) and (c["grade"] == "A" or score(c) >= 1)]
-    cand.sort(key=lambda c: (c["grade"], -score(c)))
+    cand.sort(key=lambda c: (c["grade"], -pocket(c), -score(c)))   # official data first, then what touches a household's money
     cand = [c for c in cand if not ((c["feed"].startswith("US Securities") or c["feed"].startswith("US Energy")) and score(c) < 1)]   # EIA: national fuel and oil prices, not one state's market
     cand = [c for c in cand if c["feed"] not in LATAM_FEEDS or COLOMBIA_ANGLE.search(c["title"] + " " + c["desc"])]
     cand = [c for c in cand if not off_topic(c)]
@@ -238,14 +271,16 @@ def main():
     while us_q or co_q:   # alternate the two markets so each run covers the US and Colombia
         if us_q: mixed.append(us_q.pop(0))
         if co_q: mixed.append(co_q.pop(0))
-    cand = mixed
+    run_now, later = first_run(mixed, MAX_ITEMS)
+    cand = run_now + later
     report = {"generatedAt": datetime.now(timezone.utc).isoformat(), "model": MODEL, "feeds": feedlog, "briefs": [], "rejected": []}
     report["candidates"] = {"from_feeds": len(raw_cand), "after_filter": len(cand), "sample": [c["title"][:90] for c in cand[:8]], "dropped": {"seen": sum(1 for c in raw_cand if c["link"] in seen), "skip": sum(1 for c in raw_cand if SKIP.search(c["title"])), "no_topic": sum(1 for c in raw_cand if c["grade"] != "A" and score(c) < 1), "duplicate": len(dup_drop)}, "raw_sample": [[c["grade"], score(c), c["title"][:70]] for c in raw_cand[:6]]}
+    report["this_run"] = [c["feed"] + " | " + c["title"][:90] for c in run_now]   # what this run drafts; the rest waits
     report["duplicates_skipped"] = dup_drop   # candidates not drafted because the story is already live
     if not KEY:
         report["note"] = "ANTHROPIC_API_KEY is not set: candidates listed, no drafts written."
         report["candidates"] = cand[:20]
-    for c in (cand[:MAX_ITEMS] if KEY else []):
+    for c in (run_now if KEY else []):
         # a new draft needs one writing call and one editor call; without both, stop here (the item stays unseen and comes back next run)
         if budget_left("draft") < 1 or budget_left("review") < 1: budget_note("drafting stopped"); break
         if c.get("src"): src = c["src"][:9000]   # BLS: the official figures themselves (the website blocks programs)
@@ -513,6 +548,12 @@ def checks_selftest():
     assert off_topic({"feed": "La República", "title": "La economía uruguaya continúa estancada", "desc": ""}) and not off_topic({"feed": "La República", "title": "Chile y Colombia firman acuerdo", "desc": ""}), "other country"
     assert same_figure("Inflación en 6,62% le pone luces a alza del mínimo", {"title": "Colombia inflation rises to 6.62%", "es": {"title": "La inflación sube a 6,62 %"}}), "same figure"
     assert not same_figure("Dólar cierra en $3.490", {"title": "Inflation 6.62%"}), "different figure"
+    h, r = first_run([{"feed": "NPR Business", "title": "Jobs report", "desc": ""}, {"feed": "El Colombiano", "title": "x", "desc": ""}, {"feed": "NPR Economy", "title": "Rent rises", "desc": ""}, {"feed": "CNBC Finance", "title": "Mortgage rates", "desc": ""}], 4)
+    assert [c["feed"] for c in h] == ["NPR Business", "El Colombiano", "CNBC Finance"] and [c["feed"] for c in r] == ["NPR Economy"], "one outlet per run"
+    h, r = first_run([{"feed": "El Colombiano", "title": "Dólar abrió a la baja", "desc": ""}, {"feed": "Valora Analitik", "title": "Dólar tendría presión en 2027", "desc": ""}, {"feed": "NPR Business", "title": "How 23/5 stock trading could change the markets", "desc": ""}, {"feed": "Portafolio", "title": "Inflación: los gastos detrás", "desc": ""}], 6)
+    assert [c["feed"] for c in h] == ["El Colombiano", "Portafolio"], "one topic per run; US filler waits"
+    assert off_topic({"feed": "CNBC Economy", "title": "Peterson: Why this could be the last boring Fed meeting", "desc": ""}) and not off_topic({"feed": "Valora Analitik", "title": "Villar: el salario mínimo debe subir", "desc": ""}), "columns"
+    assert SKIP.search("JPMorgan ve un 2027 difícil: los países y acciones que prefiere"), "buy-advice style"
     q2 = [{"feed": "CNBC Economy"}, {"feed": "CNBC Finance"}, {"feed": "NPR Business"}]
     assert [c["feed"] for c in by_source(q2)] == ["CNBC Economy", "NPR Business", "CNBC Finance"], "outlets rotate"
     assert COLOMBIA_ANGLE.search("Dólar en Colombia sube") and not COLOMBIA_ANGLE.search("Dólar en Argentina: expertos advierten"), "latam filter"
