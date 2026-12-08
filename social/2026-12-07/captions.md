@@ -62,3 +62,19 @@ Valora Analitik reports that markets began the week cautiously, with doubts abou
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic-es.png
+
+El dólar abrió en 3.490 pesos, 33 pesos bajo la tasa oficial, antes del dato de inflación de noviembre
+
+El dólar abrió la semana en Colombia en 3.490 pesos, 33,12 pesos por debajo de la Tasa Representativa del Mercado (TRM), la referencia oficial del día, fijada en 3.523,12 pesos.
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic-en.png
+
+Dollar opens at 3,490 pesos, 33 pesos below official rate ahead of Colombia inflation data
+
+The US dollar opened the week in Colombia at 3,490 pesos, 33.12 pesos below the official reference rate (TRM) of 3,523.12 pesos set for the day.
+
+Not investment advice. #markets #investing #economy
+

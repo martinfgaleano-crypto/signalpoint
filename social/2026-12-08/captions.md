@@ -46,3 +46,19 @@ Colombia's annual inflation reached 6.62% in November, up from 6.3% in October a
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-08-dane-unemployment-among-conflict-victims-was-10--es.png
+
+DANE: desempleo de víctimas del conflicto fue 10,6 % en 2025, frente a 8,9 % en el total nacional
+
+Según el DANE, en 2025 la tasa de desocupación de las víctimas del conflicto fue 10,6 %, frente a 8,9 % en todo el país.
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-08-dane-unemployment-among-conflict-victims-was-10--en.png
+
+DANE: unemployment among conflict victims was 10.6% in 2025, versus 8.9% nationally
+
+According to DANE, the statistics office, 10.6% of conflict victims who wanted to work had no job in 2025, against 8.9% for the whole country.
+
+Not investment advice. #markets #investing #economy
+

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T22:28:41.471062+00:00",
+ "generatedAt": "2026-12-08T22:37:20.923011+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
@@ -7,12 +7,22 @@
   "US Energy Information Administration": "2 (first date: Tue, 8 Dec 2026  09:00:00 EST)",
   "Valora Analitik": "50 (first date: 2026-12-08 22:20:00)",
   "Portafolio": "10 (first date: 2026-12-08T15:47:05-05:00)",
+  "La República": "60 (first date: Tue, 08 Dec 2026 19:25:46 +0000)",
+  "Bloomberg Línea": "15 (first date: Tue, 08 Dec 2026 18:53:14 +0000)",
+  "Bloomberg Línea (economía)": "7 (first date: Mon, 02 Mar 2026 10:00:00 +0000)",
+  "Semana (economía)": "29 (first date: Tue, 08 Dec 2026 18:04:19 +0000)",
+  "El Colombiano (negocios)": "20 (first date: Tue, 08 Dec 2026 01:21:28 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Tue, 08 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "4 (first date: Tue, 08 Dec 2026 14:32:57 GMT)",
-  "CNBC Finance": "4 (first date: Tue, 08 Dec 2026 16:48:19 GMT)"
+  "CNBC Finance": "4 (first date: Tue, 08 Dec 2026 16:48:19 GMT)",
+  "NPR Business": "10 (first date: Tue, 08 Dec 2026 13:31:00 -0500)",
+  "NPR Economy": "1 (first date: Tue, 08 Dec 2026 05:00:00 -0500)",
+  "PBS NewsHour (economy)": "4 (first date: Tue, 08 Dec 2026 15:47:32 -0500)",
+  "CBS MoneyWatch": "17 (first date: Tue, 08 Dec 2026 16:42:00 -0500)",
+  "The Guardian (US business)": "9 (first date: Tue, 08 Dec 2026 11:00:48 GMT)"
  },
  "briefs": [
   {
@@ -2329,6 +2339,460 @@
      "¿Cuánto del alza de 9,9% del dólar en noviembre llegará a los precios al consumidor?"
     ]
    }
+  },
+  {
+   "id": "2026-12-08-fed-is-widely-expected-to-raise-its-key-interest",
+   "title": "Fed is widely expected to raise its key interest rate to 4%-4.25% on December 9",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/"
+   },
+   "summary": "CBS News reports that the Federal Reserve is widely expected to raise its key interest rate by 0.25 percentage points, to a range of 4% to 4.25%, when its two-day meeting ends on December 9. Consumer prices are rising faster than the Fed's 2% annual target, and the November CPI report, due December 10, is expected to show a 3.7% annual rate. According to CME FedWatch, traders see a 67% chance of another quarter-point increase in January and a 50% chance of one in March. Some economists, such as those at Oxford Economics, expect only one more increase in 2027.",
+   "actors": [
+    {
+     "name": "U.S. consumers and businesses with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher Fed rates make borrowing more expensive, and credit card rates and loans tied to the federal funds rate would rise."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Banks are expected to pay more interest on savings accounts and Certificates of Deposit after a rate increase."
+    },
+    {
+     "name": "Federal Reserve (Chair Kevin Warsh)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It has to weigh inflation that remains above target against a falling stock market and signs of a weaker job market."
+    },
+    {
+     "name": "U.S. stock market",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Higher rates can cool spending and growth, but the source describes the market as already falling amid concerns about Nvidia and artificial intelligence."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed rate decision on December 9 at 2 p.m. ET and the press conference by Chair Warsh at 2:30 p.m. ET",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed statement and whether Warsh stresses lower energy prices and stock declines or more entrenched inflation."
+    },
+    {
+     "text": "November CPI report, expected to show prices rising at a 3.7% annual rate",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the figure published by the Labor Department with the 3.7% expected."
+    },
+    {
+     "text": "Fed meeting in January and the odds of another quarter-point increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review CME FedWatch probabilities, which stood at 67% for January and 50% for March in the source."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed actually raise rates by 0.25 percentage points, and will the decision be unanimous?",
+    "How many more rate increases will the Fed deliver in 2027?",
+    "How much will mortgage rates respond, given that they follow the 10-year Treasury yield rather than the federal funds rate?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "CPI",
+    "Warsh",
+    "2027"
+   ],
+   "es": {
+    "title": "Se espera que la Fed suba su tasa de interés a un rango de 4 % a 4,25 % el 9 de diciembre",
+    "summary": "CBS News informa que se espera ampliamente que la Reserva Federal suba su tasa de interés clave en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %, al terminar su reunión de dos días el 9 de diciembre. Los precios al consumidor suben más rápido que la meta anual de 2 % de la Fed, y se espera que el informe del IPC de noviembre, previsto para el 10 de diciembre, muestre una tasa anual de 3,7 %. Según CME FedWatch, los operadores ven una probabilidad de 67 % de otra alza de un cuarto de punto en enero y de 50 % en marzo. Algunos economistas, como los de Oxford Economics, esperan solo un aumento más en 2027.",
+    "actors": [
+     {
+      "name": "Consumidores y empresas de EE. UU. con deudas a tasa variable",
+      "reason": "Tasas más altas de la Fed encarecen el crédito, y subirían las tasas de las tarjetas de crédito y de los préstamos ligados a la tasa de los fondos federales."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Se espera que los bancos paguen más intereses en cuentas de ahorro y certificados de depósito después de un aumento de tasas."
+     },
+     {
+      "name": "Reserva Federal (presidente Kevin Warsh)",
+      "reason": "Debe equilibrar una inflación que sigue por encima de la meta con una bolsa en caída y señales de un mercado laboral más débil."
+     },
+     {
+      "name": "Bolsa de valores de EE. UU.",
+      "reason": "Las tasas más altas pueden enfriar el gasto y el crecimiento, pero la fuente describe un mercado que ya cae por preocupaciones sobre Nvidia y la inteligencia artificial."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de tasas de la Fed el 9 de diciembre a las 2 p. m. (hora del este) y rueda de prensa de Warsh a las 2:30 p. m.",
+      "note": "Revisar el comunicado de la Fed y si Warsh destaca la baja de la energía y de la bolsa o una inflación más arraigada."
+     },
+     {
+      "text": "Informe del IPC de noviembre, que se espera muestre precios subiendo a una tasa anual de 3,7 %",
+      "note": "Comparar la cifra publicada por el Departamento de Trabajo con el 3,7 % esperado."
+     },
+     {
+      "text": "Reunión de la Fed en enero y la probabilidad de otra alza de un cuarto de punto",
+      "note": "Revisar las probabilidades de CME FedWatch, que en la fuente eran de 67 % para enero y 50 % para marzo."
+     }
+    ],
+    "unknowns": [
+     "¿La Fed subirá efectivamente las tasas en 0,25 puntos porcentuales y la decisión será unánime?",
+     "¿Cuántos aumentos adicionales de tasas hará la Fed en 2027?",
+     "¿Cuánto responderán las tasas hipotecarias, dado que siguen al rendimiento del bono del Tesoro a 10 años y no la tasa de los fondos federales?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-colombian-banks-raised-11-8-trillion-pesos-in-te",
+   "title": "Colombian banks raised 11.8 trillion pesos in term deposits in November, second most in 2026",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/los-cdt-ganan-terreno-en-colombia-la-decision-del-banrepublica-que-podria-cambiar-las-preferencias/"
+   },
+   "summary": "Citing a Banco de Bogotá report on private debt, Bloomberg Línea says new term deposits (CDT, fixed-term bank savings certificates) sold in the primary market reached 11.8 trillion pesos in November. That is the second-highest monthly figure of 2026, after 14.4 trillion pesos in February. Fixed-rate deposits made up 74% of November primary-market operations, against 16% for deposits tied to the bank reference rate (IBR) and 10% for those tied to inflation (CPI). Average rates on fixed-rate deposits were 13.1% for one year and 13.2% for two and three years. Banco de Bogotá says the year-end Banco de la República meeting will be decisive for whether investors keep favoring fixed rates.",
+   "actors": [
+    {
+     "name": "Banks issuing CDT (Bancolombia, Banco de Bogotá, Davivienda, Banco de Occidente)",
+     "ticker": "CIB",
+     "impact": "favorable",
+     "reason": "These banks raised the most money from term deposits in November, according to the report."
+    },
+    {
+     "name": "Investors in CDT",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Fixed rates above 13% are on offer, but the value of rate-linked deposits could change if Banco de la República raises its policy rate."
+    },
+    {
+     "name": "Banco de la República (BanRep)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its year-end rate decision could shift investor preference between fixed-rate and rate-linked deposits, according to Banco de Bogotá."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República's final monetary policy meeting of 2026 and whether it changes its policy rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's statement after the meeting."
+    },
+    {
+     "text": "DANE's November inflation figure and the minimum wage increase for 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's release and the government's minimum wage decree."
+    },
+    {
+     "text": "Share of fixed-rate versus IBR-linked and inflation-linked deposits in the next Banco de Bogotá private debt monitor",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with 74%, 16% and 10% in November."
+    }
+   ],
+   "unknowns": [
+    "Will Banco de la República change its policy rate at its year-end meeting?",
+    "How will November inflation, the 2027 minimum wage and the Economic Rescue Law affect the decision?",
+    "Will the shift toward longer terms in rate-linked deposits continue?"
+   ],
+   "tags": [
+    "CDT",
+    "Banco de la República",
+    "fixed rate",
+    "Colombia",
+    "savings",
+    "inflation"
+   ],
+   "es": {
+    "title": "Los certificados de depósito captaron COP 11,8 billones en noviembre, el segundo mayor monto de 2026",
+    "summary": "Según un informe de deuda privada del Banco de Bogotá citado por Bloomberg Línea, las captaciones de CDT (certificados de depósito a término) en el mercado primario alcanzaron COP 11,8 billones en noviembre. Es la segunda cifra mensual más alta de 2026, después de COP 14,4 billones en febrero. Los CDT a tasa fija representaron el 74% de las operaciones del mercado primario en noviembre, frente al 16% de los ligados al Indicador Bancario de Referencia (IBR) y el 10% de los indexados a la inflación (IPC). Las tasas promedio de los títulos a tasa fija fueron 13,1% a un año y 13,2% a dos y tres años. El Banco de Bogotá afirma que la reunión de fin de año del Banco de la República será determinante para saber si los inversionistas mantienen su preferencia por la tasa fija.",
+    "actors": [
+     {
+      "name": "Bancos emisores de CDT (Bancolombia, Banco de Bogotá, Davivienda, Banco de Occidente)",
+      "reason": "Fueron los que más dinero captaron mediante CDT en noviembre, según el informe."
+     },
+     {
+      "name": "Inversionistas en CDT",
+      "reason": "Hay tasas fijas superiores al 13%, pero el valor de los títulos ligados a tasas podría cambiar si el Banco de la República sube su tasa de política."
+     },
+     {
+      "name": "Banco de la República (BanRep)",
+      "reason": "Su decisión de tasas de fin de año podría cambiar la preferencia entre CDT a tasa fija y ligados a tasas, según el Banco de Bogotá."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Última reunión de política monetaria de 2026 del Banco de la República y si modifica su tasa de política",
+      "note": "Revisar el comunicado del banco central tras la reunión."
+     },
+     {
+      "text": "Cifra de inflación de noviembre del DANE y el aumento del salario mínimo para 2027",
+      "note": "Revisar la publicación del DANE y el decreto del Gobierno sobre el salario mínimo."
+     },
+     {
+      "text": "Proporción de CDT a tasa fija frente a los ligados al IBR y a la inflación en el próximo monitor de deuda privada del Banco de Bogotá",
+      "note": "Comparar con el 74%, 16% y 10% de noviembre."
+     }
+    ],
+    "unknowns": [
+     "¿Cambiará el Banco de la República su tasa de política en la reunión de fin de año?",
+     "¿Cómo influirán la inflación de noviembre, el salario mínimo de 2027 y la Ley de Rescate Económico en la decisión?",
+     "¿Continuará el giro hacia plazos más largos en los CDT ligados a tasas?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+   "title": "Dollar opens at 3,490 pesos, 33 pesos below official rate ahead of Colombia inflation data",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano (with Diario La República)",
+    "url": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-abre-a-la-baja-inflacion-noviembre-ley-rescate-economico-FB44546506"
+   },
+   "summary": "The US dollar opened the week in Colombia at 3,490 pesos, 33.12 pesos below the official reference rate (TRM) of 3,523.12 pesos set for the day. In early trading the high was 3,497 pesos and the low 3,490 pesos, with four transactions totaling US$850,000. Between Nov. 30 and Dec. 5 the dollar had gained 24.66 pesos. Investors are waiting for November inflation data, due the same afternoon, the Fed's Dec. 9 meeting, and changes to the Economic Rescue Law, which passed its first debate in congressional committees after the 3% remittance tax was withdrawn.",
+   "actors": [
+    {
+     "name": "Colombian peso and dollar traders",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The exchange rate this week depends on US interest-rate signals, Colombian inflation data and fiscal decisions, according to the source."
+    },
+    {
+     "name": "Colombian households and minimum wage negotiators",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "November inflation will update the picture of living costs used in the 2027 minimum wage discussion."
+    },
+    {
+     "name": "Colombian Government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Tax provisions removed from the Rescue Law raise doubts about reaching the originally planned revenue and cutting the fiscal deficit."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It will watch the inflation figure because of its implications for interest-rate decisions and price expectations."
+    }
+   ],
+   "watch": [
+    {
+     "text": "November inflation figure released by DANE in Colombia",
+     "due": "2026-12-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's publication and how the dollar reacts afterward."
+    },
+    {
+     "text": "Fed interest-rate decision and signals on future policy",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement and the dollar's move in Colombia."
+    },
+    {
+     "text": "Content of the Economic Rescue Law in its next debates and which revenue sources remain",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow congressional reports on the later debates."
+    }
+   ],
+   "unknowns": [
+    "What will the November inflation figure be, and how will it affect the 2027 minimum wage discussion?",
+    "Will the Fed's decision and signals differ from what investors already expect?",
+    "Which revenue measures will stay in the Rescue Law, and will they be enough to reduce the deficit?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "inflation",
+    "Fed",
+    "TRM",
+    "Rescue Law"
+   ],
+   "es": {
+    "title": "El dólar abrió en 3.490 pesos, 33 pesos bajo la tasa oficial, antes del dato de inflación de noviembre",
+    "summary": "El dólar abrió la semana en Colombia en 3.490 pesos, 33,12 pesos por debajo de la Tasa Representativa del Mercado (TRM), la referencia oficial del día, fijada en 3.523,12 pesos. En las primeras operaciones el precio máximo fue de 3.497 pesos y el mínimo de 3.490 pesos, con cuatro transacciones por US$850.000. Entre el 30 de noviembre y el 5 de diciembre el dólar había subido 24,66 pesos. Los inversionistas esperan el dato de inflación de noviembre, que se conoce la misma tarde, la reunión de la Fed del 9 de diciembre y los cambios a la Ley de Rescate Económico, que superó su primer debate en las comisiones del Congreso tras retirarse el impuesto del 3% a las remesas.",
+    "actors": [
+     {
+      "name": "Operadores del peso y el dólar en Colombia",
+      "reason": "Según la fuente, la tasa de cambio esta semana depende de las señales de tasas en Estados Unidos, la inflación en Colombia y las decisiones fiscales."
+     },
+     {
+      "name": "Hogares colombianos y negociadores del salario mínimo",
+      "reason": "La inflación de noviembre actualizará el panorama del costo de vida usado en la discusión del salario mínimo de 2027."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Las disposiciones tributarias retiradas de la Ley de Rescate generan dudas sobre alcanzar el recaudo previsto y reducir el déficit fiscal."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Observará la cifra de inflación por sus implicaciones para las decisiones de tasas y las expectativas de precios."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cifra de inflación de noviembre publicada por el DANE en Colombia",
+      "note": "Revisar la publicación del DANE y la reacción posterior del dólar."
+     },
+     {
+      "text": "Decisión de tasas de interés de la Fed y señales sobre su política futura",
+      "note": "Revisar el comunicado de la Fed y el movimiento del dólar en Colombia."
+     },
+     {
+      "text": "Contenido de la Ley de Rescate Económico en los próximos debates y qué fuentes de ingresos permanecen",
+      "note": "Seguir los reportes sobre los debates posteriores en el Congreso."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál será la cifra de inflación de noviembre y cómo afectará la discusión del salario mínimo de 2027?",
+     "¿Diferirán la decisión y las señales de la Fed de lo que los inversionistas ya esperan?",
+     "¿Qué medidas de ingresos permanecerán en la Ley de Rescate y serán suficientes para reducir el déficit?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-dane-unemployment-among-conflict-victims-was-10-",
+   "title": "DANE: unemployment among conflict victims was 10.6% in 2025, versus 8.9% nationally",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/empresas/articulo/negociacion-del-salario-minimo-tambien-debe-tener-en-el-visor-variables-como-las-del-desempleo-entre-victimas-del-conflicto/202612/"
+   },
+   "summary": "According to DANE, the statistics office, 10.6% of conflict victims who wanted to work had no job in 2025, against 8.9% for the whole country. Among victims, the rate was 10.9% for people displaced by force, 13.7% for Afro-descendant victims and 7.0% for Indigenous victims. Indigenous victims were the only group where every indicator worsened versus 2024: unemployment rose from 6.6% to 7.0%, the share of people working or seeking work fell from 61.0% to 57.5%, and the share actually employed fell from 56.9% to 53.5%. Semana argues that the minimum wage talks should weigh these figures, since the most vulnerable groups could be hit first if higher labor costs reduce hiring.",
+   "actors": [
+    {
+     "name": "Conflict victims",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their unemployment rate is higher than the national one, so any drop in hiring would reach a group that already has fewer jobs."
+    },
+    {
+     "name": "Indigenous victims of the conflict",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "DANE reports that all their labor indicators worsened in 2025 versus 2024."
+    },
+    {
+     "name": "Afro-descendant victims",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They have the highest unemployment rate (13.7%) but also had the largest reduction versus 2024."
+    },
+    {
+     "name": "Participants in the minimum wage negotiation",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They must weigh inflation, productivity and growth, and according to Semana also the employment of vulnerable groups."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Opening of the tripartite table (government, unions, employers) on the minimum wage increase, which Semana places on Wednesday",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official statements and press coverage of the first session and the figures each side presents."
+    },
+    {
+     "text": "Whether the parties' proposals or arguments mention unemployment among vulnerable groups such as conflict victims",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review public statements from unions, employers and the Labor Ministry during the talks."
+    },
+    {
+     "text": "Next DANE labor market releases showing whether unemployment among victims changes",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare new DANE data with the 2025 figures cited here."
+    }
+   ],
+   "unknowns": [
+    "What size of minimum wage increase will each side propose?",
+    "Would a higher minimum wage actually reduce hiring of vulnerable groups, and by how much?",
+    "Why did all labor indicators worsen for Indigenous victims in 2025?"
+   ],
+   "tags": [
+    "minimum wage",
+    "unemployment",
+    "DANE",
+    "conflict victims",
+    "Colombia",
+    "labor market"
+   ],
+   "es": {
+    "title": "DANE: desempleo de víctimas del conflicto fue 10,6 % en 2025, frente a 8,9 % en el total nacional",
+    "summary": "Según el DANE, en 2025 la tasa de desocupación de las víctimas del conflicto fue 10,6 %, frente a 8,9 % en todo el país. Entre las víctimas, fue 10,9 % para la población desplazada por la fuerza, 13,7 % para la afrodescendiente y 7,0 % para la indígena. Las víctimas indígenas fueron el único grupo en el que empeoraron todos los indicadores frente a 2024: la desocupación subió de 6,6 % a 7,0 %, la participación laboral bajó de 61,0 % a 57,5 % y la tasa de ocupación de 56,9 % a 53,5 %. Semana plantea que la negociación del salario mínimo debería tener en cuenta estas cifras, pues los grupos más vulnerables serían los primeros afectados si los mayores costos laborales frenan la contratación.",
+    "actors": [
+     {
+      "name": "Víctimas del conflicto",
+      "reason": "Su tasa de desempleo es mayor que la nacional, así que una menor contratación golpearía a un grupo que ya tiene menos empleo."
+     },
+     {
+      "name": "Víctimas indígenas del conflicto",
+      "reason": "El DANE reporta que todos sus indicadores laborales empeoraron en 2025 frente a 2024."
+     },
+     {
+      "name": "Víctimas afrodescendientes",
+      "reason": "Tienen la tasa de desempleo más alta (13,7 %), pero también la mayor reducción frente a 2024."
+     },
+     {
+      "name": "Participantes en la negociación del salario mínimo",
+      "reason": "Deben considerar inflación, productividad y crecimiento y, según Semana, también el empleo de los grupos vulnerables."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Instalación de la mesa tripartita (Gobierno, sindicatos y empresarios) sobre el aumento del salario mínimo, que Semana ubica el miércoles",
+      "note": "Revisar declaraciones oficiales y la cobertura de prensa de la primera sesión y de las cifras que presente cada parte."
+     },
+     {
+      "text": "Si las propuestas o argumentos de las partes mencionan el desempleo en grupos vulnerables como las víctimas del conflicto",
+      "note": "Revisar pronunciamientos de sindicatos, gremios y el Ministerio del Trabajo durante las conversaciones."
+     },
+     {
+      "text": "Próximas publicaciones del DANE sobre mercado laboral que muestren si cambia el desempleo entre las víctimas",
+      "note": "Comparar los nuevos datos del DANE con las cifras de 2025 citadas aquí."
+     }
+    ],
+    "unknowns": [
+     "¿De qué tamaño será el aumento del salario mínimo que proponga cada parte?",
+     "¿Un salario mínimo más alto reduciría de verdad la contratación de grupos vulnerables y en qué medida?",
+     "¿Por qué empeoraron todos los indicadores laborales de las víctimas indígenas en 2025?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -2355,23 +2819,23 @@
   }
  ],
  "candidates": {
-  "from_feeds": 79,
-  "after_filter": 20,
+  "from_feeds": 251,
+  "after_filter": 47,
   "sample": [
-   "Peterson: Why this could be the last boring Fed meeting",
-   "La volatilidad del dólar también impacta en la cadena logística y va más allá de las impor",
-   "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage ris",
-   "Hacer mercado, salir a comer y pagar arriendo: los gastos que están detrás del repunte de ",
-   "Inflación en Colombia: estos son los alimentos que más subieron y bajaron de precio en 202",
-   "Dólar en Colombia tendría fuerte presión en 2027: expertos advierten que podría superar lo",
-   "Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
-   "Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza con trasladarse a en"
+   "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+   "Los CDT ganan terreno en Colombia: la decisión del BanRepública que podría cambiar las pre",
+   "Dólar abrió la semana $33,12 a la baja y se ubica en $3.490: el mercado espera el dato de ",
+   "Negociación del salario mínimo también debe tener en el visor variables como las del desem",
+   "How 23/5 stock trading could change the markets",
+   "Elon Musk’s Tesla and SpaceX end merger talks",
+   "Este sería el “aumento mínimo del salario mínimo”, según el gerente del Banco de la Repúbl",
+   "Iran war has cost the typical household $2,340, economist estimates"
   ],
   "dropped": {
-   "seen": 23,
-   "skip": 2,
-   "no_topic": 32,
-   "duplicate": 0
+   "seen": 30,
+   "skip": 19,
+   "no_topic": 137,
+   "duplicate": 7
   },
   "raw_sample": [
    [
@@ -2406,7 +2870,56 @@
    ]
   ]
  },
- "duplicates_skipped": [],
+ "this_run": [
+  "CBS MoneyWatch | Is the Federal Reserve likely to raise interest rates on Wednesday?",
+  "Bloomberg Línea (economía) | Los CDT ganan terreno en Colombia: la decisión del BanRepública que podría cambiar las pre",
+  "El Colombiano (negocios) | Dólar abrió la semana $33,12 a la baja y se ubica en $3.490: el mercado espera el dato de ",
+  "Semana (economía) | Negociación del salario mínimo también debe tener en el visor variables como las del desem"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Inflación en 6,62% le pone luces a alza del mínimo",
+   "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Murgas advierte que inflación de 6,62% exige rigor en la negociación del salario mínimo",
+   "url": "https://www.larepublica.co/economia/murgas-advierte-que-inflacion-de-6-62-exige-rigor-en-la-negociacion-del-salario-minimo-4542782",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Inflación en Colombia llegó a 6,62% en noviembre; la papa sigue presionando el indicador",
+   "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-papas-alimentos-precios-KN44588389",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Inflación del 6,62% enciende las alertas por el aumento del salario mínimo y la generación de empleo",
+   "url": "https://www.portafolio.co/economia/crecimiento/inflacion-del-6-62-enciende-las-alertas-por-el-aumento-del-salario-minimo-y-la-generacion-de-empleo-507916",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "La inflación anual llegó a 6,62% en noviembre por restaurantes, alimentos y educación",
+   "url": "https://www.larepublica.co/economia/la-inflacion-anual-llego-a-6-62-en-noviembre-jalonada-por-restaurantes-y-alimentos-4542663",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "title 70% the same"
+  },
+  {
+   "title": "La inflación no cede en Colombia: para noviembre se ubicó en 6,62% anual",
+   "url": "https://www.semana.com/economia/articulo/la-inflacion-no-cede-en-colombia-para-noviembre-se-ubico-en-662-anual/202617/",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "It's called '23/5' — and it marks a big change for stocks in the U.S.",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+   "duplicate_of": "How 23/5 stock trading could change the markets",
+   "why": "same distinctive figure"
+  }
+ ],
  "audit": [
   {
    "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
@@ -2835,19 +3348,81 @@
     "invalid translation"
    ],
    "decision": "reject"
+  },
+  {
+   "id": "2026-12-08-fed-is-widely-expected-to-raise-its-key-interest",
+   "title": "Fed is widely expected to raise its key interest rate to 4%-4.25% on December 9",
+   "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'U.S. stock market' is labeled 'mixed', but the source gives no favorable effect of the rate hike on stocks. It only says higher rates cool spending and growth, and that the market is already falling amid concerns about Nvidia and AI. The reason given does not support a mixed impact, so 'adverse' or 'undetermined' would fit the source better.",
+     "Minor: the Spanish title drops 'widely' ('Se espera que...' rather than 'Se espera ampliamente que...'), which is slightly weaker than the English title and the source's 'widely expected'.",
+     "Minor (Spanish grammar): in the third unknown, 'y no la tasa de los fondos federales' should read 'y no a la tasa de los fondos federales'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-colombian-banks-raised-11-8-trillion-pesos-in-te",
+   "title": "Colombian banks raised 11.8 trillion pesos in term deposits in November, second most in 2026",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/los-cdt-ganan-terreno-en-colombia-la-decision-del-banrepublica-que-podria-cambiar-las-preferencias/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Actor 'Banks issuing CDT' is marked impact 'favorable' without support. The source only says Banco de Bogotá, Davivienda, Banco de Occidente and Bancolombia raised the most money in November. It does not say this is favorable for the banks, and higher deposit volumes at rates above 13% also mean higher funding costs. Impact should be 'undetermined', or the reason should be limited to what the source states.",
+     "The ticker 'CIB' (Bancolombia's US ADR) is assigned to a group of four banks. It does not represent Banco de Bogotá, Davivienda or Banco de Occidente. Split the actors or drop the ticker.",
+     "The English and Spanish titles differ slightly in subject: 'Colombian banks raised...' versus 'Los certificados de depósito captaron...'. The figures agree, but the wording should be aligned."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+   "title": "Dollar opens at 3,490 pesos, 33 pesos below official rate ahead of Colombia inflation data",
+   "url": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-abre-a-la-baja-inflacion-noviembre-ley-rescate-economico-FB44546506",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T22:39:47.662876+00:00"
+  },
+  {
+   "id": "2026-12-08-dane-unemployment-among-conflict-victims-was-10-",
+   "title": "DANE: unemployment among conflict victims was 10.6% in 2025, versus 8.9% nationally",
+   "url": "https://www.semana.com/economia/empresas/articulo/negociacion-del-salario-minimo-tambien-debe-tener-en-el-visor-variables-como-las-del-desempleo-entre-victimas-del-conflicto/202612/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T22:40:07.199753+00:00"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
-    "date": "2026-12-08",
-    "kind": "premarket",
-    "reason": "Pre-market note for a single day; that session is over.",
-    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": [
    {
     "id": "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-",
@@ -2858,11 +3433,26 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+   "events": [
+    "fed_meeting",
+    "trm_up"
+   ],
+   "rounds": [
+    {
+     "claims": 15,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-08-dane-unemployment-among-conflict-victims-was-10-",
    "events": [],
    "rounds": [
     {
-     "claims": 32,
+     "claims": 13,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -2872,8 +3462,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 7,
-   "review": 5
+   "draft": 6,
+   "review": 6
   },
   "limits": {
    "draft": 24,
