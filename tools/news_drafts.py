@@ -80,6 +80,12 @@ TOPICS = [("dollar", r"d[oó]lar|dollar|\btrm\b|peso colombiano"), ("rates", r"\
           ("savings", r"ahorro|savings|\bcdt\b|pensi[oó]n|retirement|401\(k\)"), ("health", r"health insurance|seguro m[eé]dico|\baca\b|medicaid|\beps\b"),
           ("jobs", r"employment|empleo|desempleo|\bjobs?\b|jobless|unemployment|payrolls?"), ("oil", r"petr[oó]leo|\boil\b|gasolin|crude|brent"),
           ("taxes", r"impuesto|reforma tributaria|\btax(es)?\b|fiscal")]
+FED = re.compile(r"\bfed\b|federal reserve|fomc|reserva federal", re.I)
+def topic_key(title, us):
+    """A topic per market (prices in Colombia and prices in the US are two stories), except the Fed, which is one for both."""
+    tp = topic({"title": title, "desc": ""})
+    if tp is None: return None
+    return "fed" if FED.search(title) else tp + (":us" if us else ":co")
 def topic(c):
     for name, rx in TOPICS:
         if re.search(rx, c["title"], re.I): return name
@@ -100,7 +106,7 @@ def first_run(mixed, n, topics_today=(), outlets_today=None):
     for c in mixed:
         us = c["feed"] in US_FEEDS
         media = c.get("grade") != "A"
-        tp = topic(c)
+        tp = topic_key(c["title"], us)
         # a household word in the headline, and a named topic unless the headline is plainly about the household
         ok = pocket(c) >= 2 and (tp is not None or pocket(c) >= 3) and (tp is None or (tp not in topics and day[tp] < 2 and all(len(stems(c["title"]) & w) < 3 for w in said.get(tp, []))))
         if media and not us and US_INDEX.search(c["title"]) and not re.search("colombi", c["title"], re.I): ok = False   # Wall Street in the Colombian half
@@ -298,7 +304,7 @@ def main():
     while us_q or co_q:   # alternate the two markets so each run covers the US and Colombia
         if us_q: mixed.append(us_q.pop(0))
         if co_q: mixed.append(co_q.pop(0))
-    today_topics = [(topic({"title": b.get("title", ""), "desc": ""}), b.get("es", {}).get("title") or b.get("title", "")) for b in live0 if b.get("eventDate") == today]
+    today_topics = [(topic_key(b.get("title", ""), b.get("region") != "Colombia"), b.get("es", {}).get("title") or b.get("title", "")) for b in live0 if b.get("eventDate") == today]
     today_topics = [x for x in today_topics if x[0]]
     outlets_today = collections.Counter(house((b.get("source") or {}).get("name", "")) for b in live0 if b.get("eventDate") == today)
     run_now, later = first_run(mixed, MAX_ITEMS, today_topics, outlets_today)
@@ -588,11 +594,11 @@ def checks_selftest():
     assert [c["title"][:6] for c in h] == ["Is the"], "one per outlet, no exceptions; the Fed is one topic across markets"
     h, r = first_run([{"feed": "US Bureau of Economic Analysis", "grade": "A", "title": "U.S. International Trade in Goods and Services", "desc": ""}], 6)
     assert h == [], "official data that does not touch a household waits"
-    h, r = first_run([{"feed": "Portafolio", "title": "Dólar sube", "desc": ""}], 6, [("dollar", "Dólar abrió la semana a la baja")])
+    h, r = first_run([{"feed": "Portafolio", "title": "Dólar sube", "desc": ""}], 6, [("dollar:co", "Dólar abrió la semana a la baja")])
     assert len(h) == 1, "a second story on a topic published today is fine"
-    h, r = first_run([{"feed": "Portafolio", "title": "Dólar sube", "desc": ""}], 6, [("dollar", "a"), ("dollar", "b")])
+    h, r = first_run([{"feed": "Portafolio", "title": "Dólar sube", "desc": ""}], 6, [("dollar:co", "a"), ("dollar:co", "b")])
     assert h == [], "a third is not"
-    h, r = first_run([{"feed": "Semana", "title": "El dólar abre a la baja; expectativa por el dato de inflación", "desc": ""}], 6, [("dollar", "Dólar abrió la semana a la baja: el mercado espera el dato de inflación")])
+    h, r = first_run([{"feed": "Semana", "title": "El dólar abre a la baja; expectativa por el dato de inflación", "desc": ""}], 6, [("dollar:co", "Dólar abrió la semana a la baja: el mercado espera el dato de inflación")])
     assert h == [], "the same news told again in the afternoon"
     h, r = first_run([{"feed": "Valora Analitik", "title": "Los planes de Kapital tras US$150 millones en crédito", "desc": ""}], 6)
     assert h == [], "company news with one money word and no topic waits"
@@ -603,6 +609,8 @@ def checks_selftest():
     assert house("Bloomberg Línea (economía)") == house("Bloomberg Línea") and house("The Guardian (US business)") == "The Guardian", "sections are one outlet"
     h, r = first_run([{"feed": "CBS MoneyWatch", "title": "Only half of U.S. workers can cover their basic needs, study finds", "desc": ""}, {"feed": "Bloomberg Línea (economía)", "title": "Los CDT ganan terreno en Colombia", "desc": ""}], 6)
     assert len(h) == 2, "basic needs and savings touch the household"
+    h, r = first_run([{"feed": "The Guardian (US business)", "title": "Gen Z opt for cheaper dates in time of high inflation", "desc": ""}, {"feed": "Portafolio", "title": "Hacer mercado y pagar arriendo: los gastos detrás del repunte de la inflación", "desc": ""}], 6)
+    assert len(h) == 2, "prices in the US and prices in Colombia are two topics"
     h, r = first_run([{"feed": "Valora Analitik", "title": "Dólar sube", "desc": ""}], 6, [], {"Valora Analitik": 2})
     assert h == [], "two stories a day per outlet at most"
     assert off_topic({"feed": "CNBC Economy", "title": "Peterson: Why this could be the last boring Fed meeting", "desc": ""}) and not off_topic({"feed": "Valora Analitik", "title": "Villar: el salario mínimo debe subir", "desc": ""}), "columns"
