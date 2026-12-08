@@ -145,7 +145,7 @@ def by_source(q, shown=None):
         for g in lists:
             if g: out.append(g.pop(0))
     return out
-SKIP = re.compile(r"entrevista|festival|\bexpo\b|vacantes|navide|concierto|turismo|viajeros|quarterly financial report|kalshi|sports?\b|deport|f[uú]tbol|opini[oó]n|columna|commentary|op-ed|prefiere|potencial de alza|top picks|stocks? to buy|acciones favoritas|recomienda|^watch(\s+live)?:|premercado|bolsas (europeas|asi[aá]ticas)|european (stocks|shares)|asian (stocks|shares)", re.I)   # the last ones read as buy advice
+SKIP = re.compile(r"entrevista|festival|\bexpo\b|vacantes|navide|concierto|turismo|viajeros|quarterly financial report|kalshi|sports?\b|deport|f[uú]tbol|opini[oó]n|columna|commentary|op-ed|prefiere|potencial de alza|top picks|stocks? to buy|acciones favoritas|recomienda|^watch(\s+live)?:|gen z\b|millennials|dating\b|cheaper dates|premercado|bolsas (europeas|asi[aá]ticas)|european (stocks|shares)|asian (stocks|shares)", re.I)   # the last ones read as buy advice
 def get(url, timeout=40):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r: return r.read()
 def text_of(raw):
@@ -611,6 +611,7 @@ def checks_selftest():
     assert len(h) == 2, "basic needs and savings touch the household"
     h, r = first_run([{"feed": "The Guardian (US business)", "title": "Gen Z opt for cheaper dates in time of high inflation", "desc": ""}, {"feed": "Portafolio", "title": "Hacer mercado y pagar arriendo: los gastos detrás del repunte de la inflación", "desc": ""}], 6)
     assert len(h) == 2, "prices in the US and prices in Colombia are two topics"
+    assert SKIP.search("Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation"), "lifestyle pieces are not news"
     h, r = first_run([{"feed": "Valora Analitik", "title": "Dólar sube", "desc": ""}], 6, [], {"Valora Analitik": 2})
     assert h == [], "two stories a day per outlet at most"
     assert off_topic({"feed": "CNBC Economy", "title": "Peterson: Why this could be the last boring Fed meeting", "desc": ""}) and not off_topic({"feed": "Valora Analitik", "title": "Villar: el salario mínimo debe subir", "desc": ""}), "columns"
