@@ -38,6 +38,10 @@ FEEDS = [
     ("US Energy Information Administration", "https://www.eia.gov/rss/todayinenergy.xml", "A"),
     ("Valora Analitik", "https://www.valoraanalitik.com/feed/", "B"),
     ("Portafolio", "https://www.portafolio.co/rss/economia.xml", "B"),
+    ("La República", "https://www.larepublica.co/rss/", "B"),
+    ("Bloomberg Línea", "https://www.bloomberglinea.com/arc/outboundfeeds/rss/category/mercados/?outputType=xml", "B"),
+    ("Semana (economía)", "https://www.semana.com/arc/outboundfeeds/rss/category/economia/?outputType=xml", "B"),
+    ("El Colombiano (negocios)", "https://www.elcolombiano.com/rss/negocios.xml", "B"),
     ("Federal Reserve (monetary policy)", "https://www.federalreserve.gov/feeds/press_monetary.xml", "A"),
     ("US Bureau of Economic Analysis", "https://apps.bea.gov/rss/rss.xml", "A"),
     ("US Securities and Exchange Commission", "https://www.sec.gov/news/pressreleases.rss", "A"),
@@ -47,6 +51,19 @@ FEEDS = [
 ]
 US_FEEDS = {"Federal Reserve", "US Bureau of Labor Statistics", "US Energy Information Administration", "Federal Reserve (monetary policy)", "US Bureau of Economic Analysis", "US Securities and Exchange Commission", "US Census Bureau (economic indicators)", "CNBC Economy", "CNBC Finance"}
 PRIORITY = re.compile(r"\bstocks?\b|\byields?\b|treasur|earnings|inflation|\bjobs\b|payrolls|unemployment|tariffs?|\bdollar\b|\bgdp\b|recession|interest rates?|rate (cut|hike)|nasdaq|s&p|dow\b|oil prices?|consumer spending|retail sales|housing starts|salario m[ií]nimo|econom[ií]a|bolsas?\b|premercado|mercados?\b|aranceles?|d[eé]ficit|deuda|fiscal|desempleo|exportaciones|importaciones|remesas|tasas?\b|recesi[oó]n|crecimiento|banrep|banco de la rep|\bdane\b|\bipc\b|inflaci|\btrm\b|d[oó]lar|peso colombiano|colcap|\bbvc\b|bolsa de valores|acci[oó]n(es)? de|ecopetrol|bancolombia|cibest|grupo argos|grupo sura|\bisa\b|\btes\b|tasa de (inter[eé]s|pol[ií]tica)|\bfed\b|fomc|\bcpi\b|\bppi\b|petr[oó]leo|brent|crude|treasury|bonos?|utilidad(es)?|resultados (trimestrales|financieros)|pib\b|calificaci[oó]n|fitch|moody|s&p", re.I)
+# Bloomberg Línea covers all of Latin America: keep only what touches Colombia or the markets a Colombian reader follows.
+# (Bloomberg's English site refuses programs, HTTP 403, and is behind a paywall, so the robot cannot read its articles.)
+LATAM_FEEDS = {"Bloomberg Línea"}
+COLOMBIA_ANGLE = re.compile(r"colombi|colcap|banrep|banco de la rep|ecopetrol|bancolombia|peso colombiano|\bfed\b|reserva federal|wall street|petr[oó]leo|brent", re.I)
+def by_source(q):
+    """Round-robin across sources, keeping each source's own order, so one prolific feed cannot fill a run."""
+    groups = {}
+    for c in q: groups.setdefault(c["feed"], []).append(c)
+    out, lists = [], list(groups.values())
+    while any(lists):
+        for g in lists:
+            if g: out.append(g.pop(0))
+    return out
 SKIP = re.compile(r"entrevista|festival|\bexpo\b|vacantes|navide|concierto|turismo|viajeros", re.I)
 def get(url, timeout=40):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r: return r.read()
@@ -179,6 +196,7 @@ def main():
     cand = [c for c in cand if c["link"] not in seen and not SKIP.search(c["title"]) and (c["grade"] == "A" or score(c) >= 1)]
     cand.sort(key=lambda c: (c["grade"], -score(c)))
     cand = [c for c in cand if not (c["feed"].startswith("US Securities") and score(c) < 1)]
+    cand = [c for c in cand if c["feed"] not in LATAM_FEEDS or COLOMBIA_ANGLE.search(c["title"] + " " + c["desc"])]
     _seen_t = set(); _dedup = []
     for c in cand:   # the same release often comes through two feeds (e.g. both Fed feeds)
         k = re.sub(r"[^a-z0-9]+", "", c["title"].lower())[:60]
@@ -195,7 +213,7 @@ def main():
         if d: dup_drop.append({"title": c["title"], "url": c["link"], "duplicate_of": d[0], "why": d[1]}); seen.add(c["link"])
         else: _kept.append(c)
     cand = _kept
-    us_q = [c for c in cand if c["feed"] in US_FEEDS]; co_q = [c for c in cand if c["feed"] not in US_FEEDS]; mixed = []
+    us_q = by_source([c for c in cand if c["feed"] in US_FEEDS]); co_q = by_source([c for c in cand if c["feed"] not in US_FEEDS]); mixed = []
     while us_q or co_q:   # alternate the two markets so each run covers the US and Colombia
         if us_q: mixed.append(us_q.pop(0))
         if co_q: mixed.append(co_q.pop(0))
@@ -467,6 +485,9 @@ def selftest():
     print("selftest ok")
 def checks_selftest():
     """Duplicates, expiry and BLS parsing (tools/news_checks.py), offline."""
+    q = [{"feed": "V", "t": i} for i in range(4)] + [{"feed": "P", "t": 9}, {"feed": "L", "t": 8}]
+    assert [c["feed"] for c in by_source(q)] == ["V", "P", "L", "V", "V", "V"], "round-robin by source"
+    assert COLOMBIA_ANGLE.search("Dólar en Colombia sube") and not COLOMBIA_ANGLE.search("Dólar en Argentina: expertos advierten"), "latam filter"
     assert set(jargon({"title": "Markets price in a Fed hike; tightening ahead", "es": {"title": "Los mercados descuentan un alza; recortes en 2S de 2027"}})) == {"price in", "tightening", "descuentan", "2S"}, "jargon"
     assert jargon({"title": "Colombia's inflation rises to 6.62% in November, DANE says", "es": {"title": "La inflación en Colombia sube a 6,62 % en noviembre, según el DANE"}}) == [], "plain title"
     from datetime import date
