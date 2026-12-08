@@ -10,6 +10,7 @@ brief whose moment has passed (a one-day quote, a weekly summary...) expires: it
 SP_LIFECYCLE=0 turns the automatic withdrawals and expiry off (duplicates are still held)."""
 import json, os, re, sys, time, html, subprocess, urllib.request, urllib.error, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+BOGOTA = timezone(timedelta(hours=-5))   # Colombia has no daylight saving; a story published at 7 p.m. in Bogotá is dated that day, not the next (UTC) one
 OUT = sys.argv[1] if len(sys.argv) > 1 else "drafts"
 KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 MODEL = os.environ.get("SP_MODEL", "claude-sonnet-5-5")
@@ -77,10 +78,12 @@ def items():
                 except Exception:
                     try:
                         w = datetime.fromisoformat(pub.strip().replace(" ", "T"))
-                        when = (w if w.tzinfo else w.replace(tzinfo=timezone(timedelta(hours=-5)))).astimezone(timezone.utc)
+                        # A date with no zone is UTC: Valora Analitik's feed listed its Dec 7 inflation story at 23:30,
+                        # and the article itself says 18:28 -05:00. Read as Bogotá time it became Dec 8.
+                        when = (w if w.tzinfo else w.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
                     except Exception: when = None
                 if not title or not link.startswith("https://") or not when or when < cutoff: continue
-                out.append({"feed": name, "grade": grade, "title": title, "link": link, "desc": desc[:600], "date": (when or datetime.now(timezone.utc)).date().isoformat()}); n += 1
+                out.append({"feed": name, "grade": grade, "title": title, "link": link, "desc": desc[:600], "date": (when or datetime.now(timezone.utc)).astimezone(BOGOTA).date().isoformat()}); n += 1
             log[name] = f"{n} (first date: {sample})"
         except Exception as e:
             log[name] = "error: " + repr(e)[:120]
