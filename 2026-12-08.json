@@ -1,0 +1,913 @@
+{
+ "generatedAt": "2026-12-08T00:36:07.373562+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Mon, 7 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-07 23:30:00)",
+  "Portafolio": "10 (first date: 2026-12-07T18:53:38-05:00)",
+  "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 02 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Mon, 07 Dec 2026 12:58:00 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Mon, 07 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "2 (first date: Mon, 07 Dec 2026 00:52:54 GMT)",
+  "CNBC Finance": "4 (first date: Mon, 07 Dec 2026 20:42:19 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
+   "title": "Markets price Fed hike this week; economists split on further tightening as jobs weaken",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+   },
+   "summary": "CNBC reports that markets have fully priced a quarter-point rate increase when the FOMC concludes its meeting on Wednesday, which would lift the benchmark rate to a range of 4% to 4.25%. November payrolls fell by 6,000, with downward revisions of 78,000 for September and October, bringing the three-month average job gain to 47,000, while the unemployment rate edged down to 4%. Inflation was 3.8% in October by the Fed's preferred gauge. JPMorgan Asset Management's David Kelly and Apollo's Torsten Slok argue further hikes are unwarranted, while Bank of America's Mark Cabana says the Fed will ultimately need to do more.",
+   "actors": [
+    {
+     "name": "Federal Reserve (FOMC)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It faces inflation of 3.8% against weakening payroll data, which makes further hikes harder to justify, according to the article."
+    },
+    {
+     "name": "US housing market",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Kelly says the impact of higher borrowing costs is largely concentrated in housing, which he describes as 'in the doldrums'."
+    },
+    {
+     "name": "Fed funds futures traders",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Pricing shows a January hike and odds above 70% of one more increase before the end of 2027, so outcomes depend on how data and Fed guidance evolve."
+    }
+   ],
+   "watch": [
+    {
+     "text": "FOMC decision on whether to raise the target range by a quarter point to 4%-4.25%",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Reserve's post-meeting statement and Chair Warsh's press conference."
+    },
+    {
+     "text": "Changes in market pricing for a January hike and for another increase before the end of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the CME FedWatch probabilities before and after the meeting."
+    },
+    {
+     "text": "Next nonfarm payrolls report and whether the recent revisions and weak job gains persist",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next Bureau of Labor Statistics release against the 47,000 three-month average."
+    }
+   ],
+   "unknowns": [
+    "Will the FOMC signal further hikes or a pause in its guidance?",
+    "Is the weakness in payrolls temporary, given the unemployment rate fell to 4% as the labor force shrank?",
+    "How much of current inflation is supply-driven, and how much can policy influence it?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "FOMC",
+    "payrolls",
+    "inflation",
+    "Warsh"
+   ],
+   "es": {
+    "title": "Los mercados descuentan un alza de la Fed esta semana; economistas divididos sobre más ajustes",
+    "summary": "CNBC informa que los mercados descuentan por completo un aumento de un cuarto de punto cuando el FOMC concluya su reunión el miércoles, lo que llevaría la tasa de referencia a un rango de 4% a 4,25%. El empleo no agrícola de noviembre cayó en 6.000 puestos, con revisiones a la baja de 78.000 para septiembre y octubre, y el promedio de tres meses quedó en 47.000, mientras la tasa de desempleo bajó a 4%. La inflación fue de 3,8% en octubre según el indicador preferido de la Fed. David Kelly, de JPMorgan Asset Management, y Torsten Slok, de Apollo, sostienen que más alzas no están justificadas, mientras que Mark Cabana, de Bank of America, dice que la Fed deberá hacer más.",
+    "actors": [
+     {
+      "name": "Reserva Federal (FOMC)",
+      "reason": "Enfrenta una inflación de 3,8% frente a datos de empleo más débiles, lo que dificulta justificar nuevas alzas, según el artículo."
+     },
+     {
+      "name": "Mercado inmobiliario de EE. UU.",
+      "reason": "Kelly afirma que el impacto del mayor costo del crédito se concentra en gran medida en la vivienda, que describe como 'en el marasmo'."
+     },
+     {
+      "name": "Operadores de futuros de fondos federales",
+      "reason": "Los precios reflejan un alza en enero y probabilidades superiores a 70% de otro aumento antes de fin de 2027, por lo que el resultado dependerá de los datos y de la guía de la Fed."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión del FOMC sobre subir el rango objetivo en un cuarto de punto a 4%-4,25%",
+      "note": "Revisar el comunicado de la Reserva Federal y la rueda de prensa del presidente Warsh."
+     },
+     {
+      "text": "Cambios en los precios del mercado para un alza en enero y otro aumento antes de fin de 2027",
+      "note": "Comparar las probabilidades de CME FedWatch antes y después de la reunión."
+     },
+     {
+      "text": "Próximo reporte de empleo no agrícola y si persisten las revisiones y los bajos aumentos de empleo",
+      "note": "Revisar la próxima publicación de la Oficina de Estadísticas Laborales frente al promedio de tres meses de 47.000."
+     }
+    ],
+    "unknowns": [
+     "¿El FOMC señalará más alzas o una pausa en su guía?",
+     "¿La debilidad del empleo es temporal, dado que el desempleo bajó a 4% mientras la fuerza laboral se redujo?",
+     "¿Qué parte de la inflación actual se debe a la oferta y cuánto puede influir la política monetaria?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-moody-s-says-fiscal-imbalance-is-main-challenge-",
+   "title": "Moody's says fiscal imbalance is main challenge to Colombia's Baa3 sovereign rating",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/desbalance-fiscal-de-colombia-amenaza-la-sostenibilidad-de-su-calificacion-soberana-segun-moodys/"
+   },
+   "summary": "Moody's analysts William Foster and Ariane Ortiz-Bollin said fiscal strength is the main challenge for Colombia's Baa3 rating, which has a stable outlook, citing higher deficits, debt and interest costs over the past two years. They said a fiscal adjustment considerably larger than past efforts is needed. Moody's projects debt of about 60%-64% of GDP and said debt affordability, meaning interest payments relative to government revenue, has deteriorated sharply. The government has announced a budget cut of nearly COP 14 trillion that could be expanded, and it seeks a tax reform to raise about COP 95 trillion.",
+   "actors": [
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Moody's says institutional strength supports the rating, but the government faces pressure to deliver a much larger fiscal adjustment, including a budget cut and a tax reform."
+    },
+    {
+     "name": "Colombia's sovereign credit rating (Moody's Baa3, stable)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Moody's cites institutional resilience as support, but says rising debt and interest burden pose downside credit pressure."
+    },
+    {
+     "name": "Congress (tax reform debate)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Moody's says passing the reform, even in reduced form, would signal political will, although it would defer part of the needed adjustment."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Congress plenary debate and outcome on the tax reform that seeks about COP 95 trillion",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Congress records and press coverage for the plenary vote and the final scope of the reform."
+    },
+    {
+     "text": "Whether the budget cut of nearly COP 14 trillion is expanded",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Finance Ministry announcements and decrees."
+    },
+    {
+     "text": "Moody's next six-month review window for Colombia's rating or outlook",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Moody's Ratings publications on Colombia."
+    }
+   ],
+   "unknowns": [
+    "How large a fiscal adjustment Moody's considers sufficient to contain downward credit pressure.",
+    "What scope the tax reform will have if Congress approves it.",
+    "Whether debt will stabilize toward 2027, as the text says could happen."
+   ],
+   "tags": [
+    "Colombia",
+    "Moody's",
+    "sovereign rating",
+    "fiscal deficit",
+    "public debt",
+    "tax reform"
+   ],
+   "es": {
+    "title": "Moody's: el desbalance fiscal es el mayor desafío para la calificación Baa3 de Colombia",
+    "summary": "Los analistas de Moody's William Foster y Ariane Ortiz-Bollin afirmaron que la fortaleza fiscal es el mayor desafío para la calificación Baa3 de Colombia, que tiene perspectiva estable, y citaron los mayores déficits, deuda y costo de intereses de los últimos dos años. Señalaron que se requiere un ajuste fiscal de una magnitud considerablemente mayor al de épocas pasadas. Moody's proyecta una deuda cercana al 60 % – 64 % del PIB y advirtió que la asequibilidad de la deuda, es decir, el peso de los intereses frente a los ingresos del Gobierno, se ha deteriorado con fuerza. El Gobierno anunció un recorte presupuestal de casi $14 billones que podría ampliarse y busca una reforma tributaria para recaudar alrededor de $95 billones.",
+    "actors": [
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Moody's dice que la solidez institucional respalda la calificación, pero el Gobierno enfrenta presión para lograr un ajuste fiscal mucho mayor, con recorte presupuestal y reforma tributaria."
+     },
+     {
+      "name": "Calificación soberana de Colombia (Moody's Baa3, estable)",
+      "reason": "Moody's cita la resistencia institucional como apoyo, pero señala que el aumento de la deuda y de la carga de intereses genera presiones crediticias a la baja."
+     },
+     {
+      "name": "Congreso (debate de la reforma tributaria)",
+      "reason": "Moody's afirma que aprobar la reforma, incluso recortada, enviaría una señal de voluntad política, aunque postergaría parte del ajuste necesario."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Debate y resultado en plenarias del Congreso de la reforma tributaria que busca cerca de $95 billones",
+      "note": "Revisar los registros del Congreso y la prensa sobre la votación en plenaria y el alcance final de la reforma."
+     },
+     {
+      "text": "Si se amplía el recorte presupuestal de casi $14 billones",
+      "note": "Revisar anuncios y decretos del Ministerio de Hacienda."
+     },
+     {
+      "text": "Próxima ventana de revisión semestral de Moody's sobre la calificación o la perspectiva de Colombia",
+      "note": "Revisar las publicaciones de Moody's Ratings sobre Colombia."
+     }
+    ],
+    "unknowns": [
+     "Qué tan grande considera Moody's que debe ser el ajuste fiscal para contener las presiones crediticias a la baja.",
+     "Cuál será el alcance de la reforma tributaria si el Congreso la aprueba.",
+     "Si la deuda se estabilizará hacia 2027, como indica el texto que podría ocurrir."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-05-ai-is-shifting-us-hiring-and-tasks-without-mass-",
+   "title": "AI is shifting US hiring and tasks without mass job losses, analyses cited by CNBC show",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-05",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+   },
+   "summary": "CNBC reports that four years after ChatGPT's launch, AI has not caused a broad contraction in US jobs, though it is changing the skills employers value. Moody's Analytics estimates AI has added over 800,000 more jobs than it has automated away since late 2022. Payrolls in the most AI-exposed occupations fell 0.8% year over year as of October, per ADP and Stanford data, while the least exposed grew 0.3%. Enrollment in computer and information sciences at four-year institutions is down 12% year over year, per a preliminary National Student Clearinghouse report.",
+   "actors": [
+    {
+     "name": "Workers in highly AI-exposed occupations",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ADP and Stanford data show payrolls in the most-exposed occupations, such as software developers and customer-service representatives, contracted 0.8% year over year as of October."
+    },
+    {
+     "name": "Early-career and recent college graduates",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "CNBC says AI is dampening demand for entry-level knowledge workers, and computer science enrollment is down 12% year over year."
+    },
+    {
+     "name": "Blue-collar and trade workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Demand is rising for workers who build AI infrastructure such as data centers, and the least-exposed occupations grew 0.3%."
+    },
+    {
+     "name": "US employers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Some, such as Snap and American Express, cited AI in job cuts, while others, such as Ernst & Young, are rewarding adaptability skills."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Next release of ADP and Stanford data on payrolls in the most and least AI-exposed occupations",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the year-over-year change against the -0.8% and +0.3% figures reported for October."
+    },
+    {
+     "text": "Indeed's share of job postings mentioning AI-related terms",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the share stays above the 7% reported for September."
+    },
+    {
+     "text": "Final National Student Clearinghouse enrollment report on computer and information sciences",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the final figure with the preliminary 12% year-over-year decline."
+    }
+   ],
+   "unknowns": [
+    "How much of the weakness in exposed occupations is due to AI rather than other factors?",
+    "Will the gap between what AI can do (49%) and what it actually does (closer to 32%, per Evercore) narrow as corporate adoption advances?",
+    "Will the unexpected contraction in nonfarm payrolls prove to be a one-off?"
+   ],
+   "tags": [
+    "AI",
+    "labor market",
+    "hiring",
+    "entry-level jobs",
+    "payrolls",
+    "US"
+   ],
+   "es": {
+    "title": "La IA cambia contratación y tareas en EE. UU. sin pérdidas masivas de empleo, según CNBC",
+    "summary": "CNBC informa que, cuatro años después del lanzamiento de ChatGPT, la IA no ha causado una contracción generalizada del empleo en EE. UU., aunque sí cambia las habilidades que valoran los empleadores. Moody's Analytics estima que la IA ha añadido más de 800.000 empleos de los que ha automatizado desde finales de 2022. Según datos de ADP y la Universidad de Stanford, la nómina en las ocupaciones más expuestas a la IA cayó 0,8 % interanual a octubre, mientras que en las menos expuestas creció 0,3 %. La matrícula en ciencias de la computación e información en instituciones de cuatro años bajó 12 % interanual, según un informe preliminar del National Student Clearinghouse.",
+    "actors": [
+     {
+      "name": "Trabajadores en ocupaciones muy expuestas a la IA",
+      "reason": "Datos de ADP y Stanford muestran que la nómina en las ocupaciones más expuestas, como desarrolladores de software y representantes de servicio al cliente, se contrajo 0,8 % interanual a octubre."
+     },
+     {
+      "name": "Trabajadores al inicio de su carrera y recién graduados universitarios",
+      "reason": "CNBC indica que la IA reduce la demanda de trabajadores del conocimiento de nivel inicial, y la matrícula en ciencias de la computación cayó 12 % interanual."
+     },
+     {
+      "name": "Trabajadores manuales y de oficios",
+      "reason": "Crece la demanda de quienes construyen infraestructura para la IA, como centros de datos, y las ocupaciones menos expuestas crecieron 0,3 %."
+     },
+     {
+      "name": "Empleadores en EE. UU.",
+      "reason": "Algunos, como Snap y American Express, citaron la IA en recortes de empleo, mientras que otros, como Ernst & Young, premian la adaptabilidad."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Próxima publicación de datos de ADP y Stanford sobre la nómina en ocupaciones más y menos expuestas a la IA",
+      "note": "Comparar la variación interanual con las cifras de -0,8 % y +0,3 % reportadas para octubre."
+     },
+     {
+      "text": "Participación de las ofertas de empleo de Indeed que mencionan términos relacionados con la IA",
+      "note": "Verificar si la participación se mantiene por encima del 7 % reportado para septiembre."
+     },
+     {
+      "text": "Informe final del National Student Clearinghouse sobre matrícula en ciencias de la computación e información",
+      "note": "Comparar la cifra final con la caída interanual preliminar de 12 %."
+     }
+    ],
+    "unknowns": [
+     "¿Qué parte de la debilidad en las ocupaciones expuestas se debe a la IA y no a otros factores?",
+     "¿Se reducirá la brecha entre lo que la IA puede hacer (49 %) y lo que realmente hace (más cerca de 32 %, según Evercore) a medida que avance su adopción en las empresas?",
+     "¿Será la contracción inesperada de la nómina no agrícola un hecho aislado?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-parex-resources-shares-to-begin-trading-on-bolsa",
+   "title": "Parex Resources shares to begin trading on Bolsa de Colombia on Dec. 9 under PXTCA",
+   "category": "Corporate",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/acciones-parex-bolsa-colombia-fecha/"
+   },
+   "summary": "Bolsa de Colombia said Parex Resources met the requirements to list its ordinary shares, which will be available for trading from December 9, 2026 under the ticker PXTCA. The dual listing follows authorization from the Superintendencia Financiera de Colombia, and the outlet describes it as a move not seen in the local market for 10 years. Grupo Cibest's research team began coverage and said the Frontera Energy purchase takes Parex from about 45,000 boed to consolidated guidance of 82 to 91 kboed for the second half of the year. It also noted that total debt rose from US$41 million in 2025 to about US$1,000 million in 2026.",
+   "actors": [
+    {
+     "name": "Parex Resources",
+     "ticker": "PXTCA",
+     "impact": "mixed",
+     "reason": "The local listing adds a second trading venue, while the Frontera Energy acquisition raised production but also leverage and operating costs, according to Grupo Cibest."
+    },
+    {
+     "name": "Bolsa de Colombia",
+     "ticker": "BVC",
+     "impact": "favorable",
+     "reason": "A new issuer joins the local equity market, which the outlet says has not seen a dual listing in 10 years."
+    },
+    {
+     "name": "Colombian equity investors",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They gain local access to an oil producer's shares, but the source does not show how liquidity or demand will develop."
+    }
+   ],
+   "watch": [
+    {
+     "text": "First trading session of Parex shares on Bolsa de Colombia under PXTCA",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Bolsa de Colombia trading data and notices for the first session."
+    },
+    {
+     "text": "Parex second-half production relative to the 82 to 91 kboed guidance cited by Grupo Cibest",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare later company production reports with the guidance range."
+    },
+    {
+     "text": "Evolution of Parex's debt after the Frontera Energy acquisition",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review upcoming company financial statements for total debt."
+    }
+   ],
+   "unknowns": [
+    "How much trading volume and liquidity the local shares will have after the first sessions.",
+    "How Brent price moves will affect Parex's cash generation, which the source does not quantify.",
+    "How quickly Parex will reduce the debt that rose after the Frontera Energy purchase."
+   ],
+   "tags": [
+    "Parex",
+    "Bolsa de Colombia",
+    "dual listing",
+    "oil",
+    "Frontera Energy",
+    "PXTCA"
+   ],
+   "es": {
+    "title": "Acciones de Parex Resources comenzarán a negociarse en la Bolsa de Colombia el 9 de diciembre",
+    "summary": "La Bolsa de Colombia informó que Parex Resources cumplió los requisitos para inscribir sus acciones ordinarias, que estarán disponibles para negociación desde el 9 de diciembre de 2026 con el nemotécnico PXTCA. El doble listado se da tras la autorización de la Superintendencia Financiera de Colombia, y el medio lo describe como un movimiento que no se veía en el mercado local desde hace 10 años. El equipo de investigaciones de Grupo Cibest inició cobertura y señaló que la compra de Frontera Energy lleva a Parex de cerca de 45.000 boed a un guidance consolidado de 82 a 91 kboed para el segundo semestre del año. También indicó que la deuda total pasó de US$41 millones en 2025 a cerca de US$1.000 millones en 2026.",
+    "actors": [
+     {
+      "name": "Parex Resources",
+      "reason": "El listado local añade una segunda plaza de negociación, mientras que la adquisición de Frontera Energy elevó la producción, pero también el apalancamiento y los costos operativos, según Grupo Cibest."
+     },
+     {
+      "name": "Bolsa de Colombia",
+      "reason": "Se suma un nuevo emisor al mercado accionario local, que según el medio no veía un doble listado desde hace 10 años."
+     },
+     {
+      "name": "Inversionistas del mercado accionario colombiano",
+      "reason": "Ganan acceso local a las acciones de una petrolera, pero la fuente no muestra cómo evolucionarán la liquidez o la demanda."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Primera rueda de negociación de las acciones de Parex en la Bolsa de Colombia con el nemotécnico PXTCA",
+      "note": "Revisar los datos de negociación y los comunicados de la Bolsa de Colombia de la primera sesión."
+     },
+     {
+      "text": "Producción de Parex en el segundo semestre frente al guidance de 82 a 91 kboed citado por Grupo Cibest",
+      "note": "Comparar los reportes de producción posteriores de la compañía con el rango del guidance."
+     },
+     {
+      "text": "Evolución de la deuda de Parex tras la adquisición de Frontera Energy",
+      "note": "Revisar los próximos estados financieros de la compañía para ver la deuda total."
+     }
+    ],
+    "unknowns": [
+     "Qué volumen de negociación y liquidez tendrán las acciones locales tras las primeras sesiones.",
+     "Cómo afectarán los movimientos del Brent la generación de caja de Parex, algo que la fuente no cuantifica.",
+     "Qué tan rápido reducirá Parex la deuda que aumentó tras la compra de Frontera Energy."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-colombia-s-annual-inflation-hits-6-62-in-novembe",
+   "title": "Colombia's annual inflation hits 6.62% in November, Dane says, before central bank meeting",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/inflacion-se-mantiene-al-alza-y-presiona-al-banco-de-la-republica-antes-de-su-ultima-reunion-del-ano-507904"
+   },
+   "summary": "Portafolio, citing Dane, reports that Colombia's annual inflation reached 6.62% in November, against 5.30% a year earlier, with a monthly change of 0.37%. Housing, water, electricity and gas contributed 0.26 percentage points to the monthly figure, and housing together with restaurants explained 0.33 of the 0.37 points. The Banco de la República board meets on December 18 to decide on its policy rate, currently 12.25%. In October, four directors voted to hold the rate and three proposed a 25 basis point increase.",
+   "actors": [
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Inflation above its 3% target adds to the information the board will weigh when deciding whether to hold or change the 12.25% rate."
+    },
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Per the article, the cost of living is rising faster than a year ago, with electricity up 11.15% and food up 8.27% over twelve months."
+    },
+    {
+     "name": "Restaurants and hotels",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Prices in the division rose 9.65% annually, which signals pricing pressure, but the source says nothing about its effect on demand or margins."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Banco de la República board decision on the policy rate at its December 18 meeting",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the central bank's official statement on whether the rate stays at 12.25% or changes."
+    },
+    {
+     "text": "Publication of the minutes of the December meeting, including the vote split among directors",
+     "due": "2026-12-23",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the vote breakdown with October's 4-3 split in favor of holding the rate."
+    }
+   ],
+   "unknowns": [
+    "Will the board hold the rate at 12.25% or raise it?",
+    "How much will El Niño affect food and regulated prices in the coming months?",
+    "Will analysts' inflation expectations for December 2026, last cited at 6.9%, be revised?"
+   ],
+   "tags": [
+    "Colombia",
+    "inflation",
+    "CPI",
+    "Banco de la República",
+    "interest rates",
+    "Dane"
+   ],
+   "es": {
+    "title": "Inflación anual en Colombia llega a 6,62 % en noviembre, según el Dane, antes de decisión del Banrep",
+    "summary": "Portafolio, citando al Dane, informa que la inflación anual en Colombia llegó a 6,62 % en noviembre, frente a 5,30 % un año antes, con una variación mensual de 0,37 %. Alojamiento, agua, electricidad, gas y otros combustibles aportó 0,26 puntos porcentuales al dato mensual, y alojamiento junto con restaurantes explicó 0,33 de los 0,37 puntos. La Junta del Banco de la República se reúne el 18 de diciembre para decidir sobre su tasa de política, hoy en 12,25 %. En octubre, cuatro directores votaron por mantenerla y tres propusieron subirla 25 puntos básicos.",
+    "actors": [
+     {
+      "name": "Banco de la República",
+      "reason": "Una inflación por encima de su meta de 3 % se suma a la información que la Junta evaluará al decidir si mantiene o modifica la tasa de 12,25 %."
+     },
+     {
+      "name": "Hogares colombianos",
+      "reason": "Según el artículo, el costo de vida crece a un ritmo mayor que un año atrás, con electricidad en 11,15 % y alimentos en 8,27 % en doce meses."
+     },
+     {
+      "name": "Restaurantes y hoteles",
+      "reason": "Los precios de la división subieron 9,65 % anual, lo que indica presión de precios, pero la fuente no dice nada sobre su efecto en la demanda o los márgenes."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Junta del Banco de la República sobre la tasa de política en su reunión del 18 de diciembre",
+      "note": "Revisar el comunicado oficial del banco central para ver si la tasa se mantiene en 12,25 % o cambia."
+     },
+     {
+      "text": "Publicación de las minutas de la reunión de diciembre, incluida la distribución de votos de los directores",
+      "note": "Comparar la distribución de votos con la división 4-3 de octubre a favor de mantener la tasa."
+     }
+    ],
+    "unknowns": [
+     "¿La Junta mantendrá la tasa en 12,25 % o la subirá?",
+     "¿Cuánto afectará el fenómeno de El Niño los precios de alimentos y regulados en los próximos meses?",
+     "¿Se revisarán las expectativas de inflación de los analistas para diciembre de 2026, que se citaron por última vez en 6,9 %?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
+   "title": "Colombia annual inflation rises to 6.62% in November, from 6.30% in October, DANE reports",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/inflacion-en-colombia-llego-al-662-anual-en-noviembre-y-supero-la-proyeccion-del-mercado/"
+   },
+   "summary": "Valora Analitik, citing DANE, reports that Colombia's annual inflation was 6.62% in November 2026, up from 6.30% in October and 5.30% in November 2025. Monthly CPI rose 0.37% and the January-November cumulative rate was 6.33%. Restaurants and hotels (9.65%), food and non-alcoholic beverages (8.27%), education (7.43%) and health (7.19%) ran above the national average. Housing, water, electricity, gas and other fuels contributed the most to the annual figure, at 1.94 percentage points. The headline says the result exceeded the market projection, but the text gives no forecast figure.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher annual price increases in food, restaurants, utilities and rent raise the cost of living and erode purchasing power."
+    },
+    {
+     "name": "Minimum wage negotiation for 2027",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source says inflation is one of the indicators considered in the talks, but it does not say how this figure will affect the outcome."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The inflation reading is relevant to interest rate policy, but the source text does not describe any decision linked to this figure."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Outcome of the minimum wage increase for 2027 and the inflation figures used in the negotiation",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements on the 2027 minimum wage and the data cited."
+    },
+    {
+     "text": "Next DANE monthly CPI release, to see whether annual inflation keeps rising from 6.62%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next DANE bulletin with the November annual rate of 6.62%."
+    },
+    {
+     "text": "Banco de la República's next communications on interest rates in light of the November reading",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the central bank's statements and minutes after this inflation release."
+    }
+   ],
+   "unknowns": [
+    "What was the specific market projection that the November figure exceeded?",
+    "Will the electricity and gas price increases seen in November persist in coming months?",
+    "How will the inflation figure influence the 2027 minimum wage decision and monetary policy?"
+   ],
+   "tags": [
+    "Colombia",
+    "inflation",
+    "CPI",
+    "DANE",
+    "minimum wage",
+    "cost of living"
+   ],
+   "es": {
+    "title": "La inflación anual en Colombia sube a 6,62 % en noviembre desde 6,30 % en octubre, según el DANE",
+    "summary": "Valora Analitik, citando al DANE, informa que la inflación anual en Colombia fue de 6,62 % en noviembre de 2026, frente a 6,30 % en octubre y 5,30 % en noviembre de 2025. El IPC mensual subió 0,37 % y el acumulado entre enero y noviembre fue de 6,33 %. Restaurantes y hoteles (9,65 %), alimentos y bebidas no alcohólicas (8,27 %), educación (7,43 %) y salud (7,19 %) superaron el promedio nacional. Alojamiento, agua, electricidad, gas y otros combustibles fue la división que más aportó a la cifra anual, con 1,94 puntos porcentuales. El titular indica que el resultado superó la proyección del mercado, pero el texto no entrega la cifra esperada.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Los mayores aumentos anuales de precios en alimentos, restaurantes, servicios públicos y arriendos elevan el costo de vida y reducen el poder adquisitivo."
+     },
+     {
+      "name": "Negociación del salario mínimo de 2027",
+      "reason": "La fuente indica que la inflación es uno de los indicadores que se tienen en cuenta en la concertación, pero no dice cómo influirá esta cifra en el resultado."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "El dato de inflación es relevante para la política de tasas de interés, pero el texto no describe ninguna decisión vinculada a esta cifra."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Resultado del aumento del salario mínimo para 2027 y las cifras de inflación usadas en la negociación",
+      "note": "Revisar los anuncios oficiales sobre el salario mínimo de 2027 y los datos citados."
+     },
+     {
+      "text": "Próximo reporte mensual del IPC del DANE, para ver si la inflación anual sigue subiendo desde 6,62 %",
+      "note": "Comparar el siguiente boletín del DANE con la tasa anual de noviembre de 6,62 %."
+     },
+     {
+      "text": "Próximas comunicaciones del Banco de la República sobre tasas de interés tras el dato de noviembre",
+      "note": "Revisar los comunicados y actas del banco central posteriores a este reporte de inflación."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál era la proyección específica del mercado que la cifra de noviembre superó?",
+     "¿Se mantendrán en los próximos meses los aumentos de precios de electricidad y gas vistos en noviembre?",
+     "¿Cómo influirá la cifra de inflación en la decisión sobre el salario mínimo de 2027 y en la política monetaria?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 72,
+  "after_filter": 29,
+  "sample": [
+   "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "Desbalance fiscal de Colombia amenaza la sostenibilidad de su calificación soberana, según",
+   "AI is changing the labor market — even if it’s not killing jobs",
+   "Acciones de la petrolera Parex en Bolsa de Colombia ya tienen fecha de inicio de negociaci",
+   "Inflación se mantiene al alza y presiona al Banco de la República antes de su última reuni",
+   "Inflación en Colombia llegó al 6,62 % anual en noviembre y superó la proyección del mercad",
+   "Renta variable podría superar a la renta fija en Colombia en 2027; Aval Asset Management r",
+   "Inversión privada y obras civiles sostendrán el crecimiento de la economía hasta 2028 en r"
+  ],
+  "dropped": {
+   "seen": 7,
+   "skip": 4,
+   "no_topic": 33,
+   "duplicate": 0
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Pacific Northwest refineries supply transportation fuel across the Wes"
+   ],
+   [
+    "B",
+    0,
+    "Galán logra aprobación de presupuesto de Bogotá para 2027 por $42,65 b"
+   ],
+   [
+    "B",
+    3,
+    "Inflación en Colombia llegó al 6,62 % anual en noviembre y superó la p"
+   ],
+   [
+    "B",
+    2,
+    "Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza "
+   ],
+   [
+    "B",
+    3,
+    "Renta variable podría superar a la renta fija en Colombia en 2027; Ava"
+   ]
+  ]
+ },
+ "duplicates_skipped": [],
+ "audit": [
+  {
+   "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
+   "title": "Markets price Fed hike this week; economists split on further tightening as jobs weaken",
+   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor, non-blocking: the Spanish title leaves out the English clause 'as jobs weaken'. It does not contradict the English but is less complete; consider adding 'ante el debilitamiento del empleo'.",
+     "Minor, non-blocking: the summary groups Slok with Kelly as opposing 'further hikes', but Slok also says hiking this week would be 'a mistake'. Consider making his position more precise."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T00:39:59.959881+00:00"
+  },
+  {
+   "id": "2026-12-08-moody-s-says-fiscal-imbalance-is-main-challenge-",
+   "title": "Moody's says fiscal imbalance is main challenge to Colombia's Baa3 sovereign rating",
+   "url": "https://www.valoraanalitik.com/desbalance-fiscal-de-colombia-amenaza-la-sostenibilidad-de-su-calificacion-soberana-segun-moodys/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor: the watch item's due date of 2026-12-18 is inferred from 'la próxima semana' relative to the 2026-12-08 publication. The source gives no specific date, so the note should mark it as an estimate.",
+     "Minor: the source gives the 60%-64% of GDP debt projection in passive voice ('Se proyecta'). The context implies it comes from Moody's analysis, but 'Moody's projects' is a slightly firmer attribution than the text states.",
+     "Minor: the Colombian government actor's reason credits 'institutional strength' to the government. The source credits Colombia's institutions and macroeconomic framework, not the government itself. Consider rewording to 'the country's institutional strength'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T00:40:55.555999+00:00"
+  },
+  {
+   "id": "2026-12-05-ai-is-shifting-us-hiring-and-tasks-without-mass-",
+   "title": "AI is shifting US hiring and tasks without mass job losses, analyses cited by CNBC show",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Actor 'Blue-collar and trade workers' (EN and ES): the reason cites the 0.3% growth in the 'least-exposed occupations' as evidence for blue-collar and trade workers. The source does not say these occupations are blue-collar or trade jobs; the ADP/Stanford figure and the blue-collar beneficiaries statement are separate claims. The favorable impact itself is supported by the source ('The beneficiaries have been the blue-collar workers who can build the infrastructure like data centers'), but the 0.3% figure should be removed from this reason or attributed only to 'least-exposed occupations'.",
+     "Actor 'Early-career and recent college graduates' (EN and ES): the 12% computer science enrollment decline concerns current students' choices, not graduates' job outcomes. Supporting evidence for this actor's adverse impact should rest on the source's statement that AI 'dampens demand for entry-level knowledge workers'. The enrollment figure could be reframed as a student response rather than evidence of harm to graduates."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-parex-resources-shares-to-begin-trading-on-bolsa",
+   "title": "Parex Resources shares to begin trading on Bolsa de Colombia on Dec. 9 under PXTCA",
+   "url": "https://www.valoraanalitik.com/acciones-parex-bolsa-colombia-fecha/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The actor 'Bolsa de Colombia' has the ticker 'BVC', but the source gives no ticker for the exchange. This is unsupported. After the integration into nuam, the exchange may also no longer be listed under that symbol. Leave the ticker empty or remove it.",
+     "The 'favorable' impact for Bolsa de Colombia is weakly supported. The source only says the market gains a new player and a dual listing not seen in 10 years. It says nothing about any benefit to the exchange itself. Consider changing the impact to 'undetermined' or tying the reason more closely to the source's wording."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-colombia-s-annual-inflation-hits-6-62-in-novembe",
+   "title": "Colombia's annual inflation hits 6.62% in November, Dane says, before central bank meeting",
+   "url": "https://www.portafolio.co/economia/finanzas/inflacion-se-mantiene-al-alza-y-presiona-al-banco-de-la-republica-antes-de-su-ultima-reunion-del-ano-507904",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The 'Restaurants and hoteles' / 'Restaurants and hotels' actor is labeled impact 'mixed', but the source gives no evidence of any positive or negative effect on the sector. The draft's own reason admits 'the source says nothing about its effect on demand or margins'. Asserting a mixed impact is therefore unsupported; it should be 'undetermined'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
+   "title": "Colombia annual inflation rises to 6.62% in November, from 6.30% in October, DANE reports",
+   "url": "https://www.valoraanalitik.com/inflacion-en-colombia-llego-al-662-anual-en-noviembre-y-supero-la-proyeccion-del-mercado/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T00:41:34.299912+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": [
+   {
+    "id": "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-",
+    "other": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
+    "why": "same indicator and period (pce m10)"
+   }
+  ]
+ },
+ "insight_checks": [
+  {
+   "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
+   "events": [
+    "fed_hike"
+   ],
+   "rounds": [
+    {
+     "claims": 19,
+     "unsupported": [
+      {
+       "text": "Más datos débiles o revisiones a la baja respaldarían una pausa.",
+       "why": "The Spanish specifies 'downward' revisions, which the English ('revisions') does not say."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 16,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-08-moody-s-says-fiscal-imbalance-is-main-challenge-",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "If the adjustment proves larger, debt may start to stabilize toward 2027.",
+       "why": "The source expects possible stabilization toward 2027 as its baseline. It does not tie 2027 stabilization to a larger adjustment, so this cause is invented."
+      },
+      {
+       "text": "Holders of Colombian government debt would watch the rating and interest burden.",
+       "why": "Neither the source nor the brief says anything about debt holders' behavior. This predicts what an actor will do."
+      },
+      {
+       "text": "A heavily reduced reform ... would add to [the concern].",
+       "why": "Moody's says passing the reform even in reduced form would be a positive signal. The source does not say a reduced reform would add to the concern."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 15,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 21,
+     "unsupported": [
+      {
+       "text": "If electricity and gas keep climbing ... housing costs remain the biggest contributor at 1.94 percentage points (ES: alojamiento seguiría siendo el mayor aporte, con 1,94 puntos porcentuales)",
+       "why": "Predicts that housing will stay the top contributor at the same 1.94 pp. The sources give only November's contribution, and this is not a general economic mechanism."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 17,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 12,
+   "review": 12
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}
