@@ -1,6 +1,228 @@
 {
  "briefs": [
   {
+   "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
+   "title": "MSCI Colcap ends week down 2.66% at 2,343.94 points, Valora Analitik reports",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/video-el-indice-msci-colcap-cae-266-en-su-acumulado-semanal/"
+   },
+   "summary": "The MSCI Colcap index of the Colombia Stock Exchange closed on December 4, 2026 at 2,343.94 points, a weekly change of -2.66%. Year to date the index is up 13.34%. Weekly traded volume was COP 1.19 trillion, up 53.90% from COP 776,438 million the previous week. The biggest weekly decliners were Banco de Bogotá (-7.14%), Grupo Aval preferred shares (-6.54%), Grupo Éxito (-6.33%), Pei (-6.23%) and Ecopetrol (-6.08%), while Grupo Aval ordinary shares rose 5.85%.",
+   "actors": [
+    {
+     "name": "Banco de Bogotá",
+     "ticker": "BOGOTA",
+     "impact": "adverse",
+     "reason": "Its shares were the weakest in the index for the week, falling 7.14%."
+    },
+    {
+     "name": "Grupo Aval preferred shares",
+     "ticker": "PFAVAL",
+     "impact": "adverse",
+     "reason": "The preferred shares fell 6.54% over the week, the second-largest decline in the index."
+    },
+    {
+     "name": "Ecopetrol",
+     "ticker": "ECOPETROL",
+     "impact": "adverse",
+     "reason": "Its shares fell 6.08% over the week, among the five biggest decliners in the index."
+    },
+    {
+     "name": "Grupo Aval ordinary shares",
+     "ticker": "GRUPOAVAL",
+     "impact": "favorable",
+     "reason": "The ordinary shares rose 5.85% and were the best performer of the week, against the index's decline."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the MSCI Colcap holds above the 2,240-point weekly support level cited by Valora Analitik's technical analysis.",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next weekly close published by Valora Analitik or the Colombia Stock Exchange with the 2,240-point level."
+    },
+    {
+     "text": "Whether weekly traded volume stays near the COP 1.19 trillion recorded this week.",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next weekly volume figure in Valora Analitik's weekly index summary."
+    },
+    {
+     "text": "Whether the five biggest weekly decliners recover in the following week.",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next weekly changes for Banco de Bogotá, PFAval, Éxito, Pei and Ecopetrol."
+    }
+   ],
+   "unknowns": [
+    "What drove the weekly decline in the index and in the five biggest decliners?",
+    "What explains the 53.90% rise in weekly traded volume?",
+    "Why did Grupo Aval ordinary shares rise while the preferred shares fell?"
+   ],
+   "tags": [
+    "MSCI Colcap",
+    "Bolsa de Valores de Colombia",
+    "Ecopetrol",
+    "Grupo Aval",
+    "weekly performance",
+    "equities"
+   ],
+   "es": {
+    "title": "MSCI Colcap cierra la semana con caída de 2,66 % en 2.343,94 puntos, según Valora Analitik",
+    "summary": "El índice MSCI Colcap de la Bolsa de Valores de Colombia cerró el 4 de diciembre de 2026 en 2.343,94 puntos, con una variación semanal de –2,66 %. En lo corrido del año el índice acumula una variación positiva de 13,34 %. El volumen semanal negociado fue de $1,19 billones, un alza de 53,90 % frente a $776.438 millones de la semana anterior. Las mayores caídas semanales fueron Banco de Bogotá (–7,14 %), Grupo Aval preferencial (–6,54 %), Grupo Éxito (–6,33 %), Pei (–6,23 %) y Ecopetrol (–6,08 %), mientras que Grupo Aval ordinaria subió 5,85 %.",
+    "actors": [
+     {
+      "name": "Banco de Bogotá",
+      "reason": "Sus acciones fueron las de peor desempeño del índice en la semana, con una caída de 7,14 %."
+     },
+     {
+      "name": "Grupo Aval preferencial",
+      "reason": "Las acciones preferenciales cayeron 6,54 % en la semana, la segunda mayor baja del índice."
+     },
+     {
+      "name": "Ecopetrol",
+      "reason": "Sus acciones cayeron 6,08 % en la semana, entre las cinco mayores bajas del índice."
+     },
+     {
+      "name": "Grupo Aval ordinaria",
+      "reason": "Las acciones ordinarias subieron 5,85 % y fueron las de mejor desempeño de la semana, frente a la caída del índice."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el MSCI Colcap se mantiene por encima del nivel de soporte semanal de 2.240 puntos citado en el análisis técnico de Valora Analitik.",
+      "note": "Comparar el próximo cierre semanal publicado por Valora Analitik o la Bolsa de Valores de Colombia con el nivel de 2.240 puntos."
+     },
+     {
+      "text": "Si el volumen semanal negociado se mantiene cerca de los $1,19 billones registrados esta semana.",
+      "note": "Revisar la cifra de volumen semanal en el próximo resumen semanal del índice de Valora Analitik."
+     },
+     {
+      "text": "Si las cinco acciones con mayores caídas semanales se recuperan en la semana siguiente.",
+      "note": "Comparar las próximas variaciones semanales de Banco de Bogotá, PFAval, Éxito, Pei y Ecopetrol."
+     }
+    ],
+    "unknowns": [
+     "¿Qué explicó la caída semanal del índice y de las cinco acciones con mayores bajas?",
+     "¿Qué explica el aumento de 53,90 % en el volumen semanal negociado?",
+     "¿Por qué subieron las acciones ordinarias de Grupo Aval mientras las preferenciales cayeron?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f",
+   "title": "nuam's nine-month net profit and EBITDA exceed full-year 2025 levels, company reports",
+   "category": "Earnings",
+   "region": "Colombia / Chile / Peru",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/utilidad-nuam-septiembre-avance-integracion/"
+   },
+   "summary": "nuam, the holding that integrates the stock exchanges of Colombia, Chile and Peru, reported Q3 2026 operating revenue of CLP 48,780 million (US$52.34 million), up 27.6% year on year. Q3 EBITDA rose 40.8% to CLP 23,680 million and net profit rose 20.1% to CLP 13,010 million. For January-September, revenue was CLP 133,200 million (up 22%), EBITDA CLP 64,600 million (up 35%) and net profit CLP 35,100 million (up 33%), with EBITDA and net profit above full-year 2025. The company also reported integration progress, including a regulatory framework for a Central Counterparty Clearing House expected to start operating in Q1 2028, and planned integration capex of US$45.3 million for 2024-2027.",
+   "actors": [
+    {
+     "name": "nuam",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher revenue, EBITDA and net profit year on year, as reported by the company."
+    },
+    {
+     "name": "Deceval and Cavali (custody)",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Assets under custody reached US$440,000 million, up 39% year on year, per the report."
+    },
+    {
+     "name": "Market participants in Colombia, Chile and Peru",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The integration, starting with equities, and the planned clearing house may change market infrastructure, but the source gives no cost or benefit detail."
+    }
+   ],
+   "watch": [
+    {
+     "text": "nuam's full-year 2026 results, to see whether the nine-month growth rates hold",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the company's next earnings release and compare with the figures reported for January-September."
+    },
+    {
+     "text": "Progress on the Central Counterparty Clearing House, which is expected to start operating in Q1 2028",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review regulatory and company announcements on the clearing house timeline."
+    },
+    {
+     "text": "Start of operations of the integrated equity market, the first market to enter the integration",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for nuam announcements giving the date and scope of the equity integration."
+    }
+   ],
+   "unknowns": [
+    "How much of the growth in peso and dollar results comes from exchange-rate effects rather than activity?",
+    "When will the integrated equity market start operating?",
+    "How much of the US$45.3 million integration capex has already been spent?"
+   ],
+   "tags": [
+    "nuam",
+    "earnings",
+    "Colombia",
+    "Chile",
+    "Peru",
+    "market integration"
+   ],
+   "es": {
+    "title": "Utilidad neta y Ebitda de nuam a septiembre superan los de todo 2025, según la compañía",
+    "summary": "nuam, la holding que integra las bolsas de Colombia, Chile y Perú, reportó ingresos operacionales de 48.780 millones de pesos chilenos (US$52,34 millones) en el tercer trimestre de 2026, un aumento de 27,6 % interanual. El Ebitda del trimestre subió 40,8 %, hasta 23.680 millones de pesos chilenos, y la utilidad neta subió 20,1 %, hasta 13.010 millones. Entre enero y septiembre, los ingresos fueron de 133.200 millones de pesos chilenos (+22 %), el Ebitda de 64.600 millones (+35 %) y la utilidad neta de 35.100 millones (+33 %), con Ebitda y utilidad neta por encima de todo 2025. La compañía también reportó avances en la integración, entre ellos un marco regulatorio para una Cámara de Contrapartida Central con entrada en operación prevista para el primer trimestre de 2028, y un Capex de integración de US$45,3 millones entre 2024 y 2027.",
+    "actors": [
+     {
+      "name": "nuam",
+      "reason": "Mayores ingresos, Ebitda y utilidad neta frente al año anterior, según lo reportado por la compañía."
+     },
+     {
+      "name": "Deceval y Cavali (custodia)",
+      "reason": "Los activos bajo custodia llegaron a US$440.000 millones, un 39 % más interanual, según el reporte."
+     },
+     {
+      "name": "Participantes de mercado en Colombia, Chile y Perú",
+      "reason": "La integración, que comenzará por renta variable, y la cámara de contrapartida prevista podrían cambiar la infraestructura de mercado, pero la fuente no detalla costos ni beneficios."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Resultados de nuam de todo 2026, para ver si se mantienen las tasas de crecimiento de los nueve meses",
+      "note": "Revisar el próximo reporte de resultados de la compañía y compararlo con las cifras de enero a septiembre."
+     },
+     {
+      "text": "Avance de la Cámara de Contrapartida Central, cuya entrada en operación está prevista para el primer trimestre de 2028",
+      "note": "Revisar anuncios regulatorios y de la compañía sobre el cronograma de la cámara."
+     },
+     {
+      "text": "Inicio de operación del mercado de renta variable integrado, el primero en entrar en la integración",
+      "note": "Buscar anuncios de nuam con la fecha y el alcance de la integración de renta variable."
+     }
+    ],
+    "unknowns": [
+     "¿Qué parte del crecimiento en los resultados en pesos y en dólares se debe a efectos cambiarios y no a la actividad?",
+     "¿Cuándo comenzará a operar el mercado de renta variable integrado?",
+     "¿Cuánto de los US$45,3 millones de Capex de integración ya se ha ejecutado?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
    "title": "Colombia annual inflation rises to 6.62% in November, from 6.30% in October, DANE reports",
    "category": "Macro data",
@@ -3691,7 +3913,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-08T00:41:34.405742+00:00",
+ "updatedAt": "2026-12-08T06:27:37.445794+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4549,6 +4771,54 @@
     "first": {
      "h": "Escenarios",
      "p": "Si la electricidad y el gas, que subieron 4,01 % y 3,21 % en el mes, dejan de aumentar, el ritmo mensual tiende a enfriarse y la tasa anual podría dejar de subir. Si esos aumentos continúan, los costos de vivienda tienden a seguir empujando la cifra anual. La fuente no indica cuál camino es más probable."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
+  },
+  "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f": {
+   "tease": "nuam reports that January-September EBITDA of CLP 64,600 million and net profit of CLP 35,100 million are already above full-year 2025. Third-quarter revenue rose 27.6%. In dollars, nine-month revenue grew 28.1%, but only 13.3% when exchange-rate effects are excluded, so part of the headline growth reflects currency moves.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If market activity keeps rising, as with the 23% rise in fixed-income trading and the 39% rise in assets under custody, nuam's growth rates tend to hold. If much of the gain came from exchange rates, reported growth tends to slow once currencies stop helping, moving closer to the 13.3% figure that excludes currency effects."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [],
+   "checked": 17,
+   "es": {
+    "tease": "nuam reporta que el Ebitda de enero a septiembre, de 64.600 millones de pesos chilenos, y la utilidad neta, de 35.100 millones, ya superan los de todo 2025. Los ingresos del tercer trimestre subieron 27,6 %. En dólares, los ingresos de nueve meses crecieron 28,1 %, pero solo 13,3 % sin el efecto cambiario, así que parte del crecimiento se explica por el tipo de cambio.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la actividad del mercado sigue subiendo, como el aumento de 23 % en la negociación de renta fija y el de 39 % en los activos bajo custodia, las tasas de crecimiento de nuam tienden a sostenerse. Si buena parte del avance vino del tipo de cambio, el crecimiento reportado tiende a moderarse cuando las monedas dejen de ayudar, acercándose al 13,3 % sin efecto cambiario."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
+  },
+  "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin": {
+   "tease": "The MSCI Colcap closed the week at 2,343.94 points, down 2.66%, though it is still up 13.34% for the year. Weekly traded volume rose 53.90% to COP 1.19 trillion, from COP 776,438 million the week before. Several large names fell more than 6%, but the source does not say what caused the drop.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the index stays above the 2,240-point weekly support cited by Valora Analitik, the fall tends to look like a pause within a still-positive year. If it closes below that level, the technical picture tends to look weaker. If volume stays near COP 1.19 trillion, the move tends to carry more weight than a thin-trading pullback."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [],
+   "checked": 30,
+   "es": {
+    "tease": "El MSCI Colcap cerró la semana en 2.343,94 puntos, con una caída de 2,66 %, aunque en el año sigue con un alza de 13,34 %. El volumen semanal negociado subió 53,90 %, hasta $1,19 billones, desde $776.438 millones la semana anterior. Varias acciones grandes cayeron más de 6 %, pero la fuente no explica la causa de la baja.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el índice se mantiene por encima del soporte semanal de 2.240 puntos citado por Valora Analitik, la caída tiende a verse como una pausa dentro de un año aún positivo. Si cierra por debajo de ese nivel, el panorama técnico tiende a verse más débil. Si el volumen se mantiene cerca de $1,19 billones, el movimiento tiende a pesar más que un retroceso con poca negociación."
     },
     "parts": [
      "Quién lo siente primero",

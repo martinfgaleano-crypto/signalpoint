@@ -30,3 +30,19 @@ CNBC reports that markets have fully priced a quarter-point rate increase when t
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f-es.png
+
+Utilidad neta y Ebitda de nuam a septiembre superan los de todo 2025, según la compañía
+
+nuam, la holding que integra las bolsas de Colombia, Chile y Perú, reportó ingresos operacionales de 48.780 millones de pesos chilenos (US$52,34 millones) en el tercer trimestre de 2026, un aumento de 27,6 % interanual.
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f-en.png
+
+nuam's nine-month net profit and EBITDA exceed full-year 2025 levels, company reports
+
+nuam, the holding that integrates the stock exchanges of Colombia, Chile and Peru, reported Q3 2026 operating revenue of CLP 48,780 million (US$52.34 million), up 27.6% year on year.
+
+Not investment advice. #markets #investing #economy
+

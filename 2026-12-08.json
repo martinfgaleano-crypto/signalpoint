@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T00:36:07.373562+00:00",
+ "generatedAt": "2026-12-08T06:23:38.357218+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
-  "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
+  "Federal Reserve": "error: <HTTPError 404: 'Not Found'>",
   "US Energy Information Administration": "1 (first date: Mon, 7 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-07 23:30:00)",
-  "Portafolio": "10 (first date: 2026-12-07T18:53:38-05:00)",
+  "Valora Analitik": "50 (first date: 2026-12-08 01:40:00)",
+  "Portafolio": "10 (first date: 2026-12-07T20:18:24-05:00)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Wed, 02 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "2 (first date: Mon, 07 Dec 2026 12:58:00 -0500)",
@@ -649,26 +649,594 @@
      "¿Cómo influirá la cifra de inflación en la decisión sobre el salario mínimo de 2027 y en la política monetaria?"
     ]
    }
+  },
+  {
+   "id": "2026-12-07-aval-casa-de-bolsa-sets-2027-msci-colcap-target-",
+   "title": "Aval Casa de Bolsa sets 2027 MSCI Colcap target of 2,751.26 and picks four Colombian stocks",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/aval-asset-acciones-recomendadas-2027/"
+   },
+   "summary": "Aval Casa de Bolsa, part of Aval Asset Management, published its Top Picks 2027 report with four Colombian stocks. It set a target of 2,751.26 points for the MSCI Colcap at end-2027, 13.7% above the 2,419.10 recorded on Nov. 30, 2026. It estimates a dividend return of 5.9% and a total expected return of 19.6%, versus an average 12.92% on the fixed-rate TES it uses as a benchmark. The picks are Grupo Energía Bogotá (30% weight), Grupo Sura preferred shares (30%), Ecopetrol (25%) and Pei (15%).",
+   "actors": [
+    {
+     "name": "Grupo Energía Bogotá (GEB)",
+     "ticker": "GEB",
+     "impact": "mixed",
+     "reason": "Aval cites regulated, predictable revenue, a 9.1% estimated dividend return and a possible NYSE listing, but also possible further Air-e losses and net debt above four times Ebitda."
+    },
+    {
+     "name": "Grupo Sura (preferred shares)",
+     "ticker": "PFGRUPSURA",
+     "impact": "mixed",
+     "reason": "The firm points to the ongoing buyback, a 27% discount to the ordinary share and possible AUM growth, but flags pension and insurance regulation, credit-cycle risk at Cibest and sticky inflation and rates."
+    },
+    {
+     "name": "Ecopetrol",
+     "ticker": "ECOPETROL",
+     "impact": "mixed",
+     "reason": "Aval highlights the Q3 2026 recovery and renewed exploration, but says a Brent price below US$70 per barrel would pressure cash and dividends."
+    },
+    {
+     "name": "Pei (real estate vehicle)",
+     "ticker": "PEI",
+     "impact": "mixed",
+     "reason": "Expected rate cuts would lower financial costs because 68% of its debt is CPI-linked, but a possible issuance for the Terranum acquisition would dilute holders by 9.3% and raise LTV."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether GEB shares begin trading on the New York Stock Exchange in the first half of 2027, as Aval mentions as a possible factor.",
+     "due": "2027-06-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check GEB announcements and NYSE listings."
+    },
+    {
+     "text": "Level of the MSCI Colcap at the close of 2027 compared with Aval's 2,751.26-point target.",
+     "due": "2027-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official Bolsa de Colombia closing level with the target."
+    },
+    {
+     "text": "Whether Pei issues about 5.15 million units to pay for the Terranum acquisition, and the resulting LTV.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Pei material-event filings and manager reports."
+    }
+   ],
+   "unknowns": [
+    "What methodology and assumptions underlie the 2,751.26-point Colcap target and the dividend estimates?",
+    "How will interest rates, inflation, fiscal policy and oil prices evolve, given that the scenario is conditioned on them?",
+    "Will the Pei issuance for Terranum go ahead, and will 2026 divestments be repeated to sustain dividends?"
+   ],
+   "tags": [
+    "Colcap",
+    "Aval Casa de Bolsa",
+    "Top Picks 2027",
+    "Ecopetrol",
+    "Grupo Sura",
+    "GEB"
+   ],
+   "es": {
+    "title": "Aval Casa de Bolsa fija meta de 2.751,26 puntos para el MSCI Colcap en 2027 y elige cuatro acciones",
+    "summary": "Aval Casa de Bolsa, parte de Aval Asset Management, publicó su informe Top Picks 2027 con cuatro acciones colombianas. Fijó una meta de 2.751,26 puntos para el MSCI Colcap al cierre de 2027, 13,7 % por encima de los 2.419,10 registrados el 30 de noviembre de 2026. Estima un retorno por dividendos de 5,9 % y un retorno total esperado de 19,6 %, frente a una tasa media de 12,92 % de los TES de tasa fija que usa como referencia. Las selecciones son Grupo Energía Bogotá (30 % del portafolio), la acción preferencial de Grupo Sura (30 %), Ecopetrol (25 %) y Pei (15 %).",
+    "actors": [
+     {
+      "name": "Grupo Energía Bogotá (GEB)",
+      "reason": "Aval destaca ingresos regulados y predecibles, un retorno por dividendos estimado de 9,1 % y una posible cotización en Nueva York, pero también posibles pérdidas adicionales en Air-e y deuda neta superior a cuatro veces el Ebitda."
+     },
+     {
+      "name": "Grupo Sura (acción preferencial)",
+      "reason": "La firma señala la recompra en curso, el descuento de 27 % frente a la acción ordinaria y el posible crecimiento de los AUM, pero advierte riesgos regulatorios en pensiones y seguros, del ciclo de crédito en Cibest y de una inflación y tasas difíciles de reducir."
+     },
+     {
+      "name": "Ecopetrol",
+      "reason": "Aval resalta la recuperación del tercer trimestre de 2026 y la reactivación de la exploración, pero indica que un Brent por debajo de US$70 por barril presionaría la caja y los dividendos."
+     },
+     {
+      "name": "Pei (vehículo inmobiliario)",
+      "reason": "Los recortes de tasas previstos reducirían los gastos financieros porque 68 % de su deuda está atada al IPC, pero una posible emisión para la compra de Terranum diluiría a los inversionistas en 9,3 % y subiría el LTV."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las acciones de GEB empiezan a cotizar en la Bolsa de Nueva York en el primer semestre de 2027, como menciona Aval entre los posibles factores.",
+      "note": "Revisar los comunicados de GEB y los listados de la NYSE."
+     },
+     {
+      "text": "Nivel del MSCI Colcap al cierre de 2027 frente a la meta de 2.751,26 puntos de Aval.",
+      "note": "Comparar el cierre oficial de la Bolsa de Colombia con la meta."
+     },
+     {
+      "text": "Si Pei emite cerca de 5,15 millones de títulos para pagar la adquisición de Terranum y cuál sería el LTV resultante.",
+      "note": "Revisar la información relevante de Pei y los informes del administrador."
+     }
+    ],
+    "unknowns": [
+     "¿Qué metodología y supuestos sustentan la meta de 2.751,26 puntos del Colcap y las estimaciones de dividendos?",
+     "¿Cómo evolucionarán las tasas de interés, la inflación, la política fiscal y el petróleo, de los que depende el escenario?",
+     "¿Se concretará la emisión de Pei para Terranum y se repetirán las desinversiones de 2026 para sostener los dividendos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-bbva-research-projects-colombia-gdp-growth-of-2-",
+   "title": "BBVA Research projects Colombia GDP growth of 2.2% in 2026, 2.1% in 2027 and 3% in 2028",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/inversion-privada-y-obras-civiles-sostendran-el-crecimiento-de-la-economia-hasta-2028-en-reemplazo-del-gasto-publico/"
+   },
+   "summary": "BBVA Research's Situación Colombia report projects GDP growth of 2.2% in 2026, 2.1% in 2027 and 3% in 2028, after 2.6% in 2025. It expects fixed investment to grow 5.3% in 2026, 7.2% in 2027 and 6.9% in 2028, while public consumption growth slows to 1.8% in 2027 from 8.5% in 2026. BBVA Research forecasts inflation ending 2026 at 7%, peaking at 7.35% in April 2027, and expects the central bank to hold its policy rate at 12.25% until September 2027. Year-on-year growth was 0.5% in the third quarter of 2026, and a rebound to 2.5% is expected for the fourth quarter.",
+   "actors": [
+    {
+     "name": "Construction sector",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "BBVA Research expects construction to grow 8.9% in 2027, driven by reconstruction after the 10 August 2026 earthquake and projects promoted at the Milagro Weeks."
+    },
+    {
+     "name": "National government (fiscal accounts)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The 2027 Budget shows a deficit of 9.4% of GDP without adjustments, and BBVA Research's base case assumes an effective fiscal adjustment of 1.9% of GDP in 2027."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "BBVA Research expects it to hold the policy rate at 12.25% until September 2027 because of food and utility price pressures, with gradual cuts afterwards."
+    },
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Private consumption is projected to grow 2.6% in 2026 and 2027, but El Niño-related price shocks are seen as the main risk in the first half of 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Official GDP data for the fourth quarter of 2026 against the 2.5% rebound that BBVA Research anticipates.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the figure published by the national statistics office (DANE) with the 2.5% projection."
+    },
+    {
+     "text": "Monthly inflation readings through April 2027 against the projected 7.35% peak.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's monthly CPI releases for the annual inflation rate in April 2027."
+    },
+    {
+     "text": "Banco de la República policy rate decisions through September 2027, when BBVA Research expects cuts to begin.",
+     "due": "2027-09-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the central bank's rate decisions and statements against the 12.25% hold scenario."
+    }
+   ],
+   "unknowns": [
+    "Will the planned projects, valued at US$60,859 million, become effective investment at the pace BBVA Research assumes?",
+    "Will the government deliver the fiscal adjustment of 1.9% of GDP in 2027 that the base case assumes?",
+    "How strong will El Niño's effect on food and energy prices be in the first half of 2027?"
+   ],
+   "tags": [
+    "Colombia",
+    "GDP",
+    "BBVA Research",
+    "inflation",
+    "fiscal adjustment",
+    "investment"
+   ],
+   "es": {
+    "title": "BBVA Research proyecta que el PIB de Colombia crezca 2,2 % en 2026, 2,1 % en 2027 y 3 % en 2028",
+    "summary": "El informe Situación Colombia de BBVA Research proyecta un crecimiento del PIB de 2,2 % en 2026, 2,1 % en 2027 y 3 % en 2028, tras 2,6 % en 2025. Espera que la inversión fija crezca 5,3 % en 2026, 7,2 % en 2027 y 6,9 % en 2028, mientras el consumo público pasa de crecer 8,5 % en 2026 a 1,8 % en 2027. BBVA Research prevé que la inflación cierre 2026 en 7 %, con un pico de 7,35 % en abril de 2027, y que el Banco de la República mantenga su tasa de política en 12,25 % hasta septiembre de 2027. La variación anual fue de 0,5 % en el tercer trimestre de 2026 y se anticipa un repunte a 2,5 % en el cuarto.",
+    "actors": [
+     {
+      "name": "Sector de la construcción",
+      "reason": "BBVA Research espera que la construcción crezca 8,9 % en 2027, impulsada por la reconstrucción tras el sismo del 10 de agosto de 2026 y los proyectos promovidos en las Milagro Weeks."
+     },
+     {
+      "name": "Gobierno nacional (cuentas fiscales)",
+      "reason": "El Presupuesto de 2027 refleja un déficit de 9,4 % del PIB sin ajustes, y el escenario base de BBVA Research supone un ajuste fiscal efectivo de 1,9 % del PIB en 2027."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "BBVA Research espera que mantenga la tasa de política en 12,25 % hasta septiembre de 2027 por las presiones de alimentos y servicios públicos, con recortes graduales después."
+     },
+     {
+      "name": "Hogares colombianos",
+      "reason": "Se proyecta que el consumo privado crezca 2,6 % en 2026 y 2027, pero los choques de precios asociados a El Niño son el principal riesgo en el primer semestre de 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cifras oficiales del PIB del cuarto trimestre de 2026 frente al repunte de 2,5 % que anticipa BBVA Research.",
+      "note": "Comparar el dato publicado por el DANE con la proyección de 2,5 %."
+     },
+     {
+      "text": "Lecturas mensuales de inflación hasta abril de 2027 frente al pico proyectado de 7,35 %.",
+      "note": "Revisar las publicaciones mensuales del IPC del DANE para la inflación anual de abril de 2027."
+     },
+     {
+      "text": "Decisiones de tasa del Banco de la República hasta septiembre de 2027, cuando BBVA Research espera que comiencen los recortes.",
+      "note": "Revisar las decisiones y comunicados del banco central frente al escenario de tasa estable en 12,25 %."
+     }
+    ],
+    "unknowns": [
+     "¿Los proyectos previstos, por US$60.859 millones, se convertirán en inversión efectiva al ritmo que supone BBVA Research?",
+     "¿Logrará el Gobierno el ajuste fiscal de 1,9 % del PIB en 2027 que supone el escenario base?",
+     "¿Qué tan fuerte será el efecto de El Niño sobre los precios de alimentos y energía en el primer semestre de 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f",
+   "title": "nuam's nine-month net profit and EBITDA exceed full-year 2025 levels, company reports",
+   "category": "Earnings",
+   "region": "Colombia / Chile / Peru",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/utilidad-nuam-septiembre-avance-integracion/"
+   },
+   "summary": "nuam, the holding that integrates the stock exchanges of Colombia, Chile and Peru, reported Q3 2026 operating revenue of CLP 48,780 million (US$52.34 million), up 27.6% year on year. Q3 EBITDA rose 40.8% to CLP 23,680 million and net profit rose 20.1% to CLP 13,010 million. For January-September, revenue was CLP 133,200 million (up 22%), EBITDA CLP 64,600 million (up 35%) and net profit CLP 35,100 million (up 33%), with EBITDA and net profit above full-year 2025. The company also reported integration progress, including a regulatory framework for a Central Counterparty Clearing House expected to start operating in Q1 2028, and planned integration capex of US$45.3 million for 2024-2027.",
+   "actors": [
+    {
+     "name": "nuam",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher revenue, EBITDA and net profit year on year, as reported by the company."
+    },
+    {
+     "name": "Deceval and Cavali (custody)",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Assets under custody reached US$440,000 million, up 39% year on year, per the report."
+    },
+    {
+     "name": "Market participants in Colombia, Chile and Peru",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The integration, starting with equities, and the planned clearing house may change market infrastructure, but the source gives no cost or benefit detail."
+    }
+   ],
+   "watch": [
+    {
+     "text": "nuam's full-year 2026 results, to see whether the nine-month growth rates hold",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the company's next earnings release and compare with the figures reported for January-September."
+    },
+    {
+     "text": "Progress on the Central Counterparty Clearing House, which is expected to start operating in Q1 2028",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review regulatory and company announcements on the clearing house timeline."
+    },
+    {
+     "text": "Start of operations of the integrated equity market, the first market to enter the integration",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for nuam announcements giving the date and scope of the equity integration."
+    }
+   ],
+   "unknowns": [
+    "How much of the growth in peso and dollar results comes from exchange-rate effects rather than activity?",
+    "When will the integrated equity market start operating?",
+    "How much of the US$45.3 million integration capex has already been spent?"
+   ],
+   "tags": [
+    "nuam",
+    "earnings",
+    "Colombia",
+    "Chile",
+    "Peru",
+    "market integration"
+   ],
+   "es": {
+    "title": "Utilidad neta y Ebitda de nuam a septiembre superan los de todo 2025, según la compañía",
+    "summary": "nuam, la holding que integra las bolsas de Colombia, Chile y Perú, reportó ingresos operacionales de 48.780 millones de pesos chilenos (US$52,34 millones) en el tercer trimestre de 2026, un aumento de 27,6 % interanual. El Ebitda del trimestre subió 40,8 %, hasta 23.680 millones de pesos chilenos, y la utilidad neta subió 20,1 %, hasta 13.010 millones. Entre enero y septiembre, los ingresos fueron de 133.200 millones de pesos chilenos (+22 %), el Ebitda de 64.600 millones (+35 %) y la utilidad neta de 35.100 millones (+33 %), con Ebitda y utilidad neta por encima de todo 2025. La compañía también reportó avances en la integración, entre ellos un marco regulatorio para una Cámara de Contrapartida Central con entrada en operación prevista para el primer trimestre de 2028, y un Capex de integración de US$45,3 millones entre 2024 y 2027.",
+    "actors": [
+     {
+      "name": "nuam",
+      "reason": "Mayores ingresos, Ebitda y utilidad neta frente al año anterior, según lo reportado por la compañía."
+     },
+     {
+      "name": "Deceval y Cavali (custodia)",
+      "reason": "Los activos bajo custodia llegaron a US$440.000 millones, un 39 % más interanual, según el reporte."
+     },
+     {
+      "name": "Participantes de mercado en Colombia, Chile y Perú",
+      "reason": "La integración, que comenzará por renta variable, y la cámara de contrapartida prevista podrían cambiar la infraestructura de mercado, pero la fuente no detalla costos ni beneficios."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Resultados de nuam de todo 2026, para ver si se mantienen las tasas de crecimiento de los nueve meses",
+      "note": "Revisar el próximo reporte de resultados de la compañía y compararlo con las cifras de enero a septiembre."
+     },
+     {
+      "text": "Avance de la Cámara de Contrapartida Central, cuya entrada en operación está prevista para el primer trimestre de 2028",
+      "note": "Revisar anuncios regulatorios y de la compañía sobre el cronograma de la cámara."
+     },
+     {
+      "text": "Inicio de operación del mercado de renta variable integrado, el primero en entrar en la integración",
+      "note": "Buscar anuncios de nuam con la fecha y el alcance de la integración de renta variable."
+     }
+    ],
+    "unknowns": [
+     "¿Qué parte del crecimiento en los resultados en pesos y en dólares se debe a efectos cambiarios y no a la actividad?",
+     "¿Cuándo comenzará a operar el mercado de renta variable integrado?",
+     "¿Cuánto de los US$45,3 millones de Capex de integración ya se ha ejecutado?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-dollar-opens-at-cop-3-490-in-colombia-below-3-50",
+   "title": "Dollar opens at COP 3,490 in Colombia, below 3,500, ahead of November inflation data",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-abre-a-la-baja-y-no-alcanza-los-3-500-a-la-espera-del-dato-de-inflacion-en-colombia/"
+   },
+   "summary": "The dollar opened at COP 3,490 in Colombia, COP 10 below Friday's close of COP 3,500 and COP 33.12 below the official TRM of COP 3,523.12. Brent rose 0.90% to about US$92.42 a barrel and WTI rose 0.60% to US$83.67, after reports of attacks on tankers near Fujairah in the United Arab Emirates. DANE is due to publish November CPI today, with analyst consensus at about 6.5% annual inflation. A 25-basis-point Fed hike is widely expected at the Dec. 8-9 meeting, after US employers cut 6,000 jobs in November.",
+   "actors": [
+    {
+     "name": "Colombian peso (COP)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Higher oil and softer US jobs data favor the peso, but tech-sector risk aversion and an expected Fed hike limit its room to appreciate, according to Acciones & Valores."
+    },
+    {
+     "name": "Ecopetrol",
+     "ticker": "EC",
+     "impact": "favorable",
+     "reason": "Brent rising to about US$92.42 on Middle East supply worries can raise revenue for an oil exporter, though the source does not discuss the company."
+    },
+    {
+     "name": "Minimum wage negotiators (2027)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The November CPI figure is described as a key input for the 2027 minimum wage talks, but the outcome depends on the actual data."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DANE's November CPI release versus the roughly 6.5% annual consensus",
+     "due": "2026-12-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the DANE figure with the consensus cited by Valora Analitik."
+    },
+    {
+     "text": "US Federal Reserve decision at the Dec. 8-9 meeting, with a 25-basis-point hike widely expected",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official statement after the meeting."
+    },
+    {
+     "text": "Minimum wage concertation commission meeting to present official proposals",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check press coverage of the commission's proposals."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar stay within the COP 3,450-3,560 range projected by Acciones & Valores?",
+    "Will November CPI come in near the roughly 6.5% consensus?",
+    "Will tanker-attack reports near Fujairah lead to lasting supply disruptions?"
+   ],
+   "tags": [
+    "USD/COP",
+    "TRM",
+    "Colombia CPI",
+    "Brent",
+    "Fed",
+    "minimum wage"
+   ],
+   "es": {
+    "title": "Dólar abre en $3.490 en Colombia, bajo los $3.500, a la espera del dato de inflación de noviembre",
+    "summary": "El dólar abrió en $3.490 en Colombia, $10 por debajo del cierre del viernes ($3.500) y $33,12 por debajo de la TRM de $3.523,12. El Brent subió 0,90 % hasta cerca de US$92,42 por barril y el WTI avanzó 0,60 % hasta US$83,67, tras reportes de ataques a buques petroleros cerca de Fujairah, en Emiratos Árabes Unidos. El DANE publicará hoy el IPC de noviembre, con un consenso de analistas de cerca de 6,5 % de inflación anual. Se descuenta ampliamente un alza de 25 puntos básicos de la Fed en su reunión del 8 y 9 de diciembre, tras conocerse que los empleadores estadounidenses redujeron sus nóminas en 6.000 puestos en noviembre.",
+    "actors": [
+     {
+      "name": "Peso colombiano (COP)",
+      "reason": "El petróleo al alza y los datos laborales más débiles de EE. UU. lo favorecen, pero la aversión al riesgo tecnológico y el alza esperada de la Fed limitan su espacio de apreciación, según Acciones & Valores."
+     },
+     {
+      "name": "Ecopetrol",
+      "reason": "Un Brent cerca de US$92,42 por temores de suministro en Medio Oriente puede elevar los ingresos de un exportador de crudo, aunque la fuente no habla de la compañía."
+     },
+     {
+      "name": "Negociadores del salario mínimo (2027)",
+      "reason": "La cifra del IPC de noviembre se describe como insumo clave para la negociación del salario mínimo de 2027, pero el resultado depende del dato efectivo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del IPC de noviembre por el DANE frente al consenso de cerca de 6,5 % anual",
+      "note": "Comparar la cifra del DANE con el consenso citado por Valora Analitik."
+     },
+     {
+      "text": "Decisión de la Reserva Federal en la reunión del 8 y 9 de diciembre, con un alza de 25 puntos básicos ampliamente descontada",
+      "note": "Revisar el comunicado oficial de la Fed tras la reunión."
+     },
+     {
+      "text": "Reunión de la comisión de concertación del salario mínimo para presentar propuestas oficiales",
+      "note": "Revisar la cobertura de prensa sobre las propuestas de la comisión."
+     }
+    ],
+    "unknowns": [
+     "¿Se mantendrá el dólar dentro del rango de $3.450 a $3.560 proyectado por Acciones & Valores?",
+     "¿El IPC de noviembre estará cerca del consenso de cerca de 6,5 %?",
+     "¿Los reportes de ataques a buques cerca de Fujairah derivarán en interrupciones prolongadas del suministro?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
+   "title": "MSCI Colcap ends week down 2.66% at 2,343.94 points, Valora Analitik reports",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-04",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/video-el-indice-msci-colcap-cae-266-en-su-acumulado-semanal/"
+   },
+   "summary": "The MSCI Colcap index of the Colombia Stock Exchange closed on December 4, 2026 at 2,343.94 points, a weekly change of -2.66%. Year to date the index is up 13.34%. Weekly traded volume was COP 1.19 trillion, up 53.90% from COP 776,438 million the previous week. The biggest weekly decliners were Banco de Bogotá (-7.14%), Grupo Aval preferred shares (-6.54%), Grupo Éxito (-6.33%), Pei (-6.23%) and Ecopetrol (-6.08%), while Grupo Aval ordinary shares rose 5.85%.",
+   "actors": [
+    {
+     "name": "Banco de Bogotá",
+     "ticker": "BOGOTA",
+     "impact": "adverse",
+     "reason": "Its shares were the weakest in the index for the week, falling 7.14%."
+    },
+    {
+     "name": "Grupo Aval preferred shares",
+     "ticker": "PFAVAL",
+     "impact": "adverse",
+     "reason": "The preferred shares fell 6.54% over the week, the second-largest decline in the index."
+    },
+    {
+     "name": "Ecopetrol",
+     "ticker": "ECOPETROL",
+     "impact": "adverse",
+     "reason": "Its shares fell 6.08% over the week, among the five biggest decliners in the index."
+    },
+    {
+     "name": "Grupo Aval ordinary shares",
+     "ticker": "GRUPOAVAL",
+     "impact": "favorable",
+     "reason": "The ordinary shares rose 5.85% and were the best performer of the week, against the index's decline."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the MSCI Colcap holds above the 2,240-point weekly support level cited by Valora Analitik's technical analysis.",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next weekly close published by Valora Analitik or the Colombia Stock Exchange with the 2,240-point level."
+    },
+    {
+     "text": "Whether weekly traded volume stays near the COP 1.19 trillion recorded this week.",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next weekly volume figure in Valora Analitik's weekly index summary."
+    },
+    {
+     "text": "Whether the five biggest weekly decliners recover in the following week.",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next weekly changes for Banco de Bogotá, PFAval, Éxito, Pei and Ecopetrol."
+    }
+   ],
+   "unknowns": [
+    "What drove the weekly decline in the index and in the five biggest decliners?",
+    "What explains the 53.90% rise in weekly traded volume?",
+    "Why did Grupo Aval ordinary shares rise while the preferred shares fell?"
+   ],
+   "tags": [
+    "MSCI Colcap",
+    "Bolsa de Valores de Colombia",
+    "Ecopetrol",
+    "Grupo Aval",
+    "weekly performance",
+    "equities"
+   ],
+   "es": {
+    "title": "MSCI Colcap cierra la semana con caída de 2,66 % en 2.343,94 puntos, según Valora Analitik",
+    "summary": "El índice MSCI Colcap de la Bolsa de Valores de Colombia cerró el 4 de diciembre de 2026 en 2.343,94 puntos, con una variación semanal de –2,66 %. En lo corrido del año el índice acumula una variación positiva de 13,34 %. El volumen semanal negociado fue de $1,19 billones, un alza de 53,90 % frente a $776.438 millones de la semana anterior. Las mayores caídas semanales fueron Banco de Bogotá (–7,14 %), Grupo Aval preferencial (–6,54 %), Grupo Éxito (–6,33 %), Pei (–6,23 %) y Ecopetrol (–6,08 %), mientras que Grupo Aval ordinaria subió 5,85 %.",
+    "actors": [
+     {
+      "name": "Banco de Bogotá",
+      "reason": "Sus acciones fueron las de peor desempeño del índice en la semana, con una caída de 7,14 %."
+     },
+     {
+      "name": "Grupo Aval preferencial",
+      "reason": "Las acciones preferenciales cayeron 6,54 % en la semana, la segunda mayor baja del índice."
+     },
+     {
+      "name": "Ecopetrol",
+      "reason": "Sus acciones cayeron 6,08 % en la semana, entre las cinco mayores bajas del índice."
+     },
+     {
+      "name": "Grupo Aval ordinaria",
+      "reason": "Las acciones ordinarias subieron 5,85 % y fueron las de mejor desempeño de la semana, frente a la caída del índice."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el MSCI Colcap se mantiene por encima del nivel de soporte semanal de 2.240 puntos citado en el análisis técnico de Valora Analitik.",
+      "note": "Comparar el próximo cierre semanal publicado por Valora Analitik o la Bolsa de Valores de Colombia con el nivel de 2.240 puntos."
+     },
+     {
+      "text": "Si el volumen semanal negociado se mantiene cerca de los $1,19 billones registrados esta semana.",
+      "note": "Revisar la cifra de volumen semanal en el próximo resumen semanal del índice de Valora Analitik."
+     },
+     {
+      "text": "Si las cinco acciones con mayores caídas semanales se recuperan en la semana siguiente.",
+      "note": "Comparar las próximas variaciones semanales de Banco de Bogotá, PFAval, Éxito, Pei y Ecopetrol."
+     }
+    ],
+    "unknowns": [
+     "¿Qué explicó la caída semanal del índice y de las cinco acciones con mayores bajas?",
+     "¿Qué explica el aumento de 53,90 % en el volumen semanal negociado?",
+     "¿Por qué subieron las acciones ordinarias de Grupo Aval mientras las preferenciales cayeron?"
+    ]
+   }
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "title": "Peso colombiano se depreció 8,6 % en noviembre: ¿qué impulsó su caída?",
+   "url": "https://www.valoraanalitik.com/peso-colombiano-se-deprecio-86-en-noviembre-que-impulso-su-caida/",
+   "errors": [
+    "event is outside freshness window"
+   ]
+  }
+ ],
  "candidates": {
   "from_feeds": 72,
-  "after_filter": 29,
+  "after_filter": 22,
   "sample": [
-   "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "Desbalance fiscal de Colombia amenaza la sostenibilidad de su calificación soberana, según",
-   "AI is changing the labor market — even if it’s not killing jobs",
-   "Acciones de la petrolera Parex en Bolsa de Colombia ya tienen fecha de inicio de negociaci",
-   "Inflación se mantiene al alza y presiona al Banco de la República antes de su última reuni",
-   "Inflación en Colombia llegó al 6,62 % anual en noviembre y superó la proyección del mercad",
    "Renta variable podría superar a la renta fija en Colombia en 2027; Aval Asset Management r",
-   "Inversión privada y obras civiles sostendrán el crecimiento de la economía hasta 2028 en r"
+   "Inversión privada y obras civiles sostendrán el crecimiento de la economía hasta 2028 en r",
+   "Peso colombiano se depreció 8,6 % en noviembre: ¿qué impulsó su caída?",
+   "Utilidad de nuam a septiembre superó la reportada en todo 2025; reveló avances en integrac",
+   "Dólar abre a la baja y no alcanza los $3.500, a la espera del dato de inflación en Colombi",
+   "Video | El índice MSCI Colcap cae 2,66 % en su acumulado semanal",
+   "Premercado | Bolsas inician semana con cautela: Asia retrocede, Europa opera mixta y petró",
+   "Reforma tributaria llegará debilitada a las plenarias: analistas estiman un ajuste fiscal "
   ],
   "dropped": {
-   "seen": 7,
+   "seen": 12,
    "skip": 4,
-   "no_topic": 33,
+   "no_topic": 35,
    "duplicate": 0
   },
   "raw_sample": [
@@ -685,22 +1253,22 @@
    [
     "B",
     0,
+    "Prima de Navidad de 2026 tendrá cambios en su pago: tome nota al diner"
+   ],
+   [
+    "B",
+    2,
+    "Confirmado: Salario mínimo en Colombia debe aumentar al menos este mon"
+   ],
+   [
+    "B",
+    0,
     "Galán logra aprobación de presupuesto de Bogotá para 2027 por $42,65 b"
    ],
    [
     "B",
     3,
     "Inflación en Colombia llegó al 6,62 % anual en noviembre y superó la p"
-   ],
-   [
-    "B",
-    2,
-    "Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza "
-   ],
-   [
-    "B",
-    3,
-    "Renta variable podría superar a la renta fija en Colombia en 2027; Ava"
    ]
   ]
  },
@@ -807,6 +1375,106 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-08T00:41:34.299912+00:00"
+  },
+  {
+   "id": "2026-12-07-aval-casa-de-bolsa-sets-2027-msci-colcap-target-",
+   "title": "Aval Casa de Bolsa sets 2027 MSCI Colcap target of 2,751.26 and picks four Colombian stocks",
+   "url": "https://www.valoraanalitik.com/aval-asset-acciones-recomendadas-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Price target: the title, summary and a watch item present Aval's 2,751.26-point year-end 2027 MSCI Colcap target, which the source calls a 'precio objetivo'. The Colcap is investable through ETFs, so this is effectively a price target and is not allowed, even when attributed. Reframe it as a general market outlook (for example, Aval expects equities to beat fixed income) or drop the numeric target from the title, summary and watch item. The per-share targets were correctly left out.",
+     "Buy recommendation: the brief is built around a broker's 'picks' with portfolio weights (30/30/25/15), which reads as relaying a buy recommendation. Make clear that this is a third-party report and not SignalPoint guidance, or reduce the weight-by-weight portfolio detail.",
+     "Pei reasoning: 'Expected rate cuts would lower financial costs because 68% of its debt is CPI-linked' blends two mechanisms. The source says rate cuts could benefit Pei, and that because 68% of its debt is CPI-linked, lower inflation would cut financial costs. Separate the inflation link from the rate-cut point in both EN and ES.",
+     "GEB: the source attributes net debt above four times Ebitda to the contribution to Verene and also mentions higher financial expenses. The draft omits both; adding them is optional but would be more precise.",
+     "Tickers: PFGRUPSURA, ECOPETROL and PEI do not appear in the source. They are conventional but unsourced.",
+     "Category: 'Other' is a poor fit for an equity-market outlook. A markets or equities category would be more appropriate."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-bbva-research-projects-colombia-gdp-growth-of-2-",
+   "title": "BBVA Research projects Colombia GDP growth of 2.2% in 2026, 2.1% in 2027 and 3% in 2028",
+   "url": "https://www.valoraanalitik.com/inversion-privada-y-obras-civiles-sostendran-el-crecimiento-de-la-economia-hasta-2028-en-reemplazo-del-gasto-publico/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "duplicate_of": {
+    "id": "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t",
+    "why": "same indicator and period (gdp same day)"
+   }
+  },
+  {
+   "title": "Peso colombiano se depreció 8,6 % en noviembre: ¿qué impulsó su caída?",
+   "url": "https://www.valoraanalitik.com/peso-colombiano-se-deprecio-86-en-noviembre-que-impulso-su-caida/",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f",
+   "title": "nuam's nine-month net profit and EBITDA exceed full-year 2025 levels, company reports",
+   "url": "https://www.valoraanalitik.com/utilidad-nuam-septiembre-avance-integracion/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "The first unknown is partly answered by the source: dollar revenue for January-September grew 28.1%, or 13.3% excluding exchange-rate effects. The draft leaves out this material context and frames the question as fully open. It should report the FX-adjusted figure and narrow the unknown to EBITDA and net profit, where the source gives no FX breakdown.",
+     "The 'peso' wording in that unknown is ambiguous for a Colombian audience because the results are in Chilean pesos. It should say 'Chilean peso'.",
+     "Minor ES/EN nuance: the English summary says 'planned integration capex', while the Spanish says 'un Capex de integración de US$45,3 millones' without 'previsto' or 'contempla'. The source says nuam 'contempla' the investment, so the Spanish should keep the planned nuance."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T06:27:18.080531+00:00"
+  },
+  {
+   "id": "2026-12-07-dollar-opens-at-cop-3-490-in-colombia-below-3-50",
+   "title": "Dollar opens at COP 3,490 in Colombia, below 3,500, ahead of November inflation data",
+   "url": "https://www.valoraanalitik.com/dolar-abre-a-la-baja-y-no-alcanza-los-3-500-a-la-espera-del-dato-de-inflacion-en-colombia/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'Ecopetrol' is given impact 'favorable' without support in the source. The source never mentions Ecopetrol, and the draft admits this in both EN and ES ('the source does not discuss the company' / 'la fuente no habla de la compañía'). An actor's impact cannot rest on the draft's own inference. Remove the actor, or set the impact to 'undetermined' and drop the inferred revenue claim."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
+   "title": "MSCI Colcap ends week down 2.66% at 2,343.94 points, Valora Analitik reports",
+   "url": "https://www.valoraanalitik.com/video-el-indice-msci-colcap-cae-266-en-su-acumulado-semanal/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor, non-blocking: the category 'Macro data' fits poorly for a weekly equity-index and stock-performance report. 'Markets' or 'Equities' would be more accurate."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-08T06:27:37.342505+00:00"
   }
  ],
  "lifecycle": {
@@ -822,69 +1490,15 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
-   "events": [
-    "fed_hike"
-   ],
-   "rounds": [
-    {
-     "claims": 19,
-     "unsupported": [
-      {
-       "text": "Más datos débiles o revisiones a la baja respaldarían una pausa.",
-       "why": "The Spanish specifies 'downward' revisions, which the English ('revisions') does not say."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 16,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
-  },
-  {
-   "id": "2026-12-08-moody-s-says-fiscal-imbalance-is-main-challenge-",
+   "id": "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f",
    "events": [],
    "rounds": [
     {
-     "claims": 15,
+     "claims": 18,
      "unsupported": [
       {
-       "text": "If the adjustment proves larger, debt may start to stabilize toward 2027.",
-       "why": "The source expects possible stabilization toward 2027 as its baseline. It does not tie 2027 stabilization to a larger adjustment, so this cause is invented."
-      },
-      {
-       "text": "Holders of Colombian government debt would watch the rating and interest burden.",
-       "why": "Neither the source nor the brief says anything about debt holders' behavior. This predicts what an actor will do."
-      },
-      {
-       "text": "A heavily reduced reform ... would add to [the concern].",
-       "why": "Moody's says passing the reform even in reduced form would be a positive signal. The source does not say a reduced reform would add to the concern."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 15,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
-  },
-  {
-   "id": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 21,
-     "unsupported": [
-      {
-       "text": "If electricity and gas keep climbing ... housing costs remain the biggest contributor at 1.94 percentage points (ES: alojamiento seguiría siendo el mayor aporte, con 1,94 puntos porcentuales)",
-       "why": "Predicts that housing will stay the top contributor at the same 1.94 pp. The sources give only November's contribution, and this is not a general economic mechanism."
+       "text": "Market participants in Colombia, Chile and Peru are affected later, as equity integration and the clearing house change infrastructure",
+       "why": "Stated as a definite future outcome. The brief only says the integration may change infrastructure, and the Spanish version is conditional ('lo sentirían')."
       }
      ],
      "numbers_missing": []
@@ -896,12 +1510,24 @@
     }
    ],
    "result": "published"
+  },
+  {
+   "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 30,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
   }
  ],
  "budget": {
   "calls": {
-   "draft": 12,
-   "review": 12
+   "draft": 9,
+   "review": 8
   },
   "limits": {
    "draft": 24,
