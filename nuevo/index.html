@@ -1493,24 +1493,45 @@ html.sp-bold .pc-tag{margin:10px 2px 0;font-size:15px;line-height:1.4;color:#475
 html.sp-bold .pc-today .pc-sum,html.sp-bold .pc-date .pc-l,html.sp-bold .pc-tile .pc-pk,html.sp-bold .pc-tile .pc-ld{display:none!important}
 html.sp-bold .pc-mine-c{display:grid;gap:2px;width:100%;text-align:left;cursor:pointer;font:inherit;color:inherit}
 html.sp-bold .pc-mine-c b{font-size:17px}html.sp-bold .pc-mine-c span{font-size:14px;color:#475569}
-.hm{max-width:880px;margin:0 auto;padding:6px 0 30px}
-.hm-hero{padding:22px 2px 6px}.hm-hero h1{font-size:30px;line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
-.hm-hero p{font-size:16px;line-height:1.45;color:#475569;margin:0 0 16px;max-width:560px}
-.hm-today{display:grid;gap:10px;margin-top:10px}
-.hm-fig,.hm-news,.hm-card{display:grid;text-align:left;width:100%;font:inherit;color:inherit;cursor:pointer;background:#fff;border:2px solid #E3E7F0;border-bottom-width:4px;border-radius:18px;padding:14px 16px}
-.hm-fig:hover,.hm-news:hover,.hm-card:hover{border-color:#CDD3E0}
-.hm-fig span,.hm-news span{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#64748b}
-.hm-fig b{font-size:28px;font-weight:800;margin:2px 0 4px;font-variant-numeric:tabular-nums}.hm-fig small,.hm-news small{font-size:14px;color:#475569;line-height:1.4}
-.hm-news b{font-size:18px;line-height:1.3;margin:4px 0 6px}
-.hm-ch{font-size:15px;font-weight:700}.hm-ch.up{color:#15803d}.hm-ch.down{color:#dc2626}.hm-ch.flat{color:#64748b}
-.hm-cards{display:grid;gap:10px;margin-top:10px}
-.hm-card{grid-template-columns:44px 1fr 18px;gap:14px;align-items:center}
-.hm-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;background:var(--g-markets,#2F5BFF)}.hm-ic svg{width:22px;height:22px}
-.hm-briefing .hm-ic{background:var(--g-briefing,#7c3aed)}.hm-checkpoints .hm-ic{background:var(--g-checkpoints,#0ea5e9)}.hm-learn .hm-ic{background:var(--g-learn,#16a34a)}.hm-exposure .hm-ic{background:var(--g-exposure,#f59e0b)}
-.hm-tx{display:grid;gap:3px}.hm-tx b{font-size:17px}.hm-tx small{font-size:14px;color:#475569;line-height:1.35}.hm-tx em{font-style:normal;font-size:13.5px;font-weight:600;color:#0f172a;margin-top:2px}
-.hm-go{font-size:18px;color:#94a3b8}
-.hm-how{margin:10px 0 12px;padding:0;list-style:none;display:grid;gap:10px}.hm-how li{font-size:15px;line-height:1.45;color:#475569;padding-left:16px;border-left:3px solid #E3E7F0}.hm-how b{color:#0f172a}
-@media (min-width:881px){.hm-hero h1{font-size:40px}.hm-today{grid-template-columns:1fr 1.4fr}.hm-cards{grid-template-columns:1fr 1fr}}
+.hm{max-width:900px;margin:0 auto;padding:10px 0 18px}
+.hm-band{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;padding:24px 22px 18px;color:#fff;background:radial-gradient(90% 70% at 100% 0%,rgba(139,92,246,.55),rgba(139,92,246,0) 60%),radial-gradient(70% 60% at 0% 100%,rgba(56,189,248,.35),rgba(56,189,248,0) 60%),linear-gradient(160deg,#0B1026 0%,#1B2A7A 60%,#2F5BFF 100%)}
+.hm-eye{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.hm-band h1{margin:0 0 10px;font-size:30px;line-height:1.08;letter-spacing:-.025em;font-weight:800;color:#fff}
+.hm-sub{margin:0 0 16px;font-size:15.5px;line-height:1.45;color:rgba(255,255,255,.82);max-width:520px}
+.hm-band .pc-pickrow{margin:0}.hm-band .pc-lang{color:rgba(255,255,255,.85)}
+.hm-band .pc-pick{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.18)!important;box-shadow:none}
+.hm-band .pc-pick button{color:rgba(255,255,255,.85)}.hm-band .pc-pick button[aria-pressed=true]{background:#fff;color:#0B1026;box-shadow:none;transform:none}
+.hm-band .pc-duo{margin:18px 0 6px}.hm-band .pc-bub{color:#fff}.hm-band .pb-sub{color:rgba(255,255,255,.7)}
+.hm-band .pc-bub.seen .pb-ring{background:rgba(255,255,255,.35)}
+.hm-help{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:rgba(255,255,255,.7)}.hm-help b{color:#fff;font-weight:700}
+.hm-today{margin-top:16px;border-radius:24px;background:#fff;box-shadow:0 1px 0 rgba(15,23,42,.04),0 14px 34px -22px rgba(15,23,42,.45);overflow:hidden}
+.hm-idea{position:relative;isolation:isolate;display:grid;gap:4px;width:100%;text-align:left;padding:22px 22px 18px;border:0;background:none;font:inherit;color:inherit;cursor:pointer}
+.hm-idea .hm-sp{position:absolute;top:22px;right:20px;width:38%;max-width:220px;height:64px;opacity:.55}
+.hm-k{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#64748b}
+.hm-big{font-size:58px;line-height:1;font-weight:800;letter-spacing:-.035em;font-variant-numeric:tabular-nums;margin:6px 0 4px}
+.hm-idea.up .hm-big{color:#15803d}.hm-idea.down .hm-big{color:#dc2626}.hm-idea.flat .hm-big{color:#0f172a}
+.hm-line{font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.hm-why{font-size:15px;line-height:1.45;color:#475569}
+.hm-more{margin-top:8px;font-size:14px;font-weight:700;color:#2F5BFF}
+.hm-story{display:grid;grid-template-columns:1fr auto;gap:3px 12px;width:100%;text-align:left;padding:14px 22px 16px;border:0;border-top:1px solid #EEF1F6;background:#F8FAFD;font:inherit;color:inherit;cursor:pointer}
+.hm-story span,.hm-story small{grid-column:1;font-size:12px;color:#64748b}.hm-story span{font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.hm-story b{grid-column:1;font-size:16px;line-height:1.3}.hm-story i{grid-column:2;grid-row:1/4;align-self:center;font-style:normal;font-size:18px;color:#94a3b8}
+.hm-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.hm-t{display:grid;gap:6px;align-content:start;min-height:112px;text-align:left;padding:14px;border:0;border-radius:20px;background:#fff;box-shadow:0 1px 0 rgba(15,23,42,.04),0 10px 26px -20px rgba(15,23,42,.45);font:inherit;color:inherit;cursor:pointer;transition:transform .15s}
+.hm-t:active{transform:scale(.97)}
+.hm-t b{font-size:16px;letter-spacing:-.01em}.hm-t small{font-size:13px;line-height:1.35;color:#475569;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hm-ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;color:#fff;background:#2F5BFF}.hm-ic svg{width:19px;height:19px}
+.hm-briefing .hm-ic{background:#7C3AED}.hm-checkpoints .hm-ic{background:#0E9F6E}.hm-learn .hm-ic{background:#F97316}.hm-exposure .hm-ic{background:#0EA5E9}.hm-mine .hm-ic{background:#E1306C}
+.hm-mine{background:#FFF5F8;box-shadow:inset 0 0 0 2px #FBD3E0}
+.hm-ch{font-weight:700}.hm-ch.up{color:#15803d}.hm-ch.down{color:#dc2626}.hm-ch.flat{color:#64748b}
+.hm .pc-mine{margin-top:12px}
+.hm-how{list-style:none;padding:0;margin:22px 2px 6px;display:grid;gap:8px}
+.hm-how li{position:relative;padding-left:24px;font-size:14px;line-height:1.4;color:#475569}
+.hm-how li:before{content:"✓";position:absolute;left:2px;top:0;font-weight:800;color:#15803d}
+.hm-foot{margin:6px 2px 0;font-size:14px}
+@media (min-width:881px){.hm-band{padding:36px 40px 26px}.hm-band h1{font-size:46px;max-width:680px}.hm-sub{font-size:17px}
+  .hm-today{display:grid;grid-template-columns:1.25fr 1fr}.hm-story{border-top:0;border-left:1px solid #EEF1F6;align-content:center;padding:22px}
+  .hm-grid{grid-template-columns:repeat(3,1fr)}.hm-how{grid-template-columns:repeat(3,1fr);gap:16px}}
 html.sp-bold .pc-pick{border:2px solid #E3E7F0;border-bottom:4px solid #CDD3E0}
 html.sp-bold .pc-pick button[aria-pressed=true]{box-shadow:0 3px 0 #000;transform:translateY(-1px)}
 html.sp-bold .pc-mc button,html.sp-bold .pf-modes [data-pfmode],html.sp-bold .lmk{border:2px solid #DCE1EA;border-bottom:4px solid #C3CAD8;background:#fff}
@@ -2527,29 +2548,38 @@ function pcStories(){var seen=mnStreak().last===mnToday(),hseen=false,k=mnStreak
   var mn='<button class="pc-bub pb-m'+(seen?" seen":"")+'" data-mnopen="0" aria-label="'+T("Your minute","Tu minuto")+(seen?" · "+T("done today","hecho hoy"):"")+'"><span class="pb-ring"><span class="pb-in"><span class="mn-fire" aria-hidden="true"></span></span>'+(k?'<span class="pb-streak" title="'+T("Streak","Racha")+'">'+k+"</span>":"")+'</span><span class="pb-lab">'+T("Your minute","Tu minuto")+'</span><span class="pb-sub">'+(seen?T("Done","Hecho")+" ✓":T("1 min","1 min"))+"</span></button>";
   var hs='<button class="pc-bub pb-h'+(hseen?" seen":"")+'" data-hsopen="1" style="--hc:'+hsCol(b)+'" aria-label="'+T("Stories","Historias")+(n?" · "+n:"")+'"><span class="pb-ring"><span class="pb-in">'+IC("news")+"</span>"+(n?'<span class="pb-cnt">'+n+"</span>":"")+'</span><span class="pb-lab">'+T("Stories","Historias")+'</span><span class="pb-sub">'+(hseen?T("Seen","Vistas"):T("Today's news","Noticias de hoy"))+"</span></button>";
   return '<div class="pc-duo" role="group" aria-label="'+T("Today","Hoy")+'">'+mn+hs+"</div>"}
-/* ---------- Home (Dec 7, Martin): a front page of its own that explains SignalPoint and leads to each section.
-   It is not part of Markets, News or the rest: what the site is, today in a few lines, and one card per section with a live figure. ---------- */
+/* ---------- Home (Dec 7, Martin; redesigned the same night): a front page of its own, not part of Markets, News or the rest.
+   A colour band (what SignalPoint is, country, Stories and Your minute), one strong idea of the day in plain words,
+   the sections as a compact grid with a live figure each, "make it yours" as an invitation, and how it works. ---------- */
 function hmNext(c){return aEvents().filter(function(e){return e.topic&&e.topic.cc===c&&e.due&&!e.approx&&dayDiff(e.due)>=0})[0]}
 function hmFig(id){var m=S.markets[id];if(!m)return "";if(m.kind==="stat")return m.valueText?esc(m.valueText):"";if(!m.series||m.series.length<2)return "";var c=pcChg(m,m.series.length-2),d=mDir(c.v);
   return esc(pcNum(mNum(mLast(m)[1],m)))+' <span class="hm-ch '+d+'">'+(d==="up"?"▲":d==="down"?"▼":"")+esc(c.text)+"</span>"}
+var HM_IC={markets:'<path d="M3 17l5-6 4 3 6-8 3 3"/>',briefing:'<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 9h8M8 13h8M8 17h5"/>',checkpoints:'<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',learn:'<path d="M3.5 7.5L12 4l8.5 3.5L12 11z"/><path d="M7 9.5v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/>',exposure:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 4"/>',mine:'<path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/>'};
+function hmIc(k){return '<span class="hm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+HM_IC[k]+"</svg></span>"}
 function vHome(){
-  var c=s15Country(),hero=PC[c].hero,hm=S.markets[hero],news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=news[0],ev=hmNext(c),k=mnStreak().n,mnDone=mnStreak().last===mnToday();
-  var heroName=pcT(PC_NAME[hero]);
-  var today=(top||hm)?'<p class="pc-sec">'+T("Today in 30 seconds","Hoy en 30 segundos")+'</p><div class="hm-today">'+
-    (hm&&hmFig(hero)?'<button class="hm-fig" data-view="markets"><span>'+esc(heroName)+'</span><b>'+hmFig(hero)+'</b><small>'+esc(pcT(PC_POCKET[hero]))+"</small></button>":"")+
-    (top?'<button class="hm-news" data-open="'+esc(top.id)+'"><span>'+T("The story of the day","La noticia del día")+" · "+esc(s19Day(top.eventDate))+"</span><b>"+esc(top.title)+"</b><small>"+T("Written by AI from the cited source · read in 1 minute →","Escrita por IA a partir de la fuente citada · léela en 1 minuto →")+"</small></button>":"")+"</div>":"";
-  var cards=[
-    ["markets","chart",T("Markets","Mercados"),T("The day's figures and what each one means for your pocket.","Las cifras del día y qué significa cada una para tu bolsillo."),hm&&hmFig(hero)?esc(heroName)+" "+hmFig(hero):""],
-    ["briefing","news",T("News","Noticias"),T("What happened, in plain words, with the source one tap away.","Lo que pasó, en palabras simples, con la fuente a un toque."),news.length?(news.length===1?T("1 story","1 noticia"):T(news.length+" stories",news.length+" noticias"))+(c==="co"?T(" from Colombia"," de Colombia"):T(" from the US"," de EE. UU.")):""],
-    ["checkpoints","cal",T("Calendar","Calendario"),T("The dates that can move rates, the dollar and prices.","Las fechas que pueden mover tasas, dólar y precios."),ev?T("Next: ","Próxima: ")+esc(ev.title)+" · "+esc(s19Day(ev.due)):""],
-    ["learn","learn",T("Learn","Aprende"),T("2-minute lessons, like a game, with a question at the end.","Lecciones de 2 minutos, como un juego, con una pregunta al final."),k?T("Your streak: "+k+(k===1?" day":" days"),"Tu racha: "+k+(k===1?" día":" días"))+(mnDone?" ✓":""):T("Start today","Empieza hoy")],
-    ["exposure","pf",T("My portfolio","Mi portafolio"),T("Practice with pretend money and see how the news would touch it.","Practica con dinero de mentira y mira cómo le tocarían las noticias."),T("No real money","Sin dinero real")]];
-  var IC2={chart:'<path d="M3 17l5-6 4 3 6-8 3 3"/>',news:'<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 9h8M8 13h8M8 17h5"/>',cal:'<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',learn:'<path d="M3.5 7.5L12 4l8.5 3.5L12 11z"/><path d="M7 9.5v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/>',pf:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 4"/>'};
-  return '<section class="hm" aria-labelledby="hm-h">'+
-    '<div class="hm-hero"><h1 id="hm-h">'+T("The economy that touches you, explained simply.","La economía que te afecta, explicada en simple.")+'</h1><p>'+T("SignalPoint tells you what happened, who it touches and what comes next, with the source one tap away. Free.","SignalPoint te cuenta qué pasó, a quién le toca y qué viene, con la fuente a un toque. Gratis.")+"</p>"+pcPickHtml()+"</div>"+pcStories()+
-    today+pcMine()+
-    '<p class="pc-sec">'+T("What you find here","Qué encuentras aquí")+'</p><div class="hm-cards">'+cards.map(function(x){return '<button class="hm-card hm-'+x[0]+'" data-view="'+x[0]+'"><span class="hm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+IC2[x[1]]+'</svg></span><span class="hm-tx"><b>'+x[2]+"</b><small>"+x[3]+"</small>"+(x[4]?'<em>'+x[4]+"</em>":"")+'</span><span class="hm-go" aria-hidden="true">→</span></button>'}).join("")+"</div>"+
-    '<p class="pc-sec">'+T("How it works","Cómo funciona")+'</p><ul class="hm-how"><li><b>'+T("Every figure has its source and date.","Cada cifra tiene su fuente y su fecha.")+"</b> "+T("One tap and you see where it comes from.","Un toque y ves de dónde sale.")+"</li><li><b>"+T("Written by AI, checked by automatic rules.","Escrito por IA y revisado con reglas automáticas.")+"</b> "+T("When something is wrong, the correction is visible.","Cuando algo está mal, la corrección queda a la vista.")+"</li><li><b>"+T("We never tell you what to buy or sell.","Nunca te decimos qué comprar o vender.")+"</b> "+T("It is not investment advice and not real time.","No es asesoría de inversión ni tiempo real.")+'</li></ul><button class="linkish" data-view="method">'+T("Who makes SignalPoint, and how is it checked? →","¿Quién hace SignalPoint y cómo se revisa? →")+"</button></section>"+mFold("wait",T("Pro waitlist","Lista de espera de Pro"),T("Free stays free. Pro is not on sale yet; leave your email and we will write when it opens.","Lo gratis sigue gratis. Pro aún no se vende; deja tu correo y te escribimos cuando abra."),waitBlock());
+  var c=s15Country(),hid=PC[c].hero,h=S.markets[hid],f=pcFrom(),news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=news[0],ev=hmNext(c),k=mnStreak().n,mnDone=mnStreak().last===mnToday();
+  var today=new Date().toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{weekday:"long",day:"numeric",month:"long"});
+  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("The economy that touches you, explained simply.","La economía que te afecta, explicada en simple.")+'</h1><p class="hm-sub">'+T("What happened, who it touches and what comes next. The source is one tap away. Free.","Qué pasó, a quién le toca y qué viene. La fuente, a un toque. Gratis.")+"</p>"+pcPickHtml()+pcStories()+'<p class="hm-help">'+T("<b>Your minute:</b> one question a day. <b>Stories:</b> today's news, one card at a time.","<b>Tu minuto:</b> una pregunta al día. <b>Historias:</b> las noticias de hoy, una tarjeta a la vez.")+"</p></div>";
+  var idea="";
+  if(h&&h.series&&h.series.length>1&&f){h.id=hid;var i=pcIdx(h,f),cl=mClause(h,i),up=cl.dir==="up";
+    var why=hid==="usdcop"?T("What you pay in dollars costs "+(up?"more":"less")+" in pesos than on "+s19Day(f)+".","Lo que pagas en dólares cuesta "+(up?"más":"menos")+" en pesos que el "+s19Day(f)+"."):T("A typical US stock fund moved about the same.","Un fondo típico de acciones de EE. UU. se movió parecido.");
+    idea='<button class="hm-idea '+cl.dir+'" data-view="markets">'+pcSpark(h,i,300,70).replace('class="pc-sp','class="hm-sp pc-sp')+'<span class="hm-k">'+T("The idea of the day","La idea del día")+'</span><span class="hm-big">'+(cl.dir==="up"?"+":cl.dir==="down"?"−":"")+esc(pcNum(cl.num))+'</span><span class="hm-line">'+esc(cl.lead)+esc(cl.tail||"")+" "+T("since ","desde el ")+esc(s19Day(f))+'.</span><span class="hm-why">'+esc(why)+'</span><span class="hm-more">'+T("See all the figures →","Ver todas las cifras →")+"</span></button>"}
+  var story=top?'<button class="hm-story" data-open="'+esc(top.id)+'"><span>'+T("The story of the day","La noticia del día")+" · "+esc(s19Day(top.eventDate))+"</span><b>"+esc(top.title)+'</b><i aria-hidden="true">→</i><small>'+T("Written by AI from the cited source","Escrita por IA a partir de la fuente citada")+"</small></button>":"";
+  var prof=S.personalReady?profList().filter(profOn):[],pn=prof.length?rankEvents(all().filter(matchWl)).length:0;
+  var tiles=[
+    ["markets",T("Markets","Mercados"),h?esc(pcT(PC_NAME[hid]))+" "+hmFig(hid):T("The day's figures","Las cifras del día")],
+    ["briefing",T("News","Noticias"),news.length?(news.length===1?T("1 story","1 noticia"):T(news.length+" stories",news.length+" noticias"))+(c==="co"?T(" from Colombia"," de Colombia"):T(" from the US"," de EE. UU.")):T("What happened","Lo que pasó")],
+    ["checkpoints",T("Calendar","Calendario"),ev?esc(s19Day(ev.due))+" · "+esc(ev.title):T("Coming dates","Próximas fechas")],
+    ["learn",T("Learn","Aprende"),k?T("Streak: "+k+(k===1?" day":" days"),"Racha: "+k+(k===1?" día":" días"))+(mnDone?" ✓":""):T("2-minute lessons","Lecciones de 2 minutos")],
+    ["exposure",T("My portfolio","Mi portafolio"),T("Practise with pretend money","Practica con dinero de mentira")]];
+  var grid=tiles.map(function(x){return '<button class="hm-t hm-'+x[0]+'" data-view="'+x[0]+'">'+hmIc(x[0])+"<b>"+x[1]+"</b><small>"+x[2]+"</small></button>"}).join("")+
+    (S.personalReady?'<button class="hm-t hm-mine" '+(prof.length?'data-pcmine="1"':'data-pcmore="1"')+">"+hmIc("mine")+"<b>"+T("Make it yours","Hazla tuya")+"</b><small>"+(prof.length?(pn===1?T("1 story touches you","1 noticia te toca"):T(pn+" stories touch you",pn+" noticias te tocan")):T("Pick your situation: loans, savings, dollars","Elige tu situación: créditos, ahorros, dólares"))+"</small></button>":"");
+  var mine=S.personalReady&&S.pcMore&&!prof.length?pcMine():"";
+  return '<section class="hm" aria-labelledby="hm-h">'+band+
+    '<div class="hm-today">'+idea+story+"</div>"+
+    '<p class="pc-sec">'+T("Explore","Explora")+'</p><div class="hm-grid">'+grid+"</div>"+mine+
+    '<ul class="hm-how"><li>'+T("Every figure has its source and date.","Cada cifra tiene su fuente y su fecha.")+"</li><li>"+T("Written by AI and checked by automatic rules; corrections stay visible.","Escrito por IA y revisado con reglas automáticas; las correcciones quedan a la vista.")+"</li><li>"+T("We never tell you what to buy or sell. Not real time.","Nunca te decimos qué comprar o vender. No es tiempo real.")+'</li></ul><p class="hm-foot"><button class="linkish" data-view="method">'+T("Who makes SignalPoint →","Quién hace SignalPoint →")+"</button></p>"+
+    mFold("wait",T("Pro waitlist","Lista de espera de Pro"),T("Free stays free. Pro is not on sale yet; leave your email and we will write when it opens.","Lo gratis sigue gratis. Pro aún no se vende; deja tu correo y te escribimos cuando abra."),waitBlock())+"</section>";
 }
 function vMarkets(){
   var list=mList();
