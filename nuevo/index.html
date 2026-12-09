@@ -1874,6 +1874,30 @@ html .ig-i{display:flex;align-items:center;justify-content:center;width:100%;hei
 html .ig-i svg{width:26px;height:26px}
 html .ig-l{display:block;width:70px;font-size:12px;line-height:1.2;font-weight:600;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#3A3F4B}
 html .ig-i.fig{font-size:15px;letter-spacing:-.02em}
+
+/* S31 Qué significa para ti: the meaning first, as a simple chart */
+html .mn31{background:#fff;border:2px solid #E3E7F0;border-bottom-width:5px;border-radius:18px;padding:16px 16px 12px;margin:14px 0 18px}
+html .mn31-k{margin:0 0 8px;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#2F5BFF}
+html .mn31-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 6px}
+html .mn31-h{margin:0;font-size:1.25rem;font-weight:800;line-height:1.2;text-wrap:balance}
+html .mn31-h b{color:#2F5BFF}
+html .mn31-bars{display:flex;align-items:flex-end;gap:10px;flex:none}
+html .mn31-col{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:52px}
+html .mn31-b{display:block;width:34px;border-radius:8px 8px 4px 4px;background:#C9D2E3}
+html .mn31-b.now{background:#2F5BFF}
+html .mn31-v{font-size:.85rem;font-weight:800;font-variant-numeric:tabular-nums}html .mn31-l{font-size:.72rem;color:#5B6478}
+html .mn31-sub{margin:12px 0 6px;font-size:.9rem;font-weight:700;color:#333}
+html .mn31-rows{list-style:none;margin:0;padding:0}
+html .mn31-rows li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid #EEF1F6}
+html .mn31-rows li:first-child{border-top:0}
+html .mn31-rows b{display:block;font-size:.98rem}html .mn31-rows span:not(.mn31-a):not(.tk){display:block;font-size:.88rem;color:#4A5367;line-height:1.45}
+html .mn31-a{flex:none;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:1.15rem;font-weight:900}
+html .mn31-a.bad{background:#FDECEC;color:#B42318}html .mn31-a.good{background:#E6F5EC;color:#0E7A37}
+html .mn31-a.eq{background:#EEF1F6;color:#5B6478}html .mn31-a.mx{background:#FFF4D6;color:#8A5A00}
+html .mn31-t{font-style:normal;white-space:nowrap;display:inline-block;font-size:.75rem;font-weight:800;padding:2px 7px;border-radius:999px;margin-left:4px;vertical-align:1px}
+html .mn31-t.good{background:#E6F5EC;color:#0E7A37}html .mn31-t.bad{background:#FDECEC;color:#B42318}html .mn31-t.mx{background:#FFF4D6;color:#8A5A00}html .mn31-t.eq{background:#EEF1F6;color:#5B6478}
+html .mn31-note{margin:8px 0 2px;font-size:.78rem;color:#5B6478}
+html .mn31-key{display:flex;gap:12px;flex-wrap:wrap;margin:2px 0 4px;font-size:.75rem;color:#5B6478}html .mn31-key i{font-style:normal;display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}html .mn31-key .g{background:#2E9E5B}html .mn31-key .b{background:#E5484D}html .mn31-key .n{background:#A3ACBD}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2285,6 +2309,103 @@ function s15How(b){
   return '<div class="s15-how">'+(g?"<p><b>"+T("How solid is the source? ","¿Qué tan firme es la fuente? ")+"</b>"+g+T(" The level grades the source; it does not make every reading certain."," El nivel califica la fuente; no vuelve segura cada interpretación.")+"</p>":"")+
     (b.private?"":"<p><b>"+(s15Auto(b)?T("AI · auto-checked. ","IA · revisión automática. ")+"</b>"+T("An AI wrote this story from the cited source. A program checked that its figures are in the source and a second AI reviewed it. No person reviewed it before publishing, and it can be wrong.","Una IA escribió esta noticia a partir de la fuente citada. Un programa comprobó que sus cifras estén en la fuente y una segunda IA la revisó. Ninguna persona la revisó antes de publicarse, y puede tener errores."):T("Written with AI. ","Escrita con IA. ")+"</b>"+T("This story was written with AI from the cited source and can be wrong.","Esta noticia se escribió con IA a partir de la fuente citada y puede tener errores."))+" "+T("If you are going to use a figure, open the source first.","Si vas a usar una cifra, abre antes la fuente.")+"</p>")+"</div>";
 }
+/* S31 "Qué significa para ti": a standard chart (before -> after) and the textbook direction of everyday prices for a few
+   event types. Fixed rules, no model calls. Shown only when the headline clearly says which indicator moved and which way. */
+var MN_UP="(?:sube|subi[oó]|suben|subieron|aumenta|aument[oó]|se acelera|aceler[oó]|repunta|repunt[oó]|rises|rose|climbs|climbed|jumps|jumped|increases|increased|accelerates|accelerated|edges up|ticks up|higher)";
+var MN_DN="(?:baja|baj[oó]|bajan|cae|cay[oó]|caen|desciende|descendi[oó]|retrocede|retrocedi[oó]|se desacelera|desaceler[oó]|recorta|recort[oó]|reduce|redujo|falls|fell|drops|dropped|declines|declined|eases|eased|slows|slowed|cuts|cut|lowers|lowered)";
+var MN_EQ="(?:se mantiene|mantiene|mantuvo|estable|sin cambios|holds|held|unchanged|steady|leaves .{0,20}unchanged)";
+var MN_EV=[
+  {k:"infl",rx:"\\b(?:inflaci[oó]n|ipc|inflation|cpi|consumer prices)\\b"},
+  {k:"rate",rx:"\\b(?:tasa de (?:inter[eé]s|pol[ií]tica)|tasas? de inter[eé]s|interest rates?|policy rate|benchmark rate)\\b"},
+  {k:"usd",rx:"\\b(?:d[oó]lar|trm|dollar)\\b"},
+  {k:"oil",rx:"\\b(?:petr[oó]leo|brent|wti|crude|oil)\\b"},
+  {k:"jobs",rx:"\\b(?:desempleo|unemployment|jobless rate)\\b"}
+];
+function mnNum(x){return parseFloat(String(x).replace(/\.(?=\d{3}\b)/g,"").replace(",","."))}
+function mnRead(b){
+  var es=(b.es&&b.es.title)||"",en=b.title||"",reg=String(b.region||"").toLowerCase(),co=reg.indexOf("colombia")>=0,us=/^us|united states|ee\. ?uu/.test(reg);
+  for(var i=0;i<MN_EV.length;i++){var ev=MN_EV[i];
+    for(var j=0;j<2;j++){var t=[es,en][j].toLowerCase();if(!t)continue;
+      if(/\b(?:proyecta|prev[eé]n?|podr[ií]a|descuentan|plantea|propone|debe|projects?|forecasts?|expects?|sees|could|would|should|may|might)\b/.test(t))return null;   // a view or a forecast, not an event
+      var m=new RegExp(ev.rx+"([^;:.?!]{0,45}?)\\b("+MN_UP+"|"+MN_DN+"|"+MN_EQ+")\\b").exec(t);
+      if(!m)continue;
+      if(/\b(?:debe|deber[ií]a|podr[ií]a|could|would|should|may|might|expected|espera|esperan|proyecta|pron[oó]stic|forecast)\b/.test(m[1]))continue;   // a view, not an event
+      var v=m[2],dir=new RegExp("^"+MN_UP+"$").test(v)?1:new RegExp("^"+MN_DN+"$").test(v)?-1:0;
+      // figures: "to 6,62 % ... from 6,30 %" / "a 6,62 % ... desde 6,30 %" / "de 6,30 % a 6,62 %"
+      var f=null,a=/(?:\ba|\bto|\ben)\s+(\d+(?:[.,]\d+)?)\s?%[^;]*?\b(?:desde|from|frente a|vs\.?)\s+(\d+(?:[.,]\d+)?)\s?%/.exec(t),c=/\bde\s+(\d+(?:[.,]\d+)?)\s?%\s+a\s+(\d+(?:[.,]\d+)?)\s?%/.exec(t);
+      if(a)f={from:a[2],to:a[1]};else if(c)f={from:c[1],to:c[2]};
+      if(f){var d=mnNum(f.to)-mnNum(f.from);dir=Math.abs(d)<1e-9?0:d>0?1:-1}
+      var fedq=/\bfed\b|reserva federal|federal reserve|fomc/.test(t);
+      if(!co&&!us&&!fedq)return null;   // the rules below are written for Colombia and the US
+      if(ev.k==="usd"&&!co)continue;   // the dollar rules below are about the peso
+      if(ev.k==="rate"&&!/banco de la rep|banrep|emisor|fed\b|reserva federal|federal reserve|fomc/.test(t))continue;
+      return {k:ev.k,dir:dir,fig:f,co:co,us:us||/\bfed\b|reserva federal|federal reserve|fomc/.test(t),lang:j};
+    }
+  }
+  return null;
+}
+/* Textbook direction of everyday things, per event and direction. [arrow, label, why]. Arrow: 1 up, -1 down, 0 same. */
+function mnRows(r){
+  var d=r.dir,R=function(a,en,es,wen,wes,g){return [a*d,T(en,es),T(wen,wes),(g||0)*a*d]};   // g: +1 good for the reader when it goes up, -1 bad, 0 depends
+  if(d===0)return [[0,T("Your everyday prices and rates","Tus precios y tasas de todos los días"),T("When a figure holds, the usual chain does not start; what matters is whether it moves next time.","Cuando una cifra se queda quieta, la cadena de siempre no arranca; importa si se mueve la próxima vez.")]];
+  if(r.k==="infl"&&!r.us)return [
+    R(1,"Prices you pay","Lo que pagas en el mercado","Inflation is the pace at which prices rise.","La inflación es el ritmo al que suben los precios.",-1),
+    R(1,"Loan and card rates","Tasas de créditos y tarjetas","With higher inflation the central bank tends to keep its rate high or raise it, and loans follow.","Con más inflación, el Banco de la República tiende a mantener alta o subir su tasa, y los créditos la siguen.",-1),
+    R(1,"What a CDT pays","Lo que paga un CDT","Banks usually pay more for savings when rates are high.","Los bancos suelen pagar más por el ahorro cuando las tasas están altas.",1),
+    R(-1,"What your salary buys","Lo que alcanza tu sueldo","If your pay rises less than prices, it buys less.","Si tu sueldo sube menos que los precios, compra menos.",1)];
+  if(r.k==="infl")return [
+    R(1,"US interest rates","Tasas de interés en EE. UU.","Higher inflation makes the Fed less likely to cut.","Más inflación hace menos probable que la Fed baje tasas.",0),
+    R(1,"The dollar in pesos","El dólar en pesos","High US rates tend to strengthen the dollar against other currencies.","Tasas altas en EE. UU. tienden a fortalecer el dólar frente a otras monedas.",0),
+    R(-1,"Stock markets","Las bolsas","Higher rates tend to weigh on share prices.","Tasas más altas tienden a pesar sobre las acciones.",1)];
+  if(r.k==="rate"&&r.us)return [
+    R(1,"The dollar in pesos","El dólar en pesos","Higher US rates tend to pull money toward the dollar.","Tasas más altas en EE. UU. tienden a llevar plata hacia el dólar.",0),
+    R(1,"Dollar loans","Créditos en dólares","They are priced off US rates.","Se fijan a partir de las tasas de EE. UU.",-1),
+    R(-1,"Stock markets","Las bolsas","Borrowing costs more, so companies are worth less on paper.","Endeudarse cuesta más y las empresas valen menos en el papel.",1)];
+  if(r.k==="rate")return [
+    R(1,"Loan, mortgage and card rates","Tasas de créditos, vivienda y tarjetas","Banks move their rates in the same direction as the central bank.","Los bancos mueven sus tasas en la misma dirección que el Banco de la República.",-1),
+    R(1,"What a CDT pays","Lo que paga un CDT","Savings rates follow the central bank's rate.","Las tasas del ahorro siguen la del Banco de la República.",1),
+    R(-1,"Spending and credit","Consumo y crédito","Credit costs more, so people and firms borrow and spend less.","El crédito cuesta más, así que personas y empresas piden prestado y gastan menos.",0),
+    R(-1,"The dollar in pesos","El dólar en pesos","Higher local rates tend to attract dollars and strengthen the peso.","Tasas locales más altas tienden a atraer dólares y fortalecer el peso.",0)];
+  if(r.k==="usd")return [
+    R(1,"Trips and online purchases in dollars","Viajes y compras por internet en dólares","You need more pesos for each dollar.","Necesitas más pesos por cada dólar.",-1),
+    R(1,"Imported goods","Productos importados","Importers pay more pesos and tend to pass it on.","Los importadores pagan más pesos y tienden a trasladarlo.",-1),
+    R(1,"Debts in dollars","Deudas en dólares","Each dollar owed costs more pesos.","Cada dólar que debes cuesta más pesos.",-1),
+    R(1,"Exporters' income in pesos","Ingresos de exportadores en pesos","They are paid in dollars and get more pesos.","Les pagan en dólares y reciben más pesos.",1)];
+  if(r.k==="oil")return [
+    R(1,"Ecopetrol's and the State's income","Ingresos de Ecopetrol y del Estado","Oil is one of Colombia's main exports.","El petróleo es una de las principales exportaciones de Colombia.",1),
+    R(-1,"The dollar in pesos","El dólar en pesos","More dollars come in from oil sales, which tends to strengthen the peso.","Entran más dólares por la venta de petróleo, lo que tiende a fortalecer el peso.",0),
+    R(1,"Fuel and transport costs abroad","Costos de combustible y transporte afuera","Where fuel prices are not regulated they follow oil.","Donde el combustible no está regulado, sigue al petróleo.",-1)];
+  if(r.k==="jobs")return [
+    R(-1,"Household spending","Consumo de los hogares","Fewer people with income means less spending.","Menos personas con ingresos significa menos gasto.",0),
+    R(-1,"Room for higher pay","Margen para mejores sueldos","With more people looking for work, raises are harder to get.","Con más personas buscando trabajo, es más difícil conseguir aumentos.",1),
+    R(-1,"Interest rates","Tasas de interés","A weaker job market gives the central bank room to cut.","Un mercado laboral más débil le da espacio al banco central para bajar tasas.",0)];
+  return [];
+}
+var MN_NAME={infl:["Inflation","La inflación"],rate:["The interest rate","La tasa de interés"],usd:["The dollar","El dólar"],oil:["Oil","El petróleo"],jobs:["Unemployment","El desempleo"]};
+function mnBars(f){
+  var a=mnNum(f.from),b=mnNum(f.to),mx=Math.max(a,b)||1,h=function(v){return Math.max(8,Math.round(64*v/mx))};
+  var fmt=function(s){return esc(String(s).replace(".",S.lang==="en"?".":",").replace(",",S.lang==="en"?".":","))+" %"};
+  return '<div class="mn31-bars" role="img" aria-label="'+esc(T("Before ","Antes ")+f.from+" %, "+T("now ","ahora ")+f.to+" %")+'">'+
+    '<div class="mn31-col"><span class="mn31-v">'+fmt(f.from)+'</span><span class="mn31-b was" style="height:'+h(a)+'px"></span><span class="mn31-l">'+T("Before","Antes")+"</span></div>"+
+    '<div class="mn31-col"><span class="mn31-v">'+fmt(f.to)+'</span><span class="mn31-b now" style="height:'+h(b)+'px"></span><span class="mn31-l">'+T("Now","Ahora")+"</span></div></div>";
+}
+function meanBlock(b){
+  var r=mnRead(b),rows=r?mnRows(r):[],acts=arr(b.actors);
+  var ar=function(a,g){var c=g>0?"good":g<0?"bad":"eq";return '<span class="mn31-a '+c+'" aria-label="'+(a>0?T("goes up","sube"):a<0?T("goes down","baja"):T("stays","se queda igual"))+(g>0?T(", good for you",", bueno para ti"):g<0?T(", bad for you",", malo para ti"):"")+'">'+(a>0?"↑":a<0?"↓":"→")+"</span>"};
+  var IA={favorable:["good","↑"],adverse:["bad","↓"],mixed:["mx","↕"],undetermined:["eq","?"]};
+  var top="";
+  if(rows.length){var nm=MN_NAME[r.k],verb=r.dir>0?T("went up","subió"):r.dir<0?T("went down","bajó"):T("held","se mantuvo");
+    top='<div class="mn31-top"><p class="mn31-h">'+T(nm[0],nm[1])+' <b>'+verb+"</b></p>"+(r.fig?mnBars(r.fig):"")+"</div>"+
+      '<p class="mn31-sub">'+T("What usually happens next, according to economic theory:","Lo que suele pasar después, según la teoría económica:")+"</p>"+'<p class="mn31-key"><span><i class="g"></i>'+T("good for you","bueno para ti")+'</span><span><i class="b"></i>'+T("bad for you","malo para ti")+'</span><span><i class="n"></i>'+T("depends on your case","depende de tu caso")+"</span></p>"+
+      '<ul class="mn31-rows">'+rows.map(function(x){return "<li>"+ar(x[0],x[3])+"<div><b>"+esc(x[1])+"</b><span>"+esc(x[2])+"</span></div></li>"}).join("")+"</ul>"+
+      '<p class="mn31-note">'+T("This is how it usually works, not a forecast: other things can weigh more.","Así suele funcionar; no es un pronóstico: otras cosas pueden pesar más.")+"</p>";}
+  var who=acts.length?'<p class="mn31-sub">'+T("Who it touches in this story:","A quién le toca en esta noticia:")+"</p>"+
+    '<ul class="mn31-rows">'+acts.map(function(a){var w=S15_IMP[a.impact]||S15_IMP.undetermined,i=IA[a.impact]||IA.undetermined;
+      return '<li><span class="mn31-a '+i[0]+'" aria-hidden="true">'+i[1]+"</span><div><b>"+esc(a.name)+(a.ticker?' <span class="tk">'+esc(a.ticker)+"</span>":"")+' <em class="mn31-t '+i[0]+'">'+T(w[0],w[1])+"</em></b><span>"+esc(a.reason)+"</span></div></li>"}).join("")+"</ul>"+
+    '<p class="mn31-note">'+T("The effect on each group, for the reason given. It is not a forecast of a share price.","El efecto sobre cada grupo, por la razón que se explica. No es un pronóstico del precio de una acción.")+"</p>"
+    :'<p class="note">'+T("The source does not say enough to tell who is affected.","La fuente no alcanza para decir a quién afecta.")+"</p>";
+  return '<section class="mn31"><p class="mn31-k">'+T("What it means for you","Qué significa para ti")+"</p>"+top+who+"</section>";
+}
 function paper(b,opts){
   opts=opts||{};
   if(!b)return '<div class="empty">Select an event to read its brief.</div>';
@@ -2296,8 +2417,9 @@ function paper(b,opts){
     '<div class="meta"><span>'+s15Day(b.eventDate)+"</span>"+(b.region?"<span>"+esc(s15Region(b))+"</span>":"")+"</div>"+
     "<h2>"+esc(b.title)+"</h2>"+
     '<p class="s15-src">'+T("Source: ","Fuente: ")+link+(kind?" · "+kind:"")+(b.private?"":" · "+(s15Auto(b)?T("written by AI, no human review before publishing","escrita por IA, sin revisión humana previa"):T("written with AI","escrita con IA")))+"</p>"+
+    meanBlock(b)+
     '<section class="sec s15-sec"><h4>'+T("What happened","Qué pasó")+"</h4>"+s15Paras(b.summary).map(function(p){return '<p class="s15-p">'+esc(p)+"</p>"}).join("")+"</section>"+
-    '<section class="sec s15-sec"><h4>'+T("What it means, and for whom","Qué significa y para quién")+'</h4><p class="note implegend">'+T("The effect on each group, for the reason given. It is not a forecast of a share price.","El efecto sobre cada grupo, por la razón que se explica. No es un pronóstico del precio de una acción.")+'</p><div class="actors">'+(arr(b.actors).map(function(a){var i=imp(a.impact),w=S15_IMP[a.impact]||S15_IMP.undetermined;return '<div class="actor"><div><span class="who">'+esc(a.name)+"</span>"+(a.ticker?'<span class="tk">'+esc(a.ticker)+"</span>":"")+'</div><div><span class="imp '+i[0]+'">'+i[1]+" "+T(w[0],w[1])+"</span></div><p>"+esc(a.reason)+"</p></div>"}).join("")||'<p class="note">'+T("The source does not say enough to tell who is affected.","La fuente no alcanza para decir a quién afecta.")+"</p>")+"</div></section>"+(pub?numbersBlock(b):"")+
+    ''+(pub?numbersBlock(b):"")+
     '<section class="sec s15-sec"><h4>'+T("What to watch","Qué vigilar")+'</h4><ul class="plain">'+(arr(b.watch).map(function(w){var st=stOf(w),past=st==="open"&&w.due&&dayDiff(w.due)<0;
       return '<li class="cp"><span class="box '+esc(st)+'" aria-hidden="true">'+(st==="observed"?"✓":st==="not_observed"?"✕":"")+"</span><span>"+esc(w.text)+((w.outcome||w.note)?'<br><span class="note">'+esc(w.outcome||w.note)+"</span>":"")+'<span class="due">'+(st==="observed"?T("Observed. ","Se observó. "):st==="not_observed"?T("Not observed. ","No se observó. "):st==="inconclusive"?T("Inconclusive. ","Sin conclusión. "):"")+(w.due?T("Date: ","Fecha: ")+s15Day(w.due):"")+(past?T(" · already past; the result has not been recorded here"," · ya pasó; aquí no se ha anotado el resultado"):"")+"</span></span></li>"}).join("")||'<li class="note">'+T("The story names nothing to watch.","La noticia no indica nada que vigilar.")+"</li>")+"</ul></section>"+
     '<section class="sec s15-sec"><h4>'+T("What is not known","Qué no se sabe")+'</h4><ul class="plain unk">'+(arr(b.unknowns).map(function(x){return"<li>"+esc(x)+"</li>"}).join("")||"<li>"+T("No open question was noted.","No se anotó ninguna pregunta abierta.")+"</li>")+"</ul></section>"+s15How(b)+
