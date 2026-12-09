@@ -1684,102 +1684,30 @@ html.sp-bold .lib .s17-out{display:none}
 .s15-far>summary{font-weight:700;font-size:16px;padding:14px 0;cursor:pointer}
 .hm-acts2 .hm-act{background:#fff;color:#0f172a;border:1px solid #dfe4ee;box-shadow:0 1px 2px rgba(15,23,42,.05)}.hm-acts2 .hm-act:hover{background:#f5f7fb}.hm-acts2 .hm-act .hm-at b{color:#0f172a}.hm-acts2 .hm-act .hm-at small{color:#475569}.hm-acts2 .hm-act .hm-go{color:#64748b}.hm-acts2 .hm-act .pc-bub.seen .pb-ring{background:#cbd5e1}
 
-/* S20 · Estilo sobrio (panel de estilos, 8 dic): fondo gris claro, tarjetas blancas planas, un solo azul.
-   Sin cabeceras con degradado. Serifa solo en títulos de sección y titulares de noticias, con una línea fina encima. */
-html:root{--bg:#F2F2F7;--sunk:#E9E9EF;--line:rgba(60,60,67,.14);--muted:#4B5060;--serif:Georgia,"Times New Roman",serif}
-html body{background:#F2F2F7}
-/* cabeceras de sección: texto sobre el fondo, sin recuadro de color */
-html body[data-view] .strip,html .hm-band{background:none!important;color:var(--ink)!important;border-radius:0!important;box-shadow:none!important;overflow:visible;border-top:2px solid var(--ink)!important;padding:14px 2px 6px!important;margin:12px 0 16px!important}
+/* S22 · El diseño de la mañana, pulido (8 dic): mismos recuadros de color por sección, pero más bajos,
+   con colores más sobrios (dos tonos, sin brillo ni círculos difusos), texto blanco legible en todo el recuadro
+   y el mismo orden en todas las secciones: título, una línea, selector de país. Mercados tiene su recuadro. */
+html body{--g-markets:linear-gradient(150deg,#0E1533 0%,#22408F 100%);--g-briefing:linear-gradient(150deg,#2A1240 0%,#5E2E8A 100%);--g-checkpoints:linear-gradient(150deg,#08332E 0%,#0F6E58 100%);--g-learn:linear-gradient(150deg,#4A1C07 0%,#9A4710 100%);--g-exposure:linear-gradient(150deg,#072A45 0%,#0D5F80 100%)}
 html body[data-view] .strip:before,html body[data-view] .strip:after{display:none!important}
-html body[data-view] .strip h1,html .hm-band h1{font-family:var(--serif)!important;font-weight:700!important;letter-spacing:-.01em!important;color:var(--ink)!important;font-size:30px!important;line-height:1.12!important;margin:0 0 8px!important}
-html body[data-view] .strip p,html body[data-view] .strip b,html body[data-view] .strip h2,html body[data-view] .strip h3,html .hm-band p{color:var(--ink)!important;opacity:1!important}
-html body[data-view] .strip .facts,html body[data-view] .strip>p,html .hm-band .hm-what,html .hm-band .hm-who,html .hm-band .hm-eye{color:var(--muted)!important}
-html .hm-band .hm-eye{font-size:12px!important;letter-spacing:.1em!important;font-weight:700!important}
-html body[data-view] .strip .linkish,html .hm-band .linkish{color:var(--accent)!important}
-html .pf-sim{background:none!important;color:var(--muted)!important;padding:0!important;letter-spacing:.1em}
-/* selector de país: el mismo control en todas las secciones */
-html .hm-band .pc-pick,html body[data-view] .strip .pc-pick,html .pc-pick{background:var(--sunk)!important;border:0!important;box-shadow:none!important}
-html .hm-band .pc-pick button,html body[data-view] .strip .pc-pick button{background:none!important;color:var(--muted)!important;border:0!important}
-html .hm-band .pc-pick button[aria-pressed=true],html body[data-view] .strip .pc-pick button[aria-pressed=true],html .pc-pick button[aria-pressed=true]{background:#fff!important;color:var(--ink)!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important}
-/* serifa en títulos de sección y titulares de noticias */
-html .s15-h,html .s15-card h3,html .s19-sec>h2,html .s14-c>h2,html .hm-idea .hm-line{font-family:var(--serif)!important;letter-spacing:-.005em!important}
-html .s19-sec>h2:before,html .pc-sec:before{display:none!important}
-/* tarjetas: blancas, planas, mismas esquinas */
-html .hm-today,html .hm-val,html .hm-act,html .hm-next,html .pc-tile,html details.s16-fold,html .s15-card,html .s19-ev,html details.s19-fold,html details.s15-old,html .unit,html .paper,html .pf-t,html .pf-realrow,html .lh-next.s17-hero{background:#fff!important;box-shadow:none!important;border:0!important;border-radius:16px!important}
-html .pc-tile:has(.pc-pill.up:not(.nt)),html .pc-tile:has(.pc-pill.down:not(.nt)){background:#fff!important}
-html .hm-v{background:var(--bg)!important;border:0!important;box-shadow:none!important;border-radius:12px!important}
-/* filas plegables seguidas: una sola lista agrupada */
-html details.s16-fold:has(+details.s16-fold),html details.s19-fold:has(+details.s19-fold){border-bottom-left-radius:0!important;border-bottom-right-radius:0!important;margin-bottom:0!important}
-html details.s16-fold+details.s16-fold,html details.s19-fold+details.s19-fold{border-top-left-radius:0!important;border-top-right-radius:0!important;margin-top:0!important;border-top:1px solid var(--line)!important}
-/* calendario: fecha en azul suave, sin degradado */
-html .s19-d,html .s19-d.tbd{background:var(--accent-soft)!important;color:var(--accent)!important;border-radius:12px!important}
-html .s19-d *{color:var(--accent)!important}
-/* burbujas de Inicio sin anillos de colores */
-html .pc-ring,html .pb-ring{background:var(--line)!important}
-html .pb-in,html .pc-sti.main .pc-ring>span{background:var(--accent)!important}
-/* botones: uno principal (azul lleno), sin sombra 3D */
-html .btn:not(.ghost){background:var(--accent)!important;color:#fff!important;box-shadow:none!important;border-radius:12px!important}
-html .lh-next.s17-hero{color:var(--ink)!important}
-html .lh-next.s17-hero small,html .lh-next.s17-hero h2{color:var(--ink)!important}
-html .lh-next.s17-hero p{color:var(--muted)!important}
-html .s17-hero .btn-w,html .btn-w{background:var(--accent)!important;color:#fff!important;box-shadow:none!important;align-self:stretch!important;text-align:center;min-height:48px}
-html .btn-w:active{transform:none}
-/* Aprende: encabezado de unidad y camino sin efecto 3D */
-html .unit-h{background:#fff!important;color:var(--ink)!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:16px 16px 0 0!important}
-html .unit-h *{color:var(--ink)!important}
-html .unit-h .u-ic{background:var(--accent-soft)!important;color:var(--accent)!important}
-html .unit-h .u-ic *{color:var(--accent)!important}
-html .unit-h .u-p{background:var(--sunk)!important}
-html .unit-h .u-p i{background:var(--accent)!important}
-html .unit-h .freetag{background:var(--accent-soft)!important;color:var(--accent)!important}
-html .pnode{box-shadow:none!important;background:var(--accent)!important;color:#fff!important}
-html .pnode.todo{background:#fff!important;color:var(--accent)!important;box-shadow:inset 0 0 0 2px var(--accent-soft)!important}
-html .pnode.done{background:var(--accent)!important;text-shadow:none!important}
-html .pnode.lockd,html .pn-wrap .pnode.exam.off{background:var(--sunk)!important;color:#7A8090!important;box-shadow:none!important;filter:none!important}
-html .pnode.exam:not(.off){box-shadow:none!important}
-html .pnode:active{transform:scale(.97)}
-html body .pc-tile,html body .s15-card,html body .s19-ev,html body .pf-t,html body .hm-act,html body .hm-v,html body .ccard,html body .lib-r{border-bottom:0!important}
-
-/* S21 · Pulido del estilo sobrio (8 dic): cada sección con su color de identidad en detalles pequeños
-   (barra corta sobre el título, íconos, fechas), tarjetas separadas por sombra suave, selector de país claro
-   y una sola regla de letras: serifa solo en títulos de sección y titulares de noticias. */
-html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-html body{--sec:#2F5BFF;--sec-soft:rgba(47,91,255,.10)}
-html body[data-view=briefing]{--sec:#8B3FC9;--sec-soft:rgba(139,63,201,.10)}
-html body[data-view=checkpoints]{--sec:#0E8A6A;--sec-soft:rgba(14,138,106,.11)}
-html body[data-view=learn]{--sec:#D9620F;--sec-soft:rgba(217,98,15,.11)}
-html body[data-view=exposure]{--sec:#0B7FA6;--sec-soft:rgba(11,127,166,.11)}
-/* cabecera: un tinte suave del color de la sección, texto oscuro, sin degradado */
-html body[data-view] .strip,html .hm-band{border-top:0!important;background:var(--sec-soft)!important;border-radius:20px!important;padding:18px 18px 16px!important;margin:12px 0 16px!important}
-html body[data-view] .strip:before,html body[data-view] .strip:after,html .hm-band:before{display:none!important}
-html body[data-view] .strip h1,html .hm-band h1{font-size:26px!important;line-height:1.15!important;text-wrap:balance}
-html .hm-band .hm-eye,html .pf-sim{color:var(--sec)!important}
-html body[data-view] .strip .facts,html body[data-view] .strip>p,html .hm-band .hm-what{text-wrap:pretty;font-size:15.5px!important;line-height:1.45!important;color:#3F4350!important}
-html .hm-band .pc-pick,html body[data-view] .strip .pc-pick{background:rgba(255,255,255,.7)!important}
-/* selector de país: control segmentado claro */
-html .pc-pick{display:inline-flex!important;background:#E3E4EA!important;}
-html .pc-pick,html .hm-band .pc-pick,html body[data-view] .strip .pc-pick{display:inline-flex!important;border:0!important;border-radius:12px!important;padding:3px!important;box-shadow:none!important}
-html .pc-pick button,html .hm-band .pc-pick button,html body[data-view] .strip .pc-pick button{border-radius:9px!important;min-height:36px;padding:7px 18px!important;color:#3F4350!important;font-weight:600!important}
-html .pc-pick button[aria-pressed=true],html .hm-band .pc-pick button[aria-pressed=true],html body[data-view] .strip .pc-pick button[aria-pressed=true]{background:var(--ink)!important;color:#fff!important;box-shadow:0 1px 2px rgba(0,0,0,.2)!important}
-/* tarjetas: blancas con sombra suave en capas, no flotando sin borde */
-html .hm-today,html .hm-val,html .hm-act,html .hm-next,html .pc-tile,html details.s16-fold,html .s15-card,html .s19-ev,html details.s19-fold,html details.s15-old,html .unit,html .paper,html .pf-t,html .pf-realrow,html .lh-next.s17-hero,html .s15-more{box-shadow:0 0 0 1px rgba(17,24,39,.05),0 1px 2px rgba(17,24,39,.05),0 6px 16px -8px rgba(17,24,39,.10)!important}
-html .paper .pf-t,html .s14-c .pf-t{box-shadow:0 0 0 1px rgba(17,24,39,.08)!important}
-/* una sola regla de letras: la frase del dato de Inicio en sans, cifras tabulares */
-html .hm-idea .hm-line{font-family:var(--body)!important;font-size:19px!important;font-weight:700!important;letter-spacing:-.01em!important;line-height:1.3!important}
-html .hm-big,html .pc-v,html .s19-d{font-variant-numeric:tabular-nums}
-html .s15-card h3,html .s15-h,html .s19-sec>h2,html .s14-c>h2{text-wrap:balance}
-/* subtítulos de grupo (Esta semana, Lo más importante…) con la misma medida */
-html .s15-h,html .s19-sec>h2{font-size:22px!important;margin:26px 0 12px!important}
-/* identidad de sección en detalles: fechas, íconos y etiquetas */
-html .s19-d,html .s19-d.tbd{background:var(--sec-soft)!important;color:var(--sec)!important}
-html .s19-d *{color:var(--sec)!important}
-html .unit-h .u-ic,html .unit-h .freetag,html .hm-v>span:first-child,html .hm-next>span:first-child{background:var(--sec-soft)!important;color:var(--sec)!important}
-html .unit-h .u-ic *{color:var(--sec)!important}
-html .unit-h .u-p i{background:var(--sec)!important}
-html .pc-sec{color:var(--sec)!important;font-weight:700!important;letter-spacing:.1em!important}
-/* botones: sensación al tocar */
-html .btn,html .btn-w,html .pf-t .btn{transition:transform 140ms cubic-bezier(.22,1,.36,1),background-color 180ms ease}
-html .btn:active,html .btn-w:active{transform:scale(.97)!important}
+html body[data-view] .strip,html .hm-band,html .mk-head{padding:18px 16px 16px!important;margin:12px 0 16px!important;border-radius:22px!important;box-shadow:0 10px 24px -16px rgba(11,16,38,.55)!important}
+html body[data-view] .strip h1,html .mk-head h1{font-size:26px!important;line-height:1.15!important;margin:0 0 8px!important;text-wrap:balance}
+html body[data-view] .strip .facts,html body[data-view] .strip>p,html .hm-band .hm-what,html .mk-head .pc-top{opacity:1!important;color:rgba(255,255,255,.9)!important;font-size:15px!important;line-height:1.45!important;text-wrap:pretty}
+html .hm-band{background:var(--g-markets)!important}
+html .hm-band .hm-eye,html .mk-eye,html .pf-sim{color:rgba(255,255,255,.75)!important;font-size:12px!important;font-weight:700!important;letter-spacing:.1em!important;text-transform:uppercase}
+html .pf-sim{background:none!important;padding:0!important;display:block}
+/* selector de país: mismo control blanco translúcido en todas las cabeceras, siempre al final */
+html .hm-band .pc-pick,html body[data-view] .strip .pc-pick,html .mk-head .pc-pick{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:none!important}
+html .hm-band .pc-pick button,html body[data-view] .strip .pc-pick button,html .mk-head .pc-pick button{color:rgba(255,255,255,.9)!important;background:none!important}
+html .hm-band .pc-pick button[aria-pressed=true],html body[data-view] .strip .pc-pick button[aria-pressed=true],html .mk-head .pc-pick button[aria-pressed=true]{background:#fff!important;color:#0B1026!important}
+html .strip.lhead{display:flex!important;flex-direction:column}
+html .strip.lhead>*{order:4}html .strip.lhead>h1{order:1}html .strip.lhead>.facts{order:2}html .strip.lhead>.pc-pickrow{order:3;margin:6px 0 4px!important}
+html .strip.lhead>.lh-next{order:5;margin-top:14px}html .strip.lhead>.s17-prog{order:6}
+/* Mercados: recuadro como las demás secciones */
+html .mk-head{background:var(--g-markets);color:#fff}
+html .mk-eye{margin:0 0 6px}
+html .mk-head h1{font-family:var(--display);font-weight:700;letter-spacing:-.02em;color:#fff}
+html .mk-head .pc-top{margin:0 0 14px!important}
+html .mk-head .pc-pickrow{margin:0!important}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2692,7 +2620,7 @@ function pcHome(){
     var on=S.personalReady&&profList().some(profOn),pool=on?rankEvents(all().filter(matchWl)):all().filter(function(b){return !b.private&&s15In(b,c)}),top=pool.slice(0,3);
     var tf=top.length?'<p class="pc-sec">'+(on?T("Today it touches you","Hoy te afecta"):(c==="co"?T("Today in Colombia","Hoy en Colombia"):T("Today in the US","Hoy en EE. UU.")))+'</p><div class="pc-today">'+top.map(function(b){return '<button class="pc-tn" data-open="'+esc(b.id)+'"><span class="pc-d">'+esc(s19Day(b.eventDate))+(b.reviewed?" · "+T("reviewed","revisada"):"")+"</span><b>"+esc(b.title)+'</b><span class="pc-sum">'+esc(pcLine(b))+"</span></button>"}).join("")+'</div><p class="pc-l pc-tl">'+T("Written by AI from the cited source. ","Escritas por IA a partir de la fuente citada. ")+'<button class="linkish" data-view="briefing">'+(on?T("All that touch you","Todas las que te tocan"):T("All the news","Todas las noticias"))+" →</button></p>":"";
     var dt3=ev.length?'<p class="pc-sec">'+T("Coming dates","Próximas fechas")+"</p>"+ev.slice(0,2).map(function(e){var dd=dayDiff(e.due);return '<div class="pc-date"><span class="pc-db"><b>'+(+e.due.slice(8))+"</b>"+s19Fmt(e.due,{month:"short"})+"</span><div><b>"+esc(e.title)+"</b>"+(dd<=14?' <span class="pc-soon">'+(dd===0?T("today","hoy"):dd===1?T("tomorrow","mañana"):T("in "+dd+" days","en "+dd+" días"))+"</span>":"")+'<p class="pc-l">'+esc(e.why)+"</p></div></div>"}).join("")+'<button class="linkish pc-more" data-view="checkpoints">'+(ev.length>2?T("See the "+ev.length+" dates","Ver las "+ev.length+" fechas"):T("See the calendar","Ver el calendario"))+" →</button>":"";
-    return '<section class="pc" aria-labelledby="pc-h"><h1 id="pc-h" class="sr">'+T("Today, in plain words","Hoy, en palabras simples")+'</h1>'+pcPickHtml()+'<p class="pc-sec">'+T("Markets","Mercados")+'</p><p class="pc-top">'+(f?T("Charts count from "+s19Day(f)+". ","Las gráficas cuentan desde el "+s19Day(f)+". "):"")+T("Each card shows the latest published figure: prices change every business day, rates and inflation once a month. Not real time.","Cada tarjeta trae el último dato publicado: los precios cambian cada día hábil; la tasa y la inflación, una vez al mes. No es tiempo real.")+'</p><div class="pc-grid">'+rows.map(function(id){return pcTile(id,f)}).join("")+'</div><p class="pc-note">'+pcEnds(rows)+T("Tap a card for what it is and its source.","Toca una tarjeta para ver qué es y la fuente.")+"</p>"+(S.pcPick?'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>":"")+"</section>"}
+    return '<section class="pc" aria-labelledby="pc-h"><div class="mk-head"><p class="mk-eye">'+T("Markets","Mercados")+'</p><h1 id="pc-h">'+T("Today's figures, in plain words","Las cifras de hoy, en palabras simples")+'</h1><p class="pc-top">'+(f?T("Charts count from "+s19Day(f)+". ","Las gráficas cuentan desde el "+s19Day(f)+". "):"")+T("Each card shows the latest published figure. Not real time.","Cada tarjeta trae el último dato publicado. No es tiempo real.")+'</p>'+pcPickHtml()+'</div><div class="pc-grid">'+rows.map(function(id){return pcTile(id,f)}).join("")+'</div><p class="pc-note">'+pcEnds(rows)+T("Tap a card for what it is and its source.","Toca una tarjeta para ver qué es y la fuente.")+"</p>"+(S.pcPick?'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>":"")+"</section>"}
   return '<section class="pc" aria-labelledby="pc-h"><h1 id="pc-h" class="sr">'+T("Today, in plain words","Hoy, en palabras simples")+'</h1>'+pcPickHtml()+pcStories()+hl+pcMine()+
     '<div class="pc-grid">'+rows.map(function(id){return pcTile(id,f)}).join("")+'</div><p class="pc-note">'+(f?T("Every change counts from the same day, "+s19Day(f)+". ","Todos los cambios cuentan desde el mismo día, el "+s19Day(f)+". "):"")+pcEnds(rows)+T("Not real time. Tap a card for what it is and its source.","No es tiempo real. Toca una tarjeta para ver qué es y la fuente.")+' <button class="linkish" data-view="method">'+T("Correction, Dec 2: headline dates","Corrección del 2 de diciembre: fechas del titular")+"</button></p>"+
     (S.pcPick?'<div id="mdetail">'+mDetail(S.markets[S.msel])+"</div>":"")+pcLinks(news,ev)+
