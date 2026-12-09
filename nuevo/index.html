@@ -1862,6 +1862,18 @@ html .dl-pop.lk span{line-height:1.35}
 
 /* S27 · En el celular el menú de abajo vive dentro de header.top; esa capa se sube para que las cabeceras de unidad no lo tapen (la lección, z 60, sigue encima). */
 @media (max-width:767px){html body[data-view=learn] header.top{z-index:30!important}}
+
+/* S29 · Inicio: burbujas tipo Instagram arriba (pregunta del día + una por noticia clave). */
+html .ig-row{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 6px;padding:12px 16px 6px;-webkit-overflow-scrolling:touch}
+html .ig-row::-webkit-scrollbar{display:none}
+html .ig-b{flex:none;display:flex;flex-direction:column;align-items:center;gap:5px;width:70px;background:none;border:0;padding:0;font:inherit;color:var(--ink);cursor:pointer}
+html .ig-r{display:block;width:66px;height:66px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--hc),#FFB224,#E1306C,#8B3DF0,var(--hc));transition:transform .15s}
+html .ig-b:active .ig-r{transform:scale(.94)}
+html .ig-b.seen .ig-r{background:#C9CFDA}
+html .ig-i{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;border:3px solid var(--bg,#fff);background:var(--hc);color:#fff;font-size:26px;font-weight:900}
+html .ig-i svg{width:26px;height:26px}
+html .ig-l{display:block;width:70px;font-size:12px;line-height:1.2;font-weight:600;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#3A3F4B}
+html .ig-i.fig{font-size:15px;letter-spacing:-.02em}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2851,8 +2863,8 @@ function mnRender(){var el=$("mn");if(!el){el=document.createElement("div");el.i
   var html='<div class="mn mn-a'+(hs?" hs":"")+'"'+(hs&&s.b?' style="--hc:'+hsCol(s.b)+'"':"")+' role="dialog" aria-modal="true" aria-label="'+(hs?T("Today's stories","Historias de hoy"):T("Your minute","Tu minuto"))+'">'+mnBar(st.length)+'<div class="mn-top"><span class="mn-logo">'+(hs?T("Stories","Historias")+" · "+esc(s19Day(mnToday())):"SignalPoint")+"</span>"+(hs?'<span class="mn-cnt">'+(MN.i+1)+"/"+st.length+"</span>":mnStreak().n?'<span class="mn-cnt"><span class="mn-fire sm" aria-hidden="true"></span>'+mnStreak().n+"</span>":"")+close+'</div><div class="mn-slide">'+(needAns||q?"":'<div class="mn-tap"><button data-mnp="1" aria-label="'+T("Back","Atrás")+'"></button><button data-mnn="1" aria-label="'+T("Next","Siguiente")+'"></button></div>')+'<div class="mn-in">'+(hs?hsBody(s,st.length):mnBody(s))+"</div>"+(hs?hsTip():"")+"</div>"+(needAns||hs?"":'<div class="mn-foot'+fb+'"><button class="mn-cta" data-'+(last?"mnx":"mnn")+'="1">'+nextLbl+"</button></div>")+"</div>";
   var again=!!el.firstChild;el.innerHTML=html;if(again&&el.firstChild)el.firstChild.classList.add("mn-still");
   var f=el.querySelector(".mn-cta,.mn-reply,.mn-opt");if(f&&f.focus)try{f.focus({preventScroll:true})}catch(e){}}
-document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-hsopen],[data-mnopen],[data-mnx],[data-mnn],[data-mnp],[data-mna],[data-mngo],[data-mnread]");if(!t)return;e.stopPropagation();
-  if(t.dataset.hsopen!=null)return mnOpen(0,"hs");if(t.dataset.mnopen!=null)return mnOpen(+t.dataset.mnopen||0);
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-igs],[data-hsopen],[data-mnopen],[data-mnx],[data-mnn],[data-mnp],[data-mna],[data-mngo],[data-mnread]");if(!t)return;e.stopPropagation();
+  if(t.dataset.hsopen!=null)return mnOpen(0,"hs");if(t.dataset.igs!=null){try{var ig=JSON.parse(localStorage.getItem("sp-hs-ids")||"{}");if(ig.d!==mnToday())ig={d:mnToday()};ig[t.dataset.igid]=1;localStorage.setItem("sp-hs-ids",JSON.stringify(ig))}catch(e){}return mnOpen(+t.dataset.igs,"hs")}if(t.dataset.mnopen!=null)return mnOpen(+t.dataset.mnopen||0);
   if(t.dataset.mnx){if(MN.mode!=="hs"&&MN.i>=mnSteps().length-1)mnDone();return mnClose()}
   if(t.dataset.mna!=null){if(MN.ans===null){MN.ans=+t.dataset.mna;MN.lastAns=MN.ans}return mnRender()}
   if(t.dataset.mnp){MN.i=Math.max(0,MN.i-1);MN.ans=null;return mnRender()}
@@ -2897,6 +2909,19 @@ function hmValue(part){var c=s15Country(),nn=all().filter(function(b){return !b.
   if(part==="next")return nxb;
   return '<section class="hm-val" aria-labelledby="hm-vh"><h2 id="hm-vh">'+T("What SignalPoint gives you","Qué te da SignalPoint")+'</h2><div class="hm-vg">'+it.map(function(x){return '<button class="hm-v" data-view="'+x[0]+'"'+(x[3]?' data-pfmode="'+x[3]+'"':"")+(x[4]?' data-nwmine="1"':"")+">"+hmIc(x[3]?"markets":x[4]?"exposure":x[0])+"<b>"+x[1]+"</b>"+((x[3]?live.practice:x[4]?"":live[x[0]])?"":"<small>"+x[2]+"</small>")+((x[3]?live.practice:x[4]?"":live[x[0]])?'<em class="hm-live">'+(x[3]?live.practice:live[x[0]])+"</em>":"")+"</button>"}).join("")+'</div>'+(part==="grid"?"":nxb)+'<p class="hm-vn">'+T("Free. It is not investment advice: we never tell you what to buy or sell.","Gratis. No es asesoría de inversión: nunca te decimos qué comprar o vender.")+"</p></section>"}
 function hmIc(k){return '<span class="hm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+HM_IC[k]+"</svg></span>"}
+var IG_TAG={"inflation":["Inflation","Inflación"],"cpi":["Inflation","Inflación"],"dollar":["Dollar","Dólar"],"trm":["Dollar","Dólar"],"peso":["Dollar","Dólar"],"unemployment":["Jobs","Empleo"],"payrolls":["Jobs","Empleo"],"labor market":["Jobs","Empleo"],"fed":["Fed","Fed"],"fomc":["Fed","Fed"],"interest rates":["Rates","Tasas"],"banrep":["BanRep","BanRep"],"banco de la república":["BanRep","BanRep"],"msci colcap":["Colcap","Colcap"],"equities":["Stocks","Bolsa"],"stocks":["Stocks","Bolsa"],"s&p 500":["S&P 500","S&P 500"],"earnings":["Results","Resultados"],"sovereign rating":["Rating","Calificación"],"fiscal deficit":["Public debt","Deuda pública"],"public debt":["Public debt","Deuda pública"],"oil":["Oil","Petróleo"],"brent":["Oil","Petróleo"],"minimum wage":["Wages","Salario"],"gdp":["Economy","PIB"],"tariffs":["Tariffs","Aranceles"],"gold":["Gold","Oro"],"bitcoin":["Bitcoin","Bitcoin"]};
+var IG_KW=[[/\bFed\b|Reserva Federal|Federal Reserve/i,["Fed","Fed"]],[/unemploy|desemple/i,["Jobless","Desempleo"]],[/payroll|nómina|jobs\b|empleo/i,["Jobs","Empleo"]],[/inflat|IPC|CPI\b/i,["Inflation","Inflación"]],[/dollar|dólar|TRM|peso\b/i,["Dollar","Dólar"]],[/BanRep|Banco de la República/i,["BanRep","BanRep"]],[/Colcap/i,["Colcap","Colcap"]],[/Moody|S&P Global|Fitch|calificación|rating/i,["Rating","Calificación"]],[/Brent|oil|petróleo|crudo/i,["Oil","Petróleo"]],[/GDP|PIB/i,["Economy","PIB"]],[/minimum wage|salario mínimo/i,["Wages","Salario"]],[/tariff|arancel/i,["Tariffs","Aranceles"]],[/S&P 500|Nasdaq|Dow\b|Wall Street/i,["Stocks","Bolsa"]],[/\brates?\b|tasas?\b/i,["Rates","Tasas"]]];
+function igLab(b){if(b.category==="Regulation")return T("Regulation","Regulación");var tt=String(S.lang==="es"&&b.es&&b.es.title||b.title)+" "+b.title;for(var j=0;j<IG_KW.length;j++)if(IG_KW[j][0].test(tt))return T(IG_KW[j][1][0],IG_KW[j][1][1]);
+  var tg=b.tags||[],i,k;for(i=0;i<tg.length;i++){k=String(tg[i]).toLowerCase();if(IG_TAG[k])return T(IG_TAG[k][0],IG_TAG[k][1])}
+  for(i=0;i<tg.length;i++){k=String(tg[i]);if(/^[A-Z]/.test(k)&&!/^(Colombia|US|U\.S\.|United States|Latin America|Chile|Peru|Mexico|Brazil)$/.test(k)&&k.length<=14)return k}
+  return hsCat(b)||T("Today","Hoy")}
+var IG_PAL=["#2F5BFF","#E1306C","#137A52","#D9661A","#8B3DF0","#0B7A76","#C98A00"];
+function igCol(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return IG_PAL[h%IG_PAL.length]}
+function igFig(b){var tt=String(S.lang==="es"&&b.es&&b.es.title||b.title),m=tt.match(/\d[\d.,]*\s?%|\d{1,3}(?:[.,]\d{3})+/);if(!m)return"";var v=m[0].replace(/\s/g,"");if(v.indexOf("%")<0&&igLab(b)!==T("Dollar","Dólar"))return"";return v.length<=6?v:""}
+function hmBubs(){var st=mnStreak(),seen=st.last===mnToday(),ids={};try{ids=JSON.parse(localStorage.getItem("sp-hs-ids")||"{}");if(ids.d!==mnToday())ids={}}catch(e){ids={}}
+  var hl=hsSteps().filter(function(x){return x.t==="hs"});hmBubs._k={};
+  var q='<button class="ig-b'+(seen?" seen":"")+'" data-mnopen="0" aria-label="'+T("Question of the day","Pregunta del día")+(seen?" · "+T("done","hecha"):"")+'"><span class="ig-r" style="--hc:#2F5BFF"><span class="ig-i">?</span></span><span class="ig-l">'+T("Question","Pregunta")+"</span></button>";
+  return '<div class="ig-row" role="list" aria-label="'+T("Today in one minute","Hoy en un minuto")+'">'+q+hl.map(function(s,i){var b=s.b,sn=!!ids[b.id],key=igLab(b)+"|"+igFig(b);if(hmBubs._k[key])return"";hmBubs._k[key]=1;return '<button class="ig-b'+(sn?" seen":"")+'" data-igs="'+i+'" data-igid="'+esc(b.id)+'" aria-label="'+esc(hsCat(b)||T("Story","Historia"))+": "+esc(b.title)+'"><span class="ig-r" style="--hc:'+igCol(igLab(b))+'"><span class="ig-i'+(igFig(b)?" fig":"")+'">'+(igFig(b)?esc(igFig(b)):IC("news"))+'</span></span><span class="ig-l">'+esc(igLab(b))+"</span></button>"}).join("")+"</div>"}
 function hmActs(){var st=mnStreak(),k=st.n,seen=st.last===mnToday(),hseen=false;try{hseen=localStorage.getItem("sp-hs-seen")===mnToday()}catch(e){}
   var hl=hsSteps().filter(function(x){return x.t==="hs"}),b=hl[0]&&hl[0].b,n=hl.length;
   var mn='<button class="hm-act" data-mnopen="0"><span class="pc-bub pb-m'+(seen?" seen":"")+'" aria-hidden="true"><span class="pb-ring"><span class="pb-in"><span class="mn-fire"></span></span>'+(k?'<span class="pb-streak">'+k+"</span>":"")+'</span></span><span class="hm-at"><b>'+(SP_BOLD?T("Question","Pregunta"):T("Your minute","Tu minuto"))+"</b><small>"+(seen?(SP_BOLD?T("Done ✓","Hecha ✓"):T("Done ✓","Hecho ✓")):(SP_BOLD?T("of the day · 1 min","del día · 1 min"):T("1 question","1 pregunta")))+"</small></span></button>";
@@ -2911,7 +2936,7 @@ function hmTicks(c,hid){return '<div class="hm-ticks">'+PC[c].rows.filter(functi
 function vHome(){
   var c=s15Country(),hid=PC[c].hero,h=S.markets[hid],f=pcFrom(),news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=news[0],ev=hmNext(c),k=mnStreak().n;
   var today=new Date().toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{weekday:"long",day:"numeric",month:"long"});
-  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("The economy that touches you, in plain words.","La economía que te toca, en palabras simples.")+"</h1><p class=\"hm-what\">"+T("What happened, who it touches and what comes next, with the source one tap away.","Qué pasó, a quién le toca y qué viene, con la fuente a un clic.")+"</p>"+pcPickHtml()+(SP_BOLD?"":hmActs())+"</div>";
+  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("Today's economy, in plain words.","La economía de hoy, en palabras simples.")+"</h1><p class=\"hm-what\">"+T("What happened, who it affects and what comes next, with the source one tap away.","Qué pasó, a quién afecta y qué viene, con la fuente a un clic.")+"</p>"+pcPickHtml()+(SP_BOLD?"":hmActs())+"</div>";
   var idea="";
   if(h&&h.series&&h.series.length>1&&f){h.id=hid;var i=pcIdx(h,f),cl=mClause(h,i),up=cl.dir==="up",last=mLast(h)[0],days=Math.round((Date.parse(last)-Date.parse(f))/864e5);
     var why=hid==="usdcop"?T("If you pay for something in dollars (trips, online shopping, debts), today it costs you "+(up?"more":"less")+" in pesos.","Si pagas algo en dólares (viajes, compras por internet, deudas), hoy te cuesta "+(up?"más":"menos")+" en pesos."):T("If you have retirement savings in a stock fund (like a 401(k)), it probably moved about the same.","Si tienes ahorros para el retiro en un fondo de acciones (como un 401(k)), probablemente se movió parecido.");
@@ -2931,8 +2956,8 @@ function vHome(){
   if(ev)vis.checkpoints='<span class="hm-ic hm-day" aria-hidden="true"><b>'+(+ev.due.slice(8))+"</b><small>"+esc(s19Fmt(ev.due,{month:"short"}))+"</small></span>";
   if(k)vis.learn='<span class="hm-ic hm-fire" aria-hidden="true"><span class="mn-fire"></span><b>'+k+"</b></span>";
   var list='<div class="hm-list">'+rows.map(function(x){var ic=x[0]==="checkpoints"&&vis.checkpoints||x[0]==="learn"&&vis.learn||hmIc(x[0]);return '<button class="hm-row" data-view="'+x[0]+'">'+ic+'<span class="hm-at"><b>'+x[1]+"</b><small>"+x[2]+"</small></span>"+(x[0]==="markets"&&vis.markets?vis.markets:'<span class="hm-go" aria-hidden="true">→</span>')+"</button>"}).join("")+"</div>";
-  return '<section class="hm" aria-labelledby="hm-h">'+band+
-    (SP_BOLD?'<div class="hm-today">'+idea+hmTicks(c,hid)+story+hmValue("next")+"</div>"+'<div class="hm-acts2"><p class="pc-sec">'+T("If you have a minute more","Si tienes un minuto más")+"</p>"+hmActs()+"</div>":hmValue()+'<div class="hm-today">'+idea+hmTicks(c,hid)+story+"</div>")+(SP_BOLD?"":mineBar)+
+  return '<section class="hm" aria-labelledby="hm-h">'+(SP_BOLD?hmBubs():"")+band+
+    (SP_BOLD?'<div class="hm-today">'+idea+hmTicks(c,hid)+story+hmValue("next")+"</div>":hmValue()+'<div class="hm-today">'+idea+hmTicks(c,hid)+story+"</div>")+(SP_BOLD?"":mineBar)+
     (SP_BOLD?"":'<p class="pc-sec">'+T("Today in each section","Hoy en cada sección")+"</p>"+list)+
     '<p class="hm-trust">'+T("Every figure has its source and date. Written by AI, with corrections in plain sight. We never tell you what to buy or sell.","Cada cifra con su fuente y su fecha. Escrito por IA, con las correcciones a la vista. Nunca te decimos qué comprar o vender.")+' <button class="linkish" data-view="method">'+T("Who makes SignalPoint","Quién hace SignalPoint")+'</button> · <button class="linkish" data-view="plans">'+T("Pro waitlist","Lista de espera de Pro")+"</button></p>"+(SP_BOLD?hmValue("grid"):"")+"</section>";
 }
