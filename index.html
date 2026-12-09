@@ -1857,6 +1857,9 @@ html .dl-tiles{max-width:380px}html .dl-tile strong{font-size:17px}
 html .pn-group .pnode{position:relative}
 html .pn-group .pn-n{position:absolute;right:-8px;top:-8px;min-width:30px;height:26px;padding:0 7px;border-radius:13px;background:#fff;color:#5B6170;border:2px solid var(--gray-d,#C5C9D2);font-size:13px;font-weight:900;line-height:22px;text-align:center}
 html .dl-pop.lk span{line-height:1.35}
+
+/* S27 · En el celular el menú de abajo vive dentro de header.top; esa capa se sube para que las cabeceras de unidad no lo tapen (la lección, z 60, sigue encima). */
+@media (max-width:767px){html body[data-view=learn] header.top{z-index:30!important}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
