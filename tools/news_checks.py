@@ -3,7 +3,8 @@ Labor Statistics data through its official API. No model calls; standard library
 
 Duplicates. Two briefs are the same story when (a) their source URLs are the same after normalising, (b) their titles share
 most of their words, or (c) they cover the same indicator (payrolls, CPI, PCE, GDP...) for the same country and the same
-month or quarter, within a few days. New drafts that duplicate a live brief are held (never published). A live brief whose
+month or quarter, within a few days, or (d) on the same or next day, for the same country, they quote the same distinctive
+figure (6,62 %; 3.8; 23/5) and share some words (two outlets telling one event). New drafts that duplicate a live brief are held (never published). A live brief whose
 source URL is the source of a withdrawn brief, or of an older live brief, is withdrawn with a visible reason.
 
 Expiry. Some briefs describe a moment: a market open or close, a pre-market note, a weekly index summary, a rate valid for
@@ -29,6 +30,10 @@ new us u.s. el la los las de del en y o por con para que se su sus un una al lo 
 def words(t):
     return {w for w in re.findall(r"[a-záéíóúñ0-9][a-záéíóúñ0-9.,%-]*", (t or "").lower()) if w not in STOP and len(w) > 1}
 def nums(t): return set(re.findall(r"\d+(?:[.,]\d+)*", t or ""))
+FIG = re.compile(r"\d+[.,/]\d+")
+def figures(b):
+    """Distinctive figures in a brief's titles: decimals and ratios (6,62 and 6.62 are the same), not plain years or counts."""
+    return {f.replace(",", ".") for t in all_titles(b) for f in FIG.findall(t)}
 def title_similarity(a, b):
     wa, wb = words(a), words(b)
     if not wa or not wb: return 0.0
@@ -98,6 +103,10 @@ def duplicate_of(b, others, window=4, sim=0.6):
                 if other_day and nums(ta) != nums(tb): continue   # e.g. today's dollar open vs yesterday's: new figures, new story
                 s = title_similarity(ta, tb)
                 if s >= sim: return oid, "title %.0f%% the same" % (100 * s)
+        if not other_day and (country(b) == country(o) or not (b.get("region") and o.get("region"))):
+            common = figures(b) & figures(o)
+            if common and max(title_similarity(ta, tb) for ta in all_titles(b) for tb in all_titles(o)) >= 0.2:
+                return oid, "same distinctive figure (%s)" % ", ".join(sorted(common))
         okeys = set()
         for t in all_titles(o): okeys |= topic_keys(t, country(o) if o.get("region") else "*")
         for ka in keys:
