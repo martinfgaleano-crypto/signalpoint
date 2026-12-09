@@ -1860,6 +1860,14 @@ html .dl-pop.lk span{line-height:1.35}
 
 /* S27 · En el celular el menú de abajo vive dentro de header.top; esa capa se sube para que las cabeceras de unidad no lo tapen (la lección, z 60, sigue encima). */
 @media (max-width:767px){html body[data-view=learn] header.top{z-index:30!important}}
+
+/* S28 · Racha: perdón automático de un día por semana y celebración en 3, 7, 14, 30… días. */
+html .dl-mile{margin:2px auto 4px;padding:12px 16px;max-width:380px;border-radius:16px;background:#FFF1E0;border:2px solid #FFB25C;text-align:center}
+html .dl-mile strong{display:block;color:#E36A00;font-size:22px;font-weight:900}
+html .dl-mile span{display:block;color:#8A4B00;font-size:15px;font-weight:700;margin-top:2px}
+html .dl-frz{margin:2px auto 4px;max-width:380px;padding:10px 14px;border-radius:14px;background:#E7F4FF;border:2px solid #9CCBFF;color:#1F5C99;font-size:15px;font-weight:700;line-height:1.35;text-align:left}
+html .s27-frz{color:#1F5C99}
+html .dl-win:has(.dl-mile) .dl-burst{animation:dl-pop .5s ease-out both}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -3425,14 +3433,23 @@ var PKEY="signalpoint.progress";
 function prog(){try{var p=JSON.parse(localStorage.getItem(PKEY)||"null");if(p&&typeof p==="object")return p}catch(e){}return {xp:0,streak:0,last:"",days:{}}}
 function saveProg(p){try{localStorage.setItem(PKEY,JSON.stringify(p))}catch(e){}}
 function todayISO(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function isoD(s){var a=String(s||"").split("-");return a.length===3?new Date(+a[0],+a[1]-1,+a[2]):null}
+function dGap(a,b){var x=isoD(a),y=isoD(b);return x&&y?Math.round((y-x)/864e5):null}
+/* Streak forgiveness: one missed day is forgiven automatically, at most once every 7 days. Nothing to buy. */
+var SMILE=[3,7,14,30,50,100,200,365];
+function freezeReady(p){return !p.freezeAt||dGap(p.freezeAt,todayISO())>=7}
+function freezeBack(p){var d=isoD(p.freezeAt);if(!d)return"";d.setDate(d.getDate()+7);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function award(xp){
-  var p=prog(),t=todayISO(),y=new Date();y.setDate(y.getDate()-1);
-  var yi=y.getFullYear()+"-"+String(y.getMonth()+1).padStart(2,"0")+"-"+String(y.getDate()).padStart(2,"0");
+  var p=prog(),t=todayISO();
   p.xp=(+p.xp||0)+xp;p.days=p.days||{};p.days[t]=(p.days[t]||0)+xp;
-  if(p.last!==t){p.streak=p.last===yi?(+p.streak||0)+1:1;p.last=t}
+  if(p.last!==t){var g=dGap(p.last,t),old=+p.streak||0;
+    if(g===1)p.streak=old+1;
+    else if(g===2&&old>0&&freezeReady(p)){var m=isoD(t);m.setDate(m.getDate()-1);p.freezeAt=m.getFullYear()+"-"+String(m.getMonth()+1).padStart(2,"0")+"-"+String(m.getDate()).padStart(2,"0");p.streak=old+1;S.justFreeze=true}
+    else p.streak=1;
+    p.last=t;if(SMILE.indexOf(p.streak)>=0)S.justMile=p.streak}
   saveProg(p);S.justXP=xp;
 }
-function streakNow(){var p=prog(),t=todayISO(),y=new Date();y.setDate(y.getDate()-1);var yi=y.getFullYear()+"-"+String(y.getMonth()+1).padStart(2,"0")+"-"+String(y.getDate()).padStart(2,"0");return p.last===t||p.last===yi?(+p.streak||0):0}
+function streakNow(){var p=prog(),g=dGap(p.last,todayISO());return g===0||g===1||(g===2&&freezeReady(p))?(+p.streak||0):0}
 /* ---------- Onboarding, sharing ---------- */
 var SITE_URL="https://martinfgaleano-crypto.github.io/signalpoint/";
 /* Entry by need: only points to lessons and calculators that already exist. */
@@ -3464,7 +3481,7 @@ function doShare(text){
 function statsBar(){
   var p=prog(),today=(p.days||{})[todayISO()]||0,done=learnedCount(),acc=accessibleLessons().length,g=goalXP(),open=!!S.lprog,pdone=LESSONS.filter(function(l){return S.learned[l.id]}).length;
   return '<div class="s17-prog"><div class="s17-pl"><span>'+(SP_BOLD?T("You have done ","Llevas ")+"<b>"+pdone+T(" of "," de ")+LESSONS.length+"</b> "+T("lessons in this path","lecciones de este camino"):T("Your progress: ","Tu avance: ")+"<b>"+done+T(" of "," de ")+acc+"</b> "+(isPro()?T("lessons","lecciones"):T("free lessons","lecciones gratis")))+'</span><button class="linkish" data-lprog="1" aria-expanded="'+open+'">'+(SP_BOLD?"🔥 "+(streakNow()?T("Streak: ","Racha: ")+streakNow()+" "+dayWord()+" · "+T("see points","ver puntos"):T("One 2-minute lesson whenever you like","Una lección de 2 minutos cuando quieras")):T("Streak and points","Racha y puntos"))+'</button></div><span class="s17-bar"><i style="width:'+(SP_BOLD?pdone/LESSONS.length*100:acc?done/acc*100:0)+'%"></i></span>'+
-    (open?'<div class="s17-xp"><p>'+T("Points (XP): ","Puntos (XP): ")+"<b>"+(+p.xp||0)+"</b> · "+T("Streak: ","Racha: ")+"<b>"+streakNow()+"</b> "+dayWord()+" · "+T("Today: ","Hoy: ")+"<b>"+today+"</b> "+T("of ","de ")+g+" XP</p><p>"+T("Daily goal, if you want one:","Meta diaria, si quieres una:")+'</p><div class="s17-chips">'+[[10,T("1 lesson","1 lección")],[20,T("2 lessons","2 lecciones")],[30,T("3 lessons","3 lecciones")]].map(function(x){return '<button data-lgoal="'+x[0]+'" aria-pressed="'+(g===x[0])+'">'+x[1]+"</button>"}).join("")+"</div></div>":"")+"</div>";
+    (open?'<div class="s17-xp"><p>'+T("Points (XP): ","Puntos (XP): ")+"<b>"+(+p.xp||0)+"</b> · "+T("Streak: ","Racha: ")+"<b>"+streakNow()+"</b> "+dayWord()+" · "+T("Today: ","Hoy: ")+"<b>"+today+"</b> "+T("of ","de ")+g+" XP</p><p class=\"s27-frz\">🧊 "+(freezeReady(p)?T("If you miss one day, your streak is forgiven (once a week).","Si faltas un día, tu racha se perdona (una vez por semana)."):T("Streak forgiveness used. It comes back on ","Ya usaste el perdón de racha. Vuelve el ")+(function(d){return S.lang==="es"?d.getDate()+" de "+["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"][d.getMonth()]:fmtDate(freezeBack(p))})(isoD(freezeBack(p)))+".")+"</p><p>"+T("Daily goal, if you want one:","Meta diaria, si quieres una:")+'</p><div class="s17-chips">'+[[10,T("1 lesson","1 lección")],[20,T("2 lessons","2 lecciones")],[30,T("3 lessons","3 lecciones")]].map(function(x){return '<button data-lgoal="'+x[0]+'" aria-pressed="'+(g===x[0])+'">'+x[1]+"</button>"}).join("")+"</div></div>":"")+"</div>";
 }
 function dayWord(){return streakNow()===1?T("day","día"):T("days","días")}
 
@@ -3518,7 +3535,9 @@ function dlTop(){var p=prog(),s=streakNow(),g=goalXP(),td=(p.days||{})[todayISO(
     '<button class="dl-s xp" data-lprog="1" aria-label="'+T("Points: ","Puntos: ")+(+p.xp||0)+' XP"><span aria-hidden="true">⚡</span>'+(+p.xp||0)+"</button>"+
     '<button class="dl-s goal" data-lprog="1" aria-label="'+T("Today: ","Hoy: ")+td+T(" of "," de ")+g+' XP" style="--g:'+pc+'%"><i aria-hidden="true"></i>'+td+"/"+g+"</button></div></div>"}
 function lWin(l){var nx=lAfter(l.id),cid=(lessonRef(l.id)||{}).course,cc=SP_CONTENT.courses.filter(function(k){return k.id===cid})[0],z=quizFor(l.id)||{},s=streakNow();
-  return '<div class="lp-win s17-win dl-win" role="status"><div class="dl-burst" aria-hidden="true">★</div><b>'+T("Lesson complete!","¡Lección completada!")+'</b>'+
+  return '<div class="lp-win s17-win dl-win" role="status"><div class="dl-burst" aria-hidden="true">'+(S.justMile?"🔥":"★")+'</div><b>'+T("Lesson complete!","¡Lección completada!")+'</b>'+
+    (S.justMile?'<div class="dl-mile"><strong>'+T(S.justMile+" days in a row!","¡"+S.justMile+" días seguidos!")+"</strong><span>"+(S.justMile===3?T("A habit is starting.","Ya empieza a ser costumbre."):S.justMile===7?T("A full week. Keep the fire going.","Una semana completa. Sigue así."):T("Your streak keeps growing.","Tu racha sigue creciendo."))+"</span></div>":"")+
+    (S.justFreeze?'<div class="dl-frz">🧊 '+T("Your streak was saved: we forgave the day you missed. This happens at most once a week.","Tu racha se salvó: perdonamos el día que faltaste. Esto pasa máximo una vez por semana.")+"</div>":"")+
     '<div class="dl-tiles"><div class="dl-tile xp"><span>'+T("Points","Puntos")+"</span><strong>⚡ +"+(S.justXP||0)+'</strong></div><div class="dl-tile fire"><span>'+T("Streak","Racha")+"</span><strong>🔥 "+s+" "+dayWord()+'</strong></div>'+(function(){var sc=lChkScore(l.id);return sc.n?'<div class="dl-tile ok"><span>'+T("Quick checks","Repasos")+"</span><strong>✓ "+sc.r+"/"+sc.n+"</strong></div>":""})()+'</div>'+
     "<p>"+esc(z.why||"")+"</p>"+
     (nx?'<button class="btn big" data-golesson="'+esc(nx.id)+'">'+T("Continue","Continuar")+'</button><small class="dl-nx">'+T("Next: ","Sigue: ")+esc(nx.title)+" · "+nx.min+" min</small>":'<button class="btn big" '+(cc?'data-course="'+esc(cid)+'"':'data-lbasics="1"')+">"+T("Continue","Continuar")+"</button>")+'<div class="s17-wl">'+(nx?'<button class="linkish" data-lclose="1">'+T("Back to Learn","Volver a Aprende")+"</button>":"")+'<button class="linkish" data-share="'+esc(T("I just finished \u201c","Acabo de terminar \u201c")+l.title+T("\u201d on SignalPoint.","\u201d en SignalPoint."))+'">'+T("Share","Compartir")+"</button></div></div>"}
@@ -3921,7 +3940,7 @@ function dailyBlock(skip){
   return '<section class="daily"><div class="daily-k">'+(now?T("Lesson of the day","Lección del día"):T("Suggested lesson","Lección sugerida"))+'</div><div class="daily-b"><h2>'+esc(l.title)+'</h2><p>'+(now?esc(T("Because of today’s news: ","Por la noticia de hoy: ")):esc(T("Related to this news from ","Relacionada con esta noticia del "))+"<span>"+esc(fmtDate(d.brief.eventDate))+"</span>: ")+'<button class="linkish" data-open="'+esc(d.brief.id)+'">'+esc(d.brief.title)+'</button></p><p class="note">'+esc(l.summary||(l.steps&&l.steps[0])||"")+'</p></div><div class="daily-a">'+
     (locked?'<button class="btn" data-view="plans">'+T("Unlock with Pro","Desbloquear con Pro")+'</button>':'<button class="btn'+(S.view==="learn"?" ghost":"")+'" data-golesson="'+esc(l.id)+'">'+T("Start the lesson","Empezar la lección")+" · "+(l.min||3)+" min</button>")+"</div></section>";
 }
-function lFresh(id){S.justXP=0;S.lstep[id]=0;delete S.lq[id];S.glOpen=null;if(S.lck)delete S.lck[id];if(S.lca)Object.keys(S.lca).forEach(function(k){if(k.indexOf(id+"|")===0)delete S.lca[k]})}
+function lFresh(id){S.justXP=0;S.justMile=0;S.justFreeze=false;S.lstep[id]=0;delete S.lq[id];S.glOpen=null;if(S.lck)delete S.lck[id];if(S.lca)Object.keys(S.lca).forEach(function(k){if(k.indexOf(id+"|")===0)delete S.lca[k]})}
 function goLesson(id){var r=lessonRef(id);if(!r)return;S.course=r.course;S.lesson=id;lFresh(id);if(S.view!=="learn"){S.anim="view";S.view="learn";try{location.hash="learn"}catch(e){}}render();var el=document.querySelector('[data-lesson="'+id+'"]');if(el&&el.scrollIntoView)el.scrollIntoView({block:"center",behavior:"smooth"})}
 var CERTKEY="signalpoint.certname";
 function certName(){try{return localStorage.getItem(CERTKEY)||""}catch(e){return ""}}
