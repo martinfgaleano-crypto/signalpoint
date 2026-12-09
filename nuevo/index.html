@@ -4770,7 +4770,7 @@ function render(){
   if($("tosign"))$("tosign").textContent=S.user?(S.plan==="pro"?"Pro account":"Account"):"Sign in";
   if($("s18-corr"))$("s18-corr").textContent=T("Corrections","Correcciones");
   document.querySelectorAll("nav button,.topro,.tosign").forEach(function(b){if(b.dataset.view===S.view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
-  var nToday=S.briefs.filter(function(b){return dayDiff(String(b.eventDate||"").slice(0,10))>=0}).length;$("n-briefs").textContent=nToday||"";$("n-briefs").title=nToday?T(nToday+" new today",nToday+" nuevas hoy"):"";
+  var nWeek=S.briefs.filter(function(b){return dayDiff(String(b.eventDate||"").slice(0,10))>=-9}).length;$("n-briefs").textContent=nWeek||"";$("n-briefs").title=nWeek?T(nWeek+" stories in the last 10 days",nWeek+" noticias de los últimos 10 días"):"";
   if(S.view!==lastTV){if(!lastTV)track("visit");lastTV=S.view;track("view")}
   $("n-open").textContent=""; /* the count of open follow-ups was an internal figure */
   $("n-wl").textContent=S.wl.length||"";

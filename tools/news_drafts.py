@@ -673,14 +673,14 @@ def checks_selftest():
     adp = {"id": "p", "title": "ADP: US private employers added 76,000 jobs in November", "region": "US", "eventDate": "2026-12-02", "source": {"url": "https://www.cnbc.com/p"}}
     assert NC.duplicate_of(bls, [jobs]) and not NC.duplicate_of(adp, [jobs]), "BLS candidate vs live jobs brief; ADP is not payrolls"
     E = lambda t, ev, today, **k: NC.expiry(dict({"title": t, "eventDate": ev, "source": {"url": ""}}, **k), d(today))
-    assert E("Dollar opens at COP 3,534 in Colombia", "2026-11-26", "2026-11-27")[0] == "quote" and not E("Dollar opens at COP 3,534 in Colombia", "2026-11-26", "2026-11-26"), "one-day quote"
+    assert E("Dollar opens at COP 3,534 in Colombia", "2026-11-26", "2026-12-07")[0] == "quote" and not E("Dollar opens at COP 3,534 in Colombia", "2026-11-26", "2026-11-27") and not E("Dollar opens at COP 3,534 in Colombia", "2026-11-26", "2026-11-26"), "one-day quote"
     assert not E("Colombian peso closes at COP 3,303", "2026-11-20", "2026-11-22"), "Friday close still current on the weekend"
-    assert E("MSCI Colcap falls 6.24% in the week to Nov 20", "2026-11-20", "2026-11-27")[0] == "weekly" and not E("MSCI Colcap falls 6.24% in the week to Nov 20", "2026-11-20", "2026-11-26"), "weekly"
+    assert E("MSCI Colcap falls 6.24% in the week to Nov 20", "2026-11-20", "2026-11-30")[0] == "weekly" and not E("MSCI Colcap falls 6.24% in the week to Nov 20", "2026-11-20", "2026-11-26"), "weekly"
     assert E("Colombia's October usury cap: 28.59%", "2026-11-17", "2026-12-07")[0] == "month" and not E("Colombia's December usury cap", "2026-11-28", "2026-12-07"), "usury month"
     W = [{"due": "2026-12-01"}, {"due": "2026-12-04"}]
-    assert E("Something", "2026-12-01", "2026-12-08", watch=W)[0] == "watch" and not E("Something", "2026-12-01", "2026-12-07", watch=W) and not E("Something", "2026-12-01", "2027-01-01", watch=W + [{"due": ""}]), "watch dates"
-    assert E("Stocks fall after strong jobs report", "2026-12-04", "2026-12-07")[0] == "move", "a one-day move is not a pre-market note"
-    assert E("Asian and European stocks rise as AI shares rebound", "2026-11-27", "2026-11-30", source={"url": "https://www.valoraanalitik.com/premercado-x"})[0] == "premarket", "pre-market by its source"
+    assert E("Something", "2026-12-01", "2026-12-11", watch=W)[0] == "watch" and not E("Something", "2026-12-01", "2026-12-08", watch=W) and not E("Something", "2026-12-01", "2027-01-01", watch=W + [{"due": ""}]), "watch dates"
+    assert E("Stocks fall after strong jobs report", "2026-12-04", "2026-12-14")[0] == "move" and not E("Stocks fall after strong jobs report", "2026-12-04", "2026-12-07"), "a one-day move is not a pre-market note"
+    assert E("Asian and European stocks rise as AI shares rebound", "2026-11-27", "2026-12-07", source={"url": "https://www.valoraanalitik.com/premercado-x"})[0] == "premarket", "pre-market by its source"
     assert not E("Stocks fall in the week to Dec 4", "2026-12-04", "2026-12-07"), "a weekly summary lasts a week"
     q1 = {"id": "d1", "title": "Dollar opens at COP 3,534 in Colombia", "region": "Colombia", "eventDate": "2026-11-26", "source": {"url": "https://x.test/1"}}
     q2 = {"title": "Dollar opens at COP 3,520 in Colombia", "link": "https://x.test/2", "date": "2026-11-27"}

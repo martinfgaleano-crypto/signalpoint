@@ -142,10 +142,13 @@ EXPIRY_TEXT = {
     "watch": ("Everything this brief said to watch has already happened.",
               "Todo lo que esta nota decía vigilar ya ocurrió."),
 }
+KEEP_DAYS = 10
+
 def expiry(b, today):
     """(kind, en, es) if brief b no longer describes the present on `today` (a date), else None."""
     try: ev = date.fromisoformat((b.get("eventDate") or "")[:10])
     except ValueError: return None
+    if (today - ev).days < KEEP_DAYS: return None   # founder (9 Dec): every story stays on the site at least 10 days; each one shows its date
     text = " ".join(all_titles(b)) + " " + ((b.get("source") or {}).get("url") or "")
     kind = None
     if SNAPSHOT.search(text) and business_days_after(ev, today) >= 1: kind = "quote"
