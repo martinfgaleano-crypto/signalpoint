@@ -64,8 +64,19 @@ Deno.serve(async (req) => {
   const briefs: Brief[] = (lb.briefs ?? []).filter((b: Brief) => !(lb.retracted ?? []).includes(b.id));
   const markets: Record<string, Market> = lm.markets ?? lm;
   const today = new Date().toISOString().slice(0, 10);
-  const { data: subs } = await admin.from("digest_subs").select("*").eq("enabled", true).or(`last_sent.is.null,last_sent.lt.${today}`).limit(500);
   const key = Deno.env.get("RESEND_API_KEY"), from = Deno.env.get("DIGEST_FROM");
+  // Test mode (step 1 of the plan to get readers to pay): ?mode=test sends ONE email to the founder's own address,
+  // set only as the secret DIGEST_TEST_TO. It never reads or writes the subscriber list, so it cannot reach a reader.
+  // The reply carries only the status code: the GitHub log is public, and Resend errors can include the address.
+  if (u.searchParams.get("mode") === "test") {
+    const to = Deno.env.get("DIGEST_TEST_TO");
+    if (!to) return new Response(JSON.stringify({ test: true, error: "DIGEST_TEST_TO is not set" }), { status: 400, headers: { "Content-Type": "application/json" } });
+    const m = email("es", [], briefs, markets, SITE);
+    if (!key || !from) return new Response(JSON.stringify({ test: true, subject: m.subject, dry_run: true }), { headers: { "Content-Type": "application/json" } });
+    const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to, subject: "[Prueba] " + m.subject, html: m.html }) });
+    return new Response(JSON.stringify({ test: true, sent: r.ok ? 1 : 0, status: r.status }), { status: r.ok ? 200 : 502, headers: { "Content-Type": "application/json" } });
+  }
+  const { data: subs } = await admin.from("digest_subs").select("*").eq("enabled", true).or(`last_sent.is.null,last_sent.lt.${today}`).limit(500);
   const out: unknown[] = [];
   for (const s of subs ?? []) {
     const unsub = await unsubUrl(s.user_id);
