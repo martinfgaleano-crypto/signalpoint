@@ -484,9 +484,20 @@ def lifecycle(live, ret_map, expired, today, report):
             expired[b["id"]] = {"id": b["id"], "date": now, "kind": x[0], "reason": x[1], "reason_es": x[2]}
             log["expired"].append(expired[b["id"]])
     keep = [b for b in live["briefs"] if b["id"] not in ret_map and b["id"] not in expired]
-    for i, b in enumerate(keep):   # same story, different sources: reported for a person to judge, not withdrawn automatically
-        d = NC.duplicate_of(b, keep[i + 1:])
-        if d and d[1] != "same source URL": log["possible_duplicates"].append({"id": b["id"], "other": d[0], "why": d[1]})
+    # Same event from two outlets. A strong match (same distinctive figure, or same indicator and period, same country) is
+    # withdrawn with a visible reason: the earlier brief stays. A looser match (similar titles) is only reported.
+    for i, b in enumerate(keep):
+        if b["id"] in ret_map: continue
+        d = NC.duplicate_of(b, [o for o in keep[i + 1:] if o["id"] not in ret_map])
+        if not d or d[1] == "same source URL": continue
+        if d[1].startswith(("same distinctive figure", "same indicator and period")):
+            gone, stays = (b["id"], d[0]) if b["id"] > d[0] else (d[0], b["id"])
+            ret_map[gone] = {"id": gone, "date": now, "url": src.get(gone, ""),
+                "reason": "Duplicate: the same event as brief %s, which stays published (%s)." % (stays, d[1]),
+                "reason_es": "Duplicada: el mismo hecho que la nota %s, que sigue publicada (%s)." % (stays, d[1].replace("same distinctive figure", "misma cifra").replace("same indicator and period", "mismo indicador y periodo"))}
+            log["withdrawn"].append(dict(ret_map[gone]))
+        else: log["possible_duplicates"].append({"id": b["id"], "other": d[0], "why": d[1]})
+    keep = [b for b in keep if b["id"] not in ret_map]
     live["briefs"] = keep
 def publish(report, today):
     """Automatic publication with self-review: only drafts that passed the gate, the number check and the editor review."""
@@ -589,6 +600,15 @@ def checks_selftest():
     assert off_topic({"feed": "La República", "title": "La economía uruguaya continúa estancada", "desc": ""}) and not off_topic({"feed": "La República", "title": "Chile y Colombia firman acuerdo", "desc": ""}), "other country"
     assert same_figure("Inflación en 6,62% le pone luces a alza del mínimo", {"title": "Colombia inflation rises to 6.62%", "es": {"title": "La inflación sube a 6,62 %"}}), "same figure"
     assert not same_figure("Dólar cierra en $3.490", {"title": "Inflation 6.62%"}), "different figure"
+    _a = {"id": "2026-12-08-a", "title": "Colombia annual inflation rises to 6.62% in November, DANE reports", "eventDate": "2026-12-08", "region": "Colombia", "source": {"url": "https://a.co/1"}}
+    _b = {"id": "2026-12-08-b", "title": "Colombia's annual inflation rose to 6.62% in November, led by food and rent", "eventDate": "2026-12-08", "region": "Colombia", "source": {"url": "https://b.co/2"}}
+    _c = {"id": "2026-12-08-c", "title": "Colombian exports grew 4.1% in October, DANE says", "eventDate": "2026-12-08", "region": "Colombia", "source": {"url": "https://c.co/3"}}
+    assert NC.duplicate_of(_a, [_b])[1].startswith("same distinctive figure") and NC.duplicate_of(_a, [_c]) is None, "one event, two outlets"
+    _ret, _live, _rep = {}, {"briefs": [_a, _b, _c]}, {}
+    _g = globals(); _src = _g["_source_urls"]; _g["_source_urls"] = lambda: {}
+    try: lifecycle(_live, _ret, {}, "2026-12-09", _rep)
+    finally: _g["_source_urls"] = _src
+    assert list(_ret) == ["2026-12-08-b"] and [b["id"] for b in _live["briefs"]] == ["2026-12-08-a", "2026-12-08-c"], "the later twin is withdrawn, the first stays"
     h, r = first_run([{"feed": "NPR Business", "title": "Jobs report", "desc": ""}, {"feed": "El Colombiano", "title": "Inflación sube", "desc": ""}, {"feed": "NPR Economy", "title": "Rent rises", "desc": ""}, {"feed": "CNBC Finance", "title": "Mortgage rates", "desc": ""}], 4)
     assert [c["feed"] for c in h] == ["NPR Business", "El Colombiano", "CNBC Finance"] and [c["feed"] for c in r] == ["NPR Economy"], "one outlet per run"
     h, r = first_run([{"feed": "El Colombiano", "title": "Dólar abrió a la baja", "desc": ""}, {"feed": "Valora Analitik", "title": "Dólar tendría presión en 2027", "desc": ""}, {"feed": "NPR Business", "title": "How 23/5 stock trading could change the markets", "desc": ""}, {"feed": "Portafolio", "title": "Inflación: los gastos detrás", "desc": ""}], 6)
