@@ -1816,6 +1816,20 @@ html .lplayer .lquiz:has(.lq-f) ~ *,html .lplayer .lesson-b:has(.lq-f) .lnav{vis
 html .dl-st{gap:0}html .dl-s{font-size:15px;padding:0 5px;gap:3px}html .dl-s span{font-size:18px}html .dl-s.goal i{width:18px;height:18px}
 @media (max-width:380px){html .dl-top .pc-pick button{padding:4px 8px!important}}
 html .dl-top{margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;padding-left:max(16px,calc(50vw - 50% + 0px))!important;padding-right:max(16px,calc(50vw - 50% + 0px))!important}
+
+/* S24 · Aprende en un solo camino: todas las unidades seguidas; la cabecera de cada unidad se queda arriba mientras bajas. */
+html body[data-view=learn] .dl-unit{position:relative}
+html body[data-view=learn] .dl-unit+.dl-unit{margin-top:18px}
+html body[data-view=learn] .dl-unit>.unit-h{position:sticky!important;top:64px;z-index:12}
+html body[data-view=learn] .path .pnode.lockd{background:var(--gray)!important;color:#AEB3BE!important;box-shadow:0 7px 0 var(--gray-d)!important}
+html body[data-view=learn] .path .pnode.lockd svg{width:26px;height:26px}
+html .dl-pop.lk{background:#5B6170}html .dl-pop.lk:before{background:#5B6170}html .dl-pop.lk .dl-go{color:#3C4250}
+html body[data-view=learn] .dl-unit .cert{margin:10px 0 0}
+html body[data-view=learn] .dl-unit>.unit-h .u-b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html body[data-view=learn] #unit-colombia>.unit-h{background:#A87300!important;box-shadow:0 5px 0 #6E4C00!important}
+html body[data-view=learn] .path .pnode{display:grid!important;place-items:center!important;padding:0!important}
+html body[data-view=learn] .path .pnode{grid-template-columns:1fr!important;grid-template-rows:1fr!important;text-align:center}
+html body[data-view=learn] .path .pnode>span{justify-self:center!important;align-self:center!important;margin:0!important;grid-column:1!important;grid-row:1!important;display:grid;place-items:center}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -3333,11 +3347,12 @@ function pathLine(list){
   return '<svg class="pline" viewBox="-170 0 340 '+H+'" width="340" height="'+H+'" aria-hidden="true">'+seg+"</svg>";
 }
 function pathNodes(unit,list){
-  var cur=null;list.forEach(function(x){if(!cur&&x.full&&!S.learned[x.l.id])cur=x.l.id});
+  var cur=null;list.forEach(function(x){if(!cur&&x.full&&!S.learned[x.l.id])cur=x.l.id});if(S._dlcur!==undefined)cur=S._dlcur;
   return '<div class="path" style="--u:'+(UCOL[unit]||"#2F5BFF")+'">'+pathLine(list)+list.map(function(x,i){
     var l=x.l,ok=!!S.learned[l.id],off=ZZ[i%ZZ.length]*46;
+    if(!x.full&&SP_BOLD)return '<section class="lesson locked pn-wrap" style="--x:'+off+'px"><button class="lesson-h pnode lockd'+(S.dlpop===l.id?" pop":"")+'" data-dlpop="'+esc(l.id)+'" aria-expanded="'+(S.dlpop===l.id)+'" aria-label="'+esc(l.title)+' · Pro"><span aria-hidden="true">'+IC("lock")+"</span></button>"+(S.dlpop===l.id?'<div class="dl-pop lk" role="dialog" aria-label="'+esc(l.title)+'"><b>'+esc(l.title)+"</b><span>"+T("Lesson ","Lección ")+(i+1)+T(" of "," de ")+list.length+" · "+T("part of Pro","es de Pro")+'</span><button class="dl-go" data-view="plans">'+T("See Pro","Ver Pro")+"</button></div>":"")+"</section>";
     if(!x.full)return '<section class="lesson locked pn-wrap" style="--x:'+off+'px"><div class="lesson-h pnode lockd" title="'+esc(l.title)+'"><span aria-hidden="true">'+IC("lock")+'</span></div><div class="pn-l"><span class="ltitle">'+esc(l.title)+"<small>"+esc(l.summary||"")+"</small></span>"+proLock(l.title)+"</div></section>";
-    return '<section class="lesson pn-wrap'+(ok?" ok":"")+'" style="--x:'+off+'px">'+(cur===l.id?'<span class="pn-start">'+T("Start","Empieza")+"</span>":"")+'<button class="lesson-h pnode'+(ok?" done":"")+(cur===l.id?" cur":(!ok?" todo":""))+(S.dlpop===l.id?" pop":"")+'" data-dlpop="'+l.id+'" aria-expanded="'+(S.dlpop===l.id)+'" aria-label="'+esc(l.title)+'"><span aria-hidden="true">'+(ok?"✓":(lIcon(l.id)||(i+1)))+'</span></button><div class="pn-l"><span class="ltitle">'+esc(l.title)+'</span><span class="lmin">'+(l.free&&!isPro()&&!l.basic?'<span class="freetag">'+T("Free","Gratis")+"</span> ":"")+l.min+" min</span></div>"+(S.dlpop===l.id?'<div class="dl-pop" role="dialog" aria-label="'+esc(l.title)+'"><b>'+esc(l.title)+"</b><span>"+T("Lesson ","Lección ")+(i+1)+T(" of "," de ")+list.length+" · "+l.min+" min</span>"+'<button class="dl-go" data-golesson="'+esc(l.id)+'">'+(ok?T("Review","Repasar"):T("Start +10 XP","Empezar +10 XP"))+"</button></div>":"")+"</section>";
+    return '<section class="lesson pn-wrap'+(ok?" ok":"")+'" style="--x:'+off+'px">'+(cur===l.id?'<span class="pn-start">'+T("Start","Empieza")+"</span>":"")+'<button class="lesson-h pnode'+(ok?" done":"")+(cur===l.id?" cur":(!ok?" todo":""))+(S.dlpop===l.id?" pop":"")+'" data-dlpop="'+l.id+'" aria-expanded="'+(S.dlpop===l.id)+'" aria-label="'+esc(l.title)+'"><span aria-hidden="true">'+(ok?"✓":(lIcon(l.id)||(SP_BOLD&&uIcon(unit,30))||(i+1)))+'</span></button><div class="pn-l"><span class="ltitle">'+esc(l.title)+'</span><span class="lmin">'+(l.free&&!isPro()&&!l.basic?'<span class="freetag">'+T("Free","Gratis")+"</span> ":"")+l.min+" min</span></div>"+(S.dlpop===l.id?'<div class="dl-pop" role="dialog" aria-label="'+esc(l.title)+'"><b>'+esc(l.title)+"</b><span>"+T("Lesson ","Lección ")+(i+1)+T(" of "," de ")+list.length+" · "+l.min+" min</span>"+'<button class="dl-go" data-golesson="'+esc(l.id)+'">'+(ok?T("Review","Repasar"):T("Start +10 XP","Empezar +10 XP"))+"</button></div>":"")+"</section>";
   }).join("")+examNode(unit)+"</div>";
 }
 function player(){
@@ -3508,6 +3523,15 @@ function cmdGo(i){
 /* ---------- Toasts ---------- */
 function toast(msg){var t=$("toast");if(!t){t=document.createElement("div");t.id="toast";t.setAttribute("role","status");document.body.appendChild(t)}t.textContent=msg;t.classList.remove("show");void t.offsetWidth;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(function(){t.classList.remove("show")},2200)}
 /* Round 8: the basics path starts with everyday money for each country (dollar and inflation first in Colombia; inflation and the Fed in the US). */
+/* Learn as one path: market basics, then every course for the reader's country, one unit after another. Only the first open, unfinished lesson of the whole path gets the Start bubble. */
+function dlPath(basics){var cc=s15Country(),units=[{id:"basics",title:T("Market basics","Lo básico del mercado"),blurb:T("Six short lessons tied to the board.","Seis lecciones cortas ligadas al tablero."),list:basics,pro:false}];
+  SP_CONTENT.courses.forEach(function(c){var k=COURSE_CC[c.id];if(k&&k!==cc)return;units.push({id:c.id,title:c.title,blurb:c.blurb,pro:true,list:c.lessons.map(function(l){return {l:l,full:l.free?l:(isPro()&&S.prem&&S.prem.lessons&&S.prem.lessons[l.id]?Object.assign({},l,S.prem.lessons[l.id]):null)}})})});
+  var cur=null;units.forEach(function(u){u.list.forEach(function(x){if(!cur&&x.full&&!S.learned[x.l.id])cur=x.l.id})});
+  S._dlcur=cur;
+  var h=units.map(function(u,i){var dn=u.list.filter(function(x){return S.learned[x.l.id]}).length,hd=unitHead(u.id,i+1,u.title,u.blurb,u.list.length,dn,u.pro,true).replace('<button class="unit-h ccard on"','<div class="unit-h on"').replace(/<span class="u-t"[^>]*>.<\/span><\/button>$/,"</div>");
+    return '<div class="unit dl-unit" id="unit-'+esc(u.id)+'">'+hd+pathNodes(u.id,u.list)+certBlock(u.id,u.title,u.list.map(function(x){return x.l.id}))+"</div>"}).join("");
+  S._dlcur=undefined;
+  return h+(isPro()?"":proCta("Unlock every lesson in all nine courses"));}
 function lBasics(){var o=s15Country()==="co"?["fx","inflation","fed","index","yields","oil"]:["fed","inflation","index","yields","fx","oil"];return LESSONS.slice().sort(function(a,b){var x=o.indexOf(a.id),y=o.indexOf(b.id);return (x<0?99:x)-(y<0?99:y)})}
 function lNext(){var b=lBasics().filter(function(l){return !S.learned[l.id]})[0];if(b)return {id:b.id,title:b.title,min:b.min,unit:"basics",un:T("Market basics","Lo básico del mercado")};
   var r=null;courseLessons().forEach(function(x){if(!r&&x.full&&!S.learned[x.meta.id]){var c=SP_CONTENT.courses.filter(function(k){return k.id===x.course})[0];r={id:x.meta.id,title:x.meta.title,min:x.meta.min,unit:x.course,un:c?c.title:""}}});return r}
@@ -3559,6 +3583,7 @@ function vLearn(){
   if(c){var k=SP_CONTENT.courses.indexOf(c),list=c.lessons.map(function(l){return {l:l,full:l.free?l:(isPro()&&S.prem.lessons[l.id]?Object.assign({},l,S.prem.lessons[l.id]):null)}}),dn=c.lessons.filter(function(l){return S.learned[l.id]}).length;
     main='<div class="unit">'+unitHead(c.id,k+2,c.title,c.blurb,c.lessons.length,dn,true,true).replace('<button class="unit-h ccard on"','<div class="unit-h on"').replace(/<span class="u-t"[^>]*>.<\/span><\/button>$/,"</div>")+'<div class="lessons course-open" id="course-'+esc(c.id)+'"><p class="s17-outc">'+lOut(c.id)+"</p>"+pathNodes(c.id,list)+(isPro()?"":proCta("Unlock every lesson in all nine courses"))+certBlock(c.id,c.title,c.lessons.map(function(l){return l.id}))+"</div></div>";
   }else main='<div class="unit">'+unitHead("basics",1,T("Market basics","Lo básico del mercado"),T("Six short lessons tied to the board.","Seis lecciones cortas ligadas al tablero."),basics.length,bdone,false,true)+'<p class="s17-outc">'+lOut("basics")+"</p>"+pathNodes("basics",basics)+certBlock("basics",T("Market basics","Lo básico del mercado"),LESSONS.map(function(l){return l.id}))+"</div>";
+  if(SP_BOLD)main=dlPath(basics);
   var lib='<aside class="lib" aria-labelledby="lib-h"><h2 id="lib-h">'+T("Courses","Cursos")+"</h2>"+(SP_BOLD?'<p class="lib-n">'+(isPro()?T("All courses are open to you.","Tienes abiertos todos los cursos."):T("The first lesson of each course is free. The rest is Pro.","La primera lección de cada curso es gratis. El resto es Pro."))+"</p>":"")+(SP_BOLD&&!c?"":libRow("basics",T("Market basics","Lo básico del mercado"),LESSONS,!c,true))+lCourses()+"</aside>";
   var nx=lPick(),nf=SP_CONTENT.courses.reduce(function(a,x){return a+x.lessons.filter(function(l){return l.free}).length},0);
   if(SP_BOLD)return '<h1 class="sr">'+T("Learn","Aprende")+"</h1>"+dlTop()+(S.lprog?statsBar():"")+reviewBlock()+'<div class="units lmain l-solo">'+main+"</div>"+
