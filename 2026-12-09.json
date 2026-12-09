@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-09T17:14:21.568994+00:00",
+ "generatedAt": "2026-12-09T18:15:51.514022+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
   "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
   "Valora Analitik": "50 (first date: 2026-12-09 17:00:00)",
-  "Portafolio": "10 (first date: 2026-12-09T12:00:52-05:00)",
-  "La República": "60 (first date: Wed, 09 Dec 2026 17:11:25 +0000)",
-  "Bloomberg Línea": "21 (first date: Wed, 09 Dec 2026 17:09:39 +0000)",
+  "Portafolio": "10 (first date: 2026-12-09T12:28:33-05:00)",
+  "La República": "60 (first date: Wed, 09 Dec 2026 18:13:17 +0000)",
+  "Bloomberg Línea": "21 (first date: Wed, 25 Nov 2026 18:54:10 +0000)",
   "Bloomberg Línea (economía)": "13 (first date: Sat, 06 Jun 2026 10:00:00 +0000)",
-  "Semana (economía)": "34 (first date: Wed, 09 Dec 2026 16:56:52 +0000)",
-  "El Colombiano (negocios)": "20 (first date: Wed, 09 Dec 2026 16:33:57 GMT)",
+  "Semana (economía)": "37 (first date: Wed, 09 Dec 2026 18:12:32 +0000)",
+  "El Colombiano (negocios)": "22 (first date: Wed, 09 Dec 2026 17:49:26 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
   "US Census Bureau (economic indicators)": "4 (first date: Wed, 09 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "6 (first date: Wed, 09 Dec 2026 13:05:01 GMT)",
+  "CNBC Economy": "6 (first date: Wed, 09 Dec 2026 17:41:15 GMT)",
   "CNBC Finance": "6 (first date: Wed, 09 Dec 2026 14:35:28 GMT)",
   "NPR Business": "10 (first date: Wed, 09 Dec 2026 11:20:13 -0500)",
   "NPR Economy": "4 (first date: Wed, 09 Dec 2026 04:41:04 -0500)",
@@ -2495,27 +2495,378 @@
      "Qué decidirá la Fed en sus próximas reuniones."
     ]
    }
+  },
+  {
+   "id": "2026-12-07-colombia-s-minimum-wage-raise-for-2027-must-exce",
+   "title": "Colombia's minimum wage raise for 2027 must exceed 6.62% inflation, central bank chief says",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/confirmado-salario-minimo-en-colombia-debe-aumentar-al-menos-este-monto-para-2027/"
+   },
+   "summary": "Colombia's annual inflation was 6.62% in November, according to DANE. BanRep manager Leonardo Villar says a constitutional ruling requires the minimum wage raise to be above observed inflation. At the current base salary of 1,750,905 pesos a month, a 6.62% raise adds 115,910 pesos and brings it to about 1,866,815 pesos, before the transport allowance. Villar also said productivity grew only 0.15% last year and asked for a raise consistent with inflation moving toward the 3% target.",
+   "actors": [
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A raise above 6.62% would add more than 115,910 pesos a month to the base salary."
+    },
+    {
+     "name": "Employers and business groups",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They ask for a more moderate raise, and a bigger one raises payroll costs."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It wants inflation to fall toward 3%, and a large raise could make that harder if companies pass costs on to prices."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must set the raise by decree by December 30 if workers and employers do not agree."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether workers and employers reach an agreement by the first deadline on December 15",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements from the wage negotiating table."
+    },
+    {
+     "text": "Whether the government issues a decree setting the raise by December 30 if there is no agreement",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the published decree and the percentage it sets."
+    },
+    {
+     "text": "The value set for the 2027 transport allowance",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the final announcement, since the source says it is still to be defined."
+    }
+   ],
+   "unknowns": [
+    "What percentage will finally be agreed or decreed?",
+    "How much will the transport allowance be in 2027?",
+    "Will a raise above inflation push prices up, as BanRep worries?"
+   ],
+   "tags": [
+    "minimum wage",
+    "inflation",
+    "BanRep",
+    "DANE",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay of minimum wage workers",
+      "es": "El sueldo de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a raise above inflation tends to leave minimum wage workers with more buying power.",
+      "why_es": "Si pasa, un aumento por encima de la inflación suele dejar a quienes ganan el mínimo con más poder de compra."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Los precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If a raise is much larger than productivity growth, companies tend to pass part of the higher costs on to prices.",
+      "why_es": "Si el aumento es muy superior al crecimiento de la productividad, las empresas suelen trasladar parte del mayor costo a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El aumento del salario mínimo de 2027 debe superar la inflación de 6,62 %, dice el gerente de BanRep",
+    "summary": "La inflación anual de Colombia fue 6,62 % en noviembre, según el DANE. El gerente del Banco de la República, Leonardo Villar, dice que una sentencia constitucional exige que el aumento del salario mínimo sea superior a la inflación observada. Con el salario básico actual de $1.750.905 al mes, un aumento de 6,62 % suma $115.910 y lo deja en cerca de $1.866.815, sin el auxilio de transporte. Villar también dijo que la productividad creció apenas 0,15 % el año pasado y pidió un aumento coherente con una inflación que se acerque a la meta de 3 %.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "Un aumento superior a 6,62 % sumaría más de $115.910 al mes al salario básico."
+     },
+     {
+      "name": "Empresarios y gremios",
+      "reason": "Piden un aumento más moderado, y uno mayor eleva los costos de nómina."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Quiere que la inflación baje hacia 3 %, y un aumento grande podría dificultarlo si las empresas lo trasladan a los precios."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Debe fijar el aumento por decreto a más tardar el 30 de diciembre si trabajadores y empresarios no se ponen de acuerdo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si trabajadores y empresarios llegan a un acuerdo en el primer plazo, el 15 de diciembre",
+      "note": "Revisar los anuncios oficiales de la mesa de concertación."
+     },
+     {
+      "text": "Si el Gobierno expide el decreto con el aumento antes del 30 de diciembre en caso de no haber acuerdo",
+      "note": "Revisar el decreto publicado y el porcentaje que fija."
+     },
+     {
+      "text": "El valor que se defina para el auxilio de transporte de 2027",
+      "note": "Revisar el anuncio final, pues la fuente dice que aún falta definirlo."
+     }
+    ],
+    "unknowns": [
+     "¿Qué porcentaje se acordará o se decretará al final?",
+     "¿De cuánto será el auxilio de transporte en 2027?",
+     "¿Un aumento por encima de la inflación empujará los precios, como teme el Banco de la República?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-banrep-says-colombian-banks-are-sound-but-overdu",
+   "title": "BanRep says Colombian banks are sound, but overdue mortgages and microloans are rising",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/sistema-financiero-se-mantiene-resiliente-pero-persisten-riesgos-fiscales-y-senales-de-deterioro-en-la-cartera-507987"
+   },
+   "summary": "BanRep's Financial Stability Report 2026-II, published on December 9, says Colombian lenders have enough capital and cash to absorb losses. Banks' capital ratio was 17.2% in September 2026, against a regulatory minimum of 9%. Overdue loans grew 4.1% in real terms (after inflation) for microcredit and 2.8% for housing, while total overdue loans fell 3.5%. BanRep also points to the fiscal deficit, inflation, the stronger peso and El Niño as risks. The government projects a central government deficit of 7.2% of GDP in 2026, and in 2027 either 7.2% with adjustment measures or 9.4% without them.",
+   "actors": [
+    {
+     "name": "Colombian banks and lenders",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their capital, cash and profits are above the minimums, which gives them room to absorb losses."
+    },
+    {
+     "name": "Households with mortgages and microloans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Overdue loans are rising in these two segments, and BanRep says weaker household income could worsen repayment."
+    },
+    {
+     "name": "Indebted households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Household finances remain favorable overall, but the debt burden is 33.4% and savings are 7% of disposable income."
+    },
+    {
+     "name": "Companies exposed to the exchange rate and El Niño",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "BanRep says the exchange rate and El Niño can hurt some sectors even though companies' ability to pay is high."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Overdue loans in microcredit and housing, which rose 4.1% and 2.8% in real terms",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next BanRep stability report and the Superintendencia Financiera's loan quality data."
+    },
+    {
+     "text": "Effect of the August earthquake and El Niño on growth, prices and loan repayment",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE activity and inflation data with the overdue-loan figures."
+    },
+    {
+     "text": "Whether the 2027 fiscal adjustment is carried out (deficit of 7.2% of GDP versus 9.4% without it)",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow the Finance Ministry's fiscal updates."
+    }
+   ],
+   "unknowns": [
+    "How much the earthquake and El Niño will raise overdue loans?",
+    "Will the early warning signs in microcredit and housing spread to other types of loans?",
+    "What will the 2027 deficit be if the government does not apply correction measures?"
+   ],
+   "tags": [
+    "BanRep",
+    "financial stability",
+    "overdue loans",
+    "fiscal deficit",
+    "household debt",
+    "El Niño"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Los bancos en Colombia tienen capital suficiente, pero suben los vencidos en vivienda y microcrédito",
+    "summary": "El Reporte de Estabilidad Financiera 2026-II del Banco de la República, publicado el 9 de diciembre, dice que las entidades financieras tienen capital y liquidez para absorber pérdidas. La solvencia de los bancos fue 17,2 % en septiembre de 2026, con un mínimo regulatorio de 9 %. La cartera vencida creció 4,1 % real en microcrédito y 2,8 % en vivienda, mientras que la vencida total bajó 3,5 %. El Banco también señala como riesgos el déficit fiscal, la inflación, la apreciación del peso y El Niño. El Gobierno proyecta un déficit del Gobierno Nacional Central de 7,2 % del PIB en 2026, y en 2027 de 7,2 % con ajuste fiscal o de 9,4 % sin medidas.",
+    "actors": [
+     {
+      "name": "Bancos y entidades de crédito en Colombia",
+      "reason": "Su capital, su liquidez y sus utilidades están por encima de los mínimos, lo que les da margen para absorber pérdidas."
+     },
+     {
+      "name": "Hogares con crédito de vivienda y microcrédito",
+      "reason": "La cartera vencida sube en estos dos segmentos, y el Banco dice que menos ingresos de los hogares podrían empeorar los pagos."
+     },
+     {
+      "name": "Hogares endeudados",
+      "reason": "La situación financiera de los hogares sigue siendo favorable en general, pero la carga financiera es 33,4 % y el ahorro es 7 % del ingreso disponible."
+     },
+     {
+      "name": "Empresas expuestas a la tasa de cambio y a El Niño",
+      "reason": "El Banco dice que el dólar barato y El Niño pueden golpear a algunos sectores, aunque la capacidad de pago de las empresas es alta."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La cartera vencida de microcrédito y vivienda, que subió 4,1 % y 2,8 % real",
+      "note": "Revisar el próximo reporte de estabilidad del Banco de la República y los datos de calidad de cartera de la Superintendencia Financiera."
+     },
+     {
+      "text": "El efecto del terremoto de agosto y de El Niño en el crecimiento, los precios y el pago de los créditos",
+      "note": "Comparar los datos de actividad e inflación del DANE con las cifras de cartera vencida."
+     },
+     {
+      "text": "Si se aplica el ajuste fiscal de 2027 (déficit de 7,2 % del PIB frente a 9,4 % sin él)",
+      "note": "Seguir las actualizaciones fiscales del Ministerio de Hacienda."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto subirá la cartera vencida por el terremoto y El Niño?",
+     "¿Las alertas en microcrédito y vivienda se extenderán a otros tipos de crédito?",
+     "¿Cuál será el déficit de 2027 si el Gobierno no aplica medidas de corrección?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+   "title": "The dollar closed at 3,486 pesos in Colombia, 4 pesos below the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-la-moneda-cierra-con-tendencia-a-la-baja-el-miercoles-9-de-diciembre/202632/"
+   },
+   "summary": "The US dollar closed at 3,486 pesos in Colombia on December 9, 2026. That is 4 pesos below the official rate (the TRM) of 3,490 pesos set by the Superintendencia Financiera for that day. The dollar opened at 3,506 pesos, which was also the day's high, and fell to a low of 3,480 pesos. The average trading price was about 3,490 pesos, on about US$1,000 million traded against a daily average of US$712 million.",
+   "actors": [
+    {
+     "name": "Colombian importers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A slightly cheaper dollar lowers the peso cost of foreign goods, but a 4 peso move on the day is small."
+    },
+    {
+     "name": "Colombian exporters",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A cheaper dollar means fewer pesos for each dollar they earn abroad, though the daily change is minor."
+    },
+    {
+     "name": "Households that pay in dollars or send money abroad",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their costs follow the exchange rate, and the source reports only a small one-day change."
+    }
+   ],
+   "watch": [
+    {
+     "text": "The official rate (TRM) set for the next trading days compared with 3,490 pesos",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published by the Superintendencia Financiera."
+    },
+    {
+     "text": "Whether the dollar stays below 3,500 pesos in the following sessions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily closing prices reported by the Bolsa de Valores de Colombia and the press."
+    }
+   ],
+   "unknowns": [
+    "What drove the swings between the 3,506 peso open and the 3,480 peso low?",
+    "Will the dollar keep falling or return to the 3,490 peso level?",
+    "How much of the day's move came from local factors and how much from the global dollar?"
+   ],
+   "tags": [
+    "dollar",
+    "pesos",
+    "TRM",
+    "exchange rate",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "El dólar cerró en Colombia a 3.486 pesos, 4 pesos por debajo de la tasa oficial",
+    "summary": "El dólar estadounidense cerró a 3.486 pesos en Colombia el 9 de diciembre de 2026. Es 4 pesos menos que la tasa representativa del mercado (TRM) de 3.490 pesos, fijada por la Superintendencia Financiera para ese día. El dólar abrió a 3.506 pesos, que también fue el precio más alto de la jornada, y bajó hasta un mínimo de 3.480 pesos. El precio promedio de negociación fue de unos 3.490 pesos, con cerca de US$1.000 millones transados frente a un promedio diario de US$712 millones.",
+    "actors": [
+     {
+      "name": "Importadores colombianos",
+      "reason": "Un dólar algo más barato reduce el costo en pesos de los productos extranjeros, pero un cambio de 4 pesos en el día es pequeño."
+     },
+     {
+      "name": "Exportadores colombianos",
+      "reason": "Un dólar más barato les deja menos pesos por cada dólar que ganan afuera, aunque el cambio del día es menor."
+     },
+     {
+      "name": "Hogares que pagan en dólares o envían dinero al exterior",
+      "reason": "Sus costos siguen la tasa de cambio, y la fuente solo reporta un cambio pequeño en un día."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La TRM fijada para los próximos días frente a 3.490 pesos",
+      "note": "Revisar la TRM que publica la Superintendencia Financiera."
+     },
+     {
+      "text": "Si el dólar se mantiene por debajo de 3.500 pesos en las siguientes sesiones",
+      "note": "Comparar los cierres diarios que reportan la Bolsa de Valores de Colombia y la prensa."
+     }
+    ],
+    "unknowns": [
+     "¿Qué causó las oscilaciones entre la apertura de 3.506 pesos y el mínimo de 3.480 pesos?",
+     "¿El dólar seguirá bajando o volverá al nivel de 3.490 pesos?",
+     "¿Qué parte del movimiento del día vino de factores locales y cuál del dólar a nivel global?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 283,
+  "from_feeds": 288,
   "after_filter": 64,
   "sample": [
-   "Fed weighs interest rate hike amid political pressures",
-   "Estiman nueva alza de la tasa de interés del Banco de la República, tras aumento de la inf",
-   "“Absolutamente no”: CUT advierte que no aceptará un alza del salario mínimo inferior al 10",
-   "Dólar más caro; la moneda inicia la jornada del miércoles 9 de diciembre al alza",
-   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+   "Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
+   "Sistema financiero se mantiene resiliente, pero persisten riesgos fiscales y señales de de",
+   "Dólar más barato; la moneda cierra con tendencia a la baja el miércoles 9 de diciembre",
    "How the Fed raising rates might affect the economy",
-   "El dólar cotiza $1,82 por debajo de la TRM, a $3.488, mientras el mercado espera tasas de ",
-   "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+   "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "Dólar cerró a $3.486,19, una caída de $4,3 frente a la TRM del día, a la espera de tasas d",
+   "Monthly Wholesale Trade: Sales and Inventories"
   ],
   "dropped": {
-   "seen": 35,
+   "seen": 39,
    "skip": 14,
    "no_topic": 148,
-   "duplicate": 3
+   "duplicate": 4
   },
   "raw_sample": [
    [
@@ -2551,16 +2902,21 @@
   ]
  },
  "this_run": [
-  "CBS MoneyWatch | Fed weighs interest rate hike amid political pressures",
-  "Portafolio | Estiman nueva alza de la tasa de interés del Banco de la República, tras aumento de la inf",
-  "El Colombiano (negocios) | “Absolutamente no”: CUT advierte que no aceptará un alza del salario mínimo inferior al 10",
-  "Semana (economía) | Dólar más caro; la moneda inicia la jornada del miércoles 9 de diciembre al alza"
+  "Valora Analitik | Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
+  "Portafolio | Sistema financiero se mantiene resiliente, pero persisten riesgos fiscales y señales de de",
+  "Semana (economía) | Dólar más barato; la moneda cierra con tendencia a la baja el miércoles 9 de diciembre"
  ],
  "duplicates_skipped": [
   {
    "title": "Inflación en 6,62% le pone luces a alza del mínimo",
    "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
    "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia abre al alza en $3.502, con la mirada puesta en la decisión de tasas de la FED",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-502-con-la-mirada-puesta-en-la-decision-de-tasas-de-la-fed/",
+   "duplicate_of": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
    "why": "same distinctive figure"
   },
   {
@@ -2993,6 +3349,63 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-09T17:17:02.335115+00:00"
+  },
+  {
+   "id": "2026-12-07-colombia-s-minimum-wage-raise-for-2027-must-exce",
+   "title": "Colombia's minimum wage raise for 2027 must exceed 6.62% inflation, central bank chief says",
+   "url": "https://www.valoraanalitik.com/confirmado-salario-minimo-en-colombia-debe-aumentar-al-menos-este-monto-para-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Title attribution not supported: the title says the central bank chief says the raise 'must exceed 6.62% inflation'. Per the source, Villar only said the raise must be above 'observed inflation' and declined to give a range. Linking that rule to the 6.62% November figure is Valora Analitik's own calculation, not Villar's statement. The source also stresses that 6.62% is not the 2026 year-end inflation, which DANE publishes in January. The Spanish title has the same problem.",
+     "Spanish/English mismatch in the watch list: the English says the government issues the decree 'by December 30', while the Spanish says 'antes del 30 de diciembre' (before December 30). The source says the government has 'hasta el 30 de diciembre' (until December 30), so the Spanish should read 'a más tardar el 30 de diciembre', as the actors section already does."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-banrep-says-colombian-banks-are-sound-but-overdu",
+   "title": "BanRep says Colombian banks are sound, but overdue mortgages and microloans are rising",
+   "url": "https://www.portafolio.co/economia/finanzas/sistema-financiero-se-mantiene-resiliente-pero-persisten-riesgos-fiscales-y-senales-de-deterioro-en-la-cartera-507987",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Banks actor reason (EN and ES) says capital, cash and profits are 'above the minimums'. The source gives a regulatory minimum only for solvency (17.2% vs 9%). It cites no minimum for liquidity (LCR 190.2%, NSFR 117.7%/116.5%) or for profitability (ROA 1.73%), so 'profits above the minimums' is unsupported. Rephrase, e.g., 'capital well above the 9% minimum, strong liquidity and rising profitability (ROA 1.73%)'.",
+     "Summary attributes the 2026 deficit projection of 7.2% of GDP to the government. The source says only 'de acuerdo con las proyecciones presentadas' for 2026; the explicit 'escenario del Gobierno' applies only to 2027. Attribute the 2026 figure to the projections cited in the report, or drop 'The government projects' for 2026.",
+     "Summary says 'Banks' capital ratio' (and 'La solvencia de los bancos'), but the source refers to 'establecimientos de crédito' (credit institutions), which is broader than banks. Use 'credit institutions' / 'establecimientos de crédito'.",
+     "Minor EN/ES mismatch: the English title attributes the assessment to BanRep ('BanRep says...'), but the Spanish title drops the attribution. Align them."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+   "title": "The dollar closed at 3,486 pesos in Colombia, 4 pesos below the official rate",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-la-moneda-cierra-con-tendencia-a-la-baja-el-miercoles-9-de-diciembre/202632/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor wording: the source says only 'el promedio negociado fue de 712 millones de dólares' without saying 'daily'. The draft's 'daily average' (and 'promedio diario' in Spanish) is a reasonable reading but slightly more specific than the source. Consider 'an average of US$712 million' to stay literal.",
+     "Minor consistency: the importer and exporter reasons each describe a one-directional effect (helpful for importers, harmful for exporters, both small), but the impact is labeled 'mixed'. Consider labels that match the stated direction, or 'undetermined' given the small move."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T18:18:20.044568+00:00"
   }
  ],
  "lifecycle": {
@@ -3002,25 +3415,29 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
-   "events": [
-    "fed_hike"
-   ],
-   "rounds": [
-    {
-     "claims": 17,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
-  },
-  {
-   "id": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
+   "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
    "events": [],
    "rounds": [
     {
-     "claims": 16,
+     "claims": 19,
+     "unsupported": [
+      {
+       "text": "Importers feel it first, since a cheaper dollar lowers the peso cost of foreign goods. (ES: Los importadores lo sienten primero...)",
+       "why": "The mechanism is supported, but the claim that importers are affected first is not stated in the source or brief."
+      },
+      {
+       "text": "With only a 4 peso gap on the day, few of them will notice much yet. (ES: casi nadie lo notará todavía)",
+       "why": "This predicts how people will react. The brief only says the move was small."
+      },
+      {
+       "text": "Closes that stay under the 3,506 open would point to a steadier slide. (ES: Cierres que se mantengan bajo los 3.506 de la apertura apuntarían a una caída más firme)",
+       "why": "This inference is not backed by the brief, which uses a 3,500 threshold. Closes below the open do not by themselves indicate a slide, and the claim is not a widely accepted mechanism."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 17,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -3030,8 +3447,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 6
+   "draft": 5,
+   "review": 5
   },
   "limits": {
    "draft": 24,

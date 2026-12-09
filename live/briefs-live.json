@@ -1,6 +1,103 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+   "title": "The dollar closed at 3,486 pesos in Colombia, 4 pesos below the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-la-moneda-cierra-con-tendencia-a-la-baja-el-miercoles-9-de-diciembre/202632/"
+   },
+   "summary": "The US dollar closed at 3,486 pesos in Colombia on December 9, 2026. That is 4 pesos below the official rate (the TRM) of 3,490 pesos set by the Superintendencia Financiera for that day. The dollar opened at 3,506 pesos, which was also the day's high, and fell to a low of 3,480 pesos. The average trading price was about 3,490 pesos, on about US$1,000 million traded against a daily average of US$712 million.",
+   "actors": [
+    {
+     "name": "Colombian importers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A slightly cheaper dollar lowers the peso cost of foreign goods, but a 4 peso move on the day is small."
+    },
+    {
+     "name": "Colombian exporters",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A cheaper dollar means fewer pesos for each dollar they earn abroad, though the daily change is minor."
+    },
+    {
+     "name": "Households that pay in dollars or send money abroad",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their costs follow the exchange rate, and the source reports only a small one-day change."
+    }
+   ],
+   "watch": [
+    {
+     "text": "The official rate (TRM) set for the next trading days compared with 3,490 pesos",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published by the Superintendencia Financiera."
+    },
+    {
+     "text": "Whether the dollar stays below 3,500 pesos in the following sessions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily closing prices reported by the Bolsa de Valores de Colombia and the press."
+    }
+   ],
+   "unknowns": [
+    "What drove the swings between the 3,506 peso open and the 3,480 peso low?",
+    "Will the dollar keep falling or return to the 3,490 peso level?",
+    "How much of the day's move came from local factors and how much from the global dollar?"
+   ],
+   "tags": [
+    "dollar",
+    "pesos",
+    "TRM",
+    "exchange rate",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "El dólar cerró en Colombia a 3.486 pesos, 4 pesos por debajo de la tasa oficial",
+    "summary": "El dólar estadounidense cerró a 3.486 pesos en Colombia el 9 de diciembre de 2026. Es 4 pesos menos que la tasa representativa del mercado (TRM) de 3.490 pesos, fijada por la Superintendencia Financiera para ese día. El dólar abrió a 3.506 pesos, que también fue el precio más alto de la jornada, y bajó hasta un mínimo de 3.480 pesos. El precio promedio de negociación fue de unos 3.490 pesos, con cerca de US$1.000 millones transados frente a un promedio diario de US$712 millones.",
+    "actors": [
+     {
+      "name": "Importadores colombianos",
+      "reason": "Un dólar algo más barato reduce el costo en pesos de los productos extranjeros, pero un cambio de 4 pesos en el día es pequeño."
+     },
+     {
+      "name": "Exportadores colombianos",
+      "reason": "Un dólar más barato les deja menos pesos por cada dólar que ganan afuera, aunque el cambio del día es menor."
+     },
+     {
+      "name": "Hogares que pagan en dólares o envían dinero al exterior",
+      "reason": "Sus costos siguen la tasa de cambio, y la fuente solo reporta un cambio pequeño en un día."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La TRM fijada para los próximos días frente a 3.490 pesos",
+      "note": "Revisar la TRM que publica la Superintendencia Financiera."
+     },
+     {
+      "text": "Si el dólar se mantiene por debajo de 3.500 pesos en las siguientes sesiones",
+      "note": "Comparar los cierres diarios que reportan la Bolsa de Valores de Colombia y la prensa."
+     }
+    ],
+    "unknowns": [
+     "¿Qué causó las oscilaciones entre la apertura de 3.506 pesos y el mínimo de 3.480 pesos?",
+     "¿El dólar seguirá bajando o volverá al nivel de 3.490 pesos?",
+     "¿Qué parte del movimiento del día vino de factores locales y cuál del dólar a nivel global?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
    "title": "The dollar opened at 3,502 pesos, 12 pesos above the official rate of 3,490 pesos",
    "category": "Other",
@@ -4346,115 +4443,9 @@
      "¿Cómo afectarán las tasas de interés altas y la revaluación del peso al consumo de los hogares y a las exportaciones en los próximos trimestres?"
     ]
    }
-  },
-  {
-   "id": "2026-11-17-grupo-argos-ceo-outlines-partial-cementos-argos-",
-   "title": "Grupo Argos CEO outlines partial Cementos Argos stake sale, to keep about 51.5%",
-   "category": "Corporate",
-   "region": "Colombia",
-   "eventDate": "2026-11-17",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/venta-acciones-grupo-argos-cementos-argos/"
-   },
-   "summary": "Grupo Argos CEO Juan Esteban Calle said on the third-quarter investor call that the company is contemplating a sale of part of its Cementos Argos stake, cutting it from 55% to about 51.5% (roughly four points) while keeping control. He described it as a tactical rebalancing meant to meet the free-float requirement for Cementos Argos to enter the MSCI Standard index, with execution expected by the end of the first quarter of 2027. Proceeds would be used to accelerate the share buyback under the ACE 1.0 program. Acciones & Valores estimated that about 46 million shares equal roughly COP 498,000 million, or 70.5 sessions of average Cementos Argos trading volume.",
-   "actors": [
-    {
-     "name": "Grupo Argos",
-     "ticker": "GRUPOARGOS",
-     "impact": "mixed",
-     "reason": "It would reduce its Cementos Argos stake to about 51.5% while keeping control and use the proceeds to speed up its share buyback."
-    },
-    {
-     "name": "Cementos Argos",
-     "ticker": "CEMARGOS",
-     "impact": "mixed",
-     "reason": "A larger free float could help it enter the MSCI Standard index, but the sale of a block equal to 70.5 sessions of average volume is a supply factor."
-    },
-    {
-     "name": "Foreign investors",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Greater international visibility is the stated aim, but the source does not say whether it will draw new demand."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Announcement of the terms and execution of the Cementos Argos share sale by Grupo Argos",
-     "due": "2027-03-31",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check company disclosures and press reports for the sale and Grupo Argos's resulting stake near 51.5%."
-    },
-    {
-     "text": "Any expansion or acceleration of Grupo Argos's ACE 1.0 buyback program",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review Grupo Argos filings and investor communications on the buyback."
-    },
-    {
-     "text": "Cementos Argos moving from MSCI Small Cap to the MSCI Standard index",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check MSCI index review announcements."
-    }
-   ],
-   "unknowns": [
-    "At what price and by what mechanism the shares would be sold.",
-    "Whether meeting the free-float requirement will be enough for MSCI to include Cementos Argos in the Standard index.",
-    "What final size and timing the sale will have, given the CEO's reference to the end of the first quarter of 2027."
-   ],
-   "tags": [
-    "Grupo Argos",
-    "Cementos Argos",
-    "MSCI",
-    "buyback",
-    "ACE 1.0",
-    "Colombia"
-   ],
-   "es": {
-    "title": "Grupo Argos plantea vender parte de Cementos Argos y conservar cerca de 51,5 %",
-    "summary": "El CEO de Grupo Argos, Juan Esteban Calle, dijo en la llamada con inversionistas del tercer trimestre que la compañía contempla vender parte de su participación en Cementos Argos, reduciéndola de 55 % a cerca de 51,5 % (unos cuatro puntos) y conservando el control. Lo describió como un rebalanceo táctico para cumplir el requisito de flotante y que Cementos Argos entre al índice MSCI Standard, con ejecución prevista hacia el cierre del primer trimestre de 2027. Los recursos se usarían para acelerar la recompra de acciones del programa ACE 1.0. Acciones & Valores estimó que cerca de 46 millones de acciones equivalen a unos $498.000 millones, o 70,5 jornadas del volumen promedio de Cementos Argos.",
-    "actors": [
-     {
-      "name": "Grupo Argos",
-      "reason": "Reduciría su participación en Cementos Argos a cerca de 51,5 % conservando el control, y usaría los recursos para acelerar su recompra de acciones."
-     },
-     {
-      "name": "Cementos Argos",
-      "reason": "Un mayor flotante podría ayudarle a entrar al índice MSCI Standard, pero la venta de un bloque equivalente a 70,5 jornadas de volumen promedio supone oferta adicional."
-     },
-     {
-      "name": "Inversionistas extranjeros",
-      "reason": "La mayor visibilidad internacional es el objetivo declarado, pero la fuente no indica si atraerá nueva demanda."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Anuncio de las condiciones y ejecución de la venta de acciones de Cementos Argos por parte de Grupo Argos",
-      "note": "Revisar comunicados de la compañía y prensa sobre la venta y la participación resultante cercana a 51,5 %."
-     },
-     {
-      "text": "Cualquier ampliación o aceleración del programa de recompra ACE 1.0 de Grupo Argos",
-      "note": "Revisar los reportes y comunicaciones a inversionistas de Grupo Argos sobre la recompra."
-     },
-     {
-      "text": "Paso de Cementos Argos del MSCI Small Cap al índice MSCI Standard",
-      "note": "Consultar los anuncios de las revisiones de índices de MSCI."
-     }
-    ],
-    "unknowns": [
-     "A qué precio y mediante qué mecanismo se venderían las acciones.",
-     "Si cumplir el requisito de flotante bastará para que MSCI incluya a Cementos Argos en el índice Standard.",
-     "Qué tamaño y calendario definitivos tendrá la venta, dada la referencia del CEO al cierre del primer trimestre de 2027."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-09T17:17:02.648288+00:00",
+ "updatedAt": "2026-12-09T18:18:20.399709+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4624,30 +4615,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el gasto público se mantiene cerca de su ritmo más lento, el crecimiento tiende a depender más de la demanda de los hogares, que ya pasó de 2,8 % a 1,7 %. Si las tasas de interés siguen altas, los sectores sensibles al crédito, como la construcción, que creció 0,6 %, tienden a seguir débiles. Si el peso sigue fuerte, las importaciones tienden a quitarle espacio a la producción local."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-17-grupo-argos-ceo-outlines-partial-cementos-argos-": {
-   "tease": "Grupo Argos is considering selling about four points of Cementos Argos, cutting its stake from 55% to about 51.5% while keeping control. The CEO says the aim is to meet the free-float requirement for the MSCI Standard index, not to exit the investment. Proceeds would speed up the ACE 1.0 share buyback.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the sale is carried out in an orderly way by the end of the first quarter of 2027, the free-float gap could close and Cementos Argos may move toward the Standard index. If the roughly 46 million shares, equal to 70.5 sessions of average volume, meet thin demand, the extra supply tends to weigh on the shares."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 15,
-   "es": {
-    "tease": "Grupo Argos contempla vender unos cuatro puntos de Cementos Argos, bajando su participación de 55 % a cerca de 51,5 % y conservando el control. El CEO dice que el objetivo es cumplir el requisito de flotante para el índice MSCI Standard, no salir de la inversión. Los recursos acelerarían la recompra de acciones ACE 1.0.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la venta se hace de forma ordenada hacia el cierre del primer trimestre de 2027, la brecha de flotante podría cerrarse y Cementos Argos podría acercarse al índice Standard. Si las cerca de 46 millones de acciones, equivalentes a 70,5 jornadas de volumen promedio, encuentran poca demanda, la oferta adicional tiende a presionar el precio."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5488,6 +5455,30 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el dólar se queda cerca de 3.500 durante el día, las importaciones y las deudas en dólares suelen seguir un poco más caras en pesos. Si baja de nuevo hacia 3.490, esa presión tiende a aliviarse. Si cambian el petróleo o las señales de la Fed, el peso podría moverse para cualquier lado, y la fuente no dice cuál factor pesaría más."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p": {
+   "tease": "The dollar closed at 3,486 pesos on December 9, which is 4 pesos under the official rate (TRM) of 3,490. It opened at 3,506, which was also the day's high, then fell to a low of 3,480. About US$1,000 million traded, against a daily average of US$712 million. The move on the day is small.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the dollar keeps closing below 3,500 pesos, foreign goods tend to cost importers a little fewer pesos, while exporters tend to get a little fewer pesos for each dollar they earn. If it drifts back to the 3,490 level or above, the day's dip would look more like a passing swing. The source does not say which is likelier."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 17,
+   "es": {
+    "tease": "El dólar cerró a 3.486 pesos el 9 de diciembre, 4 pesos por debajo de la tasa representativa del mercado (TRM) de 3.490. Abrió a 3.506, que también fue el precio más alto del día, y bajó hasta un mínimo de 3.480. Se transaron cerca de US$1.000 millones, frente a un promedio diario de US$712 millones. El movimiento del día es pequeño.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el dólar sigue cerrando por debajo de 3.500 pesos, los productos extranjeros tienden a costarles a los importadores algo menos de pesos, y los exportadores tienden a recibir algo menos de pesos por cada dólar que ganan. Si vuelve al nivel de 3.490 o lo supera, la baja del día se vería más como una oscilación pasajera. La fuente no dice cuál es más probable."
     },
     "parts": [
      "Quién lo siente primero",

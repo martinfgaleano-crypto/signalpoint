@@ -104,3 +104,23 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p-es.png
+
+El dólar cerró en Colombia a 3.486 pesos, 4 pesos por debajo de la tasa oficial
+
+El dólar estadounidense cerró a 3.486 pesos en Colombia el 9 de diciembre de 2026.
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p-en.png
+
+The dollar closed at 3,486 pesos in Colombia, 4 pesos below the official rate
+
+The US dollar closed at 3,486 pesos in Colombia on December 9, 2026.
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p/?de=ig
+
+Not investment advice. #markets #investing #economy
+
