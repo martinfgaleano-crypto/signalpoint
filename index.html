@@ -1737,7 +1737,7 @@ html body[data-view=learn] .l-solo>p,html body[data-view=learn] .l-solo .u-why{d
 /* el camino */
 html body[data-view=learn] .path .pline{display:none}
 html body[data-view=learn] .path .pn-wrap{position:relative;display:flex;flex-direction:column;align-items:center;transform:translateX(var(--x));min-height:0!important;margin:0 0 22px!important}
-html body[data-view=learn] .path .pn-l{display:none}
+html body[data-view=learn] .path .pn-l{display:flex;margin-top:10px!important;background:none!important;padding:0!important;max-width:170px}html body[data-view=learn] .path .pn-l .ltitle{font-size:14px;font-weight:800;color:#3C4250;line-height:1.25}html body[data-view=learn] .path .pn-l .lmin{font-size:12px}html body[data-view=learn] .path .pn-l .freetag{display:none}
 html body[data-view=learn] .path .pnode{width:72px!important;height:66px!important;border-radius:50%!important;border:0!important;display:grid;place-items:center;background:var(--u)!important;color:#fff!important;box-shadow:0 7px 0 color-mix(in srgb,var(--u) 68%,#000)!important;transition:transform .1s,box-shadow .1s;cursor:pointer;outline-offset:6px}
 html body[data-view=learn] .path .pnode svg{width:32px;height:32px;stroke-width:2.8}
 html body[data-view=learn] .path .pnode:active{transform:translateY(5px);box-shadow:0 2px 0 color-mix(in srgb,var(--u) 68%,#000)!important}
@@ -1830,7 +1830,7 @@ html body[data-view=learn] .path .pnode{grid-template-columns:1fr!important;grid
 html body[data-view=learn] .path .pnode>span{justify-self:center!important;align-self:center!important;margin:0!important;grid-column:1!important;grid-row:1!important;display:grid;place-items:center}
 
 /* S25 · Aprende: arriba como una app de idiomas (sin la barra negra en el celular, bandera del país, racha, puntos, meta) y repaso rápido después de cada pantalla de la lección. */
-@media (max-width:767px){html body[data-view=learn] header.top{height:0!important;min-height:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;overflow:visible!important}html body[data-view=learn] header.top .mark,html body[data-view=learn] header.top .wrap>button{display:none!important}html body[data-view=learn] main{padding-top:0!important}}
+
 html .dl-top{min-height:60px}
 html .dl-flag{display:flex;align-items:center;gap:6px;border:2px solid var(--gray,#E4E6EB);border-bottom-width:4px;background:#fff;border-radius:12px;padding:4px 10px 4px 6px;min-height:40px;font:inherit;font-weight:900;font-size:14px;color:#5B6170;cursor:pointer}
 html .dl-flag span{white-space:nowrap}html .dl-flag svg{flex:none;border-radius:4px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
@@ -1901,6 +1901,12 @@ html .mn31-mini>span{width:100%;font-weight:700;font-size:12px;letter-spacing:.0
 html .mn31-mini em{font-style:normal;display:inline-flex;align-items:center;gap:5px;padding:3px 9px 3px 4px;border-radius:999px;background:rgba(47,91,255,.07)}
 html .mn31-mini .mn31-a{width:20px;height:20px;font-size:12px}
 html .hs-h+.mn31-mini,html .mn-q+.mn31-mini{font-size:14px}
+
+html .pf-fixd{padding:8px 12px!important}html .pf-fixd summary{cursor:pointer;font-size:14px}html .pf-fixd[open] summary{margin-bottom:6px}
+html .pf-ccy .linkish{font-weight:700}
+html .dl-s small{font-size:12px;font-weight:700;opacity:.8}
+html .s15-card .mn31-mini{margin:8px 0 4px}
+html body[data-view=learn] .dl-top{position:relative!important;top:auto!important}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2176,7 +2182,7 @@ function s15All(tools,body,filtering,list,top,near,far,home){if(!SP_BOLD||filter
   return '<details class="s15-f s15-allf" data-s15o="all"'+(O.all?" open":"")+"><summary>"+T("See all "+list.length+" stories","Ver las "+list.length+" noticias")+"<small>"+T((top.length+near.length)+" from "+home+" · "+far.length+" from elsewhere",(top.length+near.length)+" de "+home+" · "+far.length+" de otros países")+"</small></summary>"+tools+body+"</details>"}
 function s15Card(b){
   var src=(b.source||{}).name;
-  return '<button class="slip s15-card" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+(b.summary?'<p class="pc-sum">'+esc(pcLine(b))+"</p>":"")+(SP_BOLD?s15Gloss(b)+s15Touch(b):"")+numbersChip(b)+
+  return '<button class="slip s15-card" data-id="'+esc(b.id)+'" aria-current="'+(S.sel===b.id)+'">'+s15Meta(b)+"<h3>"+esc(b.title)+"</h3>"+(mnMini(b)||(b.summary?'<p class="pc-sum">'+esc(pcLine(b))+"</p>":""))+(SP_BOLD?s15Gloss(b)+s15Touch(b):"")+numbersChip(b)+
     (matchWl(b)&&(!SP_BOLD||nwOn().length)?'<p class="note">★ '+matchWhy(b)+"</p>":"")+
     '<p class="s15-by">'+(src?T("Source: ","Fuente: ")+esc(src)+(SP_BOLD?T(" · link to the original inside"," · enlace al original adentro"):"")+". ":"")+(b.private||s15Auto(b)?"":T("Reviewed by a person.","Revisada por una persona."))+"</p></button>";
 }
@@ -2193,8 +2199,8 @@ function s15In(b,c){return String(b.region||"").split(/\s*\/\s*/).indexOf(c==="c
 function s15Rank(items){return items.slice().sort(function(a,b){return matchingTerms(b).length-matchingTerms(a).length||String(b.eventDate).localeCompare(String(a.eventDate))||(a.id<b.id?-1:a.id>b.id?1:0)})}
 /* Up to three to start with: the reader's country, last 14 days, one per subject. First economic data, then central banks and rules, then the rest.
    Market prices go out of date in a day and stock picks are someone else's advice: neither leads. */
-function s15Top(list,c){
-  var pick=[],own=s15Rank(list.filter(function(b){var d=dayDiff(String(b.eventDate||"").slice(0,10));return d<=1&&d>=-14&&s15In(b,c)&&!s15Price(b)&&!s15Picks(b)}));
+function s15Top(list,c){if(!s15Top.win){s15Top.win=3;var r3=s15Top(list,c);s15Top.win=0;if(r3.length)return r3;s15Top.win=14;var r14=s15Top(list,c);s15Top.win=0;return r14}
+  var pick=[],own=s15Rank(list.filter(function(b){var d=dayDiff(String(b.eventDate||"").slice(0,10));return d<=1&&d>=-(s15Top.win||14)&&s15In(b,c)&&!s15Price(b)&&!s15Picks(b)}));
   var tags=function(b){return arr(b.tags).map(function(t){return String(t).toLowerCase()}).filter(function(t){return["colombia","us","united states"].indexOf(t)<0})};
   var lvl=function(b){return matchWl(b)?0:b.category==="Macro data"?1:b.category==="Central banks"||b.category==="Regulation"?2:3};
   [0,1,2,3].forEach(function(n){own.forEach(function(b){
@@ -2365,6 +2371,7 @@ function mnRead(b){
 }
 /* Textbook direction of everyday things, per event and direction. [arrow, label, why]. Arrow: 1 up, -1 down, 0 same. */
 function mnRows(r){
+  var USR=typeof s15Country==="function"&&s15Country()==="us";
   var d=r.dir,R=function(a,en,es,wen,wes,g){return [a*d,T(en,es),T(wen,wes),(g||0)*a*d]};   // g: +1 good for the reader when it goes up, -1 bad, 0 depends
   if(d===0)return [[0,T("Your everyday prices and rates","Tus precios y tasas de todos los días"),T("When a figure holds, the usual chain does not start; what matters is whether it moves next time.","Cuando una cifra se queda quieta, la cadena de siempre no arranca; importa si se mueve la próxima vez.")]];
   if(r.k==="infl"&&!r.us)return [
@@ -2372,10 +2379,20 @@ function mnRows(r){
     R(1,"Loan and card rates","Tasas de créditos y tarjetas","The central bank tends to move its rate with inflation, and loans follow.","El Banco de la República suele mover su tasa según la inflación, y los créditos la siguen.",-1),
     R(1,"What a CDT pays","Lo que paga un CDT","What savings pay tends to follow interest rates.","Lo que paga el ahorro suele seguir a las tasas de interés.",1),
     R(-1,"What your salary buys","Lo que alcanza tu sueldo","If your pay rises less than prices, it buys less.","Si tu sueldo sube menos que los precios, compra menos.",1)];
+  if(r.k==="infl"&&USR)return [
+    R(1,"Prices you pay","Lo que pagas en la tienda","Inflation is the pace at which prices rise.","La inflación es el ritmo al que suben los precios.",-1),
+    R(1,"Card and loan rates","Tasas de tarjetas y préstamos","Higher inflation makes the Fed less likely to cut, and card rates follow the Fed.","Más inflación hace menos probable que la Fed baje tasas, y las tarjetas siguen a la Fed.",-1),
+    R(1,"What savings accounts pay","Lo que pagan las cuentas de ahorro","Savings rates tend to follow the Fed's rate.","Lo que paga el ahorro suele seguir la tasa de la Fed.",1),
+    R(-1,"Stock funds and 401(k)s","Fondos de acciones y 401(k)","Higher rates tend to weigh on share prices.","Tasas más altas tienden a pesar sobre las acciones.",1)];
   if(r.k==="infl")return [
     R(1,"US interest rates","Tasas de interés en EE. UU.","Higher inflation makes the Fed less likely to cut.","Más inflación hace menos probable que la Fed baje tasas.",0),
     R(1,"The dollar in pesos","El dólar en pesos","High US rates tend to strengthen the dollar against other currencies.","Tasas altas en EE. UU. tienden a fortalecer el dólar frente a otras monedas.",0),
     R(-1,"Stock markets","Las bolsas","Higher rates tend to weigh on share prices.","Tasas más altas tienden a pesar sobre las acciones.",1)];
+  if(r.k==="rate"&&r.us&&USR)return [
+    R(1,"Card and loan rates","Tasas de tarjetas y préstamos","Card and variable-rate loans move with the Fed's rate.","Las tarjetas y los préstamos de tasa variable se mueven con la tasa de la Fed.",-1),
+    R(1,"What savings accounts pay","Lo que pagan las cuentas de ahorro","Savings rates tend to follow the Fed's rate.","Lo que paga el ahorro suele seguir la tasa de la Fed.",1),
+    R(1,"New mortgage rates","Tasas de hipotecas nuevas","They tend to move the same way, with a lag.","Suelen moverse igual, con retraso.",-1),
+    R(-1,"Stock funds and 401(k)s","Fondos de acciones y 401(k)","Borrowing costs more, so companies are worth less on paper.","Endeudarse cuesta más y las empresas valen menos en el papel.",1)];
   if(r.k==="rate"&&r.us)return [
     R(1,"The dollar in pesos","El dólar en pesos","Higher US rates tend to pull money toward the dollar.","Tasas más altas en EE. UU. tienden a llevar plata hacia el dólar.",0),
     R(1,"Dollar loans","Créditos en dólares","They are priced off US rates.","Se fijan a partir de las tasas de EE. UU.",-1),
@@ -2398,6 +2415,10 @@ function mnRows(r){
     R(-1,"Household spending","Consumo de los hogares","Spending tends to follow how many people have an income.","El gasto suele seguir a cuántas personas tienen ingresos.",0),
     R(-1,"Room for higher pay","Margen para mejores sueldos","The more people looking for work, the harder raises are to get.","Entre más personas buscan trabajo, más difícil es conseguir aumentos.",1),
     R(-1,"Interest rates","Tasas de interés","A weaker job market gives the central bank room to cut; a stronger one, less.","Un mercado laboral más débil le da espacio al banco central para bajar tasas; uno más fuerte, menos.",0)];
+  if(r.k==="uspay"&&USR)return [
+    R(1,"Job openings","Facilidad para conseguir trabajo","More jobs added usually means more openings; fewer jobs, fewer openings.","Más empleos creados suele significar más vacantes; menos empleos, menos vacantes.",1),
+    R(1,"Room for pay raises","Margen para aumentos de sueldo","A strong job market tends to push pay up; a weak one, less.","Un mercado laboral fuerte tiende a subir los sueldos; uno débil, menos.",1),
+    R(1,"Card and loan rates","Tasas de tarjetas y préstamos","With more jobs the Fed has less reason to cut; with fewer jobs, more.","Con más empleo la Fed tiene menos razones para bajar tasas; con menos empleo, tiene más.",0)];
   if(r.k==="uspay")return [
     R(1,"US interest rates","Tasas de interés en EE. UU.","With more jobs the Fed has less reason to cut; with fewer, more.","Con más empleo la Fed tiene menos razones para bajar tasas; con menos, tiene más.",0),
     R(1,"The dollar in pesos","El dólar en pesos","The dollar tends to move with the strength of US jobs.","El dólar suele moverse con la fuerza del empleo en EE. UU.",0),
@@ -2406,12 +2427,18 @@ function mnRows(r){
     R(1,"Jobs","El empleo","Jobs tend to follow the economy; when growth is small, so is the effect.","El empleo suele seguir a la economía; si crece poco, el efecto es pequeño.",1),
     R(1,"Business sales","Las ventas de los negocios","Sales tend to follow how busy the economy is.","Las ventas suelen seguir el ritmo de la economía.",1),
     R(1,"Interest rates","Las tasas de interés","If the economy speeds up, the central bank has less reason to cut; if it slows, more.","Si la economía se acelera, el Banco de la República tiene menos razones para bajar tasas; si se frena, tiene más.",0)];
+  if(r.k==="gdp"&&USR)return [
+    R(1,"Jobs","El empleo","Jobs tend to follow the economy; when growth is small, so is the effect.","El empleo suele seguir a la economía; si crece poco, el efecto es pequeño.",1),
+    R(1,"Card and loan rates","Tasas de tarjetas y préstamos","If the economy speeds up, the Fed has less reason to cut; if it slows, more.","Si la economía se acelera, la Fed tiene menos razones para bajar tasas; si se frena, tiene más.",0)];
   if(r.k==="gdp")return [
     R(1,"Colombian sales to the US","Ventas de Colombia a EE. UU.","What the US buys abroad tends to follow its economy.","Lo que EE. UU. le compra al mundo suele seguir a su economía.",1),
     R(1,"US interest rates","Tasas de interés en EE. UU.","If the US economy speeds up, the Fed has less reason to cut; if it slows, more.","Si la economía de EE. UU. se acelera, la Fed tiene menos razones para bajar tasas; si se frena, tiene más.",0)];
   if(r.k==="stk"&&r.co)return [
     R(1,"Your pension fund","Tu fondo de pensiones","Pension funds keep part of their money in Colombian shares, so their value moves with the market.","Los fondos de pensiones tienen parte de su plata en acciones colombianas, así que su valor se mueve con la bolsa.",1),
     R(1,"Funds that hold shares","Fondos que tienen acciones","Their value moves with the stock market.","Su valor se mueve con la bolsa.",1)];
+  if(r.k==="stk"&&USR)return [
+    R(1,"Your 401(k) or IRA","Tu 401(k) o IRA","Most retirement funds hold these companies, so they move with the market.","La mayoría de fondos de retiro tienen estas empresas, así que se mueven con la bolsa.",1),
+    R(1,"Index funds","Fondos indexados","Their value moves with the stock market.","Su valor se mueve con la bolsa.",1)];
   if(r.k==="stk")return [
     R(1,"Funds that copy US indexes","Fondos que copian índices de EE. UU.","Many funds sold in Colombia track the S&P 500.","Muchos fondos que se venden en Colombia siguen al S&P 500.",1),
     R(1,"Your pension fund","Tu fondo de pensiones","Pension funds keep part of their money in foreign shares.","Los fondos de pensiones tienen parte de su plata en acciones del exterior.",1)];
@@ -3088,7 +3115,7 @@ function igLab(b){if(b.category==="Regulation")return T("Regulation","Regulació
   return hsCat(b)||T("Today","Hoy")}
 var IG_PAL=["#2F5BFF","#E1306C","#137A52","#D9661A","#8B3DF0","#0B7A76","#C98A00"];
 function igCol(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return IG_PAL[h%IG_PAL.length]}
-function igFig(b){var tt=String(S.lang==="es"&&b.es&&b.es.title||b.title),m=tt.match(/\d[\d.,]*\s?%|\d{1,3}(?:[.,]\d{3})+/);if(!m)return"";var v=m[0].replace(/\s/g,"");if(v.indexOf("%")<0&&igLab(b)!==T("Dollar","Dólar"))return"";return v.length<=6?v:""}
+function igFig(b){return"";var tt=String(S.lang==="es"&&b.es&&b.es.title||b.title),m=tt.match(/\d[\d.,]*\s?%|\d{1,3}(?:[.,]\d{3})+/);if(!m)return"";var v=m[0].replace(/\s/g,"");if(v.indexOf("%")<0&&igLab(b)!==T("Dollar","Dólar"))return"";return v.length<=6?v:""}
 function hmBubs(){var st=mnStreak(),seen=st.last===mnToday(),ids={};try{ids=JSON.parse(localStorage.getItem("sp-hs-ids")||"{}");if(ids.d!==mnToday())ids={}}catch(e){ids={}}
   var hl=hsSteps().filter(function(x){return x.t==="hs"});hmBubs._k={};
   var q='<button class="ig-b'+(seen?" seen":"")+'" data-mnopen="0" aria-label="'+T("Your minute","Tu minuto")+(seen?" · "+T("done today","hecho hoy"):"")+'"><span class="ig-r" style="--hc:#2F5BFF"><span class="ig-i"><span class="mn-fire" aria-hidden="true"></span></span></span><span class="ig-l">'+T("Your minute","Tu minuto")+"</span></button>";
@@ -3507,7 +3534,7 @@ function weekBlock(){
   var w=SP_CONTENT.week;if(!w)return"";
   var full=isPro()&&S.prem.week,cur=full||w,end=(/(\d{4}-\d{2}-\d{2})$/.exec(String(cur.id||w.id||""))||[])[1];
   /* Current up to seven days after the week it covers; from day eight, an archive: closed, dated, and no longer used to offer Pro. Plans uses the same limit. */
-  if(!end||dayDiff(end)<-7)return '<details class="s15-old" data-s15o="w"'+(S.s15o&&S.s15o.w?" open":"")+'><summary>'+T("Earlier edition · ","Edición anterior · ")+esc(cur.title)+"</summary><p><b>"+(end?T("It covers the week that ended on "+s15Day(end)+". It does not describe this week.","Cubre la semana que terminó el "+s15Day(end)+". No describe esta semana."):T("This edition has no date, so do not read it as current.","Esta edición no tiene fecha; no la leas como actual."))+"</b> "+T("There is no newer edition here yet.","Aquí todavía no hay una edición más nueva.")+"</p>"+(full?full.sections.map(function(s){return "<h3>"+esc(s.h)+"</h3><p>"+esc(s.p)+"</p>"}).join(""):"<p>"+esc(w.tease)+"</p>")+"</details>";
+  if(end&&dayDiff(end)<-21)return "";if(!end||dayDiff(end)<-7)return '<details class="s15-old" data-s15o="w"'+(S.s15o&&S.s15o.w?" open":"")+'><summary>'+T("Earlier edition · ","Edición anterior · ")+esc(cur.title)+"</summary><p><b>"+(end?T("It covers the week that ended on "+s15Day(end)+". It does not describe this week.","Cubre la semana que terminó el "+s15Day(end)+". No describe esta semana."):T("This edition has no date, so do not read it as current.","Esta edición no tiene fecha; no la leas como actual."))+"</b> "+T("There is no newer edition here yet.","Aquí todavía no hay una edición más nueva.")+"</p>"+(full?full.sections.map(function(s){return "<h3>"+esc(s.h)+"</h3><p>"+esc(s.p)+"</p>"}).join(""):"<p>"+esc(w.tease)+"</p>")+"</details>";
   var when='<p class="note">'+T("Covers the week that ended on ","Cubre la semana que terminó el ")+s15Day(end)+".</p>";
   if(full)return '<section class="week"><div class="ins-h"><h2>'+esc(full.title)+'</h2><span class="protag">Pro</span></div>'+when+full.sections.map(function(s){return "<h5>"+esc(s.h)+"</h5><p>"+esc(s.p)+"</p>"}).join("")+"</section>";
   return '<section class="week"><div class="ins-h"><h2>'+esc(w.title)+'</h2><span class="protag">Pro</span></div>'+when+'<p>'+esc(w.tease)+'</p><div class="ins-lock" aria-hidden="true">'+w.parts.map(function(p){return '<div class="ins-ghost"><b>'+esc(p)+"</b><i></i><i class=\"s\"></i></div>"}).join("")+"</div>"+proCta("The full weekly reading")+"</section>";
@@ -3712,8 +3739,8 @@ function lAfter(id){var ref=lessonRef(id),cur=needNow(),has=needsList().filter(f
 function dlTop(){var p=prog(),s=streakNow(),g=goalXP(),td=(p.days||{})[todayISO()]||0,pc=Math.min(100,g?td/g*100:0);
   var cc=s15Country(),oc=cc==="co"?"us":"co";
   return '<div class="dl-top"><button class="dl-flag" data-s15c="'+oc+'" aria-label="'+(cc==="co"?T("Colombia. Switch to the US","Colombia. Cambiar a EE. UU."):T("United States. Switch to Colombia","EE. UU. Cambiar a Colombia"))+'">'+dlFlag(cc)+'<span>'+(cc==="co"?"CO":T("US","EE. UU."))+'</span></button>'+(cc==="us"&&S.lang==="es"?'<button class="dl-lang" data-setlang="en" aria-label="View in English">EN</button>':cc==="co"&&S.lang==="en"?'<button class="dl-lang" data-setlang="es" aria-label="Ver en español">ES</button>':"")+'<div class="dl-st">'+
-    '<button class="dl-s xp" data-lprog="1" aria-label="'+T("Points: ","Puntos: ")+(+p.xp||0)+' XP"><span aria-hidden="true">⚡</span>'+(+p.xp||0)+"</button>"+
-    '<button class="dl-s goal" data-lprog="1" aria-label="'+T("Today: ","Hoy: ")+td+T(" of "," de ")+g+' XP" style="--g:'+pc+'%"><i aria-hidden="true"></i>'+td+"/"+g+"</button></div></div>"}
+    '<button class="dl-s xp" data-lprog="1" aria-label="'+T("Points: ","Puntos: ")+(+p.xp||0)+' XP"><span aria-hidden="true">⚡</span>'+(+p.xp||0)+' <small>'+T("points","puntos")+"</small></button>"+
+    '<button class="dl-s goal" data-lprog="1" aria-label="'+T("Today: ","Hoy: ")+td+T(" of "," de ")+g+' XP" style="--g:'+pc+'%"><i aria-hidden="true"></i><small>'+T("Today","Hoy")+"</small> "+td+"/"+g+"</button></div></div>"}
 function lWin(l){var nx=lAfter(l.id),cid=(lessonRef(l.id)||{}).course,cc=SP_CONTENT.courses.filter(function(k){return k.id===cid})[0],z=quizFor(l.id)||{},s=streakNow();
   return '<div class="lp-win s17-win dl-win" role="status"><div class="dl-burst" aria-hidden="true">★</div><b>'+T("Lesson complete!","¡Lección completada!")+'</b>'+
     '<div class="dl-tiles"><div class="dl-tile xp"><span>'+T("Points","Puntos")+"</span><strong>⚡ +"+(S.justXP||0)+'</strong></div>'+(function(){var sc=lChkScore(l.id);return sc.n?'<div class="dl-tile ok"><span>'+T("Quick checks","Repasos")+"</span><strong>✓ "+sc.r+"/"+sc.n+"</strong></div>":""})()+'</div>'+
@@ -4617,7 +4644,7 @@ function vPortfolio(){
   var have='<section class="paper s14-c pc-hero pf-hero'+(zero?"":gain<-0.5?" down":" up")+'">'+(n>1?pfSpark(v):"")+'<p class="pf-k">'+(real?T("How much I have","Cuánto tengo"):T("How much I have · pretend money","Cuánto tengo · plata de mentira"))+'</p><div class="pc-bign pf-bign">'+esc(pfMoney(last))+'</div>'+
     (zero?'<div class="s14-ch">'+T("No gain or loss yet","Sin ganancia ni pérdida todavía")+"</div><p>"+T("Your count starts on ","Tu cuenta empieza el ")+pfD(s0)+T(". You will see the first change after the next business day.",". Verás el primer cambio después del siguiente día hábil.")+"</p>":
     '<div class="s14-ch '+pfCls(gain)+'">'+esc(pfSigned(gain))+" ("+pfPct((last/v[0]-1)*100)+')</div><p class="note">'+PU("Colombian pesos. Change from ","Pesos colombianos. Cambio desde el ","US dollars. Change from ","Dólares. Cambio desde el ")+pfD(s0)+T(" to "," hasta el ")+pfD(dl)+T(" (last price on the board)."," (último precio del tablero).")+"</p>")+
-    (p.est?'<p class="s14-fix"><b>'+T("We corrected this count.","Corregimos esta cuenta.")+"</b> "+T("Before, it could include days before you created the portfolio, so that part of the gain or loss was not yours. The exact creation date was not saved, so we now count from ","Antes podía incluir días anteriores a que crearas el portafolio, así que esa parte de la ganancia o pérdida no era tuya. La fecha exacta de creación no se guardó; ahora contamos desde el ")+pfD(p.start)+T(", the last day we know for sure this mix was saved. Your mix and journal are intact.",", el último día en que nos consta que esta mezcla estaba guardada. Tu mezcla y tu diario siguen intactos.")+"</p>":"")+
+    (p.est?'<details class="s14-fix pf-fixd"><summary><b>'+T("We corrected this count","Corregimos esta cuenta")+"</b> · "+T("it now starts on ","ahora empieza el ")+pfD(p.start)+" · "+T("why","por qué")+"</summary>"+T("Before, it could include days before you created the portfolio, so that part of the gain or loss was not yours. The exact creation date was not saved, so we now count from ","Antes podía incluir días anteriores a que crearas el portafolio, así que esa parte de la ganancia o pérdida no era tuya. La fecha exacta de creación no se guardó; ahora contamos desde el ")+pfD(p.start)+T(", the last day we know for sure this mix was saved. Your mix and journal are intact.",", el último día en que nos consta que esta mezcla estaba guardada. Tu mezcla y tu diario siguen intactos.")+"</details>":"")+(!real&&p.ccy!=="usd"&&s15Country()==="us"?'<p class="s14-fix pf-ccy">'+T("This practice portfolio is in Colombian pesos because you made it with Colombia selected. ","Este portafolio de práctica está en pesos colombianos porque lo creaste con Colombia elegido. ")+'<button class="linkish" data-pfreset="ask">'+T("Start one in dollars","Empezar uno en dólares")+"</button></p>":"")+
     (p.start<s0?'<p class="s14-fix">'+T("This portfolio started on ","Este portafolio empezó el ")+pfD(p.start)+T(", but the prices we have for it begin on ",", pero los precios que tenemos para él empiezan el ")+pfD(s0)+T(". We count from there.",". Contamos desde ahí.")+"</p>":"")+
     '<p class="note" id="pf-sync">'+esc(pfSyncText())+"</p></section>"+(zero&&SP_BOLD?'<section class="pf-next"><b>'+T("What comes next","Qué sigue")+"</b><p>"+T("Come back after the next business day: you will see how much it rose or fell and which news moved it.","Vuelve después del siguiente día hábil: verás cuánto subió o bajó y qué noticia lo movió.")+'</p><div class="row"><button class="btn" data-view="briefing">'+T("See the news that moves it","Ver las noticias que la mueven")+'</button><button class="btn ghost" data-view="learn">'+T("A 2-minute lesson","Una lección de 2 minutos")+"</button></div></section>":"");
   /* 2. What moved it */
