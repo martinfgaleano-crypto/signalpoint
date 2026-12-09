@@ -204,6 +204,10 @@ Return ONE JSON object, no prose, with exactly these keys:
  "unknowns": 2-3 short open questions the source leaves unanswered,
  "tags": up to 6 short tags,
  "es": {"title": Spanish title, "summary": Spanish summary, "actors": [{"name","reason"} same order], "watch": [{"text","note"} same order], "unknowns": [same order]}}
+Voice (both languages): write like a person explaining the news to a friend who is smart but not in finance. Short sentences, plain verbs (is, rose, fell, has; es, subió, bajó, tiene).
+Titles say the fact first, in the order a person would say it: "La inflación en Colombia subió a 6,62 % en noviembre", not "DANE: inflación anual fue 6,62 % en noviembre, frente a 6,30 %". Use "Who: ..." only when who said it is the news. Name the source in the title only for an opinion or a disputed claim; official data does not need "según el DANE" (the source is shown under the title).
+Never write: em or en dashes (use a comma, a period or "a" between numbers: "60 % a 64 %"); "not X but Y" / "no es X, es Y"; lists of three for rhythm; a closing sentence that repeats the point; "X, citing Y, reports that" / "X, citando a Y, informa que" (just say what Y found); sentences about the text itself ("as the text indicates", "como indica el texto");
+words that sound machine-made: key, crucial, pivotal, landscape, robust, underscore, highlight, notably, amid, poised; clave, crucial, panorama, robusto, subraya, destaca, en medio de, se perfila, cabe destacar, asequibilidad, presiones a la baja. Spanish must read as written in Colombia, not translated from English.
 Rules: use ONLY the source text provided; never invent numbers, quotes or dates; if the text does not support a field, be conservative ("undetermined").
 Never recommend buying, selling or holding anything, never give price targets or confidence scores. Spanish must be neutral Colombian Spanish (no voseo)."""
 def _call(messages, model=None, kind="draft"):
@@ -373,10 +377,11 @@ def main():
     publish(report, today)
 INSIGHT = """You write the SignalPoint Pro analysis of one market news brief. Use only the BRIEF and the SOURCE TEXT plus widely accepted economics.
 Return ONE JSON object: {"en": [[heading, paragraph], x4], "es": [[heading, paragraph], x4]} with exactly these headings in this order:
-en: "What it means", "Scenarios", "Who feels it first", "What would change the reading"
-es: "Qué significa", "Escenarios", "Quién lo siente primero", "Qué cambiaría la lectura"
+en: "What it means", "Scenarios", "Who feels it first", "What would change things"
+es: "Qué significa", "Escenarios", "Quién lo siente primero", "Qué cambiaría las cosas"
 Rules: each paragraph 35-70 words, plain words; scenarios are conditional (if X, then Y tends to...), never predictions; never recommend buying, selling or holding anything and give no price targets;
-use only numbers that appear in the source text; English number notation in en, Colombian in es."""
+use only numbers that appear in the source text; English number notation in en, Colombian in es.
+Write like a person talking, not a report: short sentences, plain verbs, no em or en dashes, no "not X but Y" / "no es X, es Y", no closing line that repeats the point, no words like key, crucial, landscape, underscore; clave, crucial, subraya, destaca, cabe destacar."""
 SB_URL = os.environ.get("SUPABASE_URL", "https://nfygddhczgwdurwuzjya.supabase.co")
 SB_KEY = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
 import insight_ml
