@@ -2,7 +2,12 @@ name: news-drafts
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 11 * * 1-5'   # weekdays, 06:23 Bogotá
+    # GitHub often starts scheduled runs hours late (Nov 19 - Dec 9: 3 to 16 hours). Several start times raise the chance
+    # one fires in the morning; the "once a day" step below makes only the first one do work (no extra model calls).
+    - cron: '7 10 * * 1-5'    # 05:07 Bogotá
+    - cron: '23 11 * * 1-5'   # 06:23 Bogotá
+    - cron: '41 12 * * 1-5'   # 07:41 Bogotá
+    - cron: '17 14 * * 1-5'   # 09:17 Bogotá
   push:
     branches: [main]
     paths: ['tools/news_drafts.py', 'tools/news_checks.py', 'tools/insight_ml.py', 'tools/social_cards.py', '.github/workflows/news-drafts.yml']
@@ -18,8 +23,17 @@ jobs:
       - uses: actions/checkout@v4
       - name: Bring previous drafts (keeps the list of items already processed)
         run: |
-          if git fetch -q --depth 1 origin drafts; then git worktree add -q -B drafts d FETCH_HEAD; else mkdir -p d; fi
+          if git fetch -q --depth 30 origin drafts; then git worktree add -q -B drafts d FETCH_HEAD; else mkdir -p d; fi
+      - name: Once a day for scheduled runs (skip if a scheduled run already worked today, Bogotá time)
+        id: once
+        run: |
+          today=$(TZ=America/Bogota date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -e d/.git ] && \
+             git -C d log -30 --format=%B | grep -q "(schedule ${today})"; then
+            echo "A scheduled run already worked on ${today}; nothing to do."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
       - name: Write, check and publish briefs (automatic; see the limits below)
+        if: steps.once.outputs.skip != '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
@@ -34,8 +48,10 @@ jobs:
           SP_LIFECYCLE: '1'
         run: python3 tools/news_drafts.py d
       - name: Social cards for new briefs (images + captions, nothing is posted)
+        if: steps.once.outputs.skip != '1'
         run: pip install -q pillow==12.0.0 && python3 tools/social_cards.py d
       - name: Save drafts to the drafts branch
+        if: steps.once.outputs.skip != '1'
         run: |
           # Each run ADDS a commit on top of the drafts branch (no force push), so the branch keeps the record of what was published when.
           cd d
@@ -45,6 +61,9 @@ jobs:
             remote="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}"
           fi
           git add -A
-          if git diff --cached --quiet; then echo "Nothing changed in this run; no commit."; exit 0; fi
-          git -c user.name="signalpoint-bot" -c user.email="signalpoint-bot@users.noreply.github.com" commit -qm "Drafts $(date -u +%FT%H:%MZ) (run ${{ github.run_id }})"
+          if git diff --cached --quiet; then
+            if [ "${{ github.event_name }}" != "schedule" ]; then echo "Nothing changed in this run; no commit."; exit 0; fi
+            echo "Nothing changed, but record that today's scheduled run happened."
+          fi
+          git -c user.name="signalpoint-bot" -c user.email="signalpoint-bot@users.noreply.github.com" commit -q --allow-empty -m "Drafts $(date -u +%FT%H:%MZ) (run ${{ github.run_id }})" -m "(${{ github.event_name }} $(TZ=America/Bogota date +%F))"
           git push -q "$remote" HEAD:refs/heads/drafts
