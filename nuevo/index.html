@@ -3360,8 +3360,10 @@ function spPost(table,row){
 }
 function anonId(){try{var a=localStorage.getItem("signalpoint.aid");if(!a){a=Math.random().toString(36).slice(2,12)+Date.now().toString(36);localStorage.setItem("signalpoint.aid",a)}return a}catch(e){return ""}}
 var lastTV="";
+/* ?notrack=1 marks this browser as the team's own (Martin, tests): its visits are not counted. ?notrack=0 undoes it. */
+try{var ntq=/[?&]notrack=([01])/.exec(location.search);if(ntq){if(ntq[1]==="1")localStorage.setItem("signalpoint.notrack","1");else localStorage.removeItem("signalpoint.notrack")}}catch(e){}
 function track(name,view){
-  try{if(navigator.doNotTrack==="1"||window.doNotTrack==="1")return}catch(e){}
+  try{if(navigator.doNotTrack==="1"||window.doNotTrack==="1"||localStorage.getItem("signalpoint.notrack")==="1")return}catch(e){}
   var ref="";if(name==="visit"){try{ref=document.referrer?new URL(document.referrer).hostname:""}catch(e){}}
   spPost("events",{name:name,view:view||S.view||"",aid:anonId(),lang:S.lang||"",ref:ref.slice(0,80)});
 }
