@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-09T14:41:01.983877+00:00",
+ "generatedAt": "2026-12-09T15:13:06.829849+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
   "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-09 14:35:01)",
-  "Portafolio": "10 (first date: 2026-12-09T09:20:00-05:00)",
-  "La República": "60 (first date: Wed, 09 Dec 2026 14:07:24 +0000)",
+  "Valora Analitik": "50 (first date: 2026-12-09 14:50:44)",
+  "Portafolio": "10 (first date: 2026-12-09T09:44:40-05:00)",
+  "La República": "60 (first date: Wed, 09 Dec 2026 14:57:40 +0000)",
   "Bloomberg Línea": "19 (first date: Wed, 09 Dec 2026 14:35:30 +0000)",
   "Bloomberg Línea (economía)": "13 (first date: Sat, 06 Jun 2026 10:00:00 +0000)",
-  "Semana (economía)": "34 (first date: Wed, 09 Dec 2026 14:35:57 +0000)",
-  "El Colombiano (negocios)": "23 (first date: Wed, 09 Dec 2026 13:37:00 GMT)",
+  "Semana (economía)": "35 (first date: Wed, 09 Dec 2026 15:07:27 +0000)",
+  "El Colombiano (negocios)": "22 (first date: Wed, 09 Dec 2026 13:37:00 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
-  "US Census Bureau (economic indicators)": "3 (first date: Tue, 08 Dec 2026 08:30:00 -0500)",
-  "CNBC Economy": "7 (first date: Wed, 09 Dec 2026 13:05:01 GMT)",
+  "US Census Bureau (economic indicators)": "4 (first date: Wed, 09 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "6 (first date: Wed, 09 Dec 2026 13:05:01 GMT)",
   "CNBC Finance": "6 (first date: Wed, 09 Dec 2026 14:35:28 GMT)",
   "NPR Business": "10 (first date: Wed, 09 Dec 2026 05:00:00 -0500)",
   "NPR Economy": "4 (first date: Wed, 09 Dec 2026 04:41:04 -0500)",
   "PBS NewsHour (economy)": "5 (first date: Wed, 09 Dec 2026 08:57:09 -0500)",
-  "CBS MoneyWatch": "18 (first date: Wed, 09 Dec 2026 09:21:43 -0500)",
+  "CBS MoneyWatch": "19 (first date: Wed, 09 Dec 2026 09:55:12 -0500)",
   "The Guardian (US business)": "10 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
  },
  "briefs": [
@@ -1466,19 +1466,523 @@
      "¿Aprobará el Congreso el ajuste fiscal sin cambios en los 24 billones de pesos?"
     ]
    }
+  },
+  {
+   "id": "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+   "title": "The Fed is expected to raise interest rates on Wednesday to fight inflation",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates"
+   },
+   "summary": "NPR reports that the Federal Reserve is expected to raise interest rates on Wednesday. The goal is to fight inflation, which is the rise in everyday prices. NPR says the move could make borrowing for a car more expensive. It could also make it costlier to carry a balance on a credit card. The report gives no figure for the size of the increase.",
+   "actors": [
+    {
+     "name": "People who borrow for a car",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "When the Fed raises its rate, car loans tend to cost more, as NPR notes."
+    },
+    {
+     "name": "Credit card holders with a balance",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Interest on unpaid card balances tends to rise after a Fed increase."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It is acting to bring inflation down, and the report does not say how well that will work."
+    }
+   ],
+   "watch": [
+    {
+     "text": "The Fed's announcement of its rate decision on Wednesday",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official statement and whether the rate went up as expected."
+    },
+    {
+     "text": "Changes in car loan and credit card rates offered by lenders",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare advertised rates from banks and lenders before and after the decision."
+    }
+   ],
+   "unknowns": [
+    "How much will the Fed raise rates?",
+    "How soon will lenders pass the increase on to car loans and credit cards?",
+    "Will the increase be enough to slow inflation?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "credit cards",
+    "car loans"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on car loans and credit card balances.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por los créditos de carro y los saldos de tarjeta."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which tends to slow the rise in prices over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, y eso suele frenar el aumento de los precios con el tiempo."
+     },
+     {
+      "en": "What a savings account pays",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Banks tend to raise the interest they pay savers when the Fed's rate goes up.",
+      "why_es": "Los bancos suelen subir el interés que pagan a los ahorradores cuando sube la tasa de la Fed."
+     }
+    ]
+   },
+   "es": {
+    "title": "Se espera que la Fed suba las tasas de interés este miércoles para frenar la inflación",
+    "summary": "NPR informa que se espera que la Reserva Federal suba las tasas de interés el miércoles. El objetivo es frenar la inflación, es decir, el aumento de los precios del día a día. NPR dice que la medida podría encarecer los préstamos para comprar carro. También podría salir más caro mantener un saldo en la tarjeta de crédito. El reporte no da una cifra del tamaño del aumento.",
+    "actors": [
+     {
+      "name": "Personas que se endeudan para comprar carro",
+      "reason": "Cuando la Fed sube su tasa, los créditos de carro suelen costar más, como señala NPR."
+     },
+     {
+      "name": "Titulares de tarjetas de crédito con saldo",
+      "reason": "Los intereses sobre saldos sin pagar suelen subir después de un aumento de la Fed."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "Actúa para bajar la inflación, y el reporte no dice qué tan bien funcionará."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El anuncio de la decisión de tasas de la Fed el miércoles",
+      "note": "Revisar el comunicado oficial de la Fed y si la tasa subió como se esperaba."
+     },
+     {
+      "text": "Cambios en las tasas de créditos de carro y tarjetas que ofrecen los prestamistas",
+      "note": "Comparar las tasas publicadas por bancos y prestamistas antes y después de la decisión."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto subirá la Fed las tasas?",
+     "¿Qué tan pronto trasladarán los prestamistas el aumento a los créditos de carro y las tarjetas?",
+     "¿Será suficiente el aumento para frenar la inflación?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-colombia-union-leader-says-38-5-minimum-wage-ris",
+   "title": "Colombia union leader says 38.5% minimum wage rise is not its position, wants 10% or more",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/gobierno/en-vivoen-vivo-gobierno-empresarios-y-sindicatos-buscan-definir-salario-minimo-2027-tras-conocerse-el-dato-de-inflacion-507953"
+   },
+   "summary": "Nelson Javier Alarcón, president of the Central Unitaria de Trabajadores de Colombia (CUT), a union federation, said the 38.5% minimum wage rise for 2027 does not represent the federation's position. He also said the increase \"debe ser dos dígitos\", meaning 10% or more. He did not give the exact percentage the federation would back. The statement came after annual inflation for November was reported at 6.62%, and talks among government, employers and unions continue, with the first legal deadline for an agreement on 15 December.",
+   "actors": [
+    {
+     "name": "Central Unitaria de Trabajadores (CUT)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It wants a double-digit rise but has not named a figure, so its bargaining position is still open."
+    },
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their pay for 2027 depends on a negotiation that has no agreed percentage yet."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "A larger rise would raise payroll costs, but the source gives no employer proposal."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It takes part in the talks and, per the source's timeline, will present its own proposal."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Government, employers and workers' representatives present their proposed percentages for the minimum wage rise.",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Portafolio and other press coverage of the concertation table on 10 December."
+    },
+    {
+     "text": "Whether the parties reach an agreement by the first legal deadline.",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements from the concertation table on or after 15 December."
+    }
+   ],
+   "unknowns": [
+    "Where the 38.5% figure came from and who proposed it.",
+    "What exact percentage the CUT would support.",
+    "What rise employers and the government will propose."
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "CUT",
+    "inflation",
+    "wage talks"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleos y aumentos",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a larger minimum wage rise tends to lift pay for people who earn the minimum or close to it.",
+      "why_es": "Si pasa, un alza mayor del mínimo suele subir el pago de quienes ganan el mínimo o algo cercano."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a big rise in the minimum wage tends to push up business costs, which can pass into some prices.",
+      "why_es": "Si pasa, un alza grande del mínimo suele subir los costos de las empresas, y parte puede llegar a algunos precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Central sindical dice que subir el mínimo 38,5 % no es su posición, pero pide alza de dos dígitos",
+    "summary": "Nelson Javier Alarcón, presidente de la Central Unitaria de Trabajadores de Colombia (CUT), dijo que el aumento de 38,5 % del salario mínimo para 2027 no representa la posición de la central. También dijo que el alza «debe ser dos dígitos», es decir, de 10 % o más. No precisó el porcentaje exacto que respaldaría. La declaración llegó después de que la inflación anual de noviembre se ubicara en 6,62 %. La negociación entre Gobierno, empresarios y sindicatos sigue, y el primer plazo legal para un acuerdo es el 15 de diciembre.",
+    "actors": [
+     {
+      "name": "Central Unitaria de Trabajadores (CUT)",
+      "reason": "Quiere un alza de dos dígitos, pero no ha dado una cifra, así que su posición en la mesa sigue abierta."
+     },
+     {
+      "name": "Personas que ganan el salario mínimo",
+      "reason": "Su pago de 2027 depende de una negociación que aún no tiene un porcentaje acordado."
+     },
+     {
+      "name": "Empresarios",
+      "reason": "Un alza mayor subiría los costos de nómina, pero la fuente no trae una propuesta de los empresarios."
+     },
+     {
+      "name": "Gobierno de Colombia",
+      "reason": "Participa en la mesa y, según el cronograma de la fuente, presentará su propia propuesta."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Gobierno, empresarios y representantes de los trabajadores presentan el porcentaje de aumento que proponen para el salario mínimo.",
+      "note": "Revisar Portafolio y otros medios sobre la mesa de concertación el 10 de diciembre."
+     },
+     {
+      "text": "Si las partes llegan a un acuerdo en el primer plazo legal.",
+      "note": "Revisar los anuncios oficiales de la mesa de concertación el 15 de diciembre o después."
+     }
+    ],
+    "unknowns": [
+     "De dónde salió la cifra de 38,5 % y quién la propuso.",
+     "Qué porcentaje exacto apoyaría la CUT.",
+     "Qué alza propondrán los empresarios y el Gobierno."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-the-dollar-fell-32-60-pesos-to-3-490-52-pesos-in",
+   "title": "The dollar fell 32.60 pesos to 3,490.52 pesos in Colombia on December 9",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-en-colombia-trm-y-cotizacion-en-casas-de-cambio-este-9-de-diciembre-de-2026/202627/"
+   },
+   "summary": "The official reference rate for the dollar (the TRM, certified by the Superintendencia Financiera) is 3,490.52 pesos per dollar on December 9. That is 32.60 pesos, or 0.93%, below the previous rate of 3,523.12 pesos set for Saturday, December 5. At exchange houses, the average price to buy a dollar from customers ranges from 3,300 pesos in Cali to 3,750 pesos in Cartagena. The average selling price ranges from 3,480 pesos in Cali to 3,980 pesos in Cartagena. The TRM is only a reference and may differ from what banks and exchange houses charge.",
+   "actors": [
+    {
+     "name": "Importers and people who buy dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar means fewer pesos to pay for imported goods or dollars bought in cash."
+    },
+    {
+     "name": "Exporters and families that receive dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they receive converts into fewer pesos than the day before."
+    },
+    {
+     "name": "Exchange houses",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They set their own buy and sell prices, so the gap between them varies by city and business."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the TRM stays below 3,500 pesos per dollar in the next certified rates",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the daily TRM published by the Superintendencia Financiera."
+    },
+    {
+     "text": "Whether exchange house selling prices in Bogotá (average 3,500 pesos) follow the lower TRM",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next Semana city-by-city exchange house list."
+    }
+   ],
+   "unknowns": [
+    "What caused the drop in the dollar, since the article does not say.",
+    "Whether the lower rate will last or reverse in the coming days.",
+    "How much exchange houses will pass the lower TRM on to customers."
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "Colombia",
+    "exchange houses",
+    "pesos"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "A lower official rate tends to mean fewer pesos per dollar for travelers and importers, but fewer pesos for people who receive dollars.",
+      "why_es": "Una tasa oficial más baja suele significar menos pesos por dólar para quien viaja o importa, pero también menos pesos para quien recibe dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If the dollar stays cheaper, imported goods tend to cost less in pesos over time.",
+      "why_es": "Si el dólar se mantiene más barato, los productos importados suelen costar menos en pesos con el tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar bajó 32,60 pesos en Colombia y la tasa oficial quedó en 3.490,52 pesos el 9 de diciembre",
+    "summary": "La tasa oficial de referencia del dólar (la TRM, certificada por la Superintendencia Financiera) es de 3.490,52 pesos por dólar el 9 de diciembre. Son 32,60 pesos, o 0,93 %, menos que la tasa anterior de 3.523,12 pesos, fijada para el sábado 5 de diciembre. En las casas de cambio, el precio promedio al que compran dólares va de 3.300 pesos en Cali a 3.750 pesos en Cartagena. El precio promedio de venta va de 3.480 pesos en Cali a 3.980 pesos en Cartagena. La TRM es solo una referencia y puede ser distinta de lo que cobran bancos y casas de cambio.",
+    "actors": [
+     {
+      "name": "Importadores y personas que compran dólares",
+      "reason": "Un dólar más barato exige menos pesos para pagar productos importados o comprar dólares en efectivo."
+     },
+     {
+      "name": "Exportadores y familias que reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en menos pesos que el día anterior."
+     },
+     {
+      "name": "Casas de cambio",
+      "reason": "Fijan sus propios precios de compra y venta, así que la diferencia entre ambos varía según la ciudad y el negocio."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la TRM se mantiene por debajo de 3.500 pesos por dólar en las próximas tasas certificadas",
+      "note": "Comparar con la TRM diaria que publica la Superintendencia Financiera."
+     },
+     {
+      "text": "Si el precio de venta en las casas de cambio de Bogotá (promedio de 3.500 pesos) sigue la TRM más baja",
+      "note": "Revisar el próximo listado de casas de cambio por ciudad de Semana."
+     }
+    ],
+    "unknowns": [
+     "Qué causó la baja del dólar, pues el artículo no lo dice.",
+     "Si la tasa más baja se sostiene o se revierte en los próximos días.",
+     "Cuánto trasladarán las casas de cambio de la TRM más baja a sus clientes."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s",
+   "title": "BBVA Research expects El Niño to push Colombia's inflation to about 7.35% by April 2027",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estaria-lejos-de-su-pico-fenomeno-de-el-nino-empujara-con-fuerza/"
+   },
+   "summary": "BBVA Research says El Niño, expected to be strong to very strong until the second quarter of 2027, will keep pushing up prices in Colombia. It forecasts annual inflation of 7.0% at the end of 2026 and a peak near 7.35% in April 2027, driven by food, energy and contracts that adjust with past inflation. After the weather shock fades, it sees inflation at 5.4% at the end of 2027 and 4.1% in 2028, against the 3% target. It expects the central bank (BanRep) to hold its rate at 12.25% until September 2027.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher prices for food, electricity and gas, plus less harvest and water, tend to erode household income, according to BBVA Research."
+    },
+    {
+     "name": "Banco de la República (BanRep)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "BBVA Research says inflation is too high for BanRep to cut its rate before September 2027."
+    },
+    {
+     "name": "Agriculture and agro-industry",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The report points to smaller harvests and less supply, water and energy during El Niño."
+    },
+    {
+     "name": "Colombian government bond (TES) holders and mortgage borrowers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "BBVA Research says TES rates could fall from the second half of 2027 if fiscal credibility improves, which would ease mortgage and long-term credit."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Monthly annual inflation readings from DANE in the coming months, to compare with the forecast path toward 7.0% at the end of 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's monthly CPI releases against BBVA Research's figures."
+    },
+    {
+     "text": "BanRep decisions on its policy rate, now at 12.25% in the source",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's board meeting statements for holds, cuts or hikes."
+    },
+    {
+     "text": "Strength and duration of El Niño through the second quarter of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check weather agency bulletins and food price reports."
+    }
+   ],
+   "unknowns": [
+    "How much of the forecast peak comes from food, from energy and from contract indexation?",
+    "Will BanRep hold, cut or raise its rate before September 2027?",
+    "Will fiscal credibility improve enough for government bond rates to fall in the second half of 2027?"
+   ],
+   "tags": [
+    "Colombia",
+    "inflation",
+    "El Niño",
+    "BBVA Research",
+    "BanRep",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices at the store (food, electricity, gas)",
+      "es": "Precios en la tienda (alimentos, luz, gas)",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the forecast holds, El Niño tends to cut harvests and water, which tends to push food and energy prices up.",
+      "why_es": "Si el pronóstico se cumple, El Niño suele reducir cosechas y agua, lo que suele subir los precios de alimentos y energía."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": 0,
+      "why_en": "If BanRep keeps its rate high because inflation is high, loan rates tend to stay high too.",
+      "why_es": "Si BanRep mantiene su tasa alta por la inflación, las tasas de los créditos suelen seguir altas."
+     },
+     {
+      "en": "Household spending power",
+      "es": "Poder de compra del hogar",
+      "dir": -1,
+      "good": -1,
+      "why_en": "When prices rise faster than income, households tend to be able to buy less.",
+      "why_es": "Cuando los precios suben más rápido que los ingresos, los hogares suelen poder comprar menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "BBVA Research prevé que El Niño lleve la inflación en Colombia a cerca de 7,35 % en abril de 2027",
+    "summary": "BBVA Research dice que El Niño, que sería entre fuerte y muy fuerte hasta el segundo trimestre de 2027, seguirá empujando los precios en Colombia. Pronostica una inflación anual de 7,0 % a fin de 2026 y un máximo cercano a 7,35 % en abril de 2027, por alimentos, energía y contratos que se ajustan con la inflación pasada. Cuando pase el choque del clima, la vería en 5,4 % a fin de 2027 y en 4,1 % en 2028, frente a la meta de 3 %. Espera que el Banco de la República (BanRep) mantenga su tasa en 12,25 % hasta septiembre de 2027.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Según BBVA Research, precios más altos de alimentos, luz y gas, junto con menos cosechas y agua, suelen reducir el ingreso de los hogares."
+     },
+     {
+      "name": "Banco de la República (BanRep)",
+      "reason": "BBVA Research dice que la inflación está muy alta para que BanRep recorte su tasa antes de septiembre de 2027."
+     },
+     {
+      "name": "Agricultura y agroindustria",
+      "reason": "El informe señala cosechas más pequeñas y menos abastecimiento, agua y energía durante El Niño."
+     },
+     {
+      "name": "Tenedores de TES y personas con crédito hipotecario",
+      "reason": "BBVA Research dice que las tasas de los TES podrían bajar desde el segundo semestre de 2027 si mejora la credibilidad fiscal, lo que facilitaría el crédito hipotecario y de largo plazo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Las cifras mensuales de inflación anual del DANE en los próximos meses, para compararlas con el camino previsto hacia 7,0 % a fin de 2026",
+      "note": "Comparar los reportes mensuales del IPC del DANE con las cifras de BBVA Research."
+     },
+     {
+      "text": "Las decisiones de BanRep sobre su tasa, que en la fuente está en 12,25 %",
+      "note": "Revisar los comunicados de la junta de BanRep para ver si mantiene, recorta o sube."
+     },
+     {
+      "text": "La fuerza y la duración de El Niño hasta el segundo trimestre de 2027",
+      "note": "Revisar los boletines de las agencias del clima y los reportes de precios de alimentos."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del máximo previsto viene de alimentos, de energía y de contratos que se ajustan con la inflación?",
+     "¿BanRep mantendrá, recortará o subirá su tasa antes de septiembre de 2027?",
+     "¿Mejorará la credibilidad fiscal lo suficiente para que bajen las tasas de los TES en el segundo semestre de 2027?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 281,
-  "after_filter": 60,
+  "from_feeds": 282,
+  "after_filter": 62,
   "sample": [
-   "Trump urges Fed to cut borrowing costs as rate hike looms",
-   "Aumento del canon de arriendo en Colombia en 2027 no se aplica desde enero: Esto debe tene",
-   "Desempleo en Colombia subiría en 2027 por el bajo crecimiento y el ajuste fiscal",
-   "Dólar en Colombia se cotiza por debajo de los $3.500 este 9 de diciembre y a la espera de ",
-   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
    "Federal Reserve expected to raise interest rates",
+   "Salario mínimo 2027: CUT se desmarca del aumento del 38,5%, pero insiste en que incremento",
+   "Precio del dólar hoy en Colombia: TRM y cotización en casas de cambio este 9 de diciembre ",
+   "Inflación en Colombia estaría lejos de su pico: Fenómeno de El Niño empujará con fuerza",
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+   "Fed weighs interest rate hike amid political pressures",
    "El dólar cotiza $23 por encima de la TRM, a $3.513, mientras el mercado espera tasas de la",
    "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
   ],
@@ -1486,7 +1990,7 @@
    "seen": 35,
    "skip": 15,
    "no_topic": 148,
-   "duplicate": 4
+   "duplicate": 3
   },
   "raw_sample": [
    [
@@ -1512,20 +2016,20 @@
    [
     "B",
     0,
-    "Biz Nation tiene una nueva country manager que busca ampliar el impact"
+    "Denarius Metals reportó avances operativos y financieros en el tercer "
    ],
    [
     "B",
     0,
-    "Maurel & Prom obtiene aprobación de Colombia y Ecuador para comprar ac"
+    "Biz Nation tiene una nueva country manager que busca ampliar el impact"
    ]
   ]
  },
  "this_run": [
-  "CBS MoneyWatch | Trump urges Fed to cut borrowing costs as rate hike looms",
-  "Valora Analitik | Aumento del canon de arriendo en Colombia en 2027 no se aplica desde enero: Esto debe tene",
-  "Semana (economía) | Desempleo en Colombia subiría en 2027 por el bajo crecimiento y el ajuste fiscal",
-  "Portafolio | Dólar en Colombia se cotiza por debajo de los $3.500 este 9 de diciembre y a la espera de "
+  "NPR Economy | Federal Reserve expected to raise interest rates",
+  "Portafolio | Salario mínimo 2027: CUT se desmarca del aumento del 38,5%, pero insiste en que incremento",
+  "Semana (economía) | Precio del dólar hoy en Colombia: TRM y cotización en casas de cambio este 9 de diciembre ",
+  "Valora Analitik | Inflación en Colombia estaría lejos de su pico: Fenómeno de El Niño empujará con fuerza"
  ],
  "duplicates_skipped": [
   {
@@ -1533,12 +2037,6 @@
    "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
    "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "Noviembre marca el pulso de la negociación del salario mínimo con inflación anual de 6,62%",
-   "url": "https://www.larepublica.co/economia/noviembre-y-su-inflacion-anual-de-6-62-marcan-pulso-del-salario-minimo-4542162",
-   "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
-   "why": "same distinctive figure (6.62)"
   },
   {
    "title": "Inflación en Colombia llegó a 6,62% en noviembre; la papa sigue presionando el indicador",
@@ -1822,69 +2320,96 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+   "title": "The Fed is expected to raise interest rates on Wednesday to fight inflation",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the 'Prices at the store' move has dir -1, which suggests prices fall, but its explanation says higher rates slow the rise in prices. Consider relabeling it as 'How fast prices rise' (Spanish: 'Qué tan rápido suben los precios') so the label matches the explanation."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T15:15:35.893737+00:00"
+  },
+  {
+   "id": "2026-12-09-colombia-union-leader-says-38-5-minimum-wage-ris",
+   "title": "Colombia union leader says 38.5% minimum wage rise is not its position, wants 10% or more",
+   "url": "https://www.portafolio.co/economia/gobierno/en-vivoen-vivo-gobierno-empresarios-y-sindicatos-buscan-definir-salario-minimo-2027-tras-conocerse-el-dato-de-inflacion-507953",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Meaning move 'Jobs and raises' / 'Empleos y aumentos' is set to dir +1, good +1. Its explanation only covers higher pay. Under the standard textbook model, a large minimum wage rise tends to reduce formal employment. Saying the jobs side moves up conflicts with that model. Split the move or rename it to cover pay only (e.g. 'Pay for minimum-wage earners'), and note the possible employment trade-off.",
+     "Summary calls it 'the 38.5% minimum wage rise for 2027' / 'el aumento de 38,5 % del salario mínimo para 2027', which reads as if that rise were set or formally proposed. The source only refers to 'la cifra del 38,5% de incremento'. Call it a figure being discussed, not an established rise.",
+     "Category 'Macro data' fits poorly. The story is about the minimum wage negotiation and a union's position, not a data release. Consider a policy or labour category."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-the-dollar-fell-32-60-pesos-to-3-490-52-pesos-in",
+   "title": "The dollar fell 32.60 pesos to 3,490.52 pesos in Colombia on December 9",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-en-colombia-trm-y-cotizacion-en-casas-de-cambio-este-9-de-diciembre-de-2026/202627/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The title says the dollar 'fell ... on December 9', but the source says the 3,490.52 TRM has applied since Tuesday, December 8 through Wednesday, December 9. The drop was not a December 9 event. The source's related headlines also say the dollar opened higher ('al alza') on December 9, so the title is misleading. Suggested fix: 'The TRM stands at 3,490.52 pesos on December 9, down 32.60 pesos from the previous rate.'",
+     "The exporters' reason, in English and Spanish ('than the day before' / 'que el día anterior'), is not supported by the source. The source compares the rate with the previous TRM, set for Saturday, December 5, not with the day before.",
+     "The why_en text of the first meaning move is internally confusing: 'fewer pesos per dollar for travelers and importers, but fewer pesos for people who receive dollars'. It should say plainly that buyers of dollars pay fewer pesos and receivers of dollars get fewer pesos. This is a clarity issue, not a contradiction."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s",
+   "title": "BBVA Research expects El Niño to push Colombia's inflation to about 7.35% by April 2027",
+   "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estaria-lejos-de-su-pico-fenomeno-de-el-nino-empujara-con-fuerza/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor: the 'mixed' impact for TES holders and mortgage borrowers is only loosely supported. The source describes a conditional benefit (TES rates falling from H2 2027 if fiscal credibility improves, easing mortgage credit) and gives no adverse side. Consider 'undetermined' or explicitly framing the conditionality."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T15:16:30.236940+00:00"
   }
  ],
  "lifecycle": {
-  "withdrawn": [
-   {
-    "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
-    "date": "2026-12-09",
-    "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937",
-    "reason": "Duplicate: the same event as brief 2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem, which stays published (same distinctive figure (6.62)).",
-    "reason_es": "Duplicada: el mismo hecho que la nota 2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem, que sigue publicada (misma cifra (6.62))."
-   },
-   {
-    "id": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
-    "date": "2026-12-09",
-    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-    "reason": "Duplicate: the same event as brief 2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-, which stays published (same distinctive figure (3.8)).",
-    "reason_es": "Duplicada: el mismo hecho que la nota 2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-, que sigue publicada (misma cifra (3.8))."
-   }
-  ],
+  "withdrawn": [],
   "expired": [],
   "possible_duplicates": []
  },
  "insight_checks": [
   {
-   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "id": "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
    "events": [
-    "fed_hike",
-    "fed_cut"
+    "fed_hike"
    ],
    "rounds": [
     {
-     "claims": 16,
-     "unsupported": [
-      {
-       "text": "Anyone abroad who owes dollars will also watch the decision closely. / Quien debe dólares fuera del país también mirará la decisión.",
-       "why": "Predicts how foreign dollar debtors will behave. Neither the source text nor the brief mentions this group."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 32,
-     "unsupported": [
-      {
-       "text": "If it hikes and signals more, the tension with the White House tends to last.",
-       "why": "Neither the source nor the brief backs this political outcome, and it is not a widely accepted economic mechanism."
-      },
-      {
-       "text": "Si además anuncia más subidas, la tensión con la Casa Blanca tiende a durar.",
-       "why": "Neither the source nor the brief backs this political outcome, and it is not a widely accepted economic mechanism."
-      }
-     ],
-     "numbers_missing": []
-    }
-   ],
-   "result": "rejected"
-  },
-  {
-   "id": "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 40,
+     "claims": 19,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -1892,28 +2417,11 @@
    "result": "published"
   },
   {
-   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
-   "events": [
-    "fed_hike",
-    "fed_cut"
-   ],
+   "id": "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s",
+   "events": [],
    "rounds": [
     {
-     "claims": 38,
-     "unsupported": [
-      {
-       "text": "In Colombia, the effect comes later, through the dollar and through oil",
-       "why": "Neither the source nor the brief mentions Colombia or how the effect would reach it. The historical evidence shows the TRM and oil moves as not reliable. This states an outcome nothing backs."
-      },
-      {
-       "text": "En Colombia el efecto llega después, por el dólar y por el petróleo",
-       "why": "Neither the source nor the brief mentions Colombia or how the effect would reach it. The historical evidence shows the TRM and oil moves as not reliable. This states an outcome nothing backs."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 16,
+     "claims": 19,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -1923,8 +2431,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 9,
-   "review": 9
+   "draft": 7,
+   "review": 6
   },
   "limits": {
    "draft": 24,
