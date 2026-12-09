@@ -1681,6 +1681,62 @@ html.sp-bold .lib .s17-out{display:none}
 .s15-gl{display:block;margin:6px 0 0;font-size:13px;line-height:1.4;color:#475569}
 .s15-far>summary{font-weight:700;font-size:16px;padding:14px 0;cursor:pointer}
 .hm-acts2 .hm-act{background:#fff;color:#0f172a;border:1px solid #dfe4ee;box-shadow:0 1px 2px rgba(15,23,42,.05)}.hm-acts2 .hm-act:hover{background:#f5f7fb}.hm-acts2 .hm-act .hm-at b{color:#0f172a}.hm-acts2 .hm-act .hm-at small{color:#475569}.hm-acts2 .hm-act .hm-go{color:#64748b}.hm-acts2 .hm-act .pc-bub.seen .pb-ring{background:#cbd5e1}
+
+/* S20 · Estilo sobrio (panel de estilos, 8 dic): fondo gris claro, tarjetas blancas planas, un solo azul.
+   Sin cabeceras con degradado. Serifa solo en títulos de sección y titulares de noticias, con una línea fina encima. */
+html:root{--bg:#F2F2F7;--sunk:#E9E9EF;--line:rgba(60,60,67,.14);--muted:#4B5060;--serif:Georgia,"Times New Roman",serif}
+html body{background:#F2F2F7}
+/* cabeceras de sección: texto sobre el fondo, sin recuadro de color */
+html body[data-view] .strip,html .hm-band{background:none!important;color:var(--ink)!important;border-radius:0!important;box-shadow:none!important;overflow:visible;border-top:2px solid var(--ink)!important;padding:14px 2px 6px!important;margin:12px 0 16px!important}
+html body[data-view] .strip:before,html body[data-view] .strip:after{display:none!important}
+html body[data-view] .strip h1,html .hm-band h1{font-family:var(--serif)!important;font-weight:700!important;letter-spacing:-.01em!important;color:var(--ink)!important;font-size:30px!important;line-height:1.12!important;margin:0 0 8px!important}
+html body[data-view] .strip p,html body[data-view] .strip b,html body[data-view] .strip h2,html body[data-view] .strip h3,html .hm-band p{color:var(--ink)!important;opacity:1!important}
+html body[data-view] .strip .facts,html body[data-view] .strip>p,html .hm-band .hm-what,html .hm-band .hm-who,html .hm-band .hm-eye{color:var(--muted)!important}
+html .hm-band .hm-eye{font-size:12px!important;letter-spacing:.1em!important;font-weight:700!important}
+html body[data-view] .strip .linkish,html .hm-band .linkish{color:var(--accent)!important}
+html .pf-sim{background:none!important;color:var(--muted)!important;padding:0!important;letter-spacing:.1em}
+/* selector de país: el mismo control en todas las secciones */
+html .hm-band .pc-pick,html body[data-view] .strip .pc-pick,html .pc-pick{background:var(--sunk)!important;border:0!important;box-shadow:none!important}
+html .hm-band .pc-pick button,html body[data-view] .strip .pc-pick button{background:none!important;color:var(--muted)!important;border:0!important}
+html .hm-band .pc-pick button[aria-pressed=true],html body[data-view] .strip .pc-pick button[aria-pressed=true],html .pc-pick button[aria-pressed=true]{background:#fff!important;color:var(--ink)!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important}
+/* serifa en títulos de sección y titulares de noticias */
+html .s15-h,html .s15-card h3,html .s19-sec>h2,html .s14-c>h2,html .hm-idea .hm-line{font-family:var(--serif)!important;letter-spacing:-.005em!important}
+html .s19-sec>h2:before,html .pc-sec:before{display:none!important}
+/* tarjetas: blancas, planas, mismas esquinas */
+html .hm-today,html .hm-val,html .hm-act,html .hm-next,html .pc-tile,html details.s16-fold,html .s15-card,html .s19-ev,html details.s19-fold,html details.s15-old,html .unit,html .paper,html .pf-t,html .pf-realrow,html .lh-next.s17-hero{background:#fff!important;box-shadow:none!important;border:0!important;border-radius:16px!important}
+html .pc-tile:has(.pc-pill.up:not(.nt)),html .pc-tile:has(.pc-pill.down:not(.nt)){background:#fff!important}
+html .hm-v{background:var(--bg)!important;border:0!important;box-shadow:none!important;border-radius:12px!important}
+/* filas plegables seguidas: una sola lista agrupada */
+html details.s16-fold:has(+details.s16-fold),html details.s19-fold:has(+details.s19-fold){border-bottom-left-radius:0!important;border-bottom-right-radius:0!important;margin-bottom:0!important}
+html details.s16-fold+details.s16-fold,html details.s19-fold+details.s19-fold{border-top-left-radius:0!important;border-top-right-radius:0!important;margin-top:0!important;border-top:1px solid var(--line)!important}
+/* calendario: fecha en azul suave, sin degradado */
+html .s19-d,html .s19-d.tbd{background:var(--accent-soft)!important;color:var(--accent)!important;border-radius:12px!important}
+html .s19-d *{color:var(--accent)!important}
+/* burbujas de Inicio sin anillos de colores */
+html .pc-ring,html .pb-ring{background:var(--line)!important}
+html .pb-in,html .pc-sti.main .pc-ring>span{background:var(--accent)!important}
+/* botones: uno principal (azul lleno), sin sombra 3D */
+html .btn:not(.ghost){background:var(--accent)!important;color:#fff!important;box-shadow:none!important;border-radius:12px!important}
+html .lh-next.s17-hero{color:var(--ink)!important}
+html .lh-next.s17-hero small,html .lh-next.s17-hero h2{color:var(--ink)!important}
+html .lh-next.s17-hero p{color:var(--muted)!important}
+html .s17-hero .btn-w,html .btn-w{background:var(--accent)!important;color:#fff!important;box-shadow:none!important;align-self:stretch!important;text-align:center;min-height:48px}
+html .btn-w:active{transform:none}
+/* Aprende: encabezado de unidad y camino sin efecto 3D */
+html .unit-h{background:#fff!important;color:var(--ink)!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:16px 16px 0 0!important}
+html .unit-h *{color:var(--ink)!important}
+html .unit-h .u-ic{background:var(--accent-soft)!important;color:var(--accent)!important}
+html .unit-h .u-ic *{color:var(--accent)!important}
+html .unit-h .u-p{background:var(--sunk)!important}
+html .unit-h .u-p i{background:var(--accent)!important}
+html .unit-h .freetag{background:var(--accent-soft)!important;color:var(--accent)!important}
+html .pnode{box-shadow:none!important;background:var(--accent)!important;color:#fff!important}
+html .pnode.todo{background:#fff!important;color:var(--accent)!important;box-shadow:inset 0 0 0 2px var(--accent-soft)!important}
+html .pnode.done{background:var(--accent)!important;text-shadow:none!important}
+html .pnode.lockd,html .pn-wrap .pnode.exam.off{background:var(--sunk)!important;color:#7A8090!important;box-shadow:none!important;filter:none!important}
+html .pnode.exam:not(.off){box-shadow:none!important}
+html .pnode:active{transform:scale(.97)}
+html body .pc-tile,html body .s15-card,html body .s19-ev,html body .pf-t,html body .hm-act,html body .hm-v,html body .ccard,html body .lib-r{border-bottom:0!important}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
