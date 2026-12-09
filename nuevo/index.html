@@ -1708,6 +1708,114 @@ html .mk-eye{margin:0 0 6px}
 html .mk-head h1{font-family:var(--display);font-weight:700;letter-spacing:-.02em;color:#fff}
 html .mk-head .pc-top{margin:0 0 14px!important}
 html .mk-head .pc-pickrow{margin:0!important}
+
+/* S23 · Aprende al estilo de las apps de idiomas (8 dic): barra de racha arriba, camino de círculos grandes con relieve,
+   ventanita al tocar un círculo, botones gruesos y franja de acierto/error en la lección, pantalla final con fichas. */
+html body[data-view=learn]{--ok:#2BB24C;--ok-d:#1E8A3A;--no:#E5484D;--no-d:#B8343A;--gold:#F5B400;--gold-d:#C98F00;--gray:#E4E6EB;--gray-d:#C5C9D2}
+html body[data-view=learn] main{font-weight:500}
+/* barra de arriba */
+html .dl-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 -16px 6px;padding:10px 16px;background:#fff;border-bottom:2px solid var(--gray)}
+html .dl-top .pc-pickrow{margin:0!important}
+html .dl-top .pc-pick{background:var(--gray)!important;border:0!important;padding:3px!important}
+html .dl-top .pc-pick button{min-height:32px!important;padding:4px 10px!important;font-size:13px!important;font-weight:800!important;color:#5B6170!important;background:none!important}
+html .dl-top .pc-pick button[aria-pressed=true]{background:#fff!important;color:#1F2430!important;box-shadow:0 2px 0 var(--gray-d)!important}
+html .dl-st{display:flex;gap:4px;align-items:center}
+html .dl-s{display:flex;align-items:center;gap:4px;border:0;background:none;font:inherit;font-weight:800;font-size:16px;min-height:40px;padding:0 6px;border-radius:12px;cursor:pointer;color:#1F2430}
+html .dl-s span{font-size:20px;line-height:1}
+html .dl-s.fire{color:#F08A00}html .dl-s.fire.off{color:#AEB3BE;filter:grayscale(1)}
+html .dl-s.xp{color:#E0A100}
+html .dl-s.goal{color:var(--ok-d)}
+html .dl-s.goal i{width:20px;height:20px;border-radius:50%;background:conic-gradient(var(--ok) var(--g),var(--gray) 0);-webkit-mask:radial-gradient(circle 5px,transparent 98%,#000);mask:radial-gradient(circle 5px,transparent 98%,#000)}
+html body[data-view=learn] .s17-prog{margin:6px 0 14px;padding:14px 16px;border:2px solid var(--gray);border-radius:16px;background:#fff}
+/* encabezado de unidad */
+html body[data-view=learn] .units .unit-h:not(.ccard){display:grid;grid-template-columns:1fr auto;gap:2px 12px;background:var(--u)!important;color:#fff!important;border:0!important;border-radius:16px!important;padding:16px 18px!important;box-shadow:0 5px 0 color-mix(in srgb,var(--u) 70%,#000)!important;margin:8px 0 26px!important}
+html body[data-view=learn] .units .unit-h:not(.ccard) .u-k{grid-column:1;color:rgba(255,255,255,.8)!important;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+html body[data-view=learn] .units .unit-h:not(.ccard) .u-k .freetag{background:rgba(255,255,255,.22)!important;color:#fff!important}
+html body[data-view=learn] .units .unit-h:not(.ccard) b{grid-column:1;font-size:21px;font-weight:800;line-height:1.2;color:#fff}
+html body[data-view=learn] .units .unit-h:not(.ccard) .u-b{grid-column:1;color:rgba(255,255,255,.9)!important;font-size:14.5px}
+html body[data-view=learn] .units .unit-h:not(.ccard) .u-ic{grid-column:2;grid-row:1/4;align-self:center;width:52px;height:52px;display:grid;place-items:center;border-radius:14px;border:2px solid rgba(255,255,255,.35);color:#fff!important;background:none!important}
+html body[data-view=learn] .units .unit-h:not(.ccard) .u-p,html body[data-view=learn] .units .unit-h:not(.ccard) .u-c{display:none}
+html body[data-view=learn] .l-solo>p,html body[data-view=learn] .l-solo .u-why{display:none}
+/* el camino */
+html body[data-view=learn] .path .pline{display:none}
+html body[data-view=learn] .path .pn-wrap{position:relative;display:flex;flex-direction:column;align-items:center;transform:translateX(var(--x));min-height:0!important;margin:0 0 22px!important}
+html body[data-view=learn] .path .pn-l{display:none}
+html body[data-view=learn] .path .pnode{width:72px!important;height:66px!important;border-radius:50%!important;border:0!important;display:grid;place-items:center;background:var(--u)!important;color:#fff!important;box-shadow:0 7px 0 color-mix(in srgb,var(--u) 68%,#000)!important;transition:transform .1s,box-shadow .1s;cursor:pointer;outline-offset:6px}
+html body[data-view=learn] .path .pnode svg{width:32px;height:32px;stroke-width:2.8}
+html body[data-view=learn] .path .pnode:active{transform:translateY(5px);box-shadow:0 2px 0 color-mix(in srgb,var(--u) 68%,#000)!important}
+html body[data-view=learn] .path .pnode.todo{background:var(--gray)!important;color:#AEB3BE!important;box-shadow:0 7px 0 var(--gray-d)!important}
+html body[data-view=learn] .path .pnode.done{background:var(--gold)!important;color:#fff!important;box-shadow:0 7px 0 var(--gold-d)!important;font-size:30px;font-weight:900}
+html body[data-view=learn] .path .pnode.cur{outline:0;box-shadow:0 7px 0 color-mix(in srgb,var(--u) 68%,#000),0 0 0 8px #fff,0 0 0 13px var(--gray)!important;margin-top:4px}
+html body[data-view=learn] .path .pn-start{position:relative;order:-1;margin:0 0 14px!important;background:#fff!important;color:var(--u)!important;border:2px solid var(--gray)!important;border-radius:12px!important;padding:8px 14px!important;font-size:15px!important;font-weight:900!important;letter-spacing:.04em;text-transform:uppercase;box-shadow:none!important;animation:dl-bob 1.2s ease-in-out infinite}
+html body[data-view=learn] .path .pn-start:after{content:"";position:absolute;left:50%;bottom:-8px;width:12px;height:12px;background:#fff;border-right:2px solid var(--gray);border-bottom:2px solid var(--gray);transform:translateX(-50%) rotate(45deg)}
+@keyframes dl-bob{50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){html body[data-view=learn] .path .pn-start{animation:none}}
+html body[data-view=learn] .path .exam-wrap .pnode{width:84px!important;height:76px!important;border-radius:22px!important;background:var(--gray)!important;color:#AEB3BE!important;box-shadow:0 7px 0 var(--gray-d)!important}
+html body[data-view=learn] .path .exam-wrap .pnode.won{background:var(--gold)!important;color:#fff!important;box-shadow:0 7px 0 var(--gold-d)!important}
+html body[data-view=learn] .path .exam-wrap .pn-l{display:block;text-align:center;margin-top:14px}
+html body[data-view=learn] .path .exam-wrap .pn-l .ltitle{font-weight:800}
+/* la ventanita al tocar un círculo */
+html .dl-pop{position:relative;z-index:5;margin-top:18px;width:min(300px,80vw);transform:translateX(calc(-1 * var(--x)));background:var(--u);color:#fff;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px;text-align:left;box-shadow:0 10px 24px -10px rgba(0,0,0,.4);animation:dl-pop .16s ease-out}
+html .dl-pop:before{content:"";position:absolute;top:-8px;left:calc(50% + var(--x));width:16px;height:16px;background:var(--u);transform:translateX(-50%) rotate(45deg);border-radius:3px}
+html .dl-pop b{font-size:18px;font-weight:800;line-height:1.25}
+html .dl-pop span{opacity:.9;font-size:14.5px}
+html .dl-go{margin-top:10px;border:0;border-radius:14px;min-height:48px;background:#fff;color:var(--u);font:inherit;font-size:16px;font-weight:900;letter-spacing:.03em;text-transform:uppercase;box-shadow:0 5px 0 rgba(0,0,0,.2);cursor:pointer}
+html .dl-go:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.2)}
+@keyframes dl-pop{from{opacity:0;transform:translateX(calc(-1 * var(--x))) scale(.96)}}
+/* la lección */
+html .lplayer{--u:var(--ok,#2BB24C)!important}
+html .lplayer .lp-top{border-bottom:0!important;padding-top:18px!important}
+html .lplayer .lp-x{color:#AEB3BE!important;font-size:2.2rem!important}
+html .lplayer .lp-bar{height:18px!important;background:#E4E6EB!important}
+html .lplayer .lp-bar i{background:#2BB24C!important;position:relative;min-width:18px}
+html .lplayer .lp-bar i:after{content:"";position:absolute;left:8px;right:8px;top:4px;height:5px;border-radius:9px;background:rgba(255,255,255,.35)}
+html .lplayer .lp-t{font-size:15px!important;font-weight:800!important;color:#8A90A0!important;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px!important}
+html .lplayer .lread.lead{font-size:1.35rem!important;font-weight:800!important;line-height:1.35!important}
+html .lplayer .lq-q{font-family:inherit!important;font-size:1.45rem!important;font-weight:800!important;line-height:1.3!important;letter-spacing:-.01em}
+html .lplayer .lq-o{gap:12px!important}
+html .lplayer .lq-o button,html .lplayer .lhq-o{border:2px solid #E4E6EB!important;border-bottom-width:4px!important;border-radius:16px!important;box-shadow:none!important;background:#fff!important;padding:14px 16px!important;font-size:17px!important;font-weight:700!important;color:#3C4250!important;min-height:56px}
+html .lplayer .lq-o button:active:not(:disabled){transform:translateY(2px);border-bottom-width:2px!important}
+html .lplayer .lq-o button.right,html .lplayer .lhq-o.ok{background:#E6F8EA!important;border-color:#2BB24C!important;color:#1E8A3A!important}
+html .lplayer .lq-o button.wrong,html .lplayer .lhq-o.no{background:#FDECEC!important;border-color:#E5484D!important;color:#B8343A!important}
+html .lplayer .lq-f{position:fixed;left:0;right:0;bottom:0;z-index:30;margin:0!important;max-width:none!important;padding:20px max(20px,calc(50% - 320px)) 96px!important;border-radius:0!important;font-size:16px;line-height:1.4;animation:dl-up .18s ease-out}
+html .lplayer .lq-f.no{background:#FDECEC!important;color:#B8343A!important}
+html .lplayer .lq-f.ok{background:#E6F8EA!important;color:#1E8A3A!important}
+html .lplayer .lq-f b{display:block;font-size:1.35rem;font-weight:900;margin-bottom:4px}
+html .lplayer .lq-f .lq-ic{float:left;width:44px;height:44px;margin:0 12px 0 0;border-radius:50%;display:grid;place-items:center;background:#fff;font-size:22px;font-weight:900}
+html .lplayer .lquiz>.btn.ghost[data-lqr]{position:fixed;left:max(20px,calc(50% - 320px));right:max(20px,calc(50% - 320px));bottom:22px;z-index:31;width:auto;max-width:none;min-height:52px;border:0!important;border-radius:16px!important;background:#E5484D!important;color:#fff!important;font-weight:900!important;font-size:17px!important;text-transform:uppercase;letter-spacing:.04em;box-shadow:0 5px 0 #B8343A!important}
+@keyframes dl-up{from{transform:translateY(30px);opacity:.6}}
+html .lplayer .lnav{border-top:2px solid #E4E6EB!important;gap:12px}
+html .lplayer .lnav .btn{flex:1;min-height:52px;border-radius:16px!important;font-size:17px!important;font-weight:900!important;text-transform:uppercase;letter-spacing:.04em;background:#2BB24C!important;color:#fff!important;border:0!important;box-shadow:0 5px 0 #1E8A3A!important}
+html .lplayer .lnav .btn:active{transform:translateY(4px);box-shadow:0 1px 0 #1E8A3A!important}
+html .lplayer .lnav .btn.ghost{flex:0 0 auto;padding:0 18px;background:#fff!important;color:#8A90A0!important;border:2px solid #E4E6EB!important;box-shadow:0 4px 0 #E4E6EB!important}
+/* pantalla final */
+html .lplayer.won .dl-win{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;background:#fff!important;padding:24px max(24px,calc(50% - 300px))!important;animation:dl-up .25s ease-out}
+html .dl-burst{font-size:76px;line-height:1;color:var(--gold,#F5B400);text-shadow:0 6px 0 #C98F00;animation:dl-spin .6s ease-out}
+@keyframes dl-spin{from{transform:scale(.3) rotate(-60deg);opacity:0}}
+html .lplayer.won .dl-win>b{font-size:1.9rem!important;font-weight:900;color:#E0A100!important}
+html .dl-tiles{display:flex;gap:12px;margin:8px 0;width:100%;max-width:340px}
+html .dl-tile{flex:1;border-radius:16px;border:2px solid;overflow:hidden;display:flex;flex-direction:column}
+html .dl-tile span{color:#fff;font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:5px}
+html .dl-tile strong{background:#fff;padding:12px 6px;font-size:19px;font-weight:900}
+html .dl-tile.xp{border-color:#F5B400}html .dl-tile.xp span{background:#F5B400}html .dl-tile.xp strong{color:#C98F00}
+html .dl-tile.fire{border-color:#F08A00}html .dl-tile.fire span{background:#F08A00}html .dl-tile.fire strong{color:#C96F00}
+html .lplayer.won .dl-win p{color:#4A5060;max-width:34ch}
+html .lplayer.won .dl-win .btn{width:100%;max-width:420px;min-height:54px;border-radius:16px!important;background:#2BB24C!important;color:#fff!important;font-size:17px!important;font-weight:900!important;text-transform:uppercase;letter-spacing:.04em;box-shadow:0 5px 0 #1E8A3A!important;margin-top:10px}
+html .dl-nx{color:#8A90A0}
+html .lplayer.won .dl-win .s17-wl{width:100%;max-width:420px}
+
+html body[data-view=learn] .unit>.s17-outc{display:none}
+html body[data-view=learn] .path{padding-top:8px!important;gap:0!important;height:auto!important}
+html body[data-view=learn] .path .pn-wrap{height:auto!important;padding:0!important;margin:0 0 26px!important}
+html body[data-view=learn] .path .pn-wrap.cur-wrap{margin-top:4px!important}
+html body[data-view=learn] .path .pn-wrap:has(.dl-pop) .pn-start{visibility:hidden}
+html .lplayer .lstage{transform:none!important}
+html .lplayer .lq-f.no .lq-ic{color:#E5484D!important}html .lplayer .lq-f.ok .lq-ic{color:#2BB24C!important}
+html .lplayer .lq-f{min-height:150px}
+html .lplayer .lquiz:has(.lq-f) ~ *,html .lplayer .lesson-b:has(.lq-f) .lnav{visibility:hidden}
+html .dl-st{gap:0}html .dl-s{font-size:15px;padding:0 5px;gap:3px}html .dl-s span{font-size:18px}html .dl-s.goal i{width:18px;height:18px}
+@media (max-width:380px){html .dl-top .pc-pick button{padding:4px 8px!important}}
+html .dl-top{margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;padding-left:max(16px,calc(50vw - 50% + 0px))!important;padding-right:max(16px,calc(50vw - 50% + 0px))!important}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -3229,7 +3337,7 @@ function pathNodes(unit,list){
   return '<div class="path" style="--u:'+(UCOL[unit]||"#2F5BFF")+'">'+pathLine(list)+list.map(function(x,i){
     var l=x.l,ok=!!S.learned[l.id],off=ZZ[i%ZZ.length]*46;
     if(!x.full)return '<section class="lesson locked pn-wrap" style="--x:'+off+'px"><div class="lesson-h pnode lockd" title="'+esc(l.title)+'"><span aria-hidden="true">'+IC("lock")+'</span></div><div class="pn-l"><span class="ltitle">'+esc(l.title)+"<small>"+esc(l.summary||"")+"</small></span>"+proLock(l.title)+"</div></section>";
-    return '<section class="lesson pn-wrap'+(ok?" ok":"")+'" style="--x:'+off+'px">'+(cur===l.id?'<span class="pn-start">'+T("Start","Empieza")+"</span>":"")+'<button class="lesson-h pnode'+(ok?" done":"")+(cur===l.id?" cur":(!ok?" todo":""))+'" data-lesson="'+l.id+'" aria-label="'+esc(l.title)+'"><span aria-hidden="true">'+(ok?"✓":(lIcon(l.id)||(i+1)))+'</span></button><div class="pn-l"><span class="ltitle">'+esc(l.title)+'</span><span class="lmin">'+(l.free&&!isPro()&&!l.basic?'<span class="freetag">'+T("Free","Gratis")+"</span> ":"")+l.min+" min</span></div></section>";
+    return '<section class="lesson pn-wrap'+(ok?" ok":"")+'" style="--x:'+off+'px">'+(cur===l.id?'<span class="pn-start">'+T("Start","Empieza")+"</span>":"")+'<button class="lesson-h pnode'+(ok?" done":"")+(cur===l.id?" cur":(!ok?" todo":""))+(S.dlpop===l.id?" pop":"")+'" data-dlpop="'+l.id+'" aria-expanded="'+(S.dlpop===l.id)+'" aria-label="'+esc(l.title)+'"><span aria-hidden="true">'+(ok?"✓":(lIcon(l.id)||(i+1)))+'</span></button><div class="pn-l"><span class="ltitle">'+esc(l.title)+'</span><span class="lmin">'+(l.free&&!isPro()&&!l.basic?'<span class="freetag">'+T("Free","Gratis")+"</span> ":"")+l.min+" min</span></div>"+(S.dlpop===l.id?'<div class="dl-pop" role="dialog" aria-label="'+esc(l.title)+'"><b>'+esc(l.title)+"</b><span>"+T("Lesson ","Lección ")+(i+1)+T(" of "," de ")+list.length+" · "+l.min+" min</span>"+'<button class="dl-go" data-golesson="'+esc(l.id)+'">'+(ok?T("Review","Repasar"):T("Start +10 XP","Empezar +10 XP"))+"</button></div>":"")+"</section>";
   }).join("")+examNode(unit)+"</div>";
 }
 function player(){
@@ -3242,11 +3350,20 @@ function player(){
 /* After a lesson: the chosen need, then the same course, then another need that includes it. Never an unrelated lesson. */
 function lAfter(id){var ref=lessonRef(id),cur=needNow(),has=needsList().filter(function(n){return n.l.indexOf(id)>=0}),ids=[];
   if(cur&&has.indexOf(cur)>=0)ids=cur.l;
+  if(LESSONS.some(function(x){return x.id===id}))ids=ids.concat(lBasics().map(function(x){return x.id}));
   ids=ids.concat(unitLessons(ref.course||"basics"));has.forEach(function(n){ids=ids.concat(n.l)});
   var r=ids.map(lessonRef).filter(function(x){return x&&x.full&&!S.learned[x.id]})[0];return r?{id:r.id,title:r.meta.title,min:r.meta.min}:null}
-function lWin(l){var nx=lAfter(l.id),cid=(lessonRef(l.id)||{}).course,cc=SP_CONTENT.courses.filter(function(k){return k.id===cid})[0],z=quizFor(l.id)||{};
-  return '<div class="lp-win s17-win" role="status"><b>'+T("✓ Lesson complete","✓ Lección completada")+"</b><p>"+esc(z.why||"")+"</p>"+(S.justXP?"<small>+"+S.justXP+" XP · "+T("streak: ","racha: ")+streakNow()+" "+dayWord()+"</small>":"")+
-    (nx?'<button class="btn big" data-golesson="'+esc(nx.id)+'">'+T("Next: ","Siguiente: ")+esc(nx.title)+" · "+nx.min+" min</button>":'<button class="btn big" '+(cc?'data-course="'+esc(cid)+'"':'data-lbasics="1"')+">"+T("Back to the course: ","Volver al curso: ")+esc(cc?cc.title:T("Market basics","Lo básico del mercado"))+"</button>")+'<div class="s17-wl">'+(nx?'<button class="linkish" data-lclose="1">'+T("Back to Learn","Volver a Aprende")+"</button>":"")+'<button class="linkish" data-share="'+esc(T("I just finished \u201c","Acabo de terminar \u201c")+l.title+T("\u201d on SignalPoint.","\u201d en SignalPoint."))+'">'+T("Share","Compartir")+"</button></div></div>"}
+/* Learn, Duolingo-style top bar: country, streak, points and today's goal. Tapping any of them opens the points panel. */
+function dlTop(){var p=prog(),s=streakNow(),g=goalXP(),td=(p.days||{})[todayISO()]||0,pc=Math.min(100,g?td/g*100:0);
+  return '<div class="dl-top">'+pcPickHtml()+'<div class="dl-st">'+
+    '<button class="dl-s fire'+(s?"":" off")+'" data-lprog="1" aria-label="'+T("Streak: ","Racha: ")+s+" "+dayWord()+'"><span aria-hidden="true">🔥</span>'+s+"</button>"+
+    '<button class="dl-s xp" data-lprog="1" aria-label="'+T("Points: ","Puntos: ")+(+p.xp||0)+' XP"><span aria-hidden="true">⚡</span>'+(+p.xp||0)+"</button>"+
+    '<button class="dl-s goal" data-lprog="1" aria-label="'+T("Today: ","Hoy: ")+td+T(" of "," de ")+g+' XP" style="--g:'+pc+'%"><i aria-hidden="true"></i>'+td+"/"+g+"</button></div></div>"}
+function lWin(l){var nx=lAfter(l.id),cid=(lessonRef(l.id)||{}).course,cc=SP_CONTENT.courses.filter(function(k){return k.id===cid})[0],z=quizFor(l.id)||{},s=streakNow();
+  return '<div class="lp-win s17-win dl-win" role="status"><div class="dl-burst" aria-hidden="true">★</div><b>'+T("Lesson complete!","¡Lección completada!")+'</b>'+
+    '<div class="dl-tiles"><div class="dl-tile xp"><span>'+T("Points","Puntos")+"</span><strong>⚡ +"+(S.justXP||0)+'</strong></div><div class="dl-tile fire"><span>'+T("Streak","Racha")+"</span><strong>🔥 "+s+" "+dayWord()+'</strong></div></div>'+
+    "<p>"+esc(z.why||"")+"</p>"+
+    (nx?'<button class="btn big" data-golesson="'+esc(nx.id)+'">'+T("Continue","Continuar")+'</button><small class="dl-nx">'+T("Next: ","Sigue: ")+esc(nx.title)+" · "+nx.min+" min</small>":'<button class="btn big" '+(cc?'data-course="'+esc(cid)+'"':'data-lbasics="1"')+">"+T("Continue","Continuar")+"</button>")+'<div class="s17-wl">'+(nx?'<button class="linkish" data-lclose="1">'+T("Back to Learn","Volver a Aprende")+"</button>":"")+'<button class="linkish" data-share="'+esc(T("I just finished \u201c","Acabo de terminar \u201c")+l.title+T("\u201d on SignalPoint.","\u201d en SignalPoint."))+'">'+T("Share","Compartir")+"</button></div></div>"}
 /* ---------- Unit exams, mistake review, sounds ---------- */
 var SKEYS="signalpoint.sound";
 function soundOn(){try{return localStorage.getItem(SKEYS)!=="off"}catch(e){return true}}
@@ -3444,7 +3561,7 @@ function vLearn(){
   }else main='<div class="unit">'+unitHead("basics",1,T("Market basics","Lo básico del mercado"),T("Six short lessons tied to the board.","Seis lecciones cortas ligadas al tablero."),basics.length,bdone,false,true)+'<p class="s17-outc">'+lOut("basics")+"</p>"+pathNodes("basics",basics)+certBlock("basics",T("Market basics","Lo básico del mercado"),LESSONS.map(function(l){return l.id}))+"</div>";
   var lib='<aside class="lib" aria-labelledby="lib-h"><h2 id="lib-h">'+T("Courses","Cursos")+"</h2>"+(SP_BOLD?'<p class="lib-n">'+(isPro()?T("All courses are open to you.","Tienes abiertos todos los cursos."):T("The first lesson of each course is free. The rest is Pro.","La primera lección de cada curso es gratis. El resto es Pro."))+"</p>":"")+(SP_BOLD&&!c?"":libRow("basics",T("Market basics","Lo básico del mercado"),LESSONS,!c,true))+lCourses()+"</aside>";
   var nx=lPick(),nf=SP_CONTENT.courses.reduce(function(a,x){return a+x.lessons.filter(function(l){return l.free}).length},0);
-  if(SP_BOLD)return '<div class="strip lhead">'+pcPickHtml()+'<h1>'+T("Understand your money in short lessons.","Entiende tu plata en lecciones cortas.")+'</h1><div class="facts">'+T("Lessons of 2 to 3 minutes with a question at the end. Follow the path, one lesson at a time.","Lecciones de 2 a 3 minutos con una pregunta al final. Sigue el camino, una lección a la vez.")+"</div>"+lHero(nx)+statsBar()+"</div>"+reviewBlock()+'<div class="units lmain l-solo">'+main+"</div>"+
+  if(SP_BOLD)return '<h1 class="sr">'+T("Learn","Aprende")+"</h1>"+dlTop()+(S.lprog?statsBar():"")+reviewBlock()+'<div class="units lmain l-solo">'+main+"</div>"+
     lFold("all",T("All topics and courses","Todos los temas y cursos"),(s15Country()==="us"?T("Loans, savings, investing, the Fed, retirement…","Préstamos, ahorro, invertir, la Fed, retiro…"):T("Loans, CDTs, investing, the dollar, taxes…","Créditos, CDT, invertir, el dólar, impuestos…")),needPicker()+needList(nx&&nx.id)+lib,!!S.course||!!needNow())+
     lFold("daily",T("Lesson tied to the news","Lección ligada a una noticia"),T("A lesson that explains a recent news item.","Una lección que explica una noticia reciente."),dailyBlock(nx&&nx.id))+
     lFold("ch",T("History challenge","Reto de historia"),T("Guess what a market did after a real event.","Adivina qué hizo un mercado después de un hecho real."),typeof chBlock==="function"?chBlock():"")+
@@ -4328,6 +4445,7 @@ document.addEventListener("click",function(e){
   if(t.dataset.share)return doShare(t.dataset.share);
   if(t.dataset.need){var pn=prog();pn.need=pn.need===t.dataset.need?"":t.dataset.need;saveProg(pn);return render()}
   if(t.dataset.lprog){S.lprog=!S.lprog;return render()}
+  if(t.dataset.dlpop){S.dlpop=S.dlpop===t.dataset.dlpop?null:t.dataset.dlpop;return render()}
   if(t.dataset.lgoal){var pg=prog();pg.goal=+t.dataset.lgoal;saveProg(pg);return render()}
   if(t.dataset.glall){S.glAll=!S.glAll;return render()}
   if(t.dataset.exam)return startExam(t.dataset.exam);
