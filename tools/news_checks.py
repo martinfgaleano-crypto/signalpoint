@@ -148,7 +148,6 @@ def expiry(b, today):
     """(kind, en, es) if brief b no longer describes the present on `today` (a date), else None."""
     try: ev = date.fromisoformat((b.get("eventDate") or "")[:10])
     except ValueError: return None
-    if (today - ev).days < KEEP_DAYS: return None   # founder (9 Dec): every story stays on the site at least 10 days; each one shows its date
     text = " ".join(all_titles(b)) + " " + ((b.get("source") or {}).get("url") or "")
     kind = None
     if SNAPSHOT.search(text) and business_days_after(ev, today) >= 1: kind = "quote"
@@ -165,6 +164,9 @@ def expiry(b, today):
         dues = [w.get("due") for w in (b.get("watch") or []) if isinstance(w, dict)]
         if dues and all(isinstance(d, str) and re.match(r"^\d{4}-\d{2}-\d{2}$", d) for d in dues):
             if (today - date.fromisoformat(max(dues))).days > 3: kind = "watch"
+    # Founder (9 Dec): prices (quotes, pre-market notes, one-day moves, weekly market summaries) go the next day as before;
+    # every other story stays at least 10 days.
+    if kind in ("watch", "month") and (today - ev).days < KEEP_DAYS: kind = None
     return (kind,) + EXPIRY_TEXT[kind] if kind else None
 
 # ---------- withdrawn list (retracted.json) ----------
