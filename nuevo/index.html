@@ -1830,6 +1830,30 @@ html body[data-view=learn] #unit-colombia>.unit-h{background:#A87300!important;b
 html body[data-view=learn] .path .pnode{display:grid!important;place-items:center!important;padding:0!important}
 html body[data-view=learn] .path .pnode{grid-template-columns:1fr!important;grid-template-rows:1fr!important;text-align:center}
 html body[data-view=learn] .path .pnode>span{justify-self:center!important;align-self:center!important;margin:0!important;grid-column:1!important;grid-row:1!important;display:grid;place-items:center}
+
+/* S25 · Aprende: arriba como una app de idiomas (sin la barra negra en el celular, bandera del país, racha, puntos, meta) y repaso rápido después de cada pantalla de la lección. */
+@media (max-width:767px){html body[data-view=learn] header.top{height:0!important;min-height:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;overflow:visible!important}html body[data-view=learn] header.top .mark,html body[data-view=learn] header.top .wrap>button{display:none!important}html body[data-view=learn] main{padding-top:0!important}}
+html .dl-top{min-height:60px}
+html .dl-flag{display:flex;align-items:center;gap:6px;border:2px solid var(--gray,#E4E6EB);border-bottom-width:4px;background:#fff;border-radius:12px;padding:4px 10px 4px 6px;min-height:40px;font:inherit;font-weight:900;font-size:14px;color:#5B6170;cursor:pointer}
+html .dl-flag span{white-space:nowrap}html .dl-flag svg{flex:none;border-radius:4px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+html .dl-flag:active{transform:translateY(2px);border-bottom-width:2px}
+html .dl-st{gap:2px}html .dl-s{font-size:17px}html .dl-s span{font-size:21px}
+html body[data-view=learn] .dl-unit>.unit-h{top:60px}
+@media (min-width:768px){html body[data-view=learn] .dl-top{top:58px!important;z-index:20}html body[data-view=learn] .dl-unit>.unit-h{top:120px}}
+html .lchk .lc-k{display:inline-block;margin-bottom:10px;padding:4px 10px;border-radius:10px;background:#F2E8FF;color:#7A3FD1;font-size:13px;font-weight:900;letter-spacing:.05em;text-transform:uppercase}
+html .lplayer .lq-o.tf{flex-direction:row!important}html .lplayer .lq-o.tf button{flex:1;text-align:center}
+html .lplayer .lq-f .dl-cont{display:block;width:100%;margin-top:14px;min-height:52px;border:0!important;border-radius:16px!important;color:#fff!important;font-weight:900!important;font-size:17px!important;text-transform:uppercase;letter-spacing:.04em}
+html .lplayer .lq-f.ok .dl-cont{background:#2BB24C!important;box-shadow:0 5px 0 #1E8A3A!important}
+html .lplayer .lq-f.no .dl-cont{background:#E5484D!important;box-shadow:0 5px 0 #B8343A!important}
+html .lplayer .lchk .lq-f{padding-bottom:24px!important}
+html .lplayer .lc-ans{font-weight:800}
+html .dl-tile.ok{border-color:#2BB24C}html .dl-tile.ok span{background:#2BB24C}html .dl-tile.ok strong{color:#1E8A3A}
+html .lplayer .lq-f{display:block!important}
+html .lplayer .lchk~*,html .lplayer .lesson-b:has(.lchk) .llive,html .lplayer .lesson-b:has(.lchk) .lmks{display:none!important}
+html .lplayer .lstage:has(.lq-f){animation:none!important}
+html .dl-lang{margin-left:6px;min-height:40px;min-width:40px;border:2px solid var(--gray,#E4E6EB);border-bottom-width:4px;border-radius:12px;background:#fff;font:inherit;font-weight:900;font-size:13px;color:#5B6170;cursor:pointer}
+html .dl-top>.dl-st{margin-left:auto}
+html .dl-tiles{max-width:380px}html .dl-tile strong{font-size:17px}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2978,6 +3002,111 @@ var LQUIZ={
  fx:{q:"The dollar in pesos goes from 3,150 to 3,300. What happened?",o:["The peso got stronger","Nothing important","The dollar got stronger against the peso"],a:2,why:"One dollar now buys more pesos, so dollar prices cost more in pesos."},
  oil:{q:"Brent jumps 5% in one day. When does it reach the pump?",o:["With a delay and only in part, if the move lasts","Immediately and in full","Never"],a:0,why:"Taxes, refining and contracts sit between crude and the pump, and one-day moves often reverse."}
 };
+/* Quick checks: one short question after each reading screen of the free lessons. Each one is answered by that screen's own text; change it if the text changes. "tf" = true/false, shown in that order; other options are shuffled on screen. */
+var LCHK={
+ index:[{q:"How many companies does the S&P 500 follow?",o:["500 large US companies","30 companies","Only technology companies"],a:0,why:"The S&P 500 follows 500 large US companies; the Dow follows 30."},
+  {tf:1,q:"True or false: in most indexes every company counts the same.",o:["True","False"],a:1,why:"Bigger companies count for more, so a few giants can move the whole number."},
+  {q:"For a long-term saver in an index fund, what matters most?",o:["The direction over months and years","The change on a single day"],a:0,why:"A fund that tracks an index moves almost exactly with it, so one day's change says little."}],
+ yields:[{q:"What is a bond?",o:["A loan to a government or a company","A share of a company","A savings account"],a:0,why:"A bond is a loan; its yield is the yearly return at today's price."},
+  {q:"New bonds start paying more. What happens to the price of older bonds?",o:["It falls","It rises"],a:0,why:"Older bonds that pay less become less attractive, so their price falls until their yield matches."},
+  {tf:1,q:"True or false: the 10-year yield is the rate on your own loan.",o:["True","False"],a:1,why:"It is a reference many long loans are priced from, with a margin on top."}],
+ fed:[{q:"How many scheduled meetings a year decide the Fed's rate?",o:["Eight","One","Every working day"],a:0,why:"Eight scheduled meetings a year decide whether to raise, lower or hold."},
+  {q:"The Fed's range rises. What do savings accounts tend to do?",o:["Pay more","Pay less"],a:0,why:"Banks pass the cost on: loans get more expensive and savings tend to pay more."},
+  {tf:1,q:"True or false: on meeting day, the surprise often matters more than the decision itself.",o:["True","False"],a:0,why:"Markets move on what they expect before the meeting."}],
+ inflation:[{q:"What does the consumer price index measure?",o:["What a typical basket of goods and services costs households","What producers receive for what they sell","The price of company shares"],a:0,why:"What producers receive is the producer price index (PPI)."},
+  {q:"Twelve months of +0.4% each add up to roughly…",o:["5% a year","0.4% a year"],a:0,why:"A monthly figure is not a yearly one: twelve months like that add up to about 5%."},
+  {q:"What does “core” inflation leave out?",o:["Food and energy","Rent and transport"],a:0,why:"Food and energy swing the most, so core inflation leaves them out to show the underlying trend."}],
+ fx:[{q:"“Dollar in pesos 3,300” means…",o:["One dollar costs 3,300 pesos","One peso costs 3,300 dollars"],a:0,why:"An exchange rate is the price of one currency in another."},
+  {q:"Euro in dollars falls. What happened to the dollar?",o:["It got stronger","It got weaker"],a:0,why:"If euro-in-dollars falls, each euro buys fewer dollars: the dollar got stronger."},
+  {q:"The dollar gets stronger. For someone paid in pesos, a trip priced in dollars…",o:["Costs more in pesos","Costs less in pesos"],a:0,why:"A stronger dollar makes anything priced in dollars cost more in other currencies."}],
+ oil:[{q:"Brent's price reacts fast to…",o:["Supply news: conflicts, production decisions, inventories","Only the weather","Nothing: it is set once a year"],a:0,why:"Brent reacts quickly to news about supply."},
+  {tf:1,q:"True or false: a one-day jump in crude always reaches the fuel price in full.",o:["True","False"],a:1,why:"Fuel follows crude with a delay and only in part, and one-day jumps often reverse."},
+  {q:"A sustained rise in oil shows up in inflation figures…",o:["A few months later","The same day"],a:0,why:"It reaches transport costs first, then goods that have to be moved, then inflation."}],
+ col1:[{q:"In October 2026, how much higher were prices in Colombia than a year earlier?",o:["6.30%","3%"],a:0,why:"Prices were 6.30% higher; 3% is the official target."},
+  {q:"Your real return is…",o:["What you earn minus inflation","What you earn, in pesos"],a:0,why:"If an account pays less than inflation, the balance grows but buys less."},
+  {tf:1,q:"True or false: a rate on its own tells you whether your money gains buying power.",o:["True","False"],a:1,why:"A rate on its own says little: compare it with current inflation."}],
+ cr1:[{q:"Which three things set what a loan costs?",o:["The rate, the term and the amount","The bank, the day and the branch"],a:0,why:"Rate, term and amount set the cost of a loan."},
+  {q:"In most loans, each cuota pays…",o:["Part interest and part principal","Only interest"],a:0,why:"The balance falls with each cuota, and the interest charged on it falls too."},
+  {q:"A longer term…",o:["Lowers each cuota but raises the total interest","Lowers both the cuota and the total interest"],a:0,why:"The money is borrowed for more months, so the total interest grows."}],
+ tx1:[{q:"What does the DIAN do?",o:["Administers and collects Colombia's main national taxes","Lends money to people","Sets interest rates"],a:0,why:"The DIAN administers and collects income tax, VAT and customs duties, and runs the RUT."},
+  {q:"The result of a declaración de renta can be…",o:["An amount to pay or a balance in your favor","Always an amount to pay"],a:0,why:"It compares the year's tax with what was already paid in advance."},
+  {tf:1,q:"True or false: filing a declaración de renta always means you owe tax.",o:["True","False"],a:1,why:"Filing is separate from owing: you can file and owe nothing, or get a refund."}],
+ st1:[{q:"Under article 36-1, what keeps a gain on listed shares from being taxed?",o:["Not selling more than 3% of the company's shares in a year","Selling fewer than 100 shares","Selling only in December"],a:0,why:"The same beneficial owner cannot sell more than 3% of the outstanding shares in one year."},
+  {q:"You sell shares by private contract, outside the exchange. What happens to the benefit?",o:["You lose it","You keep it"],a:0,why:"The benefit applies to sales through the exchange."},
+  {tf:1,q:"True or false: a loss on selling shares can be subtracted from your other income.",o:["True","False"],a:1,why:"Article 153: losses on selling shares cannot be deducted from your other income."}],
+ us1:[{q:"In a brokerage account, the securities you buy are kept…",o:["By the firm, in your name","By the firm, in its own name"],a:0,why:"You choose what to buy and the firm keeps the securities in your name."},
+  {tf:1,q:"True or false: SIPC protects you if the market goes down.",o:["True","False"],a:1,why:"SIPC covers you if a member firm fails, never if prices fall."},
+  {q:"With no commission on trades, what can still cost money?",o:["The fund's expense ratio, the buy-sell spread and taxes","Nothing at all"],a:0,why:"Those three costs remain even when trades are commission-free."}],
+ inv1:[{q:"The job of savings is to…",o:["Be there when you need it","Grow as fast as possible"],a:0,why:"Savings keep money safe and available; their value barely moves."},
+  {tf:1,q:"True or false: the value of an investment can go up and down, sometimes sharply.",o:["True","False"],a:0,why:"Investing buys a share of something that can grow, and its value moves along the way."},
+  {q:"Money you may need within a few years is…",o:["Savings","Money to invest"],a:0,why:"Only money you can leave alone through bad years is investable."}],
+ fed1:[{q:"What are the Fed's two goals?",o:["Stable prices and maximum employment","A strong dollar and high stock prices"],a:0,why:"Congress set those two goals."},
+  {q:"Raising the rate range tends to…",o:["Cool spending and help bring inflation down","Speed up spending and hiring"],a:0,why:"Higher rates cool spending and borrowing, which can also slow hiring."},
+  {q:"What did the committee do in October?",o:["Held the range at 3.75%–4.00%","Cut rates"],a:0,why:"It held at 3.75%–4.00%, with two members wanting a hike."}],
+ res1:[{q:"Margin is…",o:["Profit as a share of revenue","Everything the company sold"],a:0,why:"Everything sold is revenue; margin is profit as a share of it."},
+  {tf:1,q:"True or false: a company can grow revenue and still earn less.",o:["True","False"],a:0,why:"If costs rise faster than sales, profit can fall while revenue grows."},
+  {q:"To read a company's results, look at…",o:["Revenue, profit and margin together","Revenue alone"],a:0,why:"Growth with shrinking margins and growth with expanding margins are very different stories."}],
+ fx1:[{q:"What sets the price of the dollar in pesos?",o:["Supply and demand for each currency","A fixed decision once a year"],a:0,why:"Interest rates, risk appetite and trade flows move that supply and demand."},
+  {q:"Between October 28 and November 14, the official rate…",o:["Rose from 3,148 to 3,317 pesos","Fell from 3,317 to 3,148 pesos"],a:0,why:"It rose as US rates climbed and the dollar strengthened broadly."},
+  {q:"To understand a move, check whether the dollar rose…",o:["Against all currencies or only against the peso","Only on the day of the headline"],a:0,why:"No single headline explains a move."}]
+};
+var LCHK_ES={
+ index:[{q:"¿Cuántas empresas sigue el S&P 500?",o:["500 grandes empresas de EE. UU.","30 empresas","Solo empresas de tecnología"],why:"El S&P 500 sigue 500 grandes empresas de EE. UU.; el Dow sigue 30."},
+  {q:"¿Verdadero o falso? En la mayoría de los índices todas las empresas pesan igual.",o:["Verdadero","Falso"],why:"Las empresas grandes pesan más, así que unos pocos gigantes pueden mover todo el número."},
+  {q:"Para quien ahorra a largo plazo en un fondo que replica un índice, ¿qué importa más?",o:["La dirección en meses y años","El cambio de un solo día"],why:"El fondo se mueve casi igual que el índice, así que el cambio de un día dice poco."}],
+ yields:[{q:"¿Qué es un bono?",o:["Un préstamo a un gobierno o a una empresa","Una parte de una empresa","Una cuenta de ahorros"],why:"Un bono es un préstamo; su rendimiento es el retorno anual al precio de hoy."},
+  {q:"Los bonos nuevos empiezan a pagar más. ¿Qué pasa con el precio de los viejos?",o:["Baja","Sube"],why:"Los viejos, que pagan menos, se vuelven menos atractivos, y su precio baja hasta que su rendimiento se iguala."},
+  {q:"¿Verdadero o falso? El rendimiento a 10 años es la tasa de tu propio crédito.",o:["Verdadero","Falso"],why:"Es la referencia de muchos créditos largos, con un margen encima."}],
+ fed:[{q:"¿Cuántas reuniones programadas al año deciden la tasa de la Fed?",o:["Ocho","Una","Todos los días hábiles"],why:"Ocho reuniones al año deciden si la sube, la baja o la mantiene."},
+  {q:"La tasa de la Fed sube. ¿Qué suele hacer el ahorro?",o:["Pagar más","Pagar menos"],why:"Los bancos trasladan el costo: el crédito se encarece y el ahorro suele pagar más."},
+  {q:"¿Verdadero o falso? El día de la reunión, la sorpresa suele importar más que la decisión.",o:["Verdadero","Falso"],why:"Los mercados se mueven con lo que esperan antes de la reunión."}],
+ inflation:[{q:"¿Qué mide el índice de precios al consumidor?",o:["Cuánto cuesta para los hogares una canasta típica de bienes y servicios","Lo que reciben los productores por lo que venden","El precio de las acciones"],why:"Lo que reciben los productores es el índice de precios al productor (PPI)."},
+  {q:"Doce meses de +0,4% cada uno suman cerca de…",o:["5% al año","0,4% al año"],why:"Una cifra mensual no es anual: doce meses así suman cerca de 5%."},
+  {q:"¿Qué deja por fuera la inflación “básica”?",o:["Alimentos y energía","Arriendo y transporte"],why:"Alimentos y energía son los que más saltan; por eso se excluyen para ver la tendencia de fondo."}],
+ fx:[{q:"“Dólar en pesos 3.300” significa que…",o:["Un dólar cuesta 3.300 pesos","Un peso cuesta 3.300 dólares"],why:"Una tasa de cambio es el precio de una moneda en otra."},
+  {q:"El euro en dólares baja. ¿Qué le pasó al dólar?",o:["Se fortaleció","Se debilitó"],why:"Si el euro en dólares baja, cada euro compra menos dólares: el dólar se fortaleció."},
+  {q:"El dólar se fortalece. Para quien gana en pesos, un viaje que se paga en dólares…",o:["Cuesta más en pesos","Cuesta menos en pesos"],why:"Un dólar más fuerte encarece en otras monedas todo lo que se paga en dólares."}],
+ oil:[{q:"El precio del Brent reacciona rápido a…",o:["Noticias de oferta: conflictos, decisiones de producción, inventarios","Solo el clima","Nada: se fija una vez al año"],why:"El Brent reacciona rápido a las noticias de oferta."},
+  {q:"¿Verdadero o falso? Un salto de un día en el crudo siempre llega completo al precio del combustible.",o:["Verdadero","Falso"],why:"El combustible sigue al crudo con retraso y solo en parte, y los saltos de un día muchas veces se revierten."},
+  {q:"Una subida sostenida del petróleo aparece en la inflación…",o:["Unos meses después","El mismo día"],why:"Llega primero al transporte, luego a los bienes que hay que mover y después a la inflación."}],
+ col1:[{q:"En octubre de 2026, ¿cuánto más altos estaban los precios en Colombia que un año antes?",o:["6,30%","3%"],why:"Estaban 6,30% más altos; 3% es la meta oficial."},
+  {q:"Tu rentabilidad real es…",o:["Lo que ganas menos la inflación","Lo que ganas, en pesos"],why:"Si una cuenta paga menos que la inflación, el saldo crece pero compra menos."},
+  {q:"¿Verdadero o falso? Una tasa sola te dice si tu plata gana poder de compra.",o:["Verdadero","Falso"],why:"Una tasa sola dice poco: compárala con la inflación del momento."}],
+ cr1:[{q:"¿Qué tres cosas determinan lo que cuesta un préstamo?",o:["La tasa, el plazo y el monto","El banco, el día y la sucursal"],why:"Tasa, plazo y monto determinan el costo de un préstamo."},
+  {q:"En la mayoría de los créditos, cada cuota paga…",o:["Una parte de intereses y una parte de capital","Solo intereses"],why:"Con cada cuota baja el saldo, y también los intereses que se cobran sobre él."},
+  {q:"Un plazo más largo…",o:["Reduce cada cuota pero aumenta el total de intereses","Reduce la cuota y también el total de intereses"],why:"El dinero se tiene prestado más meses, así que el total de intereses crece."}],
+ tx1:[{q:"¿Qué hace la DIAN?",o:["Administra y recauda los principales impuestos nacionales","Presta dinero a las personas","Fija las tasas de interés"],why:"La DIAN administra y recauda renta, IVA y aduanas, y lleva el RUT."},
+  {q:"El resultado de la declaración de renta puede ser…",o:["Un valor a pagar o un saldo a favor","Siempre un valor a pagar"],why:"Compara el impuesto del año con lo que ya se pagó por adelantado."},
+  {q:"¿Verdadero o falso? Declarar renta siempre significa deber impuesto.",o:["Verdadero","Falso"],why:"Declarar es distinto de deber: puedes declarar y no deber nada, o recibir una devolución."}],
+ st1:[{q:"Según el artículo 36-1, ¿qué evita que la ganancia en acciones inscritas pague impuesto?",o:["No vender más del 3% de las acciones de la empresa en un año","Vender menos de 100 acciones","Vender solo en diciembre"],why:"Un mismo beneficiario real no puede vender más del 3% de las acciones en circulación en un año."},
+  {q:"Vendes acciones con un contrato privado, por fuera de la bolsa. ¿Qué pasa con el beneficio?",o:["Lo pierdes","Lo conservas"],why:"El beneficio aplica a las ventas por bolsa."},
+  {q:"¿Verdadero o falso? Lo que pierdas vendiendo acciones se puede restar de tus otros ingresos.",o:["Verdadero","Falso"],why:"Artículo 153: esas pérdidas no se pueden restar de tus otros ingresos."}],
+ us1:[{q:"En una cuenta de corretaje, los valores que compras los guarda…",o:["La firma, a tu nombre","La firma, a nombre propio"],why:"Tú eliges qué comprar y la firma guarda los valores a tu nombre."},
+  {q:"¿Verdadero o falso? SIPC te protege si el mercado baja.",o:["Verdadero","Falso"],why:"SIPC te cubre si la firma quiebra, nunca si los precios bajan."},
+  {q:"Sin comisión por operación, ¿qué puede seguir costando?",o:["El gasto anual del fondo, la diferencia entre compra y venta, y los impuestos","Nada"],why:"Esos tres costos siguen aunque no haya comisión."}],
+ inv1:[{q:"El trabajo del ahorro es…",o:["Estar ahí cuando lo necesitas","Crecer lo más rápido posible"],why:"El ahorro mantiene la plata segura y disponible; su valor casi no se mueve."},
+  {q:"¿Verdadero o falso? Lo invertido puede subir y bajar, a veces con fuerza.",o:["Verdadero","Falso"],why:"Invertir es comprar una parte de algo que puede crecer, y su valor se mueve en el camino."},
+  {q:"La plata que puedes necesitar en pocos años es…",o:["Ahorro","Plata para invertir"],why:"Solo es invertible la que puedes dejar quieta durante años malos."}],
+ fed1:[{q:"¿Cuáles son las dos metas de la Fed?",o:["Precios estables y el máximo empleo","Un dólar fuerte y acciones altas"],why:"Esas dos metas las fijó el Congreso."},
+  {q:"Subir el rango de tasas suele…",o:["Enfriar el gasto y ayudar a bajar la inflación","Acelerar el gasto y la contratación"],why:"Tasas más altas enfrían el gasto y el crédito, y pueden frenar la contratación."},
+  {q:"¿Qué hizo el comité en octubre?",o:["Mantuvo el rango en 3,75%–4,00%","Bajó las tasas"],why:"Lo mantuvo en 3,75%–4,00%, con dos miembros que querían subirlo."}],
+ res1:[{q:"El margen es…",o:["La utilidad como parte de los ingresos","Todo lo que vendió la empresa"],why:"Todo lo vendido son los ingresos; el margen es la utilidad como parte de ellos."},
+  {q:"¿Verdadero o falso? Una empresa puede crecer en ingresos y aun así ganar menos.",o:["Verdadero","Falso"],why:"Si los costos suben más rápido que las ventas, la utilidad puede bajar aunque los ingresos crezcan."},
+  {q:"Para leer los resultados de una empresa, mira…",o:["Ingresos, utilidad y margen juntos","Solo los ingresos"],why:"Crecer con márgenes que se achican y crecer con márgenes que se amplían son historias muy distintas."}],
+ fx1:[{q:"¿Qué fija el precio del dólar en pesos?",o:["La oferta y la demanda de cada moneda","Una decisión fija una vez al año"],why:"Las tasas de interés, el apetito por riesgo y el comercio mueven esa oferta y demanda."},
+  {q:"Entre el 28 de octubre y el 14 de noviembre, la TRM…",o:["Subió de 3.148 a 3.317 pesos","Bajó de 3.317 a 3.148 pesos"],why:"Subió mientras las tasas de EE. UU. subían y el dólar se fortalecía en general."},
+  {q:"Para entender un movimiento, mira si el dólar subió…",o:["Frente a todas las monedas o solo frente al peso","Solo el día del titular"],why:"Ningún titular solo explica un movimiento."}]
+};
+
+function lChk(id,i){var e=(LCHK[id]||[])[i];if(!e)return null;var s=S.lang==="es"&&LCHK_ES[id]&&LCHK_ES[id][i];return {q:s?s.q:e.q,o:s?s.o:e.o,a:e.a,why:s?s.why:e.why,tf:!!e.tf}}
+function lChkOrder(id,i,n,tf){var k=[];for(var j=0;j<n;j++)k.push(j);if(tf)return k;var h=0,s=id+"|"+i;for(var c=0;c<s.length;c++)h=(h*31+s.charCodeAt(c))>>>0;return k.sort(function(a,b){return ((a*7+h)%11)-((b*7+h)%11)})}
+function lChkShown(id,st){return !!(S.lck&&S.lck[id]===st&&lChk(id,st))}
+function lCheck(l,st){var id=l.id,z=lChk(id,st),key=id+"|"+st,pick=(S.lca||{})[key],done=pick!=null,ok=done&&pick===z.a;
+  return '<div class="lquiz lchk"><span class="lc-k">'+T("Quick check","Repaso rápido")+'</span><p class="lq-q">'+esc(z.q)+'</p><div class="lq-o'+(z.tf?" tf":"")+'">'+lChkOrder(id,st,z.o.length,z.tf).map(function(i){var c=!done?"":i===z.a?"right":i===pick?"wrong":"";return '<button data-lca="'+esc(key)+"|"+i+'" class="'+c+'"'+(done?" disabled":"")+">"+esc(z.o[i])+"</button>"}).join("")+"</div>"+
+    (done?'<div class="lq-f '+(ok?"ok":"no")+'" role="status"><span class="lq-ic" aria-hidden="true">'+(ok?"✓":"✕")+"</span><b>"+(ok?T("Nice!","¡Bien!"):T("Not quite.","No exactamente."))+"</b> "+(ok?"":"<span class=\"lc-ans\">"+T("Answer: ","Respuesta: ")+esc(z.o[z.a])+". </span>")+esc(z.why)+'<button class="btn dl-cont" data-lgo="'+id+'" data-lgi="'+(st+1)+'">'+T("Continue","Continuar")+"</button></div>":"")+"</div>"}
+function lChkScore(id){var n=0,r=0;(LCHK[id]||[]).forEach(function(e,i){var p=(S.lca||{})[id+"|"+i];if(p!=null){n++;if(p===e.a)r++}});return {n:n,r:r}}
+
+function dlFlag(c){return c==="us"?'<svg viewBox="0 0 30 22" width="30" height="22" aria-hidden="true"><rect width="30" height="22" rx="4" fill="#fff"/><path d="M0 2h30M0 7h30M0 12h30M0 17h30" stroke="#D93636" stroke-width="2.6"/><rect width="13" height="11" rx="2" fill="#2F4FA8"/></svg>':'<svg viewBox="0 0 30 22" width="30" height="22" aria-hidden="true"><rect width="30" height="22" rx="4" fill="#FCD116"/><path d="M0 11h30v5.5H0z" fill="#003893"/><path d="M0 16.5h30V18a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4z" fill="#CE1126"/></svg>'}
 function lStep(id){return S.lstep[id]||0}
 function lTryVal(id){var t=LTRY[id];var v=S.lw[id];return v==null?t.def:v}
 function lTry(id){
@@ -3274,10 +3403,11 @@ function lHist(id){var q=LHQ[id],h=S.hist;if(!q||!h||!h.events||!h.events[q[0]])
 function lBody(l){
   var st=lStep(l.id),n=l.steps.length,hasTry=!!LTRY[l.id],last=n+(hasTry?1:0),labels=l.steps.map(function(_,i){return "Read "+(i+1)}).concat(hasTry?["Try it","Check"]:["Check"]);
   var dots='<div class="lsteps" role="tablist">'+labels.map(function(t,i){return '<button role="tab" aria-selected="'+(i===st)+'" class="'+(i<st?"done":"")+'" data-lgo="'+l.id+'" data-lgi="'+i+'"><span></span>'+esc(t)+"</button>"}).join("")+"</div>";
-  var main=st<n?lRead(l.steps[st])+lLive(l,st):(hasTry&&st===n)?lTry(l.id):lQuiz(l)+lHist(l.id);
+  var shown=st<n&&lChkShown(l.id,st),hasChk=st<n&&!!lChk(l.id,st);
+  var main=shown?lCheck(l,st):st<n?lRead(l.steps[st])+lLive(l,st):(hasTry&&st===n)?lTry(l.id):lQuiz(l)+lHist(l.id);
   var mk=(l.markets||[]).filter(function(id){return !!S.markets[id]}).map(function(id){return '<button class="lmk" data-market="'+esc(id)+'">'+esc(S.markets[id].name)+"</button>"}).join("");
   var nextLabel=st===n-1?(hasTry?"Try it":"Check yourself"):(hasTry&&st===n)?"Check yourself":"Next";
-  return '<div class="lesson-b">'+dots+'<div class="lstage">'+main+'</div><div class="row lnav">'+(st>0?'<button class="btn ghost" data-lgo="'+l.id+'" data-lgi="'+(st-1)+'">Back</button>':"")+(st<last?'<button class="btn" data-lgo="'+l.id+'" data-lgi="'+(st+1)+'">'+nextLabel+"</button>":"")+"</div>"+(mk?'<div class="lmks"><span>On the board:</span>'+mk+"</div>":"")+"</div>";
+  return '<div class="lesson-b">'+dots+'<div class="lstage">'+main+'</div><div class="row lnav">'+(st>0?'<button class="btn ghost" data-lgo="'+l.id+'" data-lgi="'+(st-1)+'">Back</button>':"")+(shown?"":hasChk?'<button class="btn" data-lck="'+l.id+'" data-lcki="'+st+'">'+"Next"+"</button>":st<last?'<button class="btn" data-lgo="'+l.id+'" data-lgi="'+(st+1)+'">'+nextLabel+"</button>":"")+"</div>"+(mk?'<div class="lmks"><span>On the board:</span>'+mk+"</div>":"")+"</div>";
 }
 /* ---------- Learn as a path: units, nodes, player, XP and streak ---------- */
 var UCOL={basics:"#2F5BFF",colombia:"#E8A600",credit:"#C8326A",taxes:"#5B4BDB",stocktax:"#3F5B8C",usstart:"#D93636",investing:"#137A52",fedpath:"#8B3DF0",results:"#B9530A",dollar:"#0B7A76"}
@@ -3357,7 +3487,7 @@ function pathNodes(unit,list){
 }
 function player(){
   if(!S.lesson)return"";var r=lessonRef(S.lesson);if(!r||!r.full)return"";
-  var l=r.full,st=lStep(l.id),total=l.steps.length+(LTRY[l.id]?1:0)+1,ok=!!S.learned[l.id],col=UCOL[r.course||"basics"]||"#2F5BFF";
+  var l=r.full,st=lStep(l.id),nc=0,cb=0;l.steps.forEach(function(_,i){if(lChk(l.id,i)){nc++;if(i<st)cb++}});var total=l.steps.length+nc+(LTRY[l.id]?1:0)+1,ok=!!S.learned[l.id],col=UCOL[r.course||"basics"]||"#2F5BFF";st=st+cb+(lChkShown(l.id,lStep(l.id))?1:0);
   var win=ok&&S.lq[l.id]!=null&&S.lq[l.id]===(quizFor(l.id)||{}).a;
   return '<div class="lplayer'+(win?" won":"")+'" role="dialog" aria-modal="true" aria-label="'+esc(l.title)+'" style="--u:'+col+'"><div class="lp-top"><button class="lp-x" data-lclose="1" aria-label="'+T("Close","Cerrar")+'">×</button><div class="lp-bar"><i style="width:'+(win?100:(st)/total*100)+'%"></i></div><button class="lp-snd" data-soundtoggle="1" aria-label="'+(soundOn()?T("Mute sounds","Silenciar sonidos"):T("Turn sounds on","Activar sonidos"))+'">'+(soundOn()?IC("vol"):IC("mute"))+'</button></div><div class="lp-body"><h2 class="lp-t">'+esc(l.title)+"</h2>"+lBody(l)+
     (win?lWin(l):"")+"</div></div>";
@@ -3370,13 +3500,14 @@ function lAfter(id){var ref=lessonRef(id),cur=needNow(),has=needsList().filter(f
   var r=ids.map(lessonRef).filter(function(x){return x&&x.full&&!S.learned[x.id]})[0];return r?{id:r.id,title:r.meta.title,min:r.meta.min}:null}
 /* Learn, Duolingo-style top bar: country, streak, points and today's goal. Tapping any of them opens the points panel. */
 function dlTop(){var p=prog(),s=streakNow(),g=goalXP(),td=(p.days||{})[todayISO()]||0,pc=Math.min(100,g?td/g*100:0);
-  return '<div class="dl-top">'+pcPickHtml()+'<div class="dl-st">'+
+  var cc=s15Country(),oc=cc==="co"?"us":"co";
+  return '<div class="dl-top"><button class="dl-flag" data-s15c="'+oc+'" aria-label="'+(cc==="co"?T("Colombia. Switch to the US","Colombia. Cambiar a EE. UU."):T("United States. Switch to Colombia","EE. UU. Cambiar a Colombia"))+'">'+dlFlag(cc)+'<span>'+(cc==="co"?"CO":T("US","EE. UU."))+'</span></button>'+(cc==="us"&&S.lang==="es"?'<button class="dl-lang" data-setlang="en" aria-label="View in English">EN</button>':cc==="co"&&S.lang==="en"?'<button class="dl-lang" data-setlang="es" aria-label="Ver en español">ES</button>':"")+'<div class="dl-st">'+
     '<button class="dl-s fire'+(s?"":" off")+'" data-lprog="1" aria-label="'+T("Streak: ","Racha: ")+s+" "+dayWord()+'"><span aria-hidden="true">🔥</span>'+s+"</button>"+
     '<button class="dl-s xp" data-lprog="1" aria-label="'+T("Points: ","Puntos: ")+(+p.xp||0)+' XP"><span aria-hidden="true">⚡</span>'+(+p.xp||0)+"</button>"+
     '<button class="dl-s goal" data-lprog="1" aria-label="'+T("Today: ","Hoy: ")+td+T(" of "," de ")+g+' XP" style="--g:'+pc+'%"><i aria-hidden="true"></i>'+td+"/"+g+"</button></div></div>"}
 function lWin(l){var nx=lAfter(l.id),cid=(lessonRef(l.id)||{}).course,cc=SP_CONTENT.courses.filter(function(k){return k.id===cid})[0],z=quizFor(l.id)||{},s=streakNow();
   return '<div class="lp-win s17-win dl-win" role="status"><div class="dl-burst" aria-hidden="true">★</div><b>'+T("Lesson complete!","¡Lección completada!")+'</b>'+
-    '<div class="dl-tiles"><div class="dl-tile xp"><span>'+T("Points","Puntos")+"</span><strong>⚡ +"+(S.justXP||0)+'</strong></div><div class="dl-tile fire"><span>'+T("Streak","Racha")+"</span><strong>🔥 "+s+" "+dayWord()+'</strong></div></div>'+
+    '<div class="dl-tiles"><div class="dl-tile xp"><span>'+T("Points","Puntos")+"</span><strong>⚡ +"+(S.justXP||0)+'</strong></div><div class="dl-tile fire"><span>'+T("Streak","Racha")+"</span><strong>🔥 "+s+" "+dayWord()+'</strong></div>'+(function(){var sc=lChkScore(l.id);return sc.n?'<div class="dl-tile ok"><span>'+T("Quick checks","Repasos")+"</span><strong>✓ "+sc.r+"/"+sc.n+"</strong></div>":""})()+'</div>'+
     "<p>"+esc(z.why||"")+"</p>"+
     (nx?'<button class="btn big" data-golesson="'+esc(nx.id)+'">'+T("Continue","Continuar")+'</button><small class="dl-nx">'+T("Next: ","Sigue: ")+esc(nx.title)+" · "+nx.min+" min</small>":'<button class="btn big" '+(cc?'data-course="'+esc(cid)+'"':'data-lbasics="1"')+">"+T("Continue","Continuar")+"</button>")+'<div class="s17-wl">'+(nx?'<button class="linkish" data-lclose="1">'+T("Back to Learn","Volver a Aprende")+"</button>":"")+'<button class="linkish" data-share="'+esc(T("I just finished \u201c","Acabo de terminar \u201c")+l.title+T("\u201d on SignalPoint.","\u201d en SignalPoint."))+'">'+T("Share","Compartir")+"</button></div></div>"}
 /* ---------- Unit exams, mistake review, sounds ---------- */
@@ -3778,7 +3909,7 @@ function dailyBlock(skip){
   return '<section class="daily"><div class="daily-k">'+(now?T("Lesson of the day","Lección del día"):T("Suggested lesson","Lección sugerida"))+'</div><div class="daily-b"><h2>'+esc(l.title)+'</h2><p>'+(now?esc(T("Because of today’s news: ","Por la noticia de hoy: ")):esc(T("Related to this news from ","Relacionada con esta noticia del "))+"<span>"+esc(fmtDate(d.brief.eventDate))+"</span>: ")+'<button class="linkish" data-open="'+esc(d.brief.id)+'">'+esc(d.brief.title)+'</button></p><p class="note">'+esc(l.summary||(l.steps&&l.steps[0])||"")+'</p></div><div class="daily-a">'+
     (locked?'<button class="btn" data-view="plans">'+T("Unlock with Pro","Desbloquear con Pro")+'</button>':'<button class="btn'+(S.view==="learn"?" ghost":"")+'" data-golesson="'+esc(l.id)+'">'+T("Start the lesson","Empezar la lección")+" · "+(l.min||3)+" min</button>")+"</div></section>";
 }
-function lFresh(id){S.justXP=0;S.lstep[id]=0;delete S.lq[id];S.glOpen=null}
+function lFresh(id){S.justXP=0;S.lstep[id]=0;delete S.lq[id];S.glOpen=null;if(S.lck)delete S.lck[id];if(S.lca)Object.keys(S.lca).forEach(function(k){if(k.indexOf(id+"|")===0)delete S.lca[k]})}
 function goLesson(id){var r=lessonRef(id);if(!r)return;S.course=r.course;S.lesson=id;lFresh(id);if(S.view!=="learn"){S.anim="view";S.view="learn";try{location.hash="learn"}catch(e){}}render();var el=document.querySelector('[data-lesson="'+id+'"]');if(el&&el.scrollIntoView)el.scrollIntoView({block:"center",behavior:"smooth"})}
 var CERTKEY="signalpoint.certname";
 function certName(){try{return localStorage.getItem(CERTKEY)||""}catch(e){return ""}}
@@ -4483,7 +4614,9 @@ document.addEventListener("click",function(e){
   if(t.dataset.course){S.course=t.dataset.course;S.lesson=null;render();var co=$("course-"+S.course)||document.querySelector(".lmain");if(co&&co.scrollIntoView)co.scrollIntoView({block:"start",behavior:"smooth"});return}
   if(t.id==="signout")return authSignOut();
   if(t.id==="tolang")return setLang(S.lang==="es"?"en":"es");
-  if(t.dataset.lgo){S.lstep[t.dataset.lgo]=+t.dataset.lgi;return render()}
+  if(t.dataset.lgo){S.lstep[t.dataset.lgo]=+t.dataset.lgi;if(S.lck)delete S.lck[t.dataset.lgo];return render()}
+  if(t.dataset.lck){(S.lck=S.lck||{})[t.dataset.lck]=+t.dataset.lcki;return render()}
+  if(t.dataset.lca){var lp=t.dataset.lca.split("|"),lz=lChk(lp[0],+lp[1]);if(lz){(S.lca=S.lca||{})[lp[0]+"|"+lp[1]]=+lp[2];beep(+lp[2]===lz.a?"ok":"no")}return render()}
   if(t.dataset.lw){S.lw[t.dataset.lw]=+t.dataset.lwv;return render()}
   if(t.dataset.lqa){var qv=+t.dataset.lqv;S.lq[t.dataset.lqa]=qv;if(quizFor(t.dataset.lqa))beep(qv===quizFor(t.dataset.lqa).a?(S.learned[t.dataset.lqa]?"ok":"win"):"no");if(quizFor(t.dataset.lqa)&&qv===quizFor(t.dataset.lqa).a){if(!S.learned[t.dataset.lqa])award(10);S.learned[t.dataset.lqa]=true;persist()}return render()}
   if(t.dataset.lqr){delete S.lq[t.dataset.lqr];return render()}
