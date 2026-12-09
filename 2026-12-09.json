@@ -1,0 +1,871 @@
+{
+ "generatedAt": "2026-12-09T13:57:25.983399+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Tue, 8 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-09 13:43:03)",
+  "Portafolio": "10 (first date: 2026-12-09T08:31:54-05:00)",
+  "La República": "60 (first date: Wed, 09 Dec 2026 13:54:18 +0000)",
+  "Bloomberg Línea": "18 (first date: Wed, 09 Dec 2026 13:49:59 +0000)",
+  "Bloomberg Línea (economía)": "13 (first date: Sat, 06 Jun 2026 10:00:00 +0000)",
+  "Semana (economía)": "33 (first date: Wed, 09 Dec 2026 13:26:47 +0000)",
+  "El Colombiano (negocios)": "23 (first date: Wed, 09 Dec 2026 13:13:37 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Tue, 08 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "7 (first date: Wed, 09 Dec 2026 13:05:01 GMT)",
+  "CNBC Finance": "6 (first date: Wed, 09 Dec 2026 12:26:13 GMT)",
+  "NPR Business": "10 (first date: Wed, 09 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "4 (first date: Wed, 09 Dec 2026 04:41:04 -0500)",
+  "PBS NewsHour (economy)": "4 (first date: Tue, 08 Dec 2026 15:47:32 -0500)",
+  "CBS MoneyWatch": "17 (first date: Wed, 09 Dec 2026 08:27:41 -0500)",
+  "The Guardian (US business)": "11 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-09-trump-aide-reportedly-emailed-fed-officials-to-u",
+   "title": "Trump aide reportedly emailed Fed officials to urge lower rates days before vote",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+   },
+   "summary": "According to CNBC, as reported by The Guardian, Natalie Harp, President Donald Trump's executive assistant, emailed members of the Federal Reserve board over the weekend urging them to cut interest rates. The Fed is widely expected to raise its key rate by 25 basis points (0.25 percentage points) on Wednesday to bring down inflation. US interest rates currently stand between 3.75% and 4%, and inflation was 3.8% in October, against the Fed's 2% target. Trump wrote on social media that rates were «ridiculous and very unfair» and that there was «no inflation».",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The central bank faces public and private pressure from the White House just before a vote on interest rates."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It says high borrowing costs hinder repayment of the US$40 trillion government debt, while the Fed is expected to raise rates anyway."
+    },
+    {
+     "name": "Bank of England and European Central Bank",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Both are also expected to raise rates to fight inflation, so they face a similar situation outside US political pressure."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed decision on interest rates: whether it raises its key rate by 25 basis points as widely expected",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official statement after Wednesday's meeting."
+    },
+    {
+     "text": "Bank of England vote on its rate, currently 4%",
+     "due": "2026-12-17",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Bank of England's monetary policy committee announcement."
+    },
+    {
+     "text": "European Central Bank decision, expected to lift its key rate to 2.75% next week",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the ECB's published rate decision."
+    }
+   ],
+   "unknowns": [
+    "Has the Fed or any board member responded to the reported email?",
+    "What exactly did the email say, as the report relies on CNBC and not a published text?",
+    "Will the pressure influence the vote or the Fed's later signals?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "Trump",
+    "inflation",
+    "central bank independence"
+   ],
+   "es": {
+    "title": "Asistente de Trump habría escrito a miembros de la Fed para pedir bajar las tasas antes de votar",
+    "summary": "Según CNBC, citada por The Guardian, Natalie Harp, asistente ejecutiva del presidente Donald Trump, escribió por correo a miembros de la junta de la Reserva Federal durante el fin de semana para pedirles recortar las tasas de interés. Se espera ampliamente que la Fed suba su tasa clave 25 puntos básicos (0,25 puntos porcentuales) el miércoles para reducir la inflación. Las tasas en EE. UU. están entre 3,75% y 4%, y la inflación fue de 3,8% en octubre, frente a la meta de 2% de la Fed. Trump escribió en redes sociales que las tasas eran «ridículas y muy injustas» y que no había «inflación».",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "El banco central enfrenta presión pública y privada de la Casa Blanca justo antes de una votación sobre tasas de interés."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "Afirma que los altos costos de endeudamiento dificultan pagar la deuda pública de US$40 billones, aunque se espera que la Fed suba las tasas de todos modos."
+     },
+     {
+      "name": "Banco de Inglaterra y Banco Central Europeo",
+      "reason": "Ambos también planean subir tasas para combatir la inflación, por lo que enfrentan una situación similar sin la presión política de EE. UU."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Fed sobre tasas: si sube su tasa clave 25 puntos básicos, como se espera ampliamente",
+      "note": "Revisar el comunicado oficial de la Fed tras la reunión del miércoles."
+     },
+     {
+      "text": "Votación del Banco de Inglaterra sobre su tasa, hoy en 4%",
+      "note": "Revisar el anuncio del comité de política monetaria del Banco de Inglaterra."
+     },
+     {
+      "text": "Decisión del Banco Central Europeo, que se espera lleve su tasa clave a 2,75% la próxima semana",
+      "note": "Revisar la decisión de tasas publicada por el BCE."
+     }
+    ],
+    "unknowns": [
+     "¿Respondieron la Fed o algún miembro de la junta al supuesto correo?",
+     "¿Qué decía exactamente el correo, dado que el reporte se basa en CNBC y no en un texto publicado?",
+     "¿Influirá la presión en la votación o en las señales posteriores de la Fed?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-colombia-s-annual-inflation-rises-to-6-62-in-nov",
+   "title": "Colombia's annual inflation rises to 6.62% in November, highest since July 2024",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-en-colombia-amenaza-con-prolongar-las-tasas-altas-y-complica-la-negociacion-del-salario-minimo/"
+   },
+   "summary": "Colombia's annual inflation rose to 6.62% in November, the highest since July 2024 and more than double the 3% target of the central bank (BanRep). Prices rose 0.37% in the month, above the 0.29% analysts had expected. Food inflation reached 8.27%, which is 0.96 percentage points above October, and prices set by regulators rose 7.30% a year, mainly because of electricity. BBVA Research expects inflation to end 2026 close to 7%, and the consultancy Qnomos says BanRep, whose interest rate is 12.25%, could have reason to keep it high. The business group ANDI asked for «technical rigor» in setting the 2027 minimum wage.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher prices for food, electricity and services reduce what a household's income can buy, according to the business group ANDI."
+    },
+    {
+     "name": "Banco de la República (BanRep)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Inflation far above its 3% target could give it reasons to keep its 12.25% interest rate high, according to Qnomos."
+    },
+    {
+     "name": "Business sector (ANDI)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "ANDI says a large minimum wage increase could add price pressure and affect formal job creation, while high rates already weigh on borrowing."
+    },
+    {
+     "name": "Importers and consumers of imported goods",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Qnomos says the dollar rose 9.9% in November and import producer prices rose 2.39%, a cost that tends to be passed to consumers."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombia's December inflation figure: whether the monthly change exceeds the 0.27% of December 2025 and annual inflation closes above 6.62%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the figure published by DANE for December 2026 with the 6.62% and 0.27% cited in the article."
+    },
+    {
+     "text": "BanRep's next interest rate decision after the inflation data, currently 12.25%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep board's statement on whether the rate is kept or changed."
+    },
+    {
+     "text": "Outcome of the 2027 minimum wage negotiation",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the government's announced minimum wage increase against the inflation figures and ANDI's position."
+    }
+   ],
+   "unknowns": [
+    "How large the 2027 minimum wage increase will be, and how much it would affect prices.",
+    "How strongly El Niño will affect food and electricity prices in December.",
+    "Whether BanRep will keep its interest rate unchanged in response to this data."
+   ],
+   "tags": [
+    "Colombia",
+    "inflation",
+    "BanRep",
+    "minimum wage",
+    "El Niño",
+    "interest rates"
+   ],
+   "es": {
+    "title": "La inflación anual en Colombia sube a 6,62% en noviembre, la más alta desde julio de 2024",
+    "summary": "La inflación anual en Colombia subió a 6,62% en noviembre, el nivel más alto desde julio de 2024 y más del doble de la meta de 3% del Banco de la República (BanRep). Los precios subieron 0,37% en el mes, por encima del 0,29% que esperaban los analistas. La inflación de alimentos llegó a 8,27%, es decir, 0,96 puntos porcentuales más que en octubre, y los precios regulados subieron 7,30% anual, sobre todo por la electricidad. BBVA Research prevé que la inflación cierre 2026 cerca de 7%, y la firma Qnomos dice que el BanRep, cuya tasa de interés está en 12,25%, podría tener razones para mantenerla alta. La ANDI pidió «rigor técnico» al definir el salario mínimo de 2027.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Los mayores precios de alimentos, electricidad y servicios reducen lo que se puede comprar con el ingreso del hogar, según la ANDI."
+     },
+     {
+      "name": "Banco de la República (BanRep)",
+      "reason": "Una inflación muy por encima de su meta de 3% podría darle razones para mantener alta su tasa de interés de 12,25%, según Qnomos."
+     },
+     {
+      "name": "Sector empresarial (ANDI)",
+      "reason": "La ANDI dice que un aumento grande del salario mínimo podría sumar presión sobre los precios y afectar la generación de empleo formal, mientras las tasas altas ya encarecen el crédito."
+     },
+     {
+      "name": "Importadores y consumidores de bienes importados",
+      "reason": "Qnomos indica que el dólar subió 9,9% en noviembre y los precios al productor de bienes importados subieron 2,39%, un costo que tiende a trasladarse al consumidor."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dato de inflación de diciembre en Colombia: si la variación mensual supera el 0,27% de diciembre de 2025 y la inflación anual cierra por encima de 6,62%",
+      "note": "Comparar la cifra que publique el DANE para diciembre de 2026 con el 6,62% y el 0,27% citados en el artículo."
+     },
+     {
+      "text": "Próxima decisión del BanRep sobre su tasa de interés, hoy en 12,25%, tras conocerse estos datos",
+      "note": "Revisar el comunicado de la junta del BanRep sobre si mantiene o cambia la tasa."
+     },
+     {
+      "text": "Resultado de la negociación del salario mínimo de 2027",
+      "note": "Contrastar el aumento anunciado por el Gobierno con las cifras de inflación y la posición de la ANDI."
+     }
+    ],
+    "unknowns": [
+     "De cuánto será el aumento del salario mínimo de 2027 y cuánto afectaría los precios.",
+     "Qué tan fuerte será el efecto de El Niño sobre los precios de alimentos y electricidad en diciembre.",
+     "Si el BanRep mantendrá su tasa de interés sin cambios ante estos datos."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-moody-s-analytics-estimates-iran-war-has-cost-ty",
+   "title": "Moody's Analytics estimates Iran war has cost typical US household US$2,340 since February",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/"
+   },
+   "summary": "Moody's Analytics estimates that as of Dec. 1 the war in Iran has cost the average US family US$2,340, up from roughly US$1,000 estimated in June. Of that, US$1,408 comes from higher energy costs (fuel, home heating and travel), and about US$567 from the Federal Reserve raising interest rates to curb inflation, according to chief economist Mark Zandi. AAA reports the national average gasoline price at US$3.46 per gallon, down from US$4.02 a month ago but above about US$2.98 just before the war. The Pentagon estimated in October that the war's cost had grown to US$47.1 billion, with about US$29 billion tied to replacing munitions.",
+   "actors": [
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Moody's Analytics estimates higher fuel, food, heating and borrowing costs leave families less money to spend on other things."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Zandi attributes about US$567 of the cost per household to its interest rate increases to curb inflation, but the source gives no detail on the Fed's own assessment."
+    },
+    {
+     "name": "US Central Command and the Pentagon",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The war's cost is estimated at US$47.1 billion, mostly to replace munitions, which adds to spending shared with lawmakers."
+    },
+    {
+     "name": "Gasoline consumers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The national average price fell to US$3.46 from US$4.02 a month ago, but is still above the pre-war level of about US$2.98 per gallon."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Direction of the national average gasoline price relative to the US$3.46 per gallon reported by AAA",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare later AAA national average readings with US$3.46 and the pre-war level of about US$2.98."
+    },
+    {
+     "text": "Any new Pentagon or US Central Command cost estimate for the war after the US$47.1 billion figure from October",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional briefings and Defense Department statements for updated totals."
+    },
+    {
+     "text": "Any updated Moody's Analytics estimate of the cost per household after the US$2,340 figure as of Dec. 1",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for new statements from Mark Zandi or Moody's Analytics."
+    }
+   ],
+   "unknowns": [
+    "How Moody's Analytics separates the war's effect on prices from other factors that also affect household costs.",
+    "Whether the White House will comment on the war's financial impact on households, since it did not respond to the request.",
+    "How much of the interest rate increases is due to the war rather than other inflation pressures."
+   ],
+   "tags": [
+    "Iran war",
+    "households",
+    "Moody's Analytics",
+    "gasoline",
+    "inflation",
+    "Fed"
+   ],
+   "es": {
+    "title": "Moody's Analytics estima que la guerra con Irán ha costado US$2.340 al hogar típico de EE. UU.",
+    "summary": "Moody's Analytics estima que, al 1 de diciembre, la guerra en Irán ha costado a la familia estadounidense promedio US$2.340, frente a unos US$1.000 estimados en junio. De ese monto, US$1.408 corresponden a mayores costos de energía (combustible, calefacción del hogar y viajes) y unos US$567 a las alzas de tasas de interés de la Reserva Federal para frenar la inflación, según el economista jefe Mark Zandi. AAA reporta el precio promedio nacional de la gasolina en US$3,46 por galón, por debajo de US$4,02 de hace un mes pero por encima de los cerca de US$2,98 previos a la guerra. El Pentágono estimó en octubre que el costo de la guerra había subido a US$47.100 millones, de los cuales cerca de US$29.000 millones corresponden a reponer municiones.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Moody's Analytics estima que los mayores costos de combustible, alimentos, calefacción y crédito dejan a las familias menos dinero para otros gastos."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "Zandi atribuye unos US$567 del costo por hogar a sus alzas de tasas de interés para frenar la inflación, pero la fuente no da la evaluación de la propia Fed."
+     },
+     {
+      "name": "Comando Central de EE. UU. y el Pentágono",
+      "reason": "El costo de la guerra se estima en US$47.100 millones, en su mayoría por reponer municiones, lo que suma al gasto informado a los legisladores."
+     },
+     {
+      "name": "Consumidores de gasolina",
+      "reason": "El precio promedio nacional bajó a US$3,46 desde US$4,02 hace un mes, pero sigue por encima del nivel previo a la guerra, de cerca de US$2,98 por galón."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Evolución del precio promedio nacional de la gasolina frente a los US$3,46 por galón reportados por AAA",
+      "note": "Comparar lecturas posteriores de AAA con US$3,46 y con el nivel previo a la guerra, de cerca de US$2,98."
+     },
+     {
+      "text": "Cualquier nueva estimación del Pentágono o del Comando Central sobre el costo de la guerra tras los US$47.100 millones de octubre",
+      "note": "Revisar las sesiones con el Congreso y los comunicados del Departamento de Defensa."
+     },
+     {
+      "text": "Cualquier actualización de Moody's Analytics sobre el costo por hogar tras los US$2.340 al 1 de diciembre",
+      "note": "Buscar nuevas declaraciones de Mark Zandi o de Moody's Analytics."
+     }
+    ],
+    "unknowns": [
+     "Cómo separa Moody's Analytics el efecto de la guerra sobre los precios de otros factores que también afectan los costos de los hogares.",
+     "Si la Casa Blanca comentará el impacto financiero de la guerra en los hogares, pues no respondió a la solicitud.",
+     "Qué parte de las alzas de tasas de interés se debe a la guerra y cuál a otras presiones de inflación."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-colombia-s-annual-inflation-hits-6-62-in-novembe",
+   "title": "Colombia's annual inflation hits 6.62% in November; business group urges minimum wage caution",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/tras-conocerse-el-dato-de-inflacion-de-noviembre-piden-responsabilidad-y-rigor-tecnico-en-la-concertacion-del-salario-minimo/202643/"
+   },
+   "summary": "DANE reported that prices rose 0.37% in November from October, above the 0.29% the average analyst expected. Annual inflation reached 6.62%, which is 0.32 percentage points above October and 1.52 points above the end of 2025. The president of the business association Andi, Luz Stella Murgas, asked for 'responsibility and technical rigor' in the minimum wage talks so the raise does not add inflation pressure. BBVA Research expects inflation to end the year near 7.0%, and employers and workers are due to present their minimum wage proposals on December 10.",
+   "actors": [
+    {
+     "name": "Households earning the minimum wage",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A larger raise would lift their pay, but Andi and others warn it could add to inflation and erode purchasing power."
+    },
+    {
+     "name": "Employers and business groups (Andi, Fenalco)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They argue that a large minimum wage increase raises costs and may reduce formal job creation."
+    },
+    {
+     "name": "Banco de la República (BanRep)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its board expects inflation to fall below 5% in 2027, and the size of the wage raise could affect that path and interest rate decisions."
+    },
+    {
+     "name": "Workers' union confederations",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Some have signaled they will ask for raises above 30%, while inflation data is being put on the negotiating table."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Employers and workers present their minimum wage proposals at the Mesa de Concertación.",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check press coverage of the session led by the Labor Minister, Natalia López."
+    },
+    {
+     "text": "DANE publishes December inflation, which BBVA Research expects to be near 7.0% for the year.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's annual December figure with the 6.62% recorded in November."
+    },
+    {
+     "text": "Consejo de Estado rules on the lawsuit against the 23% minimum wage decree for 2026.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Consejo de Estado announcements and press reports."
+    }
+   ],
+   "unknowns": [
+    "What minimum wage increase for 2027 will be agreed, or decreed if there is no agreement?",
+    "Will the Consejo de Estado annul the decree that set the 23% raise for 2026?",
+    "How much will El Niño push food prices up in the coming months?"
+   ],
+   "tags": [
+    "inflation",
+    "minimum wage",
+    "DANE",
+    "Colombia",
+    "Andi",
+    "BanRep"
+   ],
+   "es": {
+    "title": "Inflación anual de Colombia llega a 6,62 % en noviembre; gremio pide rigor en el salario mínimo",
+    "summary": "El Dane informó que los precios subieron 0,37 % en noviembre frente a octubre, por encima del 0,29 % que esperaba en promedio los analistas. La inflación anual llegó a 6,62 %, es decir, 0,32 puntos porcentuales más que en octubre y 1,52 puntos más que al cierre de 2025. La presidenta de la Andi, Luz Stella Murgas, pidió «responsabilidad y rigor técnico» en la concertación del salario mínimo para que el aumento no genere más presión inflacionaria. BBVA Research espera que la inflación cierre el año cerca de 7,0 %, y el 10 de diciembre empresarios y trabajadores presentarán sus propuestas de salario mínimo.",
+    "actors": [
+     {
+      "name": "Hogares que ganan el salario mínimo",
+      "reason": "Un aumento mayor subiría su ingreso, pero la Andi y otros advierten que podría sumar inflación y erosionar el poder adquisitivo."
+     },
+     {
+      "name": "Empresarios y gremios (Andi, Fenalco)",
+      "reason": "Sostienen que un alza grande del salario mínimo eleva los costos y puede reducir la generación de empleo formal."
+     },
+     {
+      "name": "Banco de la República (BanRep)",
+      "reason": "Su junta espera que la inflación baje de 5 % en 2027, y el tamaño del aumento salarial podría afectar esa trayectoria y las decisiones de tasas de interés."
+     },
+     {
+      "name": "Centrales de trabajadores",
+      "reason": "Algunas han anticipado peticiones de alzas superiores a 30 %, mientras el dato de inflación llega a la mesa de negociación."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Empresarios y trabajadores presentan sus propuestas de salario mínimo en la Mesa de Concertación.",
+      "note": "Revisar la cobertura de prensa de la sesión que lidera la ministra de Trabajo, Natalia López."
+     },
+     {
+      "text": "El Dane publica la inflación de diciembre, que BBVA Research espera cerca de 7,0 % para el año.",
+      "note": "Comparar la cifra anual de diciembre del Dane con el 6,62 % de noviembre."
+     },
+     {
+      "text": "El Consejo de Estado decide sobre la demanda contra el decreto del aumento de 23 % para 2026.",
+      "note": "Revisar comunicados del Consejo de Estado y reportes de prensa."
+     }
+    ],
+    "unknowns": [
+     "¿Qué aumento del salario mínimo para 2027 se acordará, o se decretará si no hay acuerdo?",
+     "¿El Consejo de Estado anulará el decreto que fijó el aumento de 23 % para 2026?",
+     "¿Cuánto presionará el fenómeno de El Niño los precios de los alimentos en los próximos meses?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+   "title": "Colombian dollar closes almost flat at 3,498.10 pesos ahead of inflation data",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-estable-debajo-de-3-500-previo-al-dato-de-inflacion-de-noviembre-y-al-festivo-local/"
+   },
+   "summary": "The dollar closed at 3,498.10 pesos on Monday, 1.90 pesos below Friday's close of 3,500 pesos. During the day it ranged from a low of 3,475.55 pesos to a high of 3,505.25 pesos, with fewer trades than usual. DANE was due to publish November inflation at 6:00 p.m.; Andrés Sánchez of Credicorp Capital said the market expects annual inflation of 6.57%, up from 6.30% the previous month. There is no local trading on Tuesday, December 8, because of a holiday, and operations resume on Wednesday. Brent oil fell 1.23% to US$90.50 per barrel, and the interest rate on 2033 government bonds (TES) rose to 13.066% from 12.961%.",
+   "actors": [
+    {
+     "name": "Colombian foreign-exchange traders",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They kept the dollar in a narrow range while waiting for the inflation figure and the US Federal Reserve decision this week."
+    },
+    {
+     "name": "Holders of Colombian government bonds (TES)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Global X fund that tracks these bonds lost 0.34% in value and rates rose on the 2028, 2033, 2036 and 2050 maturities."
+    },
+    {
+     "name": "Participants in the 2027 minimum wage talks",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source says the inflation figure matters for the discussion on the 2027 minimum wage increase."
+    },
+    {
+     "name": "Oil exporters",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent fell 1.23% and WTI fell 1.31% as Middle East exports recovered and a global oil surplus is projected for 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DANE's November inflation figure compared with the 6.57% annual rate expected by the market",
+     "due": "2026-12-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's release of annual inflation for November."
+    },
+    {
+     "text": "Dollar behavior when Colombian trading resumes after the December 8 holiday",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Wednesday close with the 3,498.10 pesos close of Monday."
+    },
+    {
+     "text": "US Federal Reserve interest rate decision later this week",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official announcement and the dollar's reaction against the peso."
+    }
+   ],
+   "unknowns": [
+    "Will November inflation come in at, above or below the 6.57% that the market expects?",
+    "How will the dollar react to the Fed decision once the local market reopens?",
+    "How will the inflation figure influence the 2027 minimum wage increase?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "inflation",
+    "DANE",
+    "Fed",
+    "oil"
+   ],
+   "es": {
+    "title": "Dólar en Colombia cierra casi sin cambios en 3.498,10 pesos antes del dato de inflación",
+    "summary": "El dólar cerró el lunes en 3.498,10 pesos, 1,90 pesos por debajo del cierre del viernes de 3.500 pesos. Durante la jornada se movió entre un mínimo de 3.475,55 pesos y un máximo de 3.505,25 pesos, con menos operaciones de lo habitual. El DANE publicaría la inflación de noviembre a las 6:00 p. m.; Andrés Sánchez, de Credicorp Capital, indicó que el mercado espera una inflación anual de 6,57 %, frente a 6,30 % del mes anterior. El martes 8 de diciembre no habrá negociación local por el festivo y las operaciones se reanudan el miércoles. El petróleo Brent cayó 1,23 % hasta US$90,50 por barril, y la tasa de los TES (bonos del Gobierno) a 2033 subió a 13,066 % desde 12,961 %.",
+    "actors": [
+     {
+      "name": "Operadores de divisas en Colombia",
+      "reason": "Mantuvieron el dólar en un rango estrecho mientras esperaban el dato de inflación y la decisión de la Reserva Federal de Estados Unidos esta semana."
+     },
+     {
+      "name": "Tenedores de bonos del Gobierno colombiano (TES)",
+      "reason": "El fondo de Global X que replica estos bonos perdió 0,34 % de su valor y las tasas subieron en los vencimientos de 2028, 2033, 2036 y 2050."
+     },
+     {
+      "name": "Participantes en la discusión del salario mínimo de 2027",
+      "reason": "La fuente señala que la cifra de inflación es relevante para la discusión sobre el aumento del salario mínimo de 2027."
+     },
+     {
+      "name": "Exportadores de petróleo",
+      "reason": "El Brent cayó 1,23 % y el WTI 1,31 % porque se recuperaron las exportaciones de Medio Oriente y se proyecta un superávit global de crudo en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dato de inflación de noviembre del DANE frente al 6,57 % anual que espera el mercado",
+      "note": "Revisar la publicación del DANE sobre inflación anual de noviembre."
+     },
+     {
+      "text": "Comportamiento del dólar cuando se reanude la negociación local tras el festivo del 8 de diciembre",
+      "note": "Comparar el cierre del miércoles con el cierre del lunes de 3.498,10 pesos."
+     },
+     {
+      "text": "Decisión de tasas de interés de la Reserva Federal de Estados Unidos esta semana",
+      "note": "Revisar el anuncio oficial de la Fed y la reacción del dólar frente al peso."
+     }
+    ],
+    "unknowns": [
+     "¿La inflación de noviembre será igual, mayor o menor que el 6,57 % que espera el mercado?",
+     "¿Cómo reaccionará el dólar a la decisión de la Fed cuando reabra el mercado local?",
+     "¿Cómo influirá el dato de inflación en el aumento del salario mínimo de 2027?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 277,
+  "after_filter": 68,
+  "sample": [
+   "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "Inflación en Colombia amenaza con prolongar las tasas altas y complica la negociación del ",
+   "Iran war has cost the typical household $2,340, economist estimates",
+   "Tras conocerse el dato de inflación de noviembre, piden “responsabilidad y rigor técnico e",
+   "Dólar en Colombia cierra estable debajo de $3.500 previo al dato de inflación de noviembre",
+   "Federal Reserve expected to raise interest rates",
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+   "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
+  ],
+  "dropped": {
+   "seen": 31,
+   "skip": 15,
+   "no_topic": 140,
+   "duplicate": 5
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Without any operating refineries, Arizona's fuel market depends on int"
+   ],
+   [
+    "A",
+    0,
+    "Pacific Northwest refineries supply transportation fuel across the Wes"
+   ],
+   [
+    "B",
+    0,
+    "El reto de GFT de modernizar el legado sin detener el presente ni perd"
+   ],
+   [
+    "B",
+    0,
+    "Santafé Medellín transforma plazoleta de comidas Mundo Gastronómico co"
+   ],
+   [
+    "B",
+    1,
+    "Aumento del canon de arriendo en Colombia en 2027 no se aplica desde e"
+   ]
+  ]
+ },
+ "this_run": [
+  "The Guardian (US business) | Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+  "Bloomberg Línea (economía) | Inflación en Colombia amenaza con prolongar las tasas altas y complica la negociación del ",
+  "CBS MoneyWatch | Iran war has cost the typical household $2,340, economist estimates",
+  "Semana (economía) | Tras conocerse el dato de inflación de noviembre, piden “responsabilidad y rigor técnico e",
+  "Valora Analitik | Dólar en Colombia cierra estable debajo de $3.500 previo al dato de inflación de noviembre"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Inflación en 6,62% le pone luces a alza del mínimo",
+   "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Noviembre marca el pulso de la negociación del salario mínimo con inflación anual de 6,62%",
+   "url": "https://www.larepublica.co/economia/noviembre-y-su-inflacion-anual-de-6-62-marcan-pulso-del-salario-minimo-4542162",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Inflación en Colombia llegó a 6,62% en noviembre; la papa sigue presionando el indicador",
+   "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-papas-alimentos-precios-KN44588389",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia se cotiza por debajo de los $3.500 este 9 de diciembre y a la espera de Ley de Rescate Económico",
+   "url": "https://www.portafolio.co/economia/finanzas/dolar-en-colombia-se-cotiza-por-debajo-de-los-3-500-este-9-de-diciembre-y-a-la-espera-de-ley-de-rescate-economico-507951",
+   "duplicate_of": "Dólar en Colombia cierra estable debajo de $3.500 previo al dato de inflación de noviembre y al festivo local",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "La inflación no cede en Colombia: para noviembre se ubicó en 6,62% anual",
+   "url": "https://www.semana.com/economia/articulo/la-inflacion-no-cede-en-colombia-para-noviembre-se-ubico-en-662-anual/202617/",
+   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-09-trump-aide-reportedly-emailed-fed-officials-to-u",
+   "title": "Trump aide reportedly emailed Fed officials to urge lower rates days before vote",
+   "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25",
+    "0.25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'Trump administration' has impact 'mixed', but the source gives no support for a mixed (part positive, part negative) effect. The reason only shows the administration wants lower rates while the Fed is expected to raise them, which points against its goal, not a mixed outcome. The label should be 'undetermined', or the reason must be supported by the source.",
+     "Actor 'Trump administration' reason says the administration claims high borrowing costs hinder repayment of the $40tn debt. The source attributes this to Trump's social media post specifically, not to the administration generally. The attribution should name Trump.",
+     "Minor EN/ES mismatch in the BoE/ECB actor reason. The English says both are 'expected to raise rates' while the Spanish says 'planean subir tasas' (plan to raise). The source says they are 'preparing'/'expected'/'tipped' to raise, so the Spanish should say 'se espera que suban' to match the English."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-colombia-s-annual-inflation-rises-to-6-62-in-nov",
+   "title": "Colombia's annual inflation rises to 6.62% in November, highest since July 2024",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-en-colombia-amenaza-con-prolongar-las-tasas-altas-y-complica-la-negociacion-del-salario-minimo/",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,96",
+    "0.96"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The actor 'Business sector (ANDI)' (EN and ES) says 'high rates already weigh on borrowing' / 'las tasas altas ya encarecen el crédito'. The source has no such statement from ANDI or anyone else. ANDI only warned that a large wage increase could add inflationary pressure, erode purchasing power and affect formal job creation.",
+     "The 'mixed' impact for 'Business sector (ANDI)' has no support in the source. The article does not describe any positive or negative effect on businesses themselves, only ANDI's position on the minimum wage.",
+     "The 'Colombian households' reason credits ANDI with naming electricity. ANDI's statement lists food, restaurants, hotels, education, health and household goods and services, not electricity. Electricity price increases come from BBVA Research and Qnomos.",
+     "The BanRep actor reason and the summary credit Qnomos with saying that inflation far above the 3% target gives BanRep reason to keep its 12.25% rate high. In the source, Qnomos's statement is conditional: only if December's monthly change exceeds the 0.27% of December 2025 would annual inflation close above 6.62% and BanRep have reasons to keep the rate high. The draft drops this condition, which misrepresents the attribution."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-moody-s-analytics-estimates-iran-war-has-cost-ty",
+   "title": "Moody's Analytics estimates Iran war has cost typical US household US$2,340 since February",
+   "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
+   "gate": "pass",
+   "numbers_missing": [
+    "29.000",
+    "47.100"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Actor 'US Central Command and the Pentagon' is rated 'mixed', but the source supports no impact on them, positive or negative. It only reports cost estimates. The impact should be removed or set to undetermined.",
+     "English reason for the Pentagon actor says the cost 'adds to spending shared with lawmakers', which misstates the source. The source says the latest estimate was shared with lawmakers, not the spending. The Spanish version ('suma al gasto informado a los legisladores') reads differently from the English, so the two versions disagree.",
+     "The summary implies the Pentagon estimated the US$29 billion munitions figure. The source says U.S. Central Command tallies the munitions cost at around US$29 billion, so the attribution should name CENTCOM.",
+     "The Spanish title omits 'since February', which appears in the English title. This is a minor EN/ES mismatch."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-colombia-s-annual-inflation-hits-6-62-in-novembe",
+   "title": "Colombia's annual inflation hits 6.62% in November; business group urges minimum wage caution",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/tras-conocerse-el-dato-de-inflacion-de-noviembre-piden-responsabilidad-y-rigor-tecnico-en-la-concertacion-del-salario-minimo/202643/",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,32",
+    "0.32",
+    "1,52",
+    "1.52"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Unsupported attribution and impact for the actor 'Employers and business groups (Andi, Fenalco)': the source does not say either group argues that a large minimum wage increase 'raises costs'. Fenalco's quoted argument is only that the 2026 decree ignored the legal criteria and should be annulled by the Consejo de Estado. Andi warns about inflation pressures that erode purchasing power and affect formal job creation. The 'adverse' impact on employers is the draft's own inference, not a statement in the source. Rewrite the reason to reflect what each group actually said, or drop Fenalco from this actor, and change the impact to 'undetermined' unless the source supports 'adverse'.",
+     "Households actor: 'A larger raise would lift their pay' is not stated in the source. It is a reasonable inference, but it should be framed cautiously or tied to the source's warning that a raise could erode purchasing power.",
+     "Minor Spanish grammar error in es.summary: 'que esperaba en promedio los analistas' should be 'que esperaban en promedio los analistas'.",
+     "Note, not a failure: eventDate 2026-12-07 is acceptable. The source says DANE published the November data on Día de las Velitas, which is December 7, and the article itself is dated 2026-12-09."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+   "title": "Colombian dollar closes almost flat at 3,498.10 pesos ahead of inflation data",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-estable-debajo-de-3-500-previo-al-dato-de-inflacion-de-noviembre-y-al-festivo-local/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor wording: the source reports a 0.34% devaluation in the weighted average of the TES references in the Global X ETF, taken from the GXTESCOL indicator that replicates J.P. Morgan's GBI-EM Colombia. The draft's 'The Global X fund that tracks these bonds lost 0.34% in value' (ES: 'El fondo de Global X ... perdió 0,34 % de su valor') is a slight simplification; consider 'the bond references in the Global X ETF lost 0.34% on a weighted average.'",
+     "Minor: the 'adverse' impact on oil exporters is an inference from the one-day Brent and WTI declines. The source does not mention exporters. Brent also fell only after reversing an intraday gain and remains at US$90.50. Consider 'undetermined' or softening the reason.",
+     "Minor: the category 'Macro data' fits loosely, since the piece is mainly a currency/markets close; the inflation figure is still pending."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T14:01:11.918412+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+    "date": "2026-12-09",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   }
+  ],
+  "possible_duplicates": [
+   {
+    "id": "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-",
+    "other": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
+    "why": "same indicator and period (pce m10)"
+   }
+  ]
+ },
+ "insight_checks": [
+  {
+   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+   "events": [
+    "brent_up",
+    "trm_up"
+   ],
+   "rounds": [
+    {
+     "claims": 16,
+     "unsupported": [
+      {
+       "text": "If November inflation comes in above the 6.57% expected, local rates tend to stay high and the peso may face pressure when trading resumes Wednesday.",
+       "why": "That rates stay high is an accepted mechanism, but peso weakness from higher inflation and rates is not. Higher rates usually support a currency, and the source and brief do not link the two."
+      },
+      {
+       "text": "If it lands at or below that, the dollar tends to stay in its narrow range.",
+       "why": "This predicts dollar behavior and is not a widely accepted economic mechanism. Neither the source nor the brief supports it."
+      },
+      {
+       "text": "Currency traders feel it first, since they hold positions through the holiday gap.",
+       "why": "Neither the source nor the brief says traders hold positions through the holiday. The source only mentions their caution and the lack of trading on Tuesday."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 20,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 7,
+   "review": 7
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}

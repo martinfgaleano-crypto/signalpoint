@@ -1,6 +1,122 @@
 {
  "briefs": [
   {
+   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+   "title": "Colombian dollar closes almost flat at 3,498.10 pesos ahead of inflation data",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-estable-debajo-de-3-500-previo-al-dato-de-inflacion-de-noviembre-y-al-festivo-local/"
+   },
+   "summary": "The dollar closed at 3,498.10 pesos on Monday, 1.90 pesos below Friday's close of 3,500 pesos. During the day it ranged from a low of 3,475.55 pesos to a high of 3,505.25 pesos, with fewer trades than usual. DANE was due to publish November inflation at 6:00 p.m.; Andrés Sánchez of Credicorp Capital said the market expects annual inflation of 6.57%, up from 6.30% the previous month. There is no local trading on Tuesday, December 8, because of a holiday, and operations resume on Wednesday. Brent oil fell 1.23% to US$90.50 per barrel, and the interest rate on 2033 government bonds (TES) rose to 13.066% from 12.961%.",
+   "actors": [
+    {
+     "name": "Colombian foreign-exchange traders",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They kept the dollar in a narrow range while waiting for the inflation figure and the US Federal Reserve decision this week."
+    },
+    {
+     "name": "Holders of Colombian government bonds (TES)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Global X fund that tracks these bonds lost 0.34% in value and rates rose on the 2028, 2033, 2036 and 2050 maturities."
+    },
+    {
+     "name": "Participants in the 2027 minimum wage talks",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source says the inflation figure matters for the discussion on the 2027 minimum wage increase."
+    },
+    {
+     "name": "Oil exporters",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent fell 1.23% and WTI fell 1.31% as Middle East exports recovered and a global oil surplus is projected for 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DANE's November inflation figure compared with the 6.57% annual rate expected by the market",
+     "due": "2026-12-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's release of annual inflation for November."
+    },
+    {
+     "text": "Dollar behavior when Colombian trading resumes after the December 8 holiday",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Wednesday close with the 3,498.10 pesos close of Monday."
+    },
+    {
+     "text": "US Federal Reserve interest rate decision later this week",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's official announcement and the dollar's reaction against the peso."
+    }
+   ],
+   "unknowns": [
+    "Will November inflation come in at, above or below the 6.57% that the market expects?",
+    "How will the dollar react to the Fed decision once the local market reopens?",
+    "How will the inflation figure influence the 2027 minimum wage increase?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "inflation",
+    "DANE",
+    "Fed",
+    "oil"
+   ],
+   "es": {
+    "title": "Dólar en Colombia cierra casi sin cambios en 3.498,10 pesos antes del dato de inflación",
+    "summary": "El dólar cerró el lunes en 3.498,10 pesos, 1,90 pesos por debajo del cierre del viernes de 3.500 pesos. Durante la jornada se movió entre un mínimo de 3.475,55 pesos y un máximo de 3.505,25 pesos, con menos operaciones de lo habitual. El DANE publicaría la inflación de noviembre a las 6:00 p. m.; Andrés Sánchez, de Credicorp Capital, indicó que el mercado espera una inflación anual de 6,57 %, frente a 6,30 % del mes anterior. El martes 8 de diciembre no habrá negociación local por el festivo y las operaciones se reanudan el miércoles. El petróleo Brent cayó 1,23 % hasta US$90,50 por barril, y la tasa de los TES (bonos del Gobierno) a 2033 subió a 13,066 % desde 12,961 %.",
+    "actors": [
+     {
+      "name": "Operadores de divisas en Colombia",
+      "reason": "Mantuvieron el dólar en un rango estrecho mientras esperaban el dato de inflación y la decisión de la Reserva Federal de Estados Unidos esta semana."
+     },
+     {
+      "name": "Tenedores de bonos del Gobierno colombiano (TES)",
+      "reason": "El fondo de Global X que replica estos bonos perdió 0,34 % de su valor y las tasas subieron en los vencimientos de 2028, 2033, 2036 y 2050."
+     },
+     {
+      "name": "Participantes en la discusión del salario mínimo de 2027",
+      "reason": "La fuente señala que la cifra de inflación es relevante para la discusión sobre el aumento del salario mínimo de 2027."
+     },
+     {
+      "name": "Exportadores de petróleo",
+      "reason": "El Brent cayó 1,23 % y el WTI 1,31 % porque se recuperaron las exportaciones de Medio Oriente y se proyecta un superávit global de crudo en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dato de inflación de noviembre del DANE frente al 6,57 % anual que espera el mercado",
+      "note": "Revisar la publicación del DANE sobre inflación anual de noviembre."
+     },
+     {
+      "text": "Comportamiento del dólar cuando se reanude la negociación local tras el festivo del 8 de diciembre",
+      "note": "Comparar el cierre del miércoles con el cierre del lunes de 3.498,10 pesos."
+     },
+     {
+      "text": "Decisión de tasas de interés de la Reserva Federal de Estados Unidos esta semana",
+      "note": "Revisar el anuncio oficial de la Fed y la reacción del dólar frente al peso."
+     }
+    ],
+    "unknowns": [
+     "¿La inflación de noviembre será igual, mayor o menor que el 6,57 % que espera el mercado?",
+     "¿Cómo reaccionará el dólar a la decisión de la Fed cuando reabra el mercado local?",
+     "¿Cómo influirá el dato de inflación en el aumento del salario mínimo de 2027?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-08-dane-unemployment-among-conflict-victims-was-10-",
    "title": "DANE: unemployment among conflict victims was 10.6% in 2025, versus 8.9% nationally",
    "category": "Macro data",
@@ -113,122 +229,6 @@
      "¿De qué tamaño será el aumento del salario mínimo que proponga cada parte?",
      "¿Un salario mínimo más alto reduciría de verdad la contratación de grupos vulnerables y en qué medida?",
      "¿Por qué empeoraron todos los indicadores laborales de las víctimas indígenas en 2025?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
-   "title": "Dollar opens at 3,490 pesos, 33 pesos below official rate ahead of Colombia inflation data",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-07",
-   "evidence": "B",
-   "source": {
-    "name": "El Colombiano (with Diario La República)",
-    "url": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-abre-a-la-baja-inflacion-noviembre-ley-rescate-economico-FB44546506"
-   },
-   "summary": "The US dollar opened the week in Colombia at 3,490 pesos, 33.12 pesos below the official reference rate (TRM) of 3,523.12 pesos set for the day. In early trading the high was 3,497 pesos and the low 3,490 pesos, with four transactions totaling US$850,000. Between Nov. 30 and Dec. 5 the dollar had gained 24.66 pesos. Investors are waiting for November inflation data, due the same afternoon, the Fed's Dec. 9 meeting, and changes to the Economic Rescue Law, which passed its first debate in congressional committees after the 3% remittance tax was withdrawn.",
-   "actors": [
-    {
-     "name": "Colombian peso and dollar traders",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The exchange rate this week depends on US interest-rate signals, Colombian inflation data and fiscal decisions, according to the source."
-    },
-    {
-     "name": "Colombian households and minimum wage negotiators",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "November inflation will update the picture of living costs used in the 2027 minimum wage discussion."
-    },
-    {
-     "name": "Colombian Government",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Tax provisions removed from the Rescue Law raise doubts about reaching the originally planned revenue and cutting the fiscal deficit."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It will watch the inflation figure because of its implications for interest-rate decisions and price expectations."
-    }
-   ],
-   "watch": [
-    {
-     "text": "November inflation figure released by DANE in Colombia",
-     "due": "2026-12-07",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check DANE's publication and how the dollar reacts afterward."
-    },
-    {
-     "text": "Fed interest-rate decision and signals on future policy",
-     "due": "2026-12-09",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's statement and the dollar's move in Colombia."
-    },
-    {
-     "text": "Content of the Economic Rescue Law in its next debates and which revenue sources remain",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow congressional reports on the later debates."
-    }
-   ],
-   "unknowns": [
-    "What will the November inflation figure be, and how will it affect the 2027 minimum wage discussion?",
-    "Will the Fed's decision and signals differ from what investors already expect?",
-    "Which revenue measures will stay in the Rescue Law, and will they be enough to reduce the deficit?"
-   ],
-   "tags": [
-    "dollar",
-    "Colombia",
-    "inflation",
-    "Fed",
-    "TRM",
-    "Rescue Law"
-   ],
-   "es": {
-    "title": "El dólar abrió en 3.490 pesos, 33 pesos bajo la tasa oficial, antes del dato de inflación de noviembre",
-    "summary": "El dólar abrió la semana en Colombia en 3.490 pesos, 33,12 pesos por debajo de la Tasa Representativa del Mercado (TRM), la referencia oficial del día, fijada en 3.523,12 pesos. En las primeras operaciones el precio máximo fue de 3.497 pesos y el mínimo de 3.490 pesos, con cuatro transacciones por US$850.000. Entre el 30 de noviembre y el 5 de diciembre el dólar había subido 24,66 pesos. Los inversionistas esperan el dato de inflación de noviembre, que se conoce la misma tarde, la reunión de la Fed del 9 de diciembre y los cambios a la Ley de Rescate Económico, que superó su primer debate en las comisiones del Congreso tras retirarse el impuesto del 3% a las remesas.",
-    "actors": [
-     {
-      "name": "Operadores del peso y el dólar en Colombia",
-      "reason": "Según la fuente, la tasa de cambio esta semana depende de las señales de tasas en Estados Unidos, la inflación en Colombia y las decisiones fiscales."
-     },
-     {
-      "name": "Hogares colombianos y negociadores del salario mínimo",
-      "reason": "La inflación de noviembre actualizará el panorama del costo de vida usado en la discusión del salario mínimo de 2027."
-     },
-     {
-      "name": "Gobierno colombiano",
-      "reason": "Las disposiciones tributarias retiradas de la Ley de Rescate generan dudas sobre alcanzar el recaudo previsto y reducir el déficit fiscal."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "Observará la cifra de inflación por sus implicaciones para las decisiones de tasas y las expectativas de precios."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Cifra de inflación de noviembre publicada por el DANE en Colombia",
-      "note": "Revisar la publicación del DANE y la reacción posterior del dólar."
-     },
-     {
-      "text": "Decisión de tasas de interés de la Fed y señales sobre su política futura",
-      "note": "Revisar el comunicado de la Fed y el movimiento del dólar en Colombia."
-     },
-     {
-      "text": "Contenido de la Ley de Rescate Económico en los próximos debates y qué fuentes de ingresos permanecen",
-      "note": "Seguir los reportes sobre los debates posteriores en el Congreso."
-     }
-    ],
-    "unknowns": [
-     "¿Cuál será la cifra de inflación de noviembre y cómo afectará la discusión del salario mínimo de 2027?",
-     "¿Diferirán la decisión y las señales de la Fed de lo que los inversionistas ya esperan?",
-     "¿Qué medidas de ingresos permanecerán en la Ley de Rescate y serán suficientes para reducir el déficit?"
     ]
    }
   },
@@ -4251,7 +4251,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-08T22:40:07.627169+00:00",
+ "updatedAt": "2026-12-09T14:01:12.542874+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4261,7 +4261,8 @@
   "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
   "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
   "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
-  "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil"
+  "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+  "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic"
  ],
  "insights": {
   "2026-11-16-fed-chair-warsh-convenes-ai-task-force-conferenc": {
@@ -5189,43 +5190,6 @@
     ]
    }
   },
-  "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic": {
-   "tease": "The dollar opened at 3,490 pesos, 33.12 pesos below the official rate of 3,523.12, after gaining 24.66 pesos between Nov. 30 and Dec. 5. Only four transactions totaling US$850,000 had happened, so the opening is a thin early snapshot, not a settled direction. The week hinges on inflation data, the Fed and the Rescue Law.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Fed's Dec. 9 decision or signals differ from what investors already expect, the dollar tends to move more; if they match, the reaction tends to be small. History is mixed: after 217 past Fed meetings, the dollar in pesos was higher five trading days later in 104 cases (48%), median -0.06%, not reliable."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "fed_meeting",
-     "n": 217,
-     "en": "Any Fed meeting, whatever the decision",
-     "es": "Reunión de la Fed, cualquiera que sea la decisión"
-    },
-    {
-     "event": "trm_up",
-     "n": 132,
-     "en": "The dollar jumps 1.5% or more against the peso in a day",
-     "es": "El dólar sube 1,5% o más en un día frente al peso"
-    }
-   ],
-   "checked": 15,
-   "es": {
-    "tease": "El dólar abrió en 3.490 pesos, 33,12 pesos por debajo de la TRM de 3.523,12, tras subir 24,66 pesos entre el 30 de noviembre y el 5 de diciembre. Solo se habían hecho cuatro transacciones por US$850.000, así que la apertura es una foto temprana y débil, no una dirección definida. La semana depende de la inflación, la Fed y la Ley de Rescate.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la decisión o las señales de la Fed del 9 de diciembre difieren de lo que los inversionistas ya esperan, el dólar tiende a moverse más; si coinciden, la reacción tiende a ser pequeña. El pasado es mixto: tras 217 reuniones de la Fed, el dólar en pesos estaba más alto cinco ruedas después en 104 casos (48%), mediana -0,06%, sin fiabilidad."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-08-dane-unemployment-among-conflict-victims-was-10-": {
    "tease": "DANE reports that unemployment among conflict victims was 10.6% in 2025, above the 8.9% national rate. The gap is uneven: 13.7% for Afro-descendant victims, 10.9% for people displaced by force and 7.0% for Indigenous victims. Semana's point is that the minimum wage talks should consider groups that already struggle to find jobs.",
    "first": {
@@ -5249,14 +5213,51 @@
      "Qué cambiaría la lectura"
     ]
    }
+  },
+  "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-": {
+   "tease": "The dollar barely moved: it closed at 3,498.10 pesos, 1.90 pesos below Friday's 3,500, with fewer trades than usual. The source ties the calm to caution before November inflation data and the US Federal Reserve decision. So the quiet looks like waiting, not a verdict. Meanwhile, the rate on 2033 TES rose to 13.066% from 12.961%.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If November inflation comes in above the 6.57% expected, local rates tend to stay high, since lenders ask for more compensation for rising prices. If it lands at or below 6.57%, that pressure tends to ease. If the dollar later jumps 1.5% or more in a day, Colombian stocks rose five days later in only 42 of 106 past cases (40%), a tendency that may be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change the reading"
+   ],
+   "basis": [
+    {
+     "event": "brent_up",
+     "n": 286,
+     "en": "Brent rises 2.5% or more in a day",
+     "es": "El Brent sube 2,5% o más en un día"
+    },
+    {
+     "event": "trm_up",
+     "n": 132,
+     "en": "The dollar jumps 1.5% or more against the peso in a day",
+     "es": "El dólar sube 1,5% o más en un día frente al peso"
+    }
+   ],
+   "checked": 20,
+   "es": {
+    "tease": "El dólar casi no se movió: cerró en 3.498,10 pesos, 1,90 pesos por debajo de los 3.500 del viernes, con menos operaciones de lo habitual. La fuente asocia la calma con la cautela antes del dato de inflación de noviembre y la decisión de la Reserva Federal. La quietud parece espera, no un veredicto. Entre tanto, la tasa de los TES a 2033 subió a 13,066 % desde 12,961 %.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la inflación de noviembre supera el 6,57 % esperado, las tasas locales tienden a mantenerse altas, porque los prestamistas piden más compensación por el alza de precios. Si queda en 6,57 % o menos, esa presión tiende a ceder. Si el dólar sube luego 1,5 % o más en un día, las acciones colombianas subieron cinco días después en solo 42 de 106 casos pasados (40 %), una tendencia que puede ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría la lectura"
+    ]
+   }
   }
  },
  "track": {
-  "open": 1,
+  "open": 2,
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5353,6 +5354,13 @@
    "kind": "premarket",
    "reason": "Pre-market note for a single day; that session is over.",
    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+  },
+  {
+   "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+   "date": "2026-12-09",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
   }
  ]
 }

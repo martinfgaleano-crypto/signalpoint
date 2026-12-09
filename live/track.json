@@ -11,6 +11,18 @@
    "level": "suggestive",
    "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
    "date": "2026-12-07"
+  },
+  {
+   "event": "trm_up",
+   "asset": "colo",
+   "h": 5,
+   "dir": "down",
+   "share": 40,
+   "base": 52,
+   "n": 106,
+   "level": "suggestive",
+   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+   "date": "2026-12-07"
   }
  ],
  "closed": [
@@ -76,10 +88,10 @@
   }
  ],
  "summary": {
-  "open": 1,
+  "open": 2,
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
  }
 }

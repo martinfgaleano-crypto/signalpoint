@@ -78,3 +78,19 @@ The US dollar opened the week in Colombia at 3,490 pesos, 33.12 pesos below the 
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10--es.png
+
+Dólar en Colombia cierra casi sin cambios en 3.498,10 pesos antes del dato de inflación
+
+El dólar cerró el lunes en 3.498,10 pesos, 1,90 pesos por debajo del cierre del viernes de 3.500 pesos.
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10--en.png
+
+Colombian dollar closes almost flat at 3,498.10 pesos ahead of inflation data
+
+The dollar closed at 3,498.10 pesos on Monday, 1.90 pesos below Friday's close of 3,500 pesos.
+
+Not investment advice. #markets #investing #economy
+
