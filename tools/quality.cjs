@@ -3,7 +3,7 @@
 // evidence review and provider-side instruction isolation remain necessary.
 const CATEGORIES = new Set(['Central banks','Macro data','Earnings','M&A','Corporate','Regulation','Commodities','Geopolitics','Other']);
 const IMPACTS = new Set(['favorable','adverse','mixed','undetermined']);
-const KEYS = new Set(['title','category','region','eventDate','evidence','source','summary','actors','watch','unknowns','tags','es']);
+const KEYS = new Set(['title','category','region','eventDate','evidence','source','summary','actors','watch','unknowns','tags','es','meaning']);
 const ES_KEYS = new Set(['title','summary','actors','watch','unknowns']);
 const nonempty = x => typeof x === 'string' && x.trim().length > 0;
 const CHECKPOINT_KEYS = new Set(['text','due','kind','status','expect','note','outcome']);
@@ -50,7 +50,7 @@ function validateCheckpoint(w) {
   }
   return errors;
 }
-function validateBrief(b, {today = new Date().toISOString().slice(0,10), maxAgeDays = null} = {}) {
+function validateBrief(b, {today = new Date().toISOString().slice(0,10), maxAgeDays = null, requireMeaning = false} = {}) {
   const errors = [];
   if (!b || typeof b !== 'object' || Array.isArray(b)) return {ok:false,errors:['brief must be an object']};
   for (const key of Object.keys(b)) if (!KEYS.has(key)) errors.push('unexpected field: '+key);
@@ -83,7 +83,16 @@ function validateBrief(b, {today = new Date().toISOString().slice(0,10), maxAgeD
   });
   if (!Array.isArray(b.unknowns) || b.unknowns.length < 2 || b.unknowns.length > 4 || !b.unknowns.every(nonempty)) errors.push('two to four uncertainties required');
   if (!Array.isArray(b.tags) || b.tags.length > 6 || !b.tags.every(nonempty)) errors.push('invalid tags');
-  const text = [b.title,b.summary,...(Array.isArray(b.actors)?b.actors.map(a=>a?.reason):[]),...(Array.isArray(b.unknowns)?b.unknowns:[])].join(' ');
+  // "What it means for you" (Signal Point rule since 9 Dec 2026): 0-4 everyday things and the direction textbook economics
+  // expects, bilingual. dir: 1 up, -1 down, 0 stays. good: 1 good for the reader, -1 bad, 0 depends.
+  if (requireMeaning && b.meaning === undefined) errors.push('meaning is required (Signal Point rule: every new story says what it means for the reader)');
+  if (b.meaning !== undefined) {
+    const m = b.meaning, tri = v => v === 1 || v === 0 || v === -1;
+    if (!m || typeof m !== 'object' || !Array.isArray(m.moves) || m.moves.length > 4 || Object.keys(m).some(k => k !== 'moves')) errors.push('invalid meaning');
+    else m.moves.forEach((x,i) => { if (!x || !nonempty(x.en) || !nonempty(x.es) || !nonempty(x.why_en) || !nonempty(x.why_es) || !tri(x.dir) || !tri(x.good)
+      || Object.keys(x).some(k => !['en','es','why_en','why_es','dir','good'].includes(k))) errors.push('invalid meaning move '+i); });
+  }
+  const text = [b.title,b.summary,...((b.meaning&&Array.isArray(b.meaning.moves))?b.meaning.moves.map(x=>x&&x.why_en):[]),...(Array.isArray(b.actors)?b.actors.map(a=>a?.reason):[]),...(Array.isArray(b.unknowns)?b.unknowns:[])].join(' ');
   if (/\[Synthetic Batch\]|\{\{record\.|\b(?:TODO|TBD)\b/i.test(text)) errors.push('placeholder or test content');
   if (/\b(?:you|investors|traders)\s+(?:should|must)\s+(?:buy|sell|short)\b|\bwe recommend\s+(?:buying|selling|shorting)\b|\bis a (?:strong )?buy\b|\b(?:our|my) price target\b|\bconfidence\s*(?:of|is|:)?\s*\d+(?:\.\d+)?\s*%/i.test(text)) errors.push('investment recommendation or model confidence language');
   return {ok:errors.length===0, errors};

@@ -203,6 +203,10 @@ Return ONE JSON object, no prose, with exactly these keys:
  "watch": 2-3 items {"text": an observable follow-up, "due": "YYYY-MM-DD" or "", "status": "open", "kind": "observation", "note": how it will be checked},
  "unknowns": 2-3 short open questions the source leaves unanswered,
  "tags": up to 6 short tags,
+ "meaning": {"moves": 0-4 items {"en": an everyday thing a reader in the story's country pays, earns, saves or owes (e.g. "Loan and card rates", "What a CDT pays", "The dollar in pesos", "Prices at the store", "Jobs and raises"), "es": the same in Spanish,
+   "dir": 1 if standard textbook economics says it tends to go up after this event, -1 down, 0 stays, "good": 1 if that movement is good for an ordinary household, -1 bad, 0 depends on the person,
+   "why_en"/"why_es": one plain sentence on the usual mechanism, written as a tendency ("tends to", "suele"), never a forecast or a date}};
+   use an empty list when the story does not move anything a household feels; only widely accepted mechanisms (central-bank rates and loans, inflation and purchasing power, the exchange rate and imports, oil and the peso, jobs and spending); for an opinion, a forecast or a proposal, describe what tends to happen IF it happens and start why with "If it happens," / "Si pasa,",
  "es": {"title": Spanish title, "summary": Spanish summary, "actors": [{"name","reason"} same order], "watch": [{"text","note"} same order], "unknowns": [same order]}}
 Voice (both languages): write like a person explaining the news to a friend who is smart but not in finance. Short sentences, plain verbs (is, rose, fell, has; es, subió, bajó, tiene).
 Titles say the fact first, in the order a person would say it: "La inflación en Colombia subió a 6,62 % en noviembre", not "DANE: inflación anual fue 6,62 % en noviembre, frente a 6,30 %". Use "Who: ..." only when who said it is the news. Name the source in the title only for an opinion or a disputed claim; official data does not need "según el DANE" (the source is shown under the title).
@@ -261,13 +265,13 @@ Return ONE JSON object: {"pass": true|false, "relevance": 1-5, "issues": ["..."]
 Fail ("pass": false) if ANY of these is true: a fact, number, date, name or attribution in the draft is not supported by the source;
 the eventDate is not the date of the event or publication in the source; the evidence grade is too high for the source (press = B);
 the text recommends buying, selling or holding, or gives a price target; the Spanish and English versions disagree;
-an actor's impact is asserted without support in the source. relevance: how useful this is for a young Colombian following markets
+an actor's impact is asserted without support in the source; a "meaning" move contradicts standard textbook economics, is written as a forecast instead of a tendency, or its "good" sign is wrong for an ordinary household. relevance: how useful this is for a young Colombian following markets
 (5 = central bank, inflation, GDP, the peso, major listed companies; 1 = lifestyle or minor local news). List concrete issues; empty if none."""
 def review(b, src, feed_date=""):
     t = _call([{"role": "user", "content": REVIEW + "\n\nDRAFT:\n" + json.dumps(b, ensure_ascii=False) + "\n\nPUBLICATION DATE (from the publisher's feed): " + (feed_date or "unknown") + "\n\nSOURCE TEXT:\n" + src[:9000] + "\n\nOutput only the JSON object."}], model=REVIEW_MODEL, kind="review")
     return _parse(t)
 def validate(b, today):
-    js = "const q=require('./tools/quality.cjs');const b=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(q.validateBrief(b,{today:process.argv[1],maxAgeDays:4})))"
+    js = "const q=require('./tools/quality.cjs');const b=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(q.validateBrief(b,{today:process.argv[1],maxAgeDays:4,requireMeaning:true})))"
     r = subprocess.run(["node", "-e", js, today], input=json.dumps(b), capture_output=True, text=True)
     try: return json.loads(r.stdout)
     except Exception: return {"ok": False, "errors": ["validator failed: " + r.stderr[:200]]}
@@ -563,6 +567,12 @@ def publish(report, today):
 def selftest():
     """Offline check of the call budget and of SP_MAX_PUBLISH=0. No network, no API key: python3 tools/news_drafts.py --selftest"""
     import tempfile
+    # Rule since 9 Dec 2026: every new story carries "what it means for you" (meaning.moves), checked by the editor.
+    assert '"meaning"' in SCHEMA and "meaning" in REVIEW, "the meaning rule left the prompts"
+    _m = {"title": "t", "category": "Macro data", "region": "Colombia", "eventDate": "2026-12-08", "evidence": "B", "source": {"name": "x", "url": "https://a.co/x"}, "summary": "s",
+          "actors": [{"name": "a", "ticker": "", "impact": "adverse", "reason": "r"}], "watch": [{"text": "w", "due": "", "status": "open", "kind": "observation", "note": "n"}] * 2, "unknowns": ["u", "v"], "tags": ["t"]}
+    assert not validate(_m, "2026-12-09")["ok"], "a new story without meaning must be rejected"
+    assert validate(dict(_m, meaning={"moves": []}), "2026-12-09")["ok"], "an empty meaning list is allowed"
     g = globals(); day = datetime.now(timezone.utc).date().isoformat(); sent = []
     def fake_http(body):
         sent.append(json.loads(body)["model"]); m = json.loads(body)["messages"][0]["content"]
