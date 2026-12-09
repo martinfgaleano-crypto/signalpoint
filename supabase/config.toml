@@ -1,0 +1,4 @@
+# Only the settings this repo needs. The "digest" function is reached from the unsubscribe link in each email,
+# which carries no sign-in, so the platform JWT check is off; the function checks its own secret or signature.
+[functions.digest]
+verify_jwt = false
