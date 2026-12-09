@@ -3535,7 +3535,7 @@ var lastTV="";
 try{var ntq=/[?&]notrack=([01])/.exec(location.search);if(ntq){if(ntq[1]==="1")localStorage.setItem("signalpoint.notrack","1");else localStorage.removeItem("signalpoint.notrack")}}catch(e){}
 function track(name,view){
   try{if(navigator.doNotTrack==="1"||window.doNotTrack==="1"||localStorage.getItem("signalpoint.notrack")==="1")return;if(/^(localhost|127\.|0\.0\.0\.0|\[::1\]|.*\.local$|.*\.localhost$|$)/.test(location.hostname))return}catch(e){}
-  var ref="";if(name==="visit"){try{ref=document.referrer?new URL(document.referrer).hostname:""}catch(e){}}
+  var ref="";if(name==="visit"){try{var de=/[?&]de=([a-z]{1,12})/.exec(location.search);ref=de?"de:"+de[1]:document.referrer?new URL(document.referrer).hostname:""}catch(e){}}   // ?de=wa|ig|grupo: which shared link brought the visit
   spPost("events",{name:name,view:view||S.view||"",aid:anonId(),lang:S.lang||"",ref:ref.slice(0,80)});
 }
 function waitlisted(){try{return localStorage.getItem("signalpoint.waitlisted")==="1"}catch(e){return false}}

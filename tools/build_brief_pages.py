@@ -19,6 +19,10 @@ from xml.etree import ElementTree as ET
 
 BASE = "https://martinfgaleano-crypto.github.io/signalpoint/"   # the ONE place to change when the domain changes
 SITE = "SignalPoint"
+# Anonymous visit count for the static story pages, same table and rules as the app (no cookies, no IP, Do Not Track and
+# ?notrack=1 respected). ?de=wa|ig|grupo in a shared link says which channel brought the visit.
+SB_URL = "https://nfygddhczgwdurwuzjya.supabase.co"   # public values, also in index.html
+BEACON = '<script>(function(){try{if(navigator.doNotTrack==="1"||localStorage.getItem("signalpoint.notrack")==="1")return;var a=localStorage.getItem("signalpoint.aid");if(!a){a=Math.random().toString(36).slice(2,12)+Date.now().toString(36);localStorage.setItem("signalpoint.aid",a)}var m=/[?&]de=([a-z]{1,12})/.exec(location.search),r=m?"de:"+m[1]:(document.referrer?new URL(document.referrer).hostname:"");fetch("https://nfygddhczgwdurwuzjya.supabase.co/rest/v1/events",{method:"POST",keepalive:true,headers:{apikey:"sb_publishable_omzu9IYnBF8pY0ImumTB6g_BIhFosaE",Authorization:"Bearer sb_publishable_omzu9IYnBF8pY0ImumTB6g_BIhFosaE","Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({name:"visit",view:"brief-page",aid:a,lang:"%s",ref:r.slice(0,80)})}).catch(function(){})}catch(e){}})();</script>'
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9][a-z0-9-]{0,90}$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SM_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -230,7 +234,7 @@ def brief_page(b, lang):
           "author": {"@type": "Organization", "name": SITE, "url": BASE},
           "publisher": {"@type": "Organization", "name": SITE, "url": BASE, "logo": {"@type": "ImageObject", "url": BASE + "icon-512.png"}}}
     if v["src_url"]: ld["citation"] = {"@type": "CreativeWork", "name": v["src_name"] or v["src_url"], "url": v["src_url"]}
-    extra = ('<meta property="article:published_time" content="%s">' % e(pub)) + '<script type="application/ld+json">' + jsonld(ld) + "</script>"
+    extra = ('<meta property="article:published_time" content="%s">' % e(pub)) + '<script type="application/ld+json">' + jsonld(ld) + "</script>" + BEACON % lang
     out = [head(lang, v["title"] + " | " + SITE, desc, url, alt, root, og_type="article", extra=extra), topbar(lang, root, other)]
     meta = [x for x in (v["cat"], v["region"]) if x]
     out.append('<article><p class="k">%s</p><h1>%s</h1>' % (" · ".join(e(x) for x in meta), e(v["title"])))
@@ -245,6 +249,20 @@ def brief_page(b, lang):
                    (' <b>%s:</b> %s' % (t["reason"], e(why))) if why else ""))
     if v["grade"]: out.append('<p class="grade"><b>%s %s</b><span>%s</span></p>' % (t["evidence"], e(GRADE[lang][v["grade"]]), e(t["grades"])))
     out.append('<p class="lede">%s</p>' % e(v["summary"]))
+    mv = [m for m in ((b.get("meaning") or {}).get("moves") or []) if isinstance(m, dict) and m.get("es") and m.get("en")][:4]
+    if mv:   # Signal Point rule since 9 Dec 2026: every story says what it means for the reader
+        out.append('<section class="mean"><h2>%s</h2><p class="note">%s</p><ul class="actors">' % (
+            "Qué significa para ti" if lang == "es" else "What it means for you",
+            "Lo que suele pasar, según la teoría económica. No es un pronóstico." if lang == "es" else "What usually happens, according to economic theory. Not a forecast."))
+        for m in mv:
+            d, g = int(m.get("dir") or 0), int(m.get("good") or 0)
+            cls = "favorable" if g > 0 else "adverse" if g < 0 else "undetermined"
+            arrow = "↑" if d > 0 else "↓" if d < 0 else "→"
+            tag = (("bueno para ti" if g > 0 else "malo para ti" if g < 0 else "depende de tu caso") if lang == "es"
+                   else ("good for you" if g > 0 else "bad for you" if g < 0 else "depends on your case"))
+            out.append('<li><p class="who">%s %s <span class="imp %s">%s</span></p><p>%s</p></li>' % (
+                arrow, e(m["es"] if lang == "es" else m["en"]), cls, tag, e(m.get("why_es") if lang == "es" else m.get("why_en") or "")))
+        out.append("</ul></section>")
     out.append('<section><h2>%s</h2><p class="note">%s</p>' % (t["impact"], e(t["legend"])))
     if v["actors"]:
         out.append('<ul class="actors">')
