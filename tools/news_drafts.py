@@ -205,7 +205,7 @@ Return ONE JSON object, no prose, with exactly these keys:
  "tags": up to 6 short tags,
  "meaning": {"moves": 0-4 items {"en": an everyday thing a reader in the story's country pays, earns, saves or owes (e.g. "Loan and card rates", "What a CDT pays", "The dollar in pesos", "Prices at the store", "Jobs and raises"), "es": the same in Spanish,
    "dir": 1 if standard textbook economics says it tends to go up after this event, -1 down, 0 stays, "good": 1 if that movement is good for an ordinary household, -1 bad, 0 depends on the person,
-   "why_en"/"why_es": one plain sentence on the usual mechanism, written as a tendency ("tends to", "suele"), never a forecast or a date}};
+   "why_en"/"why_es": one plain sentence on the usual mechanism, written as a tendency ("tends to", "suele"), never a forecast or a date. When prices keep rising but more slowly, do not write "Prices at the store" with dir -1 (it reads as prices falling): write "How fast prices rise" / "Qué tan rápido suben los precios" with dir -1}};
    use an empty list when the story does not move anything a household feels; only widely accepted mechanisms (central-bank rates and loans, inflation and purchasing power, the exchange rate and imports, oil and the peso, jobs and spending); for an opinion, a forecast or a proposal, describe what tends to happen IF it happens and start why with "If it happens," / "Si pasa,",
  "es": {"title": Spanish title, "summary": Spanish summary, "actors": [{"name","reason"} same order], "watch": [{"text","note"} same order], "unknowns": [same order]}}
 Voice (both languages): write like a person explaining the news to a friend who is smart but not in finance. Short sentences, plain verbs (is, rose, fell, has; es, subió, bajó, tiene).
