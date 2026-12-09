@@ -3596,7 +3596,7 @@ function waitBlock(){
 async function authLoad(){
   if(!authReady()||!authToken())return;
   try{
-    var u=await authFetch("/auth/v1/user");if(!u.ok)throw 0;var uj=await u.json();S.user={email:String(uj.email||"")};
+    var u=await authFetch("/auth/v1/user");if(!u.ok)throw 0;var uj=await u.json();S.user={id:String(uj.id||""),email:String(uj.email||"")};
     var pr=await authFetch("/rest/v1/profiles?select=plan");var pj=pr.ok?await pr.json():[];S.plan=(pj[0]&&pj[0].plan)==="pro"?"pro":"free";
     if(S.plan==="pro"){var c=await authFetch("/rest/v1/premium_content?select=id,body");if(c.ok){var rows=await c.json(),raw={lessons:{},insights:{},week:null};rows.forEach(function(r){var k=String(r.id);if(k.indexOf("lesson:")===0)raw.lessons[k.slice(7)]=r.body;else if(k.indexOf("insight:")===0)raw.insights[k.slice(8)]=r.body;else if(k.indexOf("week:")===0)raw.week=r.body});S.prem=mergedPremium(raw)}}
   }catch(e){S.user=null;S.plan=null}
