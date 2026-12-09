@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-09T15:13:06.829849+00:00",
+ "generatedAt": "2026-12-09T17:14:21.568994+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
   "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-09 14:50:44)",
-  "Portafolio": "10 (first date: 2026-12-09T09:44:40-05:00)",
-  "La República": "60 (first date: Wed, 09 Dec 2026 14:57:40 +0000)",
-  "Bloomberg Línea": "19 (first date: Wed, 09 Dec 2026 14:35:30 +0000)",
+  "Valora Analitik": "50 (first date: 2026-12-09 17:00:00)",
+  "Portafolio": "10 (first date: 2026-12-09T12:00:52-05:00)",
+  "La República": "60 (first date: Wed, 09 Dec 2026 17:11:25 +0000)",
+  "Bloomberg Línea": "21 (first date: Wed, 09 Dec 2026 17:09:39 +0000)",
   "Bloomberg Línea (economía)": "13 (first date: Sat, 06 Jun 2026 10:00:00 +0000)",
-  "Semana (economía)": "35 (first date: Wed, 09 Dec 2026 15:07:27 +0000)",
-  "El Colombiano (negocios)": "22 (first date: Wed, 09 Dec 2026 13:37:00 GMT)",
+  "Semana (economía)": "34 (first date: Wed, 09 Dec 2026 16:56:52 +0000)",
+  "El Colombiano (negocios)": "20 (first date: Wed, 09 Dec 2026 16:33:57 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
   "US Census Bureau (economic indicators)": "4 (first date: Wed, 09 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "6 (first date: Wed, 09 Dec 2026 13:05:01 GMT)",
   "CNBC Finance": "6 (first date: Wed, 09 Dec 2026 14:35:28 GMT)",
-  "NPR Business": "10 (first date: Wed, 09 Dec 2026 05:00:00 -0500)",
+  "NPR Business": "10 (first date: Wed, 09 Dec 2026 11:20:13 -0500)",
   "NPR Economy": "4 (first date: Wed, 09 Dec 2026 04:41:04 -0500)",
-  "PBS NewsHour (economy)": "5 (first date: Wed, 09 Dec 2026 08:57:09 -0500)",
-  "CBS MoneyWatch": "19 (first date: Wed, 09 Dec 2026 09:55:12 -0500)",
+  "PBS NewsHour (economy)": "6 (first date: Wed, 09 Dec 2026 11:46:45 -0500)",
+  "CBS MoneyWatch": "20 (first date: Wed, 09 Dec 2026 12:03:57 -0500)",
   "The Guardian (US business)": "10 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
  },
  "briefs": [
@@ -1970,25 +1970,550 @@
      "¿Mejorará la credibilidad fiscal lo suficiente para que bajen las tasas de los TES en el segundo semestre de 2027?"
     ]
    }
+  },
+  {
+   "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "title": "CBS News says the Fed is expected to raise interest rates to slow inflation",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/video/fed-weighs-interest-rate-hike-amid-political-pressures/"
+   },
+   "summary": "CBS News says the Federal Reserve is expected to raise interest rates to try to get inflation under control. The report is a short video segment, with Kelly O'Grady explaining the move. The text does not give the size of the increase, the date of the decision or any inflation figures. The headline also mentions political pressures, but the text does not say what they are.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It would be raising rates to bring inflation down, and the source does not say how much or when."
+    },
+    {
+     "name": "US households with loans or credit card debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher Fed rates tend to make borrowing more expensive."
+    },
+    {
+     "name": "US savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher Fed rates tend to raise what savings accounts and similar products pay."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed announces a rate increase and how large it is",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Reserve's official statement after its next policy meeting."
+    },
+    {
+     "text": "Whether US inflation slows after any rate increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next monthly CPI releases from the Bureau of Labor Statistics."
+    }
+   ],
+   "unknowns": [
+    "How large the expected rate increase is and when the Fed will decide",
+    "What the political pressures mentioned in the headline are",
+    "How much inflation is above the Fed's goal"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a higher Fed rate tends to make loans and credit cards more expensive.",
+      "why_es": "Si pasa, una tasa más alta de la Fed suele encarecer los préstamos y las tarjetas de crédito."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que pagan las cuentas de ahorro",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, banks tend to pay more on savings when the Fed rate rises.",
+      "why_es": "Si pasa, los bancos suelen pagar más por los ahorros cuando sube la tasa de la Fed."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en las tiendas",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If it happens, higher rates tend to cool spending and slow the rise in prices.",
+      "why_es": "Si pasa, tasas más altas suelen enfriar el gasto y frenar el aumento de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Se espera que la Fed suba las tasas de interés para frenar la inflación, según CBS News",
+    "summary": "CBS News dice que se espera que la Reserva Federal suba las tasas de interés para tratar de controlar la inflación. El reporte es un segmento corto en video, en el que Kelly O'Grady explica la medida. El texto no da el tamaño del aumento, la fecha de la decisión ni cifras de inflación. El titular también habla de presiones políticas, pero el texto no dice cuáles son.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Estaría subiendo las tasas para bajar la inflación, y la fuente no dice cuánto ni cuándo."
+     },
+     {
+      "name": "Hogares de EE. UU. con préstamos o deudas de tarjeta",
+      "reason": "Tasas más altas de la Fed suelen encarecer el crédito."
+     },
+     {
+      "name": "Ahorradores de EE. UU.",
+      "reason": "Tasas más altas de la Fed suelen subir lo que pagan las cuentas de ahorro y productos similares."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed anuncia un aumento de tasas y de qué tamaño",
+      "note": "Revisar el comunicado oficial de la Reserva Federal después de su próxima reunión de política monetaria."
+     },
+     {
+      "text": "Si la inflación en EE. UU. baja después de un eventual aumento de tasas",
+      "note": "Comparar las próximas publicaciones mensuales del IPC de la Oficina de Estadísticas Laborales."
+     }
+    ],
+    "unknowns": [
+     "De qué tamaño sería el aumento esperado y cuándo decidirá la Fed",
+     "Cuáles son las presiones políticas que menciona el titular",
+     "Cuánto está la inflación por encima de la meta de la Fed"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-credicorp-capital-expects-banrep-to-raise-its-ra",
+   "title": "Credicorp Capital expects BanRep to raise its rate by 0.25 points after inflation hit 6.62%",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/gobierno/estiman-un-nuevo-aumento-de-la-tasa-de-interes-del-banco-de-la-republica-tras-aumento-de-la-inflacion-en-noviembre-507983"
+   },
+   "summary": "Credicorp Capital expects the central bank (BanRep) to raise its Repo rate by 0.25 percentage points at its meeting this month. Annual inflation was 6.62% in November, up from 6.29% in October, according to DANE. Prices rose 0.37% in the month, above the 0.30% that Refinitiv's consensus of analysts expected and the 0.25% Credicorp had projected. Housing drove the rise, with electricity up 4.01% and gas up 3.21% in the month, and Credicorp points to risks from the El Niño weather pattern.",
+   "actors": [
+    {
+     "name": "BanRep board",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It is debating whether to tighten policy further, weighing higher inflation against El Niño risks."
+    },
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If BanRep raises its rate, loans and cards tend to get more expensive."
+    },
+    {
+     "name": "Savers with CDTs",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A higher policy rate tends to lift what banks pay on term deposits."
+    },
+    {
+     "name": "Credicorp Capital",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The firm says the November data backs its cautious stance on inflation risks."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BanRep board decision on the Repo rate at its December meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep statement after the meeting for whether the rate rose and by how much."
+    },
+    {
+     "text": "December inflation figure against Credicorp's year-end range of 6.9% to 7.0%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's December CPI release with that range."
+    },
+    {
+     "text": "Electricity and gas price changes in coming monthly CPI reports",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the housing line in DANE's monthly releases."
+    }
+   ],
+   "unknowns": [
+    "How many board members support a rate increase versus keeping the rate unchanged?",
+    "Will electricity and gas increases continue in coming months?",
+    "How large will the El Niño effect on food and housing prices be?"
+   ],
+   "tags": [
+    "Colombia",
+    "inflation",
+    "BanRep",
+    "interest rates",
+    "El Niño",
+    "Credicorp Capital"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a higher BanRep rate tends to make loans and cards more expensive.",
+      "why_es": "Si pasa, una tasa más alta del Banco de la República suele encarecer los créditos y las tarjetas."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a higher BanRep rate tends to raise what banks pay on term deposits.",
+      "why_es": "Si pasa, una tasa más alta del Banco de la República suele subir lo que pagan los bancos por los CDT."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher inflation tends to reduce what a household can buy with the same income.",
+      "why_es": "Una inflación más alta suele reducir lo que un hogar puede comprar con el mismo ingreso."
+     },
+     {
+      "en": "Electricity and gas bills",
+      "es": "Recibos de luz y gas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Electricity and gas rose in November, and such increases tend to pass into household bills.",
+      "why_es": "La luz y el gas subieron en noviembre, y esas alzas suelen llegar a los recibos de los hogares."
+     }
+    ]
+   },
+   "es": {
+    "title": "Credicorp Capital espera que BanRep suba la tasa 0,25 puntos tras inflación de 6,62 % en noviembre",
+    "summary": "Credicorp Capital espera que el Banco de la República suba su tasa Repo en 0,25 puntos porcentuales en la reunión de este mes. La inflación anual fue de 6,62 % en noviembre, frente a 6,29 % en octubre, según el DANE. Los precios subieron 0,37 % en el mes, por encima del 0,30 % que esperaba el consenso de analistas de Refinitiv y del 0,25 % que proyectaba Credicorp. La vivienda lideró el alza, con la electricidad en 4,01 % y el gas en 3,21 % en el mes, y Credicorp señala riesgos por el fenómeno de El Niño.",
+    "actors": [
+     {
+      "name": "Junta del Banco de la República",
+      "reason": "Discute si debe endurecer más su política, entre una inflación más alta y los riesgos de El Niño."
+     },
+     {
+      "name": "Hogares con créditos",
+      "reason": "Si el Banco sube su tasa, los créditos y las tarjetas suelen volverse más caros."
+     },
+     {
+      "name": "Ahorradores con CDT",
+      "reason": "Una tasa de referencia más alta suele subir lo que pagan los bancos por los depósitos a plazo."
+     },
+     {
+      "name": "Credicorp Capital",
+      "reason": "La firma dice que el dato de noviembre respalda su postura de cautela frente a los riesgos de inflación."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Junta del Banco de la República sobre la tasa Repo en su reunión de diciembre",
+      "note": "Revisar el comunicado del Banco tras la reunión para ver si la tasa subió y cuánto."
+     },
+     {
+      "text": "Inflación de diciembre frente al rango de cierre de año de Credicorp, entre 6,9 % y 7,0 %",
+      "note": "Comparar el dato de IPC de diciembre del DANE con ese rango."
+     },
+     {
+      "text": "Variación de los precios de electricidad y gas en los próximos reportes mensuales del IPC",
+      "note": "Revisar el rubro de vivienda en los boletines mensuales del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántos miembros de la Junta apoyan una alza de la tasa y cuántos prefieren dejarla igual?",
+     "¿Seguirán las alzas de electricidad y gas en los próximos meses?",
+     "¿Qué tan grande será el efecto de El Niño sobre los precios de alimentos y vivienda?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-colombia-s-cut-union-says-it-will-reject-a-2027-",
+   "title": "Colombia's CUT union says it will reject a 2027 minimum wage rise under 10%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/salario-minimo-2027-aumento-10-por-ciento-cut-nelson-alarcon-MH44619005"
+   },
+   "summary": "Nelson Alarcón, president of the CUT union federation, said on December 9 that the labor groups will not accept a minimum wage increase below 10% for 2027. He denied that the unions proposed a 38.5% rise and said no official figure has been presented. Annual inflation was 6.62% in November and productivity growth was 0.15%. Together they give a technical reference of about 6.77%, well under the 10% the unions defend.",
+   "actors": [
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "A rise near the unions' 10% floor would lift their pay more than the 6.77% technical reference, but the final figure is not set."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It has to negotiate between the unions' 10% floor and a technical reference of about 6.77%, and it has floated a change from a 'salario vital' to a 'salario solidario' that unions have not seen in writing."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source does not give their position, but a larger minimum wage rise would raise payroll costs for firms that pay it."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the unions present an official figure for the 2027 minimum wage increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check statements from the CUT, CGT and CTC and the Comando Nacional Unitario."
+    },
+    {
+     "text": "Whether the government presents a formal written proposal on a 'salario solidario'",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for a document, decree or announcement from the Labor Ministry or the presidency."
+    },
+    {
+     "text": "The final 2027 minimum wage increase compared with the unions' 10% floor",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official announcement with the 10% demand and the 6.77% technical reference."
+    }
+   ],
+   "unknowns": [
+    "What figure will the unions formally present?",
+    "What would a 'salario solidario' consist of, and how would it differ from the current model?",
+    "What position will employers and the government take in the talks?"
+   ],
+   "tags": [
+    "salario mínimo",
+    "Colombia",
+    "CUT",
+    "sindicatos",
+    "2027",
+    "inflación"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a larger minimum wage increase tends to raise pay for people who earn the minimum or close to it.",
+      "why_es": "Si pasa, un aumento mayor del salario mínimo suele subir el pago de quienes ganan el mínimo o cerca de él."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a big rise in wages tends to push some firms to raise prices to cover higher costs.",
+      "why_es": "Si pasa, un alza grande de salarios suele llevar a algunas empresas a subir precios para cubrir mayores costos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La CUT dice que no aceptará un alza del salario mínimo de 2027 inferior a 10 %",
+    "summary": "Nelson Alarcón, presidente de la CUT, dijo el 9 de diciembre que las centrales obreras no aceptarán un aumento del salario mínimo inferior a 10 % para 2027. Negó que los sindicatos hayan propuesto un alza de 38,5 % y dijo que no hay una cifra oficial presentada. La inflación anual fue 6,62 % en noviembre y la productividad creció 0,15 %. Juntas dan una referencia técnica cercana a 6,77 %, bastante por debajo del 10 % que defienden los sindicatos.",
+    "actors": [
+     {
+      "name": "Quienes ganan el salario mínimo",
+      "reason": "Un alza cercana al piso de 10 % de los sindicatos subiría su ingreso más que la referencia técnica de 6,77 %, pero la cifra final no está definida."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Debe negociar entre el piso de 10 % de los sindicatos y una referencia técnica de cerca de 6,77 %, y ha planteado pasar de un 'salario vital' a un 'salario solidario' que los sindicatos no conocen por escrito."
+     },
+     {
+      "name": "Empleadores",
+      "reason": "La fuente no da su posición, pero un alza mayor del salario mínimo subiría los costos de nómina de las empresas que lo pagan."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si los sindicatos presentan una cifra oficial para el aumento del salario mínimo de 2027",
+      "note": "Revisar los pronunciamientos de la CUT, la CGT, la CTC y el Comando Nacional Unitario."
+     },
+     {
+      "text": "Si el Gobierno presenta una propuesta formal por escrito sobre un 'salario solidario'",
+      "note": "Buscar un documento, decreto o anuncio del Ministerio de Trabajo o de la Presidencia."
+     },
+     {
+      "text": "El aumento final del salario mínimo de 2027 frente al piso de 10 % de los sindicatos",
+      "note": "Comparar el anuncio oficial con la exigencia de 10 % y la referencia técnica de 6,77 %."
+     }
+    ],
+    "unknowns": [
+     "¿Qué cifra presentarán formalmente los sindicatos?",
+     "¿En qué consistiría un 'salario solidario' y en qué se diferencia del modelo actual?",
+     "¿Qué posición tomarán los empleadores y el Gobierno en la negociación?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
+   "title": "The dollar opened at 3,502 pesos, 12 pesos above the official rate of 3,490 pesos",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-inicia-la-jornada-del-miercoles-9-de-diciembre-al-alza/202646/"
+   },
+   "summary": "The dollar opened on Wednesday, December 9 at 3,502 pesos. That is 12 pesos above the official rate for the day, the TRM, which the Superfinanciera set at 3,490 pesos. In the first minutes it reached a high of 3,508 pesos and a low of 3,490 pesos, with an average of 3,500 pesos. Worldwide, the dollar index, which compares the U.S. dollar with six other currencies, was down 0.18% at 70.905 units.",
+   "actors": [
+    {
+     "name": "Importers in Colombia",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar makes imported goods cost more in pesos, according to the source."
+    },
+    {
+     "name": "People and firms with debts or payments in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "When the dollar rises, each dollar owed takes more pesos to pay."
+    },
+    {
+     "name": "Colombian exporters and tourism businesses",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source says the dollar affects foreign trade and tourism but gives no detail on how."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar closes on December 9 compared with the 3,490 pesos official rate",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the closing price reported by Semana or the Superfinanciera."
+    },
+    {
+     "text": "Signals from the U.S. Federal Reserve on interest rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed statements and how the dollar index reacts."
+    },
+    {
+     "text": "Oil prices in the coming days",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare oil price reports with the daily dollar rate in pesos."
+    }
+   ],
+   "unknowns": [
+    "Where the dollar closed on December 9.",
+    "How much of the rise comes from local factors and how much from global ones.",
+    "What the next Fed decisions will be."
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "TRM",
+    "exchange rate",
+    "Colombia",
+    "Fed"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher opening price tends to make anything bought or owed in dollars cost more pesos.",
+      "why_es": "Una cotización de apertura más alta suele encarecer en pesos lo que se compra o se debe en dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the dollar rises, imported products tend to cost more in pesos at the store.",
+      "why_es": "Cuando sube el dólar, los productos importados suelen costar más pesos en las tiendas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió en 3.502 pesos, 12 pesos por encima de la tasa oficial de 3.490 pesos",
+    "summary": "El dólar abrió el miércoles 9 de diciembre en 3.502 pesos. Eso son 12 pesos más que la tasa oficial del día, la TRM, que la Superfinanciera fijó en 3.490 pesos. En los primeros minutos llegó a un máximo de 3.508 pesos y a un mínimo de 3.490 pesos, con un promedio de 3.500 pesos. En el mundo, el índice del dólar, que compara la moneda estadounidense con otras seis, bajaba 0,18 % hasta 70,905 unidades.",
+    "actors": [
+     {
+      "name": "Importadores en Colombia",
+      "reason": "Según la fuente, un dólar más alto encarece en pesos los productos importados."
+     },
+     {
+      "name": "Personas y empresas con deudas o pagos en dólares",
+      "reason": "Cuando el dólar sube, cada dólar que se debe cuesta más pesos."
+     },
+     {
+      "name": "Exportadores y negocios de turismo en Colombia",
+      "reason": "La fuente dice que el dólar afecta el comercio exterior y el turismo, pero no explica cómo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "En cuánto cierra el dólar el 9 de diciembre frente a la tasa oficial de 3.490 pesos",
+      "note": "Revisar el cierre que reporten Semana o la Superfinanciera."
+     },
+     {
+      "text": "Las señales de la Reserva Federal de Estados Unidos sobre las tasas de interés",
+      "note": "Revisar los mensajes de la Fed y la reacción del índice del dólar."
+     },
+     {
+      "text": "El precio del petróleo en los próximos días",
+      "note": "Comparar los reportes del petróleo con la cotización diaria del dólar en pesos."
+     }
+    ],
+    "unknowns": [
+     "En cuánto cerró el dólar el 9 de diciembre.",
+     "Cuánto de la subida se debe a factores locales y cuánto a globales.",
+     "Qué decidirá la Fed en sus próximas reuniones."
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 282,
-  "after_filter": 62,
+  "from_feeds": 283,
+  "after_filter": 64,
   "sample": [
-   "Federal Reserve expected to raise interest rates",
-   "Salario mínimo 2027: CUT se desmarca del aumento del 38,5%, pero insiste en que incremento",
-   "Precio del dólar hoy en Colombia: TRM y cotización en casas de cambio este 9 de diciembre ",
-   "Inflación en Colombia estaría lejos de su pico: Fenómeno de El Niño empujará con fuerza",
-   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
    "Fed weighs interest rate hike amid political pressures",
-   "El dólar cotiza $23 por encima de la TRM, a $3.513, mientras el mercado espera tasas de la",
+   "Estiman nueva alza de la tasa de interés del Banco de la República, tras aumento de la inf",
+   "“Absolutamente no”: CUT advierte que no aceptará un alza del salario mínimo inferior al 10",
+   "Dólar más caro; la moneda inicia la jornada del miércoles 9 de diciembre al alza",
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+   "How the Fed raising rates might affect the economy",
+   "El dólar cotiza $1,82 por debajo de la TRM, a $3.488, mientras el mercado espera tasas de ",
    "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
   ],
   "dropped": {
    "seen": 35,
-   "skip": 15,
+   "skip": 14,
    "no_topic": 148,
    "duplicate": 3
   },
@@ -2015,21 +2540,21 @@
    ],
    [
     "B",
-    0,
-    "Denarius Metals reportó avances operativos y financieros en el tercer "
+    2,
+    "Relevante | Grupo Argos avanza en escisión de Odinsa para tener propie"
    ],
    [
     "B",
     0,
-    "Biz Nation tiene una nueva country manager que busca ampliar el impact"
+    "SOAT de las motos en Colombia ya no saldrá más caro: De la Espriella a"
    ]
   ]
  },
  "this_run": [
-  "NPR Economy | Federal Reserve expected to raise interest rates",
-  "Portafolio | Salario mínimo 2027: CUT se desmarca del aumento del 38,5%, pero insiste en que incremento",
-  "Semana (economía) | Precio del dólar hoy en Colombia: TRM y cotización en casas de cambio este 9 de diciembre ",
-  "Valora Analitik | Inflación en Colombia estaría lejos de su pico: Fenómeno de El Niño empujará con fuerza"
+  "CBS MoneyWatch | Fed weighs interest rate hike amid political pressures",
+  "Portafolio | Estiman nueva alza de la tasa de interés del Banco de la República, tras aumento de la inf",
+  "El Colombiano (negocios) | “Absolutamente no”: CUT advierte que no aceptará un alza del salario mínimo inferior al 10",
+  "Semana (economía) | Dólar más caro; la moneda inicia la jornada del miércoles 9 de diciembre al alza"
  ],
  "duplicates_skipped": [
   {
@@ -2394,6 +2919,80 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-09T15:16:30.236940+00:00"
+  },
+  {
+   "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "title": "CBS News says the Fed is expected to raise interest rates to slow inflation",
+   "url": "https://www.cbsnews.com/video/fed-weighs-interest-rate-hike-amid-political-pressures/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T17:16:45.398540+00:00"
+  },
+  {
+   "id": "2026-12-09-credicorp-capital-expects-banrep-to-raise-its-ra",
+   "title": "Credicorp Capital expects BanRep to raise its rate by 0.25 points after inflation hit 6.62%",
+   "url": "https://www.portafolio.co/economia/gobierno/estiman-un-nuevo-aumento-de-la-tasa-de-interes-del-banco-de-la-republica-tras-aumento-de-la-inflacion-en-noviembre-507983",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'BanRep board' reason (EN: 'weighing higher inflation against El Niño risks'; ES: 'entre una inflación más alta y los riesgos de El Niño') presents El Niño risks as a counterweight to higher inflation. The source does not support that framing. It says the board debates tightening 'frente a los riesgos del fenómeno de El Niño', and it describes El Niño as an upside inflation risk to food and housing that strengthens the case for a hike. Suggested fix: 'It is debating whether further tightening is needed as El Niño adds upside risk to inflation.'",
+     "Minor Spanish wording: 'una alza' should be 'un alza' in the first Spanish unknown."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-colombia-s-cut-union-says-it-will-reject-a-2027-",
+   "title": "Colombia's CUT union says it will reject a 2027 minimum wage rise under 10%",
+   "url": "https://www.elcolombiano.com/negocios/salario-minimo-2027-aumento-10-por-ciento-cut-nelson-alarcon-MH44619005",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The meaning move 'Jobs and raises' / 'Empleo y salarios' has dir +1 and good +1. That says a larger minimum wage rise pushes jobs up. Standard textbook economics says a large minimum wage increase tends to raise pay for covered workers but can reduce or slow hiring, especially for low-wage and formal jobs. The 'why' text only supports higher pay, so the label should be limited to wages/raises, or the employment effect should be shown as negative or ambiguous.",
+     "The Colombian government's impact is given as 'mixed', but the source says nothing about how the outcome affects the government. The reason only describes its negotiating position, so the impact rating is unsupported and should be 'undetermined'.",
+     "The government actor's reason says it 'has to negotiate between the unions' 10% floor and a technical reference of about 6.77%'. The 6.77% is the newspaper's own sum of inflation and productivity, not a government position or a stated negotiating bound. The draft presents it as one side of the government's negotiation, which the source does not support.",
+     "'It has floated a change from a salario vital to a salario solidario' is stated more firmly than the source. The source speaks of 'la posibilidad de que el Gobierno plantee' the change and cites only a remark by President De la Espriella at a cajas de compensación event, with no formal proposal. The source names President De la Espriella, so the attribution could be made precise.",
+     "Category 'Macro data' is a weak fit: this is a union statement on wage negotiations, not a data release. The inflation and productivity figures are only background."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
+   "title": "The dollar opened at 3,502 pesos, 12 pesos above the official rate of 3,490 pesos",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-inicia-la-jornada-del-miercoles-9-de-diciembre-al-alza/202646/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the summary places the 3,490 low 'in the first minutes'. The source ties only the 3,508 high to the first minutes and calls 3,490 the low 'so far' ('hasta ahora'). Suggested wording: 'so far, a low of 3,490 pesos'.",
+     "Minor: the category 'Other' is vague for an exchange-rate story. A currency or markets category would fit better if one exists."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T17:17:02.335115+00:00"
   }
  ],
  "lifecycle": {
@@ -2403,13 +3002,13 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+   "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
    "events": [
     "fed_hike"
    ],
    "rounds": [
     {
-     "claims": 19,
+     "claims": 17,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -2417,11 +3016,11 @@
    "result": "published"
   },
   {
-   "id": "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s",
+   "id": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
    "events": [],
    "rounds": [
     {
-     "claims": 19,
+     "claims": 16,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -2431,7 +3030,7 @@
  ],
  "budget": {
   "calls": {
-   "draft": 7,
+   "draft": 6,
    "review": 6
   },
   "limits": {

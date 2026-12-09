@@ -46,3 +46,61 @@ NPR reports that the Federal Reserve is expected to raise interest rates on Wedn
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above--es.png
+
+El dólar abrió en 3.502 pesos, 12 pesos por encima de la tasa oficial de 3.490 pesos
+
+El dólar abrió el miércoles 9 de diciembre en 3.502 pesos.
+
+Qué significa para ti:
+↑ El dólar en pesos (malo para ti)
+↑ Precios de productos importados (malo para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above--en.png
+
+The dollar opened at 3,502 pesos, 12 pesos above the official rate of 3,490 pesos
+
+The dollar opened on Wednesday, December 9 at 3,502 pesos.
+
+What it means for you:
+↑ The dollar in pesos (bad for you)
+↑ Prices of imported goods (bad for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter-es.png
+
+Se espera que la Fed suba las tasas de interés para frenar la inflación, según CBS News
+
+CBS News dice que se espera que la Reserva Federal suba las tasas de interés para tratar de controlar la inflación.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que pagan las cuentas de ahorro (bueno para ti)
+↓ Precios en las tiendas (bueno para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter-en.png
+
+CBS News says the Fed is expected to raise interest rates to slow inflation
+
+CBS News says the Federal Reserve is expected to raise interest rates to try to get inflation under control.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What savings accounts pay (good for you)
+↓ Prices at the store (good for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter/?de=ig
+
+Not investment advice. #markets #investing #economy
+

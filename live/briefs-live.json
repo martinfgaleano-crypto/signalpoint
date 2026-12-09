@@ -1,6 +1,253 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
+   "title": "The dollar opened at 3,502 pesos, 12 pesos above the official rate of 3,490 pesos",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-inicia-la-jornada-del-miercoles-9-de-diciembre-al-alza/202646/"
+   },
+   "summary": "The dollar opened on Wednesday, December 9 at 3,502 pesos. That is 12 pesos above the official rate for the day, the TRM, which the Superfinanciera set at 3,490 pesos. In the first minutes it reached a high of 3,508 pesos and a low of 3,490 pesos, with an average of 3,500 pesos. Worldwide, the dollar index, which compares the U.S. dollar with six other currencies, was down 0.18% at 70.905 units.",
+   "actors": [
+    {
+     "name": "Importers in Colombia",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar makes imported goods cost more in pesos, according to the source."
+    },
+    {
+     "name": "People and firms with debts or payments in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "When the dollar rises, each dollar owed takes more pesos to pay."
+    },
+    {
+     "name": "Colombian exporters and tourism businesses",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source says the dollar affects foreign trade and tourism but gives no detail on how."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar closes on December 9 compared with the 3,490 pesos official rate",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the closing price reported by Semana or the Superfinanciera."
+    },
+    {
+     "text": "Signals from the U.S. Federal Reserve on interest rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed statements and how the dollar index reacts."
+    },
+    {
+     "text": "Oil prices in the coming days",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare oil price reports with the daily dollar rate in pesos."
+    }
+   ],
+   "unknowns": [
+    "Where the dollar closed on December 9.",
+    "How much of the rise comes from local factors and how much from global ones.",
+    "What the next Fed decisions will be."
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "TRM",
+    "exchange rate",
+    "Colombia",
+    "Fed"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher opening price tends to make anything bought or owed in dollars cost more pesos.",
+      "why_es": "Una cotización de apertura más alta suele encarecer en pesos lo que se compra o se debe en dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the dollar rises, imported products tend to cost more in pesos at the store.",
+      "why_es": "Cuando sube el dólar, los productos importados suelen costar más pesos en las tiendas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió en 3.502 pesos, 12 pesos por encima de la tasa oficial de 3.490 pesos",
+    "summary": "El dólar abrió el miércoles 9 de diciembre en 3.502 pesos. Eso son 12 pesos más que la tasa oficial del día, la TRM, que la Superfinanciera fijó en 3.490 pesos. En los primeros minutos llegó a un máximo de 3.508 pesos y a un mínimo de 3.490 pesos, con un promedio de 3.500 pesos. En el mundo, el índice del dólar, que compara la moneda estadounidense con otras seis, bajaba 0,18 % hasta 70,905 unidades.",
+    "actors": [
+     {
+      "name": "Importadores en Colombia",
+      "reason": "Según la fuente, un dólar más alto encarece en pesos los productos importados."
+     },
+     {
+      "name": "Personas y empresas con deudas o pagos en dólares",
+      "reason": "Cuando el dólar sube, cada dólar que se debe cuesta más pesos."
+     },
+     {
+      "name": "Exportadores y negocios de turismo en Colombia",
+      "reason": "La fuente dice que el dólar afecta el comercio exterior y el turismo, pero no explica cómo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "En cuánto cierra el dólar el 9 de diciembre frente a la tasa oficial de 3.490 pesos",
+      "note": "Revisar el cierre que reporten Semana o la Superfinanciera."
+     },
+     {
+      "text": "Las señales de la Reserva Federal de Estados Unidos sobre las tasas de interés",
+      "note": "Revisar los mensajes de la Fed y la reacción del índice del dólar."
+     },
+     {
+      "text": "El precio del petróleo en los próximos días",
+      "note": "Comparar los reportes del petróleo con la cotización diaria del dólar en pesos."
+     }
+    ],
+    "unknowns": [
+     "En cuánto cerró el dólar el 9 de diciembre.",
+     "Cuánto de la subida se debe a factores locales y cuánto a globales.",
+     "Qué decidirá la Fed en sus próximas reuniones."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "title": "CBS News says the Fed is expected to raise interest rates to slow inflation",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/video/fed-weighs-interest-rate-hike-amid-political-pressures/"
+   },
+   "summary": "CBS News says the Federal Reserve is expected to raise interest rates to try to get inflation under control. The report is a short video segment, with Kelly O'Grady explaining the move. The text does not give the size of the increase, the date of the decision or any inflation figures. The headline also mentions political pressures, but the text does not say what they are.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It would be raising rates to bring inflation down, and the source does not say how much or when."
+    },
+    {
+     "name": "US households with loans or credit card debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher Fed rates tend to make borrowing more expensive."
+    },
+    {
+     "name": "US savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher Fed rates tend to raise what savings accounts and similar products pay."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed announces a rate increase and how large it is",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Reserve's official statement after its next policy meeting."
+    },
+    {
+     "text": "Whether US inflation slows after any rate increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next monthly CPI releases from the Bureau of Labor Statistics."
+    }
+   ],
+   "unknowns": [
+    "How large the expected rate increase is and when the Fed will decide",
+    "What the political pressures mentioned in the headline are",
+    "How much inflation is above the Fed's goal"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a higher Fed rate tends to make loans and credit cards more expensive.",
+      "why_es": "Si pasa, una tasa más alta de la Fed suele encarecer los préstamos y las tarjetas de crédito."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que pagan las cuentas de ahorro",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, banks tend to pay more on savings when the Fed rate rises.",
+      "why_es": "Si pasa, los bancos suelen pagar más por los ahorros cuando sube la tasa de la Fed."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en las tiendas",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If it happens, higher rates tend to cool spending and slow the rise in prices.",
+      "why_es": "Si pasa, tasas más altas suelen enfriar el gasto y frenar el aumento de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Se espera que la Fed suba las tasas de interés para frenar la inflación, según CBS News",
+    "summary": "CBS News dice que se espera que la Reserva Federal suba las tasas de interés para tratar de controlar la inflación. El reporte es un segmento corto en video, en el que Kelly O'Grady explica la medida. El texto no da el tamaño del aumento, la fecha de la decisión ni cifras de inflación. El titular también habla de presiones políticas, pero el texto no dice cuáles son.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Estaría subiendo las tasas para bajar la inflación, y la fuente no dice cuánto ni cuándo."
+     },
+     {
+      "name": "Hogares de EE. UU. con préstamos o deudas de tarjeta",
+      "reason": "Tasas más altas de la Fed suelen encarecer el crédito."
+     },
+     {
+      "name": "Ahorradores de EE. UU.",
+      "reason": "Tasas más altas de la Fed suelen subir lo que pagan las cuentas de ahorro y productos similares."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed anuncia un aumento de tasas y de qué tamaño",
+      "note": "Revisar el comunicado oficial de la Reserva Federal después de su próxima reunión de política monetaria."
+     },
+     {
+      "text": "Si la inflación en EE. UU. baja después de un eventual aumento de tasas",
+      "note": "Comparar las próximas publicaciones mensuales del IPC de la Oficina de Estadísticas Laborales."
+     }
+    ],
+    "unknowns": [
+     "De qué tamaño sería el aumento esperado y cuándo decidirá la Fed",
+     "Cuáles son las presiones políticas que menciona el titular",
+     "Cuánto está la inflación por encima de la meta de la Fed"
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s",
    "title": "BBVA Research expects El Niño to push Colombia's inflation to about 7.35% by April 2027",
    "category": "Macro data",
@@ -4205,221 +4452,9 @@
      "Qué tamaño y calendario definitivos tendrá la venta, dada la referencia del CEO al cierre del primer trimestre de 2027."
     ]
    }
-  },
-  {
-   "id": "2026-11-15-procafecol-juan-valdez-reports-cop-722-592-milli",
-   "title": "Procafecol (Juan Valdez) reports COP 722,592 million in nine-month revenue, up 13%",
-   "category": "Earnings",
-   "region": "Colombia",
-   "eventDate": "2026-11-15",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/juan-valdez-supero-los-722-000-millones-en-ingresos-crecimiento-fue-del-13-y-se-viene-apertura-de-tiendas/"
-   },
-   "summary": "Procafecol, which operates the Juan Valdez brand, reported operating revenue of COP 722,592 million for January-September 2026, up 13% from the same period of 2025. Operating profit was COP 40,741 million and net income was COP 6,023 million, with results affected by higher coffee costs, the stronger Colombian peso and the minimum wage increase. Sales outside Colombia totaled US$40.5 million, up 29%, or COP 141,065 million in local currency, up 9.1%. The company had 690 stores at the end of September (371 in Colombia and 319 abroad) and expects to reach 700 soon.",
-   "actors": [
-    {
-     "name": "Procafecol (Juan Valdez)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Revenue grew 13%, but higher coffee costs, the stronger peso and the minimum wage increase weighed on results, leaving net income at COP 6,023 million."
-    },
-    {
-     "name": "Fondo Nacional del Café",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Royalties transferred to the fund exceeded COP 43,775 million, growing more than 16%, according to the report."
-    },
-    {
-     "name": "Loblaw and Metro (Canada)",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "They are named as commercial partners in Juan Valdez's start of operations in Canada, but the source gives no financial terms."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether Juan Valdez reaches 700 stores, as the company projected.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the next Procafecol results release or company statements for the store count."
-    },
-    {
-     "text": "Whether international sales keep growing in the coming reporting periods.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare future Procafecol results with the US$40.5 million reported for the first nine months of 2026."
-    },
-    {
-     "text": "Whether coffee costs, the peso and wage costs keep pressuring margins.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review operating and net profit in the next results against COP 40,741 million and COP 6,023 million."
-    }
-   ],
-   "unknowns": [
-    "How net and operating profit compare with the same period of 2025, which the source does not state.",
-    "How large the Canadian operation is and what the terms of the Loblaw and Metro agreements are.",
-    "When exactly the 700-store target will be reached."
-   ],
-   "tags": [
-    "Juan Valdez",
-    "Procafecol",
-    "Colombia",
-    "coffee",
-    "earnings",
-    "retail"
-   ],
-   "es": {
-    "title": "Procafecol (Juan Valdez) reporta ingresos por $722.592 millones en nueve meses, un 13 % más",
-    "summary": "Procafecol, operadora de la marca Juan Valdez, registró ingresos operacionales por $722.592 millones entre enero y septiembre de 2026, un 13 % más que en el mismo periodo de 2025. La utilidad operacional fue de $40.741 millones y la ganancia neta de $6.023 millones, con resultados afectados por el alza en los costos del café, la apreciación del peso y el aumento del salario mínimo. Las ventas fuera de Colombia sumaron US$40,5 millones, un 29 % más, o $141.065 millones en moneda local, con alza del 9,1 %. A cierre de septiembre tenía 690 tiendas (371 en Colombia y 319 en el exterior) y espera llegar pronto a 700.",
-    "actors": [
-     {
-      "name": "Procafecol (Juan Valdez)",
-      "reason": "Los ingresos crecieron 13 %, pero el alza en los costos del café, la apreciación del peso y el aumento del salario mínimo pesaron sobre los resultados, y la ganancia neta quedó en $6.023 millones."
-     },
-     {
-      "name": "Fondo Nacional del Café",
-      "reason": "Las regalías transferidas al fondo superaron los $43.775 millones, con un crecimiento superior al 16 %, según el reporte."
-     },
-     {
-      "name": "Loblaw y Metro (Canadá)",
-      "reason": "Se mencionan como aliados comerciales en el inicio de operaciones de Juan Valdez en Canadá, pero la fuente no da condiciones financieras."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si Juan Valdez llega a las 700 tiendas, como proyectó la compañía.",
-      "note": "Revisar el próximo reporte de resultados de Procafecol o sus comunicados para ver el número de tiendas."
-     },
-     {
-      "text": "Si las ventas internacionales siguen creciendo en los próximos periodos reportados.",
-      "note": "Comparar los próximos resultados de Procafecol con los US$40,5 millones de los primeros nueve meses de 2026."
-     },
-     {
-      "text": "Si los costos del café, el peso y los costos salariales siguen presionando los márgenes.",
-      "note": "Revisar la utilidad operacional y la neta del próximo reporte frente a $40.741 millones y $6.023 millones."
-     }
-    ],
-    "unknowns": [
-     "Cómo se comparan la utilidad neta y la operacional con las del mismo periodo de 2025, que la fuente no indica.",
-     "Qué tamaño tiene la operación en Canadá y cuáles son las condiciones de los acuerdos con Loblaw y Metro.",
-     "Cuándo se alcanzará exactamente la meta de 700 tiendas."
-    ]
-   }
-  },
-  {
-   "id": "2026-11-17-colombia-s-2027-minimum-wage-talks-workers-propo",
-   "title": "Colombia's 2027 minimum wage talks: workers propose 38% rise, some business groups cap at 9%",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-11-17",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/la-variable-clave-que-pediran-tener-en-la-definicion-del-salario-minimo-en-colombia-del-2027/"
-   },
-   "summary": "Valora Analitik reports that the definition of Colombia's 2027 minimum wage is expected to begin in the coming days, with the Government expected to formally convene workers and employers. Part of the workers propose a 38% increase, citing food-driven inflation, while some employers propose a 9% ceiling, arguing the adjustment should not exceed inflation plus labor productivity change per DANE figures. Employers also stress protecting employment levels, and DANE reports reflect concern over falling formal employment and rising self-employment.",
-   "actors": [
-    {
-     "name": "Formal-sector workers",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The size of the adjustment will determine real income for minimum-wage earners, and the gap between proposals is large."
-    },
-    {
-     "name": "Employers / businesses",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "A higher adjustment would raise labor costs, while employers argue for a cap tied to inflation and productivity."
-    },
-    {
-     "name": "Ministry of Labor (Government)",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It is expected to convene the parties and seek a decision based on agreement between them."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Formal convening of workers and employers by the Government to start the minimum wage negotiation",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check announcements from the Ministry of Labor and national press."
-    },
-    {
-     "text": "Whether the parties reach a consensus on the 2027 adjustment or the decision is made without agreement",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the official decision announcement and the resulting decree."
-    },
-    {
-     "text": "Latest DANE data on inflation, productivity and formal employment used as reference in the talks",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review DANE releases and how the parties cite them."
-    }
-   ],
-   "unknowns": [
-    "What final percentage increase will be set for 2027?",
-    "Will the negotiation reach a consensus between workers and employers?",
-    "How will the proposals weigh inflation, productivity and employment protection?"
-   ],
-   "tags": [
-    "Colombia",
-    "minimum wage",
-    "2027",
-    "DANE",
-    "inflation",
-    "employment"
-   ],
-   "es": {
-    "title": "Salario mínimo 2027 en Colombia: trabajadores proponen alza de 38 % y algunos empresarios un tope de 9 %",
-    "summary": "Valora Analitik informa que la definición del salario mínimo de Colombia para 2027 comenzaría en los próximos días, y que se espera que el Gobierno convoque formalmente a trabajadores y empresarios. Una parte de los trabajadores propone un aumento de 38 %, con base en la inflación impulsada por los alimentos, mientras que algunos empresarios plantean un tope de 9 %, al argumentar que el ajuste no debe superar la inflación más la variación de la productividad laboral según cifras del DANE. Los empresarios también destacan la necesidad de proteger el empleo, y los informes del DANE reflejan preocupación por la caída del empleo formal y el aumento del trabajo independiente.",
-    "actors": [
-     {
-      "name": "Trabajadores del sector formal",
-      "reason": "El tamaño del ajuste determinará el ingreso real de quienes devengan el mínimo, y la brecha entre las propuestas es grande."
-     },
-     {
-      "name": "Empresarios / empresas",
-      "reason": "Un ajuste mayor elevaría los costos laborales, mientras que los empresarios piden un tope ligado a la inflación y la productividad."
-     },
-     {
-      "name": "Ministerio del Trabajo (Gobierno)",
-      "reason": "Se espera que convoque a las partes y busque una decisión a partir de la concertación entre ellas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Convocatoria formal del Gobierno a trabajadores y empresarios para iniciar la negociación del salario mínimo",
-      "note": "Revisar anuncios del Ministerio del Trabajo y la prensa nacional."
-     },
-     {
-      "text": "Si las partes llegan a un consenso sobre el ajuste de 2027 o si la decisión se toma sin acuerdo",
-      "note": "Revisar el anuncio oficial de la decisión y el decreto resultante."
-     },
-     {
-      "text": "Últimos datos del DANE sobre inflación, productividad y empleo formal usados como referencia en la negociación",
-      "note": "Consultar las publicaciones del DANE y cómo las citan las partes."
-     }
-    ],
-    "unknowns": [
-     "¿Qué porcentaje final de aumento se fijará para 2027?",
-     "¿Habrá consenso entre trabajadores y empresarios en la negociación?",
-     "¿Cómo se ponderarán en las propuestas la inflación, la productividad y la protección del empleo?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-09T15:16:30.617874+00:00",
+ "updatedAt": "2026-12-09T17:17:02.648288+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4730,30 +4765,6 @@
     ]
    }
   },
-  "2026-11-15-procafecol-juan-valdez-reports-cop-722-592-milli": {
-   "tease": "Procafecol reported revenue of COP 722,592 million for January-September 2026, up 13%. Operating profit was COP 40,741 million and net income was COP 6,023 million, after higher coffee costs, the stronger peso and the minimum wage increase. Net income looks small next to revenue. The source gives no prior-year profit, so it is unclear whether earnings improved.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If coffee costs, the stronger peso and wage costs keep rising, margins tend to stay under pressure even while sales grow. If international sales, up 29% to US$40.5 million, keep expanding and the peso stops strengthening, foreign revenue tends to count for more in local currency. If new stores add costs before sales, profit may lag."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 34,
-   "es": {
-    "tease": "Procafecol reportó ingresos por $722.592 millones entre enero y septiembre de 2026, un 13 % más. La utilidad operacional fue de $40.741 millones y la ganancia neta de $6.023 millones, tras el alza en los costos del café, la apreciación del peso y el aumento del salario mínimo. La utilidad neta se ve pequeña frente a los ingresos. La fuente no da la utilidad del año anterior, así que no es claro si mejoró.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si los costos del café, la apreciación del peso y los costos salariales siguen subiendo, los márgenes tienden a seguir presionados aunque las ventas crezcan. Si las ventas internacionales, que subieron 29 % a US$40,5 millones, siguen creciendo y el peso deja de apreciarse, los ingresos del exterior tienden a pesar más en moneda local. Si las tiendas nuevas generan costos antes que ventas, la utilidad podría rezagarse."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so": {
    "tease": "Campos argues the recent dollar jump above COP 3,600 comes from a global oil shock, not from local events. In his view, oil prices doubling lifted US inflation to 4% and pushed the Fed to resume rate hikes. He calls this dollar strength temporary, with the peso trending back toward COP 3,000-3,200. It is one analyst's view, not a settled forecast.",
    "first": {
@@ -4784,30 +4795,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si se aprueba al menos el 70 % de la reforma tributaria, entonces, según Campos, el dólar tiende a tocar techo cerca de $3.700-$3.800 y luego a bajar. Si el proyecto fracasa, dice que podría ir hacia $4.300, $4.500 o incluso $5.500. El pasado es mixto: en 15 de 41 alzas previas de la Fed, el dólar en pesos estaba más alto 20 días hábiles después, lo que puede ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-17-colombia-s-2027-minimum-wage-talks-workers-propo": {
-   "tease": "The 2027 minimum wage talks are about to begin, and the opening positions are far apart. Part of the workers ask for a 38% rise, citing food-driven inflation, while some employers want a 9% ceiling tied to inflation plus labor productivity. The final adjustment will shape real income for minimum-wage earners and labor costs for firms.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the final adjustment ends up closer to the workers' proposal, minimum-wage earners tend to get more protection against food-driven inflation, while employers face higher labor costs and more pressure on hiring. If it ends up closer to the 9% ceiling, cost pressure on firms tends to be smaller, but workers' purchasing power then depends on how inflation behaves."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 14,
-   "es": {
-    "tease": "La negociación del salario mínimo de 2027 está por comenzar y las posiciones iniciales están muy distantes. Una parte de los trabajadores pide un alza de 38 %, por la inflación impulsada por los alimentos, mientras que algunos empresarios plantean un tope de 9 %, ligado a la inflación más la productividad laboral. El ajuste final marcará el ingreso real de quienes devengan el mínimo y los costos laborales de las empresas.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el ajuste final queda más cerca de la propuesta de los trabajadores, quienes devengan el mínimo tienden a tener más protección frente a la inflación de alimentos, pero los empresarios enfrentarían mayores costos laborales y más presión sobre la contratación. Si queda más cerca del tope de 9 %, la presión de costos sobre las empresas tiende a ser menor, aunque el poder de compra de los trabajadores dependerá de cómo se comporte la inflación."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5446,6 +5433,61 @@
     "first": {
      "h": "Escenarios",
      "p": "Si El Niño sigue fuerte hasta el segundo trimestre de 2027, la inflación tiende a seguir el camino de BBVA, con un máximo cerca de 7,35 %. Si el choque del clima se disipa, el pronóstico la baja a 5,4 % a fin de 2027 y a 4,1 % en 2028. Si los precios suben más rápido de lo previsto, BanRep tiende a esperar más para recortar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter": {
+   "tease": "CBS News says the Fed is expected to raise interest rates to get inflation under control. The source gives no size for the increase, no decision date and no inflation figures. If it happens, loans and credit cards tend to cost more. Savings accounts tend to pay more. Store prices tend to rise more slowly.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the Fed raises rates and spending cools, then price increases tend to slow over time. If inflation stays hot, the Fed may keep pushing. For Colombia, the past is mixed. In 15 of 41 past hikes, the dollar in pesos was higher 20 trading days later (37%), with a median move of 0.69% down. That could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    }
+   ],
+   "checked": 17,
+   "es": {
+    "tease": "CBS News dice que se espera que la Fed suba las tasas de interés para controlar la inflación. La fuente no da el tamaño del aumento, la fecha de la decisión ni cifras de inflación. Si pasa, los préstamos y las tarjetas suelen salir más caros. Las cuentas de ahorro suelen pagar más. Los precios suelen subir más despacio.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la Fed sube las tasas y el gasto se enfría, el aumento de los precios suele frenarse con el tiempo. Si la inflación sigue alta, la Fed podría seguir subiendo. Para Colombia, el pasado es mixto. En 15 de 41 alzas anteriores, el dólar en pesos estaba más alto 20 días hábiles después (37 %), con una mediana de 0,69 % a la baja. Podría ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-": {
+   "tease": "The dollar opened at 3,502 pesos, 12 above the official rate of 3,490. Early on it touched 3,508 and 3,490, so the day looked jumpy. Abroad, the dollar index slipped 0.18% to 70.905. That means the local price and the global dollar were pulling in different directions at the open.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the dollar stays near 3,500 through the day, imports and dollar debts tend to stay a bit pricier in pesos. If it slides back toward 3,490, that pressure tends to ease. If oil or Fed signals shift, the peso could move either way, and the source does not say which factor would lead."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 16,
+   "es": {
+    "tease": "El dólar abrió en 3.502 pesos, 12 por encima de la tasa oficial de 3.490. En los primeros minutos tocó 3.508 y 3.490, así que la jornada arrancó movida. Afuera, el índice del dólar bajaba 0,18 % hasta 70,905 unidades. Es decir, el precio local y el dólar global iban en direcciones distintas en la apertura.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el dólar se queda cerca de 3.500 durante el día, las importaciones y las deudas en dólares suelen seguir un poco más caras en pesos. Si baja de nuevo hacia 3.490, esa presión tiende a aliviarse. Si cambian el petróleo o las señales de la Fed, el peso podría moverse para cualquier lado, y la fuente no dice cuál factor pesaría más."
     },
     "parts": [
      "Quién lo siente primero",
