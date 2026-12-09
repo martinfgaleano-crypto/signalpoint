@@ -6,5 +6,19 @@
   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
   "reason": "Same source as a brief that was already withdrawn (2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-): one source, one brief.",
   "reason_es": "Misma fuente que una nota que ya se había retirado (2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-): una fuente, una nota."
+ },
+ {
+  "id": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
+  "date": "2026-12-09",
+  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+  "reason": "Duplicate: the same event as brief 2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-, which stays published (same distinctive figure (3.8)).",
+  "reason_es": "Duplicada: el mismo hecho que la nota 2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-, que sigue publicada (misma cifra (3.8))."
+ },
+ {
+  "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+  "date": "2026-12-09",
+  "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937",
+  "reason": "Duplicate: the same event as brief 2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem, which stays published (same distinctive figure (6.62)).",
+  "reason_es": "Duplicada: el mismo hecho que la nota 2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem, que sigue publicada (misma cifra (6.62))."
  }
 ]

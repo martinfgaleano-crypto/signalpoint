@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-09T14:31:00.675839+00:00",
+ "generatedAt": "2026-12-09T14:41:01.983877+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
   "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-09 14:00:00)",
-  "Portafolio": "10 (first date: 2026-12-09T09:00:00-05:00)",
+  "Valora Analitik": "50 (first date: 2026-12-09 14:35:01)",
+  "Portafolio": "10 (first date: 2026-12-09T09:20:00-05:00)",
   "La República": "60 (first date: Wed, 09 Dec 2026 14:07:24 +0000)",
-  "Bloomberg Línea": "18 (first date: Wed, 09 Dec 2026 13:49:59 +0000)",
+  "Bloomberg Línea": "19 (first date: Wed, 09 Dec 2026 14:35:30 +0000)",
   "Bloomberg Línea (economía)": "13 (first date: Sat, 06 Jun 2026 10:00:00 +0000)",
-  "Semana (economía)": "33 (first date: Wed, 09 Dec 2026 14:14:38 +0000)",
+  "Semana (economía)": "34 (first date: Wed, 09 Dec 2026 14:35:57 +0000)",
   "El Colombiano (negocios)": "23 (first date: Wed, 09 Dec 2026 13:37:00 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Tue, 08 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "7 (first date: Wed, 09 Dec 2026 13:05:01 GMT)",
-  "CNBC Finance": "6 (first date: Wed, 09 Dec 2026 12:26:13 GMT)",
+  "CNBC Finance": "6 (first date: Wed, 09 Dec 2026 14:35:28 GMT)",
   "NPR Business": "10 (first date: Wed, 09 Dec 2026 05:00:00 -0500)",
   "NPR Economy": "4 (first date: Wed, 09 Dec 2026 04:41:04 -0500)",
   "PBS NewsHour (economy)": "5 (first date: Wed, 09 Dec 2026 08:57:09 -0500)",
   "CBS MoneyWatch": "18 (first date: Wed, 09 Dec 2026 09:21:43 -0500)",
-  "The Guardian (US business)": "11 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
+  "The Guardian (US business)": "10 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
  },
  "briefs": [
   {
@@ -1034,27 +1034,459 @@
      "¿Qué pasa si no hay acuerdo el 15 de diciembre?"
     ]
    }
+  },
+  {
+   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "title": "Trump urges the Fed to cut interest rates as it is expected to raise them",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/"
+   },
+   "summary": "President Trump wrote on Dec. 8 that the United States should pay the lowest interest rate of any country in the world. His aide Natalie Harp also emailed members of the Fed's Board of Governors to ask for cuts. The Fed is widely expected to raise its main rate by 0.25 percentage points on Wednesday, to a range of 4% to 4.25%. US inflation has risen from a 2.4% annual pace in January to 3.7% in September, and the Fed's goal is 2%.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It faces public pressure to cut rates while it is expected to raise them to slow inflation."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A rate hike would go against the president's demand for lower borrowing costs."
+    },
+    {
+     "name": "US borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A rate hike tends to make loans and credit more expensive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed raises its main rate by 0.25 percentage points to a range of 4% to 4.25%",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement after its meeting on Wednesday."
+    },
+    {
+     "text": "Whether the Fed signals another rate hike in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the Fed's statement and economists' comments after the decision."
+    },
+    {
+     "text": "Whether the White House or Trump respond publicly to the decision",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Trump's posts and White House statements."
+    }
+   ],
+   "unknowns": [
+    "Did any Fed governor reply to the emails sent by Trump's aide?",
+    "Will the Fed vote be unanimous?",
+    "How much will inflation have to fall before the Fed stops raising rates?"
+   ],
+   "tags": [
+    "Fed",
+    "Trump",
+    "interest rates",
+    "inflation",
+    "US"
+   ],
+   "es": {
+    "title": "Trump pide a la Fed bajar las tasas de interés, pero se espera que las suba este miércoles",
+    "summary": "El presidente Trump escribió el 8 de diciembre que Estados Unidos debería pagar la tasa de interés más baja del mundo. Su asesora Natalie Harp también envió correos a miembros de la Junta de Gobernadores de la Fed para pedir recortes. Se espera de forma generalizada que la Fed suba su tasa principal en 0,25 puntos porcentuales este miércoles, a un rango de 4 % a 4,25 %. La inflación en Estados Unidos pasó de un ritmo anual de 2,4 % en enero a 3,7 % en septiembre, y la meta de la Fed es 2 %.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Recibe presión pública para bajar las tasas cuando se espera que las suba para frenar la inflación."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "Una subida de tasas iría en contra de lo que pide el presidente, que es un crédito más barato."
+     },
+     {
+      "name": "Personas y empresas con deudas en Estados Unidos",
+      "reason": "Una subida de tasas suele encarecer los préstamos y el crédito."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed sube su tasa principal en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %",
+      "note": "Revisar el anuncio de la Fed después de su reunión del miércoles."
+     },
+     {
+      "text": "Si la Fed anuncia otra subida de tasas a comienzos de 2027",
+      "note": "Leer el comunicado de la Fed y los comentarios de economistas tras la decisión."
+     },
+     {
+      "text": "Si la Casa Blanca o Trump responden públicamente a la decisión",
+      "note": "Revisar las publicaciones de Trump y los comunicados de la Casa Blanca."
+     }
+    ],
+    "unknowns": [
+     "¿Respondió algún gobernador de la Fed a los correos de la asesora de Trump?",
+     "¿La votación de la Fed será unánime?",
+     "¿Cuánto tendrá que bajar la inflación para que la Fed deje de subir las tasas?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-in-colombia-home-rent-increases-start-at-contrac",
+   "title": "In Colombia, home rent increases start at contract renewal, not in January, Valora Analitik reports",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/aumento-del-canon-de-arriendo-en-colombia-en-2027-no-se-aplica-desde-enero-esto-debe-tenerse-en-cuenta/"
+   },
+   "summary": "Valora Analitik explains that under Colombian law, rent on homes can only go up when the contract is renewed. If a lease began in April, the increase applies from April, not from January. The increase must match the previous year's inflation (CPI) as reported by DANE. The article says landlords who charge more face large fines.",
+   "actors": [
+    {
+     "name": "Tenants of homes",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their rent can rise only at renewal and only up to the previous year's inflation, and they can leave without paying penalties if the landlord breaks the rules."
+    },
+    {
+     "name": "Landlords",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They cannot raise rent above CPI and face fines if they do, and must respect renewal dates."
+    },
+    {
+     "name": "DANE",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its CPI figure sets the ceiling for rent increases, but the article gives no number for 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DANE publishes the 2026 annual CPI figure that will cap rent increases in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's inflation release for the full-year 2026 figure."
+    },
+    {
+     "text": "Reports on which cities see the biggest rent increases, such as Armenia, Bucaramanga and Medellín",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Valora Analitik and DANE coverage of rent trends by city."
+    }
+   ],
+   "unknowns": [
+    "What is the exact size of the fines for landlords who raise rent above CPI?",
+    "What will the 2026 inflation figure be, and so how much can rent rise in 2027?",
+    "What compensation must either side pay if notice of ending a lease is late?"
+   ],
+   "tags": [
+    "rent",
+    "Colombia",
+    "CPI",
+    "DANE",
+    "housing",
+    "regulation"
+   ],
+   "es": {
+    "title": "En Colombia, el arriendo de vivienda sube al renovar el contrato y no en enero, informa Valora Analitik",
+    "summary": "Valora Analitik explica que, según la ley colombiana, el arriendo de una vivienda solo puede subir cuando se renueva el contrato. Si el contrato empezó en abril, el aumento se cobra desde abril y no desde enero. El aumento debe ser igual a la inflación (IPC) del año anterior que informe el DANE. El artículo dice que los dueños que cobren más se exponen a multas altas.",
+    "actors": [
+     {
+      "name": "Inquilinos de vivienda",
+      "reason": "Su arriendo solo puede subir al renovar el contrato y hasta la inflación del año anterior, y pueden irse sin pagar penalidades si el dueño incumple."
+     },
+     {
+      "name": "Arrendadores",
+      "reason": "No pueden subir el arriendo por encima del IPC, se exponen a multas y deben respetar las fechas de renovación."
+     },
+     {
+      "name": "DANE",
+      "reason": "Su cifra del IPC fija el tope del aumento, pero el artículo no da un número para 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El DANE publica la inflación anual de 2026 que limitará los aumentos del arriendo en 2027",
+      "note": "Revisar el boletín de inflación del DANE con la cifra de todo 2026."
+     },
+     {
+      "text": "Informes sobre las ciudades donde más sube el arriendo, como Armenia, Bucaramanga y Medellín",
+      "note": "Revisar la cobertura de Valora Analitik y del DANE sobre arriendos por ciudad."
+     }
+    ],
+    "unknowns": [
+     "¿De cuánto son las multas para los dueños que suban el arriendo por encima del IPC?",
+     "¿Cuánto será la inflación de 2026 y, por tanto, cuánto podrá subir el arriendo en 2027?",
+     "¿Qué compensación debe pagar una de las partes si avisa tarde que quiere terminar el contrato?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-",
+   "title": "Banco de Bogotá expects unemployment in Colombia's 13 main cities to average 9.4% in 2027",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/desempleo-en-colombia-subiria-en-2027-por-el-bajo-crecimiento-y-el-ajuste-fiscal/202643/"
+   },
+   "summary": "Banco de Bogotá's economics team projects that unemployment in the 13 main cities will average 9.4% in 2027. That is 0.6 percentage points above the 8.8% it estimates for the end of 2026. The bank blames weak economic growth and less government hiring because of the fiscal adjustment. In October the national rate, adjusted for seasonal effects, rose from 8.7% to 8.9%. The bank says 362,000 jobs were lost that month, and only 11% of the people who stopped working started looking for a job. If the number of people looking for work had stayed as in September, the rate would have been 10%, according to the bank.",
+   "actors": [
+    {
+     "name": "Agricultural workers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Farm employment fell by 484,000 people compared with a year earlier, six straight months of annual declines, and the bank links it to El Niño."
+    },
+    {
+     "name": "Hotels and restaurants",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The bank says these businesses have 110,000 fewer employed people than a year ago, with fewer foreign tourists and less household spending on restaurants."
+    },
+    {
+     "name": "Government contractors and public employees",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The bank says spending cuts under the fiscal adjustment could mean fewer public hires in 2027."
+    },
+    {
+     "name": "Social services, industry and commerce",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "These sectors added 155,000, 76,000 and 62,000 employed people, which offset part of the losses elsewhere."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Next DANE unemployment figure, to see whether the rate keeps rising after 8.9% in October",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the new monthly DANE release with the 8.9% seasonally adjusted rate for October."
+    },
+    {
+     "text": "Whether farm employment keeps falling beyond six straight months of annual declines",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE sector employment tables for agriculture in the next releases."
+    },
+    {
+     "text": "Whether the 2027 public spending adjustment reduces government hiring",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow the fiscal adjustment debate and government hiring announcements."
+    }
+   ],
+   "unknowns": [
+    "How much of the October drop in employed people reflects people who became self-employed and how much reflects people who gave up looking?",
+    "How large will the cut in government hiring be in 2027?",
+    "Will the weather effects on crops fade during 2027?"
+   ],
+   "tags": [
+    "unemployment",
+    "Colombia",
+    "2027",
+    "fiscal adjustment",
+    "Banco de Bogotá",
+    "jobs"
+   ],
+   "es": {
+    "title": "El Banco de Bogotá prevé que el desempleo en las 13 ciudades principales sea de 9,4 % en 2027",
+    "summary": "El equipo de Investigaciones Económicas del Banco de Bogotá proyecta que el desempleo en las 13 ciudades principales promediará 9,4 % en 2027. Eso es 0,6 puntos porcentuales más que el 8,8 % que estima para el cierre de 2026. El banco lo atribuye al bajo crecimiento de la economía y a que el Estado contrataría menos por el ajuste fiscal. En octubre la tasa nacional, ajustada por factores estacionales, subió de 8,7 % a 8,9 %. Según el banco, ese mes se perdieron 362.000 empleos y solo el 11 % de quienes dejaron de trabajar empezó a buscar empleo. Si la cantidad de personas que buscan trabajo se hubiera mantenido como en septiembre, la tasa habría sido de 10 %.",
+    "actors": [
+     {
+      "name": "Trabajadores del agro",
+      "reason": "El empleo agrícola cayó en 484.000 personas frente a un año antes, seis meses seguidos de caídas anuales, y el banco lo relaciona con El Niño."
+     },
+     {
+      "name": "Hoteles y restaurantes",
+      "reason": "El banco dice que estos negocios tienen 110.000 ocupados menos que hace un año, por la menor llegada de turistas extranjeros y el menor gasto de los hogares en restaurantes."
+     },
+     {
+      "name": "Contratistas y empleados del Estado",
+      "reason": "El banco señala que el recorte del gasto por el ajuste fiscal podría traducirse en menos contratación pública en 2027."
+     },
+     {
+      "name": "Servicios sociales, industria y comercio",
+      "reason": "Estos sectores sumaron 155.000, 76.000 y 62.000 ocupados, lo que compensó parte de las caídas en otras ramas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La próxima cifra de desempleo del DANE, para ver si la tasa sigue subiendo después del 8,9 % de octubre",
+      "note": "Comparar la nueva publicación mensual del DANE con la tasa de 8,9 % de octubre, ajustada por factores estacionales."
+     },
+     {
+      "text": "Si el empleo agrícola sigue cayendo después de seis meses seguidos de caídas anuales",
+      "note": "Revisar las tablas de empleo por sector del DANE en las próximas publicaciones."
+     },
+     {
+      "text": "Si el ajuste del gasto público en 2027 reduce la contratación del Estado",
+      "note": "Seguir la discusión del ajuste fiscal y los anuncios de contratación del Gobierno."
+     }
+    ],
+    "unknowns": [
+     "¿Qué parte de la caída de ocupados en octubre corresponde a personas que se volvieron independientes y cuál a personas que dejaron de buscar empleo?",
+     "¿Qué tan grande será el recorte en la contratación del Estado en 2027?",
+     "¿Se irán disipando en 2027 los efectos del clima sobre los cultivos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-the-official-dollar-rate-in-colombia-fell-to-3-4",
+   "title": "The official dollar rate in Colombia fell to 3,490.52 pesos, from 3,523.12 pesos",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/dolar-en-colombia-se-cotiza-por-debajo-de-los-3-500-este-9-de-diciembre-y-a-la-espera-de-ley-de-rescate-economico-507951"
+   },
+   "summary": "The official dollar rate (TRM) for December 8 and 9 is 3,490.52 pesos, down from 3,523.12 pesos in the previous period. On the Colombian stock exchange the dollar opened at 3,490.00 pesos, ranged between 3,475.55 and 3,505.25 pesos, and closed at 3,498.10 pesos. Global66's country manager says the market is waiting for the US Federal Reserve decision on December 9, where analysts expect a rate rise of a quarter of a percentage point. Colombian inflation was 6.62% in November, above the central bank's 3% goal, and the fiscal adjustment bill of 24 trillion pesos goes to the full Congress on December 17 and 18.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A dollar that costs fewer pesos lowers the peso price of imported goods and dollar payments."
+    },
+    {
+     "name": "Colombian exporters",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they earn converts into fewer pesos when the dollar falls."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Inflation of 6.62% is well above its 3% goal, and the source does not say how the exchange rate affects its next decision."
+    },
+    {
+     "name": "Colombian government and Congress",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The 24 trillion peso fiscal adjustment bill is still being debated and could move the exchange rate."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed decision on interest rates, where analysts expect a rise of 0.25 percentage points",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed statement and the dollar's moves against the peso afterwards."
+    },
+    {
+     "text": "Release of US consumer price inflation for November",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the figure with analyst forecasts and the next TRM published by the Superfinanciera."
+    },
+    {
+     "text": "Full Congress debate on the Ley de Rescate Económico in extraordinary sessions",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the plenaries approve the bill and whether the 24 trillion peso adjustment stays the same."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar stay inside the expected range of 3,450 to 3,600 pesos?",
+    "Will the Fed raise rates as analysts expect, and how will the peso react?",
+    "Will Congress approve the fiscal adjustment bill without changes to the 24 trillion pesos?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "Colombia",
+    "Fed",
+    "inflation",
+    "fiscal adjustment"
+   ],
+   "es": {
+    "title": "La tasa oficial del dólar en Colombia bajó a 3.490,52 pesos, desde 3.523,12 pesos",
+    "summary": "La Tasa Representativa del Mercado (TRM) para el 8 y 9 de diciembre es de 3.490,52 pesos, por debajo de los 3.523,12 pesos del periodo anterior. En la Bolsa de Valores de Colombia el dólar abrió en 3.490,00 pesos, se movió entre 3.475,55 y 3.505,25 pesos, y cerró en 3.498,10 pesos. Según el country manager de Global66, el mercado espera la decisión de la Reserva Federal de Estados Unidos del 9 de diciembre, en la que los analistas prevén una subida de 0,25 puntos porcentuales en su tasa de interés. La inflación en Colombia fue de 6,62 % en noviembre, por encima de la meta del 3 % del Banco de la República, y el proyecto de ajuste fiscal de 24 billones de pesos sigue su camino a las plenarias del Congreso el 17 y 18 de diciembre.",
+    "actors": [
+     {
+      "name": "Importadores colombianos y personas que pagan en dólares",
+      "reason": "Un dólar que cuesta menos pesos baja el precio en pesos de los bienes importados y de los pagos en dólares."
+     },
+     {
+      "name": "Exportadores colombianos",
+      "reason": "Cada dólar que reciben se convierte en menos pesos cuando el dólar baja."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "La inflación de 6,62 % está muy por encima de su meta de 3 %, y la fuente no dice cómo influye el dólar en su próxima decisión."
+     },
+     {
+      "name": "Gobierno y Congreso de Colombia",
+      "reason": "El proyecto de ajuste fiscal de 24 billones de pesos sigue en discusión y podría mover el dólar."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Fed sobre tasas de interés, con una subida esperada de 0,25 puntos porcentuales",
+      "note": "Revisar el comunicado de la Fed y el movimiento del dólar frente al peso después."
+     },
+     {
+      "text": "Publicación de la inflación de noviembre en Estados Unidos",
+      "note": "Comparar la cifra con lo que esperaban los analistas y con la siguiente TRM publicada por la Superfinanciera."
+     },
+     {
+      "text": "Debate en plenarias del Congreso de la Ley de Rescate Económico en sesiones extraordinarias",
+      "note": "Verificar si las plenarias aprueban el proyecto y si el ajuste de 24 billones de pesos se mantiene."
+     }
+    ],
+    "unknowns": [
+     "¿Se mantendrá el dólar dentro del rango esperado de 3.450 a 3.600 pesos?",
+     "¿Subirá la Fed sus tasas como esperan los analistas y cómo reaccionará el peso?",
+     "¿Aprobará el Congreso el ajuste fiscal sin cambios en los 24 billones de pesos?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 280,
-  "after_filter": 64,
+  "from_feeds": 281,
+  "after_filter": 60,
   "sample": [
-   "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
-   "Dólar se trepa a los $3.500 a la espera de decisión clave en EE. UU.",
-   "Este sería el “aumento mínimo del salario mínimo”, según el gerente del Banco de la Repúbl",
-   "Salario mínimo 2027, en vivo: Gobierno, empresarios y sindicatos retoman negociación tras ",
    "Trump urges Fed to cut borrowing costs as rate hike looms",
-   "El dólar cotiza $23 por encima de la TRM, a $3.513, mientras el mercado espera tasas de la",
+   "Aumento del canon de arriendo en Colombia en 2027 no se aplica desde enero: Esto debe tene",
+   "Desempleo en Colombia subiría en 2027 por el bajo crecimiento y el ajuste fiscal",
+   "Dólar en Colombia se cotiza por debajo de los $3.500 este 9 de diciembre y a la espera de ",
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
    "Federal Reserve expected to raise interest rates",
+   "El dólar cotiza $23 por encima de la TRM, a $3.513, mientras el mercado espera tasas de la",
    "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
   ],
   "dropped": {
-   "seen": 32,
+   "seen": 35,
    "skip": 15,
-   "no_topic": 144,
-   "duplicate": 5
+   "no_topic": 148,
+   "duplicate": 4
   },
   "raw_sample": [
    [
@@ -1080,50 +1512,44 @@
    [
     "B",
     0,
-    "Maurel & Prom obtiene aprobación de Colombia y Ecuador para comprar ac"
+    "Biz Nation tiene una nueva country manager que busca ampliar el impact"
    ],
    [
     "B",
     0,
-    "El reto de GFT de modernizar el legado sin detener el presente ni perd"
+    "Maurel & Prom obtiene aprobación de Colombia y Ecuador para comprar ac"
    ]
   ]
  },
  "this_run": [
-  "PBS NewsHour (economy) | Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
-  "El Colombiano (negocios) | Dólar se trepa a los $3.500 a la espera de decisión clave en EE. UU.",
-  "Semana (economía) | Este sería el “aumento mínimo del salario mínimo”, según el gerente del Banco de la Repúbl",
-  "Portafolio | Salario mínimo 2027, en vivo: Gobierno, empresarios y sindicatos retoman negociación tras "
+  "CBS MoneyWatch | Trump urges Fed to cut borrowing costs as rate hike looms",
+  "Valora Analitik | Aumento del canon de arriendo en Colombia en 2027 no se aplica desde enero: Esto debe tene",
+  "Semana (economía) | Desempleo en Colombia subiría en 2027 por el bajo crecimiento y el ajuste fiscal",
+  "Portafolio | Dólar en Colombia se cotiza por debajo de los $3.500 este 9 de diciembre y a la espera de "
  ],
  "duplicates_skipped": [
   {
    "title": "Inflación en 6,62% le pone luces a alza del mínimo",
    "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
-   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
    "why": "same distinctive figure"
   },
   {
    "title": "Noviembre marca el pulso de la negociación del salario mínimo con inflación anual de 6,62%",
    "url": "https://www.larepublica.co/economia/noviembre-y-su-inflacion-anual-de-6-62-marcan-pulso-del-salario-minimo-4542162",
-   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
-   "why": "same distinctive figure"
+   "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "why": "same distinctive figure (6.62)"
   },
   {
    "title": "Inflación en Colombia llegó a 6,62% en noviembre; la papa sigue presionando el indicador",
    "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-papas-alimentos-precios-KN44588389",
-   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Dólar en Colombia se cotiza por debajo de los $3.500 este 9 de diciembre y a la espera de Ley de Rescate Económico",
-   "url": "https://www.portafolio.co/economia/finanzas/dolar-en-colombia-se-cotiza-por-debajo-de-los-3-500-este-9-de-diciembre-y-a-la-espera-de-ley-de-rescate-economico-507951",
-   "duplicate_of": "Dólar se trepa a los $3.500 a la espera de decisión clave en EE. UU.",
+   "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
    "why": "same distinctive figure"
   },
   {
    "title": "La inflación no cede en Colombia: para noviembre se ubicó en 6,62% anual",
    "url": "https://www.semana.com/economia/articulo/la-inflacion-no-cede-en-colombia-para-noviembre-se-ubico-en-662-anual/202617/",
-   "duplicate_of": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+   "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
    "why": "same distinctive figure"
   }
  ],
@@ -1320,34 +1746,174 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-09T14:33:34.419648+00:00"
+  },
+  {
+   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "title": "Trump urges the Fed to cut interest rates as it is expected to raise them",
+   "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T14:43:48.246723+00:00"
+  },
+  {
+   "id": "2026-12-09-in-colombia-home-rent-increases-start-at-contrac",
+   "title": "In Colombia, home rent increases start at contract renewal, not in January, Valora Analitik reports",
+   "url": "https://www.valoraanalitik.com/aumento-del-canon-de-arriendo-en-colombia-en-2027-no-se-aplica-desde-enero-esto-debe-tenerse-en-cuenta/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The summary overstates the rule. It says the increase 'must match the previous year's inflation (CPI)' (ES: 'debe ser igual a la inflación'). The source only says adjustments correspond to the prior year's inflation, that fines apply to increases above CPI, and that a landlord may leave the rent unchanged. CPI is therefore a ceiling, not a mandatory amount.",
+     "The draft contradicts itself. The summary says the increase must equal CPI, while the tenant actor reason says rent can rise 'only up to' the previous year's inflation. The summary should say 'up to' CPI in both languages.",
+     "The summary leaves out a point the source makes: the landlord can choose not to raise the rent, and the source recommends putting that agreement in writing."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-",
+   "title": "Banco de Bogotá expects unemployment in Colombia's 13 main cities to average 9.4% in 2027",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/desempleo-en-colombia-subiria-en-2027-por-el-bajo-crecimiento-y-el-ajuste-fiscal/202643/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor (non-blocking): the agricultural workers actor says the bank links the farm employment drop to El Niño. The source explicitly attributes the 6.7% fall in agricultural production to El Niño, and the employment link is only implied by context. Consider rewording to 'the bank attributes the fall in farm output to El Niño' (and the same in the Spanish 'Trabajadores del agro' reason)."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T14:44:10.339971+00:00"
+  },
+  {
+   "id": "2026-12-09-the-official-dollar-rate-in-colombia-fell-to-3-4",
+   "title": "The official dollar rate in Colombia fell to 3,490.52 pesos, from 3,523.12 pesos",
+   "url": "https://www.portafolio.co/economia/finanzas/dolar-en-colombia-se-cotiza-por-debajo-de-los-3-500-este-9-de-diciembre-y-a-la-espera-de-ley-de-rescate-economico-507951",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Unsupported actor impact: the source never discusses importers or people who pay in dollars, so the 'favorable' impact is the draft's own inference, not something the source states.",
+     "Unsupported actor impact: the source never discusses exporters, so the 'adverse' impact is the draft's own inference, not something the source states.",
+     "The importer and exporter impacts rest on 'the dollar falling', but the source says the market dollar rose during the session: indicators show $3,494.15 (+0.16%, +$5.65) and the header shows $3,501.03 (+0.23%). Only the TRM fell versus the previous period. Presenting a falling dollar as the basis for these impacts is misleading.",
+     "The 'Colombian government and Congress' reason says the bill 'could move the exchange rate'. The source links the dollar to waiting for the Ley de Rescate Económico only in its headline and never states this effect. This is borderline and should be softened or tied to the source's wording.",
+     "Minor: the summary does not mention that the spot dollar rose on the day (+0.16%), even though the title and summary frame the story as a fall. Readers may confuse the TRM with the spot rate."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
   }
  ],
  "lifecycle": {
-  "withdrawn": [],
-  "expired": [
+  "withdrawn": [
    {
-    "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+    "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
     "date": "2026-12-09",
-    "kind": "quote",
-    "reason": "Market price of a single day; it no longer describes the current price.",
-    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+    "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937",
+    "reason": "Duplicate: the same event as brief 2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem, which stays published (same distinctive figure (6.62)).",
+    "reason_es": "Duplicada: el mismo hecho que la nota 2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem, que sigue publicada (misma cifra (6.62))."
+   },
+   {
+    "id": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
+    "date": "2026-12-09",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "reason": "Duplicate: the same event as brief 2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-, which stays published (same distinctive figure (3.8)).",
+    "reason_es": "Duplicada: el mismo hecho que la nota 2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-, que sigue publicada (misma cifra (3.8))."
    }
   ],
-  "possible_duplicates": [
-   {
-    "id": "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-",
-    "other": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
-    "why": "same indicator and period (pce m10)"
-   }
-  ]
+  "expired": [],
+  "possible_duplicates": []
  },
  "insight_checks": [
   {
-   "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "events": [
+    "fed_hike",
+    "fed_cut"
+   ],
+   "rounds": [
+    {
+     "claims": 16,
+     "unsupported": [
+      {
+       "text": "Anyone abroad who owes dollars will also watch the decision closely. / Quien debe dólares fuera del país también mirará la decisión.",
+       "why": "Predicts how foreign dollar debtors will behave. Neither the source text nor the brief mentions this group."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 32,
+     "unsupported": [
+      {
+       "text": "If it hikes and signals more, the tension with the White House tends to last.",
+       "why": "Neither the source nor the brief backs this political outcome, and it is not a widely accepted economic mechanism."
+      },
+      {
+       "text": "Si además anuncia más subidas, la tensión con la Casa Blanca tiende a durar.",
+       "why": "Neither the source nor the brief backs this political outcome, and it is not a widely accepted economic mechanism."
+      }
+     ],
+     "numbers_missing": []
+    }
+   ],
+   "result": "rejected"
+  },
+  {
+   "id": "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-",
    "events": [],
    "rounds": [
     {
-     "claims": 18,
+     "claims": 40,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "events": [
+    "fed_hike",
+    "fed_cut"
+   ],
+   "rounds": [
+    {
+     "claims": 38,
+     "unsupported": [
+      {
+       "text": "In Colombia, the effect comes later, through the dollar and through oil",
+       "why": "Neither the source nor the brief mentions Colombia or how the effect would reach it. The historical evidence shows the TRM and oil moves as not reliable. This states an outcome nothing backs."
+      },
+      {
+       "text": "En Colombia el efecto llega después, por el dólar y por el petróleo",
+       "why": "Neither the source nor the brief mentions Colombia or how the effect would reach it. The historical evidence shows the TRM and oil moves as not reliable. This states an outcome nothing backs."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 16,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -1357,8 +1923,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 5,
-   "review": 5
+   "draft": 9,
+   "review": 9
   },
   "limits": {
    "draft": 24,

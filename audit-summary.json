@@ -195,15 +195,15 @@
    }
   },
   "2026-12-09": {
-   "drafted": 9,
+   "drafted": 13,
    "rejected_by_gate": 0,
-   "held_by_review": 7,
-   "published": 2,
+   "held_by_review": 9,
+   "published": 4,
    "held_by_publish_limit": 0,
    "last_run": {
     "calls": {
-     "draft": 5,
-     "review": 5
+     "draft": 9,
+     "review": 9
     },
     "limits": {
      "draft": 24,

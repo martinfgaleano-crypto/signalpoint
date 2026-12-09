@@ -62,3 +62,19 @@ According to DANE, the statistics office, 10.6% of conflict victims who wanted t
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it--es.png
+
+Trump pide a la Fed bajar las tasas de interés, pero se espera que las suba este miércoles
+
+El presidente Trump escribió el 8 de diciembre que Estados Unidos debería pagar la tasa de interés más baja del mundo.
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it--en.png
+
+Trump urges the Fed to cut interest rates as it is expected to raise them
+
+President Trump wrote on Dec.
+
+Not investment advice. #markets #investing #economy
+

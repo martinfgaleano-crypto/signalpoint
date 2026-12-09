@@ -1,6 +1,227 @@
 {
  "briefs": [
   {
+   "id": "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-",
+   "title": "Banco de Bogotá expects unemployment in Colombia's 13 main cities to average 9.4% in 2027",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/desempleo-en-colombia-subiria-en-2027-por-el-bajo-crecimiento-y-el-ajuste-fiscal/202643/"
+   },
+   "summary": "Banco de Bogotá's economics team projects that unemployment in the 13 main cities will average 9.4% in 2027. That is 0.6 percentage points above the 8.8% it estimates for the end of 2026. The bank blames weak economic growth and less government hiring because of the fiscal adjustment. In October the national rate, adjusted for seasonal effects, rose from 8.7% to 8.9%. The bank says 362,000 jobs were lost that month, and only 11% of the people who stopped working started looking for a job. If the number of people looking for work had stayed as in September, the rate would have been 10%, according to the bank.",
+   "actors": [
+    {
+     "name": "Agricultural workers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Farm employment fell by 484,000 people compared with a year earlier, six straight months of annual declines, and the bank links it to El Niño."
+    },
+    {
+     "name": "Hotels and restaurants",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The bank says these businesses have 110,000 fewer employed people than a year ago, with fewer foreign tourists and less household spending on restaurants."
+    },
+    {
+     "name": "Government contractors and public employees",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The bank says spending cuts under the fiscal adjustment could mean fewer public hires in 2027."
+    },
+    {
+     "name": "Social services, industry and commerce",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "These sectors added 155,000, 76,000 and 62,000 employed people, which offset part of the losses elsewhere."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Next DANE unemployment figure, to see whether the rate keeps rising after 8.9% in October",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the new monthly DANE release with the 8.9% seasonally adjusted rate for October."
+    },
+    {
+     "text": "Whether farm employment keeps falling beyond six straight months of annual declines",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE sector employment tables for agriculture in the next releases."
+    },
+    {
+     "text": "Whether the 2027 public spending adjustment reduces government hiring",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow the fiscal adjustment debate and government hiring announcements."
+    }
+   ],
+   "unknowns": [
+    "How much of the October drop in employed people reflects people who became self-employed and how much reflects people who gave up looking?",
+    "How large will the cut in government hiring be in 2027?",
+    "Will the weather effects on crops fade during 2027?"
+   ],
+   "tags": [
+    "unemployment",
+    "Colombia",
+    "2027",
+    "fiscal adjustment",
+    "Banco de Bogotá",
+    "jobs"
+   ],
+   "es": {
+    "title": "El Banco de Bogotá prevé que el desempleo en las 13 ciudades principales sea de 9,4 % en 2027",
+    "summary": "El equipo de Investigaciones Económicas del Banco de Bogotá proyecta que el desempleo en las 13 ciudades principales promediará 9,4 % en 2027. Eso es 0,6 puntos porcentuales más que el 8,8 % que estima para el cierre de 2026. El banco lo atribuye al bajo crecimiento de la economía y a que el Estado contrataría menos por el ajuste fiscal. En octubre la tasa nacional, ajustada por factores estacionales, subió de 8,7 % a 8,9 %. Según el banco, ese mes se perdieron 362.000 empleos y solo el 11 % de quienes dejaron de trabajar empezó a buscar empleo. Si la cantidad de personas que buscan trabajo se hubiera mantenido como en septiembre, la tasa habría sido de 10 %.",
+    "actors": [
+     {
+      "name": "Trabajadores del agro",
+      "reason": "El empleo agrícola cayó en 484.000 personas frente a un año antes, seis meses seguidos de caídas anuales, y el banco lo relaciona con El Niño."
+     },
+     {
+      "name": "Hoteles y restaurantes",
+      "reason": "El banco dice que estos negocios tienen 110.000 ocupados menos que hace un año, por la menor llegada de turistas extranjeros y el menor gasto de los hogares en restaurantes."
+     },
+     {
+      "name": "Contratistas y empleados del Estado",
+      "reason": "El banco señala que el recorte del gasto por el ajuste fiscal podría traducirse en menos contratación pública en 2027."
+     },
+     {
+      "name": "Servicios sociales, industria y comercio",
+      "reason": "Estos sectores sumaron 155.000, 76.000 y 62.000 ocupados, lo que compensó parte de las caídas en otras ramas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La próxima cifra de desempleo del DANE, para ver si la tasa sigue subiendo después del 8,9 % de octubre",
+      "note": "Comparar la nueva publicación mensual del DANE con la tasa de 8,9 % de octubre, ajustada por factores estacionales."
+     },
+     {
+      "text": "Si el empleo agrícola sigue cayendo después de seis meses seguidos de caídas anuales",
+      "note": "Revisar las tablas de empleo por sector del DANE en las próximas publicaciones."
+     },
+     {
+      "text": "Si el ajuste del gasto público en 2027 reduce la contratación del Estado",
+      "note": "Seguir la discusión del ajuste fiscal y los anuncios de contratación del Gobierno."
+     }
+    ],
+    "unknowns": [
+     "¿Qué parte de la caída de ocupados en octubre corresponde a personas que se volvieron independientes y cuál a personas que dejaron de buscar empleo?",
+     "¿Qué tan grande será el recorte en la contratación del Estado en 2027?",
+     "¿Se irán disipando en 2027 los efectos del clima sobre los cultivos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "title": "Trump urges the Fed to cut interest rates as it is expected to raise them",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/"
+   },
+   "summary": "President Trump wrote on Dec. 8 that the United States should pay the lowest interest rate of any country in the world. His aide Natalie Harp also emailed members of the Fed's Board of Governors to ask for cuts. The Fed is widely expected to raise its main rate by 0.25 percentage points on Wednesday, to a range of 4% to 4.25%. US inflation has risen from a 2.4% annual pace in January to 3.7% in September, and the Fed's goal is 2%.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It faces public pressure to cut rates while it is expected to raise them to slow inflation."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A rate hike would go against the president's demand for lower borrowing costs."
+    },
+    {
+     "name": "US borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A rate hike tends to make loans and credit more expensive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed raises its main rate by 0.25 percentage points to a range of 4% to 4.25%",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement after its meeting on Wednesday."
+    },
+    {
+     "text": "Whether the Fed signals another rate hike in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the Fed's statement and economists' comments after the decision."
+    },
+    {
+     "text": "Whether the White House or Trump respond publicly to the decision",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Trump's posts and White House statements."
+    }
+   ],
+   "unknowns": [
+    "Did any Fed governor reply to the emails sent by Trump's aide?",
+    "Will the Fed vote be unanimous?",
+    "How much will inflation have to fall before the Fed stops raising rates?"
+   ],
+   "tags": [
+    "Fed",
+    "Trump",
+    "interest rates",
+    "inflation",
+    "US"
+   ],
+   "es": {
+    "title": "Trump pide a la Fed bajar las tasas de interés, pero se espera que las suba este miércoles",
+    "summary": "El presidente Trump escribió el 8 de diciembre que Estados Unidos debería pagar la tasa de interés más baja del mundo. Su asesora Natalie Harp también envió correos a miembros de la Junta de Gobernadores de la Fed para pedir recortes. Se espera de forma generalizada que la Fed suba su tasa principal en 0,25 puntos porcentuales este miércoles, a un rango de 4 % a 4,25 %. La inflación en Estados Unidos pasó de un ritmo anual de 2,4 % en enero a 3,7 % en septiembre, y la meta de la Fed es 2 %.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Recibe presión pública para bajar las tasas cuando se espera que las suba para frenar la inflación."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "Una subida de tasas iría en contra de lo que pide el presidente, que es un crédito más barato."
+     },
+     {
+      "name": "Personas y empresas con deudas en Estados Unidos",
+      "reason": "Una subida de tasas suele encarecer los préstamos y el crédito."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed sube su tasa principal en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %",
+      "note": "Revisar el anuncio de la Fed después de su reunión del miércoles."
+     },
+     {
+      "text": "Si la Fed anuncia otra subida de tasas a comienzos de 2027",
+      "note": "Leer el comunicado de la Fed y los comentarios de economistas tras la decisión."
+     },
+     {
+      "text": "Si la Casa Blanca o Trump responden públicamente a la decisión",
+      "note": "Revisar las publicaciones de Trump y los comunicados de la Casa Blanca."
+     }
+    ],
+    "unknowns": [
+     "¿Respondió algún gobernador de la Fed a los correos de la asesora de Trump?",
+     "¿La votación de la Fed será unánime?",
+     "¿Cuánto tendrá que bajar la inflación para que la Fed deje de subir las tasas?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
    "title": "Colombia's minimum wage talks resume after November inflation of 6.62%",
    "category": "Macro data",
@@ -228,112 +449,6 @@
      "¿De qué tamaño será el aumento del salario mínimo que proponga cada parte?",
      "¿Un salario mínimo más alto reduciría de verdad la contratación de grupos vulnerables y en qué medida?",
      "¿Por qué empeoraron todos los indicadores laborales de las víctimas indígenas en 2025?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
-   "title": "Colombia's annual inflation rose to 6.62% in November, led by restaurants, food and rent",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-08",
-   "evidence": "B",
-   "source": {
-    "name": "Portafolio",
-    "url": "https://www.portafolio.co/economia/crecimiento/los-restaurantes-alimentos-y-arriendos-presionaron-la-inflacion-en-noviembre-507937"
-   },
-   "summary": "Colombia's annual inflation reached 6.62% in November, up from 6.3% in October and 5.3% in November 2025, according to figures from the statistics office DANE cited by Portafolio. Prices rose 0.37% over the month and 6.33% so far in 2026. Restaurants and hotels had the highest yearly increase among spending groups at 9.65%, followed by food and non-alcoholic drinks at 8.27%. The consulting firm Qnomos said housing and utilities, together with restaurants and hotels, explained 89% of the monthly increase, and that electricity rose 4.01% in the month.",
-   "actors": [
-    {
-     "name": "Lower-income households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "DANE figures cited in the article show annual inflation of 6.80% for the lowest-income group versus 6.46% for high-income households."
-    },
-    {
-     "name": "Banco de la República (BanRep)",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Portafolio says rising inflation puts pressure on the central bank ahead of its last meeting of the year, but the text does not say what it will decide."
-    },
-    {
-     "name": "Restaurants and hotels",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The group had the highest annual price increase, 9.65%, but the article does not say how demand or sales are affected."
-    }
-   ],
-   "watch": [
-    {
-     "text": "BanRep's last interest rate decision of the year, which Portafolio says comes under pressure from this inflation data",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the central bank's official announcement after its December meeting."
-    },
-    {
-     "text": "Whether El Niño weather conditions keep pushing up food and electricity prices through the end of the year, as Qnomos warned",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next DANE inflation release for food and electricity with the November figures."
-    },
-    {
-     "text": "The debate over the 2027 minimum wage amid persistent high inflation",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow official government announcements and statements from business groups such as Andi."
-    }
-   ],
-   "unknowns": [
-    "How much El Niño will affect food and electricity prices in the coming months?",
-    "What will BanRep decide at its next meeting?",
-    "How much of the 9.9% rise in the dollar in November will reach consumer prices?"
-   ],
-   "tags": [
-    "Colombia",
-    "inflation",
-    "DANE",
-    "food prices",
-    "rent",
-    "El Niño"
-   ],
-   "es": {
-    "title": "Inflación anual en Colombia llegó a 6,62% en noviembre por restaurantes, alimentos y arriendos",
-    "summary": "La inflación anual de Colombia llegó a 6,62% en noviembre, frente a 6,3% en octubre y 5,3% en noviembre de 2025, según cifras del Dane citadas por Portafolio. Los precios subieron 0,37% en el mes y 6,33% en lo corrido de 2026. Restaurantes y hoteles tuvieron el mayor aumento anual entre los grupos de gasto, con 9,65%, seguidos por alimentos y bebidas no alcohólicas, con 8,27%. La firma Qnomos indicó que vivienda y servicios públicos, junto con restaurantes y hoteles, explicaron el 89% del aumento mensual, y que la electricidad subió 4,01% en el mes.",
-    "actors": [
-     {
-      "name": "Hogares de menores ingresos",
-      "reason": "Las cifras del Dane citadas en el artículo muestran una inflación anual de 6,80% para el grupo de menores ingresos, frente a 6,46% para los hogares de ingresos altos."
-     },
-     {
-      "name": "Banco de la República (BanRep)",
-      "reason": "Portafolio señala que el aumento de la inflación presiona al banco central antes de su última reunión del año, pero el texto no dice qué decidirá."
-     },
-     {
-      "name": "Restaurantes y hoteles",
-      "reason": "El grupo tuvo el mayor aumento anual de precios, 9,65%, pero el artículo no explica cómo se afectan la demanda o las ventas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "La última decisión de tasas de interés de BanRep en el año, que según Portafolio enfrenta presión por estas cifras de inflación",
-      "note": "Revisar el comunicado oficial del banco central tras su reunión de diciembre."
-     },
-     {
-      "text": "Si las condiciones de El Niño siguen impulsando los precios de alimentos y electricidad hasta fin de año, como advirtió Qnomos",
-      "note": "Comparar el próximo reporte de inflación del Dane en alimentos y electricidad con las cifras de noviembre."
-     },
-     {
-      "text": "El debate sobre el salario mínimo de 2027 en medio de la inflación alta y persistente",
-      "note": "Seguir los anuncios oficiales del Gobierno y los pronunciamientos de gremios como la Andi."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto afectará El Niño los precios de alimentos y electricidad en los próximos meses?",
-     "¿Qué decidirá BanRep en su próxima reunión?",
-     "¿Cuánto del alza de 9,9% del dólar en noviembre llegará a los precios al consumidor?"
     ]
    }
   },
@@ -2411,112 +2526,6 @@
    }
   },
   {
-   "id": "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
-   "title": "US personal income up 0.7% in October; PCE prices 3.8% higher than a year earlier",
-   "category": "Macro data",
-   "region": "US",
-   "eventDate": "2026-11-25",
-   "evidence": "A",
-   "source": {
-    "name": "US Bureau of Economic Analysis",
-    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
-   },
-   "summary": "BEA reported that personal income rose $201.8 billion (0.7 percent) in October, and disposable personal income rose $200.5 billion (0.8 percent). Current-dollar PCE increased $63.8 billion (0.3 percent), while real PCE decreased $5.8 billion (less than 0.1 percent). The PCE price index rose 0.3 percent from September and 3.8 percent from a year earlier, and 3.3 percent excluding food and energy. Personal saving was $1.00 trillion, a saving rate of 4.1 percent.",
-   "actors": [
-    {
-     "name": "US households",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Disposable income rose 0.8 percent in October, but real spending edged down and prices were 3.8 percent higher than a year earlier."
-    },
-    {
-     "name": "Medicare Improvement Fund premium rebate recipients",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "BEA attributes part of the rise in government social benefits to one-time payments tied to the premium rebate."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The release does not mention policy; the PCE price index is an inflation measure that the Fed may consider."
-    }
-   ],
-   "watch": [
-    {
-     "text": "BEA's November Personal Income and Outlays release, due December 23, 2026",
-     "due": "2026-12-23",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check whether income growth slows after the one-time Medicare rebate payments and whether real PCE turns positive."
-    },
-    {
-     "text": "Direction of the PCE price index, both headline (3.8 percent year over year) and excluding food and energy (3.3 percent)",
-     "due": "2026-12-23",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the November annual rates with October's figures in BEA's tables."
-    },
-    {
-     "text": "Revisions to the October estimates",
-     "due": "2026-12-23",
-     "status": "open",
-     "kind": "observation",
-     "note": "With the next release, today's data will be superseded; compare the new figures with the original data in BEA's Data Archive."
-    }
-   ],
-   "unknowns": [
-    "How much of the October rise in personal income came from the one-time Medicare rebate payments?",
-    "Will real PCE, which edged down in October, resume growth in coming months?",
-    "How large will revisions to earlier months be in later releases?"
-   ],
-   "tags": [
-    "PCE",
-    "personal income",
-    "inflation",
-    "saving rate",
-    "BEA",
-    "United States"
-   ],
-   "es": {
-    "title": "Ingreso personal en EE. UU. subió 0,7 % en octubre; precios PCE 3,8 % más que hace un año",
-    "summary": "La BEA informó que el ingreso personal aumentó 201,8 mil millones de dólares (0,7 %) en octubre y el ingreso personal disponible subió 200,5 mil millones (0,8 %). El gasto de consumo personal (PCE) en dólares corrientes creció 63,8 mil millones (0,3 %), mientras que el PCE real disminuyó 5,8 mil millones (menos de 0,1 %). El índice de precios PCE subió 0,3 % frente a septiembre y 3,8 % frente a un año antes, y 3,3 % sin alimentos ni energía. El ahorro personal fue de 1,00 billón de dólares y la tasa de ahorro fue de 4,1 %.",
-    "actors": [
-     {
-      "name": "Hogares de EE. UU.",
-      "reason": "El ingreso disponible subió 0,8 % en octubre, pero el gasto real cayó levemente y los precios estaban 3,8 % por encima de los de un año antes."
-     },
-     {
-      "name": "Beneficiarios del reembolso de primas del Medicare Improvement Fund",
-      "reason": "La BEA atribuye parte del aumento de los beneficios sociales del gobierno a pagos únicos asociados con ese reembolso."
-     },
-     {
-      "name": "Reserva Federal",
-      "reason": "El comunicado no menciona política monetaria; el índice de precios PCE es una medida de inflación que la Fed puede considerar."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Publicación de la BEA de ingresos y gastos personales de noviembre, prevista para el 23 de diciembre de 2026",
-      "note": "Verificar si el crecimiento del ingreso se modera tras los pagos únicos del reembolso de Medicare y si el PCE real vuelve a ser positivo."
-     },
-     {
-      "text": "Dirección del índice de precios PCE, total (3,8 % anual) y sin alimentos ni energía (3,3 %)",
-      "note": "Comparar las tasas anuales de noviembre con las cifras de octubre en las tablas de la BEA."
-     },
-     {
-      "text": "Revisiones a las estimaciones de octubre",
-      "note": "Con la próxima publicación los datos actuales serán reemplazados; comparar las nuevas cifras con los datos originales en el archivo de la BEA."
-     }
-    ],
-    "unknowns": [
-     "¿Qué parte del aumento del ingreso personal en octubre provino de los pagos únicos del reembolso de Medicare?",
-     "¿Retomará el crecimiento el PCE real, que bajó levemente en octubre, en los próximos meses?",
-     "¿Qué tan grandes serán las revisiones a meses anteriores en publicaciones posteriores?"
-    ]
-   }
-  },
-  {
    "id": "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so",
    "title": "Alianza analyst: USD/COP may reach 3,700-3,800 soon, then ease toward 3,000-3,200",
    "category": "Macro data",
@@ -4250,19 +4259,21 @@
    }
   }
  ],
- "updatedAt": "2026-12-09T14:33:34.665238+00:00",
+ "updatedAt": "2026-12-09T14:45:07.366499+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
   "2026-11-18-fed-releases-minutes-of-october-27-28-2026-fomc-",
   "2026-11-18-fed-releases-minutes-of-the-october-27-28-2026-f",
   "2026-11-20-msci-colcap-falls-6-24-in-the-week-to-nov-20-and",
+  "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-",
   "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
   "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
   "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
   "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
   "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
-  "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic"
+  "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+  "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove"
  ],
  "insights": {
   "2026-11-16-fed-chair-warsh-convenes-ai-task-force-conferenc": {
@@ -4661,30 +4672,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si los precios del GNL siguen altos frente a otras opciones, los compradores en general tienden a aplazar nuevas compras de cargamentos, que es la postura que describió Ecopetrol. Si los precios ceden, importar tiende a resultar más atractivo para cualquier comprador. La fuente no da condiciones ni fechas de reanudación, así que ninguna de las dos rutas está confirmada para estas terminales."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-25-us-personal-income-up-0-7-in-october-pce-prices-": {
-   "tease": "Households got more income in October, but they did not buy more in real terms. Personal income rose 0.7 percent and disposable income 0.8 percent, yet real spending edged down by less than 0.1 percent. Part of the income gain was one-time Medicare rebate payments, so it may overstate lasting strength. Prices remain 3.8 percent above a year earlier.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the one-time Medicare payments made up much of the income gain, then income growth tends to cool in the November report. If real spending turns positive while prices keep rising near 0.3 percent a month, then inflation pressure tends to stay visible. If income slows and prices stay firm, then real spending tends to stay weak."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 32,
-   "es": {
-    "tease": "Los hogares recibieron más ingreso en octubre, pero no compraron más en términos reales. El ingreso personal subió 0,7 % y el ingreso disponible 0,8 %, mientras que el gasto real bajó levemente, menos de 0,1 %. Parte del aumento del ingreso fueron pagos únicos del reembolso de Medicare, así que podría exagerar una fortaleza duradera. Los precios siguen 3,8 % por encima de los de hace un año.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si los pagos únicos de Medicare explican buena parte del aumento del ingreso, entonces el crecimiento del ingreso tiende a enfriarse en el informe de noviembre. Si el gasto real se vuelve positivo mientras los precios siguen subiendo cerca de 0,3 % mensual, entonces la presión inflacionaria tiende a seguir visible. Si el ingreso se frena y los precios siguen firmes, el gasto real tiende a seguir débil."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5166,30 +5153,6 @@
     ]
    }
   },
-  "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove": {
-   "tease": "Annual inflation reached 6.62% in November, up from 6.3% in October and 5.3% a year earlier. The pressure is broad rather than tied to one product. Restaurants and hotels rose 9.65% over twelve months and food rose 8.27%. Qnomos says 76 of every 100 pesos households spend go to goods and services rising more than 4% a year.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If El Niño keeps hurting farm output and reservoir levels, food and electricity prices tend to stay high, and the return toward the inflation target may take longer. If the 9.9% rise in the dollar passes into consumer prices, imported goods could add pressure. If these factors fade, monthly readings near 0.37% could ease."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 32,
-   "es": {
-    "tease": "La inflación anual llegó a 6,62% en noviembre, frente a 6,3% en octubre y 5,3% un año antes. La presión es amplia y no depende de un solo producto. Restaurantes y hoteles subieron 9,65% en doce meses y los alimentos 8,27%. Qnomos indica que de cada 100 pesos que gastan los hogares, 76 van a bienes y servicios que suben más de 4% al año.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si El Niño sigue afectando la producción agrícola y el nivel de los embalses, los precios de alimentos y electricidad tienden a mantenerse altos, y el regreso a la meta de inflación podría tardar más. Si el alza de 9,9% del dólar llega a los precios al consumidor, los bienes importados podrían sumar presión. Si estos factores ceden, datos mensuales cercanos a 0,37% podrían moderarse."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-08-dane-unemployment-among-conflict-victims-was-10-": {
    "tease": "DANE reports that unemployment among conflict victims was 10.6% in 2025, above the 8.9% national rate. The gap is uneven: 13.7% for Afro-descendant victims, 10.9% for people displaced by force and 7.0% for Indigenous victims. Semana's point is that the minimum wage talks should consider groups that already struggle to find jobs.",
    "first": {
@@ -5231,6 +5194,67 @@
     "first": {
      "h": "Escenarios",
      "p": "Si las partes presentan propuestas el 10 de diciembre y las reuniones del 11 al 14 de diciembre encuentran puntos de acuerdo, un pacto antes del 15 de diciembre se vuelve más probable. Si los sindicatos mantienen los dos dígitos y los empresarios ofrecen mucho menos, la discusión tiende a pasar del primer plazo legal. La fuente no dice qué ocurre entonces."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-": {
+   "tease": "Banco de Bogotá expects unemployment in the 13 main cities to average 9.4% in 2027. That is 0.6 percentage points above the 8.8% it sees for the end of 2026. The bank points to weak growth and less government hiring. October's 8.9% may also look better than it is, because many people left the labor force.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If growth stays weak and the fiscal adjustment cuts public hiring, unemployment tends to drift toward that 9.4% average. If more people who stopped working start looking again, the measured rate tends to jump. The bank says October would have hit 10% at September's level of job search. If social services, industry and commerce keep adding jobs, they tend to offset part of the damage."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 40,
+   "es": {
+    "tease": "El Banco de Bogotá prevé que el desempleo en las 13 ciudades principales promedie 9,4 % en 2027. Son 0,6 puntos porcentuales más que el 8,8 % que estima para el cierre de 2026. El banco señala el bajo crecimiento y la menor contratación del Estado. El 8,9 % de octubre también puede verse mejor de lo que es, porque mucha gente salió de la fuerza laboral.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el crecimiento sigue débil y el ajuste fiscal recorta la contratación pública, el desempleo tiende a acercarse a ese promedio de 9,4 %. Si más personas que dejaron de trabajar vuelven a buscar empleo, la tasa medida tiende a saltar. El banco dice que en octubre habría llegado a 10 % con la búsqueda de septiembre. Si servicios sociales, industria y comercio siguen sumando empleos, tienden a compensar parte del daño."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-": {
+   "tease": "The Fed is widely expected to raise its main rate by 0.25 percentage points, to a range of 4% to 4.25%. Trump wants cuts instead. Inflation has climbed from 2.4% in January to 3.7% in September, and the Fed's goal is 2%. So the White House pressure runs straight into the Fed's own inflation numbers.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the Fed hikes as expected, the past gives no clear read on the dollar in pesos. In 20 of 41 past hikes the TRM was up five trading days later, with a median of -0.03%. That is mixed and could be chance. If the Fed signals more hikes, borrowing costs tend to stay high for longer."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    },
+    {
+     "event": "fed_cut",
+     "n": 33,
+     "en": "The Fed cuts rates",
+     "es": "La Fed baja su tasa"
+    }
+   ],
+   "checked": 16,
+   "es": {
+    "tease": "Se espera de forma generalizada que la Fed suba su tasa principal en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %. Trump pide recortes. La inflación pasó de 2,4 % en enero a 3,7 % en septiembre, y la meta de la Fed es 2 %. La presión de la Casa Blanca choca con las cifras que mira la Fed.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la Fed sube la tasa como se espera, el pasado no da una señal clara sobre el dólar en pesos. En 20 de 41 alzas anteriores la TRM estaba más alta cinco días hábiles después, con una mediana de -0,03 %. Es un historial mixto y podría ser azar. Si la Fed anuncia más alzas, el crédito tiende a seguir caro más tiempo."
     },
     "parts": [
      "Quién lo siente primero",

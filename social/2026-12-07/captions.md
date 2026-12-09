@@ -94,3 +94,19 @@ The dollar closed at 3,498.10 pesos on Monday, 1.90 pesos below Friday's close o
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-07-banco-de-bogot-expects-unemployment-in-colombia--es.png
+
+El Banco de Bogotá prevé que el desempleo en las 13 ciudades principales sea de 9,4 % en 2027
+
+El equipo de Investigaciones Económicas del Banco de Bogotá proyecta que el desempleo en las 13 ciudades principales promediará 9,4 % en 2027.
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-07-banco-de-bogot-expects-unemployment-in-colombia--en.png
+
+Banco de Bogotá expects unemployment in Colombia's 13 main cities to average 9.4% in 2027
+
+Banco de Bogotá's economics team projects that unemployment in the 13 main cities will average 9.4% in 2027.
+
+Not investment advice. #markets #investing #economy
+
