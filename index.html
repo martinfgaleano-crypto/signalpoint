@@ -1737,6 +1737,47 @@ html .pnode.lockd,html .pn-wrap .pnode.exam.off{background:var(--sunk)!important
 html .pnode.exam:not(.off){box-shadow:none!important}
 html .pnode:active{transform:scale(.97)}
 html body .pc-tile,html body .s15-card,html body .s19-ev,html body .pf-t,html body .hm-act,html body .hm-v,html body .ccard,html body .lib-r{border-bottom:0!important}
+
+/* S21 · Pulido del estilo sobrio (8 dic): cada sección con su color de identidad en detalles pequeños
+   (barra corta sobre el título, íconos, fechas), tarjetas separadas por sombra suave, selector de país claro
+   y una sola regla de letras: serifa solo en títulos de sección y titulares de noticias. */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+html body{--sec:#2F5BFF;--sec-soft:rgba(47,91,255,.10)}
+html body[data-view=briefing]{--sec:#8B3FC9;--sec-soft:rgba(139,63,201,.10)}
+html body[data-view=checkpoints]{--sec:#0E8A6A;--sec-soft:rgba(14,138,106,.11)}
+html body[data-view=learn]{--sec:#D9620F;--sec-soft:rgba(217,98,15,.11)}
+html body[data-view=exposure]{--sec:#0B7FA6;--sec-soft:rgba(11,127,166,.11)}
+/* cabecera: un tinte suave del color de la sección, texto oscuro, sin degradado */
+html body[data-view] .strip,html .hm-band{border-top:0!important;background:var(--sec-soft)!important;border-radius:20px!important;padding:18px 18px 16px!important;margin:12px 0 16px!important}
+html body[data-view] .strip:before,html body[data-view] .strip:after,html .hm-band:before{display:none!important}
+html body[data-view] .strip h1,html .hm-band h1{font-size:26px!important;line-height:1.15!important;text-wrap:balance}
+html .hm-band .hm-eye,html .pf-sim{color:var(--sec)!important}
+html body[data-view] .strip .facts,html body[data-view] .strip>p,html .hm-band .hm-what{text-wrap:pretty;font-size:15.5px!important;line-height:1.45!important;color:#3F4350!important}
+html .hm-band .pc-pick,html body[data-view] .strip .pc-pick{background:rgba(255,255,255,.7)!important}
+/* selector de país: control segmentado claro */
+html .pc-pick{display:inline-flex!important;background:#E3E4EA!important;}
+html .pc-pick,html .hm-band .pc-pick,html body[data-view] .strip .pc-pick{display:inline-flex!important;border:0!important;border-radius:12px!important;padding:3px!important;box-shadow:none!important}
+html .pc-pick button,html .hm-band .pc-pick button,html body[data-view] .strip .pc-pick button{border-radius:9px!important;min-height:36px;padding:7px 18px!important;color:#3F4350!important;font-weight:600!important}
+html .pc-pick button[aria-pressed=true],html .hm-band .pc-pick button[aria-pressed=true],html body[data-view] .strip .pc-pick button[aria-pressed=true]{background:var(--ink)!important;color:#fff!important;box-shadow:0 1px 2px rgba(0,0,0,.2)!important}
+/* tarjetas: blancas con sombra suave en capas, no flotando sin borde */
+html .hm-today,html .hm-val,html .hm-act,html .hm-next,html .pc-tile,html details.s16-fold,html .s15-card,html .s19-ev,html details.s19-fold,html details.s15-old,html .unit,html .paper,html .pf-t,html .pf-realrow,html .lh-next.s17-hero,html .s15-more{box-shadow:0 0 0 1px rgba(17,24,39,.05),0 1px 2px rgba(17,24,39,.05),0 6px 16px -8px rgba(17,24,39,.10)!important}
+html .paper .pf-t,html .s14-c .pf-t{box-shadow:0 0 0 1px rgba(17,24,39,.08)!important}
+/* una sola regla de letras: la frase del dato de Inicio en sans, cifras tabulares */
+html .hm-idea .hm-line{font-family:var(--body)!important;font-size:19px!important;font-weight:700!important;letter-spacing:-.01em!important;line-height:1.3!important}
+html .hm-big,html .pc-v,html .s19-d{font-variant-numeric:tabular-nums}
+html .s15-card h3,html .s15-h,html .s19-sec>h2,html .s14-c>h2{text-wrap:balance}
+/* subtítulos de grupo (Esta semana, Lo más importante…) con la misma medida */
+html .s15-h,html .s19-sec>h2{font-size:22px!important;margin:26px 0 12px!important}
+/* identidad de sección en detalles: fechas, íconos y etiquetas */
+html .s19-d,html .s19-d.tbd{background:var(--sec-soft)!important;color:var(--sec)!important}
+html .s19-d *{color:var(--sec)!important}
+html .unit-h .u-ic,html .unit-h .freetag,html .hm-v>span:first-child,html .hm-next>span:first-child{background:var(--sec-soft)!important;color:var(--sec)!important}
+html .unit-h .u-ic *{color:var(--sec)!important}
+html .unit-h .u-p i{background:var(--sec)!important}
+html .pc-sec{color:var(--sec)!important;font-weight:700!important;letter-spacing:.1em!important}
+/* botones: sensación al tocar */
+html .btn,html .btn-w,html .pf-t .btn{transition:transform 140ms cubic-bezier(.22,1,.36,1),background-color 180ms ease}
+html .btn:active,html .btn-w:active{transform:scale(.97)!important}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2788,7 +2829,7 @@ function hmTicks(c,hid){return '<div class="hm-ticks">'+PC[c].rows.filter(functi
 function vHome(){
   var c=s15Country(),hid=PC[c].hero,h=S.markets[hid],f=pcFrom(),news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=news[0],ev=hmNext(c),k=mnStreak().n;
   var today=new Date().toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{weekday:"long",day:"numeric",month:"long"});
-  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("The economy that touches you, in plain words.","La economía que te toca, en palabras simples.")+"</h1><p class=\"hm-what\">"+T("What happened, who it touches and what comes next, with the source one tap away.","Qué pasó, a quién le toca y qué viene, con la fuente a un clic.")+"</p>"+(SP_BOLD?'<p class="hm-who">'+T("Written by AI from cited sources, corrections in plain sight. ","Escrito por IA a partir de fuentes citadas, con correcciones a la vista. ")+'<button class="linkish" data-view="method">'+T("Who makes it and how →","Quién lo hace y cómo →")+"</button></p>":"")+pcPickHtml()+(SP_BOLD?"":hmActs())+"</div>";
+  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("The economy that touches you, in plain words.","La economía que te toca, en palabras simples.")+"</h1><p class=\"hm-what\">"+T("What happened, who it touches and what comes next, with the source one tap away.","Qué pasó, a quién le toca y qué viene, con la fuente a un clic.")+"</p>"+pcPickHtml()+(SP_BOLD?"":hmActs())+"</div>";
   var idea="";
   if(h&&h.series&&h.series.length>1&&f){h.id=hid;var i=pcIdx(h,f),cl=mClause(h,i),up=cl.dir==="up",last=mLast(h)[0],days=Math.round((Date.parse(last)-Date.parse(f))/864e5);
     var why=hid==="usdcop"?T("If you pay for something in dollars (trips, online shopping, debts), today it costs you "+(up?"more":"less")+" in pesos.","Si pagas algo en dólares (viajes, compras por internet, deudas), hoy te cuesta "+(up?"más":"menos")+" en pesos."):T("If you have retirement savings in a stock fund (like a 401(k)), it probably moved about the same.","Si tienes ahorros para el retiro en un fondo de acciones (como un 401(k)), probablemente se movió parecido.");
