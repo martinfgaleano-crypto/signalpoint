@@ -1,118 +1,117 @@
 {
  "briefs": [
   {
-   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
-   "title": "Colombian dollar closes almost flat at 3,498.10 pesos ahead of inflation data",
+   "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "title": "Colombia's minimum wage talks resume after November inflation of 6.62%",
    "category": "Macro data",
    "region": "Colombia",
-   "eventDate": "2026-12-07",
+   "eventDate": "2026-12-09",
    "evidence": "B",
    "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-estable-debajo-de-3-500-previo-al-dato-de-inflacion-de-noviembre-y-al-festivo-local/"
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/gobierno/en-vivo-gobierno-empresarios-y-sindicatos-buscan-definir-salario-minimo-2027-tras-conocerse-el-dato-de-inflacion-507953"
    },
-   "summary": "The dollar closed at 3,498.10 pesos on Monday, 1.90 pesos below Friday's close of 3,500 pesos. During the day it ranged from a low of 3,475.55 pesos to a high of 3,505.25 pesos, with fewer trades than usual. DANE was due to publish November inflation at 6:00 p.m.; Andrés Sánchez of Credicorp Capital said the market expects annual inflation of 6.57%, up from 6.30% the previous month. There is no local trading on Tuesday, December 8, because of a holiday, and operations resume on Wednesday. Brent oil fell 1.23% to US$90.50 per barrel, and the interest rate on 2033 government bonds (TES) rose to 13.066% from 12.961%.",
+   "summary": "The government, business groups and unions held a new session on 9 December to set the 2027 minimum wage raise. Annual inflation in November 2026 was 6.62%, according to the official figure, and it is one of the references for the talks. The head of the CUT union federation, Nelson Javier Alarcón, said the 38.5% raise figure does not reflect his organization's position. He said the raise 'must be double digits' but did not give an exact percentage. The first legal deadline to reach an agreement is 15 December.",
    "actors": [
     {
-     "name": "Colombian foreign-exchange traders",
+     "name": "Minimum wage earners",
      "ticker": "",
      "impact": "undetermined",
-     "reason": "They kept the dollar in a narrow range while waiting for the inflation figure and the US Federal Reserve decision this week."
+     "reason": "The size of the 2027 raise is still open and will set their pay for next year."
     },
     {
-     "name": "Holders of Colombian government bonds (TES)",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The Global X fund that tracks these bonds lost 0.34% in value and rates rose on the 2028, 2033, 2036 and 2050 maturities."
-    },
-    {
-     "name": "Participants in the 2027 minimum wage talks",
+     "name": "Employers",
      "ticker": "",
      "impact": "undetermined",
-     "reason": "The source says the inflation figure matters for the discussion on the 2027 minimum wage increase."
+     "reason": "A larger raise would raise payroll costs, but no business proposal is in the source."
     },
     {
-     "name": "Oil exporters",
+     "name": "CUT union federation",
      "ticker": "",
-     "impact": "adverse",
-     "reason": "Brent fell 1.23% and WTI fell 1.31% as Middle East exports recovered and a global oil surplus is projected for 2027."
+     "impact": "undetermined",
+     "reason": "It asks for a double-digit raise but has not named a figure."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It takes part in the negotiating table and has not given a figure in the source."
     }
    ],
    "watch": [
     {
-     "text": "DANE's November inflation figure compared with the 6.57% annual rate expected by the market",
-     "due": "2026-12-07",
+     "text": "Government, employers and unions present their proposed raise percentages",
+     "due": "2026-12-10",
      "status": "open",
      "kind": "observation",
-     "note": "Check DANE's release of annual inflation for November."
+     "note": "Check Portafolio and official statements on the 10 December session."
     },
     {
-     "text": "Dollar behavior when Colombian trading resumes after the December 8 holiday",
-     "due": "2026-12-09",
+     "text": "Parties reach an agreement before the first legal deadline",
+     "due": "2026-12-15",
      "status": "open",
      "kind": "observation",
-     "note": "Compare the Wednesday close with the 3,498.10 pesos close of Monday."
+     "note": "Check whether an agreed percentage is announced by 15 December."
     },
     {
-     "text": "US Federal Reserve interest rate decision later this week",
+     "text": "CUT states the exact raise it supports",
      "due": "",
      "status": "open",
      "kind": "observation",
-     "note": "Check the Fed's official announcement and the dollar's reaction against the peso."
+     "note": "Look for statements by Nelson Javier Alarcón."
     }
    ],
    "unknowns": [
-    "Will November inflation come in at, above or below the 6.57% that the market expects?",
-    "How will the dollar react to the Fed decision once the local market reopens?",
-    "How will the inflation figure influence the 2027 minimum wage increase?"
+    "What exact raise will each side propose?",
+    "Where does the 38.5% figure come from?",
+    "What happens if no agreement is reached by 15 December?"
    ],
    "tags": [
-    "dollar",
+    "minimum wage",
     "Colombia",
     "inflation",
-    "DANE",
-    "Fed",
-    "oil"
+    "CUT",
+    "labor"
    ],
    "es": {
-    "title": "Dólar en Colombia cierra casi sin cambios en 3.498,10 pesos antes del dato de inflación",
-    "summary": "El dólar cerró el lunes en 3.498,10 pesos, 1,90 pesos por debajo del cierre del viernes de 3.500 pesos. Durante la jornada se movió entre un mínimo de 3.475,55 pesos y un máximo de 3.505,25 pesos, con menos operaciones de lo habitual. El DANE publicaría la inflación de noviembre a las 6:00 p. m.; Andrés Sánchez, de Credicorp Capital, indicó que el mercado espera una inflación anual de 6,57 %, frente a 6,30 % del mes anterior. El martes 8 de diciembre no habrá negociación local por el festivo y las operaciones se reanudan el miércoles. El petróleo Brent cayó 1,23 % hasta US$90,50 por barril, y la tasa de los TES (bonos del Gobierno) a 2033 subió a 13,066 % desde 12,961 %.",
+    "title": "En Colombia se reanuda la negociación del salario mínimo tras inflación de 6,62 % en noviembre",
+    "summary": "El Gobierno, los empresarios y los sindicatos tuvieron una nueva sesión el 9 de diciembre para definir el aumento del salario mínimo de 2027. La inflación anual de noviembre de 2026 fue de 6,62 %, según el dato oficial, y es una de las referencias de la discusión. El presidente de la CUT, Nelson Javier Alarcón, dijo que la cifra de 38,5 % no representa la posición de su central. Afirmó que el aumento «debe ser dos dígitos», pero no dio un porcentaje exacto. El primer plazo legal para llegar a un acuerdo vence el 15 de diciembre.",
     "actors": [
      {
-      "name": "Operadores de divisas en Colombia",
-      "reason": "Mantuvieron el dólar en un rango estrecho mientras esperaban el dato de inflación y la decisión de la Reserva Federal de Estados Unidos esta semana."
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "El tamaño del aumento de 2027 sigue abierto y definirá su pago del próximo año."
      },
      {
-      "name": "Tenedores de bonos del Gobierno colombiano (TES)",
-      "reason": "El fondo de Global X que replica estos bonos perdió 0,34 % de su valor y las tasas subieron en los vencimientos de 2028, 2033, 2036 y 2050."
+      "name": "Empresarios",
+      "reason": "Un aumento mayor subiría el costo de la nómina, pero la fuente no trae propuestas del sector."
      },
      {
-      "name": "Participantes en la discusión del salario mínimo de 2027",
-      "reason": "La fuente señala que la cifra de inflación es relevante para la discusión sobre el aumento del salario mínimo de 2027."
+      "name": "Central Unitaria de Trabajadores (CUT)",
+      "reason": "Pide un aumento de dos dígitos, pero no ha dado una cifra."
      },
      {
-      "name": "Exportadores de petróleo",
-      "reason": "El Brent cayó 1,23 % y el WTI 1,31 % porque se recuperaron las exportaciones de Medio Oriente y se proyecta un superávit global de crudo en 2027."
+      "name": "Gobierno colombiano",
+      "reason": "Participa en la mesa de concertación y la fuente no trae una cifra suya."
      }
     ],
     "watch": [
      {
-      "text": "Dato de inflación de noviembre del DANE frente al 6,57 % anual que espera el mercado",
-      "note": "Revisar la publicación del DANE sobre inflación anual de noviembre."
+      "text": "Gobierno, empresarios y sindicatos presentan los porcentajes de aumento que proponen",
+      "note": "Revisar Portafolio y comunicados oficiales de la sesión del 10 de diciembre."
      },
      {
-      "text": "Comportamiento del dólar cuando se reanude la negociación local tras el festivo del 8 de diciembre",
-      "note": "Comparar el cierre del miércoles con el cierre del lunes de 3.498,10 pesos."
+      "text": "Las partes llegan a un acuerdo antes del primer plazo legal",
+      "note": "Verificar si se anuncia un porcentaje acordado hasta el 15 de diciembre."
      },
      {
-      "text": "Decisión de tasas de interés de la Reserva Federal de Estados Unidos esta semana",
-      "note": "Revisar el anuncio oficial de la Fed y la reacción del dólar frente al peso."
+      "text": "La CUT dice el porcentaje exacto que respalda",
+      "note": "Buscar declaraciones de Nelson Javier Alarcón."
      }
     ],
     "unknowns": [
-     "¿La inflación de noviembre será igual, mayor o menor que el 6,57 % que espera el mercado?",
-     "¿Cómo reaccionará el dólar a la decisión de la Fed cuando reabra el mercado local?",
-     "¿Cómo influirá el dato de inflación en el aumento del salario mínimo de 2027?"
+     "¿Qué aumento exacto propondrá cada parte?",
+     "¿De dónde sale la cifra de 38,5 %?",
+     "¿Qué pasa si no hay acuerdo el 15 de diciembre?"
     ]
    }
   },
@@ -4251,7 +4250,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-09T14:01:12.542874+00:00",
+ "updatedAt": "2026-12-09T14:33:34.665238+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4262,6 +4261,7 @@
   "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
   "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
   "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
+  "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
   "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic"
  ],
  "insights": {
@@ -5214,40 +5214,27 @@
     ]
    }
   },
-  "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-": {
-   "tease": "The dollar barely moved: it closed at 3,498.10 pesos, 1.90 pesos below Friday's 3,500, with fewer trades than usual. The source ties the calm to caution before November inflation data and the US Federal Reserve decision. So the quiet looks like waiting, not a verdict. Meanwhile, the rate on 2033 TES rose to 13.066% from 12.961%.",
+  "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem": {
+   "tease": "Talks on the 2027 minimum wage are moving again. November inflation came in at 6.62%, and it is one of the numbers on the table. The CUT says a 38.5% raise is not its position, yet it wants a double-digit raise. No side has named a firm figure in the source, so the raise is still open.",
    "first": {
     "h": "Scenarios",
-    "p": "If November inflation comes in above the 6.57% expected, local rates tend to stay high, since lenders ask for more compensation for rising prices. If it lands at or below 6.57%, that pressure tends to ease. If the dollar later jumps 1.5% or more in a day, Colombian stocks rose five days later in only 42 of 106 past cases (40%), a tendency that may be chance."
+    "p": "If the sides share proposals on 10 December and the meetings from 11 to 14 December find middle ground, a deal by 15 December becomes more likely. If unions hold to double digits while employers offer much less, talks tend to run past the first legal deadline. The source does not say what happens then."
    },
    "parts": [
     "Who feels it first",
-    "What would change the reading"
+    "What would change things"
    ],
-   "basis": [
-    {
-     "event": "brent_up",
-     "n": 286,
-     "en": "Brent rises 2.5% or more in a day",
-     "es": "El Brent sube 2,5% o más en un día"
-    },
-    {
-     "event": "trm_up",
-     "n": 132,
-     "en": "The dollar jumps 1.5% or more against the peso in a day",
-     "es": "El dólar sube 1,5% o más en un día frente al peso"
-    }
-   ],
-   "checked": 20,
+   "basis": [],
+   "checked": 18,
    "es": {
-    "tease": "El dólar casi no se movió: cerró en 3.498,10 pesos, 1,90 pesos por debajo de los 3.500 del viernes, con menos operaciones de lo habitual. La fuente asocia la calma con la cautela antes del dato de inflación de noviembre y la decisión de la Reserva Federal. La quietud parece espera, no un veredicto. Entre tanto, la tasa de los TES a 2033 subió a 13,066 % desde 12,961 %.",
+    "tease": "La negociación del salario mínimo de 2027 sigue en marcha. La inflación de noviembre fue de 6,62 %, y es una de las cifras sobre la mesa. La CUT dice que el 38,5 % no es su posición, pero quiere un aumento de dos dígitos. Ninguna parte ha dado una cifra firme en la fuente, así que el aumento sigue abierto.",
     "first": {
      "h": "Escenarios",
-     "p": "Si la inflación de noviembre supera el 6,57 % esperado, las tasas locales tienden a mantenerse altas, porque los prestamistas piden más compensación por el alza de precios. Si queda en 6,57 % o menos, esa presión tiende a ceder. Si el dólar sube luego 1,5 % o más en un día, las acciones colombianas subieron cinco días después en solo 42 de 106 casos pasados (40 %), una tendencia que puede ser azar."
+     "p": "Si las partes presentan propuestas el 10 de diciembre y las reuniones del 11 al 14 de diciembre encuentran puntos de acuerdo, un pacto antes del 15 de diciembre se vuelve más probable. Si los sindicatos mantienen los dos dígitos y los empresarios ofrecen mucho menos, la discusión tiende a pasar del primer plazo legal. La fuente no dice qué ocurre entonces."
     },
     "parts": [
      "Quién lo siente primero",
-     "Qué cambiaría la lectura"
+     "Qué cambiaría las cosas"
     ]
    }
   }
@@ -5354,6 +5341,13 @@
    "kind": "premarket",
    "reason": "Pre-market note for a single day; that session is over.",
    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+  },
+  {
+   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+   "date": "2026-12-09",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
   },
   {
    "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",

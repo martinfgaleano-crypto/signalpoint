@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-09T13:57:25.983399+00:00",
+ "generatedAt": "2026-12-09T14:31:00.675839+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 4 Dec 2026 21:30:00 GMT)",
-  "US Energy Information Administration": "2 (first date: Tue, 8 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-09 13:43:03)",
-  "Portafolio": "10 (first date: 2026-12-09T08:31:54-05:00)",
-  "La República": "60 (first date: Wed, 09 Dec 2026 13:54:18 +0000)",
+  "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-09 14:00:00)",
+  "Portafolio": "10 (first date: 2026-12-09T09:00:00-05:00)",
+  "La República": "60 (first date: Wed, 09 Dec 2026 14:07:24 +0000)",
   "Bloomberg Línea": "18 (first date: Wed, 09 Dec 2026 13:49:59 +0000)",
   "Bloomberg Línea (economía)": "13 (first date: Sat, 06 Jun 2026 10:00:00 +0000)",
-  "Semana (economía)": "33 (first date: Wed, 09 Dec 2026 13:26:47 +0000)",
-  "El Colombiano (negocios)": "23 (first date: Wed, 09 Dec 2026 13:13:37 GMT)",
+  "Semana (economía)": "33 (first date: Wed, 09 Dec 2026 14:14:38 +0000)",
+  "El Colombiano (negocios)": "23 (first date: Wed, 09 Dec 2026 13:37:00 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
@@ -20,8 +20,8 @@
   "CNBC Finance": "6 (first date: Wed, 09 Dec 2026 12:26:13 GMT)",
   "NPR Business": "10 (first date: Wed, 09 Dec 2026 05:00:00 -0500)",
   "NPR Economy": "4 (first date: Wed, 09 Dec 2026 04:41:04 -0500)",
-  "PBS NewsHour (economy)": "4 (first date: Tue, 08 Dec 2026 15:47:32 -0500)",
-  "CBS MoneyWatch": "17 (first date: Wed, 09 Dec 2026 08:27:41 -0500)",
+  "PBS NewsHour (economy)": "5 (first date: Wed, 09 Dec 2026 08:57:09 -0500)",
+  "CBS MoneyWatch": "18 (first date: Wed, 09 Dec 2026 09:21:43 -0500)",
   "The Guardian (US business)": "11 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
  },
  "briefs": [
@@ -593,26 +593,467 @@
      "¿Cómo influirá el dato de inflación en el aumento del salario mínimo de 2027?"
     ]
    }
+  },
+  {
+   "id": "2026-12-08-trump-asks-fed-governors-to-cut-interest-rates-d",
+   "title": "Trump asks Fed governors to cut interest rates days before the Fed is expected to raise them",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting"
+   },
+   "summary": "President Donald Trump sent an email to Federal Reserve governors, according to CNBC and The New York Times, arguing that rates are too high. The Fed is widely expected to raise its key rate by a quarter point to about 4.1% on Wednesday. That would be its second increase in three months. Core inflation, which leaves out food and energy, was 3.3% in October from a year earlier, up from 3.1% in September. The economy grew at an annual rate of 4.3% in the July-September quarter.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It faces public pressure from the president while it weighs how fast to raise rates against inflation that has worsened in recent months."
+    },
+    {
+     "name": "Households and businesses with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Fed's rate can influence the cost of mortgages, auto loans and business loans, so a rate increase can make borrowing more expensive."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The White House wants lower rates, but the Fed is expected to raise them, and a White House official called the central bank «totally political»."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed decision on Wednesday: whether it raises its key rate a quarter point to about 4.1%",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's rate announcement and Chair Kevin Warsh's news conference."
+    },
+    {
+     "text": "Whether the Fed raises rates again in January and March or pauses in January, as it did in October",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's January and March decisions and statements from its officials."
+    },
+    {
+     "text": "Whether core inflation keeps rising after 3.3% in October as gas prices fall",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly release of the inflation measure the Fed prefers."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed raise rates every meeting or every other meeting?",
+    "Does Warsh see current inflation as a one-time shock or as the result of strong demand?",
+    "Will the pressure from Trump change how Fed officials vote?"
+   ],
+   "tags": [
+    "Fed",
+    "Trump",
+    "interest rates",
+    "inflation",
+    "Warsh"
+   ],
+   "es": {
+    "title": "Trump pide a la Fed bajar las tasas, cuando se espera que las suba el miércoles",
+    "summary": "El presidente Donald Trump envió un correo a los gobernadores de la Reserva Federal, según CNBC y The New York Times, en el que dice que las tasas están demasiado altas. Se espera de forma generalizada que la Fed suba su tasa principal un cuarto de punto, a cerca de 4,1 %, el miércoles. Sería su segunda alza en tres meses. La inflación básica, que no incluye alimentos ni energía, fue de 3,3 % en octubre frente a un año antes, y venía de 3,1 % en septiembre. La economía creció a una tasa anual de 4,3 % en el trimestre de julio a septiembre.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Recibe presión pública del presidente mientras decide qué tan rápido subir las tasas frente a una inflación que ha empeorado en los últimos meses."
+     },
+     {
+      "name": "Hogares y empresas con créditos",
+      "reason": "La tasa de la Fed puede influir en el costo de las hipotecas, los créditos de carro y los préstamos a empresas, así que un alza puede encarecer el endeudamiento."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "La Casa Blanca quiere tasas más bajas, pero se espera que la Fed las suba, y un funcionario de la Casa Blanca dijo que el banco central es «totalmente político»."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Fed el miércoles: si sube su tasa principal un cuarto de punto, a cerca de 4,1 %",
+      "note": "Revisar el anuncio de tasas de la Fed y la rueda de prensa del presidente Kevin Warsh."
+     },
+     {
+      "text": "Si la Fed vuelve a subir las tasas en enero y marzo o hace una pausa en enero, como en octubre",
+      "note": "Revisar las decisiones de la Fed de enero y marzo y las declaraciones de sus funcionarios."
+     },
+     {
+      "text": "Si la inflación básica sigue subiendo después de 3,3 % en octubre, mientras baja la gasolina",
+      "note": "Revisar la próxima publicación mensual de la medida de inflación que prefiere la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿La Fed subirá las tasas en cada reunión o una de cada dos?",
+     "¿Warsh ve la inflación actual como un golpe pasajero o como resultado de una demanda fuerte?",
+     "¿La presión de Trump cambiará la forma en que votan los funcionarios de la Fed?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-dollar-opens-at-3-502-pesos-in-colombia-as-the-f",
+   "title": "Dollar opens at 3,502 pesos in Colombia as the Fed is expected to raise rates today",
+   "category": "Macro data",
+   "region": "Colombia / US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano (negocios)",
+    "url": "https://www.elcolombiano.com/negocios/dolar-colombia-precio-hoy-decision-fed-KH44612329"
+   },
+   "summary": "The dollar opened at 3,502 pesos in Colombia, 11.48 pesos above the official rate (TRM) of 3,490.52 pesos. Traders see a 95% chance that the Fed raises its interest rate by 0.25 percentage points later in the day, and about a 5% chance of a 0.50-point rise, according to CME's FedWatch tool. Investors are also waiting for the Fed's projections for 2027, because a weaker-than-expected November jobs report reopened the debate over how much more tightening is needed. Mauricio Acevedo of Corficolombiana says the dollar will keep moving sideways with sharp swings.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The dollar opened above the official rate, but the source describes sideways trading with sharp swings."
+    },
+    {
+     "name": "Currency investors",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They are waiting for the Fed's rate decision and its 2027 projections before taking a view on the dollar."
+    },
+    {
+     "name": "Japanese yen",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The yen fell 0.3% to 161.20 per dollar, above the 160 level that often puts traders on alert for government intervention."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed rate decision and press conference",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the Fed raised rates by 0.25 percentage points, as traders expect, in its official statement."
+    },
+    {
+     "text": "Fed projections chart for 2027",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the published rate projections and compare them with what investors expected."
+    },
+    {
+     "text": "Dollar close in Colombia after the Fed decision",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next official rate (TRM) and the close with the 3,502 peso opening."
+    }
+   ],
+   "unknowns": [
+    "Where did the dollar close on Wednesday in Colombia? The source gives a close of 3,490.90 pesos without a clear date.",
+    "What will the Fed's projections show for rates in 2027?",
+    "Will the yen's move above 160 per dollar lead to government intervention?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "Fed",
+    "interest rates",
+    "TRM",
+    "yen"
+   ],
+   "es": {
+    "title": "El dólar abrió en 3.502 pesos en Colombia y se espera que la Fed suba hoy las tasas de interés",
+    "summary": "El dólar abrió en 3.502 pesos en Colombia, 11,48 pesos por encima de la TRM, que fue de 3.490,52 pesos. Los operadores ven una probabilidad de 95 % de que la Fed suba hoy su tasa de interés en 0,25 puntos porcentuales, y cerca de 5 % de que la suba en 0,50 puntos, según la herramienta FedWatch de CME. Los inversionistas también esperan las proyecciones de la Fed para 2027, porque un reporte de empleo de noviembre más débil de lo esperado reabrió el debate sobre cuánto más hay que subir las tasas. Mauricio Acevedo, de Corficolombiana, dice que el dólar seguirá de lado y con cambios bruscos.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "El dólar abrió por encima de la TRM, pero la fuente describe un mercado lateral y con cambios bruscos."
+     },
+     {
+      "name": "Inversionistas en divisas",
+      "reason": "Esperan la decisión de tasas de la Fed y sus proyecciones para 2027 antes de definir su postura sobre el dólar."
+     },
+     {
+      "name": "Yen japonés",
+      "reason": "El yen cayó 0,3 % a 161,20 por dólar, por encima del nivel de 160 que suele poner en alerta a los operadores por una posible intervención del gobierno."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de tasas y rueda de prensa de la Fed",
+      "note": "Revisar en el comunicado oficial si la Fed subió las tasas en 0,25 puntos porcentuales, como esperan los operadores."
+     },
+     {
+      "text": "Gráfico de proyecciones de la Fed para 2027",
+      "note": "Leer las proyecciones publicadas y compararlas con lo que esperaban los inversionistas."
+     },
+     {
+      "text": "Cierre del dólar en Colombia después de la decisión de la Fed",
+      "note": "Comparar la TRM siguiente y el cierre con la apertura de 3.502 pesos."
+     }
+    ],
+    "unknowns": [
+     "¿En cuánto cerró el dólar el miércoles en Colombia? La fuente menciona un cierre de 3.490,90 pesos sin fecha clara.",
+     "¿Qué mostrarán las proyecciones de la Fed sobre las tasas en 2027?",
+     "¿Llevará el yen por encima de 160 por dólar a una intervención del gobierno japonés?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-central-bank-chief-villar-minimum-wage-must-rise",
+   "title": "Central bank chief Villar: minimum wage must rise more than inflation, now 6.3%",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-08",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/articulo/este-seria-el-aumento-minimo-del-salario-minimo-segun-el-gerente-del-banco-de-la-republica/202653/"
+   },
+   "summary": "Leonardo Villar, head of the Banco de la República, said in an interview with El Colombiano that a constitutional ruling requires the minimum wage rise to be above observed inflation. He said inflation this year may end somewhat above the current 6.3%, and that figure would be the minimum rise. He declined to give a number or range. He noted that raises have been very large in the last five years, especially the 23% rise for 2026, and that productivity grew only 0.15% last year. He said the decision should fit with inflation falling toward the 3% target.",
+   "actors": [
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Villar says the rise must beat inflation, but he also warns that a rise absorbed by prices does not help them."
+    },
+    {
+     "name": "Employers and business groups",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A rise above 6.3% raises payroll costs, and Villar says low productivity and formal jobs should be weighed."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Villar says a big rise means higher government payments, especially pensions, which strains public accounts."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Villar says large wage rises add to inflation and can lead to the need for higher interest rates."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Employers and unions present their proposals for the 2027 minimum wage at the negotiating table",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check press coverage of the wage talks and the figures each side puts forward."
+    },
+    {
+     "text": "Final government decision on the 2027 minimum wage increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the decreed percentage with inflation at year-end and with Villar's minimum of about 6.3%."
+    },
+    {
+     "text": "Inflation reading and Banco de la República's path toward the 3% target",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the next DANE inflation reports and central bank statements."
+    }
+   ],
+   "unknowns": [
+    "What percentage will the government set for 2027, and will employers and unions agree?",
+    "How far above inflation could the rise go once productivity is counted, given Villar gave no number?",
+    "How much would a large rise push inflation and interest rates, as Villar warns?"
+   ],
+   "tags": [
+    "salario mínimo",
+    "Banco de la República",
+    "inflación",
+    "Colombia",
+    "productividad"
+   ],
+   "es": {
+    "title": "Villar, del Banco de la República: el salario mínimo debe subir más que la inflación (6,3 %)",
+    "summary": "Leonardo Villar, gerente del Banco de la República, dijo en una entrevista con El Colombiano que una sentencia constitucional obliga a que el aumento del salario mínimo supere la inflación observada. Según él, la inflación de este año podría terminar algo por encima del 6,3 % actual, y esa cifra sería el aumento mínimo. No quiso dar un número ni un rango. Recordó que los aumentos han sido muy fuertes en los últimos cinco años, en especial el de 23 % para 2026, y que la productividad creció apenas 0,15 % el año pasado. Dijo que la decisión debe ser coherente con una inflación que baje hacia la meta de 3 %.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "Villar dice que el aumento debe superar la inflación, pero advierte que no sirve si los precios se lo comen."
+     },
+     {
+      "name": "Empresarios y gremios",
+      "reason": "Un alza por encima de 6,3 % sube los costos de nómina, y Villar pide tener en cuenta la baja productividad y la formalización."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Villar explica que un alza grande implica mayores pagos del Gobierno, sobre todo en pensiones, lo que presiona las cuentas públicas."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Villar dice que alzas muy fuertes alimentan la inflación y pueden llevar a necesitar tasas de interés más altas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Empresarios y trabajadores presentan sus propuestas para el salario mínimo de 2027 en la mesa de concertación",
+      "note": "Revisar la prensa sobre la negociación y las cifras de cada sector."
+     },
+     {
+      "text": "Decisión final del Gobierno sobre el aumento del salario mínimo de 2027",
+      "note": "Comparar el porcentaje decretado con la inflación de cierre de año y con el mínimo de cerca de 6,3 % que mencionó Villar."
+     },
+     {
+      "text": "Dato de inflación y camino del Banco de la República hacia la meta de 3 %",
+      "note": "Seguir los próximos informes de inflación del DANE y los comunicados del Banco."
+     }
+    ],
+    "unknowns": [
+     "¿Qué porcentaje fijará el Gobierno para 2027 y habrá acuerdo entre empresarios y trabajadores?",
+     "¿Cuánto por encima de la inflación podría ir el alza si se cuenta la productividad, si Villar no dio cifra?",
+     "¿Cuánto empujaría un alza grande la inflación y las tasas de interés, como advierte Villar?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "title": "Colombia's minimum wage talks resume after November inflation of 6.62%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/gobierno/en-vivo-gobierno-empresarios-y-sindicatos-buscan-definir-salario-minimo-2027-tras-conocerse-el-dato-de-inflacion-507953"
+   },
+   "summary": "The government, business groups and unions held a new session on 9 December to set the 2027 minimum wage raise. Annual inflation in November 2026 was 6.62%, according to the official figure, and it is one of the references for the talks. The head of the CUT union federation, Nelson Javier Alarcón, said the 38.5% raise figure does not reflect his organization's position. He said the raise 'must be double digits' but did not give an exact percentage. The first legal deadline to reach an agreement is 15 December.",
+   "actors": [
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The size of the 2027 raise is still open and will set their pay for next year."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "A larger raise would raise payroll costs, but no business proposal is in the source."
+    },
+    {
+     "name": "CUT union federation",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It asks for a double-digit raise but has not named a figure."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It takes part in the negotiating table and has not given a figure in the source."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Government, employers and unions present their proposed raise percentages",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Portafolio and official statements on the 10 December session."
+    },
+    {
+     "text": "Parties reach an agreement before the first legal deadline",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether an agreed percentage is announced by 15 December."
+    },
+    {
+     "text": "CUT states the exact raise it supports",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for statements by Nelson Javier Alarcón."
+    }
+   ],
+   "unknowns": [
+    "What exact raise will each side propose?",
+    "Where does the 38.5% figure come from?",
+    "What happens if no agreement is reached by 15 December?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "inflation",
+    "CUT",
+    "labor"
+   ],
+   "es": {
+    "title": "En Colombia se reanuda la negociación del salario mínimo tras inflación de 6,62 % en noviembre",
+    "summary": "El Gobierno, los empresarios y los sindicatos tuvieron una nueva sesión el 9 de diciembre para definir el aumento del salario mínimo de 2027. La inflación anual de noviembre de 2026 fue de 6,62 %, según el dato oficial, y es una de las referencias de la discusión. El presidente de la CUT, Nelson Javier Alarcón, dijo que la cifra de 38,5 % no representa la posición de su central. Afirmó que el aumento «debe ser dos dígitos», pero no dio un porcentaje exacto. El primer plazo legal para llegar a un acuerdo vence el 15 de diciembre.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "El tamaño del aumento de 2027 sigue abierto y definirá su pago del próximo año."
+     },
+     {
+      "name": "Empresarios",
+      "reason": "Un aumento mayor subiría el costo de la nómina, pero la fuente no trae propuestas del sector."
+     },
+     {
+      "name": "Central Unitaria de Trabajadores (CUT)",
+      "reason": "Pide un aumento de dos dígitos, pero no ha dado una cifra."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Participa en la mesa de concertación y la fuente no trae una cifra suya."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Gobierno, empresarios y sindicatos presentan los porcentajes de aumento que proponen",
+      "note": "Revisar Portafolio y comunicados oficiales de la sesión del 10 de diciembre."
+     },
+     {
+      "text": "Las partes llegan a un acuerdo antes del primer plazo legal",
+      "note": "Verificar si se anuncia un porcentaje acordado hasta el 15 de diciembre."
+     },
+     {
+      "text": "La CUT dice el porcentaje exacto que respalda",
+      "note": "Buscar declaraciones de Nelson Javier Alarcón."
+     }
+    ],
+    "unknowns": [
+     "¿Qué aumento exacto propondrá cada parte?",
+     "¿De dónde sale la cifra de 38,5 %?",
+     "¿Qué pasa si no hay acuerdo el 15 de diciembre?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 277,
-  "after_filter": 68,
+  "from_feeds": 280,
+  "after_filter": 64,
   "sample": [
-   "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "Inflación en Colombia amenaza con prolongar las tasas altas y complica la negociación del ",
-   "Iran war has cost the typical household $2,340, economist estimates",
-   "Tras conocerse el dato de inflación de noviembre, piden “responsabilidad y rigor técnico e",
-   "Dólar en Colombia cierra estable debajo de $3.500 previo al dato de inflación de noviembre",
+   "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+   "Dólar se trepa a los $3.500 a la espera de decisión clave en EE. UU.",
+   "Este sería el “aumento mínimo del salario mínimo”, según el gerente del Banco de la Repúbl",
+   "Salario mínimo 2027, en vivo: Gobierno, empresarios y sindicatos retoman negociación tras ",
+   "Trump urges Fed to cut borrowing costs as rate hike looms",
+   "El dólar cotiza $23 por encima de la TRM, a $3.513, mientras el mercado espera tasas de la",
    "Federal Reserve expected to raise interest rates",
-   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
    "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
   ],
   "dropped": {
-   "seen": 31,
+   "seen": 32,
    "skip": 15,
-   "no_topic": 140,
+   "no_topic": 144,
    "duplicate": 5
   },
   "raw_sample": [
@@ -620,6 +1061,11 @@
     "A",
     1,
     "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "In-state refineries supply most of the transportation fuels consumed i"
    ],
    [
     "A",
@@ -634,26 +1080,20 @@
    [
     "B",
     0,
-    "El reto de GFT de modernizar el legado sin detener el presente ni perd"
+    "Maurel & Prom obtiene aprobación de Colombia y Ecuador para comprar ac"
    ],
    [
     "B",
     0,
-    "Santafé Medellín transforma plazoleta de comidas Mundo Gastronómico co"
-   ],
-   [
-    "B",
-    1,
-    "Aumento del canon de arriendo en Colombia en 2027 no se aplica desde e"
+    "El reto de GFT de modernizar el legado sin detener el presente ni perd"
    ]
   ]
  },
  "this_run": [
-  "The Guardian (US business) | Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-  "Bloomberg Línea (economía) | Inflación en Colombia amenaza con prolongar las tasas altas y complica la negociación del ",
-  "CBS MoneyWatch | Iran war has cost the typical household $2,340, economist estimates",
-  "Semana (economía) | Tras conocerse el dato de inflación de noviembre, piden “responsabilidad y rigor técnico e",
-  "Valora Analitik | Dólar en Colombia cierra estable debajo de $3.500 previo al dato de inflación de noviembre"
+  "PBS NewsHour (economy) | Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+  "El Colombiano (negocios) | Dólar se trepa a los $3.500 a la espera de decisión clave en EE. UU.",
+  "Semana (economía) | Este sería el “aumento mínimo del salario mínimo”, según el gerente del Banco de la Repúbl",
+  "Portafolio | Salario mínimo 2027, en vivo: Gobierno, empresarios y sindicatos retoman negociación tras "
  ],
  "duplicates_skipped": [
   {
@@ -677,7 +1117,7 @@
   {
    "title": "Dólar en Colombia se cotiza por debajo de los $3.500 este 9 de diciembre y a la espera de Ley de Rescate Económico",
    "url": "https://www.portafolio.co/economia/finanzas/dolar-en-colombia-se-cotiza-por-debajo-de-los-3-500-este-9-de-diciembre-y-a-la-espera-de-ley-de-rescate-economico-507951",
-   "duplicate_of": "Dólar en Colombia cierra estable debajo de $3.500 previo al dato de inflación de noviembre y al festivo local",
+   "duplicate_of": "Dólar se trepa a los $3.500 a la espera de decisión clave en EE. UU.",
    "why": "same distinctive figure"
   },
   {
@@ -800,13 +1240,93 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-09T14:01:11.918412+00:00"
+  },
+  {
+   "id": "2026-12-08-trump-asks-fed-governors-to-cut-interest-rates-d",
+   "title": "Trump asks Fed governors to cut interest rates days before the Fed is expected to raise them",
+   "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "eventDate 2026-12-08 does not match the event the draft describes. The summary covers only the email, which the source says was sent 'over the weekend' (before Tuesday, Dec 8). The source was published 2026-12-09. Dec 8 is the date of Trump's Tuesday-evening social media post 'To Members of the Federal Reserve Board', but the draft never mentions that post. Fix: set eventDate to the publication date 2026-12-09, or add the Tuesday post to the summary (EN and ES) so Dec 8 is supported.",
+     "Attribution detail (minor): CNBC and The New York Times are cited as reporting that the email was sent by Trump aide Natalie Harp. The draft attributes the sending to Trump himself. Consider: 'Trump, through aide Natalie Harp, emailed Fed governors, according to CNBC and The New York Times.'"
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-dollar-opens-at-3-502-pesos-in-colombia-as-the-f",
+   "title": "Dollar opens at 3,502 pesos in Colombia as the Fed is expected to raise rates today",
+   "url": "https://www.elcolombiano.com/negocios/dolar-colombia-precio-hoy-decision-fed-KH44612329",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25",
+    "0,50",
+    "0.25",
+    "0.50"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor: the source names Diario La República as the article's origin, while the draft credits only El Colombiano (negocios). The URL and site support El Colombiano, but adding the La República credit would make the attribution more precise.",
+     "Minor: the source mentions only a 'posible intervención' around the yen's 160 level. The draft adds 'government' and, in the Spanish unknowns, 'gobierno japonés'. This is a reasonable reading but goes slightly beyond the source wording."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-08-central-bank-chief-villar-minimum-wage-must-rise",
+   "title": "Central bank chief Villar: minimum wage must rise more than inflation, now 6.3%",
+   "url": "https://www.semana.com/economia/articulo/este-seria-el-aumento-minimo-del-salario-minimo-segun-el-gerente-del-banco-de-la-republica/202653/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'Employers and business groups' is rated 'mixed', but the source gives no positive effect for employers. Villar only raises concerns about formalization, productivity and international competitiveness, so the 'mixed' rating is unsupported. Change it to 'undetermined', or rewrite it from the source's own points.",
+     "Employers' reason (EN/ES) says a rise above 6.3% 'raises payroll costs' / 'sube los costos de nómina'. The source never says this. Replace it with what Villar actually said: the rise must not sacrifice formalization and must account for competitiveness and productivity.",
+     "Minor: watch item 1 takes its due date (2026-12-09) from a related-article headline ('Este 9 de diciembre arranca la discusión…'), not from the article body, which only says 'esta semana'. It is acceptable, but the date should be confirmed.",
+     "Minor: the watch note calls Villar's floor 'about 6.3%' / 'cerca de 6,3 %'. He said year-end inflation would likely be 'algo por encima' (somewhat above) the current 6.3%, and that would be the minimum. Use 'somewhat above 6.3%' / 'algo por encima del 6,3 %' to match the source."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "title": "Colombia's minimum wage talks resume after November inflation of 6.62%",
+   "url": "https://www.portafolio.co/economia/gobierno/en-vivo-gobierno-empresarios-y-sindicatos-buscan-definir-salario-minimo-2027-tras-conocerse-el-dato-de-inflacion-507953",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor wording: the summary says the session 'was held' ('tuvieron') on 9 December, but the source (published 08:10, updated 09:32 that day) says the session 'inicia' that day and participants 'pondrán' the indicators on the table. 'Is holding' / 'tienen' would match more closely.",
+     "Minor: the Employers actor's reason that 'a larger raise would raise payroll costs' is general inference, not stated in the source. Impact is correctly 'undetermined', so this is not blocking."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T14:33:34.419648+00:00"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
   "expired": [
    {
-    "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+    "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
     "date": "2026-12-09",
     "kind": "quote",
     "reason": "Market price of a single day; it no longer describes the current price.",
@@ -823,32 +1343,11 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
-   "events": [
-    "brent_up",
-    "trm_up"
-   ],
+   "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "events": [],
    "rounds": [
     {
-     "claims": 16,
-     "unsupported": [
-      {
-       "text": "If November inflation comes in above the 6.57% expected, local rates tend to stay high and the peso may face pressure when trading resumes Wednesday.",
-       "why": "That rates stay high is an accepted mechanism, but peso weakness from higher inflation and rates is not. Higher rates usually support a currency, and the source and brief do not link the two."
-      },
-      {
-       "text": "If it lands at or below that, the dollar tends to stay in its narrow range.",
-       "why": "This predicts dollar behavior and is not a widely accepted economic mechanism. Neither the source nor the brief supports it."
-      },
-      {
-       "text": "Currency traders feel it first, since they hold positions through the holiday gap.",
-       "why": "Neither the source nor the brief says traders hold positions through the holiday. The source only mentions their caution and the lack of trading on Tuesday."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 20,
+     "claims": 18,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -858,8 +1357,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 7,
-   "review": 7
+   "draft": 5,
+   "review": 5
   },
   "limits": {
    "draft": 24,
