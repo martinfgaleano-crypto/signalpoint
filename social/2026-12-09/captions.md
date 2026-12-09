@@ -124,3 +124,31 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie-es.png
+
+El columnista Camilo Guzmán dice que la sobretasa a las grandes empresas la pagará la gente
+
+En una columna de opinión, Camilo Guzmán, director ejecutivo de Libertank, sostiene que la sobretasa a las grandes empresas aprobada en primer debate en la Ley de Rescate Económico la pagan los clientes, los trabajadores o los dueños, y no la empresa.
+
+Qué significa para ti:
+↓ Empleo y aumentos de sueldo (malo para ti)
+↑ Precios en las tiendas (malo para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie-en.png
+
+Columnist Guzmán says the surtax on big companies in Colombia will be paid by people
+
+In an opinion column, Camilo Guzmán, executive director of Libertank, argues that the surtax on large companies approved in first debate in the Ley de Rescate Económico is paid by customers, workers or owners, not by the company itself.
+
+What it means for you:
+↓ Jobs and raises (bad for you)
+↑ Prices at the store (bad for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie/?de=ig
+
+Not investment advice. #markets #investing #economy
+

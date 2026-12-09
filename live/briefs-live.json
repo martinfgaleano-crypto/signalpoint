@@ -1,6 +1,142 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie",
+   "title": "Columnist Guzmán says the surtax on big companies in Colombia will be paid by people",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/analisis/camilo-guzman-3193497/el-gran-mito-de-los-impuestos-a-las-empresas-4542731"
+   },
+   "summary": "In an opinion column, Camilo Guzmán, executive director of Libertank, argues that the surtax on large companies approved in first debate in the Ley de Rescate Económico is paid by customers, workers or owners, not by the company itself. He cites a study of German municipal business taxes in which workers bore about 51 cents of each euro. He also says Colombia's problem is spending: central government revenue rose from 8.9% to 16.4% of GDP between 1990 and 2025, while spending rose from 9.6% to 22.8%. These are the author's views, and the column gives no estimate of how the surtax would be split in Colombia.",
+   "actors": [
+    {
+     "name": "Workers at large companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says they would pay through pay that does not rise or through fewer jobs."
+    },
+    {
+     "name": "Consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says companies could pass the cost on through higher prices."
+    },
+    {
+     "name": "Shareholders and private pension funds",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says lower company profits would slow the growth of pension savings."
+    },
+    {
+     "name": "National government and Dian",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The surtax would bring in more revenue without raising income tax or VAT on individuals."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Progress of the Ley de Rescate Económico surtax in the next debates in Congress",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Congress records and press coverage of the bill's text."
+    },
+    {
+     "text": "Whether the final text keeps the ICA and 4x1,000 tax discounts the column mentions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the approved text with the first-debate version."
+    },
+    {
+     "text": "Government or independent estimates of who would bear the surtax",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for Ministry of Finance or academic analyses."
+    }
+   ],
+   "unknowns": [
+    "How much of the surtax would actually fall on workers, customers and owners in Colombia?",
+    "How much revenue would the surtax raise?",
+    "Would investment move to other countries, as the author claims?"
+   ],
+   "tags": [
+    "Ley de Rescate",
+    "surtax",
+    "corporate taxes",
+    "opinion",
+    "Colombia",
+    "fiscal deficit"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, a higher tax on company profits tends to leave less room for hiring and raises.",
+      "why_es": "Si pasa, un impuesto más alto a las utilidades de las empresas suele dejar menos espacio para contratar y subir sueldos."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en las tiendas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, companies tend to pass part of a higher tax on to customers through prices.",
+      "why_es": "Si pasa, las empresas suelen trasladar parte de un impuesto más alto a los clientes por medio de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El columnista Camilo Guzmán dice que la sobretasa a las grandes empresas la pagará la gente",
+    "summary": "En una columna de opinión, Camilo Guzmán, director ejecutivo de Libertank, sostiene que la sobretasa a las grandes empresas aprobada en primer debate en la Ley de Rescate Económico la pagan los clientes, los trabajadores o los dueños, y no la empresa. Cita un estudio sobre el impuesto municipal a las empresas en Alemania, donde los trabajadores asumieron unos 51 centavos de cada euro. También dice que el problema de Colombia es el gasto: entre 1990 y 2025 el recaudo del Gobierno Nacional pasó de 8,9 % a 16,4 % del PIB y el gasto, de 9,6 % a 22,8 %. Son opiniones del autor, y la columna no estima cómo se repartiría la sobretasa en Colombia.",
+    "actors": [
+     {
+      "name": "Trabajadores de las grandes empresas",
+      "reason": "El autor dice que pagarían con sueldos que no suben o con menos empleos."
+     },
+     {
+      "name": "Consumidores",
+      "reason": "El autor dice que las empresas podrían trasladar el costo con precios más altos."
+     },
+     {
+      "name": "Accionistas y fondos privados de pensiones",
+      "reason": "El autor dice que si las empresas ganan menos, el ahorro para la pensión crece más despacio."
+     },
+     {
+      "name": "Gobierno Nacional y Dian",
+      "reason": "La sobretasa traería más recaudo sin subir la renta de las personas ni el IVA."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Avance de la sobretasa de la Ley de Rescate Económico en los próximos debates en el Congreso",
+      "note": "Revisar las gacetas del Congreso y la prensa sobre el texto del proyecto."
+     },
+     {
+      "text": "Si el texto final mantiene los descuentos del ICA y del 4x1.000 que menciona la columna",
+      "note": "Comparar el texto aprobado con el del primer debate."
+     },
+     {
+      "text": "Estimaciones del Gobierno o de expertos independientes sobre quién pagaría la sobretasa",
+      "note": "Buscar análisis del Ministerio de Hacienda o de universidades."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de la sobretasa recaería en la práctica sobre trabajadores, clientes y dueños en Colombia?",
+     "¿Cuánto recaudaría la sobretasa?",
+     "¿Se iría la inversión a otros países, como afirma el autor?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
    "title": "The dollar closed at 3,486 pesos in Colombia, 4 pesos below the official rate",
    "category": "Macro data",
@@ -4327,125 +4463,9 @@
      "¿Qué pasará con los titulares de los 13 tipos de tarjeta que se descontinúan?"
     ]
    }
-  },
-  {
-   "id": "2026-11-18-colombia-s-q3-2026-gdp-grew-0-5-the-weakest-in-o",
-   "title": "Colombia's Q3 2026 GDP grew 0.5%, the weakest in over two years, DANE data show",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-11-18",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/economia-colombiana-tuvo-su-crecimiento-mas-bajo-en-mas-de-dos-anos-menos-gasto-estatal-y-terremoto-son-algunas-causas/"
-   },
-   "summary": "DANE reported Q3 2026 GDP growth of 0.5%, below the market forecasts cited by Valora Analitik, which ranged from 0.8% (Grupo Davivienda) to 2.2% (Bancolombia). Oil, gas and mining grew 7.8%, while public spending grew 1.6% versus 10.1% in the second quarter of 2026. Agriculture fell 6.7%, manufacturing 1.2% and financial and insurance activities 0.8%. Imports rose 9.8%, subtracting two percentage points from growth, and household consumption slowed from 2.8% to 1.7%. Analysts cited the August 10, 2026 earthquake among the factors.",
-   "actors": [
-    {
-     "name": "Agriculture, livestock and fishing",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The sector fell 6.7%, subtracting 0.8 points from total GDP, and coffee was cited as facing difficulties."
-    },
-    {
-     "name": "Mining (gold, silver, coal)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Mining output rebounded on gold, silver and coal, but Corficolombiana's economist described it as a rebound from a low base, and oil and gas output fell 2.9%."
-    },
-    {
-     "name": "Financial and insurance sector",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The sector fell 0.8%, and Corficolombiana's chief economist linked part of the weakness to earthquake-related insurance payments."
-    },
-    {
-     "name": "Construction and housing credit",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Construction grew 0.6% after several negative quarters, while a Bancolombia economist said high interest rates limit mortgage borrowing."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether reconstruction plans after the August 2026 earthquake and the housing program 'Mi Casa Milagro' lift construction activity.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the construction line in the next DANE quarterly GDP release and official announcements on the programs."
-    },
-    {
-     "text": "Behavior of utilities output when the El Niño peak arrives in the fourth quarter of 2026.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review the utilities segment in DANE's fourth-quarter 2026 GDP report."
-    },
-    {
-     "text": "Whether imports keep growing near 10% and widen the external deficit, as a Bancolombia economist described.",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare future DANE GDP expenditure data and trade figures against the 9.8% import growth reported."
-    }
-   ],
-   "unknowns": [
-    "How much of the slowdown is attributable to the earthquake versus the moderation in public spending?",
-    "Is the 7.8% rebound in mining durable, given that oil and gas output kept falling?",
-    "How will high interest rates and the peso's appreciation affect household consumption and exports in coming quarters?"
-   ],
-   "tags": [
-    "Colombia",
-    "GDP",
-    "DANE",
-    "Q3 2026",
-    "public spending",
-    "earthquake"
-   ],
-   "es": {
-    "title": "PIB de Colombia creció 0,5 % en el tercer trimestre de 2026, el menor en más de dos años",
-    "summary": "El DANE reportó un crecimiento del PIB de 0,5 % en el tercer trimestre de 2026, por debajo de las previsiones del mercado citadas por Valora Analitik, que iban de 0,8 % (Grupo Davivienda) a 2,2 % (Bancolombia). Petróleo, gas y minería crecieron 7,8 %, mientras que el gasto público creció 1,6 %, frente a 10,1 % en el segundo trimestre de 2026. El agro cayó 6,7 %, la manufactura 1,2 % y las actividades financieras y de seguros 0,8 %. Las importaciones subieron 9,8 % y restaron dos puntos porcentuales al crecimiento, y el consumo de los hogares pasó de 2,8 % a 1,7 %. Los analistas mencionaron el terremoto del 10 de agosto de 2026 entre los factores.",
-    "actors": [
-     {
-      "name": "Agro, ganadería, caza y pesca",
-      "reason": "El sector cayó 6,7 % y restó 0,8 puntos al PIB total; se mencionó que el café enfrenta dificultades."
-     },
-     {
-      "name": "Minería (oro, plata, carbón)",
-      "reason": "La producción minera rebotó por oro, plata y carbón, pero el economista de Corficolombiana lo describió como un rebote desde una base baja, y el petróleo y el gas cayeron 2,9 %."
-     },
-     {
-      "name": "Sector financiero y de seguros",
-      "reason": "El sector cayó 0,8 %, y el economista jefe de Corficolombiana vinculó parte de la debilidad con los pagos de seguros por el terremoto."
-     },
-     {
-      "name": "Construcción y crédito de vivienda",
-      "reason": "La construcción creció 0,6 % tras varios trimestres negativos, mientras un economista de Bancolombia dijo que las tasas altas limitan el crédito hipotecario."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si los planes de reconstrucción tras el terremoto de agosto de 2026 y el programa de vivienda 'Mi Casa Milagro' impulsan la construcción.",
-      "note": "Revisar la línea de construcción en el próximo informe trimestral del PIB del DANE y los anuncios oficiales sobre los programas."
-     },
-     {
-      "text": "Comportamiento de los servicios públicos cuando llegue el pico de El Niño en el cuarto trimestre de 2026.",
-      "note": "Consultar el segmento de servicios públicos en el informe del PIB del cuarto trimestre de 2026 del DANE."
-     },
-     {
-      "text": "Si las importaciones siguen creciendo cerca de 10 % y amplían el déficit externo, como describió un economista de Bancolombia.",
-      "note": "Comparar los datos de gasto del PIB del DANE y las cifras de comercio con el crecimiento de 9,8 % de las importaciones reportado."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto de la desaceleración se debe al terremoto y cuánto a la moderación del gasto público?",
-     "¿Es duradero el rebote de 7,8 % en minería, dado que el petróleo y el gas siguieron cayendo?",
-     "¿Cómo afectarán las tasas de interés altas y la revaluación del peso al consumo de los hogares y a las exportaciones en los próximos trimestres?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-09T18:18:20.399709+00:00",
+ "updatedAt": "2026-12-09T18:32:51.538540+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4591,30 +4611,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el plan solo cubre unidades no estratégicas pequeñas entre sus 128 compañías, el efecto sobre Ecopetrol tiende a ser moderado y gradual. Si se incluye la participación en ISA, los recursos podrían reducir deuda o financiar petróleo y gas, pero se perdería un flujo de caja regulado. Si el dinero se reparte como dividendos extraordinarios, el beneficio tiende a ser menor."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-18-colombia-s-q3-2026-gdp-grew-0-5-the-weakest-in-o": {
-   "tease": "Colombia's economy grew 0.5% in the third quarter of 2026, below the forecasts cited, which ran from 0.8% to 2.2%. Growth leaned on mining, up 7.8%, while public spending slowed to 1.6% from 10.1% in the second quarter. Imports rose 9.8% and subtracted two percentage points. The picture is a thinner, less balanced expansion.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If public spending stays near its slower pace, growth tends to depend more on household demand, which already eased from 2.8% to 1.7%. If interest rates stay high, credit-sensitive areas such as construction, which grew 0.6%, tend to stay weak. If the peso stays strong, imports tend to keep taking share from local output."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 22,
-   "es": {
-    "tease": "La economía colombiana creció 0,5 % en el tercer trimestre de 2026, por debajo de las previsiones citadas, que iban de 0,8 % a 2,2 %. El avance se apoyó en la minería, con 7,8 %, mientras el gasto público se moderó a 1,6 % desde 10,1 % en el segundo trimestre. Las importaciones subieron 9,8 % y restaron dos puntos porcentuales. Es una expansión más débil y menos equilibrada.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el gasto público se mantiene cerca de su ritmo más lento, el crecimiento tiende a depender más de la demanda de los hogares, que ya pasó de 2,8 % a 1,7 %. Si las tasas de interés siguen altas, los sectores sensibles al crédito, como la construcción, que creció 0,6 %, tienden a seguir débiles. Si el peso sigue fuerte, las importaciones tienden a quitarle espacio a la producción local."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5479,6 +5475,30 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el dólar sigue cerrando por debajo de 3.500 pesos, los productos extranjeros tienden a costarles a los importadores algo menos de pesos, y los exportadores tienden a recibir algo menos de pesos por cada dólar que ganan. Si vuelve al nivel de 3.490 o lo supera, la baja del día se vería más como una oscilación pasajera. La fuente no dice cuál es más probable."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie": {
+   "tease": "This is one columnist's opinion, and it comes with no Colombian estimate. Camilo Guzmán says the surtax on big companies lands on customers, workers or owners, because a company has no pocket of its own. He adds that nobody knows the exact proportion, even the state. So treat it as an argument that still needs numbers.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If companies pass the cost on, prices at the store tend to rise. If they hold back raises or hire fewer people, workers tend to feel it. If owners absorb it, profits shrink, and pension savings tied to listed shares tend to grow slower. A German study found about 51 cents of each euro came out of workers' pay, but it looked at a different tax."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 15,
+   "es": {
+    "tease": "Esto es la opinión de un columnista, y no trae ningún cálculo para Colombia. Camilo Guzmán dice que la sobretasa a las grandes empresas la pagan los clientes, los trabajadores o los dueños, porque la empresa no tiene bolsillo propio. Añade que nadie sabe la proporción exacta, ni el Estado. Conviene tomarlo como un argumento que aún necesita cifras.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si las empresas trasladan el costo, los precios en las tiendas tienden a subir. Si frenan los aumentos o contratan a menos gente, los trabajadores lo sienten. Si los dueños lo absorben, las utilidades bajan, y el ahorro de pensiones ligado a acciones tiende a crecer más despacio. Un estudio alemán halló que unos 51 centavos de cada euro salían de los sueldos, pero miraba otro impuesto."
     },
     "parts": [
      "Quién lo siente primero",

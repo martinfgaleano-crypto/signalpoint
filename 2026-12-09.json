@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:15:51.514022+00:00",
+ "generatedAt": "2026-12-09T18:30:05.493751+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
@@ -9,7 +9,7 @@
   "Portafolio": "10 (first date: 2026-12-09T12:28:33-05:00)",
   "La República": "60 (first date: Wed, 09 Dec 2026 18:13:17 +0000)",
   "Bloomberg Línea": "21 (first date: Wed, 25 Nov 2026 18:54:10 +0000)",
-  "Bloomberg Línea (economía)": "13 (first date: Sat, 06 Jun 2026 10:00:00 +0000)",
+  "Bloomberg Línea (economía)": "14 (first date: Wed, 09 Dec 2026 18:17:43 +0000)",
   "Semana (economía)": "37 (first date: Wed, 09 Dec 2026 18:12:32 +0000)",
   "El Colombiano (negocios)": "22 (first date: Wed, 09 Dec 2026 17:49:26 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Tue, 24 Nov 2026 19:00:00 GMT)",
@@ -2846,27 +2846,430 @@
      "¿Qué parte del movimiento del día vino de factores locales y cuál del dólar a nivel global?"
     ]
    }
+  },
+  {
+   "id": "2026-12-07-bill-would-raise-colombia-s-carbon-tax-on-coal-f",
+   "title": "Bill would raise Colombia's carbon tax on coal from 59,976 to 157,179 pesos a ton in 2027",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-07",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/impuesto-al-carbono-en-ley-de-rescate-economico-el-costo-que-amenaza-con-trasladarse-a-energia-vivienda-e-industria/"
+   },
+   "summary": "The Economic Rescue bill, which the Government wants to use to raise extra money, would lift the carbon tax on coal from about 59,976 pesos a ton to 157,179 pesos in 2027 and 346,107 pesos in 2030. That is 162% more in 2027 and 268% more in 2030 than today's rates. The extra revenue would equal 0.03% to 0.06% of GDP between 2027 and 2030, or 640 billion pesos to 1.53 trillion pesos. Andeg, the association of power generators, estimates a cost of 3.8 trillion pesos to the electricity sector through 2029, and says household power rates could rise 5% to 6% under the original text.",
+   "actors": [
+    {
+     "name": "Coal-fired power plants and generators (Andeg)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher tax on coal raises their generation costs, which Andeg says could pass into spot prices and energy contracts."
+    },
+    {
+     "name": "Cement, brick and steel producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their coal tax bill would go from 54,694 million pesos to 143,337 million pesos in 2027, according to sector estimates."
+    },
+    {
+     "name": "Colombian Government",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The tax would bring in extra revenue to cover fiscal needs, though the amount is small next to GDP."
+    },
+    {
+     "name": "Households and freight carriers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher energy and fuel costs could reach power bills, housing materials and transport prices, according to Andeg and Fedetranscarga."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the first debate in Congress keeps, lowers or phases in the proposed coal tax rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the final committee text of bill 477 of 2026 Cámara and 328 of 2026 Senado."
+    },
+    {
+     "text": "Whether Fenalcarbón's request for a gradual path with periodic reviews is added to the bill",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the article on the carbon tax in later versions of the bill."
+    },
+    {
+     "text": "Any official estimate of the effect on electricity rates and subsidies",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for statements from the Government or the energy regulator after the debate."
+    }
+   ],
+   "unknowns": [
+    "Which tax rates will remain in the text after the first debate?",
+    "How much of the extra cost would reach household electricity bills and construction prices?",
+    "Would higher power-sector subsidies cancel part of the revenue the tax raises?"
+   ],
+   "tags": [
+    "carbon tax",
+    "coal",
+    "Economic Rescue bill",
+    "electricity",
+    "cement",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Electricity bills",
+      "es": "La factura de la luz",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a higher coal tax tends to raise generation costs, and those costs tend to pass into power rates.",
+      "why_es": "Si pasa, un impuesto más alto al carbón suele subir los costos de generar energía, y esos costos suelen llegar a las tarifas."
+     },
+     {
+      "en": "Cost of building a home",
+      "es": "El costo de construir vivienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, pricier fuel for making cement and bricks tends to raise the cost of building materials.",
+      "why_es": "Si pasa, un combustible más caro para hacer cemento y ladrillo suele encarecer los materiales de construcción."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Los precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, higher transport costs tend to pass into the price of food and goods.",
+      "why_es": "Si pasa, un transporte más caro suele reflejarse en el precio de alimentos y productos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ley de Rescate subiría el impuesto al carbono de 59.976 a 157.179 pesos por tonelada en 2027",
+    "summary": "La Ley de Rescate Económico, con la que el Gobierno busca más recursos, llevaría el impuesto al carbón de cerca de 59.976 pesos por tonelada a 157.179 pesos en 2027 y 346.107 pesos en 2030. Eso es 162 % más en 2027 y 268 % más en 2030 frente a las tarifas actuales. El recaudo adicional equivaldría a entre 0,03 % y 0,06 % del PIB entre 2027 y 2030, es decir, entre 640.000 millones y 1,53 billones de pesos. Andeg, la asociación de generadores, calcula un costo de 3,8 billones de pesos para el sector eléctrico hasta 2029 y dice que las tarifas de los hogares podrían subir entre 5 % y 6 % con el texto original.",
+    "actors": [
+     {
+      "name": "Térmicas a carbón y generadores (Andeg)",
+      "reason": "Un impuesto más alto al carbón sube sus costos de generación, que según Andeg podrían pasar al precio de bolsa y a los contratos de energía."
+     },
+     {
+      "name": "Productores de cemento, ladrillo y acero",
+      "reason": "Su carga por el impuesto al carbón pasaría de 54.694 millones de pesos a 143.337 millones en 2027, según estimaciones del sector."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "El impuesto traería recursos adicionales para las necesidades fiscales, aunque el monto es pequeño frente al PIB."
+     },
+     {
+      "name": "Hogares y transportadores de carga",
+      "reason": "Según Andeg y Fedetranscarga, el mayor costo de energía y combustibles podría llegar a la factura de la luz, a los materiales de vivienda y al transporte."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si en el primer debate en el Congreso se mantienen, se bajan o se aplazan las tarifas propuestas para el carbón",
+      "note": "Revisar el texto final de la ponencia del proyecto 477 de 2026 Cámara y 328 de 2026 Senado."
+     },
+     {
+      "text": "Si se incluye en el proyecto la petición de Fenalcarbón de una senda gradual con revisiones periódicas",
+      "note": "Comparar el artículo del impuesto al carbono en las versiones siguientes del proyecto."
+     },
+     {
+      "text": "Si hay alguna estimación oficial del efecto en las tarifas de energía y en los subsidios",
+      "note": "Buscar pronunciamientos del Gobierno o del regulador de energía después del debate."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tarifas quedarán en el texto después del primer debate?",
+     "¿Cuánto del mayor costo llegaría a la factura de la luz de los hogares y al precio de la construcción?",
+     "¿Los mayores subsidios del sector eléctrico se comerían parte de lo que recauda el impuesto?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-law-firm-godoy-estimates-2027-minimum-wage-rise-",
+   "title": "Law firm GODOY estimates 2027 minimum wage rise near 6.5% using the standard formula",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-de-2027-la-formula-tecnica-ubica-el-aumento-cerca-del-6-5-para-el-proximo-ano-507967"
+   },
+   "summary": "The law firm GODOY says the usual formula points to a minimum wage rise of about 6.5% for 2027. It adds annual inflation of 6.30% in October to 0.15 percentage points of total factor productivity, which measures how much more output the economy gets from the same work and capital. Anif projects a rise of about 7%. Government, business and worker representatives have until December 15 to agree. If they do not, the Government must set the rise by decree by December 30.",
+   "actors": [
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A rise near or above inflation of 6.30% tends to protect what their pay can buy."
+    },
+    {
+     "name": "Small and medium companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "GODOY warns that a rise far from the technical criteria could raise labor costs, and these firms have less room to absorb them."
+    },
+    {
+     "name": "Government, business and worker representatives",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They must agree on the percentage by December 15, or the Government sets it by decree."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Government, business and workers reach an agreement on the 2027 minimum wage by the first deadline",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements from the labor commission and the Ministry of Labor."
+    },
+    {
+     "text": "Whether the final rise is set by decree and how it compares with the 6.5% and 7% estimates",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the decree percentage with the GODOY and Anif figures."
+    }
+   ],
+   "unknowns": [
+    "What percentage will the Government, business and workers propose in the negotiation?",
+    "How much weight will the inflation target and GDP growth get in the final decision?",
+    "How many formal jobs would a higher rise affect, given that more people now earn less than the minimum wage?"
+   ],
+   "tags": [
+    "minimum wage",
+    "inflation",
+    "GODOY",
+    "Anif",
+    "labor costs",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay of minimum wage earners",
+      "es": "El pago de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a rise near inflation tends to keep their pay in line with what things cost.",
+      "why_es": "Si pasa, un aumento cercano a la inflación suele mantener su pago al ritmo de lo que cuestan las cosas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a large wage rise tends to raise business costs, and some firms pass them on to prices.",
+      "why_es": "Si pasa, un aumento grande del salario suele subir los costos de las empresas, y algunas los trasladan a los precios."
+     },
+     {
+      "en": "Formal hiring by small firms",
+      "es": "La contratación formal en empresas pequeñas",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, a rise far above the technical formula tends to make hiring more costly for small firms.",
+      "why_es": "Si pasa, un aumento muy por encima de la fórmula técnica suele encarecer la contratación en las empresas pequeñas."
+     }
+    ]
+   },
+   "es": {
+    "title": "Una firma de abogados calcula que el salario mínimo de 2027 subiría cerca de 6,5 %",
+    "summary": "La firma de servicios legales GODOY dice que la fórmula usual ubica el aumento del salario mínimo de 2027 cerca de 6,5 %. Suma la inflación anual de 6,30 % a octubre y 0,15 puntos porcentuales de productividad total de los factores, que mide cuánto más produce la economía con el mismo trabajo y capital. Anif proyecta un aumento de cerca de 7 %. El Gobierno, los empresarios y los trabajadores tienen hasta el 15 de diciembre para ponerse de acuerdo. Si no lo logran, el Gobierno debe fijar el aumento por decreto a más tardar el 30 de diciembre.",
+    "actors": [
+     {
+      "name": "Personas que ganan el salario mínimo",
+      "reason": "Un aumento cercano o superior a la inflación de 6,30 % suele proteger lo que pueden comprar con su pago."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "GODOY advierte que un aumento muy alejado de los criterios técnicos podría subir los costos laborales, y estas empresas tienen menos margen para asumirlos."
+     },
+     {
+      "name": "Gobierno, empresarios y trabajadores",
+      "reason": "Deben acordar el porcentaje antes del 15 de diciembre, o el Gobierno lo fija por decreto."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el Gobierno, los empresarios y los trabajadores llegan a un acuerdo sobre el salario mínimo de 2027 en el primer plazo",
+      "note": "Revisar los anuncios oficiales de la comisión de concertación y del Ministerio del Trabajo."
+     },
+     {
+      "text": "Si el aumento final se fija por decreto y cómo se compara con los cálculos de 6,5 % y 7 %",
+      "note": "Comparar el porcentaje del decreto con las cifras de GODOY y Anif."
+     }
+    ],
+    "unknowns": [
+     "¿Qué porcentaje propondrán el Gobierno, los empresarios y los trabajadores en la negociación?",
+     "¿Cuánto pesarán la meta de inflación y el crecimiento del PIB en la decisión final?",
+     "¿Cuántos empleos formales afectaría un aumento mayor, cuando ahora más personas ganan menos del mínimo?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie",
+   "title": "Columnist Guzmán says the surtax on big companies in Colombia will be paid by people",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/analisis/camilo-guzman-3193497/el-gran-mito-de-los-impuestos-a-las-empresas-4542731"
+   },
+   "summary": "In an opinion column, Camilo Guzmán, executive director of Libertank, argues that the surtax on large companies approved in first debate in the Ley de Rescate Económico is paid by customers, workers or owners, not by the company itself. He cites a study of German municipal business taxes in which workers bore about 51 cents of each euro. He also says Colombia's problem is spending: central government revenue rose from 8.9% to 16.4% of GDP between 1990 and 2025, while spending rose from 9.6% to 22.8%. These are the author's views, and the column gives no estimate of how the surtax would be split in Colombia.",
+   "actors": [
+    {
+     "name": "Workers at large companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says they would pay through pay that does not rise or through fewer jobs."
+    },
+    {
+     "name": "Consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says companies could pass the cost on through higher prices."
+    },
+    {
+     "name": "Shareholders and private pension funds",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says lower company profits would slow the growth of pension savings."
+    },
+    {
+     "name": "National government and Dian",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The surtax would bring in more revenue without raising income tax or VAT on individuals."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Progress of the Ley de Rescate Económico surtax in the next debates in Congress",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Congress records and press coverage of the bill's text."
+    },
+    {
+     "text": "Whether the final text keeps the ICA and 4x1,000 tax discounts the column mentions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the approved text with the first-debate version."
+    },
+    {
+     "text": "Government or independent estimates of who would bear the surtax",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for Ministry of Finance or academic analyses."
+    }
+   ],
+   "unknowns": [
+    "How much of the surtax would actually fall on workers, customers and owners in Colombia?",
+    "How much revenue would the surtax raise?",
+    "Would investment move to other countries, as the author claims?"
+   ],
+   "tags": [
+    "Ley de Rescate",
+    "surtax",
+    "corporate taxes",
+    "opinion",
+    "Colombia",
+    "fiscal deficit"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, a higher tax on company profits tends to leave less room for hiring and raises.",
+      "why_es": "Si pasa, un impuesto más alto a las utilidades de las empresas suele dejar menos espacio para contratar y subir sueldos."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en las tiendas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, companies tend to pass part of a higher tax on to customers through prices.",
+      "why_es": "Si pasa, las empresas suelen trasladar parte de un impuesto más alto a los clientes por medio de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El columnista Camilo Guzmán dice que la sobretasa a las grandes empresas la pagará la gente",
+    "summary": "En una columna de opinión, Camilo Guzmán, director ejecutivo de Libertank, sostiene que la sobretasa a las grandes empresas aprobada en primer debate en la Ley de Rescate Económico la pagan los clientes, los trabajadores o los dueños, y no la empresa. Cita un estudio sobre el impuesto municipal a las empresas en Alemania, donde los trabajadores asumieron unos 51 centavos de cada euro. También dice que el problema de Colombia es el gasto: entre 1990 y 2025 el recaudo del Gobierno Nacional pasó de 8,9 % a 16,4 % del PIB y el gasto, de 9,6 % a 22,8 %. Son opiniones del autor, y la columna no estima cómo se repartiría la sobretasa en Colombia.",
+    "actors": [
+     {
+      "name": "Trabajadores de las grandes empresas",
+      "reason": "El autor dice que pagarían con sueldos que no suben o con menos empleos."
+     },
+     {
+      "name": "Consumidores",
+      "reason": "El autor dice que las empresas podrían trasladar el costo con precios más altos."
+     },
+     {
+      "name": "Accionistas y fondos privados de pensiones",
+      "reason": "El autor dice que si las empresas ganan menos, el ahorro para la pensión crece más despacio."
+     },
+     {
+      "name": "Gobierno Nacional y Dian",
+      "reason": "La sobretasa traería más recaudo sin subir la renta de las personas ni el IVA."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Avance de la sobretasa de la Ley de Rescate Económico en los próximos debates en el Congreso",
+      "note": "Revisar las gacetas del Congreso y la prensa sobre el texto del proyecto."
+     },
+     {
+      "text": "Si el texto final mantiene los descuentos del ICA y del 4x1.000 que menciona la columna",
+      "note": "Comparar el texto aprobado con el del primer debate."
+     },
+     {
+      "text": "Estimaciones del Gobierno o de expertos independientes sobre quién pagaría la sobretasa",
+      "note": "Buscar análisis del Ministerio de Hacienda o de universidades."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de la sobretasa recaería en la práctica sobre trabajadores, clientes y dueños en Colombia?",
+     "¿Cuánto recaudaría la sobretasa?",
+     "¿Se iría la inversión a otros países, como afirma el autor?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 288,
-  "after_filter": 64,
+  "from_feeds": 289,
+  "after_filter": 60,
   "sample": [
-   "Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
-   "Sistema financiero se mantiene resiliente, pero persisten riesgos fiscales y señales de de",
-   "Dólar más barato; la moneda cierra con tendencia a la baja el miércoles 9 de diciembre",
+   "Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza con trasladarse a en",
+   "Salario mínimo de 2027: la fórmula técnica ubica el aumento cerca del 6,5 % para el próxim",
+   "El gran mito de los impuestos a las empresas",
    "How the Fed raising rates might affect the economy",
    "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
    "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-   "Dólar cerró a $3.486,19, una caída de $4,3 frente a la TRM del día, a la espera de tasas d",
+   "Mercado prevé tasa de la FED en el rango de 4% a 4,25% luego de la última reunión de 2026",
    "Monthly Wholesale Trade: Sales and Inventories"
   ],
   "dropped": {
-   "seen": 39,
+   "seen": 42,
    "skip": 14,
-   "no_topic": 148,
-   "duplicate": 4
+   "no_topic": 149,
+   "duplicate": 5
   },
   "raw_sample": [
    [
@@ -2902,11 +3305,17 @@
   ]
  },
  "this_run": [
-  "Valora Analitik | Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
-  "Portafolio | Sistema financiero se mantiene resiliente, pero persisten riesgos fiscales y señales de de",
-  "Semana (economía) | Dólar más barato; la moneda cierra con tendencia a la baja el miércoles 9 de diciembre"
+  "Valora Analitik | Impuesto al carbono en Ley de Rescate Económico: el costo que amenaza con trasladarse a en",
+  "Portafolio | Salario mínimo de 2027: la fórmula técnica ubica el aumento cerca del 6,5 % para el próxim",
+  "La República | El gran mito de los impuestos a las empresas"
  ],
  "duplicates_skipped": [
+  {
+   "title": "Dólar cerró a $3.486,19, una caída de $4,3 frente a la TRM del día, a la espera de tasas de la FED",
+   "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-9-de-diciembre-4543086",
+   "duplicate_of": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+   "why": "same distinctive figure"
+  },
   {
    "title": "Inflación en 6,62% le pone luces a alza del mínimo",
    "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
@@ -3406,6 +3815,65 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-09T18:18:20.044568+00:00"
+  },
+  {
+   "id": "2026-12-07-bill-would-raise-colombia-s-carbon-tax-on-coal-f",
+   "title": "Bill would raise Colombia's carbon tax on coal from 59,976 to 157,179 pesos a ton in 2027",
+   "url": "https://www.valoraanalitik.com/impuesto-al-carbono-en-ley-de-rescate-economico-el-costo-que-amenaza-con-trasladarse-a-energia-vivienda-e-industria/",
+   "gate": "pass",
+   "numbers_missing": [
+    "640"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The actor 'Cement, brick and steel producers' cites a coal-tax burden rising from 54,694 million to 143,337 million pesos in 2027. The source applies that sectoral estimate only to coal used by the cement industry ('la industria cementera'), not to brick and steel producers. The ES version repeats the error.",
+     "The 'Households and freight carriers' reason credits Andeg and Fedetranscarga for effects on housing materials. The source attributes housing and construction-material effects to 'estimaciones sectoriales', not to Andeg or Fedetranscarga.",
+     "Fedetranscarga's transport-cost estimate (4.52 to 5.43 million pesos per trip, +19.98%) is for a combined scenario: closing the ACPM (diesel) price gap plus the carbon tax. Attributing higher freight and fuel costs to the coal tax alone, as the actor reason and the 'Prices at the store' move imply, overstates the support.",
+     "EN/ES mismatch in the first watch item: EN 'phases in' (gradual introduction) vs ES 'se aplazan' (postponed). The ES should say something like 'se gradúan' or 'se introducen de forma gradual'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-law-firm-godoy-estimates-2027-minimum-wage-rise-",
+   "title": "Law firm GODOY estimates 2027 minimum wage rise near 6.5% using the standard formula",
+   "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-de-2027-la-formula-tecnica-ubica-el-aumento-cerca-del-6-5-para-el-proximo-ano-507967",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The Spanish title ('Una firma de abogados calcula que el salario mínimo de 2027 subiría cerca de 6,5 %') drops the 'using the standard formula' qualifier from the English title and reads as a forecast of the actual rise. The source only says the classic formula (6.30% inflation + 0.15 pp TFP) yields about 6.5%. GODOY itself argues the decision should not be limited to that formula, and Anif projects about 7%. This conflicts with the English version and misattributes a prediction to GODOY. Suggested fix: 'Una firma de abogados calcula que la fórmula técnica ubica el aumento del salario mínimo de 2027 cerca de 6,5 %'.",
+     "The Spanish title also omits the name GODOY, which the English title includes. This is minor, but the versions should match.",
+     "Minor: the Spanish actor reason says 'antes del 15 de diciembre' ('before'), while the English says 'by December 15' and the source says 'primer plazo el próximo 15 de diciembre'. Use 'a más tardar el 15 de diciembre' or 'hasta el 15 de diciembre' for consistency."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie",
+   "title": "Columnist Guzmán says the surtax on big companies in Colombia will be paid by people",
+   "url": "https://www.larepublica.co/analisis/camilo-guzman-3193497/el-gran-mito-de-los-impuestos-a-las-empresas-4542731",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Actor 'National government and Dian' (favorable): the reason is written as fact ('The surtax would bring in more revenue without raising income tax or VAT on individuals'), while every other actor reason is attributed to the author. In the source, this point is Guzmán's opinion about the government's motive ('fiscal illusion', no electoral cost). Reword as 'The author says...' / 'El autor dice que...' in both languages for consistency with the opinion framing."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-09T18:32:51.268955+00:00"
   }
  ],
  "lifecycle": {
@@ -3415,29 +3883,25 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+   "id": "2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie",
    "events": [],
    "rounds": [
     {
      "claims": 19,
      "unsupported": [
       {
-       "text": "Importers feel it first, since a cheaper dollar lowers the peso cost of foreign goods. (ES: Los importadores lo sienten primero...)",
-       "why": "The mechanism is supported, but the claim that importers are affected first is not stated in the source or brief."
+       "text": "The mix is unknown and likely differs by firm.",
+       "why": "Neither the source nor the brief says the split differs by firm. The source only says nobody knows the proportion."
       },
       {
-       "text": "With only a 4 peso gap on the day, few of them will notice much yet. (ES: casi nadie lo notará todavía)",
-       "why": "This predicts how people will react. The brief only says the move was small."
-      },
-      {
-       "text": "Closes that stay under the 3,506 open would point to a steadier slide. (ES: Cierres que se mantengan bajo los 3.506 de la apertura apuntarían a una caída más firme)",
-       "why": "This inference is not backed by the brief, which uses a 3,500 threshold. Closes below the open do not by themselves indicate a slide, and the claim is not a widely accepted mechanism."
+       "text": "La mezcla se desconoce y varía por empresa.",
+       "why": "The Spanish says as fact that the split varies by firm, while the English only says it likely does, and nothing in the source backs either version."
       }
      ],
      "numbers_missing": []
     },
     {
-     "claims": 17,
+     "claims": 15,
      "unsupported": [],
      "numbers_missing": []
     }
