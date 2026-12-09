@@ -1872,6 +1872,11 @@ html .ig-i{display:flex;align-items:center;justify-content:center;width:100%;hei
 html .ig-i svg{width:26px;height:26px}
 html .ig-l{display:block;width:70px;font-size:12px;line-height:1.2;font-weight:600;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#3A3F4B}
 html .ig-i.fig{font-size:15px;letter-spacing:-.02em}
+/* S30 consent box */
+html .consent{display:flex;gap:8px;align-items:flex-start;flex-basis:100%;width:100%;margin:8px 0 2px;font-size:13px;line-height:1.4;color:var(--muted,#5b6472);text-align:left}
+html .consent input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:#2F5BFF}
+html .consent a{color:inherit;text-decoration:underline}
+html .mh-row,html #signin-form{flex-wrap:wrap}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2600,7 +2605,7 @@ function mBoard(){
 function heroIntro(){
   var sub;
   if(waitlisted())sub='<p class="wait-ok" role="status">\u2713 '+T("You are on the Pro waitlist. We will write when it opens.","Est\u00e1s en la lista de espera de Pro. Te escribiremos cuando abra.")+"</p>";
-  else sub='<form id="hero-wait" class="mh-row">'+(S.user?"":'<label class="sr" for="hero-wait-email">'+T("Your email","Tu correo")+'</label><input class="search" id="hero-wait-email" type="email" required maxlength="200" autocomplete="email" placeholder="'+T("Your email","Tu correo")+'" value="'+esc(S.heroEmail||"")+'">')+'<button class="btn" type="submit">'+T("Notify me when Pro opens","Av\u00edsame cuando abra Pro")+"</button></form>"+(S.waitErr?'<p class="note problem" role="alert">'+esc(S.waitErr)+"</p>":"")+'<p class="note">'+T("We only use your email to tell you when Pro opens. ","Solo usamos tu correo para avisarte cuando abra Pro. ")+'<button class="linkish" data-view="method">'+T("Privacy","Privacidad")+"</button></p>";
+  else sub='<form id="hero-wait" class="mh-row">'+(S.user?"":'<label class="sr" for="hero-wait-email">'+T("Your email","Tu correo")+'</label><input class="search" id="hero-wait-email" type="email" required maxlength="200" autocomplete="email" placeholder="'+T("Your email","Tu correo")+'" value="'+esc(S.heroEmail||"")+'">'+consentBox("hero-wait-ok"))+'<button class="btn" type="submit">'+T("Notify me when Pro opens","Av\u00edsame cuando abra Pro")+"</button></form>"+(S.waitErr?'<p class="note problem" role="alert">'+esc(S.waitErr)+"</p>":"")+'<p class="note">'+T("We only use your email to tell you when Pro opens. ","Solo usamos tu correo para avisarte cuando abra Pro. ")+'<button class="linkish" data-view="method">'+T("Privacy","Privacidad")+"</button></p>";
   return '<p class="mh-what">SignalPoint explains market and economy events in plain words, with the source one click away, for people in the US and Colombia who want to understand the news without being experts.</p><div class="mh-sub">'+sub+"</div>";
 }
 function mHero(){
@@ -3368,9 +3373,13 @@ function track(name,view){
   spPost("events",{name:name,view:view||S.view||"",aid:anonId(),lang:S.lang||"",ref:ref.slice(0,80)});
 }
 function waitlisted(){try{return localStorage.getItem("signalpoint.waitlisted")==="1"}catch(e){return false}}
+/* Consent: required box wherever an email is typed. SP_POLICY.v is stored with the email (waitlist column consent_version; sign-in user metadata). Bump v when the policy text changes. */
+var SP_POLICY={v:"2026-12-borrador",url:"privacidad/"};
+function consentBox(id){return '<label class="consent" for="'+id+'"><input type="checkbox" id="'+id+'" required> <span>'+T("I accept the ","Acepto la ")+'<a href="'+SP_POLICY.url+'" target="_blank" rel="noopener">'+T("privacy policy","pol\u00edtica de privacidad")+"</a>"+T(" and the use of my email for this."," y el uso de mi correo para esto.")+"</span></label>"}
+function consentOk(id){var c=$(id);return !c||c.checked}
 function waitBlock(){
   if(waitlisted())return '<p class="wait-ok" role="status">\u2713 '+T("You are on the Pro waitlist. We will write when it opens.","Est\u00e1s en la lista de espera de Pro. Te escribiremos cuando abra.")+"</p>";
-  return '<form id="wait-form" class="wait-form">'+(S.user?'<p class="note">'+T("We will write to ","Te escribiremos a ")+esc(S.user.email)+".</p>":'<label class="sr" for="wait-email">Email</label><input class="search" id="wait-email" type="email" required maxlength="200" autocomplete="email" placeholder="'+T("Your email","Tu correo")+'">')+'<button class="btn big" type="submit">'+T("Notify me when Pro opens","Av\u00edsame cuando abra Pro")+'</button>'+(S.waitErr?'<p class="note problem" role="alert">'+esc(S.waitErr)+"</p>":"")+'<p class="note">'+T("We only use your email to tell you when Pro opens.","Solo usamos tu correo para avisarte cuando abra Pro.")+"</p></form>";
+  return '<form id="wait-form" class="wait-form">'+(S.user?'<p class="note">'+T("We will write to ","Te escribiremos a ")+esc(S.user.email)+".</p>":'<label class="sr" for="wait-email">Email</label><input class="search" id="wait-email" type="email" required maxlength="200" autocomplete="email" placeholder="'+T("Your email","Tu correo")+'">'+consentBox("wait-ok"))+'<button class="btn big" type="submit">'+T("Notify me when Pro opens","Av\u00edsame cuando abra Pro")+'</button>'+(S.waitErr?'<p class="note problem" role="alert">'+esc(S.waitErr)+"</p>":"")+'<p class="note">'+T("We only use your email to tell you when Pro opens.","Solo usamos tu correo para avisarte cuando abra Pro.")+"</p></form>";
 }
 async function authLoad(){
   if(!authReady()||!authToken())return;
@@ -3386,7 +3395,7 @@ async function authSignIn(email){
   S.authNote="";
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){S.authNote="Enter a valid email address.";return render()}
   S.authBusy=true;render();
-  try{var r=await authFetch("/auth/v1/otp?redirect_to="+encodeURIComponent(location.origin+location.pathname),{method:"POST",body:{email:email,create_user:true}});S.authNote=r.ok?"Check your inbox: we sent a sign-in link to "+email+".":"The sign-in link could not be sent. Try again in a minute."}
+  try{var r=await authFetch("/auth/v1/otp?redirect_to="+encodeURIComponent(location.origin+location.pathname),{method:"POST",body:{email:email,create_user:true,data:{consent_version:SP_POLICY.v,consent_at:new Date().toISOString()}}});S.authNote=r.ok?"Check your inbox: we sent a sign-in link to "+email+".":"The sign-in link could not be sent. Try again in a minute."}
   catch(e){S.authNote="The sign-in link could not be sent. Check your connection and try again."}
   S.authBusy=false;render();
 }
@@ -3403,7 +3412,7 @@ function digestSave(on){
 function vAccount(){
   if(S.user)return '<section class="acct"><h1>Your account</h1><p class="facts">'+T("Signed in as","Entraste como")+' <b>'+esc(S.user.email)+'</b>.</p><p><span class="plan-badge '+(S.plan==="pro"?"pro":"")+'">'+(S.plan==="pro"?"SignalPoint Pro":"Free plan")+"</span></p>"+(S.plan==="pro"?'<p class="note">Insight, the weekly reading and all courses are unlocked.</p>':'<p class="note">Pro is not on sale yet. <button class="linkish" data-view="plans">See what it adds</button>.</p>')+digestBlock()+'<button class="btn ghost" id="signout">Sign out</button></section>';
   var on=authReady();
-  return '<section class="acct"><h1>Sign in</h1><p class="facts">Use your email. We send you a link; no password to remember.</p><p class="note">'+T("You do not need an account to read the news, see the markets or take the free lessons. Without one, your list, your progress and your portfolio stay only in this browser.","No necesitas cuenta para leer las noticias, ver los mercados o tomar las lecciones gratis. Sin cuenta, tu lista, tu progreso y tu portafolio quedan solo en este navegador.")+'</p><form id="signin-form" class="row"><label class="sr" for="si-email">Email</label><input class="search" id="si-email" type="email" autocomplete="email" placeholder="you@example.com"'+(on?"":" disabled")+'><button class="btn" type="submit"'+(on&&!S.authBusy?"":" disabled")+">"+(S.authBusy?"Sending…":"Send me a link")+"</button></form>"+
+  return '<section class="acct"><h1>Sign in</h1><p class="facts">Use your email. We send you a link; no password to remember.</p><p class="note">'+T("You do not need an account to read the news, see the markets or take the free lessons. Without one, your list, your progress and your portfolio stay only in this browser.","No necesitas cuenta para leer las noticias, ver los mercados o tomar las lecciones gratis. Sin cuenta, tu lista, tu progreso y tu portafolio quedan solo en este navegador.")+'</p><form id="signin-form" class="row"><label class="sr" for="si-email">Email</label><input class="search" id="si-email" type="email" autocomplete="email" placeholder="you@example.com"'+(on?"":" disabled")+'><button class="btn" type="submit"'+(on&&!S.authBusy?"":" disabled")+">"+(S.authBusy?"Sending…":"Send me a link")+"</button>"+(on?consentBox("si-ok"):"")+"</form>"+
     (S.authNote?'<p class="note" role="status">'+esc(S.authNote)+"</p>":"")+(on?"":'<p class="note">Accounts open together with Pro. Until then, everything free works without signing in, and your list and progress stay in this browser.</p>')+"</section>";
 }
 /* ---------- Learn: a free starter course and four Pro courses with a free first lesson ---------- */
@@ -4724,14 +4733,15 @@ document.addEventListener("submit",function(e){
     var wsrc=e.target.id==="hero-wait"?"hero":"plans";
     var em=S.user?S.user.email:(($(wsrc==="hero"?"hero-wait-email":"wait-email")||{}).value||"").trim();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)||em.length>200){S.waitErr=T("Type a valid email.","Escribe un correo v\u00e1lido.");return render()}
-    S.waitErr="";spPost("waitlist",{email:em.toLowerCase(),lang:S.lang||"",source:wsrc,signed_in:!!S.user}).then(function(ok){
+    if(!S.user&&!consentOk(wsrc==="hero"?"hero-wait-ok":"wait-ok")){S.waitErr=T("Please accept the privacy policy.","Acepta la pol\u00edtica de privacidad para seguir.");return render()}
+    S.waitErr="";spPost("waitlist",{email:em.toLowerCase(),lang:S.lang||"",source:wsrc,signed_in:!!S.user,consent_version:SP_POLICY.v}).then(function(ok){
       if(ok){try{localStorage.setItem("signalpoint.waitlisted","1")}catch(x){}track("waitlist");toast(T("Done. You are on the Pro waitlist.","Listo. Est\u00e1s en la lista de espera de Pro."))}
       else S.waitErr=T("Could not save it right now. Try again in a moment.","No se pudo guardar en este momento. Intenta de nuevo en un rato.");
       render()});
     return;
   }
   if(e.target.dataset&&e.target.dataset.certform){var ci=e.target.querySelector("input");try{localStorage.setItem(CERTKEY,(ci?ci.value:"").trim().slice(0,60))}catch(x){}return render()}
-  if(e.target.id==="signin-form"){var em=$("si-email");return authSignIn(em?em.value.trim():"")}
+  if(e.target.id==="signin-form"){var em=$("si-email");if(!consentOk("si-ok")){S.authNote=T("Please accept the privacy policy.","Acepta la pol\u00edtica de privacidad para seguir.");return render()}return authSignIn(em?em.value.trim():"")}
   if(e.target.dataset&&e.target.dataset.ask){var aq=e.target.querySelector("input");return askSend(e.target.dataset.ask,aq?aq.value.trim():"")}
   if(e.target.id==="item-form"){
     var kind=$("item-kind").value,amount=Number($("item-amount").value);
