@@ -2,7 +2,7 @@
 Labor Statistics data through its official API. No model calls; standard library only.
 
 Duplicates. Two briefs are the same story when (a) their source URLs are the same after normalising, (b) their titles share
-most of their words, or (c) they cover the same indicator (payrolls, CPI, PCE, GDP...) for the same country and the same
+most of their words, or (c) they cover the same indicator (payrolls, CPI or "annual inflation", PCE, GDP...) for the same country and the same
 month or quarter, within a few days, or (d) on the same or next day, for the same country, they quote the same distinctive
 figure (6,62 %; 3.8; 23/5) and share some words (two outlets telling one event). New drafts that duplicate a live brief are held (never published). A live brief whose
 source URL is the source of a withdrawn brief, or of an older live brief, is withdrawn with a visible reason.
@@ -52,6 +52,8 @@ INDICATORS = [
     ("retail-sales", r"retail sales|ventas minoristas"),
     ("usury", r"usury|usura"),
 ]
+INFLATION_PRINT = re.compile(r"\b(annual|monthly|yearly|12-month) inflation|inflaci[oó]n (anual|mensual)|inflation (rate )?(rises|rose|falls|fell|hits|slows|slowed|accelerates|eases|eased) to|inflaci[oó]n (sube|subi[oó]|baja|baj[oó]|llega|lleg[oó]) a")
+RATE_WORDS = re.compile(r"\brates?\b|\btasas?\b|interest|inter[eé]s|banrep|banco de la rep|\bfed\b|fomc")
 MONTHS = {m: i + 1 for i, m in enumerate("january february march april may june july august september october november december".split())}
 MONTHS.update({m: i + 1 for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())})
 MONTHS["setiembre"] = 9
@@ -75,6 +77,9 @@ def topic_keys(title, region_key):
     t = (title or "").lower()
     if re.search(INDICATORS[6][1], t): hits = ["adp"]   # ADP is not the official jobs report
     else: hits = [k for k, rx in INDICATORS if re.search(rx, t)]
+    # "Annual inflation rose to 6.62% in November" is the CPI release in other words (Dec 7: Portafolio and Valora both
+    # drafted). A rate decision that mentions inflation is a different story, so a title about rates never takes this key.
+    if "cpi" not in hits and INFLATION_PRINT.search(t) and not RATE_WORDS.search(t): hits.append("cpi")
     p = period_in(t)
     return {"%s|%s|%s" % (k, region_key, p) for k in hits}
 def all_titles(b):
