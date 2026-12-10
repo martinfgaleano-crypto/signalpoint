@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="es" data-title-en="Credit card payoff calculator (Colombia) | SignalPoint"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora para salir de la deuda de la tarjeta de crédito | SignalPoint</title><meta name="description" content="Escribe el saldo, la tasa y la cuota: mira en cuántos meses terminas, cuánto pagas en intereses y cuánto ahorras pagando un poco más al mes."><link rel="canonical" href="https://martinfgaleano-crypto.github.io/signalpoint/herramientas/deuda-tarjeta.html">
+<meta property="og:title" content="Calculadora para salir de la deuda de la tarjeta de crédito"><meta property="og:description" content="En cuántos meses terminas, cuánto pagas en intereses y cuánto ahorras pagando un poco más al mes."><meta property="og:type" content="article">
+<link rel="icon" href="../icon-192.png"><meta name="theme-color" content="#2F5BFF"><link rel="stylesheet" href="calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora para salir de la deuda de la tarjeta de crédito", "applicationCategory": "FinanceApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "COP"}, "inLanguage": ["es", "en"]}</script></head><body>
+<header><a href="../">SignalPoint</a><button id="tolang" class="lang" type="button" aria-label="Read in English">EN</button></header><main>
+<p class="k" data-en="FREE CALCULATOR">CALCULADORA GRATIS</p>
+<h1 data-en="How long until my credit card is paid off?">¿Cuánto me demoro en pagar la tarjeta?</h1>
+<p class="def" data-en="Type what you owe, the rate and what you pay each month. See how many months it takes, how much goes to interest, and what changes if you pay a little more.">Escribe lo que debes, la tasa y lo que pagas al mes. Mira en cuántos meses terminas, cuánto se va en intereses y qué cambia si pagas un poco más.</p>
+
+<div class="box">
+<label class="f"><span data-en="What you owe today (pesos)">Lo que debes hoy (pesos)</span><input id="B" inputmode="decimal" value="5.000.000"></label>
+<div class="f"><span data-en="Interest rate (it is on your statement)">Tasa de interés (sale en tu extracto)</span>
+<div class="seg" data-name="unit" role="group" aria-label="Tipo de tasa"><button type="button" data-v="m" aria-pressed="true" data-en="Monthly %">% mensual</button><button type="button" data-v="ea" aria-pressed="false" data-en="Annual % (EA)">% E.A.</button></div>
+<input id="r" inputmode="decimal" value="2" aria-label="Tasa"></div>
+<label class="f"><span data-en="What you pay each month (pesos)">Lo que pagas cada mes (pesos)</span><input id="q" inputmode="decimal" value="300.000"></label>
+<div id="out" aria-live="polite"></div>
+<label class="f"><span data-en="And if you paid this much more each month? (pesos)">¿Y si pagaras esto de más cada mes? (pesos)</span><input id="x" inputmode="decimal" value="100.000"></label>
+<div id="out2" aria-live="polite"></div>
+<p class="note" data-en="Fixed rate and the same payment every month, with no new purchases, fees or insurance. Banks may charge interest day by day, so your statement can differ a little.">Tasa fija y la misma cuota cada mes, sin compras nuevas, cuota de manejo ni seguros. Los bancos pueden cobrar intereses día a día, así que tu extracto puede diferir un poco.</p>
+</div>
+
+<div class="box">
+<h2 data-en="Do you have more than one card?">¿Tienes más de una tarjeta?</h2>
+<p class="note" data-en="Write each card and the total you can pay each month. The rate uses the same type you chose above.">Escribe cada tarjeta y el total que puedes pagar al mes. La tasa usa el mismo tipo que elegiste arriba.</p>
+<div id="debts"></div>
+<label class="f"><span data-en="Total you pay each month across all cards (pesos)">Total que pagas al mes entre todas (pesos)</span><input id="budget" inputmode="decimal" value="450.000"></label>
+<div id="out3" aria-live="polite"></div>
+<p class="note" data-en="&lt;b&gt;How the order works (a calculation, not advice):&lt;/b&gt; every month you pay the minimum on each card, and whatever is left goes to the card with the highest rate. When that card is paid off, its money moves to the next highest rate. With the same total payment, this order is the one that adds up the least interest, because every extra peso stops the most expensive interest first. Other orders (for example, smallest balance first) cost more interest but some people prefer them. The choice is yours."><b>Cómo funciona el orden (es una cuenta, no un consejo):</b> cada mes pagas el mínimo de cada tarjeta y lo que sobra va a la de tasa más alta. Cuando esa se acaba, su plata pasa a la siguiente tasa más alta. Con el mismo pago total, este orden es el que suma menos intereses, porque cada peso de más frena primero el interés más caro. Otros órdenes (por ejemplo, primero el saldo más pequeño) cuestan más intereses, pero hay quien los prefiere. La decisión es tuya.</p>
+</div>
+
+<div class="box"><p data-en="Want to understand what is behind these numbers? 3-minute lessons with examples from Colombia.">¿Quieres entender qué hay detrás de estos números? Lecciones de 3 minutos con ejemplos de Colombia.</p><a class="cta" href="../#learn" data-en="Learn for free">Aprende gratis</a></div>
+<p><a href="index.html" data-en="All calculators">Todas las calculadoras</a> · <a href="tasa-mensual-a-efectiva-anual.html" data-en="Monthly rate to EA">Tasa mensual a E.A.</a> · <a href="../glosario/" data-en="Glossary">Glosario</a></p>
+<script src="calc-core.js"></script><script src="calc-ui.js"></script><script src="deuda-tarjeta.js"></script></main>
+<footer><p><a href="../herramientas/" data-en="Calculators">Calculadoras</a> · <a href="../glosario/" data-en="Glossary">Glosario</a> · <a href="../#learn" data-en="Learn">Aprende</a></p><span data-en="SignalPoint explains financial ideas in plain words. This is educational content, not investment, tax or debt advice.">SignalPoint explica conceptos financieros en palabras simples. Es contenido educativo, no asesoría de inversión, tributaria ni de deudas.</span></footer></body></html>

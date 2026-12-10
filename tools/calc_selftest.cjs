@@ -1,0 +1,50 @@
+// Self-test for herramientas/calc-core.js. Run: node tools/calc_selftest.cjs
+// Expected values come from closed-form formulas worked out separately (not from the code under test):
+//   months n = ceil(-ln(1 - B*m/q) / ln(1+m)); last payment from the balance after n-1 payments;
+//   annuity q = P*m / (1 - (1+m)^-n); remittance by hand.
+const C = require("../herramientas/calc-core.js");
+let fail = 0;
+function near(name, got, want, tol) {
+  const ok = Math.abs(got - want) <= (tol == null ? 1 : tol);
+  if (!ok) fail++;
+  console.log((ok ? "ok   " : "FAIL ") + name + ": got " + got + ", want " + want);
+}
+function eq(name, got, want) { const ok = got === want; if (!ok) fail++; console.log((ok ? "ok   " : "FAIL ") + name + ": got " + got + ", want " + want); }
+
+// 1. Card debt: 5,000,000 at 2% monthly, paying 300,000 -> 21 months, interest 1,143,337
+let a = C.payoff(5e6, 0.02, 3e5);
+eq("D1 months", a.months, 21); near("D1 interest", a.interest, 1143336.56);
+// same debt paying 400,000 -> 15 months, interest 811,975; saves 331,362 and 6 months
+let b = C.payoff(5e6, 0.02, 4e5);
+eq("D2 months", b.months, 15); near("D2 interest", b.interest, 811974.93);
+near("D1-D2 saved", a.interest - b.interest, 331361.64);
+// 24% EA -> 1.8088% monthly; 5,000,000 paying 300,000 -> 21 months, interest 1,004,110
+near("EA->monthly", C.eaToMonthly(0.24), 0.0180876, 1e-6);
+let c = C.payoff(5e6, C.eaToMonthly(0.24), 3e5);
+eq("D3 months", c.months, 21); near("D3 interest", c.interest, 1004110.43);
+// payment equal to first-month interest never ends
+eq("D4 never", C.payoff(5e6, 0.02, 1e5).never, true);
+
+// 2. Avalanche, by hand: A 1,000 at 10%/month, B 1,000 at 0%, no minimums, 600 a month.
+// M1: A 1,100 -> pay 600 -> 500. M2: A 550 paid, 50 to B -> 950. M3: B 350. M4: B 0. Interest 100+50 = 150.
+let av = C.avalanche([{ name: "B", balance: 1000, m: 0, min: 0 }, { name: "A", balance: 1000, m: 0.10, min: 0 }], 600);
+eq("AV first in order", av.order[0].name, "A"); eq("AV months", av.months, 4); near("AV interest", av.interest, 150, 1e-6);
+let short = C.avalanche([{ name: "A", balance: 1000, m: 0.02, min: 300 }, { name: "B", balance: 1000, m: 0.01, min: 300 }], 500);
+eq("AV short of minimums", short.never, true); near("AV short by", short.short, 100, 1e-9);
+
+// 3. Mortgage: 150,000,000, 180 months, 13% EA vs 11% EA
+let h = C.refinance(150e6, 0.13, 0.11, 180);
+near("H now", h.now, 1827770.21); near("H new", h.next, 1656379.61); near("H monthly", h.monthly, 171390.60); near("H total", h.total, 30850307.36, 2);
+
+// 4. Remittance: 1,000 USD, TRM 4,000, 1% + 5 USD fee, rate 2% under TRM.
+// fees 15 USD -> 985 USD at 3,920 = 3,861,200; ideal 4,000,000; lost 138,800 = 60,000 fees + 78,800 rate; 3.47%
+let r = C.remit(1000, 4000, 0.01, 5, 0.02);
+near("R received", r.received, 3861200, 1e-6); near("R lost", r.lost, 138800, 1e-6);
+near("R fees", r.feeCop, 60000, 1e-6); near("R rate", r.spreadCop, 78800, 1e-6); near("R share", r.lostShare, 0.0347, 1e-9);
+
+// 5. Number reading in both languages
+[["5.000.000", 5e6], ["5,000,000", 5e6], ["2,5", 2.5], ["2.5", 2.5], ["3.486,37", 3486.37], ["3,486.37", 3486.37], ["1.000", 1000], ["0,5", 0.5], ["$ 300.000", 3e5], ["", NaN]]
+  .forEach(([s, w]) => { const g = C.parseNum(s); const ok = Number.isNaN(w) ? Number.isNaN(g) : g === w; if (!ok) fail++; console.log((ok ? "ok   " : "FAIL ") + "parse '" + s + "' -> " + g); });
+
+console.log(fail ? fail + " FAILED" : "all passed");
+process.exit(fail ? 1 : 0);
