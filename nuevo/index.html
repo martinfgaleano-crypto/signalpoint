@@ -2859,7 +2859,7 @@ function cmpPicker(m){
 }
 function mDetail(m){
   if(!m)return '<div class="empty">Pick a market to see what it is, what moved it and what comes next.</div>';
-  var rel=mRelated(m),next=[];rel.forEach(function(b){(b.watch||[]).forEach(function(w){if(w.due&&stOf(w)==="open")next.push({b:b,w:w})})});
+  var rel=mRelated(m),next=[];rel.forEach(function(b){(b.watch||[]).forEach(function(w){var d=String(w.due||"");if(d&&stOf(w)==="open"&&(d.length<10?d>=todayISO().slice(0,d.length):dayDiff(d)>=0))next.push({b:b,w:w})})});   /* only dates still ahead (Dec 3: S&P showed Nov 17 Nvidia) */
   next.sort(function(a,b){return String(a.w.due).localeCompare(String(b.w.due))});
   var seen={};next=next.filter(function(n){var k=n.w.due+"|"+n.w.text;if(seen[k])return false;seen[k]=1;return true}).slice(0,4);
   var basis=m.id==="colcap"&&m.live?T("Market price, via Yahoo Finance","Precio de bolsa, v\u00eda Yahoo Finance"):{official:"Official figure",provider:"Published by the index or data provider",reported:"As reported by press"}[m.basis];
@@ -2875,7 +2875,7 @@ function mDetail(m){
   return head+body+act+(S.listNote?'<p class="note listnote" role="status">'+S.listNote+"</p>":"")+'</div><div class="md-r">'+
     '<section class="sec"><h4 role="heading" aria-level="3">What it is</h4><p>'+esc(m.plain)+"</p></section>"+mFold("hxm",T("What it did in the past","Qu\u00e9 hizo en el pasado"),T("After similar events. History, not a forecast.","Despu\u00e9s de eventos parecidos. Es historia, no un pron\u00f3stico."),hxMarket(m.id))+
     (rel.length?'<section class="sec"><h4>Related events</h4><ul class="plain">'+rel.slice(0,4).map(function(b){return '<li class="cp"><span class="due">'+esc(fmtDate(b.eventDate))+'</span><button class="linkish" data-open="'+esc(b.id)+'">'+esc(b.title)+"</button></li>"}).join("")+"</ul></section>":"")+
-    (next.length?'<section class="sec"><h4>What comes next</h4><ul class="plain">'+next.map(function(n){return '<li class="cp"><span class="due">'+esc(fmtDate(n.w.due))+"</span><span>"+esc(n.w.text)+"</span></li>"}).join("")+"</ul></section>":"")+
+    (next.length?'<section class="sec"><h4>What comes next</h4><ul class="plain">'+next.map(function(n,i){return '<li class="cp"><span class="due"'+(i&&next[i-1].w.due===n.w.due?' style="visibility:hidden" aria-hidden="true"':"")+">"+esc(fmtDate(n.w.due))+"</span><span>"+esc(n.w.text)+"</span></li>"}).join("")+"</ul></section>":"")+
     (m.kindKey&&KINDS[m.kindKey]?'<section class="sec numbers"><h4>In your numbers</h4><p>Have '+esc(KINDS[m.kindKey].label.toLowerCase())+'? Enter the amount and see what a measured move is worth against it.</p><button class="btn" data-trykind="'+esc(m.kindKey)+'">Work it out</button></section>':"")+
     '<p class="note" style="margin-top:22px">Source: <a href="'+esc(m.source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(m.source.name)+"</a>. "+(m.live&&m.kind!=="stat"?T("Updated automatically on weeknights; latest figure ","Se actualiza autom\u00e1ticamente las noches entre semana; \u00faltimo dato: "):m.kind==="stat"?T("Entered by hand from the source; figure dated ","Tomado a mano de la fuente; dato del "):T("Figure saved with the page; the automatic update has not loaded. Dated ","Dato guardado con la p\u00e1gina; no ha cargado la actualizaci\u00f3n autom\u00e1tica. Es del "))+"<span>"+esc(fmtDate(m.kind==="stat"?m.asOf:mLast(m)[0]))+"</span>. "+T("Not real time. Not advice.","No es en tiempo real. No es asesor\u00eda.")+"</p></div></article>";
 }
