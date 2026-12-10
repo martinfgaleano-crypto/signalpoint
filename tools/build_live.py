@@ -58,5 +58,26 @@ for k, (ser, dec, maxjump, src) in SRC.items():
     if k in ("us2y", "us10y", "us30y"): jumps = [abs(ser[i][1] - ser[i - 1][1]) for i in range(1, len(ser))]
     if max(jumps) > maxjump: out["skipped"][k] = "implausible jump"; continue
     out["markets"][k] = dict({"series": [[d, round(v, dec) if dec else round(v)] for d, v in ser], "source": src}, **OVERRIDE.get(k, {}))
+# Fed target range: written by hand on the page; FRED's daily upper and lower limits replace it once FRED carries a newer range.
+# asOf is the first day the current range was in effect (FRED dates a decision from the day after the meeting).
+def fed_stat():
+    up, lo = dict(fred("DFEDTARU")), dict(fred("DFEDTARL"))
+    days = sorted(d for d in up if d in lo)
+    if not days or (today - date.fromisoformat(days[-1])).days > 12: return None
+    u, l = up[days[-1]], lo[days[-1]]
+    if not (0 <= l < u <= 20 and abs(u - l - 0.25) < 1e-9): return None
+    since = days[-1]
+    for d in reversed(days):
+        if up[d] != u or lo[d] != l: break
+        since = d
+    if since == days[0]: return None   # the range's start is not in the file: no honest date to show
+    sd = date.fromisoformat(since); mes = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][sd.month - 1]
+    return {"valueText": f"{l:.2f}%–{u:.2f}%", "asOf": since,
+            "note": f"Range in effect since {sd.strftime('%B')} {sd.day}, {sd.year}, from the Federal Reserve's daily series.",
+            "source": {"name": "Federal Reserve, federal funds target range, via FRED (series DFEDTARL and DFEDTARU)", "url": "https://fred.stlouisfed.org/series/DFEDTARU"},
+            "es": {"valueText": f"{l:.2f}%–{u:.2f}%".replace(".", ","), "note": f"Rango vigente desde el {sd.day} de {mes} de {sd.year}, según la serie diaria de la Reserva Federal."}}
+fs = fed_stat()
+if fs: out["stats"] = {"fed": fs}
+else: out["skipped"]["fed"] = "no recent FRED range"
 json.dump(out, open(os.path.join(D, "markets-live.json"), "w"), indent=1)
 print("live:", sorted(out["markets"]), "skipped:", out["skipped"])
