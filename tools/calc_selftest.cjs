@@ -43,6 +43,14 @@ near("R received", r.received, 3861200, 1e-6); near("R lost", r.lost, 138800, 1e
 near("R fees", r.feeCop, 60000, 1e-6); near("R rate", r.spreadCop, 78800, 1e-6); near("R share", r.lostShare, 0.0347, 1e-9);
 
 // 5. Number reading in both languages
+// UVR vs fixed, closed form by hand: 150,000,000 at UVR + 7.5% EA, 5% inflation, 180 months, against 12% EA fixed.
+// q = B*m/(1-(1+m)^-n) with m = 1.075^(1/12)-1; g = 1.05^(1/12); total = q*g*(g^n-1)/(g-1).
+let u = C.uvrVsFixed(150e6, 0.075, 0.05, 0.12, 180);
+near("U1 first", u.uvrFirst, 1375204.36); near("U1 month 12", u.uvrYear, 1438105.56); near("U1 last", u.uvrLast, 2847350.63);
+near("U1 total", u.uvrTotal, 364187936.72, 5); near("U1 fixed", u.fixed, 1741481.01); near("U1 fixed total", u.fixedTotal, 313466581.75, 5);
+near("U1 equivalent EA", u.equivEa, 0.12875, 1e-9); near("U1 break-even inflation", u.breakEven, 0.0418605, 1e-6);
+near("U2 zero inflation total", C.uvrVsFixed(150e6, 0.075, 0, 0.12, 180).uvrTotal, 1369624.34 * 180, 50);
+
 [["5.000.000", 5e6], ["5,000,000", 5e6], ["2,5", 2.5], ["2.5", 2.5], ["3.486,37", 3486.37], ["3,486.37", 3486.37], ["1.000", 1000], ["0,5", 0.5], ["$ 300.000", 3e5], ["", NaN]]
   .forEach(([s, w]) => { const g = C.parseNum(s); const ok = Number.isNaN(w) ? Number.isNaN(g) : g === w; if (!ok) fail++; console.log((ok ? "ok   " : "FAIL ") + "parse '" + s + "' -> " + g); });
 

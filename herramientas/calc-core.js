@@ -68,6 +68,18 @@
     return { now: q1, next: q2, monthly: q1 - q2, total: (q1 - q2) * n, totalNow: q1 * n, totalNew: q2 * n };
   }
 
+  /* UVR loan (constant payment in UVR) against a fixed-rate loan in pesos, same balance and months.
+     realEa: the loan's rate over the UVR (0.075 = UVR + 7.5%); infl: yearly inflation the user picks (the UVR follows it);
+     fixedEa: the fixed peso rate offered. Payment in pesos in month k = payment today * (1+infl)^(k/12).
+     equivEa: the peso rate the UVR loan costs at that inflation; breakEven: the inflation at which both cost the same. */
+  function uvrVsFixed(balance, realEa, infl, fixedEa, n) {
+    var q = annuity(balance, eaToMonthly(realEa), n), g = Math.pow(1 + infl, 1 / 12);
+    var total = g === 1 ? q * n : q * g * (Math.pow(g, n) - 1) / (g - 1);
+    var f = annuity(balance, eaToMonthly(fixedEa), n);
+    return { uvrFirst: q * g, uvrYear: q * Math.pow(g, 12), uvrLast: q * Math.pow(g, n), uvrTotal: total,
+             fixed: f, fixedTotal: f * n, equivEa: (1 + realEa) * (1 + infl) - 1, breakEven: (1 + fixedEa) / (1 + realEa) - 1 };
+  }
+
   /* Dollars to pesos through a service.
      usd: amount sent; trm: official rate; pct: % fee (0.01 = 1%); fixed: fixed fee in USD;
      spread: how far below the TRM the service's rate is (0.02 = 2%). */
@@ -106,7 +118,7 @@
   }
 
   var api = { eaToMonthly: eaToMonthly, monthlyToEa: monthlyToEa, annuity: annuity, payoff: payoff,
-              avalanche: avalanche, refinance: refinance, remit: remit, parseNum: parseNum };
+              avalanche: avalanche, refinance: refinance, uvrVsFixed: uvrVsFixed, remit: remit, parseNum: parseNum };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.SPCalc = api;
 })(this);

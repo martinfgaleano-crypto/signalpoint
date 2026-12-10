@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="es" data-title-en="Mortgage: how much would a lower rate save? | SignalPoint"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hipoteca: ¿cuánto ahorraría si baja la tasa? | SignalPoint</title><meta name="description" content="Compara la cuota de tu crédito de vivienda con la tasa de hoy y con una tasa más baja, y mira el ahorro total. Incluye cómo funcionan los créditos en UVR."><link rel="canonical" href="https://martinfgaleano-crypto.github.io/signalpoint/herramientas/hipoteca-baja-tasa.html">
+<title>Hipoteca: ¿cuánto ahorraría si baja la tasa? | SignalPoint</title><meta name="description" content="Compara la cuota de tu crédito de vivienda con la tasa de hoy y con una tasa más baja, y mira el ahorro total. Incluye cómo funcionan los créditos en UVR y si te sale mejor UVR o tasa fija."><link rel="canonical" href="https://martinfgaleano-crypto.github.io/signalpoint/herramientas/hipoteca-baja-tasa.html">
 <meta property="og:title" content="Hipoteca: ¿cuánto ahorraría si baja la tasa?"><meta property="og:description" content="La cuota de hoy frente a la cuota con otra tasa, y el ahorro total."><meta property="og:type" content="article">
 <link rel="icon" href="../icon-192.png"><meta name="theme-color" content="#2F5BFF"><link rel="stylesheet" href="calc.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Hipoteca: ¿cuánto ahorraría si baja la tasa?", "applicationCategory": "FinanceApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "COP"}, "inLanguage": ["es", "en"]}</script></head><body>
@@ -30,6 +30,19 @@
 <label class="f"><span data-en="Inflation over the next 12 months to try (%)">Inflación de los próximos 12 meses para probar (%)</span><input id="inf" inputmode="decimal" placeholder="ej. 5" data-en-ph="e.g. 5"><small data-en="A number you choose to see the math, not a forecast.">Un número que tú escoges para ver la cuenta, no un pronóstico.</small></label>
 <div id="out2" aria-live="polite"></div>
 <p class="note" data-en="Simplified: it assumes the payment in UVR stays the same for 12 months (constant-payment-in-UVR plans). Other UVR plans change the payment in UVR too; your statement has the exact numbers.">Simplificado: supone que la cuota en UVR se mantiene igual durante 12 meses (planes de cuota constante en UVR). Otros planes en UVR también cambian la cuota en UVR; tu extracto tiene las cifras exactas.</p>
+</div>
+
+<div class="box" id="uvr-fija">
+<h2 data-en="UVR or fixed rate in pesos?">¿UVR o tasa fija en pesos?</h2>
+<p data-en="Uses the balance and the months from the first box. Type your loan's rate over the UVR, the fixed rate a bank offers you, and an inflation number to try.">Usa el saldo y los meses del primer recuadro. Escribe la tasa de tu crédito sobre la UVR, la tasa fija que te ofrece un banco y una inflación para probar.</p>
+<div class="two">
+<label class="f"><span data-en="Your rate: UVR + … (EA %)">Tu tasa: UVR + … (E.A. %)</span><input id="ru" inputmode="decimal" value="7,5"></label>
+<label class="f"><span data-en="Fixed rate in pesos offered (EA %)">Tasa fija en pesos que te ofrecen (E.A. %)</span><input id="rf" inputmode="decimal" value="12"></label>
+</div>
+<label class="f"><span data-en="Average yearly inflation for the years you have left (%)">Inflación promedio por año en los años que te faltan (%)</span><input id="inf2" inputmode="decimal" value="5"><small data-en="A number you choose, not a forecast. The Banco de la República's target is 3% a year.">Un número que tú escoges, no un pronóstico. La meta del Banco de la República es 3 % al año.</small></label>
+<div id="out3" aria-live="polite"></div>
+<p class="note" data-en="Simplified: constant payment in UVR, the UVR moving exactly with the inflation you type, no insurance, and none of the costs of switching loans (appraisal, notary, registration, fees). Totals add pesos from different years, so they look bigger for the UVR loan; the rate comparison above is the fair one.">Simplificado: cuota constante en UVR, la UVR moviéndose justo con la inflación que escribes, sin seguros y sin lo que cuesta cambiar de crédito (avalúo, notaría, registro, comisiones). Los totales suman pesos de años distintos, por eso se ven más grandes en el crédito en UVR; la comparación de tasas de arriba es la justa.</p>
+<p class="src" data-en="Inflation target: <a href='https://www.banrep.gov.co/es/politica-monetaria' rel='noopener'>Banco de la República, monetary policy</a>.">Meta de inflación: <a href="https://www.banrep.gov.co/es/politica-monetaria" rel="noopener">Banco de la República, política monetaria</a>.</p>
 </div>
 
 <div class="box"><p data-en="Want to understand what is behind these numbers? 3-minute lessons with examples from Colombia.">¿Quieres entender qué hay detrás de estos números? Lecciones de 3 minutos con ejemplos de Colombia.</p><a class="cta" href="../#learn" data-en="Learn for free">Aprende gratis</a></div>
