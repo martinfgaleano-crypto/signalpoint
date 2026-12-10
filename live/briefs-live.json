@@ -1,6 +1,222 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
+   "title": "DANE says 3.64 million Colombians earn near the minimum wage, 1.6% fewer than a year earlier",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/esta-es-la-cifra-exacta-de-colombianos-que-ganan-cerca-de-un-salario-minimo-dane-aclaro-datos-ante-mesa-de-concertacion-salarial/202651/"
+   },
+   "summary": "DANE sent the minimum wage bargaining table new figures. In January to September 2026, 3,638,865 employed people (15.3% of the total) earned within 5% of the minimum wage, down 57,717 (1.6%) from the same months of 2025. An earlier table had shown a drop of more than 50% among people earning exactly the minimum. DANE says that came from counting peso by peso, so a rounded answer like 1,750,000 pesos fell below the 2026 minimum of 1,750,905 pesos. People earning less than 90% of the minimum rose from 9.6 million to 10.33 million.",
+   "actors": [
+    {
+     "name": "Labor Ministry, unions and business groups",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They are negotiating next year's minimum wage increase and now have DANE's corrected count of people near the minimum."
+    },
+    {
+     "name": "Workers earning near the minimum wage",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their number looks roughly stable, so the data gives little reason to say the group is shrinking."
+    },
+    {
+     "name": "Workers earning under 90% of the minimum",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "This group grew by about 730,000 people between the two periods, which points to more people earning well below the minimum."
+    },
+    {
+     "name": "DANE",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It rejected processing errors, but its first table caused a public dispute over how the data is read."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether unions and business groups use DANE's corrected ranges in the minimum wage talks",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check public statements from the bargaining table and the Labor Ministry."
+    },
+    {
+     "text": "The government's decision on the 2027 minimum wage increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements and the decree."
+    },
+    {
+     "text": "Whether DANE publishes the full four-scenario table with the GEIH household survey data",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look on DANE's website for the technical note."
+    }
+   ],
+   "unknowns": [
+    "Why the number of people earning under 90% of the minimum rose by about 730,000.",
+    "Why people who earn exactly the minimum fell from 2.34 million to 1.13 million if rounding explains the gap.",
+    "How the minimum wage talks will use these numbers."
+   ],
+   "tags": [
+    "minimum wage",
+    "DANE",
+    "GEIH",
+    "employment",
+    "wage negotiation",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "El Dane dice que 3,64 millones de ocupados ganan cerca del salario mínimo, 1,6 % menos que hace un año",
+    "summary": "El Dane envió a la mesa de concertación del salario mínimo nuevos cálculos. Entre enero y septiembre de 2026, 3.638.865 ocupados (15,3 % del total) ganaron dentro del 5 % del mínimo, es decir, 57.717 menos (1,6 %) que en los mismos meses de 2025. Una tabla anterior mostraba una caída de más del 50 % entre quienes ganan exactamente un mínimo. El Dane explica que eso se debió a comparar peso por peso, así que una respuesta redondeada como $1.750.000 quedaba por debajo del mínimo de 2026, de $1.750.905. Quienes ganan menos del 90 % del mínimo pasaron de 9,6 millones a 10,33 millones.",
+    "actors": [
+     {
+      "name": "Ministerio del Trabajo, centrales obreras y gremios",
+      "reason": "Negocian el aumento del salario mínimo del próximo año y ahora tienen el conteo corregido del Dane sobre quienes ganan cerca del mínimo."
+     },
+     {
+      "name": "Trabajadores que ganan cerca del mínimo",
+      "reason": "Su número se ve más o menos estable, así que los datos dan pocas razones para decir que el grupo se reduce."
+     },
+     {
+      "name": "Trabajadores que ganan menos del 90 % del mínimo",
+      "reason": "Este grupo creció en cerca de 730.000 personas entre los dos periodos, lo que indica más gente con ingresos muy por debajo del mínimo."
+     },
+     {
+      "name": "Dane",
+      "reason": "Descartó errores de procesamiento, pero su primera tabla generó una polémica pública sobre cómo se leen los datos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las centrales obreras y los gremios usan los rangos corregidos del Dane en la negociación del mínimo",
+      "note": "Revisar las declaraciones públicas de la mesa de concertación y del Ministerio del Trabajo."
+     },
+     {
+      "text": "La decisión del Gobierno sobre el aumento del salario mínimo de 2027",
+      "note": "Revisar los anuncios oficiales y el decreto."
+     },
+     {
+      "text": "Si el Dane publica la tabla completa con los cuatro escenarios de la Gran Encuesta Integrada de Hogares",
+      "note": "Buscar la nota técnica en el sitio web del Dane."
+     }
+    ],
+    "unknowns": [
+     "Por qué quienes ganan menos del 90 % del mínimo aumentaron en cerca de 730.000 personas.",
+     "Por qué quienes ganan exactamente el mínimo bajaron de 2,34 millones a 1,13 millones si el redondeo explica la diferencia.",
+     "Cómo se usarán estas cifras en la negociación del salario mínimo."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-the-fed-published-its-new-economic-projections-a",
+   "title": "The Fed published its new economic projections after its December 8-9 meeting",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+   },
+   "summary": "The Federal Reserve Board released tables and charts with the economic projections made by participants of the Federal Open Market Committee, the group that sets US interest rates. They come from the committee's December 8-9 meeting. The release came on Wednesday at 2:00 p.m. Eastern time. The press release text does not give any of the projected numbers, which are in an attached PDF.",
+   "actors": [
+    {
+     "name": "Federal Open Market Committee",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its participants made the projections, which show how they see the economy and interest rates."
+    },
+    {
+     "name": "US households with loans or savings",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Rate expectations can affect what loans cost and what savings pay, but the text gives no figures."
+    },
+    {
+     "name": "Investors in US bonds and stocks",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They follow the projections for clues about future rate decisions, but the text does not say what the projections show."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Read the attached projections PDF for the committee's figures on interest rates, inflation and unemployment",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Projections (PDF) linked on the Federal Reserve press release page."
+    },
+    {
+     "text": "Look for the committee's decision statement from the same December 8-9 meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Reserve press releases page for the monetary policy statement."
+    }
+   ],
+   "unknowns": [
+    "What do participants project for interest rates, inflation and unemployment?",
+    "Did the projections change from the previous round?",
+    "How do participants' views differ from one another?"
+   ],
+   "tags": [
+    "Fed",
+    "FOMC",
+    "projections",
+    "interest rates",
+    "US economy"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "La Fed publicó sus nuevas proyecciones económicas tras la reunión del 8 y 9 de diciembre",
+    "summary": "La Junta de la Reserva Federal publicó tablas y gráficos con las proyecciones económicas de los participantes del Comité Federal de Mercado Abierto, el grupo que fija las tasas de interés en Estados Unidos. Vienen de la reunión del comité del 8 y 9 de diciembre. Se publicaron el miércoles a las 2:00 p. m., hora del este. El texto del comunicado no trae ninguna cifra proyectada, que está en un PDF adjunto.",
+    "actors": [
+     {
+      "name": "Comité Federal de Mercado Abierto",
+      "reason": "Sus participantes hicieron las proyecciones, que muestran cómo ven la economía y las tasas de interés."
+     },
+     {
+      "name": "Hogares de Estados Unidos con deudas o ahorros",
+      "reason": "Las expectativas de tasas pueden afectar lo que cuestan los créditos y lo que pagan los ahorros, pero el texto no da cifras."
+     },
+     {
+      "name": "Inversionistas en bonos y acciones de Estados Unidos",
+      "reason": "Siguen las proyecciones para entender las próximas decisiones de tasas, pero el texto no dice qué muestran."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Leer el PDF adjunto con las cifras del comité sobre tasas de interés, inflación y desempleo",
+      "note": "Revisar el documento «Projections (PDF)» enlazado en la página del comunicado de la Reserva Federal."
+     },
+     {
+      "text": "Buscar el comunicado con la decisión del comité en la misma reunión del 8 y 9 de diciembre",
+      "note": "Revisar la página de comunicados de prensa de la Reserva Federal."
+     }
+    ],
+    "unknowns": [
+     "¿Qué proyectan los participantes para las tasas de interés, la inflación y el desempleo?",
+     "¿Cambiaron las proyecciones frente a la ronda anterior?",
+     "¿En qué se diferencian las opiniones de los participantes?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
    "title": "La República editorial: big minimum wage raises feed inflation, so talks need new rules",
    "category": "Macro data",
@@ -4279,231 +4495,9 @@
      "¿Respaldarán los datos entrantes el escenario de energía, fletes o productividad que haría innecesarias más alzas?"
     ]
    }
-  },
-  {
-   "id": "2026-11-18-uk-inflation-rises-to-3-6-in-october-a-one-year-",
-   "title": "UK inflation rises to 3.6% in October, a one-year high, as motor fuel costs jump 33.2%",
-   "category": "Macro data",
-   "region": "UK",
-   "eventDate": "2026-11-18",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC Economy",
-    "url": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html"
-   },
-   "summary": "U.K. inflation rose to 3.6% in the 12 months to October from 3.5% in September, in line with the Reuters poll of economists, according to CNBC citing the Office for National Statistics. The ONS said motor fuel costs, up 33.2% year-on-year, were the largest contributor. The average diesel price reached 199.5 pence per liter, the highest since ONS records began in 1996, and petrol averaged 174.7 pence per liter. Markets are pricing around an 80% chance of a Bank of England rate hike at its final meeting of the year, after a hike earlier this month.",
-   "actors": [
-    {
-     "name": "U.K. motorists and households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Higher petrol and diesel prices raise running costs and feed into the headline inflation rate."
-    },
-    {
-     "name": "Bank of England",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Inflation at a one-year high and a warning of 5% by mid-2027 bear on policy, while the bank has already hiked rates this month."
-    },
-    {
-     "name": "U.K. economy as a net energy importer",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "CNBC notes the country is exposed to external energy shocks such as the disruption of trade through the Strait of Hormuz."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Bank of England decision at its final meeting of the year, where markets price around an 80% chance of a hike",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Bank of England's announcement after the December meeting."
-    },
-    {
-     "text": "Direction of oil and diesel prices after the recent decline in crude following the U.S. midterm elections",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare ONS fuel price data and oil benchmark quotes in the coming months."
-    },
-    {
-     "text": "Next ONS CPI release and whether inflation moves above or below 3.6%",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the ONS consumer price inflation release for November."
-    }
-   ],
-   "unknowns": [
-    "How much of the recent oil price retreat will reach pump prices?",
-    "Will the Bank of England hike in December as markets price?",
-    "Will inflation approach the 5% the Bank of England said it could reach by mid-2027?"
-   ],
-   "tags": [
-    "UK inflation",
-    "CPI",
-    "diesel",
-    "Bank of England",
-    "energy prices",
-    "ONS"
-   ],
-   "es": {
-    "title": "Inflación del Reino Unido sube a 3,6 % en octubre, máximo en un año, por combustibles",
-    "summary": "La inflación del Reino Unido subió a 3,6 % en los 12 meses a octubre, desde 3,5 % en septiembre, en línea con la encuesta de Reuters a economistas, según CNBC citando a la Oficina Nacional de Estadísticas (ONS). La ONS indicó que el mayor aporte fue el de los combustibles para vehículos, con un alza anual de 33,2 %. El precio promedio del diésel llegó a 199,5 peniques por litro, el más alto desde que comenzaron los registros de la ONS en 1996, y la gasolina promedió 174,7 peniques por litro. Los mercados descuentan cerca de 80 % de probabilidad de un alza de tasas del Banco de Inglaterra en su última reunión del año, tras la subida de este mes.",
-    "actors": [
-     {
-      "name": "Conductores y hogares del Reino Unido",
-      "reason": "Los precios más altos de la gasolina y el diésel elevan los costos de uso del vehículo y alimentan la inflación general."
-     },
-     {
-      "name": "Banco de Inglaterra",
-      "reason": "La inflación en máximo de un año y la advertencia de 5 % a mediados de 2027 inciden en su política, aunque ya subió tasas este mes."
-     },
-     {
-      "name": "Economía del Reino Unido como importador neto de energía",
-      "reason": "CNBC señala que el país es vulnerable a choques energéticos externos, como la interrupción del comercio por el estrecho de Ormuz."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Decisión del Banco de Inglaterra en su última reunión del año, en la que los mercados descuentan cerca de 80 % de probabilidad de alza",
-      "note": "Revisar el anuncio del Banco de Inglaterra tras la reunión de diciembre."
-     },
-     {
-      "text": "Rumbo de los precios del petróleo y el diésel tras la reciente baja del crudo posterior a las elecciones legislativas de mitad de mandato en EE. UU.",
-      "note": "Comparar los datos de precios de combustibles de la ONS y las cotizaciones del crudo de referencia en los próximos meses."
-     },
-     {
-      "text": "Próxima publicación del IPC de la ONS y si la inflación supera o queda por debajo de 3,6 %",
-      "note": "Revisar la publicación de inflación de precios al consumidor de la ONS para noviembre."
-     }
-    ],
-    "unknowns": [
-     "¿Qué parte del reciente retroceso del petróleo llegará a los precios en las estaciones de servicio?",
-     "¿Subirá el Banco de Inglaterra las tasas en diciembre, como descuentan los mercados?",
-     "¿Se acercará la inflación al 5 % que el Banco de Inglaterra dijo que podría alcanzar a mediados de 2027?"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-16-fed-chair-warsh-convenes-ai-task-force-conferenc",
-   "title": "Fed Chair Warsh convenes AI task force conference, offers no rate conclusions",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-11-16",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html"
-   },
-   "summary": "Fed Chairman Kevin Warsh convened a conference in San Francisco on Nov. 16 on AI's effects on productivity and jobs. He said 'We are at a hinge point in the U.S. economy' and asked panelists whether AI could bring disinflation in services, which they largely said was possible. He offered no immediate conclusions on interest rates. CNBC reports the Fed is contemplating a rate increase in December because of heavy spending by AI firms, and that the task force members must still deliver a report to Warsh in the next few months.",
-   "actors": [
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "AI could push prices and employment in opposite directions, and the Fed has not said how it would shape monetary policy."
-    },
-    {
-     "name": "Service and white-collar workers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Warsh raised the possibility of a services 'China shock' in which AI does legal or administrative work more cheaply, lowering prices but costing jobs."
-    },
-    {
-     "name": "Anthropic",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "CNBC says it plans to price its IPO on Wednesday, and a task force member working there could not speak during the blackout period."
-    },
-    {
-     "name": "Data center developers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "CNBC says voters approved state-level measures in the Nov. 3 midterms to slow data center construction."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Anthropic prices its IPO, which CNBC says is planned for Wednesday",
-     "due": "2026-11-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the company's pricing announcement and exchange filings for the final raise and valuation."
-    },
-    {
-     "text": "Fed communications on a possible interest rate increase in December",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review the FOMC statement and minutes for references to AI-related spending and inflation."
-    },
-    {
-     "text": "Task force report to Warsh, expected within the next few months",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Look for Fed announcements or publication of the task force's findings."
-    }
-   ],
-   "unknowns": [
-    "How Warsh personally views AI's effect on jobs and prices, and how it would feed into monetary policy.",
-    "Whether the Fed will in fact raise rates in December.",
-    "When the task force report will be delivered and how the Fed will use it."
-   ],
-   "tags": [
-    "Fed",
-    "Warsh",
-    "AI",
-    "productivity",
-    "jobs",
-    "interest rates"
-   ],
-   "es": {
-    "title": "El presidente de la Fed, Warsh, reúne a su grupo de trabajo sobre IA sin dar conclusiones sobre tasas",
-    "summary": "El presidente de la Fed, Kevin Warsh, convocó el 16 de noviembre una conferencia en San Francisco sobre los efectos de la IA en la productividad y el empleo. Dijo que 'estamos en un punto de inflexión en la economía de EE. UU.' y preguntó a los panelistas si la IA podría generar desinflación en los servicios, algo que ellos consideraron en general posible. No ofreció conclusiones inmediatas sobre las tasas de interés. CNBC reporta que la Fed contempla subir tasas en diciembre por el fuerte gasto de las empresas de IA, y que los integrantes del grupo de trabajo deben entregar un informe a Warsh en los próximos meses.",
-    "actors": [
-     {
-      "name": "Reserva Federal",
-      "reason": "La IA podría empujar los precios y el empleo en direcciones opuestas, y la Fed no ha dicho cómo influiría en la política monetaria."
-     },
-     {
-      "name": "Trabajadores de servicios y de oficina",
-      "reason": "Warsh planteó la posibilidad de un 'choque chino' en servicios, en el que la IA haría trabajo legal o administrativo a menor costo, bajando precios pero eliminando empleos."
-     },
-     {
-      "name": "Anthropic",
-      "reason": "CNBC dice que planea fijar el precio de su IPO el miércoles, y un miembro del grupo que trabaja allí no pudo hablar por el periodo de silencio."
-     },
-     {
-      "name": "Desarrolladores de centros de datos",
-      "reason": "CNBC indica que los votantes aprobaron medidas estatales en las elecciones del 3 de noviembre para frenar la construcción de centros de datos."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Anthropic fija el precio de su IPO, que según CNBC está prevista para el miércoles",
-      "note": "Revisar el anuncio de precio de la compañía y los documentos presentados ante la bolsa para ver el monto y la valoración finales."
-     },
-     {
-      "text": "Comunicaciones de la Fed sobre un posible aumento de tasas en diciembre",
-      "note": "Revisar el comunicado y las actas del FOMC en busca de referencias al gasto en IA y la inflación."
-     },
-     {
-      "text": "Informe del grupo de trabajo a Warsh, esperado en los próximos meses",
-      "note": "Buscar anuncios de la Fed o la publicación de los hallazgos del grupo."
-     }
-    ],
-    "unknowns": [
-     "Cuál es la opinión personal de Warsh sobre el efecto de la IA en empleo y precios, y cómo se traduciría en política monetaria.",
-     "Si la Fed efectivamente subirá las tasas en diciembre.",
-     "Cuándo se entregará el informe del grupo de trabajo y cómo lo usará la Fed."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-10T01:40:09.284513+00:00",
+ "updatedAt": "2026-12-10T05:07:01.761368+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4521,50 +4515,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-16-fed-chair-warsh-convenes-ai-task-force-conferenc": {
-   "tease": "The conference shows the Fed chair is still gathering views, not setting policy. AI could lower service prices while costing jobs, which would pull inflation and employment in opposite directions. CNBC also says heavy spending by AI firms has the Fed weighing a rate increase in December. Warsh gave no rate conclusions, so the link between AI and policy remains open.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If panelists are right that AI makes services cheaper, then price pressure tends to ease over the medium term, which could eventually leave room for lower rates. If spending by AI firms keeps heating the economy, then near-term inflation worries tend to dominate, keeping a December increase in play. If both happen at once, the signals tend to conflict."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "es": {
-    "tease": "La conferencia muestra que el presidente de la Fed aún recoge opiniones y no fija política. La IA podría bajar los precios de los servicios y a la vez costar empleos, lo que empujaría la inflación y el empleo en direcciones opuestas. CNBC dice además que el fuerte gasto de las empresas de IA lleva a la Fed a considerar subir tasas en diciembre. Warsh no dio conclusiones sobre tasas.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si los panelistas aciertan en que la IA abarata los servicios, la presión sobre los precios tiende a ceder en el mediano plazo, lo que con el tiempo podría dar espacio a tasas más bajas. Si el gasto de las empresas de IA sigue calentando la economía, la preocupación por la inflación tiende a pesar más y mantiene vigente un alza en diciembre. Si ocurren ambas cosas, las señales tienden a chocar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-18-uk-inflation-rises-to-3-6-in-october-a-one-year-": {
-   "tease": "Inflation edged up to 3.6% from 3.5%, matching what economists expected, so the headline itself was no surprise. The driver was fuel: motor fuel prices rose 33.2% year-on-year, and diesel hit a record 199.5 pence per liter. This points to an energy shock feeding through to prices, rather than broad strength in demand.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If oil keeps easing after its retreat from wartime highs and pump prices follow, then fuel's push on inflation tends to fade and pressure on the Bank of England may soften. If Middle East disruption persists and energy costs stay high, then inflation tends to keep rising toward the 5% the Bank warned about by mid-2027."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "es": {
-    "tease": "La inflación subió a 3,6 % desde 3,5 %, en línea con lo que esperaban los economistas, así que el dato en sí no sorprendió. El motor fue el combustible: los precios para vehículos subieron 33,2 % anual y el diésel alcanzó un récord de 199,5 peniques por litro. Esto apunta a un choque energético que se traslada a los precios, no a una demanda general fuerte.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el petróleo sigue cediendo tras su retroceso desde los máximos de la guerra y los precios en el surtidor lo acompañan, el empuje del combustible sobre la inflación tiende a diluirse y la presión sobre el Banco de Inglaterra podría aliviarse. Si la interrupción en Oriente Medio persiste y la energía sigue cara, la inflación tiende a seguir subiendo hacia el 5 % que el Banco advirtió para mediados de 2027."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-17-st-louis-fed-s-musalem-says-up-to-four-more-rate": {
    "tease": "St. Louis Fed President Alberto Musalem argues that current policy is not holding the economy back much. He says the real policy rate, which is the Fed's rate minus inflation, needs to reach 2%-2.5% by spring. It is now about a full point lower. With the fed funds rate at 3.75%-4%, that could mean up to four hikes. This is one official's view, and he does not vote until 2028.",
    "first": {
@@ -5538,6 +5488,61 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el aumento de 2027 es muy grande, los costos de las empresas suelen subir y ellas suelen trasladar una parte a los precios. Eso podría dificultar que el IPC vuelva al rango de 2 % a 4 %. Si el aumento es menor, la presión de los salarios sobre los precios suele ceder, aunque el ingreso de quienes ganan el mínimo crecería menos."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-the-fed-published-its-new-economic-projections-a": {
+   "tease": "The Fed released tables and charts showing what Federal Open Market Committee participants expect. They come from the December 8-9 meeting. The press release text gives no projected numbers. Those sit in an attached PDF. So the release says little until someone reads the figures on interest rates, inflation and unemployment.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the PDF shows participants expecting lower rates, borrowing costs tend to ease over time. If it shows higher rates, the reverse tends to hold. Past Fed meetings give no clear edge. The dollar in pesos was up 5 trading days later in 104 of 217 cases (48%), close to a coin flip and possibly chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_meeting",
+     "n": 217,
+     "en": "Any Fed meeting, whatever the decision",
+     "es": "Reunión de la Fed, cualquiera que sea la decisión"
+    }
+   ],
+   "checked": 34,
+   "es": {
+    "tease": "La Fed publicó tablas y gráficos con lo que esperan los participantes del Comité Federal de Mercado Abierto. Vienen de la reunión del 8 y 9 de diciembre. El texto del comunicado no trae cifras proyectadas. Están en un PDF adjunto. Por eso el comunicado dice poco hasta que alguien lea las cifras de tasas, inflación y desempleo.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el PDF muestra que los participantes esperan tasas más bajas, el costo de los créditos tiende a aliviarse con el tiempo. Si muestra tasas más altas, tiende a pasar lo contrario. Las reuniones pasadas de la Fed no dan una ventaja clara. El dólar en pesos subió 5 días hábiles después en 104 de 217 casos (48 %), casi un cara o sello y quizás por azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-": {
+   "tease": "DANE's corrected count says 3,638,865 employed people, 15.3% of the total, earned within 5% of the minimum wage from January to September 2026. That is 57,717 fewer than a year earlier, a 1.6% drop. The earlier drop of more than 50% came from counting peso by peso. A rounded answer like 1,750,000 pesos fell under the 1,750,905 minimum.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If you read the wide 95% to 105% range, the group near the minimum looks fairly stable, down 1.6%. If you read the narrower 98% to 102% range, the fall looks bigger, up to 22.4%. If you count peso by peso, people at exactly the minimum fell from 2.34 million to 1.13 million. The range you pick shapes the story."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 17,
+   "es": {
+    "tease": "El conteo corregido del Dane dice que 3.638.865 ocupados, el 15,3 % del total, ganaron dentro del 5 % del salario mínimo entre enero y septiembre de 2026. Son 57.717 menos que un año antes, una caída de 1,6 %. La caída de más del 50 % venía de comparar peso por peso. Una respuesta redondeada como $1.750.000 quedaba por debajo del mínimo de $1.750.905.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si se lee el rango amplio del 95 % al 105 %, el grupo cercano al mínimo se ve bastante estable, con una baja de 1,6 %. Si se lee el rango más estrecho del 98 % al 102 %, la caída se ve mayor, de hasta 22,4 %. Si se cuenta peso por peso, quienes ganan exactamente el mínimo pasaron de 2,34 millones a 1,13 millones. El rango elegido cambia la historia."
     },
     "parts": [
      "Quién lo siente primero",

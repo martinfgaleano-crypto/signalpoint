@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-10T01:34:44.007954+00:00",
+ "generatedAt": "2026-12-10T05:02:43.576884+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
   "Federal Reserve": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-10 01:20:00)",
-  "Portafolio": "10 (first date: 2026-12-09T19:31:23-05:00)",
-  "La República": "60 (first date: Thu, 10 Dec 2026 00:55:42 +0000)",
-  "Bloomberg Línea": "23 (first date: Wed, 09 Dec 2026 21:09:44 +0000)",
-  "Bloomberg Línea (economía)": "18 (first date: Wed, 09 Dec 2026 23:09:27 +0000)",
+  "Valora Analitik": "50 (first date: 2026-12-10 02:11:30)",
+  "Portafolio": "10 (first date: 2026-12-09T20:50:19-05:00)",
+  "La República": "60 (first date: Thu, 10 Dec 2026 05:01:43 +0000)",
+  "Bloomberg Línea": "22 (first date: Wed, 09 Dec 2026 21:09:44 +0000)",
+  "Bloomberg Línea (economía)": "18 (first date: Wed, 09 Dec 2026 18:17:43 +0000)",
   "Semana (economía)": "33 (first date: Thu, 10 Dec 2026 01:08:59 +0000)",
-  "El Colombiano (negocios)": "23 (first date: Thu, 10 Dec 2026 00:38:28 GMT)",
+  "El Colombiano (negocios)": "23 (first date: Thu, 10 Dec 2026 01:19:43 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
@@ -21,7 +21,7 @@
   "NPR Business": "10 (first date: Wed, 09 Dec 2026 14:05:41 -0500)",
   "NPR Economy": "5 (first date: Wed, 09 Dec 2026 14:05:41 -0500)",
   "PBS NewsHour (economy)": "9 (first date: Wed, 09 Dec 2026 18:55:22 -0500)",
-  "CBS MoneyWatch": "24 (first date: Wed, 09 Dec 2026 20:27:54 -0500)",
+  "CBS MoneyWatch": "24 (first date: Wed, 09 Dec 2026 23:23:52 -0500)",
   "The Guardian (US business)": "10 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
  },
  "briefs": [
@@ -534,6 +534,337 @@
      "¿La Fed sí subirá las tasas dos veces más en 2027, como indicó?"
     ]
    }
+  },
+  {
+   "id": "2026-12-09-the-fed-published-its-new-economic-projections-a",
+   "title": "The Fed published its new economic projections after its December 8-9 meeting",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+   },
+   "summary": "The Federal Reserve Board released tables and charts with the economic projections made by participants of the Federal Open Market Committee, the group that sets US interest rates. They come from the committee's December 8-9 meeting. The release came on Wednesday at 2:00 p.m. Eastern time. The press release text does not give any of the projected numbers, which are in an attached PDF.",
+   "actors": [
+    {
+     "name": "Federal Open Market Committee",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its participants made the projections, which show how they see the economy and interest rates."
+    },
+    {
+     "name": "US households with loans or savings",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Rate expectations can affect what loans cost and what savings pay, but the text gives no figures."
+    },
+    {
+     "name": "Investors in US bonds and stocks",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They follow the projections for clues about future rate decisions, but the text does not say what the projections show."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Read the attached projections PDF for the committee's figures on interest rates, inflation and unemployment",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Projections (PDF) linked on the Federal Reserve press release page."
+    },
+    {
+     "text": "Look for the committee's decision statement from the same December 8-9 meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Reserve press releases page for the monetary policy statement."
+    }
+   ],
+   "unknowns": [
+    "What do participants project for interest rates, inflation and unemployment?",
+    "Did the projections change from the previous round?",
+    "How do participants' views differ from one another?"
+   ],
+   "tags": [
+    "Fed",
+    "FOMC",
+    "projections",
+    "interest rates",
+    "US economy"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "La Fed publicó sus nuevas proyecciones económicas tras la reunión del 8 y 9 de diciembre",
+    "summary": "La Junta de la Reserva Federal publicó tablas y gráficos con las proyecciones económicas de los participantes del Comité Federal de Mercado Abierto, el grupo que fija las tasas de interés en Estados Unidos. Vienen de la reunión del comité del 8 y 9 de diciembre. Se publicaron el miércoles a las 2:00 p. m., hora del este. El texto del comunicado no trae ninguna cifra proyectada, que está en un PDF adjunto.",
+    "actors": [
+     {
+      "name": "Comité Federal de Mercado Abierto",
+      "reason": "Sus participantes hicieron las proyecciones, que muestran cómo ven la economía y las tasas de interés."
+     },
+     {
+      "name": "Hogares de Estados Unidos con deudas o ahorros",
+      "reason": "Las expectativas de tasas pueden afectar lo que cuestan los créditos y lo que pagan los ahorros, pero el texto no da cifras."
+     },
+     {
+      "name": "Inversionistas en bonos y acciones de Estados Unidos",
+      "reason": "Siguen las proyecciones para entender las próximas decisiones de tasas, pero el texto no dice qué muestran."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Leer el PDF adjunto con las cifras del comité sobre tasas de interés, inflación y desempleo",
+      "note": "Revisar el documento «Projections (PDF)» enlazado en la página del comunicado de la Reserva Federal."
+     },
+     {
+      "text": "Buscar el comunicado con la decisión del comité en la misma reunión del 8 y 9 de diciembre",
+      "note": "Revisar la página de comunicados de prensa de la Reserva Federal."
+     }
+    ],
+    "unknowns": [
+     "¿Qué proyectan los participantes para las tasas de interés, la inflación y el desempleo?",
+     "¿Cambiaron las proyecciones frente a la ronda anterior?",
+     "¿En qué se diferencian las opiniones de los participantes?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-colombian-business-group-says-minimum-wage-raise",
+   "title": "Colombian business group says minimum wage raise should not add to inflation of 6.62% a year",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dato-de-inflacion-genera-nuevo-llamado-de-atencion-para-aumento-del-salario-minimo-en-colombia/"
+   },
+   "summary": "Colombia's annual inflation was 6.62% in November, according to DANE. On December 10, workers and business owners are due to present their formal proposals for the minimum wage raise. Luz Stella Murgas, president of the business association ANDI, said employers want the raise not to undo the central bank's effort to bring inflation down to 3%. She said the biggest price pressures were in restaurants and hotels, food, education, health and household goods and services.",
+   "actors": [
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "A larger raise would add to their pay, but ANDI argues it could also feed prices and weigh on formal hiring."
+    },
+    {
+     "name": "Employers represented by ANDI",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A raise above inflation would raise their labor costs, which is why they ask for caution."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A large raise could make its goal of bringing inflation to 3% harder, according to ANDI."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Workers and business owners present their minimum wage proposals at the bargaining session.",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check press coverage of the session and the percentages each side puts forward."
+    },
+    {
+     "text": "Whether the final raise ends up above or below the 6.62% annual inflation figure.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the announced raise with the DANE inflation figure."
+    }
+   ],
+   "unknowns": [
+    "What percentage will workers and employers each propose?",
+    "Will the raise be agreed in the session or left to the government?",
+    "How much would a raise above inflation affect formal hiring?"
+   ],
+   "tags": [
+    "minimum wage",
+    "inflation",
+    "ANDI",
+    "DANE",
+    "Colombia",
+    "BanRep"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If a large raise is set, pay at the bottom tends to go up, though some firms may hire less formally.",
+      "why_es": "Si pasa, un alza grande suele subir los sueldos más bajos, aunque algunas empresas podrían contratar menos en la formalidad."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If a raise well above inflation is set, higher business costs tend to be passed on to prices.",
+      "why_es": "Si pasa, un alza muy por encima de la inflación suele trasladar mayores costos de las empresas a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los empresarios piden que el alza del salario mínimo no empuje la inflación, que está en 6,62 % anual",
+    "summary": "La inflación anual en Colombia fue de 6,62 % en noviembre, según el DANE. El 10 de diciembre, trabajadores y empresarios deben presentar de manera formal sus propuestas de alza del salario mínimo. Luz Stella Murgas, presidenta de la ANDI, dijo que los empresarios esperan que el ajuste no arruine el esfuerzo del Banco de la República por llevar la inflación a 3 %. Según ella, las mayores presiones en los precios estuvieron en restaurantes y hoteles, alimentos, educación, salud y bienes y servicios para el hogar.",
+    "actors": [
+     {
+      "name": "Personas que ganan el salario mínimo",
+      "reason": "Un alza mayor aumentaría su pago, pero la ANDI advierte que también podría alimentar los precios y afectar el empleo formal."
+     },
+     {
+      "name": "Empresas representadas por la ANDI",
+      "reason": "Un alza por encima de la inflación subiría sus costos laborales, por eso piden cautela."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Un alza grande podría hacer más difícil su meta de llevar la inflación a 3 %, según la ANDI."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Trabajadores y empresarios presentan sus propuestas de salario mínimo en la sesión de concertación.",
+      "note": "Revisar la cobertura de prensa de la sesión y los porcentajes que propone cada lado."
+     },
+     {
+      "text": "Si el alza final queda por encima o por debajo de la inflación anual de 6,62 %.",
+      "note": "Comparar el alza anunciada con la cifra de inflación del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Qué porcentaje propondrá cada lado?",
+     "¿El alza se acordará en la sesión o la definirá el Gobierno?",
+     "¿Cuánto afectaría un alza por encima de la inflación al empleo formal?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
+   "title": "DANE says 3.64 million Colombians earn near the minimum wage, 1.6% fewer than a year earlier",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/esta-es-la-cifra-exacta-de-colombianos-que-ganan-cerca-de-un-salario-minimo-dane-aclaro-datos-ante-mesa-de-concertacion-salarial/202651/"
+   },
+   "summary": "DANE sent the minimum wage bargaining table new figures. In January to September 2026, 3,638,865 employed people (15.3% of the total) earned within 5% of the minimum wage, down 57,717 (1.6%) from the same months of 2025. An earlier table had shown a drop of more than 50% among people earning exactly the minimum. DANE says that came from counting peso by peso, so a rounded answer like 1,750,000 pesos fell below the 2026 minimum of 1,750,905 pesos. People earning less than 90% of the minimum rose from 9.6 million to 10.33 million.",
+   "actors": [
+    {
+     "name": "Labor Ministry, unions and business groups",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They are negotiating next year's minimum wage increase and now have DANE's corrected count of people near the minimum."
+    },
+    {
+     "name": "Workers earning near the minimum wage",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their number looks roughly stable, so the data gives little reason to say the group is shrinking."
+    },
+    {
+     "name": "Workers earning under 90% of the minimum",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "This group grew by about 730,000 people between the two periods, which points to more people earning well below the minimum."
+    },
+    {
+     "name": "DANE",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It rejected processing errors, but its first table caused a public dispute over how the data is read."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether unions and business groups use DANE's corrected ranges in the minimum wage talks",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check public statements from the bargaining table and the Labor Ministry."
+    },
+    {
+     "text": "The government's decision on the 2027 minimum wage increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements and the decree."
+    },
+    {
+     "text": "Whether DANE publishes the full four-scenario table with the GEIH household survey data",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look on DANE's website for the technical note."
+    }
+   ],
+   "unknowns": [
+    "Why the number of people earning under 90% of the minimum rose by about 730,000.",
+    "Why people who earn exactly the minimum fell from 2.34 million to 1.13 million if rounding explains the gap.",
+    "How the minimum wage talks will use these numbers."
+   ],
+   "tags": [
+    "minimum wage",
+    "DANE",
+    "GEIH",
+    "employment",
+    "wage negotiation",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "El Dane dice que 3,64 millones de ocupados ganan cerca del salario mínimo, 1,6 % menos que hace un año",
+    "summary": "El Dane envió a la mesa de concertación del salario mínimo nuevos cálculos. Entre enero y septiembre de 2026, 3.638.865 ocupados (15,3 % del total) ganaron dentro del 5 % del mínimo, es decir, 57.717 menos (1,6 %) que en los mismos meses de 2025. Una tabla anterior mostraba una caída de más del 50 % entre quienes ganan exactamente un mínimo. El Dane explica que eso se debió a comparar peso por peso, así que una respuesta redondeada como $1.750.000 quedaba por debajo del mínimo de 2026, de $1.750.905. Quienes ganan menos del 90 % del mínimo pasaron de 9,6 millones a 10,33 millones.",
+    "actors": [
+     {
+      "name": "Ministerio del Trabajo, centrales obreras y gremios",
+      "reason": "Negocian el aumento del salario mínimo del próximo año y ahora tienen el conteo corregido del Dane sobre quienes ganan cerca del mínimo."
+     },
+     {
+      "name": "Trabajadores que ganan cerca del mínimo",
+      "reason": "Su número se ve más o menos estable, así que los datos dan pocas razones para decir que el grupo se reduce."
+     },
+     {
+      "name": "Trabajadores que ganan menos del 90 % del mínimo",
+      "reason": "Este grupo creció en cerca de 730.000 personas entre los dos periodos, lo que indica más gente con ingresos muy por debajo del mínimo."
+     },
+     {
+      "name": "Dane",
+      "reason": "Descartó errores de procesamiento, pero su primera tabla generó una polémica pública sobre cómo se leen los datos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las centrales obreras y los gremios usan los rangos corregidos del Dane en la negociación del mínimo",
+      "note": "Revisar las declaraciones públicas de la mesa de concertación y del Ministerio del Trabajo."
+     },
+     {
+      "text": "La decisión del Gobierno sobre el aumento del salario mínimo de 2027",
+      "note": "Revisar los anuncios oficiales y el decreto."
+     },
+     {
+      "text": "Si el Dane publica la tabla completa con los cuatro escenarios de la Gran Encuesta Integrada de Hogares",
+      "note": "Buscar la nota técnica en el sitio web del Dane."
+     }
+    ],
+    "unknowns": [
+     "Por qué quienes ganan menos del 90 % del mínimo aumentaron en cerca de 730.000 personas.",
+     "Por qué quienes ganan exactamente el mínimo bajaron de 2,34 millones a 1,13 millones si el redondeo explica la diferencia.",
+     "Cómo se usarán estas cifras en la negociación del salario mínimo."
+    ]
+   }
   }
  ],
  "rejected": [
@@ -543,26 +874,33 @@
    "errors": [
     "invalid translation"
    ]
+  },
+  {
+   "title": "Triplicar el impuesto al carbono subiría hasta 6% las tarifas de luz en los hogares colombianos",
+   "url": "https://www.larepublica.co/economia/triplicar-el-impuesto-al-carbono-subiria-hasta-6-las-tarifas-de-luz-en-los-hogares-colombianos-4543443",
+   "errors": [
+    "invalid translation"
+   ]
   }
  ],
  "candidates": {
-  "from_feeds": 307,
-  "after_filter": 79,
+  "from_feeds": 306,
+  "after_filter": 85,
   "sample": [
-   "Federal Reserve issues FOMC statement",
-   "Esta es la ciudad donde más subió el costo de vida en Colombia, según el último informe de",
-   "Efecto agridulce de la subida del salario mínimo",
-   "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento",
+   "Federal Reserve Board and Federal Open Market Committee release economic projections from ",
+   "Triplicar el impuesto al carbono subiría hasta 6% las tarifas de luz en los hogares colomb",
+   "Dato de inflación genera nuevo llamado de atención para aumento del salario mínimo en Colo",
+   "Esta es la cifra exacta de colombianos que ganan cerca de un salario mínimo: Dane aclaró d",
    "FED sube tasas y presiona al alza las proyecciones del precio del dólar en Colombia",
    "Why the Fed raised interest rates despite White House pressure",
-   "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%"
+   "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
   ],
   "dropped": {
-   "seen": 34,
+   "seen": 36,
    "skip": 14,
-   "no_topic": 148,
-   "duplicate": 7
+   "no_topic": 141,
+   "duplicate": 5
   },
   "raw_sample": [
    [
@@ -598,19 +936,12 @@
   ]
  },
  "this_run": [
-  "Federal Reserve | Federal Reserve issues FOMC statement",
-  "Semana (economía) | Esta es la ciudad donde más subió el costo de vida en Colombia, según el último informe de",
-  "La República | Efecto agridulce de la subida del salario mínimo",
-  "CNBC Economy | The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-  "Valora Analitik | BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento"
+  "Federal Reserve | Federal Reserve Board and Federal Open Market Committee release economic projections from ",
+  "La República | Triplicar el impuesto al carbono subiría hasta 6% las tarifas de luz en los hogares colomb",
+  "Valora Analitik | Dato de inflación genera nuevo llamado de atención para aumento del salario mínimo en Colo",
+  "Semana (economía) | Esta es la cifra exacta de colombianos que ganan cerca de un salario mínimo: Dane aclaró d"
  ],
  "duplicates_skipped": [
-  {
-   "title": "Mercado prevé tasa de la FED en el rango de 4% a 4,25% luego de la última reunión de 2026",
-   "url": "https://www.larepublica.co/globoeconomia/mercado-preve-tasa-de-la-fed-en-4-25-luego-de-la-ultima-reunion-de-2026-4542696",
-   "duplicate_of": "https://www.elcolombiano.com/negocios/reserva-federal-sube-tasas-interes-estados-unidos-KF44637782",
-   "why": "same distinctive figure (4.25)"
-  },
   {
    "title": "Inflación en 6,62% le pone luces a alza del mínimo",
    "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
@@ -640,12 +971,6 @@
    "url": "https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383",
    "duplicate_of": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "Grupo Argos proyecta cerrar la escisión de Odinsa en el segundo semestre de 2027",
-   "url": "https://www.elcolombiano.com/negocios/escision-grupo-argos-odinsa-segundo-semestre-de-2027-MD44651379",
-   "duplicate_of": "https://www.larepublica.co/empresas/escision-de-odinsa-hacia-el-grupo-argos-se-cerraria-en-el-segundo-semestre-de-2027-4543295",
-   "why": "title 64% the same"
   }
  ],
  "audit": [
@@ -740,28 +1065,102 @@
     "invalid translation"
    ],
    "decision": "reject"
+  },
+  {
+   "id": "2026-12-09-the-fed-published-its-new-economic-projections-a",
+   "title": "The Fed published its new economic projections after its December 8-9 meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-10T05:05:23.720395+00:00"
+  },
+  {
+   "title": "Triplicar el impuesto al carbono subiría hasta 6% las tarifas de luz en los hogares colombianos",
+   "url": "https://www.larepublica.co/economia/triplicar-el-impuesto-al-carbono-subiria-hasta-6-las-tarifas-de-luz-en-los-hogares-colombianos-4543443",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-09-colombian-business-group-says-minimum-wage-raise",
+   "title": "Colombian business group says minimum wage raise should not add to inflation of 6.62% a year",
+   "url": "https://www.valoraanalitik.com/dato-de-inflacion-genera-nuevo-llamado-de-atencion-para-aumento-del-salario-minimo-en-colombia/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Actor 'Banco de la República' is tagged 'mixed', but neither the source nor the draft's own reason gives any positive side. The only described effect is that a large raise could make the 3% goal harder. The impact label is unsupported and inconsistent with the reason.",
+     "Actor 'Employers represented by ANDI' reason says they ask for caution because a raise would raise their labor costs. The source attributes ANDI's caution to inflationary pressure, the blow to BanRep's disinflation effort, household purchasing power and formal employment. It does not mention their own labor costs, so this motive is not supported by the source.",
+     "Summary says ANDI wants the raise not to 'undo' the central bank's effort, and the Spanish uses 'arruine'. The source says 'no genere un nuevo golpe al esfuerzo' (not deal a new blow to the effort). Both versions overstate the quote; 'not set back' / 'no golpee' would be faithful.",
+     "Meaning move 'why_es' texts begin with 'Si pasa,' but the English versions begin with 'If a large raise is set' and 'If a raise well above inflation is set'. The Spanish 'Si pasa' has no clear antecedent and does not mirror the English conditional. Suggested fixes: 'Si se fija un alza grande...' and 'Si se fija un alza muy por encima de la inflación...'.",
+     "Title 'should not add to inflation of 6.62% a year' is awkwardly phrased. It could be read as ANDI claiming the raise would push inflation above 6.62%. The source says ANDI wants the raise not to generate further inflationary pressure, with inflation currently at 6.62%."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
+   "title": "DANE says 3.64 million Colombians earn near the minimum wage, 1.6% fewer than a year earlier",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/esta-es-la-cifra-exacta-de-colombianos-que-ganan-cerca-de-un-salario-minimo-dane-aclaro-datos-ante-mesa-de-concertacion-salarial/202651/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the first actor's reason says business groups 'now have DANE's corrected count'. The source says DANE sent the figures to the Labor Minister (Natalia Eugenia López Fuentes) and the unions (CUT, CTC, CGT, CDP, CPC), not to business groups. Business groups are only named as parties to the wage discussion.",
+     "Minor: the unknown about why people earning exactly the minimum fell from 2.34 million to 1.13 million is partly answered in the source. DANE says reported incomes in 2026 were slightly farther from the exact minimum than in 2025. Reword it or mention that partial explanation, in both English and Spanish.",
+     "Minor: the summary leaves out the narrower-band results. In the 98%–102% band the drop reached 22.4%. Adding this would give a fairer picture of the range DANE reported."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-10T05:06:16.625399+00:00"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
-    "date": "2026-12-10",
-    "kind": "quote",
-    "reason": "Market price of a single day; it no longer describes the current price.",
-    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": []
  },
  "insight_checks": [
   {
-   "id": "2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem",
-   "events": [],
+   "id": "2026-12-09-the-fed-published-its-new-economic-projections-a",
+   "events": [
+    "fed_meeting"
+   ],
    "rounds": [
     {
-     "claims": 19,
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "Bond traders usually react first, since they price future rate decisions.",
+       "why": "Neither the source nor the brief says which group reacts first. This is an unconditional claim about market behavior, not a conditional mechanism."
+      },
+      {
+       "text": "Stock investors follow. Households feel it later, through what loans cost and what savings pay.",
+       "why": "The brief backs the loan and savings channel but says nothing about the order or timing in which stock investors and households are affected."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 34,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -769,42 +1168,64 @@
    "result": "published"
   },
   {
-   "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 18,
-     "unsupported": [
-      {
-       "text": "Banco de la República feels it through the next CPI reading.",
-       "why": "Neither the source nor the brief says the 2027 raise will show up in the next CPI reading. It is an unbacked timing claim."
-      },
-      {
-       "text": "Para 20 millones de familias, los precios suben día a día.",
-       "why": "The Spanish drops the attribution to the editorial and states this as fact. The English attributes it to the editorial."
-      }
-     ],
-     "numbers_missing": []
-    }
-   ],
-   "result": "model error: JSONDecodeError('Unterminated string starting at: line 1 column 1147 (char 1146)')"
-  },
-  {
-   "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
+   "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
    "events": [],
    "rounds": [
     {
      "claims": 15,
      "unsupported": [
       {
-       "text": "If productivity per person and per hour keep pulling apart, the argument shifts. (ES: Si la productividad por persona y por hora siguen separándose, el argumento cambia.)",
-       "why": "The brief only says to check whether the two measures keep diverging. Neither source says what that divergence would do to the editorial's argument, and it is not a recognized economic mechanism."
+       "text": "If the bargaining table accepts the wide range, the talk tends to move away from a shrinking near-minimum group and toward the 10.33 million people earning under 90% of the minimum.",
+       "why": "This predicts how the negotiation will go, which is not a general economic mechanism. Calling the group 'shrinking' also contradicts the wide-range data, which the brief and source call roughly stable. The Spanish drops 'shrinking', so the two versions differ."
+      },
+      {
+       "text": "If the narrow ranges get more weight, such as 98% to 102%, then the drop of up to 22.4% could keep the dispute alive.",
+       "why": "The 22.4% figure is in the source, but the claim that it could keep the dispute alive is a prediction that nothing backs."
+      },
+      {
+       "text": "If DANE clears up the jump in people under 90% of the minimum, the talks could read the same data differently.",
+       "why": "The brief only lists the jump as an unknown. The effect on the talks is speculation, not a sourced fact or an economic mechanism."
       }
      ],
      "numbers_missing": []
     },
     {
-     "claims": 16,
+     "claims": 14,
+     "unsupported": [
+      {
+       "text": "Workers earning under 90% of the minimum show the clearest change.",
+       "why": "Neither the source nor the brief ranks this group's change as the clearest. Its rise of about 730,000 is smaller than the drops among people earning exactly the minimum (2.34M to 1.13M) and in the 98% to 102% band (about 812,766)."
+      }
+     ],
+     "numbers_missing": []
+    }
+   ],
+   "result": "rejected"
+  },
+  {
+   "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "If the bargaining table uses the wide 95% to 105% range, the talk may shift to the 10.33 million who earn under 90% of the minimum.",
+       "why": "Speculates about where the negotiation will go. Neither the source nor the brief says this, and it is not a standard economic mechanism."
+      },
+      {
+       "text": "Unions keep pointing to the narrow 98% to 102% range, and the fight over how to read the data tends to continue.",
+       "why": "The source never says unions cite the 98-102% range. Saying the dispute will continue is a prediction."
+      },
+      {
+       "text": "The 2027 decision will show which numbers got used.",
+       "why": "Predicts what the 2027 decision will reveal. The brief only lists the decision as something to watch."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 17,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -814,8 +1235,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 11,
-   "review": 8
+   "draft": 10,
+   "review": 9
   },
   "limits": {
    "draft": 24,

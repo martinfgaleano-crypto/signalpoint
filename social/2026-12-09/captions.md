@@ -208,3 +208,43 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-09-dane-says-3-64-million-colombians-earn-near-the--es.png
+
+El Dane dice que 3,64 millones de ocupados ganan cerca del salario mínimo, 1,6 % menos que hace un año
+
+El Dane envió a la mesa de concertación del salario mínimo nuevos cálculos.
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-dane-says-3-64-million-colombians-earn-near-the-/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-dane-says-3-64-million-colombians-earn-near-the--en.png
+
+DANE says 3.64 million Colombians earn near the minimum wage, 1.6% fewer than a year earlier
+
+DANE sent the minimum wage bargaining table new figures.
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-dane-says-3-64-million-colombians-earn-near-the-/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-09-the-fed-published-its-new-economic-projections-a-es.png
+
+La Fed publicó sus nuevas proyecciones económicas tras la reunión del 8 y 9 de diciembre
+
+La Junta de la Reserva Federal publicó tablas y gráficos con las proyecciones económicas de los participantes del Comité Federal de Mercado Abierto, el grupo que fija las tasas de interés en Estados Unidos.
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-the-fed-published-its-new-economic-projections-a/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-the-fed-published-its-new-economic-projections-a-en.png
+
+The Fed published its new economic projections after its December 8-9 meeting
+
+The Federal Reserve Board released tables and charts with the economic projections made by participants of the Federal Open Market Committee, the group that sets US interest rates.
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-the-fed-published-its-new-economic-projections-a/?de=ig
+
+Not investment advice. #markets #investing #economy
+
