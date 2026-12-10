@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T05:02:43.576884+00:00",
+ "generatedAt": "2026-12-10T05:50:13.868167+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
@@ -7,7 +7,7 @@
   "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
   "Valora Analitik": "50 (first date: 2026-12-10 02:11:30)",
   "Portafolio": "10 (first date: 2026-12-09T20:50:19-05:00)",
-  "La República": "60 (first date: Thu, 10 Dec 2026 05:01:43 +0000)",
+  "La República": "60 (first date: Thu, 10 Dec 2026 05:04:38 +0000)",
   "Bloomberg Línea": "22 (first date: Wed, 09 Dec 2026 21:09:44 +0000)",
   "Bloomberg Línea (economía)": "18 (first date: Wed, 09 Dec 2026 18:17:43 +0000)",
   "Semana (economía)": "33 (first date: Thu, 10 Dec 2026 01:08:59 +0000)",
@@ -865,6 +865,564 @@
      "Cómo se usarán estas cifras en la negociación del salario mínimo."
     ]
    }
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-interest-rate-a-quarter-point",
+   "title": "The Fed raised its interest rate a quarter point to above 4% despite White House pressure",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (economy)",
+    "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure"
+   },
+   "summary": "The Federal Reserve voted unanimously to raise its benchmark rate by a quarter of a point. It is the second increase this year and puts the rate above 4%. Fed Chair Kevin Warsh said inflation has stayed too high. Bloomberg Businessweek writer Stacey Vanek Smith said inflation is around 3.7%, above the Fed's 2% target, and that Warsh signaled more rate increases in 2027. She also said home sales in November were the lowest in 16 years, and President Trump criticized the Fed online after the vote.",
+   "actors": [
+    {
+     "name": "Homebuyers and homeowners",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher interest rates make mortgages more expensive, which Vanek Smith said has frozen the home market."
+    },
+    {
+     "name": "Borrowers with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The interviewer noted that borrowing just got more expensive, and variable-rate debt follows the Fed's rate."
+    },
+    {
+     "name": "Federal Reserve and Chair Kevin Warsh",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The unanimous vote against White House wishes tests how independent the Fed looks, while Warsh says he is trying to avoid a fight with the president."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The president wants lower rates and the Fed raised them, and he said online that the Fed is hurting the economy."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed's next decisions follow Warsh's signal of more rate increases in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's rate announcements and Warsh's statements in 2027."
+    },
+    {
+     "text": "Whether inflation moves down from about 3.7% toward the 2% target",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly inflation reports from the US government."
+    },
+    {
+     "text": "Whether the White House keeps pressing the Fed to cut rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow public statements by President Trump and his staff and Fed responses."
+    }
+   ],
+   "unknowns": [
+    "How large the 2027 rate increases will be, since Vanek Smith said only 'maybe by quite a bit'.",
+    "Whether the White House pressure, such as the e-mail to some voting Fed members, will change future votes.",
+    "How much the war in Iran and tariffs are adding to inflation, which Warsh did not clearly address."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "Warsh",
+    "housing",
+    "Trump"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por créditos y tarjetas."
+     },
+     {
+      "en": "Mortgage costs",
+      "es": "Costo de los créditos de vivienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher rates tend to raise monthly mortgage payments and make buying a home harder.",
+      "why_es": "Tasas más altas suelen subir la cuota mensual de la hipoteca y hacen más difícil comprar vivienda."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que pagan las cuentas de ahorro",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Banks tend to pay savers more when the Fed's rate goes up.",
+      "why_es": "Los bancos suelen pagar más a los ahorradores cuando sube la tasa de la Fed."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows the rise in prices over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, lo que con el tiempo suele frenar el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés un cuarto de punto, a más de 4 %, pese a la presión de la Casa Blanca",
+    "summary": "La Reserva Federal votó por unanimidad subir su tasa de referencia un cuarto de punto. Es la segunda alza de este año y deja la tasa por encima de 4 %. El presidente de la Fed, Kevin Warsh, dijo que la inflación sigue demasiado alta. Stacey Vanek Smith, de Bloomberg Businessweek, dijo que la inflación ronda 3,7 %, por encima de la meta de 2 % de la Fed, y que Warsh anunció más alzas en 2027. También dijo que las ventas de vivienda de noviembre fueron las más bajas en 16 años. El presidente Trump criticó a la Fed en internet después de la votación.",
+    "actors": [
+     {
+      "name": "Compradores y dueños de vivienda",
+      "reason": "Tasas más altas encarecen las hipotecas, lo que según Vanek Smith ha congelado el mercado de vivienda."
+     },
+     {
+      "name": "Deudores con créditos de tasa variable",
+      "reason": "La entrevistadora señaló que endeudarse ahora es más caro, y las deudas de tasa variable siguen la tasa de la Fed."
+     },
+     {
+      "name": "La Reserva Federal y su presidente, Kevin Warsh",
+      "reason": "El voto unánime contra lo que pedía la Casa Blanca pone a prueba la independencia de la Fed, y Warsh dice que busca evitar una pelea con el presidente."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "El presidente quiere tasas más bajas y la Fed las subió. Dijo en internet que la Fed está dañando la economía."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las próximas decisiones de la Fed siguen la señal de Warsh de más alzas en 2027",
+      "note": "Revisar los anuncios de tasas de la Fed y las declaraciones de Warsh en 2027."
+     },
+     {
+      "text": "Si la inflación baja desde cerca de 3,7 % hacia la meta de 2 %",
+      "note": "Revisar los próximos reportes mensuales de inflación del Gobierno de EE. UU."
+     },
+     {
+      "text": "Si la Casa Blanca sigue presionando a la Fed para bajar las tasas",
+      "note": "Seguir las declaraciones públicas del presidente Trump y su equipo, y las respuestas de la Fed."
+     }
+    ],
+    "unknowns": [
+     "De qué tamaño serán las alzas de 2027, pues Vanek Smith solo dijo 'quizás bastante'.",
+     "Si la presión de la Casa Blanca, como el correo a algunos miembros con voto en la Fed, cambiará votos futuros.",
+     "Cuánto aportan la guerra en Irán y los aranceles a la inflación, algo que Warsh no abordó con claridad."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-dollar-in-colombia-rose-from-3-048-to-3-631-peso",
+   "title": "Dollar in Colombia rose from 3,048 to 3,631 pesos since August, Anif says",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "La República (Anif commentary)",
+    "url": "https://www.larepublica.co/analisis/anif-3478852/el-dolar-entre-la-presion-externa-y-la-incertidumbre-fiscal-4543623"
+   },
+   "summary": "Anif says the dollar in Colombia hit a low of 3,048 pesos on Aug. 22, 2026, and reached 3,631 pesos on Nov. 26, a rise of 19.1%. In November the Colombian peso lost 9.9% against the dollar, more than in Mexico (4.7%), Chile (4.1%) and Brazil (2.3%). Anif points to outside causes: investors expect the US Federal Reserve to raise rates by about 0.75 percentage points in 2027, and doubts about artificial intelligence have made investors more cautious. At home, Anif points to doubts over the fiscal adjustment, since without the Economic Rescue Law the 2027 deficit would be close to 9.4% of GDP.",
+   "actors": [
+    {
+     "name": "Colombian households and firms that buy or owe in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A pricier dollar raises the cost of imports, travel and debts in dollars."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Doubts about the fiscal adjustment raise the country's risk perception, which can discourage capital inflows."
+    },
+    {
+     "name": "Exporters paid in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar of sales converts into more pesos when the dollar is higher."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Economic Rescue Law becomes final before the end of 2026 so spending cuts apply from January",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Congress and Government announcements on the law's approval."
+    },
+    {
+     "text": "Whether the gap between Colombia's risk premium (the cost of insuring its debt against default) and its Latin American peers, which averaged 75 basis points in November, widens or narrows",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare 5-year credit default swap quotes for Colombia and regional peers."
+    },
+    {
+     "text": "Whether the dollar in Colombia keeps rising from the 3,631 pesos recorded on Nov. 26",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily official exchange rate published by the financial regulator."
+    }
+   ],
+   "unknowns": [
+    "Will Congress approve the Economic Rescue Law in time and without weakening the adjustment?",
+    "Will the Fed raise rates as much as investors expect in 2027?",
+    "How much of the peso's fall comes from outside factors and how much from local doubts?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "exchange rate",
+    "fiscal adjustment",
+    "Fed",
+    "Anif"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When investors send money to dollar assets and see more risk in a country, the dollar tends to rise against its currency.",
+      "why_es": "Cuando los inversionistas llevan su dinero a activos en dólares y ven más riesgo en un país, el dólar suele subir frente a su moneda."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A pricier dollar tends to raise the cost of imported goods and of products made with imported inputs.",
+      "why_es": "Un dólar más caro suele encarecer los productos importados y los que se hacen con insumos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia subió de $3.048 a $3.631 desde agosto, según Anif",
+    "summary": "Según Anif, el dólar en Colombia tocó un mínimo de $3.048 el 22 de agosto de 2026 y llegó a $3.631 el 26 de noviembre, un alza de 19,1 %. En noviembre el peso colombiano perdió 9,9 % frente al dólar, más que en México (4,7 %), Chile (4,1 %) y Brasil (2,3 %). Anif señala causas externas: el mercado espera que la Reserva Federal de Estados Unidos suba sus tasas cerca de 0,75 puntos porcentuales en 2027, y las dudas sobre la inteligencia artificial han vuelto más cautelosos a los inversionistas. En el frente local, señala las dudas sobre el ajuste fiscal: sin la Ley de Rescate Económico, el déficit de 2027 se acercaría a 9,4 % del PIB.",
+    "actors": [
+     {
+      "name": "Hogares y empresas colombianas que compran o deben en dólares",
+      "reason": "Un dólar más caro encarece las importaciones, los viajes y las deudas en dólares."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Las dudas sobre el ajuste fiscal aumentan la percepción de riesgo del país, lo que puede desanimar la llegada de capital."
+     },
+     {
+      "name": "Exportadores que cobran en dólares",
+      "reason": "Cada dólar vendido se convierte en más pesos cuando el dólar está más alto."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Ley de Rescate Económico queda en firme antes de fin de 2026 para que los recortes de gasto rijan desde enero",
+      "note": "Revisar los anuncios del Congreso y del Gobierno sobre la aprobación de la ley."
+     },
+     {
+      "text": "Si la brecha de la prima de riesgo de Colombia (el costo de asegurar su deuda contra un impago) frente a sus pares latinoamericanos, que fue de 75 puntos básicos en promedio en noviembre, se amplía o se reduce",
+      "note": "Comparar las cotizaciones de los CDS a cinco años de Colombia y de los pares de la región."
+     },
+     {
+      "text": "Si el dólar en Colombia sigue subiendo desde los $3.631 del 26 de noviembre",
+      "note": "Consultar la tasa de cambio oficial diaria que publica la Superintendencia Financiera."
+     }
+    ],
+    "unknowns": [
+     "¿El Congreso aprobará la Ley de Rescate Económico a tiempo y sin debilitar el ajuste?",
+     "¿La Fed subirá sus tasas tanto como espera el mercado en 2027?",
+     "¿Cuánto de la caída del peso se debe a factores externos y cuánto a las dudas locales?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-colombian-government-is-weighing-a-15-minimum-wa",
+   "title": "Colombian government is weighing a 15% minimum wage rise for 2027, La FM says",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "C",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-gobierno-de-la-espriella-sorprenderia-con-un-aumento-de-dos-digitos/"
+   },
+   "summary": "La FM reported that the government of President Abelardo de la Espriella is considering a minimum wage rise of about 15% for 2027. The journalist Santiago Ángel said a very senior government source told him the figure was possible and fair. It is not an official proposal at the negotiating table or a decree. A 15% rise would take the basic monthly wage from 1,750,905 pesos to about 2,013,541 pesos. For comparison, annual inflation was 6.62% in November 2026, and the think tank ANIF suggests about 7%.",
+   "actors": [
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A rise of 15% would add about 262,636 pesos a month to the basic wage, before health and pension deductions."
+    },
+    {
+     "name": "Employers and business associations",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They say the rise should consider inflation, productivity and what companies can pay, and a larger rise means higher labor costs."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its governor Leonardo Villar said the rise must exceed inflation and fit with inflation falling toward the 3% target."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must set the rise by decree by December 30 if workers and employers do not agree."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether workers and employers reach an agreement in the wage commission by the first deadline",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements from the Comisión Permanente de Concertación de Políticas Salariales y Laborales."
+    },
+    {
+     "text": "Whether the government sets the 2027 minimum wage by decree and at what percentage",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the decreed rise with the 15% reported by La FM, ANIF's 7% and 6.62% inflation."
+    },
+    {
+     "text": "Whether the government presents 15% as an official proposal at the negotiating table",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for public statements from the government or the commission."
+    }
+   ],
+   "unknowns": [
+    "Is 15% a real government position or a figure floated to test reactions?",
+    "What rise will workers and employers each propose at the table?",
+    "What value will the transport allowance have for 2027?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "2027",
+    "inflation",
+    "De la Espriella",
+    "ANIF"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a larger minimum wage rise tends to lift pay for people who earn the minimum and nearby wages.",
+      "why_es": "Si pasa, un aumento grande del salario mínimo suele subir el pago de quienes ganan el mínimo y sueldos cercanos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a rise well above inflation tends to raise business costs, and some of that is usually passed on to prices.",
+      "why_es": "Si pasa, un aumento muy por encima de la inflación suele subir los costos de las empresas, y parte se traslada a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Gobierno estaría considerando subir 15 % el salario mínimo de 2027, según La FM",
+    "summary": "La FM informó que el Gobierno del presidente Abelardo de la Espriella estaría considerando un aumento del salario mínimo cercano al 15 % para 2027. El periodista Santiago Ángel dijo que una fuente muy alta del Gobierno le respondió que la cifra era posible y justa. Todavía no es una propuesta oficial en la mesa de negociación ni un decreto. Con 15 %, el salario básico mensual pasaría de $1.750.905 a cerca de $2.013.541. Como referencia, la inflación anual fue 6,62 % en noviembre de 2026 y ANIF plantea cerca de 7 %.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "Un aumento de 15 % sumaría cerca de $262.636 al mes al salario básico, antes de los descuentos de salud y pensión."
+     },
+     {
+      "name": "Empresarios y gremios",
+      "reason": "Dicen que el aumento debe tener en cuenta la inflación, la productividad y lo que las empresas pueden pagar, y un aumento mayor eleva sus costos laborales."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su gerente, Leonardo Villar, dijo que el aumento debe superar la inflación y ser consistente con que esta baje hacia la meta de 3 %."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Debe fijar el aumento por decreto a más tardar el 30 de diciembre si trabajadores y empresarios no se ponen de acuerdo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si trabajadores y empresarios llegan a un acuerdo en la comisión salarial en el primer plazo",
+      "note": "Revisar los anuncios oficiales de la Comisión Permanente de Concertación de Políticas Salariales y Laborales."
+     },
+     {
+      "text": "Si el Gobierno fija el salario mínimo de 2027 por decreto y con qué porcentaje",
+      "note": "Comparar el aumento decretado con el 15 % de La FM, el 7 % de ANIF y la inflación de 6,62 %."
+     },
+     {
+      "text": "Si el Gobierno presenta el 15 % como propuesta oficial en la mesa",
+      "note": "Buscar declaraciones públicas del Gobierno o de la comisión."
+     }
+    ],
+    "unknowns": [
+     "¿El 15 % es una posición real del Gobierno o una cifra lanzada para medir reacciones?",
+     "¿Qué aumento propondrán trabajadores y empresarios en la mesa?",
+     "¿Cuánto será el auxilio de transporte en 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-prices-in-colombia-rose-6-62-in-the-year-to-nove",
+   "title": "Prices in Colombia rose 6.62% in the year to November, and food rose 8.34%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano (negocios)",
+    "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-sube-precios-alimentos-energia-CE44620882"
+   },
+   "summary": "According to DANE, prices in Colombia rose 6.62% in the 12 months to November, up from 6.30% in October. In the month alone they rose 0.37%, the highest for a November since 2023. Electricity bills rose 4.01% in the month, and food prices rose 8.34% over the year, the highest since October 2023. The rate is more than double the 3% target of the central bank (BanRep).",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher electricity, food and rent costs take a bigger share of the money they have to spend."
+    },
+    {
+     "name": "Lower-income households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "QNOMOS reports their annual inflation was 6.80%, against 6.46% for high-income households."
+    },
+    {
+     "name": "Importing companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "QNOMOS says the dollar rose 9.9% in November and import producer prices rose 2.39%, which raises their costs."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Inflation is well above its 3% target, but the source does not say how the bank will respond."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DANE's December inflation figure, which QNOMOS says tends to be higher than November's",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's December monthly and annual inflation with the November figures of 0.37% and 6.62%."
+    },
+    {
+     "text": "Whether the El Niño dry spell keeps reservoir inflows low and electricity and food prices rising",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next DANE reports for electricity and food, and reservoir data from analysts."
+    },
+    {
+     "text": "Whether the dollar's rise in pesos keeps passing into prices of imported goods",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Watch the exchange rate and DANE's import producer price data."
+    }
+   ],
+   "unknowns": [
+    "How much of the November rise comes from the low comparison base (prices rose only 0.07% in November 2025)?",
+    "Will gasoline and diesel prices stay stable enough to soften December's figure?",
+    "How will BanRep react to inflation staying above its target?"
+   ],
+   "tags": [
+    "inflation",
+    "DANE",
+    "food prices",
+    "electricity",
+    "El Niño",
+    "BanRep"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When food, energy and the dollar get more expensive together, prices tend to rise faster.",
+      "why_es": "Cuando los alimentos, la energía y el dólar se encarecen a la vez, los precios suelen subir más rápido."
+     },
+     {
+      "en": "Electricity and gas bills",
+      "es": "Recibos de luz y gas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "With less water in reservoirs for hydroelectric power, utility rates tend to go up.",
+      "why_es": "Con menos agua en los embalses para generar energía, las tarifas de los servicios suelen subir."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When inflation stays well above the target, the central bank tends to keep rates high, and loans stay costly.",
+      "why_es": "Cuando la inflación sigue muy por encima de la meta, el banco central suele mantener las tasas altas y los créditos siguen caros."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios en Colombia subieron 6,62 % en el año a noviembre y los alimentos 8,34 %",
+    "summary": "Según el DANE, los precios en Colombia subieron 6,62 % en los 12 meses a noviembre, frente a 6,30 % en octubre. Solo en el mes subieron 0,37 %, la mayor alza para un noviembre desde 2023. La electricidad subió 4,01 % en el mes y los alimentos subieron 8,34 % en el año, lo más alto desde octubre de 2023. La cifra es más del doble de la meta de 3 % del Banco de la República.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "La luz, los alimentos y los arriendos más caros se llevan una parte mayor del dinero que tienen para gastar."
+     },
+     {
+      "name": "Hogares de menores ingresos",
+      "reason": "QNOMOS reporta que su inflación anual fue 6,80 %, frente a 6,46 % en los hogares de ingresos altos."
+     },
+     {
+      "name": "Empresas importadoras",
+      "reason": "QNOMOS dice que el dólar subió 9,9 % en noviembre y los precios al productor de bienes importados subieron 2,39 %, lo que eleva sus costos."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "La inflación está muy por encima de su meta de 3 %, pero la fuente no dice cómo responderá el banco."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La cifra de inflación de diciembre del DANE, que según QNOMOS suele ser mayor que la de noviembre",
+      "note": "Comparar la inflación mensual y anual de diciembre del DANE con las de noviembre, 0,37 % y 6,62 %."
+     },
+     {
+      "text": "Si la temporada seca de El Niño mantiene bajos los aportes a los embalses y sigue subiendo la luz y los alimentos",
+      "note": "Revisar los próximos informes del DANE sobre electricidad y alimentos y los datos de embalses de los analistas."
+     },
+     {
+      "text": "Si el alza del dólar en pesos sigue pasando a los precios de los bienes importados",
+      "note": "Seguir la tasa de cambio y los precios al productor de importados del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del alza de noviembre se debe a la baja base de comparación (los precios subieron solo 0,07 % en noviembre de 2025)?",
+     "¿Será suficiente la estabilidad de los precios de la gasolina y el ACPM para moderar la cifra de diciembre?",
+     "¿Cómo reaccionará el Banco de la República si la inflación sigue por encima de su meta?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -885,22 +1443,22 @@
  ],
  "candidates": {
   "from_feeds": 306,
-  "after_filter": 85,
+  "after_filter": 79,
   "sample": [
-   "Federal Reserve Board and Federal Open Market Committee release economic projections from ",
-   "Triplicar el impuesto al carbono subiría hasta 6% las tarifas de luz en los hogares colomb",
-   "Dato de inflación genera nuevo llamado de atención para aumento del salario mínimo en Colo",
-   "Esta es la cifra exacta de colombianos que ganan cerca de un salario mínimo: Dane aclaró d",
-   "FED sube tasas y presiona al alza las proyecciones del precio del dólar en Colombia",
    "Why the Fed raised interest rates despite White House pressure",
+   "El dólar: entre la presión externa y la incertidumbre fiscal",
+   "Salario mínimo de 2027: Gobierno De la Espriella sorprendería con un aumento de dos dígito",
+   "Mercar cada vez es más caro en Colombia: precios de los alimentos suben a su nivel más alt",
+   "FED sube tasas y presiona al alza las proyecciones del precio del dólar en Colombia",
+   "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
    "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
-   "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
+   "Why the Fed increased interest rates despite Trump's protests"
   ],
   "dropped": {
-   "seen": 36,
+   "seen": 41,
    "skip": 14,
-   "no_topic": 141,
-   "duplicate": 5
+   "no_topic": 142,
+   "duplicate": 6
   },
   "raw_sample": [
    [
@@ -936,10 +1494,10 @@
   ]
  },
  "this_run": [
-  "Federal Reserve | Federal Reserve Board and Federal Open Market Committee release economic projections from ",
-  "La República | Triplicar el impuesto al carbono subiría hasta 6% las tarifas de luz en los hogares colomb",
-  "Valora Analitik | Dato de inflación genera nuevo llamado de atención para aumento del salario mínimo en Colo",
-  "Semana (economía) | Esta es la cifra exacta de colombianos que ganan cerca de un salario mínimo: Dane aclaró d"
+  "PBS NewsHour (economy) | Why the Fed raised interest rates despite White House pressure",
+  "La República | El dólar: entre la presión externa y la incertidumbre fiscal",
+  "Valora Analitik | Salario mínimo de 2027: Gobierno De la Espriella sorprendería con un aumento de dos dígito",
+  "El Colombiano (negocios) | Mercar cada vez es más caro en Colombia: precios de los alimentos suben a su nivel más alt"
  ],
  "duplicates_skipped": [
   {
@@ -952,6 +1510,12 @@
    "title": "Dólar en Colombia abre al alza en $3.502, con la mirada puesta en la decisión de tasas de la FED",
    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-502-con-la-mirada-puesta-en-la-decision-de-tasas-de-la-fed/",
    "duplicate_of": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "La Reserva Federal subió su tasa de interés a 4,25% para tratar de contener la inflación",
+   "url": "https://www.larepublica.co/globoeconomia/reserva-federal-subio-su-tasa-de-interes-a-4-25-ante-presiones-inflacionarias-4543587",
+   "duplicate_of": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
    "why": "same distinctive figure"
   },
   {
@@ -1131,6 +1695,82 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-10T05:06:16.625399+00:00"
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-interest-rate-a-quarter-point",
+   "title": "The Fed raised its interest rate a quarter point to above 4% despite White House pressure",
+   "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Spanish summary says Warsh 'anunció más alzas en 2027' (announced), but the English summary and the source say he 'signaled' or was 'forecasting' more hikes. The Spanish version overstates the claim and disagrees with the English. Use 'señaló' or 'anticipó' instead."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-dollar-in-colombia-rose-from-3-048-to-3-631-peso",
+   "title": "Dollar in Colombia rose from 3,048 to 3,631 pesos since August, Anif says",
+   "url": "https://www.larepublica.co/analisis/anif-3478852/el-dolar-entre-la-presion-externa-y-la-incertidumbre-fiscal-4543623",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,75",
+    "0.75"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Summary (EN and ES) says the Colombian peso 'lost 9.9%' against the dollar in November, and gives the same framing for Mexico (4.7%), Chile (4.1%) and Brazil (2.3%). The source's figures are rises in the exchange rate ('el peso colombiano aumentó 9,9%' in a passage about the dollar strengthening), meaning the dollar rose 9.9% against the peso. A 9.9% rise in the dollar is a peso loss of about 9.0%, not 9.9%. Rephrase as 'the dollar rose 9.9% against the Colombian peso, versus 4.7% in Mexico, 4.1% in Chile and 2.3% in Brazil' (ES: 'el dólar subió 9,9 % frente al peso colombiano...'). This keeps it consistent with the 19.1% figure, which is correctly framed as a rise in the dollar."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-colombian-government-is-weighing-a-15-minimum-wa",
+   "title": "Colombian government is weighing a 15% minimum wage rise for 2027, La FM says",
+   "url": "https://www.valoraanalitik.com/salario-minimo-de-2027-gobierno-de-la-espriella-sorprenderia-con-un-aumento-de-dos-digitos/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The meaning move labelled 'Jobs and raises' / 'Empleo y aumentos de sueldo' (dir 1, good 1) implies employment rises. Standard textbook economics says a minimum wage rise well above inflation and productivity tends to reduce or slow (formal) employment, not increase it. The 'why' text only supports higher pay. Relabel the move as pay or wages only, or add a separate employment move with a negative direction.",
+     "The English title and summary drop the hedge. They say 'is weighing a 15%' and 'is considering', while the source and the Spanish version use the conditional 'estaría considerando' with 'cercano al 15 %'. The English title should say 'about 15%' and keep the reported or conditional framing so both versions match the source's hedging."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-prices-in-colombia-rose-6-62-in-the-year-to-nove",
+   "title": "Prices in Colombia rose 6.62% in the year to November, and food rose 8.34%",
+   "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-sube-precios-alimentos-energia-CE44620882",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [
+    "Prices in"
+   ],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "duplicate_of": {
+    "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+    "why": "same distinctive figure (6.62)"
+   }
   }
  ],
  "lifecycle": {
@@ -1138,105 +1778,11 @@
   "expired": [],
   "possible_duplicates": []
  },
- "insight_checks": [
-  {
-   "id": "2026-12-09-the-fed-published-its-new-economic-projections-a",
-   "events": [
-    "fed_meeting"
-   ],
-   "rounds": [
-    {
-     "claims": 15,
-     "unsupported": [
-      {
-       "text": "Bond traders usually react first, since they price future rate decisions.",
-       "why": "Neither the source nor the brief says which group reacts first. This is an unconditional claim about market behavior, not a conditional mechanism."
-      },
-      {
-       "text": "Stock investors follow. Households feel it later, through what loans cost and what savings pay.",
-       "why": "The brief backs the loan and savings channel but says nothing about the order or timing in which stock investors and households are affected."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 34,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
-  },
-  {
-   "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 15,
-     "unsupported": [
-      {
-       "text": "If the bargaining table accepts the wide range, the talk tends to move away from a shrinking near-minimum group and toward the 10.33 million people earning under 90% of the minimum.",
-       "why": "This predicts how the negotiation will go, which is not a general economic mechanism. Calling the group 'shrinking' also contradicts the wide-range data, which the brief and source call roughly stable. The Spanish drops 'shrinking', so the two versions differ."
-      },
-      {
-       "text": "If the narrow ranges get more weight, such as 98% to 102%, then the drop of up to 22.4% could keep the dispute alive.",
-       "why": "The 22.4% figure is in the source, but the claim that it could keep the dispute alive is a prediction that nothing backs."
-      },
-      {
-       "text": "If DANE clears up the jump in people under 90% of the minimum, the talks could read the same data differently.",
-       "why": "The brief only lists the jump as an unknown. The effect on the talks is speculation, not a sourced fact or an economic mechanism."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 14,
-     "unsupported": [
-      {
-       "text": "Workers earning under 90% of the minimum show the clearest change.",
-       "why": "Neither the source nor the brief ranks this group's change as the clearest. Its rise of about 730,000 is smaller than the drops among people earning exactly the minimum (2.34M to 1.13M) and in the 98% to 102% band (about 812,766)."
-      }
-     ],
-     "numbers_missing": []
-    }
-   ],
-   "result": "rejected"
-  },
-  {
-   "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 15,
-     "unsupported": [
-      {
-       "text": "If the bargaining table uses the wide 95% to 105% range, the talk may shift to the 10.33 million who earn under 90% of the minimum.",
-       "why": "Speculates about where the negotiation will go. Neither the source nor the brief says this, and it is not a standard economic mechanism."
-      },
-      {
-       "text": "Unions keep pointing to the narrow 98% to 102% range, and the fight over how to read the data tends to continue.",
-       "why": "The source never says unions cite the 98-102% range. Saying the dispute will continue is a prediction."
-      },
-      {
-       "text": "The 2027 decision will show which numbers got used.",
-       "why": "Predicts what the 2027 decision will reveal. The brief only lists the decision as something to watch."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 17,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
-  }
- ],
+ "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 10,
-   "review": 9
+   "draft": 4,
+   "review": 4
   },
   "limits": {
    "draft": 24,
