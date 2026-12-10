@@ -15,7 +15,7 @@ ul.rel{padding-left:18px}footer{font-size:.8rem;color:#5B6478;max-width:720px;ma
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.two .f{justify-content:flex-end}
 .res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 6px}
 .card{background:#F6F8FC;border-radius:12px;padding:12px;display:flex;flex-direction:column}.card>b{margin-top:auto!important;padding-top:4px}.card small{display:block;color:#5B6478;font-size:.8rem;line-height:1.35}
-.card b{display:block;font-size:1.35rem;line-height:1.2;margin-top:4px;word-break:break-word}
+.card b{display:block;font-size:clamp(1.05rem,5.2vw,1.35rem);line-height:1.2;margin-top:4px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .card.wide{grid-column:1/-1}.card.good{background:#E8F6EE}.card.good b{color:#0B7A43}.card.bad{background:#FDECEA}.card.bad b{color:#B42318}
 .warn{background:#FFF4E5;border-radius:12px;padding:12px;font-size:.95rem;margin:12px 0}
 .note{color:#5B6478;font-size:.9rem}.src{color:#5B6478;font-size:.8rem;line-height:1.45}
