@@ -54,5 +54,14 @@ near("U2 zero inflation total", C.uvrVsFixed(150e6, 0.075, 0, 0.12, 180).uvrTota
 [["5.000.000", 5e6], ["5,000,000", 5e6], ["2,5", 2.5], ["2.5", 2.5], ["3.486,37", 3486.37], ["3,486.37", 3486.37], ["1.000", 1000], ["0,5", 0.5], ["$ 300.000", 3e5], ["", NaN]]
   .forEach(([s, w]) => { const g = C.parseNum(s); const ok = Number.isNaN(w) ? Number.isNaN(g) : g === w; if (!ok) fail++; console.log((ok ? "ok   " : "FAIL ") + "parse '" + s + "' -> " + g); });
 
+// Monthly buys by hand (calc-past.js): 100 a month. Jan buys at 10 (10 units), Feb at 5 (20 units; value 150 vs 200 put: -50),
+// a second February price is skipped, Mar at 20 (5 units; 35 units). Last price 20 -> value 700, put 300, worst -50 on Feb 1.
+const P = require("../herramientas/calc-past.js");
+let mb = P.monthlyBuys([["2025-12-15", 1], ["2026-01-02", 10], ["2026-02-01", 5], ["2026-02-10", 8], ["2026-03-03", 20]], "2026-01-01", 100);
+eq("M1 months", mb.months, 3); near("M1 put", mb.put, 300, 1e-9); near("M1 value", mb.value, 700, 1e-9); near("M1 worst", mb.worst, -50, 1e-9); eq("M1 worst date", mb.worstDate, "2026-02-01");
+// times: the second series' latest value on or before each date; a date before the second series starts is dropped.
+let tm = P.times([["2026-01-01", 2], ["2026-01-02", 3], ["2026-01-05", 4]], [["2026-01-02", 10], ["2026-01-04", 100]]);
+eq("T1 length", tm.length, 2); near("T1 first", tm[0][1], 30, 1e-9); near("T1 second", tm[1][1], 400, 1e-9);
+
 console.log(fail ? fail + " FAILED" : "all passed");
 process.exit(fail ? 1 : 0);
