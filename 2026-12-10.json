@@ -1,0 +1,827 @@
+{
+ "generatedAt": "2026-12-10T01:34:44.007954+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
+  "Federal Reserve": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-10 01:20:00)",
+  "Portafolio": "10 (first date: 2026-12-09T19:31:23-05:00)",
+  "La República": "60 (first date: Thu, 10 Dec 2026 00:55:42 +0000)",
+  "Bloomberg Línea": "23 (first date: Wed, 09 Dec 2026 21:09:44 +0000)",
+  "Bloomberg Línea (economía)": "18 (first date: Wed, 09 Dec 2026 23:09:27 +0000)",
+  "Semana (economía)": "33 (first date: Thu, 10 Dec 2026 01:08:59 +0000)",
+  "El Colombiano (negocios)": "23 (first date: Thu, 10 Dec 2026 00:38:28 GMT)",
+  "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
+  "US Census Bureau (economic indicators)": "4 (first date: Wed, 09 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "8 (first date: Wed, 09 Dec 2026 22:59:12 GMT)",
+  "CNBC Finance": "7 (first date: Wed, 09 Dec 2026 22:10:57 GMT)",
+  "NPR Business": "10 (first date: Wed, 09 Dec 2026 14:05:41 -0500)",
+  "NPR Economy": "5 (first date: Wed, 09 Dec 2026 14:05:41 -0500)",
+  "PBS NewsHour (economy)": "9 (first date: Wed, 09 Dec 2026 18:55:22 -0500)",
+  "CBS MoneyWatch": "24 (first date: Wed, 09 Dec 2026 20:27:54 -0500)",
+  "The Guardian (US business)": "10 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-09-fed-raises-its-main-interest-rate-by-0-25-points",
+   "title": "Fed raises its main interest rate by 0.25 points to a range of 4% to 4.25%",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   "summary": "The Federal Open Market Committee, the Fed group that sets interest rates, voted 12-0 to raise its target range for the federal funds rate by 1/4 percentage point, to 4% to 4.25%. The Fed says economic activity is growing at a strong pace and job gains have kept up with the workforce. It says inflation remains elevated and that this move should help bring it back to its 2% goal. The statement also mentions uncertainty linked in part to geopolitical developments.",
+   "actors": [
+    {
+     "name": "US households with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher Fed rate tends to push up what banks charge on credit cards and other loans that follow short-term rates."
+    },
+    {
+     "name": "Savers with bank deposits",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Banks tend to pay more on savings accounts and certificates of deposit when the Fed rate rises."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It says the move supports a timely return of inflation to 2%, but the statement does not say how much further it may go."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Next US inflation (CPI) readings, to see whether price increases slow after the rate rise",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the monthly CPI release from the US Bureau of Labor Statistics."
+    },
+    {
+     "text": "The Fed's next rate decision and whether the wording on inflation and growth changes",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next FOMC statement on federalreserve.gov with this one."
+    },
+    {
+     "text": "US unemployment rate, which the Fed says has changed little",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly jobs report."
+    }
+   ],
+   "unknowns": [
+    "How many more rate increases the Fed may make, if any.",
+    "How much of the inflation the Fed describes comes from geopolitical developments.",
+    "How fast the Fed expects inflation to return to 2%."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "FOMC",
+    "inflation",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and credit cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas de crédito."
+     },
+     {
+      "en": "What savings accounts and CDs pay",
+      "es": "Lo que pagan las cuentas de ahorro y los CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lead banks to pay more on deposits.",
+      "why_es": "Con tasas más altas del banco central, los bancos suelen pagar más por los depósitos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows the rise in prices over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, y eso tiende a frenar el alza de los precios con el tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés principal 0,25 puntos, a un rango de 4 % a 4,25 %",
+    "summary": "El Comité Federal de Mercado Abierto, el grupo de la Fed que fija las tasas de interés, votó 12 a 0 para subir el rango objetivo de la tasa de los fondos federales en 1/4 de punto porcentual, a 4 % a 4,25 %. La Fed dice que la economía crece a un ritmo fuerte y que el empleo ha avanzado al mismo paso que la fuerza laboral. Dice que la inflación sigue alta y que esta decisión debe ayudar a llevarla de vuelta a su meta de 2 %. El comunicado también menciona una incertidumbre ligada en parte a hechos geopolíticos.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU. con deudas de tasa variable",
+      "reason": "Una tasa más alta de la Fed suele encarecer las tarjetas de crédito y otros préstamos que siguen las tasas de corto plazo."
+     },
+     {
+      "name": "Ahorradores con depósitos bancarios",
+      "reason": "Los bancos suelen pagar más por las cuentas de ahorro y los certificados de depósito cuando sube la tasa de la Fed."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Dice que la decisión apoya un regreso oportuno de la inflación a 2 %, pero el comunicado no aclara cuánto más podría subir la tasa."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Próximas cifras de inflación (IPC) en EE. UU., para ver si el alza de precios se frena tras la subida de tasas",
+      "note": "Revisar la publicación mensual del IPC de la Oficina de Estadísticas Laborales de EE. UU."
+     },
+     {
+      "text": "La próxima decisión de tasas de la Fed y si cambia su lenguaje sobre inflación y crecimiento",
+      "note": "Comparar el próximo comunicado del FOMC en federalreserve.gov con este."
+     },
+     {
+      "text": "La tasa de desempleo de EE. UU., que según la Fed ha cambiado poco",
+      "note": "Revisar el próximo informe mensual de empleo."
+     }
+    ],
+    "unknowns": [
+     "Cuántas subidas más de tasas hará la Fed, si hace alguna.",
+     "Qué parte de la inflación que describe la Fed viene de hechos geopolíticos.",
+     "Qué tan rápido espera la Fed que la inflación vuelva a 2 %."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem",
+   "title": "Prices in Armenia rose 7.83% in the year to November, the most of any Colombian city",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/esta-es-la-ciudad-donde-mas-subio-el-costo-de-vida-en-colombia-segun-el-ultimo-informe-de-inflacion/202606/"
+   },
+   "summary": "DANE reported that Colombia's annual inflation was 6.62% in November 2026, measured against November 2025. Armenia had the highest annual rise in prices at 7.83%, followed by Santa Marta at 7.48% and Bucaramanga at 7.28%. Riohacha had the lowest at 5.16%, and Bogotá was at 6.35%, slightly below the national average.",
+   "actors": [
+    {
+     "name": "Households in Armenia, Santa Marta and Bucaramanga",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices there are rising faster than the national average, so each peso buys less than a year ago."
+    },
+    {
+     "name": "Households in Riohacha, Valledupar and Pasto",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Annual price increases there are the lowest of the cities listed, from 5.16% to 5.50%."
+    },
+    {
+     "name": "Bogotá households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Prices rose 6.35% in a year, a bit below the national figure, but still a sizable increase."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DANE's next monthly inflation report, for December 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the national annual figure stays above 6.62% and whether Armenia is still first."
+    },
+    {
+     "text": "Minimum wage talks that started on December 9",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the agreed increase is compared with the inflation figures DANE has published."
+    }
+   ],
+   "unknowns": [
+    "Which goods and services drove the higher increase in Armenia?",
+    "Whether the gap between cities will narrow in the coming months.",
+    "How November compares with October at the national level, which the source does not say."
+   ],
+   "tags": [
+    "inflation",
+    "DANE",
+    "CPI",
+    "Armenia",
+    "cities",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When annual inflation stays high, everyday goods tend to keep getting more expensive.",
+      "why_es": "Cuando la inflación anual sigue alta, los bienes de todos los días suelen seguir encareciéndose."
+     },
+     {
+      "en": "What your salary can buy",
+      "es": "Lo que alcanza el salario",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If wages rise less than prices, the same pay tends to buy less.",
+      "why_es": "Si los salarios suben menos que los precios, el mismo sueldo suele alcanzar para menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios en Armenia subieron 7,83 % en el año a noviembre, el mayor alza entre las ciudades de Colombia",
+    "summary": "El Dane informó que la inflación anual de Colombia fue 6,62 % en noviembre de 2026, frente a noviembre de 2025. Armenia tuvo el mayor aumento anual de precios, con 7,83 %, seguida de Santa Marta con 7,48 % y Bucaramanga con 7,28 %. Riohacha tuvo el menor, con 5,16 %, y Bogotá quedó en 6,35 %, un poco por debajo del promedio nacional.",
+    "actors": [
+     {
+      "name": "Hogares de Armenia, Santa Marta y Bucaramanga",
+      "reason": "Allí los precios suben más rápido que el promedio nacional, así que cada peso rinde menos que hace un año."
+     },
+     {
+      "name": "Hogares de Riohacha, Valledupar y Pasto",
+      "reason": "El aumento anual de precios es el más bajo de las ciudades citadas, entre 5,16 % y 5,50 %."
+     },
+     {
+      "name": "Hogares de Bogotá",
+      "reason": "Los precios subieron 6,35 % en un año, algo menos que el dato nacional, pero sigue siendo un alza considerable."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El próximo informe mensual de inflación del Dane, el de diciembre de 2026",
+      "note": "Revisar si la cifra anual nacional se mantiene por encima de 6,62 % y si Armenia sigue de primera."
+     },
+     {
+      "text": "La discusión del salario mínimo que arrancó el 9 de diciembre",
+      "note": "Revisar si el aumento acordado se compara con las cifras de inflación publicadas por el Dane."
+     }
+    ],
+    "unknowns": [
+     "¿Qué bienes y servicios explican el mayor aumento en Armenia?",
+     "¿Se cerrará la brecha entre ciudades en los próximos meses?",
+     "¿Cómo se compara noviembre con octubre a nivel nacional? La fuente no lo dice."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
+   "title": "La República editorial: big minimum wage raises feed inflation, so talks need new rules",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/opinion/editorial/efecto-agridulce-de-la-subida-del-salario-minimo-4542160"
+   },
+   "summary": "A La República editorial says oversized minimum wage raises are the main reason inflation has become a lasting problem in Colombia. It says the central bank has gone six years without bringing the CPI inside its 2% to 4% target range, and that raises of 19% and 23% under the last government were paid for through inflation above 6%. It cites preliminary DANE data for January to September 2026: total factor productivity (output per unit of labor and capital combined) grew 0.15%, labor productivity per employed person fell 0.98% and per hour worked rose 2.24%. The editorial adds that the economy will grow less than 2.7% and asks for institutional commitments so the 2027 talks are not used as a political tool.",
+   "actors": [
+    {
+     "name": "Households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A higher minimum wage lifts pay for some, but the editorial says inflation cuts what that pay can buy."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The editorial says wages are a fixed cost that only productivity growth can sustain, and growth is weak."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Large raises could make it harder to bring inflation back to the 2% to 4% target range."
+    },
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They gain from a raise, but persistent inflation erodes part of it."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Government, employers and unions set the 2027 minimum wage increase",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official announcement and the percentage agreed or decreed."
+    },
+    {
+     "text": "DANE publishes the next monthly inflation figure",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare annual CPI with the 2% to 4% target range."
+    },
+    {
+     "text": "DANE updates productivity figures beyond the preliminary January to September data",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether labor productivity per person and per hour keep diverging."
+    }
+   ],
+   "unknowns": [
+    "How large will the 2027 minimum wage increase be?",
+    "Will the government and employers agree to any institutional commitment on how the raise is set?",
+    "How much of Colombia's inflation comes from wages and how much from imports, utility rates and weather?"
+   ],
+   "tags": [
+    "minimum wage",
+    "inflation",
+    "productivity",
+    "DANE",
+    "BanRep",
+    "editorial"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a very large minimum wage raise tends to push business costs up, and firms tend to pass part of that on to prices.",
+      "why_es": "Si pasa, un aumento muy grande del salario mínimo suele subir los costos de las empresas, y ellas suelen trasladar una parte a los precios."
+     },
+     {
+      "en": "Pay for minimum wage workers",
+      "es": "El sueldo de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a higher minimum wage tends to raise pay for those who earn it, though inflation can eat part of the gain.",
+      "why_es": "Si pasa, un salario mínimo más alto suele subir el ingreso de quienes lo ganan, aunque la inflación puede comerse parte de la mejora."
+     }
+    ]
+   },
+   "es": {
+    "title": "La República: las alzas excesivas del salario mínimo alimentan la inflación, dice su editorial",
+    "summary": "Un editorial de La República dice que los aumentos desmedidos del salario mínimo son la principal causa de que la inflación se vuelva un problema duradero en Colombia. Afirma que el Banco de la República lleva seis años sin llevar el IPC al rango meta de 2 % a 4 %, y que las alzas de 19 % y 23 % del gobierno anterior las pagaron los consumidores con una inflación superior a 6 %. Cita cifras preliminares del DANE de enero a septiembre de 2026: la productividad total de los factores (lo que se produce por el trabajo y el capital en conjunto) creció 0,15 %, la productividad laboral por persona empleada cayó 0,98 % y por hora trabajada subió 2,24 %. El editorial agrega que la economía crecerá menos de 2,7 % y pide compromisos institucionales para que la discusión del mínimo de 2027 no sea una herramienta política.",
+    "actors": [
+     {
+      "name": "Hogares",
+      "reason": "Un mínimo más alto sube el ingreso de algunos, pero el editorial dice que la inflación reduce lo que ese ingreso alcanza a comprar."
+     },
+     {
+      "name": "Empresarios",
+      "reason": "El editorial dice que los salarios son un costo fijo que solo se sostiene con más productividad, y el crecimiento es bajo."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Aumentos muy grandes podrían dificultar que la inflación vuelva al rango meta de 2 % a 4 %."
+     },
+     {
+      "name": "Quienes ganan el salario mínimo",
+      "reason": "Ganan con el aumento, pero una inflación persistente se come parte de él."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El Gobierno, los empresarios y los sindicatos fijan el aumento del salario mínimo de 2027",
+      "note": "Revisar el anuncio oficial y el porcentaje acordado o decretado."
+     },
+     {
+      "text": "El DANE publica la próxima cifra mensual de inflación",
+      "note": "Comparar la inflación anual con el rango meta de 2 % a 4 %."
+     },
+     {
+      "text": "El DANE actualiza las cifras de productividad más allá de los datos preliminares de enero a septiembre",
+      "note": "Verificar si la productividad por persona y por hora siguen separadas."
+     }
+    ],
+    "unknowns": [
+     "¿De cuánto será el aumento del salario mínimo de 2027?",
+     "¿Acordarán el Gobierno y los empresarios algún compromiso institucional sobre cómo se fija el aumento?",
+     "¿Cuánto de la inflación en Colombia viene de los salarios y cuánto de las importaciones, las tarifas de servicios públicos y el clima?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-us-consumer-prices-are-expected-to-fall-0-1-in-n",
+   "title": "US consumer prices are expected to fall 0.1% in November; yearly inflation seen at 3.7%",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+   },
+   "summary": "The Bureau of Labor Statistics will release the November consumer price index (CPI) on Thursday. A Dow Jones survey of forecasters expects prices to fall 0.1% from October, mostly because energy got cheaper. Core CPI, which leaves out food and energy, is expected to rise 0.3%. Yearly inflation is forecast at 3.7% overall and 2.9% for core, both above the Fed's 2% goal. On Wednesday the Fed voted unanimously to raise its benchmark rate by a quarter percentage point, the second hike this year, and signaled at least two more in 2027.",
+   "actors": [
+    {
+     "name": "US households and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices are still rising well above the Fed's goal, and the Fed's rate hikes tend to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "A softer core reading could suggest fewer hikes are needed, while a firm one would back its signal of more increases in 2027."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher benchmark rates tend to raise what bank accounts and similar deposits pay."
+    }
+   ],
+   "watch": [
+    {
+     "text": "November CPI release from the Bureau of Labor Statistics at 8:30 a.m. Thursday, compared with the forecast of a 0.1% monthly fall and 0.3% core rise",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the published monthly and yearly figures with the Dow Jones forecasts in the BLS release."
+    },
+    {
+     "text": "Whether yearly inflation comes in near 3.7% overall and 2.9% for core",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the annual rates in the same BLS report."
+    },
+    {
+     "text": "Whether futures markets keep pointing to more Fed rate hikes in 2027 after the CPI data",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow fed funds futures pricing and the Fed's next statements."
+    }
+   ],
+   "unknowns": [
+    "Will core inflation come in softer than the expected 0.3% monthly rise?",
+    "How much will artificial intelligence spending and tariffs push prices in coming months?",
+    "Will the Fed really raise rates twice more in 2027, as it indicated?"
+   ],
+   "tags": [
+    "CPI",
+    "inflation",
+    "Fed",
+    "interest rates",
+    "energy prices",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its benchmark rate, banks tend to charge more on loans and credit cards.",
+      "why_es": "Cuando la Fed sube su tasa de referencia, los bancos suelen cobrar más por créditos y tarjetas."
+     },
+     {
+      "en": "What savings accounts and CDs pay",
+      "es": "Lo que pagan cuentas de ahorro y CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher benchmark rates tend to lift what banks pay on deposits.",
+      "why_es": "Tasas de referencia más altas suelen subir lo que los bancos pagan por los depósitos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Se espera que los precios en EE. UU. bajen 0,1 % en noviembre; la inflación anual sería 3,7 %",
+    "summary": "La Oficina de Estadísticas Laborales publicará el jueves el índice de precios al consumidor (IPC) de noviembre. Una encuesta de Dow Jones a analistas anticipa que los precios bajen 0,1 % frente a octubre, sobre todo porque la energía se abarató. El IPC básico, que no incluye alimentos ni energía, subiría 0,3 %. La inflación anual se calcula en 3,7 % en el índice general y 2,9 % en el básico, ambas por encima de la meta de 2 % de la Fed. El miércoles la Fed votó por unanimidad subir su tasa de referencia en un cuarto de punto porcentual, el segundo aumento del año, y señaló al menos dos más en 2027.",
+    "actors": [
+     {
+      "name": "Hogares y deudores en EE. UU.",
+      "reason": "Los precios siguen subiendo muy por encima de la meta de la Fed, y sus alzas de tasas suelen encarecer los créditos y las tarjetas."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "Un dato básico más suave sugeriría que hacen falta menos alzas, y uno firme respaldaría su señal de más aumentos en 2027."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas de referencia más altas suelen subir lo que pagan las cuentas de ahorro y depósitos similares."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación del IPC de noviembre por la Oficina de Estadísticas Laborales a las 8:30 a. m. del jueves, frente al pronóstico de baja de 0,1 % mensual y alza básica de 0,3 %",
+      "note": "Comparar las cifras mensuales y anuales publicadas con los pronósticos de Dow Jones en el informe oficial."
+     },
+     {
+      "text": "Si la inflación anual llega cerca de 3,7 % en el índice general y 2,9 % en el básico",
+      "note": "Revisar las tasas anuales en el mismo informe."
+     },
+     {
+      "text": "Si los futuros siguen apuntando a más alzas de la Fed en 2027 después del dato",
+      "note": "Seguir los precios de los futuros de tasas de la Fed y sus próximas declaraciones."
+     }
+    ],
+    "unknowns": [
+     "¿La inflación básica será más baja que el alza mensual esperada de 0,3 %?",
+     "¿Cuánto empujarán los precios la inversión en inteligencia artificial y los aranceles en los próximos meses?",
+     "¿La Fed sí subirá las tasas dos veces más en 2027, como indicó?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento",
+   "url": "https://www.valoraanalitik.com/banrep-advierte-que-deudas-de-colombianos-con-fintechs-y-comercios-van-en-aumento/",
+   "errors": [
+    "invalid translation"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 307,
+  "after_filter": 79,
+  "sample": [
+   "Federal Reserve issues FOMC statement",
+   "Esta es la ciudad donde más subió el costo de vida en Colombia, según el último informe de",
+   "Efecto agridulce de la subida del salario mínimo",
+   "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento",
+   "FED sube tasas y presiona al alza las proyecciones del precio del dólar en Colombia",
+   "Why the Fed raised interest rates despite White House pressure",
+   "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%"
+  ],
+  "dropped": {
+   "seen": 34,
+   "skip": 14,
+   "no_topic": 148,
+   "duplicate": 7
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve issues FOMC statement"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve Board and Federal Open Market Committee release econom"
+   ],
+   [
+    "A",
+    0,
+    "In-state refineries supply most of the transportation fuels consumed i"
+   ],
+   [
+    "A",
+    0,
+    "Without any operating refineries, Arizona's fuel market depends on int"
+   ],
+   [
+    "A",
+    0,
+    "Pacific Northwest refineries supply transportation fuel across the Wes"
+   ]
+  ]
+ },
+ "this_run": [
+  "Federal Reserve | Federal Reserve issues FOMC statement",
+  "Semana (economía) | Esta es la ciudad donde más subió el costo de vida en Colombia, según el último informe de",
+  "La República | Efecto agridulce de la subida del salario mínimo",
+  "CNBC Economy | The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+  "Valora Analitik | BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Mercado prevé tasa de la FED en el rango de 4% a 4,25% luego de la última reunión de 2026",
+   "url": "https://www.larepublica.co/globoeconomia/mercado-preve-tasa-de-la-fed-en-4-25-luego-de-la-ultima-reunion-de-2026-4542696",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/reserva-federal-sube-tasas-interes-estados-unidos-KF44637782",
+   "why": "same distinctive figure (4.25)"
+  },
+  {
+   "title": "Inflación en 6,62% le pone luces a alza del mínimo",
+   "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
+   "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia abre al alza en $3.502, con la mirada puesta en la decisión de tasas de la FED",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-502-con-la-mirada-puesta-en-la-decision-de-tasas-de-la-fed/",
+   "duplicate_of": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Citi proyecta bajonazo del dólar en Colombia a $3.200 en 2027; destaca ajuste fiscal con reforma tributaria",
+   "url": "https://www.valoraanalitik.com/citi-proyecta-bajonazo-del-dolar-en-colombia-en-2027/",
+   "duplicate_of": "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Reserva Federal de EE. UU. sube tasas de interés a 4,25 % y anticipa nuevos incrementos en 2027",
+   "url": "https://www.valoraanalitik.com/reserva-federal-de-ee-uu-sube-tasas-de-interes-a-425-y-anticipa-nuevos-incrementos-en-2027/",
+   "duplicate_of": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Reserva Federal ajusta la tasa de interés en 25 pbs. y cerrará 2026 en rango 4%-4,25%",
+   "url": "https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383",
+   "duplicate_of": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Grupo Argos proyecta cerrar la escisión de Odinsa en el segundo semestre de 2027",
+   "url": "https://www.elcolombiano.com/negocios/escision-grupo-argos-odinsa-segundo-semestre-de-2027-MD44651379",
+   "duplicate_of": "https://www.larepublica.co/empresas/escision-de-odinsa-hacia-el-grupo-argos-se-cerraria-en-el-segundo-semestre-de-2027-4543295",
+   "why": "title 64% the same"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-09-fed-raises-its-main-interest-rate-by-0-25-points",
+   "title": "Fed raises its main interest rate by 0.25 points to a range of 4% to 4.25%",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "gate": "pass",
+   "numbers_missing": [
+    "4,25",
+    "4.25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Unknowns (EN and ES): 'How much of the inflation the Fed describes comes from geopolitical developments' / 'Qué parte de la inflación que describe la Fed viene de hechos geopolíticos' implies the Fed links inflation to geopolitics. The source links geopolitical developments only to elevated uncertainty ('uncertainty remains elevated owing, in part, to geopolitical developments'), not to inflation. This is a misattribution; rephrase, e.g. 'How the geopolitical uncertainty the Fed mentions may affect the economy.'",
+     "Actors 'US households with variable-rate debt' and 'Savers with bank deposits': the source does not mention households, credit cards, loans, savers or deposits. Their impacts rest only on general transmission reasoning ('tends to'). This is borderline unsupported by the source; consider keeping it only in the 'meaning' section or marking these impacts as inferred.",
+     "Minor EN/ES nuance in unknowns: EN 'How many more rate increases the Fed may make, if any' vs ES 'Cuántas subidas más de tasas hará la Fed, si hace alguna' ('will make' rather than 'may make'). Align the modality, e.g. 'podría hacer'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem",
+   "title": "Prices in Armenia rose 7.83% in the year to November, the most of any Colombian city",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/esta-es-la-ciudad-donde-mas-subio-el-costo-de-vida-en-colombia-segun-el-ultimo-informe-de-inflacion/202606/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [
+    "Prices in"
+   ],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor (not a fail criterion): Spanish title says 'el mayor alza'; it should be 'la mayor alza'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-10T01:37:54.137587+00:00"
+  },
+  {
+   "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
+   "title": "La República editorial: big minimum wage raises feed inflation, so talks need new rules",
+   "url": "https://www.larepublica.co/opinion/editorial/efecto-agridulce-de-la-subida-del-salario-minimo-4542160",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the English title says 'so talks need new rules' but the Spanish title leaves that clause out. The two don't contradict, but they should be aligned.",
+     "Minor: the category 'Macro data' fits poorly for an opinion editorial. The summary correctly frames it as the editorial's view.",
+     "Minor: the summary ties the call for institutional commitments to keeping the 2027 talks from being a political tool. The source says the commitments are meant to stop raises from leaving a 'bittersweet' taste, and it criticizes politicization separately. This is an acceptable paraphrase but slightly blends the two points.",
+     "Minor: the watch due date 2026-12-31 is not in the source, which only says the negotiation happens at year-end. It is acceptable as a watch deadline."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-10T01:39:19.873294+00:00"
+  },
+  {
+   "id": "2026-12-09-us-consumer-prices-are-expected-to-fall-0-1-in-n",
+   "title": "US consumer prices are expected to fall 0.1% in November; yearly inflation seen at 3.7%",
+   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The actor 'Savers' (es: 'Ahorradores') is rated 'favorable' with no support in the source. The article never mentions savers, deposits, bank accounts or what deposits pay. The impact rests only on a textbook link to the rate hike. Move this to 'meaning', where the same point already appears, or drop the actor.",
+     "The reason given for 'US households and borrowers' being 'adverse' partly lacks support. The source does back inflation staying well above the 2% target. It says nothing about loans or credit cards becoming more expensive. That part is textbook inference, not sourced.",
+     "The summary says a Dow Jones survey expects prices to fall 0.1% (es: 'Una encuesta de Dow Jones a analistas anticipa...'). The source credits the Dow Jones consensus explicitly only for the 0.3% core forecast. The 0.1% headline decline is described only as 'expected'. The Dow Jones attribution for the headline figure is an inference, not stated in the source.",
+     "The note on the first watch item reads 'Compare the published monthly and yearly figures with the Dow Jones forecasts in the BLS release'. This implies the BLS release contains Dow Jones forecasts, which is misleading. The forecasts come from the press consensus, not the BLS. The Spanish note, 'pronósticos de Dow Jones en el informe oficial', has the same problem."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento",
+   "url": "https://www.valoraanalitik.com/banrep-advierte-que-deudas-de-colombianos-con-fintechs-y-comercios-van-en-aumento/",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+    "date": "2026-12-10",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_checks": [
+  {
+   "id": "2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 19,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 18,
+     "unsupported": [
+      {
+       "text": "Banco de la República feels it through the next CPI reading.",
+       "why": "Neither the source nor the brief says the 2027 raise will show up in the next CPI reading. It is an unbacked timing claim."
+      },
+      {
+       "text": "Para 20 millones de familias, los precios suben día a día.",
+       "why": "The Spanish drops the attribution to the editorial and states this as fact. The English attributes it to the editorial."
+      }
+     ],
+     "numbers_missing": []
+    }
+   ],
+   "result": "model error: JSONDecodeError('Unterminated string starting at: line 1 column 1147 (char 1146)')"
+  },
+  {
+   "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "If productivity per person and per hour keep pulling apart, the argument shifts. (ES: Si la productividad por persona y por hora siguen separándose, el argumento cambia.)",
+       "why": "The brief only says to check whether the two measures keep diverging. Neither source says what that divergence would do to the editorial's argument, and it is not a recognized economic mechanism."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 16,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 11,
+   "review": 8
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}

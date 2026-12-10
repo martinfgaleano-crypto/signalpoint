@@ -152,3 +152,59 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f-es.png
+
+La República: las alzas excesivas del salario mínimo alimentan la inflación, dice su editorial
+
+Un editorial de La República dice que los aumentos desmedidos del salario mínimo son la principal causa de que la inflación se vuelva un problema duradero en Colombia.
+
+Qué significa para ti:
+↑ Qué tan rápido suben los precios (malo para ti)
+↑ El sueldo de quienes ganan el mínimo (bueno para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f-en.png
+
+La República editorial: big minimum wage raises feed inflation, so talks need new rules
+
+A La República editorial says oversized minimum wage raises are the main reason inflation has become a lasting problem in Colombia.
+
+What it means for you:
+↑ How fast prices rise (bad for you)
+↑ Pay for minimum wage workers (good for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem-es.png
+
+Los precios en Armenia subieron 7,83 % en el año a noviembre, el mayor alza entre las ciudades de Colombia
+
+El Dane informó que la inflación anual de Colombia fue 6,62 % en noviembre de 2026, frente a noviembre de 2025.
+
+Qué significa para ti:
+↑ Precios en la tienda (malo para ti)
+↓ Lo que alcanza el salario (malo para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem-en.png
+
+Prices in Armenia rose 7.83% in the year to November, the most of any Colombian city
+
+DANE reported that Colombia's annual inflation was 6.62% in November 2026, measured against November 2025.
+
+What it means for you:
+↑ Prices at the store (bad for you)
+↓ What your salary can buy (bad for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem/?de=ig
+
+Not investment advice. #markets #investing #economy
+

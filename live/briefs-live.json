@@ -1,6 +1,257 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f",
+   "title": "La República editorial: big minimum wage raises feed inflation, so talks need new rules",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/opinion/editorial/efecto-agridulce-de-la-subida-del-salario-minimo-4542160"
+   },
+   "summary": "A La República editorial says oversized minimum wage raises are the main reason inflation has become a lasting problem in Colombia. It says the central bank has gone six years without bringing the CPI inside its 2% to 4% target range, and that raises of 19% and 23% under the last government were paid for through inflation above 6%. It cites preliminary DANE data for January to September 2026: total factor productivity (output per unit of labor and capital combined) grew 0.15%, labor productivity per employed person fell 0.98% and per hour worked rose 2.24%. The editorial adds that the economy will grow less than 2.7% and asks for institutional commitments so the 2027 talks are not used as a political tool.",
+   "actors": [
+    {
+     "name": "Households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A higher minimum wage lifts pay for some, but the editorial says inflation cuts what that pay can buy."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The editorial says wages are a fixed cost that only productivity growth can sustain, and growth is weak."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Large raises could make it harder to bring inflation back to the 2% to 4% target range."
+    },
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They gain from a raise, but persistent inflation erodes part of it."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Government, employers and unions set the 2027 minimum wage increase",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official announcement and the percentage agreed or decreed."
+    },
+    {
+     "text": "DANE publishes the next monthly inflation figure",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare annual CPI with the 2% to 4% target range."
+    },
+    {
+     "text": "DANE updates productivity figures beyond the preliminary January to September data",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether labor productivity per person and per hour keep diverging."
+    }
+   ],
+   "unknowns": [
+    "How large will the 2027 minimum wage increase be?",
+    "Will the government and employers agree to any institutional commitment on how the raise is set?",
+    "How much of Colombia's inflation comes from wages and how much from imports, utility rates and weather?"
+   ],
+   "tags": [
+    "minimum wage",
+    "inflation",
+    "productivity",
+    "DANE",
+    "BanRep",
+    "editorial"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a very large minimum wage raise tends to push business costs up, and firms tend to pass part of that on to prices.",
+      "why_es": "Si pasa, un aumento muy grande del salario mínimo suele subir los costos de las empresas, y ellas suelen trasladar una parte a los precios."
+     },
+     {
+      "en": "Pay for minimum wage workers",
+      "es": "El sueldo de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a higher minimum wage tends to raise pay for those who earn it, though inflation can eat part of the gain.",
+      "why_es": "Si pasa, un salario mínimo más alto suele subir el ingreso de quienes lo ganan, aunque la inflación puede comerse parte de la mejora."
+     }
+    ]
+   },
+   "es": {
+    "title": "La República: las alzas excesivas del salario mínimo alimentan la inflación, dice su editorial",
+    "summary": "Un editorial de La República dice que los aumentos desmedidos del salario mínimo son la principal causa de que la inflación se vuelva un problema duradero en Colombia. Afirma que el Banco de la República lleva seis años sin llevar el IPC al rango meta de 2 % a 4 %, y que las alzas de 19 % y 23 % del gobierno anterior las pagaron los consumidores con una inflación superior a 6 %. Cita cifras preliminares del DANE de enero a septiembre de 2026: la productividad total de los factores (lo que se produce por el trabajo y el capital en conjunto) creció 0,15 %, la productividad laboral por persona empleada cayó 0,98 % y por hora trabajada subió 2,24 %. El editorial agrega que la economía crecerá menos de 2,7 % y pide compromisos institucionales para que la discusión del mínimo de 2027 no sea una herramienta política.",
+    "actors": [
+     {
+      "name": "Hogares",
+      "reason": "Un mínimo más alto sube el ingreso de algunos, pero el editorial dice que la inflación reduce lo que ese ingreso alcanza a comprar."
+     },
+     {
+      "name": "Empresarios",
+      "reason": "El editorial dice que los salarios son un costo fijo que solo se sostiene con más productividad, y el crecimiento es bajo."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Aumentos muy grandes podrían dificultar que la inflación vuelva al rango meta de 2 % a 4 %."
+     },
+     {
+      "name": "Quienes ganan el salario mínimo",
+      "reason": "Ganan con el aumento, pero una inflación persistente se come parte de él."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El Gobierno, los empresarios y los sindicatos fijan el aumento del salario mínimo de 2027",
+      "note": "Revisar el anuncio oficial y el porcentaje acordado o decretado."
+     },
+     {
+      "text": "El DANE publica la próxima cifra mensual de inflación",
+      "note": "Comparar la inflación anual con el rango meta de 2 % a 4 %."
+     },
+     {
+      "text": "El DANE actualiza las cifras de productividad más allá de los datos preliminares de enero a septiembre",
+      "note": "Verificar si la productividad por persona y por hora siguen separadas."
+     }
+    ],
+    "unknowns": [
+     "¿De cuánto será el aumento del salario mínimo de 2027?",
+     "¿Acordarán el Gobierno y los empresarios algún compromiso institucional sobre cómo se fija el aumento?",
+     "¿Cuánto de la inflación en Colombia viene de los salarios y cuánto de las importaciones, las tarifas de servicios públicos y el clima?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem",
+   "title": "Prices in Armenia rose 7.83% in the year to November, the most of any Colombian city",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/esta-es-la-ciudad-donde-mas-subio-el-costo-de-vida-en-colombia-segun-el-ultimo-informe-de-inflacion/202606/"
+   },
+   "summary": "DANE reported that Colombia's annual inflation was 6.62% in November 2026, measured against November 2025. Armenia had the highest annual rise in prices at 7.83%, followed by Santa Marta at 7.48% and Bucaramanga at 7.28%. Riohacha had the lowest at 5.16%, and Bogotá was at 6.35%, slightly below the national average.",
+   "actors": [
+    {
+     "name": "Households in Armenia, Santa Marta and Bucaramanga",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices there are rising faster than the national average, so each peso buys less than a year ago."
+    },
+    {
+     "name": "Households in Riohacha, Valledupar and Pasto",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Annual price increases there are the lowest of the cities listed, from 5.16% to 5.50%."
+    },
+    {
+     "name": "Bogotá households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Prices rose 6.35% in a year, a bit below the national figure, but still a sizable increase."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DANE's next monthly inflation report, for December 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the national annual figure stays above 6.62% and whether Armenia is still first."
+    },
+    {
+     "text": "Minimum wage talks that started on December 9",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the agreed increase is compared with the inflation figures DANE has published."
+    }
+   ],
+   "unknowns": [
+    "Which goods and services drove the higher increase in Armenia?",
+    "Whether the gap between cities will narrow in the coming months.",
+    "How November compares with October at the national level, which the source does not say."
+   ],
+   "tags": [
+    "inflation",
+    "DANE",
+    "CPI",
+    "Armenia",
+    "cities",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When annual inflation stays high, everyday goods tend to keep getting more expensive.",
+      "why_es": "Cuando la inflación anual sigue alta, los bienes de todos los días suelen seguir encareciéndose."
+     },
+     {
+      "en": "What your salary can buy",
+      "es": "Lo que alcanza el salario",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If wages rise less than prices, the same pay tends to buy less.",
+      "why_es": "Si los salarios suben menos que los precios, el mismo sueldo suele alcanzar para menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios en Armenia subieron 7,83 % en el año a noviembre, el mayor alza entre las ciudades de Colombia",
+    "summary": "El Dane informó que la inflación anual de Colombia fue 6,62 % en noviembre de 2026, frente a noviembre de 2025. Armenia tuvo el mayor aumento anual de precios, con 7,83 %, seguida de Santa Marta con 7,48 % y Bucaramanga con 7,28 %. Riohacha tuvo el menor, con 5,16 %, y Bogotá quedó en 6,35 %, un poco por debajo del promedio nacional.",
+    "actors": [
+     {
+      "name": "Hogares de Armenia, Santa Marta y Bucaramanga",
+      "reason": "Allí los precios suben más rápido que el promedio nacional, así que cada peso rinde menos que hace un año."
+     },
+     {
+      "name": "Hogares de Riohacha, Valledupar y Pasto",
+      "reason": "El aumento anual de precios es el más bajo de las ciudades citadas, entre 5,16 % y 5,50 %."
+     },
+     {
+      "name": "Hogares de Bogotá",
+      "reason": "Los precios subieron 6,35 % en un año, algo menos que el dato nacional, pero sigue siendo un alza considerable."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El próximo informe mensual de inflación del Dane, el de diciembre de 2026",
+      "note": "Revisar si la cifra anual nacional se mantiene por encima de 6,62 % y si Armenia sigue de primera."
+     },
+     {
+      "text": "La discusión del salario mínimo que arrancó el 9 de diciembre",
+      "note": "Revisar si el aumento acordado se compara con las cifras de inflación publicadas por el Dane."
+     }
+    ],
+    "unknowns": [
+     "¿Qué bienes y servicios explican el mayor aumento en Armenia?",
+     "¿Se cerrará la brecha entre ciudades en los próximos meses?",
+     "¿Cómo se compara noviembre con octubre a nivel nacional? La fuente no lo dice."
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie",
    "title": "Columnist Guzmán says the surtax on big companies in Colombia will be paid by people",
    "category": "Regulation",
@@ -133,103 +384,6 @@
      "¿Cuánto de la sobretasa recaería en la práctica sobre trabajadores, clientes y dueños en Colombia?",
      "¿Cuánto recaudaría la sobretasa?",
      "¿Se iría la inversión a otros países, como afirma el autor?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
-   "title": "The dollar closed at 3,486 pesos in Colombia, 4 pesos below the official rate",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-09",
-   "evidence": "B",
-   "source": {
-    "name": "Semana (economía)",
-    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-la-moneda-cierra-con-tendencia-a-la-baja-el-miercoles-9-de-diciembre/202632/"
-   },
-   "summary": "The US dollar closed at 3,486 pesos in Colombia on December 9, 2026. That is 4 pesos below the official rate (the TRM) of 3,490 pesos set by the Superintendencia Financiera for that day. The dollar opened at 3,506 pesos, which was also the day's high, and fell to a low of 3,480 pesos. The average trading price was about 3,490 pesos, on about US$1,000 million traded against a daily average of US$712 million.",
-   "actors": [
-    {
-     "name": "Colombian importers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "A slightly cheaper dollar lowers the peso cost of foreign goods, but a 4 peso move on the day is small."
-    },
-    {
-     "name": "Colombian exporters",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "A cheaper dollar means fewer pesos for each dollar they earn abroad, though the daily change is minor."
-    },
-    {
-     "name": "Households that pay in dollars or send money abroad",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Their costs follow the exchange rate, and the source reports only a small one-day change."
-    }
-   ],
-   "watch": [
-    {
-     "text": "The official rate (TRM) set for the next trading days compared with 3,490 pesos",
-     "due": "2026-12-10",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the TRM published by the Superintendencia Financiera."
-    },
-    {
-     "text": "Whether the dollar stays below 3,500 pesos in the following sessions",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare daily closing prices reported by the Bolsa de Valores de Colombia and the press."
-    }
-   ],
-   "unknowns": [
-    "What drove the swings between the 3,506 peso open and the 3,480 peso low?",
-    "Will the dollar keep falling or return to the 3,490 peso level?",
-    "How much of the day's move came from local factors and how much from the global dollar?"
-   ],
-   "tags": [
-    "dollar",
-    "pesos",
-    "TRM",
-    "exchange rate",
-    "Colombia"
-   ],
-   "meaning": {
-    "moves": []
-   },
-   "es": {
-    "title": "El dólar cerró en Colombia a 3.486 pesos, 4 pesos por debajo de la tasa oficial",
-    "summary": "El dólar estadounidense cerró a 3.486 pesos en Colombia el 9 de diciembre de 2026. Es 4 pesos menos que la tasa representativa del mercado (TRM) de 3.490 pesos, fijada por la Superintendencia Financiera para ese día. El dólar abrió a 3.506 pesos, que también fue el precio más alto de la jornada, y bajó hasta un mínimo de 3.480 pesos. El precio promedio de negociación fue de unos 3.490 pesos, con cerca de US$1.000 millones transados frente a un promedio diario de US$712 millones.",
-    "actors": [
-     {
-      "name": "Importadores colombianos",
-      "reason": "Un dólar algo más barato reduce el costo en pesos de los productos extranjeros, pero un cambio de 4 pesos en el día es pequeño."
-     },
-     {
-      "name": "Exportadores colombianos",
-      "reason": "Un dólar más barato les deja menos pesos por cada dólar que ganan afuera, aunque el cambio del día es menor."
-     },
-     {
-      "name": "Hogares que pagan en dólares o envían dinero al exterior",
-      "reason": "Sus costos siguen la tasa de cambio, y la fuente solo reporta un cambio pequeño en un día."
-     }
-    ],
-    "watch": [
-     {
-      "text": "La TRM fijada para los próximos días frente a 3.490 pesos",
-      "note": "Revisar la TRM que publica la Superintendencia Financiera."
-     },
-     {
-      "text": "Si el dólar se mantiene por debajo de 3.500 pesos en las siguientes sesiones",
-      "note": "Comparar los cierres diarios que reportan la Bolsa de Valores de Colombia y la prensa."
-     }
-    ],
-    "unknowns": [
-     "¿Qué causó las oscilaciones entre la apertura de 3.506 pesos y el mínimo de 3.480 pesos?",
-     "¿El dólar seguirá bajando o volverá al nivel de 3.490 pesos?",
-     "¿Qué parte del movimiento del día vino de factores locales y cuál del dólar a nivel global?"
     ]
    }
   },
@@ -4347,125 +4501,9 @@
      "Cuándo se entregará el informe del grupo de trabajo y cómo lo usará la Fed."
     ]
    }
-  },
-  {
-   "id": "2026-11-18-banco-popular-cuts-credit-card-range-from-17-typ",
-   "title": "Banco Popular cuts credit card range from 17 types to four, open from one minimum wage",
-   "category": "Corporate",
-   "region": "Colombia",
-   "eventDate": "2026-11-18",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/banco-popular-relanza-tarjetas-credito/"
-   },
-   "summary": "Banco Popular, a Grupo Aval entity, relaunched its credit card portfolio, reducing 17 card types to four categories open to people earning from one minimum wage. The bank has about 160,000 cardholders and a card portfolio of about COP 500,000 million. Acting president Luis Fernando Gómez said the bank aims to double both users and portfolio size within three years. He also said the bank expects 2026 profit of COP 70,000 million to COP 75,000 million, after about COP 51,000 million through September.",
-   "actors": [
-    {
-     "name": "Banco Popular",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "A simpler card range is meant to grow users and portfolio, but the outcome depends on uptake and on credit quality, which the source does not address."
-    },
-    {
-     "name": "Grupo Aval",
-     "ticker": "AVAL",
-     "impact": "undetermined",
-     "reason": "As parent of Banco Popular, it could be affected through the bank's earnings recovery, though the source gives no group-level figures."
-    },
-    {
-     "name": "Customers over 50",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "They are the bank's stated focus, with card benefits and no age limit on one product, but cost and credit terms are not detailed beyond some interest rate discounts."
-    },
-    {
-     "name": "Competing card issuers",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Gómez cited new competitors as a reason for the change, but the source does not show any effect on them."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Banco Popular's reported profit for 2026 versus the COP 70,000 million to COP 75,000 million expected by management",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the bank's year-end 2026 financial results and press coverage of them."
-    },
-    {
-     "text": "Updates on the number of cardholders and card portfolio relative to the roughly 160,000 users and COP 500,000 million cited",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review later bank statements or interviews, and press reports on the three-year doubling goal."
-    },
-    {
-     "text": "Launch of the pension, payroll, insurance and term-deposit (CDT) products mentioned for the over-50 segment",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Look for bank announcements or press coverage of these products."
-    }
-   ],
-   "unknowns": [
-    "What interest rates, fees and approval criteria will apply to the four new cards?",
-    "How will the bank manage credit risk while seeking to double the card portfolio?",
-    "What happens to holders of the 13 discontinued card types?"
-   ],
-   "tags": [
-    "Banco Popular",
-    "Grupo Aval",
-    "credit cards",
-    "Colombia",
-    "banking",
-    "over 50s"
-   ],
-   "es": {
-    "title": "Banco Popular reduce de 17 a cuatro sus tarjetas de crédito; se accede desde un salario mínimo",
-    "summary": "Banco Popular, entidad del Grupo Aval, relanzó su portafolio de tarjetas de crédito y pasó de 17 tipos a cuatro categorías, a las que se accede desde un salario mínimo. El banco tiene cerca de 160.000 tarjetahabientes y una cartera de tarjetas cercana a $500.000 millones. El presidente encargado, Luis Fernando Gómez, dijo que se propone duplicar tanto los usuarios como el tamaño de la cartera en tres años. También afirmó que espera utilidades en 2026 de entre $70.000 millones y $75.000 millones, tras ganancias cercanas a $51.000 millones a septiembre.",
-    "actors": [
-     {
-      "name": "Banco Popular",
-      "reason": "Un portafolio más simple busca aumentar usuarios y cartera, pero el resultado depende de la acogida y de la calidad crediticia, que la fuente no aborda."
-     },
-     {
-      "name": "Grupo Aval",
-      "reason": "Como matriz de Banco Popular, podría verse afectada por la recuperación de utilidades del banco, aunque la fuente no da cifras del grupo."
-     },
-     {
-      "name": "Clientes mayores de 50 años",
-      "reason": "Son el foco declarado del banco, con beneficios en las tarjetas y un producto sin límite de edad, pero los costos y condiciones de crédito no se detallan más allá de algunos descuentos en la tasa de interés."
-     },
-     {
-      "name": "Otros emisores de tarjetas",
-      "reason": "Gómez mencionó a los nuevos competidores como motivo del cambio, pero la fuente no muestra efectos sobre ellos."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Utilidades de Banco Popular en 2026 frente a los $70.000 millones a $75.000 millones que espera la administración",
-      "note": "Revisar los resultados financieros de cierre de 2026 del banco y su cobertura en prensa."
-     },
-     {
-      "text": "Actualizaciones sobre el número de tarjetahabientes y la cartera de tarjetas frente a los cerca de 160.000 usuarios y $500.000 millones citados",
-      "note": "Revisar futuros reportes o entrevistas del banco y notas de prensa sobre la meta de duplicar en tres años."
-     },
-     {
-      "text": "Lanzamiento de los productos de pensiones, nómina, seguros y CDT mencionados para el segmento mayor de 50 años",
-      "note": "Buscar anuncios del banco o cobertura de prensa sobre estos productos."
-     }
-    ],
-    "unknowns": [
-     "¿Qué tasas de interés, comisiones y criterios de aprobación tendrán las cuatro nuevas tarjetas?",
-     "¿Cómo gestionará el banco el riesgo de crédito mientras busca duplicar la cartera de tarjetas?",
-     "¿Qué pasará con los titulares de los 13 tipos de tarjeta que se descontinúan?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-09T18:32:51.538540+00:00",
+ "updatedAt": "2026-12-10T01:40:09.284513+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4479,7 +4517,8 @@
   "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
   "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
   "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
-  "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove"
+  "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
+  "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
   "2026-11-16-fed-chair-warsh-convenes-ai-task-force-conferenc": {
@@ -4697,30 +4736,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si al avance del Colcap le siguen nuevas alzas, el índice se acercaría a la resistencia de 2.500 puntos que cita el medio. Si cede, entra en juego el soporte de 2.300. Tras alzas de 3 % o más, un movimiento mayor que el de hoy, el ETF COLO (en USD) estaba más alto cinco días después en 46 de 72 casos (64 %). Es una tendencia que puede ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-18-banco-popular-cuts-credit-card-range-from-17-typ": {
-   "tease": "Banco Popular is cutting its card range from 17 types to four, open from one minimum wage. The bank says simpler products suit customers and sales staff, and respond to new competitors. It has about 160,000 cardholders and a card portfolio of about COP 500,000 million, and it aims to double both within three years.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the simpler range draws new users, including people with no credit history through Más Propósitos, then portfolio growth tends to support the bank's recovery in earnings. If uptake is weak, or if lending standards loosen to chase growth, then results tend to fall short of the goal. Management expects 2026 profit of COP 70,000 million to COP 75,000 million."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 18,
-   "es": {
-    "tease": "Banco Popular reduce su oferta de tarjetas de 17 tipos a cuatro, a las que se accede desde un salario mínimo. El banco dice que productos más simples convienen a clientes y vendedores, y responden a los nuevos competidores. Tiene cerca de 160.000 tarjetahabientes y una cartera de tarjetas cercana a $500.000 millones, y se propone duplicar ambos en tres años.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el portafolio más simple atrae nuevos usuarios, incluidas personas sin historial crediticio mediante Más Propósitos, el crecimiento de la cartera tiende a apoyar la recuperación de utilidades del banco. Si la acogida es débil, o si se relajan los criterios de crédito para crecer, los resultados tienden a quedar por debajo de la meta. La administración espera utilidades de $70.000 millones a $75.000 millones en 2026."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5458,30 +5473,6 @@
     ]
    }
   },
-  "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p": {
-   "tease": "The dollar closed at 3,486 pesos on December 9, which is 4 pesos under the official rate (TRM) of 3,490. It opened at 3,506, which was also the day's high, then fell to a low of 3,480. About US$1,000 million traded, against a daily average of US$712 million. The move on the day is small.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the dollar keeps closing below 3,500 pesos, foreign goods tend to cost importers a little fewer pesos, while exporters tend to get a little fewer pesos for each dollar they earn. If it drifts back to the 3,490 level or above, the day's dip would look more like a passing swing. The source does not say which is likelier."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [],
-   "checked": 17,
-   "es": {
-    "tease": "El dólar cerró a 3.486 pesos el 9 de diciembre, 4 pesos por debajo de la tasa representativa del mercado (TRM) de 3.490. Abrió a 3.506, que también fue el precio más alto del día, y bajó hasta un mínimo de 3.480. Se transaron cerca de US$1.000 millones, frente a un promedio diario de US$712 millones. El movimiento del día es pequeño.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el dólar sigue cerrando por debajo de 3.500 pesos, los productos extranjeros tienden a costarles a los importadores algo menos de pesos, y los exportadores tienden a recibir algo menos de pesos por cada dólar que ganan. Si vuelve al nivel de 3.490 o lo supera, la baja del día se vería más como una oscilación pasajera. La fuente no dice cuál es más probable."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-09-columnist-guzm-n-says-the-surtax-on-big-companie": {
    "tease": "This is one columnist's opinion, and it comes with no Colombian estimate. Camilo Guzmán says the surtax on big companies lands on customers, workers or owners, because a company has no pocket of its own. He adds that nobody knows the exact proportion, even the state. So treat it as an argument that still needs numbers.",
    "first": {
@@ -5505,6 +5496,54 @@
      "Qué cambiaría las cosas"
     ]
    }
+  },
+  "2026-12-09-prices-in-armenia-rose-7-83-in-the-year-to-novem": {
+   "tease": "Prices across Colombia are 6.62% higher than a year ago, measured against November 2025. That is the national average, and cities differ a lot. Armenia sits at 7.83%. Riohacha sits at 5.16%. So the same inflation feels heavier in some places than in others. Where you live changes how much your pesos lose.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If December's report keeps the national figure above 6.62%, everyday goods tend to keep getting pricier and pay tends to stretch less. If it drops below, that pressure tends to ease. If Armenia stays first, households there tend to keep paying more than the rest of the country. The source does not say what is pushing Armenia up."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 19,
+   "es": {
+    "tease": "Los precios en Colombia están 6,62 % más altos que hace un año, frente a noviembre de 2025. Ese es el promedio nacional, y las ciudades se separan bastante. Armenia está en 7,83 %. Riohacha está en 5,16 %. Así que la misma inflación se siente más pesada en unos lugares que en otros. Dónde vive usted cambia cuánto pierden sus pesos.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el informe de diciembre mantiene la cifra nacional por encima de 6,62 %, los bienes de todos los días tienden a seguir encareciéndose y el sueldo suele alcanzar para menos. Si baja, esa presión tiende a aliviarse. Si Armenia sigue de primera, sus hogares tienden a pagar más que el resto del país. La fuente no dice qué empuja el alza en Armenia."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-la-rep-blica-editorial-big-minimum-wage-raises-f": {
+   "tease": "A La República editorial says oversized minimum wage raises are the main reason inflation has become a lasting problem in Colombia. It says the 19% and 23% raises were paid for through inflation above 6%. It also names imports, utility rates and weather as other causes. A raise lifts pay for some, and prices can eat part of it.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the 2027 raise is very large, business costs tend to rise and firms tend to pass part of that to prices. That could make it harder to bring CPI back inside 2% to 4%. If the raise is smaller, wage pressure on prices tends to ease, though pay for minimum wage workers would grow less."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 16,
+   "es": {
+    "tease": "Un editorial de La República dice que los aumentos desmedidos del salario mínimo son la principal causa de que la inflación sea un problema duradero en Colombia. Afirma que las alzas de 19 % y 23 % se pagaron con una inflación superior a 6 %. También nombra las importaciones, las tarifas de servicios públicos y el clima. Un aumento sube el ingreso de algunos, y los precios pueden comerse parte.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el aumento de 2027 es muy grande, los costos de las empresas suelen subir y ellas suelen trasladar una parte a los precios. Eso podría dificultar que el IPC vuelva al rango de 2 % a 4 %. Si el aumento es menor, la presión de los salarios sobre los precios suele ceder, aunque el ingreso de quienes ganan el mínimo crecería menos."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
   }
  },
  "track": {
@@ -5512,7 +5551,7 @@
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5620,6 +5659,13 @@
   {
    "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
    "date": "2026-12-09",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+   "date": "2026-12-10",
    "kind": "quote",
    "reason": "Market price of a single day; it no longer describes the current price.",
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
