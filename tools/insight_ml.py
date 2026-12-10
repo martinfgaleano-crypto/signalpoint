@@ -48,9 +48,12 @@ def match_events(b):
         out = [k for k in out if k not in ("trm_up", "trm_down")]
     return out[:3]
 
-def evidence(keys, hist):
-    """Plain-text block of the event-study statistics the model may cite, plus the reliable patterns."""
+CO_ASSETS = {"usdcop", "colo", "ec"}   # the dollar in pesos, the Colcap ETF, Ecopetrol
+def evidence(keys, hist, region=""):
+    """Plain-text block of the event-study statistics the model may cite, plus the reliable patterns.
+    A US story gets only US and global assets: a US reader saw "the dollar in pesos" and the TRM in Fed stories (Dec 9 panel, N8)."""
     if not hist or not keys: return "", []
+    us = (region or "").strip().lower().startswith("us")
     lines, pats = [], []
     base = hist.get("baseline", {})
     for k in keys:
@@ -58,6 +61,7 @@ def evidence(keys, hist):
         if not e: continue
         lines.append(f"EVENT {k}: {e['en']} / {e['es']}. Past cases: {e['n']} ({e['first']} to {e['last']}).")
         for ak, a in e.get("assets", {}).items():
+            if us and ak in CO_ASSETS: continue
             for h in ("5", "20"):
                 v = a["h"].get(h)
                 if not v: continue
