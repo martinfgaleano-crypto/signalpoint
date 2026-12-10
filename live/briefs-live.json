@@ -1,6 +1,158 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+   "title": "The Fed raised its main interest rate by a quarter point to a range of 4% to 4.25%",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (The Conversation)",
+    "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you"
+   },
+   "summary": "The Fed raised its main rate by a quarter percentage point on Dec. 9, 2026, after an earlier hike in September. Its overnight lending rate is now 4% to 4.25%. Finance professor D. Brian Blank writes that the core personal consumption expenditures index, a measure of consumer prices that leaves out food and energy, rose 3.3% in the 12 months to October 2026. He says savings accounts, credit cards, car loans and home equity lines tend to follow the Fed's rate, while the 30-year mortgage rate, now 7.21%, is driven mostly by long-term markets.",
+   "actors": [
+    {
+     "name": "Savers with CDs or savings accounts",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "These accounts tend to adjust to rate changes, so they may pay more, though some adjust faster than others."
+    },
+    {
+     "name": "Credit card borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Card rates are usually adjustable and tend to follow short-term rates, so balances may cost more to carry."
+    },
+    {
+     "name": "Home buyers and mortgage holders",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The author says mortgage rates follow long-term government debt more than the Fed's rate, so they are likely to stay high either way."
+    },
+    {
+     "name": "Small and midsize businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says their borrowing costs are usually tied to the Fed's benchmark, so they feel higher rates more than large AI firms that fund spending from profits."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Comments from other Fed policymakers about future rate moves, since Chair Kevin Warsh has said little about the outlook",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed speeches and meeting statements."
+    },
+    {
+     "text": "Whether investors' expectation of one or two more similar hikes in 2027 holds",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with market expectations reported after future inflation data."
+    },
+    {
+     "text": "The next reading of the core personal consumption expenditures index after the 3.3% for October 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next release from the US Bureau of Economic Analysis."
+    }
+   ],
+   "unknowns": [
+    "How many more rate hikes the Fed will make, and when.",
+    "Whether inflation will slow now that oil has fallen from its highs but tariffs and strong demand remain.",
+    "How much of the rate rise will reach savings accounts and card rates, and how fast."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "credit cards",
+    "mortgages",
+    "tariffs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Credit cards and home equity lines tend to carry adjustable rates, so they usually cost more when the Fed raises its rate.",
+      "why_es": "Las tarjetas y las líneas de crédito sobre la vivienda suelen tener tasas variables, así que tienden a costar más cuando la Fed sube su tasa."
+     },
+     {
+      "en": "What a CD or savings account pays",
+      "es": "Lo que paga un CDT o una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Savings accounts tend to adjust to the Fed's rate, so they usually pay more after a hike.",
+      "why_es": "Las cuentas de ahorro tienden a ajustarse a la tasa de la Fed, así que suelen pagar más después de un alza."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "When borrowing costs more, people and firms tend to ask for less credit, which usually slows price increases.",
+      "why_es": "Cuando endeudarse cuesta más, la gente y las empresas suelen pedir menos crédito, y eso tiende a frenar el alza de precios."
+     },
+     {
+      "en": "Mortgage rates",
+      "es": "Tasas de las hipotecas",
+      "dir": 0,
+      "good": 0,
+      "why_en": "Mortgage rates tend to follow long-term government debt more than the Fed's rate, so they usually stay put after a Fed move.",
+      "why_es": "Las tasas de las hipotecas tienden a seguir la deuda de largo plazo del gobierno más que la tasa de la Fed, así que suelen quedarse igual tras un cambio de la Fed."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés principal en 0,25 puntos, a un rango de 4 % a 4,25 %",
+    "summary": "La Fed subió su tasa principal en un cuarto de punto porcentual el 9 de diciembre de 2026, después de otra alza en septiembre. Su tasa de préstamos a un día queda en 4 % a 4,25 %. El profesor de finanzas D. Brian Blank escribe que el índice de gasto de consumo personal básico, que mide los precios al consumidor sin alimentos ni energía, subió 3,3 % en los 12 meses a octubre de 2026. Según él, las cuentas de ahorro, las tarjetas de crédito, los préstamos de carro y las líneas de crédito sobre la vivienda tienden a seguir la tasa de la Fed, mientras que la hipoteca a 30 años, hoy en 7,21 %, depende sobre todo de los mercados de largo plazo.",
+    "actors": [
+     {
+      "name": "Ahorradores con CDT o cuentas de ahorro",
+      "reason": "Estas cuentas tienden a ajustarse a los cambios de tasa, así que pueden pagar más, aunque unas se ajustan más rápido que otras."
+     },
+     {
+      "name": "Personas con deudas en tarjeta de crédito",
+      "reason": "Las tasas de las tarjetas suelen ser variables y tienden a seguir las tasas de corto plazo, así que mantener un saldo puede costar más."
+     },
+     {
+      "name": "Compradores de vivienda y deudores hipotecarios",
+      "reason": "El autor dice que las tasas hipotecarias siguen más la deuda pública de largo plazo que la tasa de la Fed, así que probablemente seguirán altas de todos modos."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "El autor dice que sus costos de endeudamiento suelen estar atados a la tasa de referencia de la Fed, así que sienten más el alza que las grandes empresas de inteligencia artificial, que financian su gasto con ganancias."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Comentarios de otros miembros de la Fed sobre los próximos movimientos de tasa, pues el presidente Kevin Warsh ha dicho poco sobre el panorama",
+      "note": "Revisar discursos y comunicados de la Fed."
+     },
+     {
+      "text": "Si se mantiene la expectativa de los inversionistas de una o dos alzas similares más en 2027",
+      "note": "Comparar con las expectativas del mercado que se reporten tras los próximos datos de inflación."
+     },
+     {
+      "text": "La próxima lectura del índice de gasto de consumo personal básico, después del 3,3 % de octubre de 2026",
+      "note": "Revisar la próxima publicación de la Oficina de Análisis Económico de EE. UU."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas más hará la Fed y cuándo.",
+     "Si la inflación va a ceder ahora que el petróleo bajó de sus máximos, pero siguen los aranceles y la demanda fuerte.",
+     "Cuánto del alza llegará a las cuentas de ahorro y a las tasas de las tarjetas, y qué tan rápido."
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
    "title": "DANE says 3.64 million Colombians earn near the minimum wage, 1.6% fewer than a year earlier",
    "category": "Macro data",
@@ -4389,115 +4541,9 @@
      "¿Cuál fue la utilidad neta del mismo periodo de 2025?"
     ]
    }
-  },
-  {
-   "id": "2026-11-17-st-louis-fed-s-musalem-says-up-to-four-more-rate",
-   "title": "St. Louis Fed's Musalem says up to four more rate hikes may be needed by spring 2027",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-11-17",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html"
-   },
-   "summary": "St. Louis Fed President Alberto Musalem said in a speech delivered in Argentina that the economy will likely require several rate increases before spring 2027 to reach 2% inflation in a timely manner. He estimated that the real policy rate needs to be between 2%-2.5% by next spring and is currently about a full point below that range. The fed funds rate is now at 3.75%-4%. He also described an «unlikely but still plausible scenario» in which no further hikes are needed, for example if energy and shipping costs fall or productivity growth rises.",
-   "actors": [
-    {
-     "name": "Federal Reserve / FOMC",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Musalem presents views and provides input to the dot plot, but he does not vote on the FOMC until 2028, so the committee's actual path remains open."
-    },
-    {
-     "name": "US borrowers exposed to the policy rate",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "If the nominal policy rate does most of the work, as Musalem said it may, borrowing costs tied to the fed funds rate would rise."
-    },
-    {
-     "name": "AI-related spending",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Musalem cited a slowdown in AI spending as one way demand could decelerate and ease inflation pressures, but he called strong demand the more likely scenario."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether other FOMC participants echo Musalem's call for several hikes before spring 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check speeches and statements by Fed officials, and the FOMC decisions in December, January, March and April cited by CNBC."
-    },
-    {
-     "text": "Changes in energy prices and shipping costs that Musalem said could ease inflation pressures",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare upcoming inflation releases and energy and shipping price data with his stated scenarios."
-    },
-    {
-     "text": "Indications of slowing AI-related spending or higher productivity growth",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review upcoming economic data and Fed commentary for signs of weaker demand or higher potential output."
-    }
-   ],
-   "unknowns": [
-    "How many other FOMC members share the view that four hikes may be needed?",
-    "Which inflation measure underlies the estimate that the real policy rate is about a full point below the 2%-2.5% range?",
-    "Will incoming data support the energy, shipping or productivity scenario that would make further hikes unnecessary?"
-   ],
-   "tags": [
-    "Fed",
-    "Musalem",
-    "rate hikes",
-    "inflation",
-    "FOMC",
-    "fed funds rate"
-   ],
-   "es": {
-    "title": "Musalem, de la Fed, plantea que podrían hacer falta hasta cuatro alzas de tasas más",
-    "summary": "El presidente de la Fed de San Luis, Alberto Musalem, afirmó en un discurso pronunciado en Argentina que la economía probablemente requerirá varias alzas de tasas antes de la primavera de 2027 para llevar la inflación a 2% de manera oportuna. Estimó que la tasa de política real debe situarse entre 2% y 2,5% para la próxima primavera y que actualmente está cerca de un punto completo por debajo de ese rango. La tasa de los fondos federales se ubica hoy en 3,75%-4%. También describió un «escenario poco probable pero aún plausible» en el que no se necesitarían más alzas, por ejemplo si caen los precios de la energía y de los fletes o si aumenta el crecimiento de la productividad.",
-    "actors": [
-     {
-      "name": "Reserva Federal / FOMC",
-      "reason": "Musalem presenta sus puntos de vista y aporta al «dot plot», pero no vota en el FOMC hasta 2028, por lo que la trayectoria real del comité sigue abierta."
-     },
-     {
-      "name": "Deudores en EE. UU. expuestos a la tasa de política",
-      "reason": "Si la tasa de política nominal hace la mayor parte del trabajo, como dijo Musalem que podría ocurrir, subirían los costos de endeudamiento ligados a la tasa de los fondos federales."
-     },
-     {
-      "name": "Gasto relacionado con inteligencia artificial",
-      "reason": "Musalem mencionó una desaceleración del gasto en IA como una vía para que la demanda se modere y alivie las presiones inflacionarias, pero calificó la demanda fuerte como el escenario más probable."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si otros miembros del FOMC respaldan la idea de varias alzas antes de la primavera de 2027",
-      "note": "Revisar discursos y declaraciones de funcionarios de la Fed y las decisiones del FOMC de diciembre, enero, marzo y abril citadas por CNBC."
-     },
-     {
-      "text": "Cambios en los precios de la energía y de los fletes que Musalem dijo que podrían aliviar las presiones inflacionarias",
-      "note": "Comparar las próximas cifras de inflación y los datos de precios de energía y fletes con los escenarios que planteó."
-     },
-     {
-      "text": "Señales de menor gasto en IA o de mayor crecimiento de la productividad",
-      "note": "Revisar los próximos datos económicos y los comentarios de la Fed en busca de indicios de menor demanda o mayor producto potencial."
-     }
-    ],
-    "unknowns": [
-     "¿Cuántos otros miembros del FOMC comparten la visión de que podrían necesitarse cuatro alzas?",
-     "¿Qué medida de inflación sustenta la estimación de que la tasa de política real está cerca de un punto por debajo del rango de 2% a 2,5%?",
-     "¿Respaldarán los datos entrantes el escenario de energía, fletes o productividad que haría innecesarias más alzas?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-10T05:52:30.627991+00:00",
+ "updatedAt": "2026-12-10T05:55:54.256219+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4515,28 +4561,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-17-st-louis-fed-s-musalem-says-up-to-four-more-rate": {
-   "tease": "St. Louis Fed President Alberto Musalem argues that current policy is not holding the economy back much. He says the real policy rate, which is the Fed's rate minus inflation, needs to reach 2%-2.5% by spring. It is now about a full point lower. With the fed funds rate at 3.75%-4%, that could mean up to four hikes. This is one official's view, and he does not vote until 2028.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If strong demand and supply pressures persist, the nominal rate tends to do most of the work, with hikes possible in December, January, March and April. If energy and shipping costs fall, productivity growth rises, or AI spending slows, inflation could move toward 2% within 18 months, and fewer or no hikes tend to be needed. Musalem calls that case unlikely but plausible."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "es": {
-    "tease": "El presidente de la Fed de San Luis, Alberto Musalem, sostiene que la política actual no frena mucho la economía. Dice que la tasa de política real, es decir, la tasa de la Fed menos la inflación, debe llegar a 2%-2,5% en primavera. Hoy está cerca de un punto completo por debajo. Con la tasa de los fondos federales en 3,75%-4%, eso podría implicar hasta cuatro alzas. Es la opinión de un funcionario, y no vota hasta 2028.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la demanda fuerte y las presiones de oferta persisten, la tasa nominal tiende a hacer la mayor parte del trabajo, con alzas posibles en diciembre, enero, marzo y abril. Si bajan los precios de la energía y de los fletes, sube la productividad o se frena el gasto en IA, la inflación podría acercarse a 2% en 18 meses y tenderían a hacer falta menos alzas o ninguna. Musalem lo llama poco probable, pero plausible."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-19-promigas-net-profit-falls-24-to-cop-674-672-mill": {
    "tease": "Net profit fell 24% to COP 674,672 million, while revenue was almost flat at COP 5.46 trillion and Ebitda reached COP 1.81 trillion. So the weakness appears below operating earnings, though the source does not say where. Operations look steady: transported volume averaged 611 Mpcd, 25% above the third quarter of 2025.",
    "first": {
@@ -5543,6 +5567,37 @@
     "first": {
      "h": "Escenarios",
      "p": "Si se lee el rango amplio del 95 % al 105 %, el grupo cercano al mínimo se ve bastante estable, con una baja de 1,6 %. Si se lee el rango más estrecho del 98 % al 102 %, la caída se ve mayor, de hasta 22,4 %. Si se cuenta peso por peso, quienes ganan exactamente el mínimo pasaron de 2,34 millones a 1,13 millones. El rango elegido cambia la historia."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart": {
+   "tease": "The Fed raised its main rate by a quarter point to a range of 4% to 4.25%, after an earlier hike in September. Core inflation, which leaves out food and energy, rose 3.3% in the 12 months to October 2026. Savers may earn more and card borrowers may pay more. Mortgages, now at 7.21%, follow long-term markets more than the Fed.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If inflation stays hot because of tariffs and strong demand, then more hikes tend to follow, and investors already expect one or two more in 2027. If core inflation cools, the Fed may have room to pause. The past is mixed: the S&P 500 was higher 20 trading days later in 23 of 41 past hikes, which could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    }
+   ],
+   "checked": 19,
+   "es": {
+    "tease": "La Fed subió su tasa principal en un cuarto de punto, a un rango de 4 % a 4,25 %, tras otra alza en septiembre. La inflación básica subió 3,3 % en los 12 meses a octubre de 2026. Los ahorradores pueden ganar más y quienes deben en tarjeta pueden pagar más. La hipoteca, hoy en 7,21 %, sigue más al largo plazo que a la Fed.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la inflación sigue alta por los aranceles y la demanda fuerte, las alzas tienden a continuar, y los inversionistas ya esperan una o dos más en 2027. Si la inflación básica cede, la Fed podría tener espacio para frenar. El pasado es mixto: el S&P 500 estaba más alto 20 días de bolsa después en 23 de 41 alzas anteriores, algo que puede ser azar."
     },
     "parts": [
      "Quién lo siente primero",

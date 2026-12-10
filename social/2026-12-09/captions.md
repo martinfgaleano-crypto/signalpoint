@@ -248,3 +248,33 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart-es.png
+
+La Fed subió su tasa de interés principal en 0,25 puntos, a un rango de 4 % a 4,25 %
+
+La Fed subió su tasa principal en un cuarto de punto porcentual el 9 de diciembre de 2026, después de otra alza en septiembre.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga un CDT o una cuenta de ahorros (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart-en.png
+
+The Fed raised its main interest rate by a quarter point to a range of 4% to 4.25%
+
+The Fed raised its main rate by a quarter percentage point on Dec.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CD or savings account pays (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart/?de=ig
+
+Not investment advice. #markets #investing #economy
+

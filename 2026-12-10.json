@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T05:50:13.868167+00:00",
+ "generatedAt": "2026-12-10T05:52:51.095611+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
@@ -1423,6 +1423,403 @@
      "¿Cómo reaccionará el Banco de la República si la inflación sigue por encima de su meta?"
     ]
    }
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+   "title": "The Fed raised its main interest rate by a quarter point to a range of 4% to 4.25%",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (The Conversation)",
+    "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you"
+   },
+   "summary": "The Fed raised its main rate by a quarter percentage point on Dec. 9, 2026, after an earlier hike in September. Its overnight lending rate is now 4% to 4.25%. Finance professor D. Brian Blank writes that the core personal consumption expenditures index, a measure of consumer prices that leaves out food and energy, rose 3.3% in the 12 months to October 2026. He says savings accounts, credit cards, car loans and home equity lines tend to follow the Fed's rate, while the 30-year mortgage rate, now 7.21%, is driven mostly by long-term markets.",
+   "actors": [
+    {
+     "name": "Savers with CDs or savings accounts",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "These accounts tend to adjust to rate changes, so they may pay more, though some adjust faster than others."
+    },
+    {
+     "name": "Credit card borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Card rates are usually adjustable and tend to follow short-term rates, so balances may cost more to carry."
+    },
+    {
+     "name": "Home buyers and mortgage holders",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The author says mortgage rates follow long-term government debt more than the Fed's rate, so they are likely to stay high either way."
+    },
+    {
+     "name": "Small and midsize businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The author says their borrowing costs are usually tied to the Fed's benchmark, so they feel higher rates more than large AI firms that fund spending from profits."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Comments from other Fed policymakers about future rate moves, since Chair Kevin Warsh has said little about the outlook",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed speeches and meeting statements."
+    },
+    {
+     "text": "Whether investors' expectation of one or two more similar hikes in 2027 holds",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with market expectations reported after future inflation data."
+    },
+    {
+     "text": "The next reading of the core personal consumption expenditures index after the 3.3% for October 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next release from the US Bureau of Economic Analysis."
+    }
+   ],
+   "unknowns": [
+    "How many more rate hikes the Fed will make, and when.",
+    "Whether inflation will slow now that oil has fallen from its highs but tariffs and strong demand remain.",
+    "How much of the rate rise will reach savings accounts and card rates, and how fast."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "credit cards",
+    "mortgages",
+    "tariffs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Credit cards and home equity lines tend to carry adjustable rates, so they usually cost more when the Fed raises its rate.",
+      "why_es": "Las tarjetas y las líneas de crédito sobre la vivienda suelen tener tasas variables, así que tienden a costar más cuando la Fed sube su tasa."
+     },
+     {
+      "en": "What a CD or savings account pays",
+      "es": "Lo que paga un CDT o una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Savings accounts tend to adjust to the Fed's rate, so they usually pay more after a hike.",
+      "why_es": "Las cuentas de ahorro tienden a ajustarse a la tasa de la Fed, así que suelen pagar más después de un alza."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "When borrowing costs more, people and firms tend to ask for less credit, which usually slows price increases.",
+      "why_es": "Cuando endeudarse cuesta más, la gente y las empresas suelen pedir menos crédito, y eso tiende a frenar el alza de precios."
+     },
+     {
+      "en": "Mortgage rates",
+      "es": "Tasas de las hipotecas",
+      "dir": 0,
+      "good": 0,
+      "why_en": "Mortgage rates tend to follow long-term government debt more than the Fed's rate, so they usually stay put after a Fed move.",
+      "why_es": "Las tasas de las hipotecas tienden a seguir la deuda de largo plazo del gobierno más que la tasa de la Fed, así que suelen quedarse igual tras un cambio de la Fed."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés principal en 0,25 puntos, a un rango de 4 % a 4,25 %",
+    "summary": "La Fed subió su tasa principal en un cuarto de punto porcentual el 9 de diciembre de 2026, después de otra alza en septiembre. Su tasa de préstamos a un día queda en 4 % a 4,25 %. El profesor de finanzas D. Brian Blank escribe que el índice de gasto de consumo personal básico, que mide los precios al consumidor sin alimentos ni energía, subió 3,3 % en los 12 meses a octubre de 2026. Según él, las cuentas de ahorro, las tarjetas de crédito, los préstamos de carro y las líneas de crédito sobre la vivienda tienden a seguir la tasa de la Fed, mientras que la hipoteca a 30 años, hoy en 7,21 %, depende sobre todo de los mercados de largo plazo.",
+    "actors": [
+     {
+      "name": "Ahorradores con CDT o cuentas de ahorro",
+      "reason": "Estas cuentas tienden a ajustarse a los cambios de tasa, así que pueden pagar más, aunque unas se ajustan más rápido que otras."
+     },
+     {
+      "name": "Personas con deudas en tarjeta de crédito",
+      "reason": "Las tasas de las tarjetas suelen ser variables y tienden a seguir las tasas de corto plazo, así que mantener un saldo puede costar más."
+     },
+     {
+      "name": "Compradores de vivienda y deudores hipotecarios",
+      "reason": "El autor dice que las tasas hipotecarias siguen más la deuda pública de largo plazo que la tasa de la Fed, así que probablemente seguirán altas de todos modos."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "El autor dice que sus costos de endeudamiento suelen estar atados a la tasa de referencia de la Fed, así que sienten más el alza que las grandes empresas de inteligencia artificial, que financian su gasto con ganancias."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Comentarios de otros miembros de la Fed sobre los próximos movimientos de tasa, pues el presidente Kevin Warsh ha dicho poco sobre el panorama",
+      "note": "Revisar discursos y comunicados de la Fed."
+     },
+     {
+      "text": "Si se mantiene la expectativa de los inversionistas de una o dos alzas similares más en 2027",
+      "note": "Comparar con las expectativas del mercado que se reporten tras los próximos datos de inflación."
+     },
+     {
+      "text": "La próxima lectura del índice de gasto de consumo personal básico, después del 3,3 % de octubre de 2026",
+      "note": "Revisar la próxima publicación de la Oficina de Análisis Económico de EE. UU."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas más hará la Fed y cuándo.",
+     "Si la inflación va a ceder ahora que el petróleo bajó de sus máximos, pero siguen los aranceles y la demanda fuerte.",
+     "Cuánto del alza llegará a las cuentas de ahorro y a las tasas de las tarjetas, y qué tan rápido."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-colombia-drops-diesel-subsidy-cut-ex-official-sa",
+   "title": "Colombia drops diesel subsidy cut; ex-official says it loses 13 to 15 trillion pesos a year",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/empresas/articulo/diesel-y-salario-minimo-dos-papas-calientes-en-las-que-el-gobierno-parece-no-estar-dispuesto-a-gastar-capital-politico/202637/"
+   },
+   "summary": "On December 9 the Transport Ministry confirmed that the gradual removal of the diesel subsidy, part of the Economic Rescue Law bill, will no longer go ahead. The plan aimed to bring the diesel price to the international level and cut the deficit in the fuel price stabilization fund (FEPC). Andrés Pardo, a former deputy finance minister, says the bill now loses 13 to 15 trillion pesos a year of fiscal adjustment, or 0.6% to 0.7% of GDP. He thinks the adjustment finally approved could be up to 1.5 points of GDP smaller than the government proposed. The bill is still in Congress, where it has passed its first debate.",
+   "actors": [
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "It gives up part of the savings it counted on to cut the deficit and faces a harder fiscal picture, according to Pardo."
+    },
+    {
+     "name": "Freight transport companies",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They had warned that a higher diesel price would raise their costs, and that is now off the table."
+    },
+    {
+     "name": "Consumers of goods moved by truck",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Transporters said higher diesel costs would end up in the final price of the goods they carry."
+    },
+    {
+     "name": "Fuel price stabilization fund (FEPC)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The deficit the subsidy creates in the fund will not shrink through this measure."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Progress of the Economic Rescue Law bill in Congress after its first debate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional records and press reports for the next debates and any changes to the fiscal adjustment."
+    },
+    {
+     "text": "Outcome of the minimum wage negotiation between business groups and unions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the government announcement of the increase and compare it with inflation."
+    },
+    {
+     "text": "Official estimate of the fiscal adjustment after the diesel decision",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Finance Ministry statements for a revised figure."
+    }
+   ],
+   "unknowns": [
+    "How will the government make up the savings it gives up on diesel?",
+    "Will the Finance Ministry confirm Pardo's estimate of 13 to 15 trillion pesos a year?",
+    "What minimum wage increase will the government finally set?"
+   ],
+   "tags": [
+    "diesel",
+    "subsidies",
+    "Economic Rescue Law",
+    "fiscal deficit",
+    "minimum wage",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Diesel price at the pump",
+      "es": "El precio del diésel en la estación",
+      "dir": 0,
+      "good": 1,
+      "why_en": "With the subsidy kept, the diesel price tends to stay where it is instead of rising toward the international level.",
+      "why_es": "Con el subsidio vigente, el precio del diésel suele quedarse donde está y no subir hacia el nivel internacional."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Los precios en la tienda",
+      "dir": 0,
+      "good": 1,
+      "why_en": "Cheaper freight tends to keep transport costs from being passed on to the prices of goods moved by truck.",
+      "why_es": "Un transporte de carga sin alzas suele evitar que esos costos se trasladen a los precios de los productos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Gobierno frena quitar el subsidio al diésel; experto ve pérdida de 13 a 15 billones de pesos al año",
+    "summary": "El 9 de diciembre el Ministerio de Transporte confirmó que ya no se hará el desmonte gradual del subsidio al diésel, incluido en el proyecto de Ley de Rescate Económico. La medida buscaba llevar el precio del diésel al nivel internacional y reducir el déficit del Fondo de Estabilización de Precios de los Combustibles (FEPC). Andrés Pardo, exviceministro de Hacienda, dice que el proyecto pierde entre 13 y 15 billones de pesos al año de ajuste fiscal, es decir, entre 0,6 % y 0,7 % del PIB. Cree que el ajuste que se apruebe podría quedar hasta 1,5 puntos del PIB por debajo del propuesto por el Gobierno. El proyecto sigue en el Congreso, donde ya pasó el primer debate.",
+    "actors": [
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Renuncia a parte del ahorro con el que contaba para reducir el déficit y enfrenta un panorama fiscal más difícil, según Pardo."
+     },
+     {
+      "name": "Empresas de transporte de carga",
+      "reason": "Habían advertido que un diésel más caro subiría sus costos, y eso ya no va a pasar."
+     },
+     {
+      "name": "Consumidores de productos movidos por carretera",
+      "reason": "Los transportadores decían que el alza del diésel terminaría en el precio final de lo que llevan."
+     },
+     {
+      "name": "Fondo de Estabilización de Precios de los Combustibles (FEPC)",
+      "reason": "El déficit que genera el subsidio en el fondo no se reducirá con esta medida."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Avance del proyecto de Ley de Rescate Económico en el Congreso tras el primer debate",
+      "note": "Revisar las actas del Congreso y la prensa para ver los próximos debates y cambios al ajuste fiscal."
+     },
+     {
+      "text": "Resultado de la negociación del salario mínimo entre empresarios y sindicatos",
+      "note": "Revisar el anuncio del Gobierno sobre el aumento y compararlo con la inflación."
+     },
+     {
+      "text": "Estimación oficial del ajuste fiscal tras la decisión sobre el diésel",
+      "note": "Revisar pronunciamientos del Ministerio de Hacienda en busca de una cifra revisada."
+     }
+    ],
+    "unknowns": [
+     "¿Cómo compensará el Gobierno el ahorro al que renuncia con el diésel?",
+     "¿Confirmará el Ministerio de Hacienda el cálculo de Pardo de 13 a 15 billones de pesos al año?",
+     "¿Qué aumento del salario mínimo fijará finalmente el Gobierno?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-parex-starts-trading-in-colombia-and-aims-to-pum",
+   "title": "Parex starts trading in Colombia and aims to pump 115,000 barrels of oil a day by 2029",
+   "category": "Corporate",
+   "region": "Colombia",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/parex-produccion-inversion-bolsa-colombia/"
+   },
+   "summary": "Parex Resources, a Canadian oil company, rang the bell to start trading on the Colombian stock exchange. It aims to raise output to 115,000 barrels of oil equivalent a day in 2029, from about 90,000 now, which is growth of 10 % a year. CEO Imad Mohsen said Parex expects to invest US$2,540 million in Colombia in the coming years. The company says its shares trade below the value of its assets and began limited share buybacks on December 1.",
+   "actors": [
+    {
+     "name": "Parex Resources",
+     "ticker": "PXT",
+     "impact": "favorable",
+     "reason": "Listing in Colombia opens its shares to local investors and adds to its presence in Latin American and emerging-market indexes."
+    },
+    {
+     "name": "Colombian investors",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They can now buy Parex shares directly, but the company's production and investment goals are plans, not results."
+    },
+    {
+     "name": "Ecopetrol",
+     "ticker": "EC",
+     "impact": "mixed",
+     "reason": "It is a partner of Parex in the Piedemonte Llanero gas drilling, and Parex says it wants to become the largest oil and gas investor after Ecopetrol."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Parex publishes its official 2027 forecasts after the market closes.",
+     "due": "2027-01-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the company's announcement for production and investment figures for 2027."
+    },
+    {
+     "text": "Parex asks to renew its share buyback program, which needs approval from its board and the Toronto Stock Exchange.",
+     "due": "2027-01-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for a company notice or Toronto Stock Exchange approval in January 2027."
+    },
+    {
+     "text": "Drilling of the gas prospect in the Piedemonte Llanero starts in early 2027.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check company updates for a drilling start and first results."
+    }
+   ],
+   "unknowns": [
+    "How much of the US$2,540 million will actually be spent, and over what period?",
+    "Will the exploration finds in the Llanos Orientales turn into production?",
+    "Will local investors buy enough Parex shares to change how the stock trades?"
+   ],
+   "tags": [
+    "Parex",
+    "Colombia stock exchange",
+    "oil",
+    "gas",
+    "investment",
+    "Llanos Orientales"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Parex empieza a cotizar en Colombia y quiere producir 115.000 barriles de petróleo al día en 2029",
+    "summary": "Parex Resources, petrolera canadiense, tocó la campana para empezar a cotizar en la Bolsa de Colombia. Quiere subir su producción a 115.000 barriles equivalentes de petróleo por día en 2029, frente a unos 90.000 de hoy, lo que implica crecer 10 % al año. El CEO, Imad Mohsen, dijo que Parex prevé invertir US$2.540 millones en Colombia en los próximos años. La compañía considera que sus acciones cotizan por debajo del valor de sus activos y el 1 de diciembre empezó compras limitadas de sus propias acciones.",
+    "actors": [
+     {
+      "name": "Parex Resources",
+      "reason": "Cotizar en Colombia abre sus acciones a inversionistas locales y amplía su presencia en los índices de América Latina y de mercados emergentes."
+     },
+     {
+      "name": "Inversionistas colombianos",
+      "reason": "Ahora pueden comprar acciones de Parex directamente, pero las metas de producción e inversión son planes, no resultados."
+     },
+     {
+      "name": "Ecopetrol",
+      "reason": "Es socia de Parex en la perforación de gas en el Piedemonte Llanero, y Parex dice que quiere ser el mayor inversionista de petróleo y gas después de Ecopetrol."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Parex publica sus proyecciones oficiales de 2027 después del cierre del mercado.",
+      "note": "Revisar el comunicado de la compañía con cifras de producción e inversión para 2027."
+     },
+     {
+      "text": "Parex pide renovar su programa de recompra de acciones, que requiere aprobación de su Junta Directiva y de la Bolsa de Valores de Toronto.",
+      "note": "Buscar un comunicado de la compañía o la aprobación de la Bolsa de Toronto en enero de 2027."
+     },
+     {
+      "text": "A comienzos de 2027 empieza la perforación del prospecto de gas en el Piedemonte Llanero.",
+      "note": "Revisar los comunicados de la compañía sobre el inicio de la perforación y sus primeros resultados."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de los US$2.540 millones se gastará de verdad y en qué plazo?",
+     "¿Los hallazgos exploratorios en los Llanos Orientales se volverán producción?",
+     "¿Comprarán los inversionistas locales suficientes acciones de Parex como para cambiar su comportamiento en bolsa?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -1439,23 +1836,30 @@
    "errors": [
     "invalid translation"
    ]
+  },
+  {
+   "title": "En febrero, Trump se reunió con Petro, hubo nuevos aranceles y se anunció emergencia económica",
+   "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/en-febrero-trump-se-reunio-con-petro-hubo-nuevos-aranceles-y-se-anuncio-emergencia-economica-4543351",
+   "errors": [
+    "event is outside freshness window"
+   ]
   }
  ],
  "candidates": {
   "from_feeds": 306,
-  "after_filter": 79,
+  "after_filter": 75,
   "sample": [
-   "Why the Fed raised interest rates despite White House pressure",
-   "El dólar: entre la presión externa y la incertidumbre fiscal",
-   "Salario mínimo de 2027: Gobierno De la Espriella sorprendería con un aumento de dos dígito",
-   "Mercar cada vez es más caro en Colombia: precios de los alimentos suben a su nivel más alt",
+   "Here's how the Federal Reserve's latest rate hike could affect you",
+   "En febrero, Trump se reunió con Petro, hubo nuevos aranceles y se anunció emergencia econó",
+   "Diésel y salario mínimo: dos ‘papas calientes’ en las que el Gobierno parece no estar disp",
+   "Parex proyecta elevar producción de petróleo para 2029 y alista fuerte inversión; ya se ne",
    "FED sube tasas y presiona al alza las proyecciones del precio del dólar en Colombia",
    "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
    "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
    "Why the Fed increased interest rates despite Trump's protests"
   ],
   "dropped": {
-   "seen": 41,
+   "seen": 45,
    "skip": 14,
    "no_topic": 142,
    "duplicate": 6
@@ -1494,10 +1898,10 @@
   ]
  },
  "this_run": [
-  "PBS NewsHour (economy) | Why the Fed raised interest rates despite White House pressure",
-  "La República | El dólar: entre la presión externa y la incertidumbre fiscal",
-  "Valora Analitik | Salario mínimo de 2027: Gobierno De la Espriella sorprendería con un aumento de dos dígito",
-  "El Colombiano (negocios) | Mercar cada vez es más caro en Colombia: precios de los alimentos suben a su nivel más alt"
+  "PBS NewsHour (economy) | Here's how the Federal Reserve's latest rate hike could affect you",
+  "La República | En febrero, Trump se reunió con Petro, hubo nuevos aranceles y se anunció emergencia econó",
+  "Semana (economía) | Diésel y salario mínimo: dos ‘papas calientes’ en las que el Gobierno parece no estar disp",
+  "Valora Analitik | Parex proyecta elevar producción de petróleo para 2029 y alista fuerte inversión; ya se ne"
  ],
  "duplicates_skipped": [
   {
@@ -1771,6 +2175,71 @@
     "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
     "why": "same distinctive figure (6.62)"
    }
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+   "title": "The Fed raised its main interest rate by a quarter point to a range of 4% to 4.25%",
+   "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-10T05:55:53.866728+00:00"
+  },
+  {
+   "title": "En febrero, Trump se reunió con Petro, hubo nuevos aranceles y se anunció emergencia económica",
+   "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/en-febrero-trump-se-reunio-con-petro-hubo-nuevos-aranceles-y-se-anuncio-emergencia-economica-4543351",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-09-colombia-drops-diesel-subsidy-cut-ex-official-sa",
+   "title": "Colombia drops diesel subsidy cut; ex-official says it loses 13 to 15 trillion pesos a year",
+   "url": "https://www.semana.com/economia/empresas/articulo/diesel-y-salario-minimo-dos-papas-calientes-en-las-que-el-gobierno-parece-no-estar-dispuesto-a-gastar-capital-politico/202637/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "meaning.moves[1].why_en says 'Cheaper freight tends to keep transport costs from being passed on', but the source only says diesel will not rise. Freight does not become cheaper, so the claim is unsupported. It also disagrees with why_es ('Un transporte de carga sin alzas'), which correctly says freight costs simply do not go up. Reword the English to match, e.g. 'Freight costs that do not rise tend to keep...'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-09-parex-starts-trading-in-colombia-and-aims-to-pum",
+   "title": "Parex starts trading in Colombia and aims to pump 115,000 barrels of oil a day by 2029",
+   "url": "https://www.valoraanalitik.com/parex-produccion-inversion-bolsa-colombia/",
+   "gate": "pass",
+   "numbers_missing": [
+    "2,540",
+    "2.540"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Investment figure is wrong: the source says CEO Imad Mohsen expects to invest US$2,500 million (US$2.500 millones). Both the English and Spanish drafts say US$2,540 million (US$2.540 millones), in the summary and in the unknowns.",
+     "Ecopetrol's impact is marked 'mixed' without support in the source. The source only says Ecopetrol is Parex's ally in Piedemonte Llanero drilling and that Parex aspires to be the largest oil and gas investor after Ecopetrol. Nothing in the source indicates a negative or mixed effect on Ecopetrol, so the impact should be 'undetermined' or the reason should be supported.",
+     "Both titles say '115,000 barrels of oil a day' ('barriles de petróleo al día'). The source target is 115,000 barrels of oil equivalent per day (barriles equivalentes de petróleo, pbed), which includes gas. The titles should say 'barrels of oil equivalent'.",
+     "Minor: the source frames the 10 % annual growth as the projection for the next three years. The summary's 'which is growth of 10 % a year' presents it as an arithmetic consequence rather than a company projection. Wording like 'the company projects 10 % annual growth over the next three years' would be more accurate."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
   }
  ],
  "lifecycle": {
@@ -1778,10 +2247,25 @@
   "expired": [],
   "possible_duplicates": []
  },
- "insight_checks": [],
+ "insight_checks": [
+  {
+   "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+   "events": [
+    "fed_hike"
+   ],
+   "rounds": [
+    {
+     "claims": 19,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
  "budget": {
   "calls": {
-   "draft": 4,
+   "draft": 6,
    "review": 4
   },
   "limits": {
