@@ -2403,8 +2403,8 @@ var MN_LESSON=[[/\b(Fed|FOMC|Federal Reserve|Reserva Federal)\b/i,"cr1","fed"],
  [/d[oó]lar|\bTRM\b|\bpesos?\b|exchange rate|tasa de cambio|remesa/i,"fx1","fx"],
  [/\bTES\b|bono|bond|treasury|calificaci|rating/i,"yields","yields"],
  [/bolsa|acci[oó]n|acciones|colcap|S&P|nasdaq|stock|shares|401\(k\)|fondo|fund/i,"inv1","us1"]];
-function mnLesson(b){var t=[b.title,b.summary,(b.es&&b.es.title)||"",(b.es&&b.es.summary)||""].join(" "),co=s15In(b,"co");
-  for(var i=0;i<MN_LESSON.length;i++)if(MN_LESSON[i][0].test(t)){var r=lessonRef(co?MN_LESSON[i][1]:MN_LESSON[i][2]);if(r&&r.full)return r}
+function mnLesson(b){var co=s15In(b,"co"),ts=[[b.title,(b.es&&b.es.title)||"",(b.__en&&b.__en.title)||""].join(" "),[b.summary,(b.es&&b.es.summary)||""].join(" ")];
+  for(var k=0;k<ts.length;k++)for(var i=0;i<MN_LESSON.length;i++)if(MN_LESSON[i][0].test(ts[k])){var r=lessonRef(co?MN_LESSON[i][1]:MN_LESSON[i][2]);if(r&&r.full)return r}
   var d=lessonRef(co?"inv1":"us1");return d&&d.full?d:null}
 function mnNext(b){var r=mnLesson(b);if(!r)return "";var l=r.meta;
   return '<div class="mn31-next"><p class="mn31-sub">'+T("Understand it and practise it:","Entiéndelo y practícalo:")+"</p>"+
