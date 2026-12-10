@@ -50,7 +50,7 @@ function validateCheckpoint(w) {
   }
   return errors;
 }
-function validateBrief(b, {today = new Date().toISOString().slice(0,10), maxAgeDays = null, requireMeaning = false} = {}) {
+function validateBrief(b, {today = new Date().toISOString().slice(0,10), maxAgeDays = null, requireMeaning = false, requireClearImpact = false} = {}) {
   const errors = [];
   if (!b || typeof b !== 'object' || Array.isArray(b)) return {ok:false,errors:['brief must be an object']};
   for (const key of Object.keys(b)) if (!KEYS.has(key)) errors.push('unexpected field: '+key);
@@ -77,6 +77,9 @@ function validateBrief(b, {today = new Date().toISOString().slice(0,10), maxAgeD
   else b.actors.forEach((a,i) => {
     if (!a || !nonempty(a.name) || !nonempty(a.reason) || !IMPACTS.has(a.impact) || typeof a.ticker !== 'string') errors.push('invalid actor '+i);
   });
+  // Panel of 10 Dec 2026: a story where every group is "Not clear yet" helps no one. New stories need at least one actor
+  // whose impact the source supports (favorable, adverse or mixed); otherwise the story is not published.
+  if (requireClearImpact && Array.isArray(b.actors) && b.actors.length && b.actors.every(a => a && a.impact === 'undetermined')) errors.push('every actor is undetermined (Signal Point rule: a story must say who it affects and how)');
   if (!Array.isArray(b.watch) || b.watch.length < 2 || b.watch.length > 4) errors.push('two to four checkpoints required');
   else b.watch.forEach((w,i) => {
     errors.push(...validateCheckpoint(w).map(e=>'checkpoint '+i+': '+e));

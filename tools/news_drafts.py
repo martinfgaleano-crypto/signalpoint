@@ -212,7 +212,7 @@ Voice (both languages): write like a person explaining the news to a friend who 
 Titles say the fact first, in the order a person would say it: "La inflación en Colombia subió a 6,62 % en noviembre", not "DANE: inflación anual fue 6,62 % en noviembre, frente a 6,30 %". Use "Who: ..." only when who said it is the news. Name the source in the title only for an opinion or a disputed claim; official data does not need "según el DANE" (the source is shown under the title).
 Never write: em or en dashes (use a comma, a period or "a" between numbers: "60 % a 64 %"); "not X but Y" / "no es X, es Y"; lists of three for rhythm; a closing sentence that repeats the point; "X, citing Y, reports that" / "X, citando a Y, informa que" (just say what Y found); sentences about the text itself ("as the text indicates", "como indica el texto");
 words that sound machine-made: key, crucial, pivotal, landscape, robust, underscore, highlight, notably, amid, poised; clave, crucial, panorama, robusto, subraya, destaca, en medio de, se perfila, cabe destacar, asequibilidad, presiones a la baja. Spanish must read as written in Colombia, not translated from English.
-Rules: use ONLY the source text provided; never invent numbers, quotes or dates; if the text does not support a field, be conservative ("undetermined").
+Rules: use ONLY the source text provided; never invent numbers, quotes or dates; if the text does not support a field, be conservative ("undetermined"). At least one actor must be "favorable", "adverse" or "mixed" with the reason the source gives; a story where every actor is "undetermined" is not published.
 Never recommend buying, selling or holding anything, never give price targets or confidence scores. Spanish must be neutral Colombian Spanish (no voseo)."""
 def _call(messages, model=None, kind="draft"):
     if budget_left(kind) <= 0: raise BudgetExceeded(kind + " call budget reached")   # checked before any request is sent
@@ -271,7 +271,7 @@ def review(b, src, feed_date=""):
     t = _call([{"role": "user", "content": REVIEW + "\n\nDRAFT:\n" + json.dumps(b, ensure_ascii=False) + "\n\nPUBLICATION DATE (from the publisher's feed): " + (feed_date or "unknown") + "\n\nSOURCE TEXT:\n" + src[:9000] + "\n\nOutput only the JSON object."}], model=REVIEW_MODEL, kind="review")
     return _parse(t)
 def validate(b, today):
-    js = "const q=require('./tools/quality.cjs');const b=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(q.validateBrief(b,{today:process.argv[1],maxAgeDays:4,requireMeaning:true})))"
+    js = "const q=require('./tools/quality.cjs');const b=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(q.validateBrief(b,{today:process.argv[1],maxAgeDays:4,requireMeaning:true,requireClearImpact:true})))"
     r = subprocess.run(["node", "-e", js, today], input=json.dumps(b), capture_output=True, text=True)
     try: return json.loads(r.stdout)
     except Exception: return {"ok": False, "errors": ["validator failed: " + r.stderr[:200]]}
@@ -573,6 +573,9 @@ def selftest():
           "actors": [{"name": "a", "ticker": "", "impact": "adverse", "reason": "r"}], "watch": [{"text": "w", "due": "", "status": "open", "kind": "observation", "note": "n"}] * 2, "unknowns": ["u", "v"], "tags": ["t"]}
     assert not validate(_m, "2026-12-09")["ok"], "a new story without meaning must be rejected"
     assert validate(dict(_m, meaning={"moves": []}), "2026-12-09")["ok"], "an empty meaning list is allowed"
+    _u = dict(_m, meaning={"moves": []}, actors=[{"name": "a", "ticker": "", "impact": "undetermined", "reason": "r"}] * 2)
+    assert not validate(_u, "2026-12-09")["ok"], "a story where every actor is undetermined must be rejected"
+    assert validate(dict(_u, actors=[_u["actors"][0], dict(_u["actors"][0], impact="mixed")]), "2026-12-09")["ok"], "one clear actor is enough"
     g = globals(); day = datetime.now(timezone.utc).date().isoformat(); sent = []
     def fake_http(body):
         sent.append(json.loads(body)["model"]); m = json.loads(body)["messages"][0]["content"]
