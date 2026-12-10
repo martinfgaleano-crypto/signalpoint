@@ -701,6 +701,13 @@ def checks_selftest():
         "sp500": {"en": "S&P 500", "es": "S&P 500", "h": {"5": {"up": 22, "n": 41, "base": 54, "med": 0.1}}}}}}}
     assert "pesos" not in insight_ml.evidence(["fed_hike"], _h, "US")[0] and "S&P 500" in insight_ml.evidence(["fed_hike"], _h, "US / Global")[0], "US story: no peso statistics"
     assert "pesos" in insight_ml.evidence(["fed_hike"], _h, "Colombia")[0], "Colombian story keeps the peso"
+    # Dec 7-8: three outlets told Colombia's November inflation (6.62 %); two were drafted on different days (two model calls)
+    i1 = {"id": "i1", "title": "Colombia's annual inflation hits 6.62% in November, Dane says, before central bank meeting", "region": "Colombia", "eventDate": "2026-12-07", "source": {"url": "https://www.portafolio.co/a"}}
+    i2 = {"title": "Colombia annual inflation rises to 6.62% in November, from 6.30% in October, DANE reports", "link": "https://www.valoraanalitik.com/b", "date": "2026-12-08"}
+    assert NC.duplicate_of(i2, [i1]) and "cpi" in NC.duplicate_of(i2, [i1])[1], "same inflation print, next day, other outlet"
+    assert not NC.duplicate_of(dict(i2, title="Colombia annual inflation rises to 6.62% in December"), [i1]), "next month's inflation is new"
+    assert not NC.duplicate_of({"title": "Banrep raises its rate to 9.75% after annual inflation hits 6.62%", "link": "https://x.test/r", "date": "2026-12-08"}, [i1]), "the rate decision is its own story"
+    assert not NC.topic_keys("Banrep raises its rate to 9.75% after annual inflation hits 6.62% in November", "co"), "a rate decision is not the inflation release"
     rm = NC.load_retracted(["x-old", {"id": "y", "reason": "r"}]); assert NC.dump_retracted(rm) == ["x-old", {"id": "y", "reason": "r"}], "retracted.json round trip"
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
