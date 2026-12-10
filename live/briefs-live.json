@@ -1,6 +1,132 @@
 {
  "briefs": [
   {
+   "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
+   "title": "The Fed raised its interest rate to 4% to 4.25% and the dollar gained ground",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/el-dolar-gana-fuerza-con-las-alzas-de-tasas-de-la-fed-pero-su-rumbo-puede-cambiar-en-2027/"
+   },
+   "summary": "The Fed raised its benchmark rate by 0.25 percentage points to a range of 4% to 4.25%, with a unanimous vote. It signaled two more increases in 2027, and eight of its officials projected three more. The Bloomberg Dollar Spot Index, which measures the dollar against a basket of currencies, rose 0.25% to 1,255.64 points on Thursday. Deutsche Bank expects the dollar in Colombia to go from 3,450 pesos at the end of 2026 to 3,900 pesos in 2027, while ING says the dollar tends to weaken once short-term US rates start to fall, which it places in the second quarter of 2027 at the earliest.",
+   "actors": [
+    {
+     "name": "US dollar",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "ING says high real interest rates in the US (rates after inflation) should keep supporting the dollar in the coming months."
+    },
+    {
+     "name": "Latin American currencies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Bloomberg Línea says more US rate increases make life harder for these currencies and cut the appeal of carry trades (borrowing where rates are low to invest where they are high)."
+    },
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Deutsche Bank projects the dollar in Colombia rising from 3,450 pesos to 3,900 pesos in 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Gap between 2-year and 10-year US Treasury bond rates, now 15 basis points (0.15 points) from turning negative",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Treasury rates published daily; strategists watch this gap as a sign of when the dollar could weaken."
+    },
+    {
+     "text": "Dollar in Colombia against Deutsche Bank's projection of 3,450 pesos at the end of 2026",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official closing exchange rate for the year with 3,450 pesos."
+    },
+    {
+     "text": "Next US inflation readings against the Fed's 2% goal, after annual inflation of 3.7% in November",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the monthly US consumer price report; Goldman Sachs says more increases are possible if inflation does not improve."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed deliver the two or three further increases it projected for 2027?",
+    "When will short-term US rates start to fall and the dollar weaken?",
+    "Will an agreement with Iran or lower energy prices speed up a dollar decline, as Ebury suggests?"
+   ],
+   "tags": [
+    "Fed",
+    "dollar",
+    "interest rates",
+    "US inflation",
+    "Latin America",
+    "2027 outlook"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When US rates rise, investors tend to buy more dollars, which tends to push the dollar up against the peso.",
+      "why_es": "Cuando suben las tasas en Estados Unidos, los inversionistas suelen comprar más dólares, y eso suele empujar el dólar al alza frente al peso."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A more expensive dollar tends to raise what importers pay, and that tends to reach store prices.",
+      "why_es": "Un dólar más caro suele subir lo que pagan los importadores, y eso suele llegar a los precios en las tiendas."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés a un rango de 4 % a 4,25 % y el dólar ganó terreno",
+    "summary": "La Fed subió su tasa de referencia en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %, por votación unánime. Anticipó otros dos aumentos en 2027, y ocho de sus funcionarios proyectaron tres más. El Bloomberg Dollar Spot Index, que mide el dólar frente a una canasta de monedas, subió 0,25 % el jueves, hasta 1.255,64 puntos. Deutsche Bank espera que el dólar en Colombia pase de 3.450 pesos a finales de 2026 a 3.900 pesos en 2027. ING dice que el dólar suele debilitarse cuando empiezan a bajar las tasas de corto plazo en Estados Unidos, algo que ve en el segundo trimestre de 2027 como pronto.",
+    "actors": [
+     {
+      "name": "Dólar estadounidense",
+      "reason": "ING dice que las tasas reales altas en Estados Unidos (las tasas descontada la inflación) deberían seguir apoyando al dólar en los próximos meses."
+     },
+     {
+      "name": "Monedas de América Latina",
+      "reason": "Bloomberg Línea señala que más alzas en Estados Unidos complican a estas monedas y le quitan atractivo al carry trade (endeudarse donde las tasas son bajas para invertir donde son altas)."
+     },
+     {
+      "name": "Peso colombiano",
+      "reason": "Deutsche Bank proyecta que el dólar en Colombia pase de 3.450 pesos a 3.900 pesos en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Diferencia entre las tasas de los bonos del Tesoro de Estados Unidos a 2 y a 10 años, hoy a 15 puntos básicos (0,15 puntos) de volverse negativa",
+      "note": "Revisar las tasas del Tesoro que se publican a diario; los estrategas siguen esta diferencia como señal de cuándo podría debilitarse el dólar."
+     },
+     {
+      "text": "Dólar en Colombia frente a la proyección de Deutsche Bank de 3.450 pesos a finales de 2026",
+      "note": "Comparar la tasa de cambio oficial de cierre del año con 3.450 pesos."
+     },
+     {
+      "text": "Próximas cifras de inflación en Estados Unidos frente a la meta de 2 % de la Fed, tras una inflación anual de 3,7 % en noviembre",
+      "note": "Revisar el reporte mensual de precios al consumidor de Estados Unidos; Goldman Sachs dice que habría más alzas si la inflación no mejora."
+     }
+    ],
+    "unknowns": [
+     "¿Hará la Fed los dos o tres aumentos adicionales que proyectó para 2027?",
+     "¿Cuándo empezarán a bajar las tasas de corto plazo en Estados Unidos y a debilitarse el dólar?",
+     "¿Un acuerdo con Irán o precios de energía más bajos acelerarían la caída del dólar, como plantea Ebury?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
    "title": "The Fed raised its main interest rate by a quarter point to a range of 4% to 4.25%",
    "category": "Central banks",
@@ -4446,104 +4572,9 @@
      "Si Comercio incluirá a Megaspeed en una lista negra."
     ]
    }
-  },
-  {
-   "id": "2026-11-19-promigas-net-profit-falls-24-to-cop-674-672-mill",
-   "title": "Promigas' net profit falls 24% to COP 674,672 million through September 2026",
-   "category": "Earnings",
-   "region": "Colombia",
-   "eventDate": "2026-11-19",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/utilidad-promigas-redujo-septiembre-2026/"
-   },
-   "summary": "Promigas, a subsidiary of Corficolombiana (Grupo Aval), reported net profit of COP 674,672 million through September 2026, down 24% from the same period a year earlier. Consolidated revenue was COP 5.46 trillion, slightly below COP 5.47 trillion in 2025, and consolidated Ebitda was COP 1.81 trillion. Gas infrastructure accounted for 73% of Ebitda and low-emission businesses for 27%. The company reported about 184,000 new natural gas customers and a transported volume averaging 611 Mpcd, 25% above the third quarter of 2025.",
-   "actors": [
-    {
-     "name": "Promigas",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Net profit fell 24% while revenue was nearly flat and Ebitda was described by the company as stable."
-    },
-    {
-     "name": "Corficolombiana",
-     "ticker": "CORFICOLCF",
-     "impact": "undetermined",
-     "reason": "As Promigas' parent it consolidates the results, but the source does not say how the lower profit affects it."
-    },
-    {
-     "name": "Krelo (renewable energy business)",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "The company said the Aurora solar and battery park and the Wimke financing allowed it to reach its 2026 goals early."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Promigas' next quarterly or full-year 2026 results, to see whether net profit keeps falling against 2025",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the company's results release and press coverage."
-    },
-    {
-     "text": "Progress of the 101 MW Wimke solar project in Colombia after its financing and start order",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review company announcements on project milestones."
-    }
-   ],
-   "unknowns": [
-    "What explains the 24% drop in net profit while Ebitda is described as stable?",
-    "How did the hybrid bond issue and debt prepayment affect financial expenses in the period?",
-    "What was the net profit figure for the same period of 2025?"
-   ],
-   "tags": [
-    "Promigas",
-    "Corficolombiana",
-    "Grupo Aval",
-    "natural gas",
-    "Krelo",
-    "results"
-   ],
-   "es": {
-    "title": "Utilidad neta de Promigas cae 24 % a $674.672 millones a septiembre de 2026",
-    "summary": "Promigas, filial de Corficolombiana (Grupo Aval), reportó una utilidad neta de $674.672 millones a septiembre de 2026, con una caída de 24 % frente al mismo periodo del año anterior. Los ingresos consolidados fueron de $5,46 billones, ligeramente inferiores a los $5,47 billones de 2025, y el Ebitda consolidado alcanzó $1,81 billones. La infraestructura de gas representó el 73 % del Ebitda y los negocios de bajas emisiones el 27 %. La compañía reportó cerca de 184.000 nuevos clientes de gas natural y un volumen transportado promedio de 611 Mpcd, 25 % superior al del tercer trimestre de 2025.",
-    "actors": [
-     {
-      "name": "Promigas",
-      "reason": "La utilidad neta cayó 24 % mientras los ingresos se mantuvieron casi planos y la compañía describió el Ebitda como estable."
-     },
-     {
-      "name": "Corficolombiana",
-      "reason": "Como matriz de Promigas consolida los resultados, pero la fuente no indica cómo le afecta la menor utilidad."
-     },
-     {
-      "name": "Krelo (negocio de energías renovables)",
-      "reason": "La compañía dijo que el parque Aurora con baterías y el financiamiento de Wimke permitieron alcanzar anticipadamente las metas de 2026."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Próximos resultados trimestrales o del año completo 2026 de Promigas, para ver si la utilidad neta sigue cayendo frente a 2025",
-      "note": "Revisar el reporte de resultados de la compañía y la cobertura de prensa."
-     },
-     {
-      "text": "Avance del proyecto solar Wimke de 101 MW en Colombia tras su financiamiento y orden de inicio",
-      "note": "Revisar los anuncios de la compañía sobre hitos del proyecto."
-     }
-    ],
-    "unknowns": [
-     "¿Qué explica la caída de 24 % en la utilidad neta si el Ebitda se describe como estable?",
-     "¿Cómo afectaron la emisión de bonos híbridos y el prepago de deuda los gastos financieros del periodo?",
-     "¿Cuál fue la utilidad neta del mismo periodo de 2025?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-10T05:55:54.256219+00:00",
+ "updatedAt": "2026-12-10T23:45:08.686550+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4561,28 +4592,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-19-promigas-net-profit-falls-24-to-cop-674-672-mill": {
-   "tease": "Net profit fell 24% to COP 674,672 million, while revenue was almost flat at COP 5.46 trillion and Ebitda reached COP 1.81 trillion. So the weakness appears below operating earnings, though the source does not say where. Operations look steady: transported volume averaged 611 Mpcd, 25% above the third quarter of 2025.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the gap comes from financial costs linked to the June US$920 million hybrid bond and the debt prepayment, then the profit pressure tends to be temporary and may ease as the longer term and lower average cost take hold. If it comes from other items, the decline could persist. The source does not say which applies."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "es": {
-    "tease": "La utilidad neta cayó 24 % a $674.672 millones, mientras los ingresos se mantuvieron casi planos en $5,46 billones y el Ebitda llegó a $1,81 billones. La debilidad parece estar por debajo de la utilidad operativa, aunque la fuente no dice dónde. La operación luce estable: el volumen transportado promedió 611 Mpcd, 25 % más que en el tercer trimestre de 2025.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la diferencia viene de costos financieros ligados a los bonos híbridos de US$920 millones de junio y al prepago de deuda, la presión sobre la utilidad tiende a ser temporal y podría ceder a medida que se note el mayor plazo y el menor costo promedio. Si viene de otros rubros, la caída podría persistir. La fuente no aclara cuál aplica."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-23-bessent-softens-opposition-to-huang-s-return-at-": {
    "tease": "Nvidia's board brought Jensen Huang back as CEO after President Trump pushed, and Treasury Secretary Bessent dropped his Nov. 15 call to look outside the company. The CNBC analysis reads this as Commerce Secretary Lutnick winning the argument and Trump setting a limit on how hard officials can press on China. The national security question remains unresolved.",
    "first": {
@@ -5598,6 +5607,37 @@
     "first": {
      "h": "Escenarios",
      "p": "Si la inflación sigue alta por los aranceles y la demanda fuerte, las alzas tienden a continuar, y los inversionistas ya esperan una o dos más en 2027. Si la inflación básica cede, la Fed podría tener espacio para frenar. El pasado es mixto: el S&P 500 estaba más alto 20 días de bolsa después en 23 de 41 alzas anteriores, algo que puede ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an": {
+   "tease": "The Fed raised its rate by 0.25 percentage points to a range of 4% to 4.25%, with a unanimous vote. It signaled two more increases in 2027. Annual US inflation was 3.7% in November, well above the 2% goal. Higher US rates tend to support the dollar. The Bloomberg Dollar Spot Index rose 0.25% to 1,255.64 points.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If US inflation stays high, Goldman Sachs says more hikes are possible, and the dollar tends to stay firm. If short-term US rates start to fall, which ING places in the second quarter of 2027 at the earliest, the dollar tends to weaken. Past hikes are a mixed guide: 20 trading days later the S&P 500 was up in 23 of 41 cases, which could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    }
+   ],
+   "checked": 17,
+   "es": {
+    "tease": "La Fed subió su tasa en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %, por votación unánime. Anticipó otros dos aumentos en 2027. La inflación anual en Estados Unidos fue de 3,7 % en noviembre, muy por encima de la meta de 2 %. Tasas más altas suelen apoyar al dólar. El Bloomberg Dollar Spot Index subió 0,25 %, hasta 1.255,64 puntos.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la inflación en Estados Unidos sigue alta, Goldman Sachs dice que habría más alzas, y el dólar tiende a mantenerse firme. Si las tasas de corto plazo empiezan a bajar, algo que ING ve en el segundo trimestre de 2027 como pronto, el dólar tiende a debilitarse. El pasado da una guía mixta: 20 días de bolsa después de las alzas, el S&P 500 subió en 23 de 41 casos, y eso podría ser azar."
     },
     "parts": [
      "Quién lo siente primero",

@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-10T05:52:51.095611+00:00",
+ "generatedAt": "2026-12-10T23:39:13.780780+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
-  "US Bureau of Labor Statistics": "1 via api.bls.gov (The Employment Situation: November 2026 (BLS data))",
-  "Federal Reserve": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Energy Information Administration": "3 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-10 02:11:30)",
-  "Portafolio": "10 (first date: 2026-12-09T20:50:19-05:00)",
-  "La República": "60 (first date: Thu, 10 Dec 2026 05:04:38 +0000)",
-  "Bloomberg Línea": "22 (first date: Wed, 09 Dec 2026 21:09:44 +0000)",
-  "Bloomberg Línea (economía)": "18 (first date: Wed, 09 Dec 2026 18:17:43 +0000)",
-  "Semana (economía)": "33 (first date: Thu, 10 Dec 2026 01:08:59 +0000)",
-  "El Colombiano (negocios)": "23 (first date: Thu, 10 Dec 2026 01:19:43 GMT)",
+  "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "3 (first date: Thu, 10 Dec 2026 16:45:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-10 23:35:55)",
+  "Portafolio": "10 (first date: 2026-12-10T17:12:29-05:00)",
+  "La República": "60 (first date: Thu, 10 Dec 2026 23:11:06 +0000)",
+  "Bloomberg Línea": "19 (first date: Thu, 10 Dec 2026 21:07:41 +0000)",
+  "Bloomberg Línea (economía)": "16 (first date: Fri, 04 Dec 2026 12:46:51 +0000)",
+  "Semana (economía)": "53 (first date: Thu, 10 Dec 2026 23:34:06 +0000)",
+  "El Colombiano (negocios)": "35 (first date: Thu, 10 Dec 2026 22:06:05 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "1 (first date: Tue, 08 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "4 (first date: Tue, 08 Dec 2026 09:06:33 -0500)",
-  "US Census Bureau (economic indicators)": "4 (first date: Wed, 09 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "8 (first date: Wed, 09 Dec 2026 22:59:12 GMT)",
-  "CNBC Finance": "7 (first date: Wed, 09 Dec 2026 22:10:57 GMT)",
-  "NPR Business": "10 (first date: Wed, 09 Dec 2026 14:05:41 -0500)",
-  "NPR Economy": "5 (first date: Wed, 09 Dec 2026 14:05:41 -0500)",
-  "PBS NewsHour (economy)": "9 (first date: Wed, 09 Dec 2026 18:55:22 -0500)",
-  "CBS MoneyWatch": "24 (first date: Wed, 09 Dec 2026 23:23:52 -0500)",
-  "The Guardian (US business)": "10 (first date: Wed, 09 Dec 2026 11:06:49 GMT)"
+  "US Bureau of Economic Analysis": "2 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "3 (first date: Thu, 10 Dec 2026 09:57:00 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Thu, 10 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "12 (first date: Thu, 10 Dec 2026 19:51:51 GMT)",
+  "CNBC Finance": "9 (first date: Thu, 10 Dec 2026 21:12:47 GMT)",
+  "NPR Business": "10 (first date: Thu, 10 Dec 2026 08:40:28 -0500)",
+  "NPR Economy": "8 (first date: Thu, 10 Dec 2026 08:40:28 -0500)",
+  "PBS NewsHour (economy)": "9 (first date: Thu, 10 Dec 2026 12:57:58 -0500)",
+  "CBS MoneyWatch": "25 (first date: Thu, 10 Dec 2026 18:05:52 -0500)",
+  "The Guardian (US business)": "8 (first date: Thu, 10 Dec 2026 22:02:47 GMT)"
  },
  "briefs": [
   {
@@ -1820,6 +1820,832 @@
      "¿Comprarán los inversionistas locales suficientes acciones de Parex como para cambiar su comportamiento en bolsa?"
     ]
    }
+  },
+  {
+   "id": "2026-12-10-us-inflation-was-3-7-in-november-and-stocks-fell",
+   "title": "US inflation was 3.7% in November and stocks fell about 3% on Thursday",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+   },
+   "summary": "US consumer prices rose 3.7% in November from a year earlier, and core inflation, which leaves out food and energy, was 2.9%. Prices fell 0.1% from October as gasoline dropped 8.6%, but grocery prices rose 3.1% over the year. The S&P 500 fell 2.9%, the Dow fell 3.1% (more than 1,500 points) and the Nasdaq fell 3.03%. The Guardian says investors were worried by news that Nscale, a datacenter builder backed by Nvidia, halted work at a US site for Anthropic over financing trouble, and by the Fed's rate hike the day before.",
+   "actors": [
+    {
+     "name": "Homebuyers and mortgage borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The 30-year mortgage rate is 7.21%, about a percentage point above a year ago, and sales of existing homes fell to a 16-year low in November."
+    },
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices have risen faster than wages for eight months in a row, and groceries rose 3.1% over the year."
+    },
+    {
+     "name": "Nscale and AI datacenter builders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Nscale stopped work at a US site for Anthropic, citing trouble with financing, which added to worries about AI spending."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised rates a quarter point to fight inflation, but its officials expect inflation to reach its 2% target only by the end of 2029."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed raises rates again next year, as it signaled it could",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statements after its next meetings."
+    },
+    {
+     "text": "Whether the 30-year mortgage rate stays above 7%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare weekly mortgage rate surveys with the 7.21% reported here."
+    },
+    {
+     "text": "Whether Nscale resumes work at the Anthropic site",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for company or Anthropic statements on financing."
+    }
+   ],
+   "unknowns": [
+    "When inflation will come down to the Fed's 2% target.",
+    "How the financing problems at Nscale affect other AI datacenter projects.",
+    "Whether the stock market drop continues beyond one day."
+   ],
+   "tags": [
+    "US inflation",
+    "Fed",
+    "Stocks",
+    "Mortgages",
+    "AI spending"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "Mortgage rates",
+      "es": "Tasas de hipotecas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher Fed rates tend to push mortgage rates up, which makes buying a home costlier.",
+      "why_es": "Una tasa más alta de la Fed suele subir las tasas de las hipotecas y encarece comprar vivienda."
+     },
+     {
+      "en": "What a savings account pays",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Banks tend to pay savers more when the Fed's rate goes up.",
+      "why_es": "Los bancos suelen pagar más a los ahorradores cuando sube la tasa de la Fed."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher interest rates tend to cool spending and slow the rise in prices over time.",
+      "why_es": "Tasas de interés más altas suelen enfriar el gasto y frenar el alza de los precios con el tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación en EE. UU. fue 3,7 % en noviembre y las acciones cayeron cerca de 3 % el jueves",
+    "summary": "Los precios al consumidor en EE. UU. subieron 3,7 % en noviembre frente al año anterior, y la inflación subyacente, que deja por fuera alimentos y energía, fue 2,9 %. Los precios bajaron 0,1 % frente a octubre porque la gasolina cayó 8,6 %, pero los alimentos del supermercado subieron 3,1 % en el año. El S&P 500 cayó 2,9 %, el Dow cayó 3,1 % (más de 1.500 puntos) y el Nasdaq cayó 3,03 %. Según The Guardian, los inversionistas se preocuparon por la noticia de que Nscale, constructora de centros de datos respaldada por Nvidia, frenó obras en un sitio de EE. UU. para Anthropic por problemas de financiación, y por el alza de tasas de la Fed del día anterior.",
+    "actors": [
+     {
+      "name": "Compradores de vivienda y deudores de hipotecas",
+      "reason": "La tasa de la hipoteca a 30 años está en 7,21 %, cerca de un punto porcentual más que hace un año, y las ventas de vivienda usada cayeron a su nivel más bajo en 16 años en noviembre."
+     },
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Los precios llevan ocho meses seguidos subiendo más rápido que los salarios, y los alimentos del supermercado subieron 3,1 % en el año."
+     },
+     {
+      "name": "Nscale y constructoras de centros de datos para IA",
+      "reason": "Nscale detuvo obras en un sitio de EE. UU. para Anthropic por problemas de financiación, lo que sumó dudas sobre el gasto en inteligencia artificial."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "Subió su tasa un cuarto de punto para frenar la inflación, pero sus funcionarios esperan llegar a la meta de 2 % solo a finales de 2029."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed vuelve a subir tasas el próximo año, como dijo que podría hacer",
+      "note": "Revisar los comunicados de la Fed tras sus próximas reuniones."
+     },
+     {
+      "text": "Si la tasa de la hipoteca a 30 años se mantiene por encima de 7 %",
+      "note": "Comparar las encuestas semanales de tasas hipotecarias con el 7,21 % de esta nota."
+     },
+     {
+      "text": "Si Nscale reanuda las obras en el sitio de Anthropic",
+      "note": "Buscar comunicados de la empresa o de Anthropic sobre la financiación."
+     }
+    ],
+    "unknowns": [
+     "Cuándo bajará la inflación hasta la meta de 2 % de la Fed.",
+     "Cómo afectan los problemas de financiación de Nscale a otros proyectos de centros de datos para IA.",
+     "Si la caída de las acciones continúa más allá de un día."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
+   "title": "The Fed raised its interest rate to 4% to 4.25% and the dollar gained ground",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/el-dolar-gana-fuerza-con-las-alzas-de-tasas-de-la-fed-pero-su-rumbo-puede-cambiar-en-2027/"
+   },
+   "summary": "The Fed raised its benchmark rate by 0.25 percentage points to a range of 4% to 4.25%, with a unanimous vote. It signaled two more increases in 2027, and eight of its officials projected three more. The Bloomberg Dollar Spot Index, which measures the dollar against a basket of currencies, rose 0.25% to 1,255.64 points on Thursday. Deutsche Bank expects the dollar in Colombia to go from 3,450 pesos at the end of 2026 to 3,900 pesos in 2027, while ING says the dollar tends to weaken once short-term US rates start to fall, which it places in the second quarter of 2027 at the earliest.",
+   "actors": [
+    {
+     "name": "US dollar",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "ING says high real interest rates in the US (rates after inflation) should keep supporting the dollar in the coming months."
+    },
+    {
+     "name": "Latin American currencies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Bloomberg Línea says more US rate increases make life harder for these currencies and cut the appeal of carry trades (borrowing where rates are low to invest where they are high)."
+    },
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Deutsche Bank projects the dollar in Colombia rising from 3,450 pesos to 3,900 pesos in 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Gap between 2-year and 10-year US Treasury bond rates, now 15 basis points (0.15 points) from turning negative",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Treasury rates published daily; strategists watch this gap as a sign of when the dollar could weaken."
+    },
+    {
+     "text": "Dollar in Colombia against Deutsche Bank's projection of 3,450 pesos at the end of 2026",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official closing exchange rate for the year with 3,450 pesos."
+    },
+    {
+     "text": "Next US inflation readings against the Fed's 2% goal, after annual inflation of 3.7% in November",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the monthly US consumer price report; Goldman Sachs says more increases are possible if inflation does not improve."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed deliver the two or three further increases it projected for 2027?",
+    "When will short-term US rates start to fall and the dollar weaken?",
+    "Will an agreement with Iran or lower energy prices speed up a dollar decline, as Ebury suggests?"
+   ],
+   "tags": [
+    "Fed",
+    "dollar",
+    "interest rates",
+    "US inflation",
+    "Latin America",
+    "2027 outlook"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When US rates rise, investors tend to buy more dollars, which tends to push the dollar up against the peso.",
+      "why_es": "Cuando suben las tasas en Estados Unidos, los inversionistas suelen comprar más dólares, y eso suele empujar el dólar al alza frente al peso."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A more expensive dollar tends to raise what importers pay, and that tends to reach store prices.",
+      "why_es": "Un dólar más caro suele subir lo que pagan los importadores, y eso suele llegar a los precios en las tiendas."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés a un rango de 4 % a 4,25 % y el dólar ganó terreno",
+    "summary": "La Fed subió su tasa de referencia en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %, por votación unánime. Anticipó otros dos aumentos en 2027, y ocho de sus funcionarios proyectaron tres más. El Bloomberg Dollar Spot Index, que mide el dólar frente a una canasta de monedas, subió 0,25 % el jueves, hasta 1.255,64 puntos. Deutsche Bank espera que el dólar en Colombia pase de 3.450 pesos a finales de 2026 a 3.900 pesos en 2027. ING dice que el dólar suele debilitarse cuando empiezan a bajar las tasas de corto plazo en Estados Unidos, algo que ve en el segundo trimestre de 2027 como pronto.",
+    "actors": [
+     {
+      "name": "Dólar estadounidense",
+      "reason": "ING dice que las tasas reales altas en Estados Unidos (las tasas descontada la inflación) deberían seguir apoyando al dólar en los próximos meses."
+     },
+     {
+      "name": "Monedas de América Latina",
+      "reason": "Bloomberg Línea señala que más alzas en Estados Unidos complican a estas monedas y le quitan atractivo al carry trade (endeudarse donde las tasas son bajas para invertir donde son altas)."
+     },
+     {
+      "name": "Peso colombiano",
+      "reason": "Deutsche Bank proyecta que el dólar en Colombia pase de 3.450 pesos a 3.900 pesos en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Diferencia entre las tasas de los bonos del Tesoro de Estados Unidos a 2 y a 10 años, hoy a 15 puntos básicos (0,15 puntos) de volverse negativa",
+      "note": "Revisar las tasas del Tesoro que se publican a diario; los estrategas siguen esta diferencia como señal de cuándo podría debilitarse el dólar."
+     },
+     {
+      "text": "Dólar en Colombia frente a la proyección de Deutsche Bank de 3.450 pesos a finales de 2026",
+      "note": "Comparar la tasa de cambio oficial de cierre del año con 3.450 pesos."
+     },
+     {
+      "text": "Próximas cifras de inflación en Estados Unidos frente a la meta de 2 % de la Fed, tras una inflación anual de 3,7 % en noviembre",
+      "note": "Revisar el reporte mensual de precios al consumidor de Estados Unidos; Goldman Sachs dice que habría más alzas si la inflación no mejora."
+     }
+    ],
+    "unknowns": [
+     "¿Hará la Fed los dos o tres aumentos adicionales que proyectó para 2027?",
+     "¿Cuándo empezarán a bajar las tasas de corto plazo en Estados Unidos y a debilitarse el dólar?",
+     "¿Un acuerdo con Irán o precios de energía más bajos acelerarían la caída del dólar, como plantea Ebury?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-the-dollar-opened-at-3-510-pesos-in-colombia-aft",
+   "title": "The dollar opened at 3,510 pesos in Colombia after the Fed raised its interest rate",
+   "category": "Central banks",
+   "region": "Colombia / US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-precio-fed-incertidumbre-fiscal-HA44666670"
+   },
+   "summary": "The dollar opened Thursday at 3,510 pesos in Colombia, 23.63 pesos above the official reference rate of the day (the TRM), which was 3,486.37 pesos. The Fed raised its main interest rate by a quarter of a percentage point, to a range of 4% to 4.25%. According to Reuters, as quoted by the outlet, the dollar was near its highest level in 21 months. Local worries also weigh: changes in Congress cut the money the Ley de Rescate Económico was expected to raise, which raises doubts about the government's ability to reduce the deficit.",
+   "actors": [
+    {
+     "name": "US dollar",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The Fed's rate hike and signals of more increases in 2027 strengthened the currency, according to the outlet."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Changes in Congress cut the expected revenue from the Ley de Rescate Económico, which raises doubts about funding and the deficit."
+    },
+    {
+     "name": "Investors in Colombian assets",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They face a stronger dollar and fiscal worries, and they are waiting for US inflation data and the next steps in the legislative process."
+    }
+   ],
+   "watch": [
+    {
+     "text": "US inflation data due after the Fed decision, which could reinforce expectations of more rate increases in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the release with market expectations and the dollar's reaction in Colombia."
+    },
+    {
+     "text": "Next steps of the Ley de Rescate Económico in Congress and any government alternatives to replace the lost revenue",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional records and Finance Ministry statements."
+    },
+    {
+     "text": "Whether the TRM stays above 3,500 pesos in the coming sessions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published daily by the financial regulator."
+    }
+   ],
+   "unknowns": [
+    "How much additional revenue the government will find to replace what the law no longer contemplates.",
+    "What US inflation data will show and how it will change expectations for Fed rates.",
+    "Whether the dollar's move in Colombia lasts or fades in the following sessions."
+   ],
+   "tags": [
+    "dólar",
+    "Fed",
+    "TRM",
+    "Colombia",
+    "déficit fiscal",
+    "tasas de interés"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "When the Fed raises rates, the dollar tends to strengthen against currencies like the peso, which helps those who earn in dollars and hurts those who owe or buy in dollars.",
+      "why_es": "Cuando la Fed sube tasas, el dólar suele fortalecerse frente a monedas como el peso, lo que ayuda a quien recibe dólares y afecta a quien debe o compra en dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A more expensive dollar tends to make imported goods and inputs cost more in pesos.",
+      "why_es": "Un dólar más caro suele encarecer en pesos los productos y los insumos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió en 3.510 pesos en Colombia tras la subida de tasas de la Fed",
+    "summary": "El dólar abrió el jueves en 3.510 pesos en Colombia, 23,63 pesos por encima de la tasa de referencia oficial del día (la TRM), que fue de 3.486,37 pesos. La Fed subió su tasa principal en un cuarto de punto porcentual, hasta un rango de 4 % a 4,25 %. Según Reuters, citado por el medio, el dólar estaba cerca de su nivel más alto en 21 meses. También pesan las dudas locales: los cambios en el Congreso redujeron lo que se esperaba recaudar con la Ley de Rescate Económico, y eso genera dudas sobre la capacidad del Gobierno para bajar el déficit.",
+    "actors": [
+     {
+      "name": "Dólar estadounidense",
+      "reason": "El alza de tasas de la Fed y las señales de más aumentos en 2027 fortalecieron la moneda, según el medio."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Los cambios en el Congreso redujeron el recaudo esperado de la Ley de Rescate Económico, lo que genera dudas sobre la financiación y el déficit."
+     },
+     {
+      "name": "Inversionistas en activos colombianos",
+      "reason": "Enfrentan un dólar más fuerte y preocupaciones fiscales, y esperan los datos de inflación de Estados Unidos y los siguientes pasos del trámite legislativo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Datos de inflación de Estados Unidos tras la decisión de la Fed, que podrían reforzar las expectativas de más alzas de tasas en 2027",
+      "note": "Comparar la cifra con lo que esperaba el mercado y ver la reacción del dólar en Colombia."
+     },
+     {
+      "text": "Siguientes pasos de la Ley de Rescate Económico en el Congreso y alternativas del Gobierno para reemplazar los recursos perdidos",
+      "note": "Revisar las actas del Congreso y los comunicados del Ministerio de Hacienda."
+     },
+     {
+      "text": "Si la TRM se mantiene por encima de 3.500 pesos en las próximas sesiones",
+      "note": "Consultar la TRM que publica a diario la Superintendencia Financiera."
+     }
+    ],
+    "unknowns": [
+     "Cuántos recursos adicionales conseguirá el Gobierno para reemplazar lo que la ley ya no contempla.",
+     "Qué mostrarán los datos de inflación de Estados Unidos y cómo cambiarán las expectativas sobre las tasas de la Fed.",
+     "Si el movimiento del dólar en Colombia se mantiene o se diluye en las siguientes sesiones."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-banco-de-bogot-a-15-minimum-wage-rise-would-cost",
+   "title": "Banco de Bogotá: a 15% minimum wage rise would cost the state 3 trillion pesos more in 2027",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/salario-minimo-alza-del-15-abriria-un-costo-fiscal-adicional-de-3-billones-para-colombia-durante-508065"
+   },
+   "summary": "The economic research team at Banco de Bogotá estimates that a 15% minimum wage rise for 2027, instead of the 8.5% it considers more suitable, would cost the state about 3 trillion pesos more. Most of the extra cost, about 1.8 trillion pesos, would go to the roughly 1.23 million Colpensiones pensioners who receive a minimum-wage pension. The rest comes from lifetime annuities (about 200 billion pesos), public payroll (290 billion pesos) and lower corporate income tax revenue (about 760 billion pesos). The bank says the 2027 budget assumes year-end inflation of 4.4% and does not include a 15% rise.",
+   "actors": [
+    {
+     "name": "Colombian central government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "It would pay more in pensions and public salaries and collect less corporate income tax, while it is trying to tighten public finances."
+    },
+    {
+     "name": "Colpensiones pensioners on a minimum-wage pension",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their monthly pension is tied to the minimum wage, so a bigger rise means a bigger payment."
+    },
+    {
+     "name": "Companies that pay minimum-wage salaries",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher labor costs would cut their profits, according to the method used by the fiscal rule committee (CARF)."
+    },
+    {
+     "name": "Public employees on the minimum wage",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "About 191,000 of them earn the minimum and would get a larger raise, costing 290 billion pesos more."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Official decision on the 2027 minimum wage increase, and whether it nears 15% or 8.5%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the government decree or announcement of the 2027 minimum wage."
+    },
+    {
+     "text": "Whether the government proposes budget additions or transfers for 2027 to cover higher wage-linked spending",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Finance Ministry statements and budget documents."
+    },
+    {
+     "text": "Progress of the Ley de Rescate Económico, the bill meant to strengthen public finances",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional and government reports on the bill."
+    }
+   ],
+   "unknowns": [
+    "What increase will the government actually set for 2027?",
+    "How large would the extra cost be at rises between 8.5% and 15%?",
+    "How much would the government cover with budget changes versus new revenue?"
+   ],
+   "tags": [
+    "minimum wage",
+    "fiscal cost",
+    "Colpensiones",
+    "2027 budget",
+    "Banco de Bogotá"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay for minimum-wage jobs",
+      "es": "El pago de los empleos con salario mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a larger minimum wage rise tends to raise pay and pensions tied to the minimum.",
+      "why_es": "Si pasa, un alza mayor del salario mínimo suele subir los sueldos y las pensiones atados al mínimo."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a big wage rise tends to push business costs and prices up faster.",
+      "why_es": "Si pasa, un alza grande del salario suele empujar más rápido los costos de las empresas y los precios."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, faster inflation tends to keep interest rates higher for longer.",
+      "why_es": "Si pasa, una inflación más alta suele mantener las tasas de interés altas por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Banco de Bogotá: subir el salario mínimo 15 % costaría al Estado 3 billones de pesos más en 2027",
+    "summary": "El equipo de Investigaciones Económicas del Banco de Bogotá calcula que un alza del salario mínimo de 15 % para 2027, en vez del 8,5 % que considera más conveniente, costaría al Estado cerca de 3 billones de pesos más. La mayor parte, unos 1,8 billones de pesos, iría a los cerca de 1,23 millones de pensionados de Colpensiones que reciben una mesada de un salario mínimo. El resto viene de las rentas vitalicias (unos 200.000 millones de pesos), la nómina pública (290.000 millones de pesos) y un menor recaudo del impuesto de renta de las empresas (cerca de 760.000 millones de pesos). El banco dice que el presupuesto de 2027 supone una inflación de cierre de 4,4 % y no incluye un alza de 15 %.",
+    "actors": [
+     {
+      "name": "Gobierno central de Colombia",
+      "reason": "Pagaría más en pensiones y salarios públicos y recaudaría menos impuesto de renta, mientras busca ordenar las finanzas públicas."
+     },
+     {
+      "name": "Pensionados de Colpensiones con mesada de un salario mínimo",
+      "reason": "Su mesada está atada al salario mínimo, así que un alza mayor les sube el pago."
+     },
+     {
+      "name": "Empresas que pagan salarios mínimos",
+      "reason": "Un mayor costo laboral reduciría sus utilidades, según la metodología del Comité Autónomo de la Regla Fiscal (CARF)."
+     },
+     {
+      "name": "Empleados públicos con salario mínimo",
+      "reason": "Unos 191.000 ganan el mínimo y recibirían un aumento mayor, que costaría 290.000 millones de pesos más."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión oficial sobre el aumento del salario mínimo de 2027 y si se acerca al 15 % o al 8,5 %",
+      "note": "Revisar el decreto o el anuncio del Gobierno sobre el salario mínimo de 2027."
+     },
+     {
+      "text": "Si el Gobierno propone adiciones o traslados presupuestales para 2027 que cubran el mayor gasto ligado al salario",
+      "note": "Revisar comunicados del Ministerio de Hacienda y documentos del presupuesto."
+     },
+     {
+      "text": "Avance de la Ley de Rescate Económico, el proyecto para fortalecer las finanzas públicas",
+      "note": "Revisar reportes del Congreso y del Gobierno sobre el proyecto."
+     }
+    ],
+    "unknowns": [
+     "¿Qué aumento fijará el Gobierno para 2027?",
+     "¿Cuánto costarían alzas intermedias entre 8,5 % y 15 %?",
+     "¿Cuánto cubriría el Gobierno con cambios al presupuesto y cuánto con nuevos ingresos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-us-consumer-prices-rose-3-7-in-november-from-a-y",
+   "title": "US consumer prices rose 3.7% in November from a year earlier, even as gas prices fell",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "NPR Business",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+   },
+   "summary": "The Labor Department said consumer prices in November were 3.7% higher than a year earlier. That is little changed from September. The government could not calculate the yearly rate for October because the shutdown stopped workers from checking prices that month. Prices fell slightly from October to November, led by gasoline, which AAA says dropped more than 50 cents a gallon in a month but is still 48 cents above its level before the US war with Iran. Groceries, rent and auto insurance rose, while used cars got cheaper.",
+   "actors": [
+    {
+     "name": "Drivers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Gasoline fell more than 50 cents a gallon in the last month, according to AAA, which eases some of the cost of getting around."
+    },
+    {
+     "name": "Households buying food, renting or insuring a car",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices for groceries, rent and auto insurance rose in November, so the overall cost of living is still climbing."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Prices are rising faster than the central bank would like, and it raised interest rates by a quarter percentage point this week to slow them."
+    },
+    {
+     "name": "Businesses that ship goods by truck or train",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Diesel has fallen in recent weeks but is still above its prewar level, and diesel costs can affect the price of transported goods."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether gasoline and diesel prices keep falling or rebound from current levels",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check AAA's average gasoline price and diesel price reports in coming weeks."
+    },
+    {
+     "text": "Next monthly consumer price report from the Labor Department, to see if yearly inflation moves away from 3.7%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the December figure, when published, with the November rate of 3.7%."
+    },
+    {
+     "text": "Whether the Fed raises interest rates again after this week's quarter point increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the Fed's next rate announcement and statement."
+    }
+   ],
+   "unknowns": [
+    "How much the missing October reading distorts the comparison with earlier months?",
+    "Will the warm winter keep heating oil and diesel prices low?",
+    "How much will this week's rate increase slow price growth?"
+   ],
+   "tags": [
+    "inflation",
+    "CPI",
+    "Fed",
+    "gasoline",
+    "cost of living",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and credit cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas de crédito."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lead banks to pay somewhat more on savings.",
+      "why_es": "Tasas más altas del banco central suelen llevar a los bancos a pagar algo más por los ahorros."
+     },
+     {
+      "en": "Gas at the pump",
+      "es": "La gasolina en la bomba",
+      "dir": -1,
+      "good": 1,
+      "why_en": "When oil-related prices ease, gasoline tends to get cheaper for drivers.",
+      "why_es": "Cuando bajan los precios ligados al petróleo, la gasolina suele abaratarse para los conductores."
+     }
+    ]
+   },
+   "es": {
+    "title": "En EE. UU. los precios subieron 3,7 % en noviembre frente a un año antes, aunque la gasolina bajó",
+    "summary": "El Departamento del Trabajo dijo que los precios al consumidor en noviembre fueron 3,7 % más altos que un año antes. Eso es casi igual a septiembre. El Gobierno no pudo calcular la tasa anual de octubre porque el cierre del Gobierno impidió revisar precios ese mes. Los precios bajaron un poco de octubre a noviembre, por la gasolina, que según AAA cayó más de 50 centavos de dólar por galón en un mes, pero sigue 48 centavos por encima de su nivel antes de la guerra de EE. UU. con Irán. Subieron los alimentos, el arriendo y el seguro del carro, y los carros usados se abarataron.",
+    "actors": [
+     {
+      "name": "Conductores",
+      "reason": "La gasolina bajó más de 50 centavos de dólar por galón en el último mes, según AAA, lo que alivia el costo de moverse."
+     },
+     {
+      "name": "Hogares que compran comida, pagan arriendo o aseguran un carro",
+      "reason": "Los precios de los alimentos, el arriendo y el seguro del carro subieron en noviembre, así que el costo de vida sigue en aumento."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "Los precios suben más rápido de lo que quisiera el banco central, que esta semana subió sus tasas de interés un cuarto de punto porcentual para frenarlos."
+     },
+     {
+      "name": "Empresas que mueven mercancía en camión o tren",
+      "reason": "El diésel bajó en las últimas semanas, pero sigue por encima de su nivel previo a la guerra, y su costo puede afectar el precio de los productos transportados."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si los precios de la gasolina y el diésel siguen bajando o vuelven a subir",
+      "note": "Revisar los reportes de AAA sobre el precio promedio de la gasolina y el diésel en las próximas semanas."
+     },
+     {
+      "text": "Próximo reporte mensual de precios al consumidor del Departamento del Trabajo, para ver si la inflación anual se aleja de 3,7 %",
+      "note": "Comparar la cifra de diciembre, cuando se publique, con la tasa de noviembre de 3,7 %."
+     },
+     {
+      "text": "Si la Fed vuelve a subir las tasas después del alza de un cuarto de punto de esta semana",
+      "note": "Leer el próximo anuncio y comunicado de tasas de la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto distorsiona la falta del dato de octubre la comparación con meses anteriores?",
+     "¿El invierno cálido mantendrá bajos los precios del diésel y del aceite para calefacción?",
+     "¿Cuánto frenará el alza de tasas de esta semana el aumento de los precios?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-implan-fewer-entry-level-jobs-from-artificial-in",
+   "title": "Implan: fewer entry-level jobs from artificial intelligence could cost US$11 billion a year",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+   },
+   "summary": "Implan, an economic analysis firm, estimates that fewer entry-level jobs in fields exposed to artificial intelligence could cut US GDP by about US$11 billion a year. It builds on a Census Bureau working paper that found employers in those fields hired 159,000 fewer workers aged 22 to 24 since ChatGPT launched in late 2022. Implan adds that about 79,500 other jobs disappeared because of the drop in activity and spending, and that the government could lose about US$2.5 billion in taxes a year. Some economists question whether artificial intelligence is the main cause and point to other factors such as remote work.",
+   "actors": [
+    {
+     "name": "Recent US college graduates",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The unemployment rate for graduates aged 22 to 27 was 5.2% in September, up from 4% in November 2022, and underemployment rose from 39% to 42.5%."
+    },
+    {
+     "name": "Service businesses such as restaurants and hair salons",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Implan says about one service job is lost for every two jobs lost in fields exposed to artificial intelligence, because those workers spend less."
+    },
+    {
+     "name": "US federal and local governments",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Implan estimates a loss of about US$2.5 billion a year in taxes as the tax base shrinks."
+    },
+    {
+     "name": "Young adults living with their parents",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Oxford Economics says they spend less on housing, food and transport but do not raise other spending, which cuts consumer spending by US$10 billion to US$15 billion a year."
+    }
+   ],
+   "watch": [
+    {
+     "text": "New York Fed data on unemployment and underemployment for recent graduates after the 5.2% and 42.5% readings",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the New York Fed's labor market page for recent college graduates at the next update."
+    },
+    {
+     "text": "Further Census Bureau or academic work separating artificial intelligence from other causes such as remote work",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for new papers or revisions that compare exposed and other industries."
+    },
+    {
+     "text": "Changes in how many young adults live with their parents and how much they spend",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare future consumer spending and household data with the 0.1% pullback Oxford Economics describes."
+    }
+   ],
+   "unknowns": [
+    "How much of the drop in hiring comes from artificial intelligence and how much from other factors such as remote work?",
+    "Will the effects on savings, family plans and big purchases show up later, as Alice Kassens fears?",
+    "How reliable is an estimate built on a single working paper?"
+   ],
+   "tags": [
+    "artificial intelligence",
+    "entry-level jobs",
+    "GDP",
+    "Implan",
+    "recent graduates",
+    "consumer spending"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs for young graduates",
+      "es": "Empleos para jóvenes recién graduados",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, fewer entry-level openings tends to mean longer job searches and lower starting pay for new graduates.",
+      "why_es": "Si pasa, menos vacantes de nivel inicial suele significar búsquedas de empleo más largas y salarios de entrada más bajos para los recién graduados."
+     },
+     {
+      "en": "Young adults' spending on cars and homes",
+      "es": "Gasto de los jóvenes en carros y vivienda",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, young people with less income and savings tend to delay big purchases.",
+      "why_es": "Si pasa, los jóvenes con menos ingresos y ahorros suelen aplazar las compras grandes."
+     }
+    ]
+   },
+   "es": {
+    "title": "Implan calcula que menos empleo joven por la inteligencia artificial costaría US$11.000 millones al año",
+    "summary": "Implan, una firma de análisis económico, calcula que menos empleos de nivel inicial en sectores expuestos a la inteligencia artificial podrían restar cerca de US$11.000 millones al año al PIB de Estados Unidos. Se basa en un documento de trabajo de la Oficina del Censo que encontró que esos sectores contrataron 159.000 trabajadores menos de 22 a 24 años desde que salió ChatGPT, a finales de 2022. Implan suma unos 79.500 empleos más perdidos por la caída de la actividad y del consumo, y dice que el gobierno podría perder cerca de US$2.500 millones al año en impuestos. Algunos economistas dudan de que la causa principal sea la inteligencia artificial y mencionan otros factores, como el trabajo remoto.",
+    "actors": [
+     {
+      "name": "Jóvenes recién graduados de universidad en EE. UU.",
+      "reason": "El desempleo de los graduados de 22 a 27 años fue de 5,2 % en septiembre, frente a 4 % en noviembre de 2022, y el subempleo subió de 39 % a 42,5 %."
+     },
+     {
+      "name": "Negocios de servicios como restaurantes y peluquerías",
+      "reason": "Implan dice que se pierde un empleo de servicios por cada dos empleos perdidos en sectores expuestos a la inteligencia artificial, porque esos trabajadores gastan menos."
+     },
+     {
+      "name": "Gobiernos federal y locales de EE. UU.",
+      "reason": "Implan calcula una pérdida de cerca de US$2.500 millones al año en impuestos porque la base de contribuyentes se reduce."
+     },
+     {
+      "name": "Jóvenes que viven con sus padres",
+      "reason": "Oxford Economics dice que gastan menos en vivienda, comida y transporte, pero no aumentan otros gastos, lo que recorta el consumo entre US$10.000 millones y US$15.000 millones al año."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Datos de la Fed de Nueva York sobre desempleo y subempleo de recién graduados, tras las cifras de 5,2 % y 42,5 %",
+      "note": "Revisar la página de mercado laboral de recién graduados de la Fed de Nueva York en la próxima actualización."
+     },
+     {
+      "text": "Nuevos trabajos de la Oficina del Censo o de académicos que separen la inteligencia artificial de otras causas, como el trabajo remoto",
+      "note": "Buscar documentos nuevos o revisiones que comparen los sectores expuestos con los demás."
+     },
+     {
+      "text": "Cambios en cuántos jóvenes viven con sus padres y cuánto gastan",
+      "note": "Comparar el consumo y los datos de hogares con la caída de 0,1 % que describe Oxford Economics."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de la caída en las contrataciones se debe a la inteligencia artificial y cuánto a otros factores, como el trabajo remoto?",
+     "¿Se verán más adelante los efectos en ahorro, planes de familia y compras grandes, como teme Alice Kassens?",
+     "¿Qué tan confiable es un cálculo que se apoya en un solo documento de trabajo?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -1846,29 +2672,39 @@
   }
  ],
  "candidates": {
-  "from_feeds": 306,
-  "after_filter": 75,
+  "from_feeds": 341,
+  "after_filter": 110,
   "sample": [
-   "Here's how the Federal Reserve's latest rate hike could affect you",
-   "En febrero, Trump se reunió con Petro, hubo nuevos aranceles y se anunció emergencia econó",
-   "Diésel y salario mínimo: dos ‘papas calientes’ en las que el Gobierno parece no estar disp",
-   "Parex proyecta elevar producción de petróleo para 2029 y alista fuerte inversión; ya se ne",
-   "FED sube tasas y presiona al alza las proyecciones del precio del dólar en Colombia",
-   "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-   "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
-   "Why the Fed increased interest rates despite Trump's protests"
+   "US stocks tumble amid fears over AI overspending and higher interest rates",
+   "El dólar gana fuerza con las alzas de tasas de la Fed, pero su rumbo puede cambiar en 2027",
+   "Dólar se dispara este jueves: divisa superó los $3.500",
+   "Salario mínimo: alza del 15% abriría un costo fiscal adicional de $3 billones para Colombi",
+   "Inflation stays high at 3.7% in November even as gas prices fall",
+   "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on ",
+   "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
   ],
   "dropped": {
-   "seen": 45,
-   "skip": 14,
-   "no_topic": 142,
-   "duplicate": 6
+   "seen": 47,
+   "skip": 7,
+   "no_topic": 145,
+   "duplicate": 18
   },
   "raw_sample": [
    [
     "A",
     1,
     "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Agencies issue final rules to modernize the regulatory capital framewo"
    ],
    [
     "A",
@@ -1884,43 +2720,53 @@
     "A",
     0,
     "In-state refineries supply most of the transportation fuels consumed i"
-   ],
-   [
-    "A",
-    0,
-    "Without any operating refineries, Arizona's fuel market depends on int"
-   ],
-   [
-    "A",
-    0,
-    "Pacific Northwest refineries supply transportation fuel across the Wes"
    ]
   ]
  },
  "this_run": [
-  "PBS NewsHour (economy) | Here's how the Federal Reserve's latest rate hike could affect you",
-  "La República | En febrero, Trump se reunió con Petro, hubo nuevos aranceles y se anunció emergencia econó",
-  "Semana (economía) | Diésel y salario mínimo: dos ‘papas calientes’ en las que el Gobierno parece no estar disp",
-  "Valora Analitik | Parex proyecta elevar producción de petróleo para 2029 y alista fuerte inversión; ya se ne"
+  "The Guardian (US business) | US stocks tumble amid fears over AI overspending and higher interest rates",
+  "Bloomberg Línea | El dólar gana fuerza con las alzas de tasas de la Fed, pero su rumbo puede cambiar en 2027",
+  "El Colombiano (negocios) | Dólar se dispara este jueves: divisa superó los $3.500",
+  "Portafolio | Salario mínimo: alza del 15% abriría un costo fiscal adicional de $3 billones para Colombi",
+  "NPR Business | Inflation stays high at 3.7% in November even as gas prices fall",
+  "CNBC Economy | Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says"
  ],
  "duplicates_skipped": [
   {
-   "title": "Inflación en 6,62% le pone luces a alza del mínimo",
-   "url": "https://www.elcolombiano.com/negocios/inflacion-colombia-noviembre-2026-cuatro-meses-alza-que-significa-para-el-salario-minimo-HM44592476",
-   "duplicate_of": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Dólar en Colombia abre al alza en $3.502, con la mirada puesta en la decisión de tasas de la FED",
-   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-502-con-la-mirada-puesta-en-la-decision-de-tasas-de-la-fed/",
-   "duplicate_of": "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-",
+   "title": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "url": "https://www.elcolombiano.com/negocios/reserva-federal-sube-tasas-interes-estados-unidos-KF44637782",
+   "duplicate_of": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
    "why": "same distinctive figure"
   },
   {
    "title": "La Reserva Federal subió su tasa de interés a 4,25% para tratar de contener la inflación",
    "url": "https://www.larepublica.co/globoeconomia/reserva-federal-subio-su-tasa-de-interes-a-4-25-ante-presiones-inflacionarias-4543587",
-   "duplicate_of": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "duplicate_of": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
    "why": "same distinctive figure"
+  },
+  {
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "duplicate_of": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
+   "why": "same indicator and period (cpi m11)"
+  },
+  {
+   "title": "How the Fed's interest rate hike could affect consumer prices",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
+   "duplicate_of": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-510-tras-una-reserva-federal-mas-restrictiva-y-un-ipc-en-linea-con-lo-proyectado/",
+   "why": "same indicator and period (cpi same day)"
+  },
+  {
+   "title": "Dólar más caro: la moneda supera la barrera de los 3.500 pesos a la espera de las negociaciones del salario mínimo",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-supera-la-barrera-de-los-3500-pesos-a-la-espera-de-las-negociaciones-del-salario-minimo/202633/",
+   "duplicate_of": "Dólar se dispara este jueves: divisa superó los $3.500",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "U.S. inflation eased in November, new CPI data shows",
+   "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+   "duplicate_of": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
+   "why": "same indicator and period (cpi m11)"
   },
   {
    "title": "Citi proyecta bajonazo del dólar en Colombia a $3.200 en 2027; destaca ajuste fiscal con reforma tributaria",
@@ -1929,16 +2775,70 @@
    "why": "same distinctive figure"
   },
   {
-   "title": "Reserva Federal de EE. UU. sube tasas de interés a 4,25 % y anticipa nuevos incrementos en 2027",
-   "url": "https://www.valoraanalitik.com/reserva-federal-de-ee-uu-sube-tasas-de-interes-a-425-y-anticipa-nuevos-incrementos-en-2027/",
-   "duplicate_of": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "title": "Del 6,77% al 16%: así quedaría el salario mínimo en 2027 con propuestas de empresarios y sindicatos",
+   "url": "https://www.elcolombiano.com/negocios/salario-minimo-2027-propuestas-cut-empresarios-aumento-CO44684305",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/salario-minimo-2027-consejo-gremial-aumento-repaldo-OP44694857",
+   "why": "same distinctive figure (6.77)"
+  },
+  {
+   "title": "Gremios propusieron un aumento de 6,77% para el salario mínimo en 2027",
+   "url": "https://www.larepublica.co/economia/gremios-propusieron-un-aumento-de-6-77-para-el-salario-minimo-en-2027-4544144",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/salario-minimo-2027-consejo-gremial-aumento-repaldo-OP44694857",
+   "why": "same distinctive figure (6.77)"
+  },
+  {
+   "title": "Inflación de EE.UU. cerró noviembre en 3,7% pese a combustibles más baratos",
+   "url": "https://www.larepublica.co/globoeconomia/inflacion-de-ee-uu-cerro-noviembre-en-3-7-pese-a-combustibles-mas-baratos-4544046",
+   "duplicate_of": "Inflation stays high at 3.7% in November even as gas prices fall",
    "why": "same distinctive figure"
   },
   {
-   "title": "Reserva Federal ajusta la tasa de interés en 25 pbs. y cerrará 2026 en rango 4%-4,25%",
-   "url": "https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383",
-   "duplicate_of": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "title": "Salario mínimo 2027: Gremios y empresarios proponen aumento de 6,77% en Colombia",
+   "url": "https://www.elcolombiano.com/negocios/salario-minimo-2027-aumento-6-77-por-ciento-gremios-empresarios-IO44681238",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/salario-minimo-2027-consejo-gremial-aumento-repaldo-OP44694857",
+   "why": "same distinctive figure (6.77)"
+  },
+  {
+   "title": "Los ingresos tributarios de la Ocde alcanzan un máximo histórico de 34,2 % del PIB",
+   "url": "https://www.larepublica.co/globoeconomia/los-ingresos-tributarios-de-la-ocde-alcanzan-un-maximo-historico-de-34-2-del-pib-4543856",
+   "duplicate_of": "https://www.valoraanalitik.com/intereses-colombia-deficit-fiscal-2027-btg/",
+   "why": "same indicator and period (gdp same day)"
+  },
+  {
+   "title": "Ahora | Sindicatos proponen aumentar salario mínimo en 16 %, mientras empresarios plantean un alza de 6,77 %",
+   "url": "https://www.valoraanalitik.com/centrales-obreras-proponen-aumento-de-16-del-salario-minimo-para-2027/",
+   "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
    "why": "same distinctive figure"
+  },
+  {
+   "title": "Salario mínimo 2027 quedaría en $1.869.441 con propuesta del 6,77% que hicieron los empresarios",
+   "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedaria-en-1-869-441-con-propuesta-del-6-77-que-hicieron-los-empresarios-508074",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/salario-minimo-2027-consejo-gremial-aumento-repaldo-OP44694857",
+   "why": "same distinctive figure (1.869, 6.77)"
+  },
+  {
+   "title": "Un salario mínimo cuesta al empleador cerca de 1,6 veces más el salario básico del trabajador. Consejo gremial se pronuncia",
+   "url": "https://www.semana.com/economia/empresas/articulo/un-salario-minimo-cuesta-al-empleador-cerca-de-16-veces-mas-el-salario-basico-del-trabajador-consejo-gremial-se-pronuncia/202624/",
+   "duplicate_of": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Empresarios sacan su carta: proponen incremento de 6,77 % para el salario mínimo 2027",
+   "url": "https://www.semana.com/economia/empresas/articulo/empresarios-sacan-su-carta-proponen-incremento-de-677-para-el-salario-minimo-2027/202615/",
+   "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Consumer Price Index: November 2026 (BLS data)",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm#2026-11",
+   "duplicate_of": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
+   "why": "same indicator and period (cpi m11)"
+  },
+  {
+   "title": "Altas cortes y fundaciones Grupo Argos y Santo Domingo reunieron $9.000 millones",
+   "url": "https://www.larepublica.co/empresas/altas-cortes-y-fundaciones-grupo-argos-y-santo-domingo-reunieron-9-000-millones-4544141",
+   "duplicate_of": "https://www.valoraanalitik.com/fundacion-santo-domingo-y-grupo-argos-impulsan-reconstruccion-de-viviendas-en-choco/",
+   "why": "same distinctive figure (9.000)"
   }
  ],
  "audit": [
@@ -2240,6 +3140,115 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-us-inflation-was-3-7-in-november-and-stocks-fell",
+   "title": "US inflation was 3.7% in November and stocks fell about 3% on Thursday",
+   "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "gate": "pass",
+   "numbers_missing": [
+    "500"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
+   "title": "The Fed raised its interest rate to 4% to 4.25% and the dollar gained ground",
+   "url": "https://www.bloomberglinea.com/mercados/el-dolar-gana-fuerza-con-las-alzas-de-tasas-de-la-fed-pero-su-rumbo-puede-cambiar-en-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-10T23:44:17.363937+00:00"
+  },
+  {
+   "id": "2026-12-10-the-dollar-opened-at-3-510-pesos-in-colombia-aft",
+   "title": "The dollar opened at 3,510 pesos in Colombia after the Fed raised its interest rate",
+   "url": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-precio-fed-incertidumbre-fiscal-HA44666670",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Watch item 3 ('Whether the TRM stays above 3,500 pesos' / 'Si la TRM se mantiene por encima de 3.500 pesos') is factually wrong. The source puts the day's TRM at 3,486.37 pesos, below 3,500, so it cannot 'stay' above that level. Only the opening price of 3,510 was above 3,500. Reword it, for example as 'whether the TRM rises above 3,500 pesos' or 'whether the dollar holds above 3,500 pesos'.",
+     "Minor: the source page credits the photo to Diario La República, so the article may be syndicated. Check the original byline before attributing it to El Colombiano alone."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-banco-de-bogot-a-15-minimum-wage-rise-would-cost",
+   "title": "Banco de Bogotá: a 15% minimum wage rise would cost the state 3 trillion pesos more in 2027",
+   "url": "https://www.portafolio.co/economia/salario-minimo-alza-del-15-abriria-un-costo-fiscal-adicional-de-3-billones-para-colombia-durante-508065",
+   "gate": "pass",
+   "numbers_missing": [
+    "200",
+    "290",
+    "760"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-us-consumer-prices-rose-3-7-in-november-from-a-y",
+   "title": "US consumer prices rose 3.7% in November from a year earlier, even as gas prices fell",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Summary misstates the shutdown timing. The source says the annual rate for October could not be calculated because 'last year's government shutdown' stopped price checks in that month a year earlier, which left no October 2025 base. The draft says 'the shutdown stopped workers from checking prices that month', which implies the October 2026 data are missing. The source contradicts that reading: it reports a month-over-month change from October to November of this year. The Spanish summary repeats the error ('el cierre del Gobierno impidió revisar precios ese mes'). Both versions should say the shutdown was last year's and affected the year-earlier October.",
+     "Unknown 'How much the missing October reading distorts the comparison with earlier months?' (and its Spanish version) builds on the same misreading. The missing reading is October of the previous year, not the most recent October. It should be reworded."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-implan-fewer-entry-level-jobs-from-artificial-in",
+   "title": "Implan: fewer entry-level jobs from artificial intelligence could cost US$11 billion a year",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "gate": "pass",
+   "numbers_missing": [
+    "11.000",
+    "2.500"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Actor 'US federal and local governments': the source only says 'the government could lose about $2.5 billion in taxes per year.' It does not mention federal versus local governments, so 'federal and local' (ES: 'Gobiernos federal y locales') is unsupported.",
+     "Actor 'Young adults living with their parents' is rated 'mixed', but the source gives no positive effect for this group. Zwemmer says that having to live at home and cut spending 'can be a big deal' for those individuals, which points to an adverse impact. The 'mixed' rating is not supported by the source."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
   }
  ],
  "lifecycle": {
@@ -2249,13 +3258,64 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+   "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
    "events": [
     "fed_hike"
    ],
    "rounds": [
     {
-     "claims": 19,
+     "claims": 40,
+     "unsupported": [
+      {
+       "text": "Cifras de inflación más altas empujarían al otro lado, y Goldman Sachs dice que entonces habría más alzas.",
+       "why": "The Spanish says more hikes would happen, but the English says they are only possible. The source says Goldman only contemplates more increases if inflation does not improve."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "Latin American currencies feel it first, because more US hikes cut the appeal of carry trades. / Las monedas de América Latina lo sienten primero, porque más alzas en Estados Unidos le quitan atractivo al carry trade.",
+       "why": "The source says more US hikes make things harder for Latin American currencies and carry trades. It never says they are affected first, ahead of anything else."
+      }
+     ],
+     "numbers_missing": []
+    }
+   ],
+   "result": "rejected"
+  },
+  {
+   "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
+   "events": [
+    "fed_hike"
+   ],
+   "rounds": [
+    {
+     "claims": 32,
+     "unsupported": [
+      {
+       "text": "Latin American currencies take the first hit, because more US hikes cut the appeal of carry trades.",
+       "why": "The source says more US hikes complicate Latin American currencies and cut carry-trade appeal. Neither the source nor the brief says these currencies are hit first."
+      },
+      {
+       "text": "Importers and anyone paying in dollars would notice it soon after.",
+       "why": "This predicts when importers will feel the effect ('soon after'). The brief only says a pricier dollar tends to raise import costs and gives no timing."
+      },
+      {
+       "text": "Las monedas de América Latina reciben el primer golpe, porque más alzas en Estados Unidos le quitan atractivo al carry trade.",
+       "why": "Same as the English: the source does not say Latin American currencies are hit first."
+      },
+      {
+       "text": "Los importadores y quienes pagan en dólares lo notarían pronto.",
+       "why": "Same as the English: it predicts timing ('pronto') that the source and brief do not give."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 17,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -2265,8 +3325,8 @@
  ],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 4
+   "draft": 12,
+   "review": 10
   },
   "limits": {
    "draft": 24,
