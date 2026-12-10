@@ -406,7 +406,7 @@ def make_insight(b):
     try: src = text_of(get(b["source"]["url"]))[:9000]
     except Exception: return None
     if HIST is None: HIST = insight_ml.load_history() or {}
-    keys = insight_ml.match_events(b); ev, pats = insight_ml.evidence(keys, HIST)
+    keys = insight_ml.match_events(b); ev, pats = insight_ml.evidence(keys, HIST, b.get("region", ""))
     prompt = INSIGHT + "\n\n" + (insight_ml.GROUND.format(ev=ev) if ev else insight_ml.NOGROUND) + "\n\nBRIEF:\n" + json.dumps(b, ensure_ascii=False) + "\n\nSOURCE TEXT:\n" + src
     log = {"id": b["id"], "events": keys, "rounds": []}; INSIGHT_LOG.append(log)
     feedback = ""
@@ -696,6 +696,11 @@ def checks_selftest():
     it = NC.bls_items(d("2026-12-07"), NC.bls_fetch(d("2026-12-07"), post=lambda body: api))
     assert [x["link"] for x in it] == ["https://www.bls.gov/news.release/empsit.nr0.htm#2026-11"], "only last month's release is news"
     assert "a change of -6 thousand" in it[0]["src"] and "4.0% in November 2026" in it[0]["src"], it[0]["src"]
+    _h = {"events": {"fed_hike": {"en": "Fed hike", "es": "Alza de la Fed", "n": 41, "first": "2000", "last": "2023", "assets": {
+        "usdcop": {"en": "Dollar in pesos", "es": "Dólar en pesos", "h": {"5": {"up": 20, "n": 41, "base": 50, "med": -0.03}}},
+        "sp500": {"en": "S&P 500", "es": "S&P 500", "h": {"5": {"up": 22, "n": 41, "base": 54, "med": 0.1}}}}}}}
+    assert "pesos" not in insight_ml.evidence(["fed_hike"], _h, "US")[0] and "S&P 500" in insight_ml.evidence(["fed_hike"], _h, "US / Global")[0], "US story: no peso statistics"
+    assert "pesos" in insight_ml.evidence(["fed_hike"], _h, "Colombia")[0], "Colombian story keeps the peso"
     # Dec 7-8: three outlets told Colombia's November inflation (6.62 %); two were drafted on different days (two model calls)
     i1 = {"id": "i1", "title": "Colombia's annual inflation hits 6.62% in November, Dane says, before central bank meeting", "region": "Colombia", "eventDate": "2026-12-07", "source": {"url": "https://www.portafolio.co/a"}}
     i2 = {"title": "Colombia annual inflation rises to 6.62% in November, from 6.30% in October, DANE reports", "link": "https://www.valoraanalitik.com/b", "date": "2026-12-08"}
