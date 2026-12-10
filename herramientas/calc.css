@@ -24,4 +24,4 @@ ul.rel{padding-left:18px}footer{font-size:.8rem;color:#5B6478;max-width:720px;ma
 .debt{display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:0 8px;align-items:end}.debt .f{margin:4px 0}.debt .f input{font-size:1rem;padding:10px}
 .debt-h{font-size:.85rem;font-weight:700;margin:12px 0 0}
 ol.ord{padding-left:22px;margin:8px 0}ol.ord li{margin:2px 0}
-@media (max-width:420px){h1{font-size:1.7rem}.card b{font-size:1.2rem}}
+@media (max-width:420px){h1{font-size:1.7rem}.card{padding:12px 10px}.card b{font-size:1rem}}

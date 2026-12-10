@@ -1922,6 +1922,7 @@ html .dl-s.goal small{white-space:nowrap}
 .mn31-gi{flex:none;width:24px;height:24px;border-radius:50%;background:var(--blue,#2F5BFF);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
 .calc-case{margin:6px 0 18px}.calc-case a.mn31-go{text-decoration:none}.calc-case .mn31-gi svg{width:14px;height:14px}
 .s19-sub{margin:18px 0;padding:14px 16px;border-radius:16px;background:var(--card2,#f4f6fb)}.s19-sub h2{font-size:17px;margin:0 0 4px}
+.hm-calc{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;background:#fff;border:0;border-top:1px solid #EEF1F7;padding:12px 16px;margin:0}.hm-calc .hm-ic svg{width:20px;height:20px;fill:none;stroke:currentColor}.hm-calc .hm-at{flex:1;min-width:0}.hm-calc b{display:block;font-size:.95rem}.hm-calc small{display:block;color:#5B6478;font-size:.82rem;line-height:1.35}.hm-calc:hover b{color:#2F5BFF}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -3232,7 +3233,7 @@ function vHome(){
   if(k)vis.learn='<span class="hm-ic hm-fire" aria-hidden="true"><span class="mn-fire"></span><b>'+k+"</b></span>";
   var list='<div class="hm-list">'+rows.map(function(x){var ic=x[0]==="checkpoints"&&vis.checkpoints||x[0]==="learn"&&vis.learn||hmIc(x[0]);return '<button class="hm-row" data-view="'+x[0]+'">'+ic+'<span class="hm-at"><b>'+x[1]+"</b><small>"+x[2]+"</small></span>"+(x[0]==="markets"&&vis.markets?vis.markets:'<span class="hm-go" aria-hidden="true">→</span>')+"</button>"}).join("")+"</div>";
   return '<section class="hm" aria-labelledby="hm-h">'+(SP_BOLD?hmBubs():"")+band+
-    (SP_BOLD?'<div class="hm-today">'+idea+hmTicks(c,hid)+story+hmValue("next")+"</div>":hmValue()+'<div class="hm-today">'+idea+hmTicks(c,hid)+story+"</div>")+(SP_BOLD?"":mineBar)+
+    (SP_BOLD?'<div class="hm-today">'+idea+hmCalc(c)+hmTicks(c,hid)+story+hmValue("next")+"</div>":hmValue()+'<div class="hm-today">'+idea+hmCalc(c)+hmTicks(c,hid)+story+"</div>")+(SP_BOLD?"":mineBar)+
     (SP_BOLD?"":'<p class="pc-sec">'+T("Today in each section","Hoy en cada sección")+"</p>"+list)+
     '<p class="hm-trust">'+T("Every figure has its source and date. Written by AI, with corrections in plain sight. We never tell you what to buy or sell.","Cada cifra con su fuente y su fecha. Escrito por IA, con las correcciones a la vista. Nunca te decimos qué comprar o vender.")+' <button class="linkish" data-view="method">'+T("Who makes SignalPoint","Quién hace SignalPoint")+'</button> · <button class="linkish" data-view="plans">'+T("Pro waitlist","Lista de espera de Pro")+"</button></p>"+(SP_BOLD?hmValue("grid"):"")+"</section>";
 }
@@ -3925,7 +3926,9 @@ function calcPaint(warn){
 document.addEventListener("focusout",function(e){if(calcTimer&&e.target.dataset&&e.target.dataset.calc)calcPaint(true)});
 function calcIn(k,label,v){var bad=(S.calcBad||{})[k];return '<label class="calc-f"><span>'+esc(label)+'</span><input inputmode="decimal" data-calc="'+k+'"'+(bad!=null?' aria-invalid="true"':"")+' value="'+esc(bad!=null?bad:CDEC.test(k)?(S.lang==="es"?String(v).replace(".",","):String(v)):v.toLocaleString(S.lang==="es"?"es-CO":"en-US",{maximumFractionDigits:2}))+'"></label>'}
 /* Panel of 15 (Dec 10): readers would pay for help with their own case. Three pages in herramientas/ (PR #78). */
-function calcCase(){var L=[["deuda-tarjeta","card","Get out of credit-card debt","Salir de la deuda de la tarjeta"],["hipoteca-baja-tasa","bank","My mortgage if the rate falls (UVR note)","Mi hipoteca si baja la tasa (nota UVR)"],["dolares-a-pesos","receipt","Dollars to pesos: freelance or remittances","Dólares a pesos: freelance o remesas"]];
+/* Panel v2 (Dec 10): the dollar-to-pesos calculator sits right under the dollar on Home (C06, U02). */
+function hmCalc(c){return '<a class="hm-calc" href="herramientas/dolares-a-pesos.html'+(S.lang==="es"?"":"?lang=en")+'">'+'<span class="hm-ic" aria-hidden="true">'+IC("receipt")+"</span>"+'<span class="hm-at"><b>'+(c==="us"?T("Sending money to Colombia?","¿Mandas plata a Colombia?"):T("Paid or sent dollars?","¿Te pagan o te mandan dólares?"))+"</b><small>"+(c==="us"?T("See how many pesos actually arrive, after fees.","Mira cuántos pesos llegan de verdad, después de comisiones."):T("See how many pesos actually reach you, after fees.","Mira cuántos pesos te llegan de verdad, después de comisiones."))+'</small></span><span class="hm-go" aria-hidden="true">→</span></a>'}
+function calcCase(){var L=[["deuda-tarjeta","card","Get out of credit-card debt","Salir de la deuda de la tarjeta"],["hipoteca-baja-tasa","bank","My mortgage: a lower rate, UVR or fixed","Mi hipoteca: si baja la tasa, UVR o fija"],["dolares-a-pesos","receipt","Dollars to pesos: freelance or remittances","Dólares a pesos: freelance o remesas"],["invertir-cada-mes","chart","If I had invested 300k a month","¿Y si hubiera invertido 300 mil al mes?"]];
   return '<div class="calc-case"><p class="mn31-sub">'+T("For your case:","Para tu caso:")+"</p>"+L.map(function(x){return '<a class="mn31-go" href="herramientas/'+x[0]+'.html'+(S.lang==="es"?"":"?lang=en")+'"><span class="mn31-gi" aria-hidden="true">'+IC(x[1])+"</span><span>"+T(x[2],x[3])+"</span></a>"}).join("")+"</div>"}
 function calcBlock(){
   var open=S.calcOpen||"loan";clearTimeout(calcTimer);calcTimer=null;S.calcWarn=calcFails(calcBody(open));
