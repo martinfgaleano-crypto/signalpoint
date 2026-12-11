@@ -5,13 +5,13 @@ on:
     # GitHub often starts scheduled runs hours late (Nov 19 - Dec 9: 3 to 16 hours). Several start times raise the chance
     # one fires in time. Since 11 Dec 2026 two runs a day do work (morning and afternoon); the "twice a day" step below
     # makes every other start a no-op (no model calls): at most 2 working scheduled runs a day, at least 4 hours apart.
-    - cron: '7 10 * * 1-5'    # 05:07 Bogotá
-    - cron: '23 11 * * 1-5'   # 06:23 Bogotá
-    - cron: '41 12 * * 1-5'   # 07:41 Bogotá
-    - cron: '17 14 * * 1-5'   # 09:17 Bogotá
-    - cron: '13 18 * * 1-5'   # 13:13 Bogotá
-    - cron: '37 19 * * 1-5'   # 14:37 Bogotá
-    - cron: '51 20 * * 1-5'   # 15:51 Bogotá
+    - cron: '7 10 * * *'      # 05:07 Bogotá
+    - cron: '23 11 * * *'     # 06:23 Bogotá
+    - cron: '41 12 * * *'     # 07:41 Bogotá
+    - cron: '17 14 * * *'     # 09:17 Bogotá
+    - cron: '13 18 * * *'     # 13:13 Bogotá
+    - cron: '37 19 * * *'     # 14:37 Bogotá
+    - cron: '51 20 * * *'     # 15:51 Bogotá
   push:
     branches: [main]
     paths: ['tools/news_drafts.py', 'tools/news_checks.py', 'tools/insight_ml.py', 'tools/social_cards.py', '.github/workflows/news-drafts.yml']
@@ -57,7 +57,7 @@ jobs:
           SP_DAY_MAX: '12'
           # Money cap (Martin, 11 Dec 2026: the AI credits are shared with LeadLens; this robot may spend at most 50 dollars a month).
           # Stage 1 (until the free launch, about 5 Jan 2027): 20 dollars, about 4 or 5 stories a day, while there are no readers yet.
-          # Stage 2 (from the launch): raise to 45 (keeps a margin under 50). Spread over the weekdays left in the month; a morning run
+          # Stage 2 (from the launch): raise to 45 (keeps a margin under 50). Spread over the days left in the month (Saturday and Sunday count as half a day; runs every day since 12 Dec); a morning run
           # uses at most half of the day's share. News drafts come first; the Pro analysis only uses what is left in a run.
           # spend.json on the drafts branch keeps the record.
           SP_MONTH_USD: '20'
