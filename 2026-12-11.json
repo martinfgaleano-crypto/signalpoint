@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-11T17:49:20.767538+00:00",
+ "generatedAt": "2026-12-11T18:53:19.167997+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "4 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "1 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-11 17:37:44)",
-  "Portafolio": "10 (first date: 2026-12-11T12:16:27-05:00)",
-  "La República": "60 (first date: Fri, 11 Dec 2026 17:09:41 +0000)",
-  "Bloomberg Línea": "22 (first date: Fri, 11 Dec 2026 17:20:16 +0000)",
-  "Bloomberg Línea (economía)": "17 (first date: Fri, 11 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "52 (first date: Fri, 11 Dec 2026 17:18:58 +0000)",
-  "El Colombiano (negocios)": "36 (first date: Fri, 11 Dec 2026 16:48:07 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-11 18:40:00)",
+  "Portafolio": "10 (first date: 2026-12-11T13:10:52-05:00)",
+  "La República": "60 (first date: Fri, 11 Dec 2026 18:31:41 +0000)",
+  "Bloomberg Línea": "22 (first date: Thu, 19 Nov 2026 15:01:35 +0000)",
+  "Bloomberg Línea (economía)": "17 (first date: Mon, 11 Aug 2025 10:00:00 +0000)",
+  "Semana (economía)": "51 (first date: Fri, 11 Dec 2026 18:38:21 +0000)",
+  "El Colombiano (negocios)": "35 (first date: Fri, 11 Dec 2026 16:48:38 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "4 (first date: Fri, 11 Dec 2026 12:39:07 -0500)",
@@ -20,8 +20,8 @@
   "CNBC Finance": "8 (first date: Fri, 11 Dec 2026 16:23:44 GMT)",
   "NPR Business": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
   "NPR Economy": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
-  "PBS NewsHour (economy)": "8 (first date: Thu, 10 Dec 2026 12:57:58 -0500)",
-  "CBS MoneyWatch": "24 (first date: Fri, 11 Dec 2026 11:07:12 -0500)",
+  "PBS NewsHour (economy)": "9 (first date: Fri, 11 Dec 2026 13:46:26 -0500)",
+  "CBS MoneyWatch": "25 (first date: Fri, 11 Dec 2026 13:17:28 -0500)",
   "The Guardian (US business)": "6 (first date: Fri, 11 Dec 2026 10:10:35 GMT)"
  },
  "briefs": [
@@ -1613,22 +1613,22 @@
  ],
  "candidates": {
   "from_feeds": 341,
-  "after_filter": 110,
+  "after_filter": 113,
   "sample": [
    "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
+   "El precio del dólar cerró la jornada $26 a la baja tras conocerse la inflación de EE.UU.",
    "OIT reveló que nunca recomendó subir 23% el salario mínimo en 2026 del gobierno Petro",
-   "Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
    "ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre",
+   "Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
    "AI hurts the economy by taking over entry-level jobs, analysis finds",
    "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía co",
    "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
   ],
   "dropped": {
-   "seen": 46,
-   "skip": 6,
-   "no_topic": 150,
-   "duplicate": 4
+   "seen": 43,
+   "skip": 7,
+   "no_topic": 149,
+   "duplicate": 5
   },
   "raw_sample": [
    [
@@ -1665,10 +1665,10 @@
  },
  "this_run": [
   "CNBC Finance | Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-  "La República | El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
+  "La República | El precio del dólar cerró la jornada $26 a la baja tras conocerse la inflación de EE.UU.",
   "El Colombiano (negocios) | OIT reveló que nunca recomendó subir 23% el salario mínimo en 2026 del gobierno Petro",
-  "Valora Analitik | Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
   "Bloomberg Línea | ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre",
+  "Valora Analitik | Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
   "CBS MoneyWatch | AI hurts the economy by taking over entry-level jobs, analysis finds"
  ],
  "duplicates_skipped": [
@@ -1676,6 +1676,12 @@
    "title": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
    "url": "https://www.elcolombiano.com/negocios/reserva-federal-sube-tasas-interes-estados-unidos-KF44637782",
    "duplicate_of": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar más caro: la moneda supera la barrera de los 3.500 pesos a la espera de las negociaciones del salario mínimo",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-supera-la-barrera-de-los-3500-pesos-a-la-espera-de-las-negociaciones-del-salario-minimo/202633/",
+   "duplicate_of": "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega a mínimos de agosto",
    "why": "same distinctive figure"
   },
   {
@@ -1965,7 +1971,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-11T17:49:21.804928+00:00",
+  "checkedAt": "2026-12-11T18:53:20.284768+00:00",
   "stories": 40,
   "with_analysis": 38,
   "missing": [
@@ -2010,14 +2016,14 @@
   "money": {
    "run_usd": 0.0,
    "today_usd": 1.242,
-   "allow_today_usd": 1.3333,
-   "run_limit_usd": 1.3333,
+   "allow_today_usd": 1.1111,
+   "run_limit_usd": 1.1111,
    "month_usd": 1.242,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)",
-   "Pro analysis skipped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)"
+   "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.11 this run)",
+   "Pro analysis skipped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.11 this run)"
   ]
  }
 }

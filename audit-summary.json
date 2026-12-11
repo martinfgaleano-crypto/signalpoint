@@ -298,14 +298,14 @@
     "money": {
      "run_usd": 0.0,
      "today_usd": 1.242,
-     "allow_today_usd": 1.3333,
-     "run_limit_usd": 1.3333,
+     "allow_today_usd": 1.1111,
+     "run_limit_usd": 1.1111,
      "month_usd": 1.242,
      "month_cap_usd": 20.0
     },
     "hit": [
-     "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)",
-     "Pro analysis skipped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)"
+     "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.11 this run)",
+     "Pro analysis skipped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.11 this run)"
     ]
    },
    "short_of_min": 0
