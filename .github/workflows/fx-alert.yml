@@ -1,0 +1,31 @@
+# Pro "dollar alert": once a day, after the official TRM is out, email the readers whose dollar number was crossed.
+# It calls the Supabase function "alerts". Readers only get an email when the founder sets ALERTS_LIVE=1 in Supabase;
+# until then each run is a dry run that only logs counts. Without the DIGEST_SECRET GitHub secret it does nothing.
+# The log never shows an email address. Do not run it twice the same day: a crossing would be emailed twice.
+name: Dollar alert (Pro)
+on:
+  schedule:
+    - cron: "30 13 * * 1-5"   # 8:30 in Bogotá, Monday to Friday
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send one sample alert only to the founder (DIGEST_TEST_TO)"
+        type: boolean
+        default: true
+permissions: {}
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Call the alerts function
+        env:
+          DIGEST_SECRET: ${{ secrets.DIGEST_SECRET }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.test && 'test' || 'run' }}
+        run: |
+          if [ -z "$DIGEST_SECRET" ]; then echo "DIGEST_SECRET is not set in GitHub secrets: nothing sent."; exit 0; fi
+          q=""; [ "$MODE" = "test" ] && q="?mode=test"
+          code=$(curl -s -o out.json -w '%{http_code}' -X POST -H "x-digest-secret: $DIGEST_SECRET" \
+            "https://nfygddhczgwdurwuzjya.supabase.co/functions/v1/alerts$q")
+          cat out.json; echo
+          test "$code" = "200"
