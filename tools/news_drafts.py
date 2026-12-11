@@ -23,6 +23,11 @@ MAX_PUBLISH = max(0, int(os.environ.get("SP_MAX_PUBLISH", "5")))
 # Daily target (Martin, 11 Dec 2026): at least 5 good stories a day, about 8 expected, never more than 12, all about the US or Colombia.
 # DAY_MAX caps what all of the day's runs publish together; a day under DAY_MIN is flagged in audit-summary.json ("short_of_min").
 DAY_MIN = int(os.environ.get("SP_DAY_MIN", "5")); DAY_MAX = int(os.environ.get("SP_DAY_MAX", "12"))
+# Only relevant stories (Martin, 11 Dec 2026): the editor scores relevance 1-5; a story needs at least this to go live (was 3).
+MIN_RELEVANCE = int(os.environ.get("SP_MIN_RELEVANCE", "4"))
+# Every story goes live WITH its Pro analysis (Martin, 11 Dec 2026). Before a new draft starts, the run keeps this much
+# money aside for the analysis of each story it will publish (a typical analysis: one or two writing + claim-check rounds).
+INSIGHT_USD = float(os.environ.get("SP_INSIGHT_USD", "0.15"))
 # A draft the editor holds for concrete issues gets ONE rewrite that fixes them, then a second editor review.
 # Each fix costs one writing call and one editor call; at most SP_MAX_FIXES per run. Until 11 Dec about 2 of 3 drafts were held and dropped.
 MAX_FIXES = max(0, int(os.environ.get("SP_MAX_FIXES", "4")))
@@ -36,6 +41,16 @@ TOKENS = {"draft": {"in": 0, "out": 0}, "review": {"in": 0, "out": 0}}   # real 
 MONTH_USD = float(os.environ.get("SP_MONTH_USD", "45"))
 PRICE = {"sonnet": (2.0, 10.0), "opus": (4.0, 20.0), "haiku": (0.5, 2.5), "": (10.0, 50.0)}   # dollars per million tokens (in, out); unknown models priced high
 MAX_OUT = 4000
+# How much the writer thinks before it writes (thinking tokens are billed as output). "default": the model's own setting
+# (Sonnet 5.5: adaptive thinking, effort high); "off": no thinking ({"type": "between_tools"}, Sonnet 5.5 only); "low"/"medium": a lower effort.
+# The editor (Opus 5.5) always keeps its own setting: it is the quality check.
+DRAFT_THINKING = os.environ.get("SP_DRAFT_THINKING", "default")
+IN_INSIGHT = [False]   # the Pro analysis keeps the model's full thinking: only the news drafts think less
+def thinking_fields(model, kind):
+    if kind != "draft" or IN_INSIGHT[0] or DRAFT_THINKING == "default" or "sonnet-5-5" not in model: return {}
+    if DRAFT_THINKING == "off": return {"thinking": {"type": "between_tools"}}
+    if DRAFT_THINKING in ("low", "medium"): return {"output_config": {"effort": DRAFT_THINKING}}
+    return {}
 def price(model):
     return next(v for k, v in PRICE.items() if k and k in model) if any(k and k in model for k in PRICE) else PRICE[""]
 SPEND = {"month": 0.0, "today_before": 0.0, "run": 0.0, "allow_today": MONTH_USD, "limit": MONTH_USD, "month_key": "", "day_key": ""}
@@ -259,7 +274,7 @@ Never recommend buying, selling or holding anything, never give price targets or
 def _call(messages, model=None, kind="draft"):
     if budget_left(kind) <= 0: raise BudgetExceeded(kind + " call budget reached")   # checked before any request is sent
     m = model or MODEL; pin, pout = price(m)
-    body = json.dumps({"model": m, "max_tokens": MAX_OUT, "messages": messages}).encode()
+    body = json.dumps(dict({"model": m, "max_tokens": MAX_OUT, "messages": messages}, **thinking_fields(m, kind))).encode()
     worst = (len(body) / 3.0 * pin + MAX_OUT * pout) / 1e6   # about 3 characters a token or more: a generous input count
     if SPEND["today_before"] + SPEND["run"] + worst > SPEND["limit"]:
         raise BudgetExceeded("money: this run's share of the monthly cap (US$%.2f today of US$%.0f a month) is used" % (SPEND["allow_today"], MONTH_USD))
@@ -339,9 +354,10 @@ def validate(b, today):
     try: return json.loads(r.stdout)
     except Exception: return {"ok": False, "errors": ["validator failed: " + r.stderr[:200]]}
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
-def money_for_draft():
-    """A new draft is started only if a writing call and an editor call both still fit (worst case), so nothing is written that cannot be reviewed."""
-    w = (20000 / 3.0 * price(MODEL)[0] + MAX_OUT * price(MODEL)[1]) / 1e6 + (30000 / 3.0 * price(REVIEW_MODEL)[0] + MAX_OUT * price(REVIEW_MODEL)[1]) / 1e6
+def money_for_draft(extra=0.0):
+    """A new draft is started only if a writing call and an editor call both still fit (worst case), so nothing is written that cannot be reviewed.
+    extra: money kept aside, e.g. for the Pro analysis of the stories this run will publish."""
+    w = extra + (20000 / 3.0 * price(MODEL)[0] + MAX_OUT * price(MODEL)[1]) / 1e6 + (30000 / 3.0 * price(REVIEW_MODEL)[0] + MAX_OUT * price(REVIEW_MODEL)[1]) / 1e6
     return SPEND["today_before"] + SPEND["run"] + w <= SPEND["limit"]
 FIXES = [0]
 def main():
@@ -395,7 +411,9 @@ def main():
         report["candidates"] = cand[:20]
     for c in (run_now if KEY else []):
         # a new draft needs one writing call and one editor call; without both, stop here (the item stays unseen and comes back next run)
-        if budget_left("draft") < 1 or budget_left("review") < 1 or not money_for_draft(): budget_note("drafting stopped"); break
+        will_publish = sum(1 for a in report.get("audit", []) if a.get("decision") == "publish")
+        keep_aside = INSIGHT_USD * (will_publish + 1) if SB_KEY else 0.0   # the analysis of each story to publish, this one included
+        if budget_left("draft") < 1 or budget_left("review") < 1 or not money_for_draft(keep_aside): budget_note("drafting stopped"); break
         if c.get("src"): src = c["src"][:9000]   # BLS: the official figures themselves (the website blocks programs)
         else:
             try: src = text_of(get(c["link"]))[:9000]
@@ -416,11 +434,11 @@ def main():
             miss = numbers_supported(b, src)
             try: rv = review(b, src, c["date"])
             except Exception as e: rv = {"pass": False, "relevance": 0, "issues": ["review failed: " + repr(e)[:120]]}
-            ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= 3
+            ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= MIN_RELEVANCE
             first = None
             # held for concrete, fixable issues (not for low relevance): one rewrite and a second review
             issues = list(rv.get("issues") or []) + (["These figures are not in the source text: " + ", ".join(map(str, miss))] if miss else [])
-            if not ok and issues and int(rv.get("relevance") or 0) >= 3 and FIXES[0] < MAX_FIXES and budget_left("draft") >= 1 and budget_left("review") >= 1:
+            if not ok and issues and int(rv.get("relevance") or 0) >= MIN_RELEVANCE and FIXES[0] < MAX_FIXES and budget_left("draft") >= 1 and budget_left("review") >= 1:
                 FIXES[0] += 1
                 try:
                     b2 = fix(b, src, c, issues)
@@ -433,7 +451,7 @@ def main():
                             rv2 = review(b2, src, c["date"])
                             first = {"review": rv, "numbers_missing": miss}
                             b, miss, rv = b2, miss2, rv2
-                            ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= 3
+                            ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= MIN_RELEVANCE
                 except BudgetExceeded: budget_note("fix stopped")
                 except Exception as e: first = {"fix_failed": repr(e)[:160]}
             bid = f"{b['eventDate']}-{slug(b['title'])}"
@@ -466,7 +484,7 @@ def main():
         miss = numbers_supported(b, src)
         try: rv = review({k: v for k, v in b.items() if k != "id"}, src)
         except Exception as e: rv = {"pass": False, "relevance": 0, "issues": ["review failed: " + repr(e)[:120]]}
-        ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= 3
+        ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= MIN_RELEVANCE
         report.setdefault("audit", []).append({"id": b["id"], "title": b["title"], "url": b["source"]["url"], "gate": "pass", "numbers_missing": miss, "review": rv, "decision": "publish" if ok else "hold", "reviewModel": REVIEW_MODEL})
     publish(report, today)
 INSIGHT = """You write the SignalPoint Pro analysis of one market news brief. Use only the BRIEF and the SOURCE TEXT plus widely accepted economics.
@@ -489,6 +507,10 @@ def _shape_ok(j):
     en, es = j.get("en"), j.get("es")
     return isinstance(en, list) and isinstance(es, list) and len(en) == 4 and len(es) == 4 and all(isinstance(x, list) and len(x) == 2 and all(isinstance(y, str) and y.strip() for y in x) for x in en + es)
 def make_insight(b):
+    IN_INSIGHT[0] = True
+    try: return _make_insight(b)
+    finally: IN_INSIGHT[0] = False
+def _make_insight(b):
     """Pro analysis for a published brief, grounded in SignalPoint's event studies and checked claim by claim.
     Public part (first section free) goes to briefs-live.json; the rest only to Supabase."""
     global HIST
@@ -622,11 +644,19 @@ def publish(report, today):
             for a in report["audit"]:
                 if a.get("id") == i and not a.get("publishedAt"): a["held"] = "publish limit (SP_MAX_PUBLISH=%d, SP_DAY_MAX=%d)" % (MAX_PUBLISH, DAY_MAX)
             continue
-        live["briefs"].insert(0, b); added += 1; have |= {i, NC.norm_url(b["source"]["url"])}
         ins = make_insight(b)
+        if SB_KEY and not ins:   # a story goes live only with its Pro analysis; it waits for the next run (same day) instead
+            why = (INSIGHT_LOG[-1].get("result") if INSIGHT_LOG else "") or "no analysis"
+            for a in report["audit"]:
+                if a.get("id") == i and not a.get("publishedAt"):
+                    if not why.startswith("skipped"): a["insight_tries"] = a.get("insight_tries", 0) + 1   # money waits; a failed analysis counts
+                    a["held"] = "waiting for its Pro analysis (%s)" % why[:80]
+                    if a.get("insight_tries", 0) >= 2: a["decision"] = "hold"; a["held"] = "Pro analysis failed twice"   # stop paying for it
+            continue
+        live["briefs"].insert(0, b); added += 1; have |= {i, NC.norm_url(b["source"]["url"])}
         if ins: _track_add(track, b, ins); live.setdefault("insights", {})[i] = ins
         for a in report["audit"]:
-            if a.get("id") == i: a["publishedAt"] = datetime.now(timezone.utc).isoformat()
+            if a.get("id") == i: a["publishedAt"] = datetime.now(timezone.utc).isoformat(); a.pop("held", None)
     live["briefs"] = [b for b in live["briefs"] if b["id"] not in retracted][:KEEP_LIVE]
     keep = {b["id"] for b in live["briefs"]}; live["insights"] = {k: v for k, v in live.get("insights", {}).items() if k in keep}
     done_back = 0
@@ -729,6 +759,25 @@ def selftest():
     sp = json.load(open(os.path.join(OUT, "spend.json")))
     assert abs(sum(sp[day[:7]].values()) - m["today_usd"]) < 1e-6, "spend.json keeps the day's spend"
     assert weekdays_left(datetime(2026, 12, 31).date()) == 1 and weekdays_left(datetime(2026, 12, 26).date()) == 4, "weekdays left"
+    # every story goes live with its Pro analysis (11 Dec 2026)
+    g["SB_KEY"] = "selftest"; real_mi = g["make_insight"]; real_ta = g["_track_add"]
+    g["make_insight"] = lambda b: (INSIGHT_LOG.append({"id": b["id"], "result": "skipped: call budget reached"}), None)[1]
+    rep, live, summ = run(16, 12, 5)      # no money left for the analysis: nothing goes live, the stories wait
+    assert live["briefs"] == [] and all("waiting for its Pro analysis" in a.get("held", "") and a["decision"] == "publish" for a in rep["audit"]), "waits for analysis"
+    g["make_insight"] = lambda b: (INSIGHT_LOG.append({"id": b["id"], "result": "rejected"}), None)[1]
+    rep, live, summ = run(16, 12, 5); assert live["briefs"] == [] and all(a.get("insight_tries") == 1 for a in rep["audit"]), "failed analysis counted"
+    g["make_insight"] = lambda b: {"tease": "t"}; g["_track_add"] = lambda t, b, i: None
+    rep, live, summ = run(16, 12, 5)      # with its analysis every story goes live
+    assert len(live["briefs"]) == 4 and len(live["insights"]) == 4, "published with analysis"
+    g["make_insight"] = real_mi; g["SB_KEY"] = ""; g["_track_add"] = real_ta
+    g["MIN_RELEVANCE"] = 6; rep, live, summ = run(16, 12, 5); g["MIN_RELEVANCE"] = 4   # relevance below the bar: held
+    assert live["briefs"] == [] and all(a["decision"] == "hold" for a in rep["audit"]), "relevance bar"
+    # writer thinking setting (11 Dec 2026): only the writer on Sonnet 5.5 changes; the editor never does
+    g["DRAFT_THINKING"] = "low"
+    assert thinking_fields("claude-sonnet-5-5", "draft") == {"output_config": {"effort": "low"}} and thinking_fields("claude-opus-5-5", "review") == {}, "thinking low"
+    g["DRAFT_THINKING"] = "off"; assert thinking_fields("claude-sonnet-5-5", "draft") == {"thinking": {"type": "between_tools"}}, "thinking off"
+    g["DRAFT_THINKING"] = "low"; IN_INSIGHT[0] = True; assert thinking_fields("claude-sonnet-5-5", "draft") == {}, "the analysis keeps full thinking"; IN_INSIGHT[0] = False
+    g["DRAFT_THINKING"] = "default"; assert thinking_fields("claude-sonnet-5-5", "draft") == {}, "thinking default"
     checks_selftest()
     print("selftest ok")
 def checks_selftest():
