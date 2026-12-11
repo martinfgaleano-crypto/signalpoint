@@ -233,7 +233,32 @@
    }
   },
   "2026-12-11": {
-   "insight_checks": [],
+   "insight_checks": [
+    {
+     "at": "2026-12-11T17:41:14.816068+00:00",
+     "missing_before": 2,
+     "removed": [],
+     "missing_after": 2,
+     "money": {
+      "run_usd": 0.0,
+      "today_usd": 1.242,
+      "allow_today_usd": 1.3333,
+      "run_limit_usd": 1.3333,
+      "month_usd": 1.242,
+      "month_cap_usd": 20.0
+     },
+     "log": [
+      {
+       "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+       "events": [
+        "fed_hike"
+       ],
+       "rounds": [],
+       "result": "skipped: call budget reached"
+      }
+     ]
+    }
+   ],
    "insight_status": {
     "with_analysis": 37,
     "missing": [
