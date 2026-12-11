@@ -8,7 +8,7 @@ Each run also applies the deterministic checks of tools/news_checks.py: a draft 
 a live brief that shares its source with a withdrawn or an older brief is withdrawn (with its reason in retracted.json); a live
 brief whose moment has passed (a one-day quote, a weekly summary...) expires: it leaves the home page and its page says why.
 SP_LIFECYCLE=0 turns the automatic withdrawals and expiry off (duplicates are still held)."""
-import collections, json, os, re, sys, time, html, subprocess, urllib.request, urllib.error, xml.etree.ElementTree as ET
+import collections, json, os, re, sys, time, html, subprocess, urllib.request, urllib.error, urllib.parse, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 BOGOTA = timezone(timedelta(hours=-5))   # Colombia has no daylight saving; a story published at 7 p.m. in Bogotá is dated that day, not the next (UTC) one
 OUT = sys.argv[1] if len(sys.argv) > 1 else "drafts"
@@ -615,6 +615,86 @@ def lifecycle(live, ret_map, expired, today, report):
         else: log["possible_duplicates"].append({"id": b["id"], "other": d[0], "why": d[1]})
     keep = [b for b in keep if b["id"] not in ret_map]
     live["briefs"] = keep
+# Every live story must carry a correct Pro analysis (Martin, 11 Dec 2026: "el robot debe revisar varias veces al día que las
+# noticias tengan su respectivo análisis y que sea correcto"). Each run, and a short check run several times a day
+# (--insights-only, .github/workflows/insight-check.yml), looks at every live story with no model call: the analysis exists,
+# has its free part and its Pro sections in both languages, reads as no buy or sell advice, and its Pro part is stored in
+# Supabase. A broken one is taken off and written again (fill_missing), inside the money cap. Each analysis was also checked
+# claim by claim against the source by the editor model when it was written (_verify).
+ADVICE = re.compile(r"price target|precio objetivo|\b(you should|deber[ií]as) (buy|sell|comprar|vender)\b|\b(buy|sell) (now|the stock|shares)\b|\b(compra|vende) (ya|ahora|la acci[oó]n)\b|\brecomendamos (comprar|vender)\b", re.I)
+def insight_problems(ins):
+    def txt(x): return isinstance(x, str) and len(x.strip()) >= 20
+    def part(x, lang):
+        p = []
+        if not isinstance(x, dict): return ["no " + lang + " version"]
+        if not txt(x.get("tease")): p.append("no free summary (" + lang + ")")
+        f = x.get("first") or {}
+        if not (isinstance(f, dict) and isinstance(f.get("h"), str) and f["h"].strip() and txt(f.get("p"))): p.append("no free first section (" + lang + ")")
+        if not (isinstance(x.get("parts"), list) and len(x["parts"]) == 2 and all(isinstance(h, str) and h.strip() for h in x["parts"])): p.append("Pro sections missing (" + lang + ")")
+        return p
+    if not isinstance(ins, dict): return ["not an analysis"]
+    p = part(ins, "en") + part(ins.get("es"), "es")
+    free = " ".join(str(v) for v in (ins.get("tease"), (ins.get("first") or {}).get("p"), (ins.get("es") or {}).get("tease"), ((ins.get("es") or {}).get("first") or {}).get("p")))
+    if ADVICE.search(free): p.append("reads like buy or sell advice")
+    return p
+def sb_stored(ids):
+    """The ids whose Pro part is stored in Supabase (premium_content), or None when it cannot be checked (no key, network)."""
+    if not SB_KEY or not ids: return None
+    q = "(" + ",".join("insight:" + i for i in ids) + ")"
+    req = urllib.request.Request(SB_URL + "/rest/v1/premium_content?select=id&id=in." + urllib.parse.quote(q, safe="(),:"), headers={"apikey": SB_KEY, "Authorization": "Bearer " + SB_KEY})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r: rows = json.load(r)
+        return {str(x.get("id", ""))[len("insight:"):] for x in rows}
+    except Exception as e:
+        print("Supabase check failed", repr(e)[:160]); return None
+def check_insights(live, report):
+    ins = live.setdefault("insights", {})
+    stored = sb_stored([b["id"] for b in live["briefs"] if b["id"] in ins])
+    st = {"checkedAt": datetime.now(timezone.utc).isoformat(), "stories": len(live["briefs"]), "with_analysis": 0, "missing": [], "removed": [], "supabase_checked": stored is not None}
+    for b in live["briefs"]:
+        i = b["id"]
+        if i not in ins: st["missing"].append(i); continue
+        why = insight_problems(ins[i]) + (["Pro part not stored in Supabase"] if stored is not None and i not in stored else [])
+        if why: del ins[i]; st["removed"].append({"id": i, "why": why}); st["missing"].append(i)
+        else: st["with_analysis"] += 1
+    report["insight_status"] = st
+    if st["missing"]: print("::warning::%d of %d live stories have no correct Pro analysis yet." % (len(st["missing"]), st["stories"]))
+    return st
+def fill_missing(live, track):
+    """Any live story without its Pro analysis gets it automatically, newest first, a few per run and inside the money cap
+    (Martin, 11 Dec 2026: "debería ser automático"). An analysis that fails twice is not paid for again (live["insight_failed"])."""
+    done_back = 0
+    failed = live.setdefault("insight_failed", {})
+    for b in live["briefs"]:
+        if done_back >= int(os.environ.get("SP_INSIGHT_BACKFILL", "4")): break
+        if b["id"] in live["insights"] or failed.get(b["id"], 0) >= 2: continue
+        ins = make_insight(b)
+        why = (INSIGHT_LOG[-1].get("result") if INSIGHT_LOG and INSIGHT_LOG[-1].get("id") == b["id"] else "") or ""
+        if why.startswith("skipped"): break   # no money left this run: try again next run
+        done_back += 1
+        if ins: _track_add(track, b, ins); live["insights"][b["id"]] = ins; failed.pop(b["id"], None)
+        elif SB_KEY: failed[b["id"]] = failed.get(b["id"], 0) + 1
+    live["insight_failed"] = {k: v for k, v in failed.items() if k in {x["id"] for x in live["briefs"]}}
+def insights_only():
+    """Short check run (several times a day): every live story has a correct analysis; missing ones are written within the money cap."""
+    os.makedirs(os.path.join(OUT, "live"), exist_ok=True)
+    spend_load(datetime.now(BOGOTA).date().isoformat())
+    lp = os.path.join(OUT, "live", "briefs-live.json")
+    if not os.path.exists(lp): print("no live file"); return
+    live = json.load(open(lp)); report = {}
+    tp = os.path.join(OUT, "live", "track.json"); track = json.load(open(tp)) if os.path.exists(tp) else {"open": [], "closed": []}
+    before = check_insights(live, report)
+    if before["missing"] and KEY: fill_missing(live, track)
+    after = check_insights(live, {})   # no change to what was just written; counts what is now in place
+    json.dump(track, open(tp, "w"), ensure_ascii=False, indent=1)
+    json.dump(live, open(lp, "w"), ensure_ascii=False, indent=1)
+    spend_save()
+    sp = os.path.join(OUT, "audit-summary.json"); summ = json.load(open(sp)) if os.path.exists(sp) else {"days": {}}
+    today = datetime.now(timezone.utc).date().isoformat()
+    summ["days"].setdefault(today, {}).setdefault("insight_checks", []).append({"at": before["checkedAt"], "missing_before": len(before["missing"]), "removed": before["removed"],
+        "missing_after": len(after["missing"]), "money": spend_summary(), "log": INSIGHT_LOG})
+    json.dump(summ, open(sp, "w"), indent=1)
+    print("insight check", json.dumps({"stories": after["stories"], "with_analysis": after["with_analysis"], "missing": after["missing"], "removed": before["removed"], "money": spend_summary()}))
 def publish(report, today):
     """Automatic publication with self-review: only drafts that passed the gate, the number check and the editor review."""
     os.makedirs(os.path.join(OUT, "live"), exist_ok=True)
@@ -659,20 +739,8 @@ def publish(report, today):
             if a.get("id") == i: a["publishedAt"] = datetime.now(timezone.utc).isoformat(); a.pop("held", None)
     live["briefs"] = [b for b in live["briefs"] if b["id"] not in retracted][:KEEP_LIVE]
     keep = {b["id"] for b in live["briefs"]}; live["insights"] = {k: v for k, v in live.get("insights", {}).items() if k in keep}
-    done_back = 0
-    # Any live story still without its Pro analysis gets it automatically, newest first, a few per run and inside the money cap
-    # (Martin, 11 Dec 2026: "debería ser automático"). An analysis that fails twice is not paid for again (live["insight_failed"]).
-    failed = live.setdefault("insight_failed", {})
-    for b in live["briefs"]:
-        if MAX_PUBLISH <= 0 or done_back >= int(os.environ.get("SP_INSIGHT_BACKFILL", "4")): break
-        if b["id"] in live["insights"] or failed.get(b["id"], 0) >= 2: continue
-        ins = make_insight(b)
-        why = (INSIGHT_LOG[-1].get("result") if INSIGHT_LOG and INSIGHT_LOG[-1].get("id") == b["id"] else "") or ""
-        if why.startswith("skipped"): break   # no money left this run: try again next run
-        done_back += 1
-        if ins: _track_add(track, b, ins); live["insights"][b["id"]] = ins; failed.pop(b["id"], None)
-        elif SB_KEY: failed[b["id"]] = failed.get(b["id"], 0) + 1
-    live["insight_failed"] = {k: v for k, v in failed.items() if k in {x["id"] for x in live["briefs"]}}
+    check_insights(live, report)
+    if MAX_PUBLISH > 0: fill_missing(live, track)
     try: track = insight_ml.score(track)
     except Exception as e: print("track scoring failed", repr(e)[:120])
     json.dump(track, open(tp, "w"), ensure_ascii=False, indent=1)
@@ -690,7 +758,7 @@ def publish(report, today):
     # running audit summary
     sp = os.path.join(OUT, "audit-summary.json"); summ = json.load(open(sp)) if os.path.exists(sp) else {"days": {}}
     au = report.get("audit", [])
-    summ["days"][today] = {"drafted": sum(1 for a in au if a.get("gate") == "pass"), "rejected_by_gate": sum(1 for a in au if a.get("gate") == "fail"),
+    summ["days"][today] = {"insight_checks": (summ["days"].get(today) or {}).get("insight_checks", []), "insight_status": {k: report.get("insight_status", {}).get(k) for k in ("with_analysis", "missing", "removed")}, "drafted": sum(1 for a in au if a.get("gate") == "pass"), "rejected_by_gate": sum(1 for a in au if a.get("gate") == "fail"),
         "held_by_review": sum(1 for a in au if a.get("decision") == "hold"), "published": sum(1 for a in au if a.get("publishedAt")),
         "held_by_publish_limit": sum(1 for a in au if a.get("held") and not a.get("publishedAt")), "fixed_then_published": sum(1 for a in au if a.get("fixed") and a.get("publishedAt")), "last_run": report["budget"]}
     pub = summ["days"][today]["published"]; summ["days"][today]["short_of_min"] = max(0, DAY_MIN - pub)
@@ -768,7 +836,7 @@ def selftest():
     assert abs(sum(sp[day[:7]].values()) - m["today_usd"]) < 1e-6, "spend.json keeps the day's spend"
     assert weekdays_left(datetime(2026, 12, 31).date()) == 1 and weekdays_left(datetime(2026, 12, 26).date()) == 4, "weekdays left"
     # every story goes live with its Pro analysis (11 Dec 2026)
-    g["SB_KEY"] = "selftest"; real_mi = g["make_insight"]; real_ta = g["_track_add"]
+    g["SB_KEY"] = "selftest"; real_mi = g["make_insight"]; real_ta = g["_track_add"]; real_sb = g["sb_stored"]; g["sb_stored"] = lambda ids: None   # no network in the selftest
     g["make_insight"] = lambda b: (INSIGHT_LOG.append({"id": b["id"], "result": "skipped: call budget reached"}), None)[1]
     rep, live, summ = run(16, 12, 5)      # no money left for the analysis: nothing goes live, the stories wait
     assert live["briefs"] == [] and all("waiting for its Pro analysis" in a.get("held", "") and a["decision"] == "publish" for a in rep["audit"]), "waits for analysis"
@@ -787,7 +855,27 @@ def selftest():
     assert tries.count("old-0") == 2 and tries.count("old-1") == 2, ("failed analysis tried twice at most", tries)
     g["make_insight"] = lambda b: {"tease": "t"}; json.dump({"briefs": [{"id": "new", "title": "New", "source": {"url": "https://example.test/new"}}]}, open(os.path.join(OUT, "live", "briefs-live.json"), "w"))
     publish({"briefs": [], "audit": [], "rejected": []}, day); assert "new" in json.load(open(os.path.join(OUT, "live", "briefs-live.json")))["insights"], "missing analysis completed"
-    g["make_insight"] = real_mi; g["SB_KEY"] = ""; g["_track_add"] = real_ta
+    # the analysis check (11 Dec 2026): present, complete in both languages, no advice, Pro part stored; broken ones are rewritten
+    good = {"tease": "A free summary that is long enough.", "first": {"h": "Scenarios", "p": "If rates rise, loan payments tend to rise too."}, "parts": ["Who feels it first", "What would change things"],
+            "es": {"tease": "Un resumen gratis bastante largo.", "first": {"h": "Escenarios", "p": "Si las tasas suben, las cuotas suelen subir."}, "parts": ["Quién lo siente primero", "Qué cambiaría las cosas"]}}
+    assert insight_problems(good) == [], insight_problems(good)
+    assert "Pro sections missing (es)" in insight_problems(dict(good, es=dict(good["es"], parts=[]))), "missing Pro sections"
+    assert "no es version" in insight_problems({k: v for k, v in good.items() if k != "es"}), "missing Spanish"
+    assert "reads like buy or sell advice" in insight_problems(dict(good, tease="You should buy the stock before the decision, they say.")), "advice"
+    assert insight_problems(dict(good, tease="Households keep their purchasing power when prices hold.")) == [], "household is not hold"
+    g["SB_KEY"] = ""; assert sb_stored(["a"]) is None, "no key: Supabase not checked"
+    g["OUT"] = tempfile.mkdtemp(); os.makedirs(os.path.join(OUT, "live"))
+    json.dump({"briefs": [{"id": x, "title": x, "source": {"url": "https://example.test/" + x}} for x in ("ok", "broken", "none")],
+               "insights": {"ok": good, "broken": dict(good, parts=[])}}, open(os.path.join(OUT, "live", "briefs-live.json"), "w"))
+    g["SB_KEY"] = "selftest"; g["sb_stored"] = lambda ids: set(ids); g["make_insight"] = lambda b: (INSIGHT_LOG.append({"id": b["id"], "result": "published"}), dict(good))[1]
+    insights_only()
+    lv = json.load(open(os.path.join(OUT, "live", "briefs-live.json"))); ck = json.load(open(os.path.join(OUT, "audit-summary.json")))["days"]
+    last = list(ck.values())[-1]["insight_checks"][-1]
+    assert set(lv["insights"]) == {"ok", "broken", "none"} and last["missing_before"] == 2 and last["missing_after"] == 0 and last["removed"][0]["id"] == "broken", ("check run", last)
+    g["sb_stored"] = lambda ids: {i for i in ids if i != "ok"}   # stored part missing in Supabase: taken off and rewritten
+    r = {}; st = check_insights(lv, r); assert st["removed"][0]["why"] == ["Pro part not stored in Supabase"] and "ok" not in lv["insights"], "Supabase check"
+    g["sb_stored"] = lambda ids: None
+    g["make_insight"] = real_mi; g["SB_KEY"] = ""; g["_track_add"] = real_ta; g["sb_stored"] = real_sb
     g["MIN_RELEVANCE"] = 6; rep, live, summ = run(16, 12, 5); g["MIN_RELEVANCE"] = 4   # relevance below the bar: held
     assert live["briefs"] == [] and all(a["decision"] == "hold" for a in rep["audit"]), "relevance bar"
     # writer thinking setting (11 Dec 2026): only the writer on Sonnet 5.5 changes; the editor never does
@@ -908,4 +996,5 @@ def checks_selftest():
     rm = NC.load_retracted(["x-old", {"id": "y", "reason": "r"}]); assert NC.dump_retracted(rm) == ["x-old", {"id": "y", "reason": "r"}], "retracted.json round trip"
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
+    elif "--insights-only" in sys.argv: insights_only()
     else: main()

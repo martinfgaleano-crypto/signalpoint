@@ -1,0 +1,38 @@
+# Martin, 11 Dec 2026: "el robot debe revisar varias veces al día que las noticias tengan su respectivo análisis y que sea correcto".
+# Four short runs a weekday: every live story must have a correct Pro analysis (tools/news_drafts.py --insights-only).
+# The check itself calls no model. Missing or broken analyses are written again, at most SP_INSIGHT_BACKFILL per run,
+# inside the same money cap as the news robot (spend.json on the drafts branch).
+name: insight-check
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3 15 * * 1-5'    # 10:03 Bogotá
+    - cron: '3 18 * * 1-5'    # 13:03 Bogotá
+    - cron: '3 21 * * 1-5'    # 16:03 Bogotá
+    - cron: '33 23 * * 1-5'   # 18:33 Bogotá
+permissions:
+  contents: write
+concurrency:          # shares the queue with the news robot: one writer of the drafts branch at a time
+  group: news-drafts
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bring the drafts branch
+        run: git fetch -q --depth 30 origin drafts && git worktree add -q -B drafts d FETCH_HEAD
+      - name: Check every live story has a correct Pro analysis; write the missing ones within the money cap
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SP_MONTH_USD: '20'          # keep equal to news-drafts.yml
+          SP_INSIGHT_BACKFILL: '3'
+        run: python3 tools/news_drafts.py d --insights-only
+      - name: Save to the drafts branch
+        run: |
+          cd d
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git -c user.name="signalpoint-bot" -c user.email="signalpoint-bot@users.noreply.github.com" commit -q -m "Insight check $(date -u +%FT%H:%MZ) (run ${{ github.run_id }})" -m "(insight-check $(TZ=America/Bogota date +%F))"
+          git push -q origin HEAD:refs/heads/drafts
