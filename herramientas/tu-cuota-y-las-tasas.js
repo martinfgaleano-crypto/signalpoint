@@ -19,6 +19,7 @@
   function el(id) { return document.getElementById(id); }
   function fill(c) {
     var v = st[c] && typeof st[c] === "object" ? st[c] : DEF[c];
+    if (v === DEF.us) v = { S: UI.lang() === "en" ? "20,000" : "20.000", r: "7", n: "60" }; /* default amount written the way the page language writes numbers */
     ids.forEach(function (k) { el(k).value = v[k] != null ? String(v[k]) : DEF[c][k]; });
   }
   function grab() { var o = {}; ids.forEach(function (k) { o[k] = el(k).value; }); return o; }
