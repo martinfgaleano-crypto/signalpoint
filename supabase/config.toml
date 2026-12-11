@@ -2,3 +2,7 @@
 # which carries no sign-in, so the platform JWT check is off; the function checks its own secret or signature.
 [functions.digest]
 verify_jwt = false
+# The "alerts" function (dollar alert) is reached from the "stop this alert" link in each email, which carries no
+# sign-in; it checks its own secret or signature, like digest.
+[functions.alerts]
+verify_jwt = false
