@@ -1,6 +1,149 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "title": "Economist Furman says a Fed rate hike would slow home buying and spending, with inflation as the target",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "NPR Economy",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy"
+   },
+   "summary": "Economist Jason Furman, a former White House economic adviser now at Harvard, says the Fed is expected to raise interest rates on December 9. He says markets have already adjusted, so borrowing costs are already higher. In his view this slows consumer spending a little and housing more. He says tariffs, the war in Iran and data center construction are pushing inflation up, and the unemployment rate is 4.0 %. He expects one more hike in 2027, while the market expects two.",
+   "actors": [
+    {
+     "name": "Home buyers and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Furman says higher rates hit people who borrow on credit or want to buy a house."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Furman says savings accounts and short-term government bonds pay a bit more."
+    },
+    {
+     "name": "Home builders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Furman says builders who borrow to build will probably borrow and build less."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It aims to bring inflation toward 2 %, but tariffs and the Iran war are outside its control."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed decision on rates and its statement",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed announcement for the rate level."
+    },
+    {
+     "text": "Signs of more rate hikes in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare later Fed decisions with Furman's call for one more hike."
+    },
+    {
+     "text": "Housing activity and home building",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Watch housing data for a slowdown."
+    }
+   ],
+   "unknowns": [
+    "How big the rate increase is.",
+    "Whether inflation fades as Furman expects.",
+    "Whether tariffs or the Iran war change."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "housing",
+    "tariffs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises rates, borrowing tends to get more expensive.",
+      "why_es": "Cuando la Fed sube sus tasas, endeudarse suele salir más caro."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que pagan las cuentas de ahorro",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay savers.",
+      "why_es": "Con tasas más altas de la Fed, los bancos suelen pagar más a los ahorradores."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which slows price increases over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y, con el tiempo, frenan el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Economista Furman: una alza de tasas de la Fed frenaría la compra de vivienda y el gasto para bajar la inflación",
+    "summary": "El economista Jason Furman, exasesor económico de la Casa Blanca y hoy profesor en Harvard, dice que se espera que la Fed suba sus tasas de interés el 9 de diciembre. Según él, los mercados ya se ajustaron, así que endeudarse ya cuesta más. Cree que esto frena un poco el gasto de los hogares y más la vivienda. Afirma que los aranceles, la guerra en Irán y la construcción de centros de datos empujan la inflación, y que el desempleo está en 4,0 %. Espera una alza más en 2027, mientras el mercado espera dos.",
+    "actors": [
+     {
+      "name": "Compradores de vivienda y deudores",
+      "reason": "Furman dice que las tasas altas golpean a quien se endeuda con tarjeta o quiere comprar casa."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Furman dice que las cuentas de ahorro y los bonos del gobierno de corto plazo pagan un poco más."
+     },
+     {
+      "name": "Constructores de vivienda",
+      "reason": "Furman dice que los constructores que se endeudan probablemente pedirán prestado y construirán menos."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Busca llevar la inflación hacia 2 %, pero los aranceles y la guerra en Irán escapan a su control."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Fed sobre tasas y su comunicado",
+      "note": "Revisar el anuncio de la Fed para ver el nivel de tasas."
+     },
+     {
+      "text": "Señales de más alzas de tasas en 2027",
+      "note": "Comparar las próximas decisiones con la expectativa de Furman de una alza más."
+     },
+     {
+      "text": "Actividad de vivienda y construcción",
+      "note": "Mirar los datos de vivienda para ver si hay desaceleración."
+     }
+    ],
+    "unknowns": [
+     "De cuánto es el aumento de tasas.",
+     "Si la inflación cede como espera Furman.",
+     "Si cambian los aranceles o la guerra en Irán."
+    ]
+   }
+  },
+  {
    "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
    "title": "US prices rose 3.7% in November from a year earlier, down from about 4% in October",
    "category": "Macro data",
@@ -4581,125 +4724,9 @@
      "Si los precios del petróleo se estabilizarán o seguirán subiendo, y cómo responderá la Reserva Federal."
     ]
    }
-  },
-  {
-   "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
-   "title": "Nvidia shares up 31.97% on Colombia's Global Market as Colcap rises 2.02% on Nov 23",
-   "category": "Other",
-   "region": "Colombia",
-   "eventDate": "2026-11-23",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/acciones-de-nvidia-se-disparan-en-el-mercado-global-colombiano-tras-regreso-de-jensen-huang-co/"
-   },
-   "summary": "Valora Analitik reports that the MSCI Colcap closed on November 23, 2026 at 2,345.96 points, up 2.02%, with a year-to-date gain of 13.44%. Equity trading volume was COP 224,284 million, down 15.40% from COP 265,106 million the previous session. In the Mercado Global Colombiano, NVIDIA Corporation (NVDACO) rose 31.97% on volume of COP 18,281 million, the most traded asset in that market. The outlet links the move to the return of Jensen Huang as CEO, citing a related article headline that says Nvidia reinstated him and its shares jumped 30%.",
-   "actors": [
-    {
-     "name": "NVIDIA Corporation (NVDACO in the Mercado Global Colombiano)",
-     "ticker": "NVDA",
-     "impact": "favorable",
-     "reason": "Its shares rose 31.97% in the Colombian market, which Valora Analitik ties to Jensen Huang's return as CEO."
-    },
-    {
-     "name": "Mineros",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "It was the top gainer in the MSCI Colcap, rising 8.58% on the day."
-    },
-    {
-     "name": "Grupo Éxito",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Its shares fell 2.89%, the largest decline among the assets listed in the report."
-    },
-    {
-     "name": "Grupo Cibest (preferred)",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Its preferred shares rose 3.69% and were the second most traded, with COP 49,832 million."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the MSCI Colcap holds above the 2,300-point support cited by Valora Analitik or approaches the 2,500-point resistance",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare subsequent daily Colcap closes published by the Bolsa de Colombia and Valora Analitik with the 2,300 and 2,500 levels."
-    },
-    {
-     "text": "Trading volume and price of NVDACO in the Mercado Global Colombiano in the following sessions",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review the daily market reports for NVDACO's variation and traded amount relative to the COP 18,281 million recorded on November 23."
-    },
-    {
-     "text": "Official confirmation of the CEO change from Nvidia",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Nvidia's own press releases or regulatory filings for the announcement referenced in the related Valora Analitik article."
-    }
-   ],
-   "unknowns": [
-    "What exactly Nvidia announced about Jensen Huang's role, since the text only cites a related headline?",
-    "How closely does the NVDACO move track the price of Nvidia shares in their primary market?",
-    "Is the MSCI Colcap's 2.02% gain linked to the Nvidia news or to other factors?"
-   ],
-   "tags": [
-    "Nvidia",
-    "Jensen Huang",
-    "MSCI Colcap",
-    "Mercado Global Colombiano",
-    "Bolsa de Colombia",
-    "Mineros"
-   ],
-   "es": {
-    "title": "Acciones de Nvidia suben 31,97 % en el Mercado Global Colombiano y el Colcap avanza 2,02 %",
-    "summary": "Valora Analitik reporta que el MSCI Colcap cerró el 23 de noviembre de 2026 en 2.345,96 puntos, con alza de 2,02 % y un acumulado anual de 13,44 %. El volumen del mercado accionario fue de $224.284 millones, 15,40 % menos que los $265.106 millones de la jornada anterior. En el Mercado Global Colombiano, las acciones de NVIDIA Corporation (NVDACO) subieron 31,97 % con un volumen de $18.281 millones, el activo más negociado de ese mercado. El medio vincula el movimiento con el regreso de Jensen Huang como CEO, citando el titular de una nota relacionada según el cual Nvidia lo restituyó y sus acciones se dispararon 30 %.",
-    "actors": [
-     {
-      "name": "NVIDIA Corporation (NVDACO en el Mercado Global Colombiano)",
-      "reason": "Sus acciones subieron 31,97 % en el mercado colombiano, algo que Valora Analitik asocia con el regreso de Jensen Huang como CEO."
-     },
-     {
-      "name": "Mineros",
-      "reason": "Fue el mayor ganador del MSCI Colcap, con un alza de 8,58 % en la jornada."
-     },
-     {
-      "name": "Grupo Éxito",
-      "reason": "Sus acciones bajaron 2,89 %, la mayor caída entre los activos listados en el reporte."
-     },
-     {
-      "name": "Grupo Cibest (preferencial)",
-      "reason": "Sus acciones preferenciales subieron 3,69 % y fueron las segundas más negociadas, con $49.832 millones."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si el MSCI Colcap se mantiene por encima del soporte de 2.300 puntos citado por Valora Analitik o se acerca a la resistencia de 2.500 puntos",
-      "note": "Comparar los cierres diarios posteriores del Colcap publicados por la Bolsa de Colombia y Valora Analitik con los niveles de 2.300 y 2.500."
-     },
-     {
-      "text": "Volumen y precio de NVDACO en el Mercado Global Colombiano en las siguientes sesiones",
-      "note": "Revisar los reportes diarios del mercado para ver la variación de NVDACO y el monto negociado frente a los $18.281 millones del 23 de noviembre."
-     },
-     {
-      "text": "Confirmación oficial del cambio de CEO por parte de Nvidia",
-      "note": "Consultar los comunicados o reportes regulatorios de Nvidia sobre el anuncio mencionado en la nota relacionada de Valora Analitik."
-     }
-    ],
-    "unknowns": [
-     "¿Qué anunció exactamente Nvidia sobre el cargo de Jensen Huang, si el texto solo cita un titular relacionado?",
-     "¿Qué tan de cerca sigue el movimiento de NVDACO al precio de las acciones de Nvidia en su mercado principal?",
-     "¿El avance de 2,02 % del MSCI Colcap está vinculado con la noticia de Nvidia o con otros factores?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-11T16:34:55.452948+00:00",
+ "updatedAt": "2026-12-11T16:58:08.496799+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4718,37 +4745,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark": {
-   "tease": "The MSCI Colcap closed on November 23, 2026 at 2,345.96 points, up 2.02%, with a year-to-date gain of 13.44%. Volume was COP 224,284 million, down 15.40% from COP 265,106 million the session before, so the rise came on lighter trading. NVDACO jumped 31.97%. The outlet ties that to Jensen Huang's return as CEO, but only through a related headline.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Colcap's gain is followed by further advances, the index would move toward the 2,500-point resistance the outlet cites. If it slips, the 2,300 support comes into view. Past jumps of 3% or more, a larger move than today's, were followed by a higher COLO ETF (in USD) five days later in 46 of 72 cases (64%). That is a tendency that may be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "colo_jump",
-     "n": 72,
-     "en": "Colombian stocks jump 3% or more in a day",
-     "es": "Las acciones colombianas suben 3% o más en un día"
-    }
-   ],
-   "checked": 17,
-   "es": {
-    "tease": "El MSCI Colcap cerró el 23 de noviembre de 2026 en 2.345,96 puntos, con alza de 2,02 % y un acumulado anual de 13,44 %. El volumen fue de $224.284 millones, 15,40 % menos que los $265.106 millones de la jornada anterior, así que el avance se dio con menos operaciones. NVDACO subió 31,97 %. El medio lo asocia con el regreso de Jensen Huang como CEO, pero solo mediante un titular relacionado.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si al avance del Colcap le siguen nuevas alzas, el índice se acercaría a la resistencia de 2.500 puntos que cita el medio. Si cede, entra en juego el soporte de 2.300. Tras alzas de 3 % o más, un movimiento mayor que el de hoy, el ETF COLO (en USD) estaba más alto cinco días después en 46 de 72 casos (64 %). Es una tendencia que puede ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so": {
    "tease": "Campos argues the recent dollar jump above COP 3,600 comes from a global oil shock, not from local events. In his view, oil prices doubling lifted US inflation to 4% and pushed the Fed to resume rate hikes. He calls this dollar strength temporary, with the peso trending back toward COP 3,000-3,200. It is one analyst's view, not a settled forecast.",
    "first": {
@@ -5735,6 +5731,37 @@
      "Qué cambiaría las cosas"
     ]
    }
+  },
+  "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow": {
+   "tease": "Furman says the Fed is expected to raise rates on December 9, and markets have already adjusted. So borrowing costs are already higher. He says that cools consumer spending a little and housing more. The aim is to bring inflation down toward the Fed's 2% target. He names tariffs, the Iran war and data centers as drivers of inflation.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the decision matches what markets expected, Furman's view is that prices already reflect it. The past is mixed. In 23 of 41 past hikes, the S&P 500 was higher 20 trading days later (56%), with a median of +0.40%. Brent was higher in 21 of 41 (51%). Both could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    }
+   ],
+   "checked": 17,
+   "es": {
+    "tease": "Furman dice que se espera que la Fed suba sus tasas el 9 de diciembre y que los mercados ya se ajustaron. Por eso endeudarse ya cuesta más. Según él, eso enfría un poco el gasto de los hogares y más la vivienda. La meta es bajar la inflación hacia el 2 % de la Fed. Cita los aranceles, la guerra en Irán y los centros de datos como motores de la inflación.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la decisión coincide con lo que esperaban los mercados, Furman ve que los precios ya la reflejan. El pasado es mixto. En 23 de 41 alzas anteriores, el S&P 500 estaba más alto 20 días de bolsa después (56 %), con una mediana de +0,40 %. El Brent subió en 21 de 41 (51 %). Ambos datos podrían ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
   }
  },
  "track": {
@@ -5868,5 +5895,6 @@
    "reason": "Market price of a single day; it no longer describes the current price.",
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
   }
- ]
+ ],
+ "insight_failed": {}
 }

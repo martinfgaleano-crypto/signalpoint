@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T16:34:18.440005+00:00",
+ "generatedAt": "2026-12-11T16:56:53.782423+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
@@ -10,14 +10,14 @@
   "La República": "60 (first date: Fri, 11 Dec 2026 16:31:07 +0000)",
   "Bloomberg Línea": "21 (first date: Fri, 11 Dec 2026 16:08:57 +0000)",
   "Bloomberg Línea (economía)": "17 (first date: Fri, 11 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "51 (first date: Fri, 11 Dec 2026 15:56:04 +0000)",
+  "Semana (economía)": "51 (first date: Fri, 11 Dec 2026 16:29:17 +0000)",
   "El Colombiano (negocios)": "35 (first date: Fri, 11 Dec 2026 14:07:29 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "3 (first date: Fri, 11 Dec 2026 11:18:00 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "11 (first date: Fri, 11 Dec 2026 14:01:23 GMT)",
-  "CNBC Finance": "9 (first date: Thu, 10 Dec 2026 21:12:47 GMT)",
+  "CNBC Finance": "9 (first date: Fri, 11 Dec 2026 16:23:44 GMT)",
   "NPR Business": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
   "NPR Economy": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
   "PBS NewsHour (economy)": "8 (first date: Thu, 10 Dec 2026 12:57:58 -0500)",
@@ -1341,6 +1341,149 @@
      "¿Se darán las dos alzas esperadas para 2027?"
     ]
    }
+  },
+  {
+   "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "title": "Economist Furman says a Fed rate hike would slow home buying and spending, with inflation as the target",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "NPR Economy",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy"
+   },
+   "summary": "Economist Jason Furman, a former White House economic adviser now at Harvard, says the Fed is expected to raise interest rates on December 9. He says markets have already adjusted, so borrowing costs are already higher. In his view this slows consumer spending a little and housing more. He says tariffs, the war in Iran and data center construction are pushing inflation up, and the unemployment rate is 4.0 %. He expects one more hike in 2027, while the market expects two.",
+   "actors": [
+    {
+     "name": "Home buyers and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Furman says higher rates hit people who borrow on credit or want to buy a house."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Furman says savings accounts and short-term government bonds pay a bit more."
+    },
+    {
+     "name": "Home builders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Furman says builders who borrow to build will probably borrow and build less."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It aims to bring inflation toward 2 %, but tariffs and the Iran war are outside its control."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed decision on rates and its statement",
+     "due": "2026-12-09",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed announcement for the rate level."
+    },
+    {
+     "text": "Signs of more rate hikes in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare later Fed decisions with Furman's call for one more hike."
+    },
+    {
+     "text": "Housing activity and home building",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Watch housing data for a slowdown."
+    }
+   ],
+   "unknowns": [
+    "How big the rate increase is.",
+    "Whether inflation fades as Furman expects.",
+    "Whether tariffs or the Iran war change."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "housing",
+    "tariffs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises rates, borrowing tends to get more expensive.",
+      "why_es": "Cuando la Fed sube sus tasas, endeudarse suele salir más caro."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que pagan las cuentas de ahorro",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay savers.",
+      "why_es": "Con tasas más altas de la Fed, los bancos suelen pagar más a los ahorradores."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which slows price increases over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y, con el tiempo, frenan el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Economista Furman: una alza de tasas de la Fed frenaría la compra de vivienda y el gasto para bajar la inflación",
+    "summary": "El economista Jason Furman, exasesor económico de la Casa Blanca y hoy profesor en Harvard, dice que se espera que la Fed suba sus tasas de interés el 9 de diciembre. Según él, los mercados ya se ajustaron, así que endeudarse ya cuesta más. Cree que esto frena un poco el gasto de los hogares y más la vivienda. Afirma que los aranceles, la guerra en Irán y la construcción de centros de datos empujan la inflación, y que el desempleo está en 4,0 %. Espera una alza más en 2027, mientras el mercado espera dos.",
+    "actors": [
+     {
+      "name": "Compradores de vivienda y deudores",
+      "reason": "Furman dice que las tasas altas golpean a quien se endeuda con tarjeta o quiere comprar casa."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Furman dice que las cuentas de ahorro y los bonos del gobierno de corto plazo pagan un poco más."
+     },
+     {
+      "name": "Constructores de vivienda",
+      "reason": "Furman dice que los constructores que se endeudan probablemente pedirán prestado y construirán menos."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Busca llevar la inflación hacia 2 %, pero los aranceles y la guerra en Irán escapan a su control."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión de la Fed sobre tasas y su comunicado",
+      "note": "Revisar el anuncio de la Fed para ver el nivel de tasas."
+     },
+     {
+      "text": "Señales de más alzas de tasas en 2027",
+      "note": "Comparar las próximas decisiones con la expectativa de Furman de una alza más."
+     },
+     {
+      "text": "Actividad de vivienda y construcción",
+      "note": "Mirar los datos de vivienda para ver si hay desaceleración."
+     }
+    ],
+    "unknowns": [
+     "De cuánto es el aumento de tasas.",
+     "Si la inflación cede como espera Furman.",
+     "Si cambian los aranceles o la guerra en Irán."
+    ]
+   }
   }
  ],
  "rejected": [
@@ -1358,7 +1501,7 @@
   "from_feeds": 339,
   "after_filter": 111,
   "sample": [
-   "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "How the Fed raising rates might affect the economy",
    "Stock market sees major selloff amid stubborn inflation, higher interest rates",
    "El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
    "Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
@@ -1368,8 +1511,8 @@
    "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía co"
   ],
   "dropped": {
-   "seen": 46,
-   "skip": 8,
+   "seen": 47,
+   "skip": 7,
    "no_topic": 147,
    "duplicate": 4
   },
@@ -1407,7 +1550,7 @@
   ]
  },
  "this_run": [
-  "NPR Business | The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+  "NPR Economy | How the Fed raising rates might affect the economy",
   "CBS MoneyWatch | Stock market sees major selloff amid stubborn inflation, higher interest rates",
   "La República | El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
   "Portafolio | Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
@@ -1662,6 +1805,25 @@
     "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
     "why": "same distinctive figure (4.25)"
    }
+  },
+  {
+   "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "title": "Economist Furman says a Fed rate hike would slow home buying and spending, with inflation as the target",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the Federal Reserve actor's reason says tariffs and the Iran war are 'outside its control', but Furman says they are 'mostly outside the Fed's control'. Suggest adding 'mostly' / 'en gran parte' in both versions.",
+     "Minor: the 2% target is stated by the host (Martínez), not Furman. The reason does not attribute it, so this is acceptable."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-11T16:58:07.963384+00:00"
   }
  ],
  "lifecycle": {
@@ -1669,11 +1831,52 @@
   "expired": [],
   "possible_duplicates": []
  },
- "insight_checks": [],
+ "insight_checks": [
+  {
+   "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "events": [
+    "fed_hike"
+   ],
+   "rounds": [
+    {
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "If inflation starts to fade, as Furman expects, one more hike in 2027 tends to be enough.",
+       "why": "Furman bets on one more hike and expects some inflation to fade, but he never says fading inflation makes one hike enough. This presents a forecast as a general tendency."
+      },
+      {
+       "text": "If tariffs and the Iran war keep pushing prices up, the market's call for two more tends to look closer.",
+       "why": "Neither the source nor the brief ties the market's expectation of two hikes to tariffs or the Iran war. This is an invented causal scenario and prediction."
+      },
+      {
+       "text": "Con desempleo en 4,0 %, la Fed no se preocupa tanto por el empleo.",
+       "why": "The English attributes this to Furman ('he says'). The Spanish drops the attribution and states it as fact."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 17,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "events": [
+    "fed_hike"
+   ],
+   "rounds": [],
+   "result": "skipped: call budget reached"
+  }
+ ],
  "budget": {
   "calls": {
-   "draft": 2,
-   "review": 2
+   "draft": 3,
+   "review": 3
   },
   "limits": {
    "draft": 30,
@@ -1681,27 +1884,28 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 1,
+  "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 9711,
-    "out": 3278
+    "in": 15028,
+    "out": 5881
    },
    "review": {
-    "in": 7426,
-    "out": 1631
+    "in": 16345,
+    "out": 3382
    }
   },
   "money": {
-   "run_usd": 0.1145,
-   "today_usd": 0.6257,
+   "run_usd": 0.2219,
+   "today_usd": 0.8476,
    "allow_today_usd": 1.3333,
-   "run_limit_usd": 0.9223,
-   "month_usd": 0.6257,
+   "run_limit_usd": 0.9795,
+   "month_usd": 0.8476,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 2/30, review 2/30, US$0.63 of US$0.92 this run)"
+   "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.69 of US$0.98 this run)",
+   "Pro analysis skipped: call or money budget reached (draft 3/30, review 3/30, US$0.85 of US$0.98 this run)"
   ]
  }
 }

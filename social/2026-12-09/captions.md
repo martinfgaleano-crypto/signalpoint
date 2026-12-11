@@ -278,3 +278,33 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow-es.png
+
+Economista Furman: una alza de tasas de la Fed frenaría la compra de vivienda y el gasto para bajar la inflación
+
+El economista Jason Furman, exasesor económico de la Casa Blanca y hoy profesor en Harvard, dice que se espera que la Fed suba sus tasas de interés el 9 de diciembre.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que pagan las cuentas de ahorro (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow-en.png
+
+Economist Furman says a Fed rate hike would slow home buying and spending, with inflation as the target
+
+Economist Jason Furman, a former White House economic adviser now at Harvard, says the Fed is expected to raise interest rates on December 9.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What savings accounts pay (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow/?de=ig
+
+Not investment advice. #markets #investing #economy
+
