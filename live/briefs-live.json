@@ -1,6 +1,120 @@
 {
  "briefs": [
   {
+   "id": "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab",
+   "title": "Wall Street fell sharply as investors worried about stubborn inflation and higher interest rates",
+   "category": "Other",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/video/stock-market-sees-major-selloff-amid-stubborn-inflation-higher-interest-rates/"
+   },
+   "summary": "CBS News reports that Wall Street had a major selloff on Thursday. Investors worried about inflation that is not easing. They also feared that higher interest rates could derail the artificial intelligence boom. The source gives no index levels or percentage moves.",
+   "actors": [
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Share prices fell sharply as worries about inflation and interest rates grew."
+    },
+    {
+     "name": "Artificial intelligence companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Fears that higher rates could derail the AI boom weigh on the sector, per CBS."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Stubborn inflation shapes the rate debate, but the source gives no Fed action."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether US stocks keep falling in the next trading sessions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily closes of the S&P 500."
+    },
+    {
+     "text": "Next US inflation report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the CPI reading with the prior month."
+    }
+   ],
+   "unknowns": [
+    "How far did major stock indexes fall?",
+    "Which inflation data or rate signals triggered the selloff?",
+    "Is the drop broad or concentrated in technology shares?"
+   ],
+   "tags": [
+    "Wall Street",
+    "stocks",
+    "inflation",
+    "interest rates",
+    "AI"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If inflation stays stubborn, interest rates tend to stay high or rise, making borrowing cost more.",
+      "why_es": "Si la inflación sigue terca, las tasas de interés suelen mantenerse altas o subir, y endeudarse sale más caro."
+     },
+     {
+      "en": "Retirement and investment account values",
+      "es": "Valor de cuentas de ahorro e inversión",
+      "dir": -1,
+      "good": -1,
+      "why_en": "When stocks fall, accounts invested in them tend to lose value.",
+      "why_es": "Cuando las acciones caen, las cuentas invertidas en ellas suelen perder valor."
+     }
+    ]
+   },
+   "es": {
+    "title": "Wall Street cayó con fuerza por la preocupación de los inversionistas ante la inflación terca y las tasas altas",
+    "summary": "CBS News informa que Wall Street tuvo una fuerte caída el jueves. Los inversionistas se preocuparon por una inflación que no cede. También temieron que tasas de interés más altas frenen el auge de la inteligencia artificial. La fuente no da niveles de los índices ni variaciones porcentuales.",
+    "actors": [
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Los precios de las acciones cayeron con fuerza por las dudas sobre inflación y tasas."
+     },
+     {
+      "name": "Empresas de inteligencia artificial",
+      "reason": "El temor a que las tasas altas frenen el auge de la IA pesa sobre el sector, según CBS."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "La inflación terca influye en el debate sobre tasas, pero la fuente no menciona ninguna decisión de la Fed."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las acciones de EE. UU. siguen cayendo en las próximas sesiones",
+      "note": "Revisar los cierres diarios del S&P 500."
+     },
+     {
+      "text": "El próximo reporte de inflación de EE. UU.",
+      "note": "Comparar el dato del IPC con el del mes anterior."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto cayeron los principales índices?",
+     "¿Qué dato de inflación o señal de tasas desató la caída?",
+     "¿La caída fue general o se concentró en tecnología?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
    "title": "Economist Furman says a Fed rate hike would slow home buying and spending, with inflation as the target",
    "category": "Central banks",
@@ -4618,115 +4732,9 @@
      "No es claro cómo respondería el portafolio a los riesgos macroeconómicos y fiscales que cita Cibest Capital."
     ]
    }
-  },
-  {
-   "id": "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so",
-   "title": "Alianza analyst: USD/COP may reach 3,700-3,800 soon, then ease toward 3,000-3,200",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-11-25",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/dolar-en-colombia-podria-subir-rapidamente-a-3-800-pero-volveria-a-niveles-de-3-000-en-unos-meses/"
-   },
-   "summary": "Felipe Campos of Alianza Valores y Fiduciaria said at a Valora Analitik forum that the dollar in Colombia, which closed above COP 3,600 the previous day, could rise to COP 3,700-3,800 in the coming days and weeks. He attributes the move to a global shock, a doubling of oil prices that he says lifted US inflation to 4% and led the Federal Reserve to resume rate hikes. In his view the medium-term trend favors the peso, with the dollar returning to COP 3,000-3,200. He says the tax reform's passage in Congress is the key catalyst: if at least 70% is approved, the dollar would peak at COP 3,700-3,800 and then fall, while a failed bill could send it to COP 4,300, 4,500 or even 5,500.",
-   "actors": [
-    {
-     "name": "Colombian peso",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Campos expects short-term depreciation pressure but a medium-term appreciation if the global oil shock fades and the tax reform advances."
-    },
-    {
-     "name": "US Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "In Campos's scenarios, oil-driven US inflation shapes whether the Fed keeps raising rates or freezes them, which affects the dollar globally."
-    },
-    {
-     "name": "Colombian tax reform bill (economic rescue law)",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Campos says its progress in Congress will signal fiscal responsibility or the lack of it, and so steer the exchange rate."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Progress of the tax reform bill in Congress, in particular whether at least 70% of the text is approved",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check congressional records and press coverage of the bill's votes."
-    },
-    {
-     "text": "Whether USD/COP reaches the COP 3,700-3,800 range cited by Campos",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare daily official closing exchange rates with the cited range."
-    },
-    {
-     "text": "Whether oil stabilizes in the US$80-90 per barrel range that Campos names in his scenario",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check benchmark crude price quotes and US inflation releases."
-    }
-   ],
-   "unknowns": [
-    "When exactly the forum presentation took place and what data Campos used for the scenarios.",
-    "What the final content of the tax reform bill will be, and whether it will pass Congress.",
-    "Whether oil prices will stabilize or keep rising, and how the Federal Reserve will respond."
-   ],
-   "tags": [
-    "USD/COP",
-    "Colombian peso",
-    "oil",
-    "Federal Reserve",
-    "tax reform",
-    "Alianza Valores"
-   ],
-   "es": {
-    "title": "Analista de Alianza: dólar podría llegar a $3.700-$3.800 y luego bajar hacia $3.000-$3.200",
-    "summary": "Felipe Campos, de Alianza Valores y Fiduciaria, afirmó en un foro de Valora Analitik que el dólar en Colombia, que cerró ayer por encima de $3.600, podría subir a $3.700-$3.800 en los próximos días y semanas. Atribuye el movimiento a un choque global: la duplicación de los precios del petróleo, que según él llevó la inflación de Estados Unidos al 4 % y llevó a la Reserva Federal a retomar el alza de tasas. En su visión, la tendencia de mediano plazo favorece al peso, con el dólar regresando a $3.000-$3.200. Señala que el trámite de la reforma tributaria en el Congreso es el catalizador clave: si se aprueba al menos el 70 %, el dólar tocaría un techo de $3.700-$3.800 y luego caería, mientras que un fracaso del proyecto podría llevarlo a $4.300, $4.500 o incluso $5.500.",
-    "actors": [
-     {
-      "name": "Peso colombiano",
-      "reason": "Campos prevé presión de depreciación en el corto plazo, pero una apreciación de mediano plazo si el choque petrolero global se disipa y avanza la reforma tributaria."
-     },
-     {
-      "name": "Reserva Federal de Estados Unidos",
-      "reason": "En los escenarios de Campos, la inflación estadounidense impulsada por el petróleo define si la Fed sigue subiendo tasas o las congela, lo que afecta al dólar en el mundo."
-     },
-     {
-      "name": "Proyecto de reforma tributaria (ley de rescate económico)",
-      "reason": "Campos dice que su avance en el Congreso enviará una señal de responsabilidad fiscal o de su ausencia, y así orientará la tasa de cambio."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Avance de la reforma tributaria en el Congreso, en particular si se aprueba al menos el 70 % del texto",
-      "note": "Revisar los registros del Congreso y la cobertura de prensa sobre las votaciones del proyecto."
-     },
-     {
-      "text": "Si el dólar llega al rango de $3.700-$3.800 citado por Campos",
-      "note": "Comparar los cierres oficiales diarios de la tasa de cambio con el rango citado."
-     },
-     {
-      "text": "Si el petróleo se estabiliza en el rango de US$80-90 por barril que Campos menciona en su escenario",
-      "note": "Revisar las cotizaciones del crudo de referencia y los datos de inflación de Estados Unidos."
-     }
-    ],
-    "unknowns": [
-     "Cuándo se realizó exactamente la presentación en el foro y qué datos usó Campos para los escenarios.",
-     "Cuál será el contenido final de la reforma tributaria y si pasará en el Congreso.",
-     "Si los precios del petróleo se estabilizarán o seguirán subiendo, y cómo responderá la Reserva Federal."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-11T16:58:08.496799+00:00",
+ "updatedAt": "2026-12-11T17:41:00.735832+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4745,43 +4753,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so": {
-   "tease": "Campos argues the recent dollar jump above COP 3,600 comes from a global oil shock, not from local events. In his view, oil prices doubling lifted US inflation to 4% and pushed the Fed to resume rate hikes. He calls this dollar strength temporary, with the peso trending back toward COP 3,000-3,200. It is one analyst's view, not a settled forecast.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If at least 70% of the tax reform passes, then, per Campos, the dollar tends to peak near COP 3,700-3,800 and later ease. If the bill fails, he says it could move toward COP 4,300, 4,500 or even 5,500. The past is mixed: in 15 of 41 past Fed hikes, the dollar in pesos was higher 20 trading days later, which may be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    },
-    {
-     "event": "brent_up",
-     "n": 285,
-     "en": "Brent rises 2.5% or more in a day",
-     "es": "El Brent sube 2,5% o más en un día"
-    }
-   ],
-   "checked": 26,
-   "es": {
-    "tease": "Campos sostiene que el reciente salto del dólar por encima de $3.600 proviene de un choque petrolero global y no de hechos locales. A su juicio, la duplicación del petróleo llevó la inflación de Estados Unidos al 4 % y la Fed retomó las alzas de tasas. Ve esa fortaleza como temporal, con el peso volviendo hacia $3.000-$3.200. Es la visión de un analista, no un pronóstico definitivo.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si se aprueba al menos el 70 % de la reforma tributaria, entonces, según Campos, el dólar tiende a tocar techo cerca de $3.700-$3.800 y luego a bajar. Si el proyecto fracasa, dice que podría ir hacia $4.300, $4.500 o incluso $5.500. El pasado es mixto: en 15 de 41 alzas previas de la Fed, el dólar en pesos estaba más alto 20 días hábiles después, lo que puede ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-26-cibest-capital-drops-davivienda-preferred-from-n": {
    "tease": "Cibest Capital moved its November Top Picks away from Davivienda's preferred share, after a gain of about 25% this year, and toward Sura, Argos and Éxito. This is one broker unit's view, not a market verdict. The portfolio leads the Colcap this year, 23.54% against 18.76%, yet Cibest stays neutral on Colombian equities.",
    "first": {
@@ -5762,6 +5733,67 @@
      "Qué cambiaría las cosas"
     ]
    }
+  },
+  "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab": {
+   "tease": "Wall Street had a major selloff on Thursday. Investors worry that inflation is not easing and that higher interest rates could derail the AI boom. The source gives no index levels or percentage moves, so we know the mood but not the size of the drop. If stocks stay down, retirement and investment accounts tend to lose value.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the next inflation report shows prices still running hot, then rate worries tend to linger and pressure on stocks, especially AI shares, may continue. If inflation cools, then fears about rates tend to ease and the selloff may lose steam. If the damage stays in tech, the wider market may hold up better."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 16,
+   "es": {
+    "tease": "Wall Street tuvo una fuerte caída el jueves. Los inversionistas temen que la inflación no ceda y que tasas de interés más altas frenen el auge de la inteligencia artificial. La fuente no da niveles de los índices ni porcentajes, así que sabemos el ánimo, pero no el tamaño del golpe. Si las acciones siguen bajas, las cuentas de ahorro e inversión tienden a perder valor.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el próximo reporte de inflación muestra precios todavía altos, las dudas sobre las tasas suelen seguir y la presión sobre las acciones, sobre todo las de IA, puede continuar. Si la inflación afloja, el temor a las tasas tiende a bajar y la caída podría perder fuerza. Si el golpe se queda en tecnología, el resto del mercado podría aguantar mejor."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on": {
+   "tease": "Brent crude fell almost 5% on Friday to $85.62 a barrel, its lowest since 27 August. Traders are betting on less fighting. One analyst said markets are pricing in the possibility of peace, and peace itself has not arrived. Oil is still above the $72.48 it cost before the war began. Cheaper crude tends to lower fuel costs and slow price increases.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If Israel's new government holds off on strikes and oil moves through Hormuz normally, crude tends to drift lower. If strikes return, it tends to climb again. The Fed adds noise. After 41 past hikes, the S&P 500 was up 20 trading days later in 23 of 41 cases (56%). Brent was up in 21 of 41 (51%). The past is mixed, and chance could explain it."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    },
+    {
+     "event": "fed_cut",
+     "n": 33,
+     "en": "The Fed cuts rates",
+     "es": "La Fed baja su tasa"
+    }
+   ],
+   "checked": 20,
+   "es": {
+    "tease": "El Brent bajó casi 5 % el viernes a US$85,62 el barril, su nivel más bajo desde el 27 de agosto. Los inversionistas apuestan a menos combates. Un analista dijo que el mercado está descontando la posibilidad de paz, y la paz como tal no ha llegado. El crudo sigue por encima de los US$72,48 de antes de la guerra. Un petróleo más barato tiende a bajar el combustible y frenar el alza de precios.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el nuevo gobierno de Israel evita los ataques y el petróleo fluye normal por Ormuz, el crudo tiende a seguir bajando. Si los ataques vuelven, tiende a subir otra vez. La Fed suma ruido. Tras 41 alzas pasadas, el S&P 500 estaba arriba 20 ruedas después en 23 de 41 casos (56 %). El Brent, en 21 de 41 (51 %). El pasado es mixto y podría ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
   }
  },
  "track": {
@@ -5896,5 +5928,7 @@
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
   }
  ],
- "insight_failed": {}
+ "insight_failed": {
+  "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli": 1
+ }
 }

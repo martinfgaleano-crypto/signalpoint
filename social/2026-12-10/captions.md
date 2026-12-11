@@ -136,3 +136,31 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-10-wall-street-fell-sharply-as-investors-worried-ab-es.png
+
+Wall Street cayó con fuerza por la preocupación de los inversionistas ante la inflación terca y las tasas altas
+
+CBS News informa que Wall Street tuvo una fuerte caída el jueves.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↓ Valor de cuentas de ahorro e inversión (malo para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-10-wall-street-fell-sharply-as-investors-worried-ab/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-10-wall-street-fell-sharply-as-investors-worried-ab-en.png
+
+Wall Street fell sharply as investors worried about stubborn inflation and higher interest rates
+
+CBS News reports that Wall Street had a major selloff on Thursday.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↓ Retirement and investment account values (bad for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-10-wall-street-fell-sharply-as-investors-worried-ab/?de=ig
+
+Not investment advice. #markets #investing #economy
+

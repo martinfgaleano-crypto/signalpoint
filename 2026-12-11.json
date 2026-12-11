@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-11T16:56:53.782423+00:00",
+ "generatedAt": "2026-12-11T17:38:49.089101+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "4 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "1 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-11 15:30:00)",
-  "Portafolio": "10 (first date: 2026-12-11T11:24:12-05:00)",
-  "La República": "60 (first date: Fri, 11 Dec 2026 16:31:07 +0000)",
-  "Bloomberg Línea": "21 (first date: Fri, 11 Dec 2026 16:08:57 +0000)",
+  "Valora Analitik": "50 (first date: 2026-12-11 17:37:44)",
+  "Portafolio": "10 (first date: 2026-12-11T12:16:27-05:00)",
+  "La República": "60 (first date: Fri, 11 Dec 2026 17:09:41 +0000)",
+  "Bloomberg Línea": "22 (first date: Fri, 11 Dec 2026 17:20:16 +0000)",
   "Bloomberg Línea (economía)": "17 (first date: Fri, 11 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "51 (first date: Fri, 11 Dec 2026 16:29:17 +0000)",
-  "El Colombiano (negocios)": "35 (first date: Fri, 11 Dec 2026 14:07:29 GMT)",
+  "Semana (economía)": "52 (first date: Fri, 11 Dec 2026 17:18:58 +0000)",
+  "El Colombiano (negocios)": "36 (first date: Fri, 11 Dec 2026 16:48:07 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "3 (first date: Fri, 11 Dec 2026 11:18:00 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "11 (first date: Fri, 11 Dec 2026 14:01:23 GMT)",
-  "CNBC Finance": "9 (first date: Fri, 11 Dec 2026 16:23:44 GMT)",
+  "CNBC Finance": "8 (first date: Fri, 11 Dec 2026 16:23:44 GMT)",
   "NPR Business": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
   "NPR Economy": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
   "PBS NewsHour (economy)": "8 (first date: Thu, 10 Dec 2026 12:57:58 -0500)",
-  "CBS MoneyWatch": "25 (first date: Fri, 11 Dec 2026 11:07:12 -0500)",
+  "CBS MoneyWatch": "24 (first date: Fri, 11 Dec 2026 11:07:12 -0500)",
   "The Guardian (US business)": "6 (first date: Fri, 11 Dec 2026 10:10:35 GMT)"
  },
  "briefs": [
@@ -1484,6 +1484,120 @@
      "Si cambian los aranceles o la guerra en Irán."
     ]
    }
+  },
+  {
+   "id": "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab",
+   "title": "Wall Street fell sharply as investors worried about stubborn inflation and higher interest rates",
+   "category": "Other",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/video/stock-market-sees-major-selloff-amid-stubborn-inflation-higher-interest-rates/"
+   },
+   "summary": "CBS News reports that Wall Street had a major selloff on Thursday. Investors worried about inflation that is not easing. They also feared that higher interest rates could derail the artificial intelligence boom. The source gives no index levels or percentage moves.",
+   "actors": [
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Share prices fell sharply as worries about inflation and interest rates grew."
+    },
+    {
+     "name": "Artificial intelligence companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Fears that higher rates could derail the AI boom weigh on the sector, per CBS."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Stubborn inflation shapes the rate debate, but the source gives no Fed action."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether US stocks keep falling in the next trading sessions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily closes of the S&P 500."
+    },
+    {
+     "text": "Next US inflation report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the CPI reading with the prior month."
+    }
+   ],
+   "unknowns": [
+    "How far did major stock indexes fall?",
+    "Which inflation data or rate signals triggered the selloff?",
+    "Is the drop broad or concentrated in technology shares?"
+   ],
+   "tags": [
+    "Wall Street",
+    "stocks",
+    "inflation",
+    "interest rates",
+    "AI"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If inflation stays stubborn, interest rates tend to stay high or rise, making borrowing cost more.",
+      "why_es": "Si la inflación sigue terca, las tasas de interés suelen mantenerse altas o subir, y endeudarse sale más caro."
+     },
+     {
+      "en": "Retirement and investment account values",
+      "es": "Valor de cuentas de ahorro e inversión",
+      "dir": -1,
+      "good": -1,
+      "why_en": "When stocks fall, accounts invested in them tend to lose value.",
+      "why_es": "Cuando las acciones caen, las cuentas invertidas en ellas suelen perder valor."
+     }
+    ]
+   },
+   "es": {
+    "title": "Wall Street cayó con fuerza por la preocupación de los inversionistas ante la inflación terca y las tasas altas",
+    "summary": "CBS News informa que Wall Street tuvo una fuerte caída el jueves. Los inversionistas se preocuparon por una inflación que no cede. También temieron que tasas de interés más altas frenen el auge de la inteligencia artificial. La fuente no da niveles de los índices ni variaciones porcentuales.",
+    "actors": [
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Los precios de las acciones cayeron con fuerza por las dudas sobre inflación y tasas."
+     },
+     {
+      "name": "Empresas de inteligencia artificial",
+      "reason": "El temor a que las tasas altas frenen el auge de la IA pesa sobre el sector, según CBS."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "La inflación terca influye en el debate sobre tasas, pero la fuente no menciona ninguna decisión de la Fed."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las acciones de EE. UU. siguen cayendo en las próximas sesiones",
+      "note": "Revisar los cierres diarios del S&P 500."
+     },
+     {
+      "text": "El próximo reporte de inflación de EE. UU.",
+      "note": "Comparar el dato del IPC con el del mes anterior."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto cayeron los principales índices?",
+     "¿Qué dato de inflación o señal de tasas desató la caída?",
+     "¿La caída fue general o se concentró en tecnología?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -1498,22 +1612,22 @@
   }
  ],
  "candidates": {
-  "from_feeds": 339,
+  "from_feeds": 340,
   "after_filter": 111,
   "sample": [
-   "How the Fed raising rates might affect the economy",
    "Stock market sees major selloff amid stubborn inflation, higher interest rates",
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
    "El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
    "Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
    "Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es",
-   "Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
-   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
-   "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía co"
+   "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía co",
+   "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
   ],
   "dropped": {
-   "seen": 47,
-   "skip": 7,
-   "no_topic": 147,
+   "seen": 45,
+   "skip": 6,
+   "no_topic": 150,
    "duplicate": 4
   },
   "raw_sample": [
@@ -1550,12 +1664,11 @@
   ]
  },
  "this_run": [
-  "NPR Economy | How the Fed raising rates might affect the economy",
   "CBS MoneyWatch | Stock market sees major selloff amid stubborn inflation, higher interest rates",
+  "El Colombiano (negocios) | ¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
   "La República | El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
   "Portafolio | Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
-  "Semana (economía) | Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es",
-  "Valora Analitik | Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027"
+  "Semana (economía) | Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es"
  ],
  "duplicates_skipped": [
   {
@@ -1824,6 +1937,25 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-11T16:58:07.963384+00:00"
+  },
+  {
+   "id": "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab",
+   "title": "Wall Street fell sharply as investors worried about stubborn inflation and higher interest rates",
+   "url": "https://www.cbsnews.com/video/stock-market-sees-major-selloff-amid-stubborn-inflation-higher-interest-rates/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the category 'Other' fits poorly. A markets/stocks category would suit a Wall Street selloff better.",
+     "Minor: the source name 'CBS MoneyWatch' does not appear in the source text, which is branded CBS News. The URL (cbsnews.com) and the summary's attribution to CBS News are consistent with the source."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-11T17:39:35.355181+00:00"
   }
  ],
  "lifecycle": {
@@ -1831,33 +1963,25 @@
   "expired": [],
   "possible_duplicates": []
  },
+ "insight_status": {
+  "checkedAt": "2026-12-11T17:39:35.602187+00:00",
+  "stories": 40,
+  "with_analysis": 37,
+  "missing": [
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
  "insight_checks": [
   {
-   "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
-   "events": [
-    "fed_hike"
-   ],
+   "id": "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab",
+   "events": [],
    "rounds": [
     {
-     "claims": 15,
-     "unsupported": [
-      {
-       "text": "If inflation starts to fade, as Furman expects, one more hike in 2027 tends to be enough.",
-       "why": "Furman bets on one more hike and expects some inflation to fade, but he never says fading inflation makes one hike enough. This presents a forecast as a general tendency."
-      },
-      {
-       "text": "If tariffs and the Iran war keep pushing prices up, the market's call for two more tends to look closer.",
-       "why": "Neither the source nor the brief ties the market's expectation of two hikes to tariffs or the Iran war. This is an invented causal scenario and prediction."
-      },
-      {
-       "text": "Con desempleo en 4,0 %, la Fed no se preocupa tanto por el empleo.",
-       "why": "The English attributes this to Furman ('he says'). The Spanish drops the attribution and states it as fact."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 17,
+     "claims": 16,
      "unsupported": [],
      "numbers_missing": []
     }
@@ -1869,14 +1993,50 @@
    "events": [
     "fed_hike"
    ],
-   "rounds": [],
-   "result": "skipped: call budget reached"
+   "rounds": [
+    {
+     "claims": 17,
+     "unsupported": [
+      {
+       "text": "Inflation cooled a little, to 3.7% from about 4%, mostly because gas fell 8.6%. / La inflación bajó un poco ... sobre todo porque la gasolina cayó 8,6 %.",
+       "why": "The source credits the 8.6% gas drop only with the 0.1% monthly decline. Neither the source nor the brief says gas was the main cause of the yearly rate falling from about 4% to 3.7%."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 20,
+     "unsupported": [
+      {
+       "text": "That is still far above the Fed's 2% target. / Sigue muy por encima de la meta de 2 % de la Fed.",
+       "why": "Placed after the core figure, 'that' reads as the 2.9% core rate. The source and brief say the yearly headline rate of 3.7% is far above the 2% target, not core inflation."
+      }
+     ],
+     "numbers_missing": []
+    }
+   ],
+   "result": "rejected"
+  },
+  {
+   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "events": [
+    "fed_hike",
+    "fed_cut"
+   ],
+   "rounds": [
+    {
+     "claims": 20,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
   }
  ],
  "budget": {
   "calls": {
-   "draft": 3,
-   "review": 3
+   "draft": 6,
+   "review": 5
   },
   "limits": {
    "draft": 30,
@@ -1887,25 +2047,24 @@
   "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 15028,
-    "out": 5881
+    "in": 29943,
+    "out": 12069
    },
    "review": {
-    "in": 16345,
-    "out": 3382
+    "in": 25950,
+    "out": 5502
    }
   },
   "money": {
-   "run_usd": 0.2219,
-   "today_usd": 0.8476,
+   "run_usd": 0.3944,
+   "today_usd": 1.242,
    "allow_today_usd": 1.3333,
-   "run_limit_usd": 0.9795,
-   "month_usd": 0.8476,
+   "run_limit_usd": 1.3333,
+   "month_usd": 1.242,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.69 of US$0.98 this run)",
-   "Pro analysis skipped: call or money budget reached (draft 3/30, review 3/30, US$0.85 of US$0.98 this run)"
+   "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.90 of US$1.33 this run)"
   ]
  }
 }
