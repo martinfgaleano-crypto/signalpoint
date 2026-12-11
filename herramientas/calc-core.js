@@ -1,5 +1,5 @@
 /* SignalPoint calculators: pure math (no page, no network).
-   Used by deuda-tarjeta.html, hipoteca-baja-tasa.html and dolares-a-pesos.html,
+   Used by deuda-tarjeta.html, hipoteca-baja-tasa.html, dolares-a-pesos.html and tu-cuota-y-las-tasas.html,
    and by tools/calc_selftest.cjs. Plain arithmetic only: no forecasts, no advice. */
 (function (root) {
   "use strict";
@@ -80,6 +80,23 @@
              fixed: f, fixedTotal: f * n, equivEa: (1 + realEa) * (1 + infl) - 1, breakEven: (1 + fixedEa) / (1 + realEa) - 1 };
   }
 
+  /* "Tu cuota y las tasas": one variable-rate loan, same balance and months left, the rate moved by each step.
+     rate: yearly rate as a fraction (0.24); kind "ea" = effective annual (Colombia), "apr" = APR, monthly rate = APR/12 (US).
+     steps: rate changes in points (-1, 0.25...). A step that would take the rate below zero is left out.
+     Returns {now, rows:[{step, rate, pay, monthly, total}]}; monthly and total are new minus today (positive = you pay more). */
+  function monthlyRate(rate, kind) { return kind === "apr" ? rate / 12 : eaToMonthly(rate); }
+  function rateSteps(balance, rate, n, kind, steps) {
+    var now = annuity(balance, monthlyRate(rate, kind), n), rows = [];
+    (steps || [-1, -0.5, -0.25, 0.25, 0.5, 1]).forEach(function (d) {
+      var r = rate + d / 100;
+      if (r < -1e-12) return;
+      r = Math.max(0, r);
+      var q = annuity(balance, monthlyRate(r, kind), n);
+      rows.push({ step: d, rate: r, pay: q, monthly: q - now, total: (q - now) * n });
+    });
+    return { now: now, totalNow: now * n, rows: rows };
+  }
+
   /* Dollars to pesos through a service.
      usd: amount sent; trm: official rate; pct: % fee (0.01 = 1%); fixed: fixed fee in USD;
      spread: how far below the TRM the service's rate is (0.02 = 2%). */
@@ -118,7 +135,7 @@
   }
 
   var api = { eaToMonthly: eaToMonthly, monthlyToEa: monthlyToEa, annuity: annuity, payoff: payoff,
-              avalanche: avalanche, refinance: refinance, uvrVsFixed: uvrVsFixed, remit: remit, parseNum: parseNum };
+              avalanche: avalanche, refinance: refinance, monthlyRate: monthlyRate, rateSteps: rateSteps, uvrVsFixed: uvrVsFixed, remit: remit, parseNum: parseNum };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.SPCalc = api;
 })(this);

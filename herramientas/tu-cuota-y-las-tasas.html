@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es" data-title-en="Your payment and interest rates: what a rate change does to your loan | SignalPoint"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu cuota y las tasas: qué le pasa a tu crédito si cambia la tasa | SignalPoint</title><meta name="description" content="El día que el Banco de la República o la Fed cambian su tasa, mira qué le haría a la cuota de tu crédito a tasa variable si tu tasa baja o sube 0,25, 0,5 o 1 punto."><link rel="canonical" href="https://martinfgaleano-crypto.github.io/signalpoint/herramientas/tu-cuota-y-las-tasas.html">
+<meta property="og:title" content="Tu cuota y las tasas"><meta property="og:description" content="Qué le pasa a la cuota de tu crédito a tasa variable si tu tasa baja o sube 0,25, 0,5 o 1 punto."><meta property="og:type" content="article">
+<link rel="icon" href="../icon-192.png"><meta name="theme-color" content="#2F5BFF"><link rel="stylesheet" href="calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tu cuota y las tasas", "applicationCategory": "FinanceApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "COP"}, "inLanguage": ["es", "en"]}</script></head><body>
+<header><a href="../">SignalPoint</a><button id="tolang" class="lang" type="button" aria-label="Read in English">EN</button></header><main>
+<p class="k" data-en="FREE CALCULATOR">CALCULADORA GRATIS</p>
+<h1 data-en="Your payment and interest rates">Tu cuota y las tasas</h1>
+<p class="def" data-en="When the Banco de la República or the Fed changes its rate, see what it would do to your own loan payment if your rate moved too.">Cuando el Banco de la República o la Fed cambian su tasa, mira qué le haría a la cuota de tu crédito si tu tasa también se moviera.</p>
+
+<div class="box">
+<div class="f"><span data-en="Where is your loan?">¿Dónde es tu crédito?</span>
+<div class="seg" data-name="c" role="group" aria-label="País / Country"><button type="button" data-v="co" aria-pressed="true">Colombia</button><button type="button" data-v="us" aria-pressed="false" data-en="United States">Estados Unidos</button></div></div>
+<label class="f"><span id="lS"></span><input id="S" inputmode="decimal"></label>
+<label class="f"><span id="lr"></span><input id="r" inputmode="decimal"><small id="hr"></small></label>
+<label class="f"><span data-en="Months left to pay">Meses que te faltan</span><input id="n" inputmode="decimal"><small data-en="3 years = 36 months · 5 years = 60 · 15 years = 180. For a credit card: the months in which you want to pay it off.">3 años = 36 meses · 5 años = 60 · 15 años = 180. Si es tarjeta: los meses en que quieres terminar de pagarla.</small></label>
+<p class="src" data-en="Saved only in this browser, so it is here next time. Nothing is sent anywhere.">Se guarda solo en este navegador para que esté aquí la próxima vez. No se envía a ningún lado.</p>
+<div id="out" aria-live="polite"></div>
+</div>
+
+<div class="box">
+<h2 data-en="Before you read the table">Antes de leer la tabla</h2>
+<ul class="rel">
+<li data-en="<b>It only applies to variable-rate loans.</b> If your loan has a fixed rate, your payment does not change when the central bank moves its rate.">Solo aplica a <b>créditos a tasa variable</b>. Si tu crédito es a tasa fija, tu cuota no cambia cuando el banco central mueve su tasa.</li>
+<li id="kinds"></li>
+<li data-en="<b>Banks pass the change on partially and with a delay.</b> If the central bank moves 0.25 points, your rate may move that much, less, or not at all, and often weeks or months later, on the date your contract sets.">Los bancos <b>trasladan el cambio en parte y con demora</b>. Si el banco central mueve 0,25 puntos, tu tasa puede moverse eso, menos o nada, y muchas veces semanas o meses después, en la fecha que diga tu contrato.</li>
+<li data-en="Simplified: equal payments, the new rate applied to the whole balance from the next month, no insurance or fees. Your bank may instead keep the payment and change the number of months.">Simplificado: cuotas iguales, la tasa nueva aplicada a todo el saldo desde el mes siguiente, sin seguros ni comisiones. Tu banco puede, en cambio, dejar la cuota igual y cambiar el número de meses.</li>
+<li data-en="The table is arithmetic for changes you can try. It is not a forecast of rates nor advice on what to do with your loan.">La tabla es la cuenta para cambios que puedes probar. No es un pronóstico de tasas ni una recomendación sobre qué hacer con tu crédito.</li>
+</ul>
+</div>
+
+<div class="box">
+<h2 data-en="Latest central-bank decisions">Últimas decisiones de los bancos centrales</h2>
+<ul class="rel">
+<li data-en="&lt;b&gt;Banco de la República (Colombia):&lt;/b&gt; kept its rate at 12.25% on October 30, 2026. Source: &lt;a href='https://www.banrep.gov.co/en/news/board-directors/october-2026' rel='noopener'&gt;Banco de la República, Board of Directors, October 2026&lt;/a&gt;."><b>Banco de la República (Colombia):</b> mantuvo su tasa en 12,25 % el 30 de octubre de 2026. Fuente: <a href="https://www.banrep.gov.co/en/news/board-directors/october-2026" rel="noopener">Banco de la República, Junta Directiva, octubre de 2026</a>.</li>
+<li data-en="&lt;b&gt;Federal Reserve (US):&lt;/b&gt; raised its target range by 0.25 points to 4.00%–4.25% on December 9, 2026. Source: &lt;a href='https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm' rel='noopener'&gt;Federal Reserve, FOMC statement, December 9, 2026&lt;/a&gt;."><b>Reserva Federal (EE. UU.):</b> subió su rango objetivo 0,25 puntos, a 4,00 %–4,25 %, el 9 de diciembre de 2026. Fuente: <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" rel="noopener">Reserva Federal, comunicado del FOMC, 9 de diciembre de 2026</a>.</li>
+</ul>
+<p class="note" data-en="These are the central banks' rates, not the rate on your loan. The next decision dates are in the &lt;a href='../#calendar'&gt;SignalPoint calendar&lt;/a&gt;.">Estas son las tasas de los bancos centrales, no la de tu crédito. Las próximas fechas de decisión están en el <a href="../#calendar">calendario de SignalPoint</a>.</p>
+</div>
+
+<p><a href="index.html" data-en="All calculators">Todas las calculadoras</a> · <a href="hipoteca-baja-tasa.html" data-en="Mortgage: a lower rate, UVR or fixed">Hipoteca: si baja la tasa, UVR o fija</a> · <a href="deuda-tarjeta.html" data-en="Credit card payoff">Deuda de la tarjeta</a> · <a href="../#calendar" data-en="Calendar">Calendario</a></p>
+<script src="calc-core.js"></script><script src="calc-ui.js"></script><script src="tu-cuota-y-las-tasas.js"></script></main>
+<footer><p><a href="../herramientas/" data-en="Calculators">Calculadoras</a> · <a href="../glosario/" data-en="Glossary">Glosario</a> · <a href="../#learn" data-en="Learn">Aprende</a></p><span data-en="SignalPoint explains financial ideas in plain words. This is educational content, not investment, tax or credit advice.">SignalPoint explica conceptos financieros en palabras simples. Es contenido educativo, no asesoría de inversión, tributaria ni de crédito.</span></footer></body></html>
