@@ -317,14 +317,23 @@ def _norm(n):
     if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", n): return [n.replace(".", "").replace(",", "")]   # thousands only
     if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+[.,]\d+", n): body, dec = n[:-len(re.split(r"[.,]", n)[-1]) - 1], re.split(r"[.,]", n)[-1]; return [body.replace(".", "").replace(",", "") + "." + dec]
     return [n.replace(",", ".")]
-def numbers_supported(b, src):
-    """Every number in the summaries (except years and small integers) must appear in the source text."""
+MONTH = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre"
+def pub_day(text, m, pub_date):
+    """The publication day written as a date ("Dec. 11", "11 de diciembre"): it comes from the feed, not the article text.
+    11 Dec 2026: the Dec 11 dollar story was held because "11" was not in the page text."""
+    try: day = int(str(pub_date)[8:10])
+    except ValueError: return False
+    if not re.fullmatch(r"\d{1,2}", m.group(1)) or int(m.group(1)) != day: return False
+    return bool(re.match(r"\s*(?:de\s+)?(?:" + MONTH + r")\b", text[m.end():], re.I) or re.search(r"\b(?:" + MONTH + r")\s*$", text[:m.start()], re.I))
+def numbers_supported(b, src, pub_date=""):
+    """Every number in the summaries (except years, small integers and the publication day) must appear in the source text."""
     pool = set()
     for m in NUM.finditer(src):
         for v in _norm(m.group(1)): pool.add(v); pool.add(v.rstrip("0").rstrip(".") if "." in v else v)
     missing = []
     for text in (b.get("summary", ""), (b.get("es") or {}).get("summary", "")):
         for m in NUM.finditer(text):
+            if pub_date and pub_day(text, m, pub_date): continue
             for v in _norm(m.group(1)):
                 if re.fullmatch(r"(19|20)\d\d", v) or (re.fullmatch(r"\d", v)): continue
                 vv = v.rstrip("0").rstrip(".") if "." in v else v
@@ -445,7 +454,7 @@ def main():
         v = region_check(b, validate(b, today))
         seen.add(c["link"])
         if v["ok"]:
-            miss = numbers_supported(b, src)
+            miss = numbers_supported(b, src, c["date"])
             try: rv = review(b, src, c["date"])
             except Exception as e: rv = {"pass": False, "relevance": 0, "issues": ["review failed: " + repr(e)[:120]]}
             ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= MIN_RELEVANCE
@@ -461,7 +470,7 @@ def main():
                         if isinstance(b2.get("source"), dict): b2["source"]["url"] = c["link"]
                         v2 = region_check(b2, validate(b2, today))
                         if v2["ok"]:
-                            miss2 = numbers_supported(b2, src)
+                            miss2 = numbers_supported(b2, src, c["date"])
                             rv2 = review(b2, src, c["date"])
                             first = {"review": rv, "numbers_missing": miss}
                             b, miss, rv = b2, miss2, rv2
@@ -906,6 +915,10 @@ def selftest():
     _t = datetime.now(BOGOTA).date().isoformat()
     q = by_source([{"feed": "Portafolio", "grade": "B", "title": "Old inflación", "desc": "", "date": "2026-01-01"}, {"feed": "Semana (economía)", "grade": "B", "title": "Hoy inflación", "desc": "", "date": _t}])
     assert q[0]["title"] == "Hoy inflación", "today's outlet first"
+    _b = {"summary": "On Dec. 11 the dollar opened at 3,531.50 pesos.", "es": {"summary": "El 11 de diciembre el dólar abrió en 3.531,50 pesos; subió 45 pesos."}}
+    assert numbers_supported(_b, "abrió en 3.531,50 pesos, 45 pesos más", "2026-12-11") == [], "the publication day is not an invented number"
+    assert numbers_supported(_b, "abrió en 3.531,50 pesos, 45 pesos más", "2026-12-10") == ["11"], "another day is still checked"
+    assert numbers_supported({"summary": "It rose 11 pesos.", "es": {}}, "subió", "2026-12-11") == ["11"], "11 that is not a date is still checked"
     checks_selftest()
     print("selftest ok")
 def checks_selftest():
