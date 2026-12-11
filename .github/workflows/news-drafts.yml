@@ -3,11 +3,15 @@ on:
   workflow_dispatch:
   schedule:
     # GitHub often starts scheduled runs hours late (Nov 19 - Dec 9: 3 to 16 hours). Several start times raise the chance
-    # one fires in the morning; the "once a day" step below makes only the first one do work (no extra model calls).
+    # one fires in time. Since 11 Dec 2026 two runs a day do work (morning and afternoon); the "twice a day" step below
+    # makes every other start a no-op (no model calls): at most 2 working scheduled runs a day, at least 4 hours apart.
     - cron: '7 10 * * 1-5'    # 05:07 Bogotá
     - cron: '23 11 * * 1-5'   # 06:23 Bogotá
     - cron: '41 12 * * 1-5'   # 07:41 Bogotá
     - cron: '17 14 * * 1-5'   # 09:17 Bogotá
+    - cron: '13 18 * * 1-5'   # 13:13 Bogotá
+    - cron: '37 19 * * 1-5'   # 14:37 Bogotá
+    - cron: '51 20 * * 1-5'   # 15:51 Bogotá
   push:
     branches: [main]
     paths: ['tools/news_drafts.py', 'tools/news_checks.py', 'tools/insight_ml.py', 'tools/social_cards.py', '.github/workflows/news-drafts.yml']
@@ -24,24 +28,40 @@ jobs:
       - name: Bring previous drafts (keeps the list of items already processed)
         run: |
           if git fetch -q --depth 30 origin drafts; then git worktree add -q -B drafts d FETCH_HEAD; else mkdir -p d; fi
-      - name: Once a day for scheduled runs (skip if a scheduled run already worked today, Bogotá time)
+      - name: Twice a day for scheduled runs (skip after 2 working runs today, or within 4 hours of the last one, Bogotá time)
         id: once
         run: |
           today=$(TZ=America/Bogota date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -e d/.git ] && \
-             git -C d log -30 --format=%B | grep -q "(schedule ${today})"; then
-            echo "A scheduled run already worked on ${today}; nothing to do."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -e d/.git ]; then
+            times=$(git -C d log -40 --fixed-strings --grep="(schedule ${today})" --format=%ct)
+            n=$(printf '%s' "$times" | grep -c . || true); last=$(printf '%s\n' "$times" | head -1)
+            if [ "$n" -ge 2 ] || { [ "$n" -ge 1 ] && [ $(( $(date +%s) - last )) -lt 14400 ]; }; then
+              echo "Scheduled runs today: $n (last at $last); nothing to do."; echo "skip=1" >> "$GITHUB_OUTPUT"
+            fi
           fi
       - name: Write, check and publish briefs (automatic; see the limits below)
         if: steps.once.outputs.skip != '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-          # Spend cap per run (hard limits on model calls). Measured runs used 11 to 19 of each; 24 covers a full run.
-          SP_MAX_DRAFT_CALLS: '24'    # calls to the writing model (briefs + Pro analysis)
-          SP_MAX_REVIEW_CALLS: '24'   # calls to the editor model (reviews + claim checks)
-          # New briefs published per run. Set to '0' to draft and hold everything for manual approval (nothing new goes live).
-          SP_MAX_PUBLISH: '5'
+          # Spend cap per run (hard limits on model calls). Since 11 Dec: 8 drafts + up to 4 fixes + Pro analysis of what is published.
+          # The real tokens of each run are saved in <date>.json -> budget.tokens, to price it.
+          SP_MAX_DRAFT_CALLS: '30'    # calls to the writing model (briefs, fixes and Pro analysis)
+          SP_MAX_REVIEW_CALLS: '30'   # calls to the editor model (reviews, second reviews and claim checks)
+          SP_MAX_ITEMS: '8'           # drafts written per run
+          SP_MAX_FIXES: '4'           # held drafts that get one rewrite and a second review, per run
+          # New briefs published per run, and per day across runs (Martin, 11 Dec: at least 5, about 8, never more than 12).
+          # Set SP_MAX_PUBLISH to '0' to draft and hold everything for manual approval (nothing new goes live).
+          SP_MAX_PUBLISH: '8'
+          SP_DAY_MIN: '5'
+          SP_DAY_MAX: '12'
+          # Money cap (Martin, 11 Dec 2026: the AI credits are shared with LeadLens; this robot may spend at most 50 dollars a month).
+          # Stage 1 (until the free launch, about 5 Jan 2027): 20 dollars, about 4 or 5 stories a day, while there are no readers yet.
+          # Stage 2 (from the launch): raise to 45 (keeps a margin under 50). Spread over the weekdays left in the month; a morning run
+          # uses at most half of the day's share. News drafts come first; the Pro analysis only uses what is left in a run.
+          # spend.json on the drafts branch keeps the record.
+          SP_MONTH_USD: '20'
+          SP_INSIGHT_BACKFILL: '0'    # no Pro analysis for older stories (it spent money on stories already on the site)
           # Duplicates and expiry (tools/news_checks.py, no model calls). '1': a live brief that repeats the source of another
           # (or of a withdrawn one) is withdrawn with its reason in retracted.json; a brief whose moment has passed (one-day
           # quote, weekly summary...) leaves the home page and its page says why. '0' turns both off (duplicates are still held).
