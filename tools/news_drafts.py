@@ -35,7 +35,8 @@ MAX_FIXES = max(0, int(os.environ.get("SP_MAX_FIXES", "4")))
 REGION_OK = re.compile(r"\b(US|Colombia)\b")
 TOKENS = {"draft": {"in": 0, "out": 0}, "review": {"in": 0, "out": 0}}   # real usage reported by the API, to price each run
 # Money cap (Martin, 11 Dec 2026): the AI credits are shared with LeadLens, 100 dollars in all; this robot may never spend more than
-# SP_MONTH_USD a month. Spending is spread over the weekdays left in the month, so the cap is never reached on day 10 and the
+# SP_MONTH_USD a month. Spending is spread over the days left in the month (a Saturday or Sunday counts as half a day:
+# fewer news, Martin asked on 11 Dec for weekend runs too), so the cap is never reached on day 10 and the
 # rest of the month left empty. Before each call the worst case (its input plus the full max_tokens of output) must fit in
 # today's allowance; after it, the real cost from the API's usage is added. Kept in spend.json on the drafts branch.
 MONTH_USD = float(os.environ.get("SP_MONTH_USD", "45"))
@@ -54,18 +55,22 @@ def thinking_fields(model, kind):
 def price(model):
     return next(v for k, v in PRICE.items() if k and k in model) if any(k and k in model for k in PRICE) else PRICE[""]
 SPEND = {"month": 0.0, "today_before": 0.0, "run": 0.0, "allow_today": MONTH_USD, "limit": MONTH_USD, "month_key": "", "day_key": ""}
-def weekdays_left(d):
-    """Weekdays from d to the end of its month, d included (at least 1, so a weekend run still has a share)."""
-    n, x = 0, d
-    while x.month == d.month: n += x.weekday() < 5; x += timedelta(days=1)
-    return max(1, n)
+def day_weight(d):
+    """A weekday counts 1, a Saturday or Sunday 0.5: fewer news on weekends, so half the money."""
+    return 1.0 if d.weekday() < 5 else 0.5
+def days_left(d):
+    """Days from d to the end of its month, d included, weekends counted as half."""
+    n, x = 0.0, d
+    while x.month == d.month: n += day_weight(x); x += timedelta(days=1)
+    return max(0.5, n)
 def spend_load(today):
     p = os.path.join(OUT, "spend.json"); data = json.load(open(p)) if os.path.exists(p) else {}
     mk = today[:7]; days = data.get(mk, {})
     SPEND.update(month_key=mk, day_key=today, run=0.0, today_before=float(days.get(today, 0.0)),
                  month=sum(float(v) for k, v in days.items() if k != today))
     left = max(0.0, MONTH_USD - SPEND["month"])
-    SPEND["allow_today"] = left / weekdays_left(datetime.fromisoformat(today).date())
+    _d = datetime.fromisoformat(today).date()
+    SPEND["allow_today"] = left * day_weight(_d) / days_left(_d)
     # a morning run keeps half of what is left today for the afternoon run
     SPEND["limit"] = SPEND["allow_today"] if datetime.now(BOGOTA).hour >= 12 else SPEND["today_before"] + max(0.0, SPEND["allow_today"] - SPEND["today_before"]) / 2
 def spend_save():
@@ -837,13 +842,14 @@ def selftest():
     g["MONTH_USD"] = 45.0
     def costly(body, kind="draft", model=""):   # each answer reports usage, as the real API does
         out = fake_http(body, kind); pin, pout = price(model); SPEND["run"] += (3000 * pin + 2500 * pout) / 1e6; return out
-    _now = datetime.now(BOGOTA); cap = 0.3 * weekdays_left(_now.date()) * (1 if _now.hour >= 12 else 2)   # a run limit of US$0.30
+    _now = datetime.now(BOGOTA); cap = 0.3 * days_left(_now.date()) / day_weight(_now.date()) * (1 if _now.hour >= 12 else 2)   # a run limit of US$0.30
     g["_http"] = costly; g["MONTH_USD"] = cap; rep, live, summ = run(16, 12, 5); g["_http"] = fake_http; g["MONTH_USD"] = 45.0
     m = rep["budget"]["money"]
     assert m["today_usd"] <= m["run_limit_usd"] <= 0.31 and 0 < len(live["briefs"]) < 4 and rep["budget"]["hit"], ("money cap mid-run", m)
     sp = json.load(open(os.path.join(OUT, "spend.json")))
     assert abs(sum(sp[day[:7]].values()) - m["today_usd"]) < 1e-6, "spend.json keeps the day's spend"
-    assert weekdays_left(datetime(2026, 12, 31).date()) == 1 and weekdays_left(datetime(2026, 12, 26).date()) == 4, "weekdays left"
+    assert days_left(datetime(2026, 12, 31).date()) == 1 and days_left(datetime(2026, 12, 26).date()) == 5, "days left (Sat 26 to Thu 31: 0.5+0.5+4)"
+    assert day_weight(datetime(2026, 12, 12).date()) == 0.5 and day_weight(datetime(2026, 12, 14).date()) == 1, "weekend counts half"
     # every story goes live with its Pro analysis (11 Dec 2026)
     g["SB_KEY"] = "selftest"; real_mi = g["make_insight"]; real_ta = g["_track_add"]; real_sb = g["sb_stored"]; g["sb_stored"] = lambda ids: None   # no network in the selftest
     g["make_insight"] = lambda b: (INSIGHT_LOG.append({"id": b["id"], "result": "skipped: call budget reached"}), None)[1]
