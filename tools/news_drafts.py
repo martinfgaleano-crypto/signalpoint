@@ -185,6 +185,9 @@ def same_figure(title, other):
     mine = {f.replace(",", ".") for f in FIG.findall(title)}
     theirs = {f.replace(",", ".") for t in (other.get("title", ""), (other.get("es") or {}).get("title", "")) for f in FIG.findall(t or "")}
     return bool(mine & theirs)
+def fresh(c):
+    """Published today, Bogotá time (the feed date). Until 11 Dec most of a day's runs went to the day before's stories."""
+    return c.get("date") == datetime.now(BOGOTA).date().isoformat()
 def by_source(q, shown=None):
     """Round-robin across outlets, keeping each outlet's own order, so one prolific feed cannot fill a run.
     Official releases (grade A) keep the lead; among media, the outlet least seen on the site goes first."""
@@ -196,7 +199,7 @@ def by_source(q, shown=None):
     for c in q: vol[house(c["feed"])] = vol.get(house(c["feed"]), 0) + 1
     # ties: the outlet with fewer stories today first, since a big feed gets other chances
     # what touches a household's money first (official or not); among those, the outlet least seen on the site, then the smaller feed
-    lists.sort(key=lambda g: (-min(pocket(g[0]), 4) if "desc" in g[0] else 0, g[0].get("grade") != "A", shown.get(house(g[0]["feed"]), 0), vol[house(g[0]["feed"])]))
+    lists.sort(key=lambda g: (not fresh(g[0]), -min(pocket(g[0]), 4) if "desc" in g[0] else 0, g[0].get("grade") != "A", shown.get(house(g[0]["feed"]), 0), vol[house(g[0]["feed"])]))
     out = []
     while any(lists):
         for g in lists:
@@ -250,7 +253,7 @@ Return ONE JSON object, no prose, with exactly these keys:
    written for a reader with no finance training: say what happened in everyday words (subject + plain verb + figure), e.g. "Investors expect the Fed to raise rates this week" not "Markets price Fed hike";
    no market jargon in either title (no "price in"/"descuentan", "tightening"/"ajuste", "hawkish", "dovish", "consensus"/"consenso", "nonfarm payrolls"/"nómina no agrícola", "H2"/"2S", "IPO"/"OPI", "EBITDA", "basis points"/"puntos básicos", "yield"/"rendimiento");
    spell out what an acronym stands for or use a common word instead, except Fed, DANE, BanRep, PIB/GDP, IPC/CPI, S&P 500 and Colcap,
- "category": one of "Central banks","Macro data","Earnings","M&A","Corporate","Regulation","Commodities","Geopolitics","Other",
+ "category": one of "Central banks","Macro data","Earnings","M&A","Corporate","Regulation","Commodities","Geopolitics","Other" (the dollar, interest rates, inflation, jobs and stock-market moves are "Macro data", or "Central banks" when a central bank decided or said it; "Other" only when nothing else fits),
  "region": "Colombia" or "US" ("US / Global" when a US event moves markets worldwide). SignalPoint covers only the US and Colombia: a story about another country is acceptable only when the source shows how it moves prices, rates, the dollar, oil or stocks in the US or Colombia, and then region is the market it moves,
  "eventDate": "YYYY-MM-DD" (the day the event happened, not in the future),
  "evidence": "A" if the source is the primary document (central bank, statistics office, company filing), "B" if attributed press reporting, "C" if a single unconfirmed report,
@@ -333,10 +336,16 @@ the text recommends buying, selling or holding, or gives a price target; the Spa
 an actor's impact is asserted without support in the source;
 the story is mainly about a country other than the US or Colombia and the source does not show a concrete effect on prices, rates, the dollar, oil or stocks in the US or Colombia;
 the title or summary would confuse a reader with no finance training (unexplained jargon, a figure without its unit or date); a "meaning" move contradicts standard textbook economics, is written as a forecast instead of a tendency, or its "good" sign is wrong for an ordinary household. relevance: how useful this is for a young Colombian following markets
-(5 = central bank, inflation, GDP, the peso, major listed companies; 1 = lifestyle or minor local news). List concrete issues; empty if none."""
+(5 = central bank, inflation, GDP, the peso, major listed companies; 1 = lifestyle or minor local news). List concrete issues; empty if none.
+Cosmetic points that leave the brief neither wrong nor confusing (category choice, a small wording difference, style) go in "minor": {"minor": ["..."]}. They never fail the draft."""
+def settle(rv):
+    """An editor verdict held only for points it calls minor is a pass (11 Dec: the Dec 11 dollar story was held only for its category)."""
+    if isinstance(rv, dict) and rv.get("pass") is False and rv.get("issues") and all(str(i).strip().lower().startswith("minor") for i in rv["issues"]):
+        rv["minor"] = list(rv.get("minor") or []) + rv["issues"]; rv["issues"] = []; rv["pass"] = True; rv["settled"] = "only minor points"
+    return rv
 def review(b, src, feed_date=""):
     t = _call([{"role": "user", "content": REVIEW + "\n\nDRAFT:\n" + json.dumps(b, ensure_ascii=False) + "\n\nPUBLICATION DATE (from the publisher's feed): " + (feed_date or "unknown") + "\n\nSOURCE TEXT:\n" + src[:9000] + "\n\nOutput only the JSON object."}], model=REVIEW_MODEL, kind="review")
-    return _parse(t)
+    return settle(_parse(t))
 FIX = """The editor held your DRAFT brief for the ISSUES listed below. Rewrite the brief so every issue is fixed, using only the SOURCE TEXT.
 Change only what the issues require. When the source cannot support a claim, remove it or mark the actor "undetermined"; never reword an unsupported claim to keep it.
 Keep the same JSON keys and every rule above."""
@@ -369,7 +378,7 @@ def main():
     raw_cand = list(cand)
     def score(c): return len(PRIORITY.findall(c["title"] + " " + c["desc"]))
     cand = [c for c in cand if c["link"] not in seen and not SKIP.search(c["title"]) and (c["grade"] == "A" or score(c) >= 1)]
-    cand.sort(key=lambda c: (-min(pocket(c), 4), c["grade"], -score(c)))   # what touches a household.s money first, then official before media
+    cand.sort(key=lambda c: (not fresh(c), -min(pocket(c), 4), c["grade"], -score(c)))   # today's news first (Martin, 11 Dec: "no veo las noticias de hoy")   # what touches a household.s money first, then official before media
     cand = [c for c in cand if not ((c["feed"].startswith("US Securities") or c["feed"].startswith("US Energy")) and score(c) < 1)]   # EIA: national fuel and oil prices, not one state's market
     cand = [c for c in cand if c["feed"] not in LATAM_FEEDS or COLOMBIA_ANGLE.search(c["title"] + " " + c["desc"])]
     cand = [c for c in cand if not off_topic(c)]
@@ -884,6 +893,13 @@ def selftest():
     g["DRAFT_THINKING"] = "off"; assert thinking_fields("claude-sonnet-5-5", "draft") == {"thinking": {"type": "between_tools"}}, "thinking off"
     g["DRAFT_THINKING"] = "low"; IN_INSIGHT[0] = True; assert thinking_fields("claude-sonnet-5-5", "draft") == {}, "the analysis keeps full thinking"; IN_INSIGHT[0] = False
     g["DRAFT_THINKING"] = "default"; assert thinking_fields("claude-sonnet-5-5", "draft") == {}, "thinking default"
+    # 11 Dec: a verdict held only for minor points passes; a real issue still holds; today's news comes first
+    assert settle({"pass": False, "relevance": 5, "issues": ["Minor: the category 'Other' is too generic."]})["pass"] is True, "minor only passes"
+    assert settle({"pass": False, "relevance": 5, "issues": ["Minor: x", "The figure 3.7% is not in the source."]})["pass"] is False, "a real issue holds"
+    assert fresh({"date": datetime.now(BOGOTA).date().isoformat()}) and not fresh({"date": "2026-01-01"}), "fresh"
+    _t = datetime.now(BOGOTA).date().isoformat()
+    q = by_source([{"feed": "Portafolio", "grade": "B", "title": "Old inflación", "desc": "", "date": "2026-01-01"}, {"feed": "Semana (economía)", "grade": "B", "title": "Hoy inflación", "desc": "", "date": _t}])
+    assert q[0]["title"] == "Hoy inflación", "today's outlet first"
     checks_selftest()
     print("selftest ok")
 def checks_selftest():
