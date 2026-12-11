@@ -15,7 +15,7 @@ Usage:
 import argparse, hashlib, json, os, re, sys
 from datetime import date, datetime, timedelta, timezone
 
-SITE = "https://martinfgaleano-crypto.github.io/signalpoint/"
+SITE = "https://signalpointnews.com/"
 FEED_BASE = "https://raw.githubusercontent.com/martinfgaleano-crypto/signalpoint/data/"
 HORIZON = 60   # days ahead, as on the site
 

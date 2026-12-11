@@ -5,7 +5,7 @@ import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 
 const LIMIT = { free: 3, pro: 30 };
 const MODEL = Deno.env.get("SP_ASK_MODEL") ?? "claude-haiku-5-5";
-const ORIGINS = ["https://martinfgaleano-crypto.github.io", "https://claude.ai"];
+const ORIGINS = ["https://signalpointnews.com", "https://www.signalpointnews.com", "https://martinfgaleano-crypto.github.io", "https://claude.ai"];
 
 function cors(origin: string | null) {
   const o = origin && (ORIGINS.includes(origin) || origin.endsWith(".claudeusercontent.com")) ? origin : ORIGINS[0];

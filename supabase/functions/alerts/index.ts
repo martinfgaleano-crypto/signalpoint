@@ -12,7 +12,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 import { parseFx, crossed, lastTwo, latestByEmail, stopSource } from "./fx.js";
 const RAW = "https://raw.githubusercontent.com/martinfgaleano-crypto/signalpoint/data/markets-live.json";
-const SITE = "https://martinfgaleano-crypto.github.io/signalpoint/";
+const SITE = "https://signalpointnews.com/";
 const FN = (Deno.env.get("SUPABASE_URL") ?? "") + "/functions/v1/alerts";
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
 async function sign(id: string) {

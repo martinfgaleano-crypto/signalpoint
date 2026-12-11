@@ -78,7 +78,7 @@ def card(b, lang):
     d.text((M, H - 98), L[lang]["not"] + " · signalpoint", font=F("Regular", 26), fill=MUTE)
     return im
 
-BASE = "https://martinfgaleano-crypto.github.io/signalpoint/"
+BASE = "https://signalpointnews.com/"
 def moves(b): return [m for m in ((b.get("meaning") or {}).get("moves") or []) if isinstance(m, dict) and m.get("es") and m.get("en")][:4]
 def link(b, lang, de): return BASE + ("en/" if lang == "en" else "") + "brief/" + b["id"] + "/?de=" + de
 def mean_lines(b, lang):

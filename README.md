@@ -4,7 +4,7 @@ El mercado en palabras simples. Un briefing de eventos de mercado y economía: q
 
 **No es tiempo real. No es asesoría de inversión.**
 
-Sitio: https://martinfgaleano-crypto.github.io/signalpoint/
+Sitio: https://signalpointnews.com/
 
 ## Qué hay aquí
 | Carpeta | Qué es |

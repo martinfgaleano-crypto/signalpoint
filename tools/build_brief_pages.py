@@ -17,7 +17,7 @@ import argparse, glob, html, json, os, re, sys
 from datetime import datetime, timezone
 from xml.etree import ElementTree as ET
 
-BASE = "https://martinfgaleano-crypto.github.io/signalpoint/"   # the ONE place to change when the domain changes
+BASE = "https://signalpointnews.com/"   # the ONE place to change when the domain changes
 SITE = "SignalPoint"
 # Anonymous visit count for the static story pages, same table and rules as the app (no cookies, no IP, Do Not Track and
 # ?notrack=1 respected). ?de=wa|ig|grupo in a shared link says which channel brought the visit.
