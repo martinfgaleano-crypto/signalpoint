@@ -25,3 +25,5 @@ ul.rel{padding-left:18px}footer{font-size:.8rem;color:#5B6478;max-width:720px;ma
 .debt-h{font-size:.85rem;font-weight:700;margin:12px 0 0}
 ol.ord{padding-left:22px;margin:8px 0}ol.ord li{margin:2px 0}
 @media (max-width:420px){h1{font-size:1.7rem}.card{padding:12px 10px}.card b{font-size:1rem}}
+.kinds{display:flex;flex-direction:column;gap:6px;margin:6px 0 4px}.kinds label{display:flex;gap:10px;align-items:center;font-size:1rem;padding:10px 12px;border:2px solid #E3E7F0;border-radius:12px;background:#fff;cursor:pointer}.kinds input{flex:none;width:20px;height:20px;accent-color:#2F5BFF}
+ol.dl li{padding:4px 0;border-bottom:1px solid #EEF1F7}
