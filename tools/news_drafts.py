@@ -660,11 +660,19 @@ def publish(report, today):
     live["briefs"] = [b for b in live["briefs"] if b["id"] not in retracted][:KEEP_LIVE]
     keep = {b["id"] for b in live["briefs"]}; live["insights"] = {k: v for k, v in live.get("insights", {}).items() if k in keep}
     done_back = 0
-    for b in live["briefs"]:   # briefs published before analysis existed get theirs a few per run
+    # Any live story still without its Pro analysis gets it automatically, newest first, a few per run and inside the money cap
+    # (Martin, 11 Dec 2026: "debería ser automático"). An analysis that fails twice is not paid for again (live["insight_failed"]).
+    failed = live.setdefault("insight_failed", {})
+    for b in live["briefs"]:
         if MAX_PUBLISH <= 0 or done_back >= int(os.environ.get("SP_INSIGHT_BACKFILL", "4")): break
-        if b["id"] in live["insights"]: continue
-        ins = make_insight(b); done_back += 1
-        if ins: _track_add(track, b, ins); live["insights"][b["id"]] = ins
+        if b["id"] in live["insights"] or failed.get(b["id"], 0) >= 2: continue
+        ins = make_insight(b)
+        why = (INSIGHT_LOG[-1].get("result") if INSIGHT_LOG and INSIGHT_LOG[-1].get("id") == b["id"] else "") or ""
+        if why.startswith("skipped"): break   # no money left this run: try again next run
+        done_back += 1
+        if ins: _track_add(track, b, ins); live["insights"][b["id"]] = ins; failed.pop(b["id"], None)
+        elif SB_KEY: failed[b["id"]] = failed.get(b["id"], 0) + 1
+    live["insight_failed"] = {k: v for k, v in failed.items() if k in {x["id"] for x in live["briefs"]}}
     try: track = insight_ml.score(track)
     except Exception as e: print("track scoring failed", repr(e)[:120])
     json.dump(track, open(tp, "w"), ensure_ascii=False, indent=1)
@@ -769,6 +777,16 @@ def selftest():
     g["make_insight"] = lambda b: {"tease": "t"}; g["_track_add"] = lambda t, b, i: None
     rep, live, summ = run(16, 12, 5)      # with its analysis every story goes live
     assert len(live["briefs"]) == 4 and len(live["insights"]) == 4, "published with analysis"
+    # stories left without analysis are completed automatically; a failing one is tried twice at most
+    g["make_insight"] = lambda b: (INSIGHT_LOG.append({"id": b["id"], "result": "rejected"}), None)[1]
+    g["OUT"] = tempfile.mkdtemp(); os.makedirs(os.path.join(OUT, "live"))
+    json.dump({"briefs": [{"id": "old-%d" % k, "title": "Old %d" % k, "source": {"url": "https://example.test/old%d" % k}} for k in range(2)]}, open(os.path.join(OUT, "live", "briefs-live.json"), "w"))
+    tries = []
+    g["make_insight"] = lambda b: (tries.append(b["id"]), INSIGHT_LOG.append({"id": b["id"], "result": "rejected"}), None)[2]
+    for _ in range(3): CALLS.update(draft=0, review=0); publish({"briefs": [], "audit": [], "rejected": []}, day)
+    assert tries.count("old-0") == 2 and tries.count("old-1") == 2, ("failed analysis tried twice at most", tries)
+    g["make_insight"] = lambda b: {"tease": "t"}; json.dump({"briefs": [{"id": "new", "title": "New", "source": {"url": "https://example.test/new"}}]}, open(os.path.join(OUT, "live", "briefs-live.json"), "w"))
+    publish({"briefs": [], "audit": [], "rejected": []}, day); assert "new" in json.load(open(os.path.join(OUT, "live", "briefs-live.json")))["insights"], "missing analysis completed"
     g["make_insight"] = real_mi; g["SB_KEY"] = ""; g["_track_add"] = real_ta
     g["MIN_RELEVANCE"] = 6; rep, live, summ = run(16, 12, 5); g["MIN_RELEVANCE"] = 4   # relevance below the bar: held
     assert live["briefs"] == [] and all(a["decision"] == "hold" for a in rep["audit"]), "relevance bar"
