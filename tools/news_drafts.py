@@ -36,6 +36,15 @@ TOKENS = {"draft": {"in": 0, "out": 0}, "review": {"in": 0, "out": 0}}   # real 
 MONTH_USD = float(os.environ.get("SP_MONTH_USD", "45"))
 PRICE = {"sonnet": (2.0, 10.0), "opus": (4.0, 20.0), "haiku": (0.5, 2.5), "": (10.0, 50.0)}   # dollars per million tokens (in, out); unknown models priced high
 MAX_OUT = 4000
+# How much the writer thinks before it writes (thinking tokens are billed as output). "default": the model's own setting
+# (Sonnet 5.5: adaptive thinking, effort high); "off": no thinking ({"type": "between_tools"}, Sonnet 5.5 only); "low"/"medium": a lower effort.
+# The editor (Opus 5.5) always keeps its own setting: it is the quality check.
+DRAFT_THINKING = os.environ.get("SP_DRAFT_THINKING", "default")
+def thinking_fields(model, kind):
+    if kind != "draft" or DRAFT_THINKING == "default" or "sonnet-5-5" not in model: return {}
+    if DRAFT_THINKING == "off": return {"thinking": {"type": "between_tools"}}
+    if DRAFT_THINKING in ("low", "medium"): return {"output_config": {"effort": DRAFT_THINKING}}
+    return {}
 def price(model):
     return next(v for k, v in PRICE.items() if k and k in model) if any(k and k in model for k in PRICE) else PRICE[""]
 SPEND = {"month": 0.0, "today_before": 0.0, "run": 0.0, "allow_today": MONTH_USD, "limit": MONTH_USD, "month_key": "", "day_key": ""}
@@ -259,7 +268,7 @@ Never recommend buying, selling or holding anything, never give price targets or
 def _call(messages, model=None, kind="draft"):
     if budget_left(kind) <= 0: raise BudgetExceeded(kind + " call budget reached")   # checked before any request is sent
     m = model or MODEL; pin, pout = price(m)
-    body = json.dumps({"model": m, "max_tokens": MAX_OUT, "messages": messages}).encode()
+    body = json.dumps(dict({"model": m, "max_tokens": MAX_OUT, "messages": messages}, **thinking_fields(m, kind))).encode()
     worst = (len(body) / 3.0 * pin + MAX_OUT * pout) / 1e6   # about 3 characters a token or more: a generous input count
     if SPEND["today_before"] + SPEND["run"] + worst > SPEND["limit"]:
         raise BudgetExceeded("money: this run's share of the monthly cap (US$%.2f today of US$%.0f a month) is used" % (SPEND["allow_today"], MONTH_USD))
