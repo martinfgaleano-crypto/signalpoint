@@ -260,10 +260,9 @@
     }
    ],
    "insight_status": {
-    "with_analysis": 37,
+    "with_analysis": 38,
     "missing": [
      "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
-     "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
      "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
     ],
     "removed": []
@@ -276,8 +275,8 @@
    "fixed_then_published": 0,
    "last_run": {
     "calls": {
-     "draft": 6,
-     "review": 5
+     "draft": 0,
+     "review": 0
     },
     "limits": {
      "draft": 30,
@@ -288,16 +287,16 @@
     "fixes": 0,
     "tokens": {
      "draft": {
-      "in": 29943,
-      "out": 12069
+      "in": 0,
+      "out": 0
      },
      "review": {
-      "in": 25950,
-      "out": 5502
+      "in": 0,
+      "out": 0
      }
     },
     "money": {
-     "run_usd": 0.3944,
+     "run_usd": 0.0,
      "today_usd": 1.242,
      "allow_today_usd": 1.3333,
      "run_limit_usd": 1.3333,
@@ -305,7 +304,8 @@
      "month_cap_usd": 20.0
     },
     "hit": [
-     "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.90 of US$1.33 this run)"
+     "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)",
+     "Pro analysis skipped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)"
     ]
    },
    "short_of_min": 0

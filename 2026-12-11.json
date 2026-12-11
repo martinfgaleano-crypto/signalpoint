@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:38:49.089101+00:00",
+ "generatedAt": "2026-12-11T17:49:20.767538+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
@@ -14,7 +14,7 @@
   "El Colombiano (negocios)": "36 (first date: Fri, 11 Dec 2026 16:48:07 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "3 (first date: Fri, 11 Dec 2026 11:18:00 -0500)",
+  "US Securities and Exchange Commission": "4 (first date: Fri, 11 Dec 2026 12:39:07 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "11 (first date: Fri, 11 Dec 2026 14:01:23 GMT)",
   "CNBC Finance": "8 (first date: Fri, 11 Dec 2026 16:23:44 GMT)",
@@ -1612,20 +1612,20 @@
   }
  ],
  "candidates": {
-  "from_feeds": 340,
-  "after_filter": 111,
+  "from_feeds": 341,
+  "after_filter": 110,
   "sample": [
-   "Stock market sees major selloff amid stubborn inflation, higher interest rates",
-   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+   "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
    "El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
-   "Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
-   "Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es",
-   "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "OIT reveló que nunca recomendó subir 23% el salario mínimo en 2026 del gobierno Petro",
+   "Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
+   "ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre",
+   "AI hurts the economy by taking over entry-level jobs, analysis finds",
    "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía co",
    "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
   ],
   "dropped": {
-   "seen": 45,
+   "seen": 46,
    "skip": 6,
    "no_topic": 150,
    "duplicate": 4
@@ -1664,11 +1664,12 @@
   ]
  },
  "this_run": [
-  "CBS MoneyWatch | Stock market sees major selloff amid stubborn inflation, higher interest rates",
-  "El Colombiano (negocios) | ¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+  "CNBC Finance | Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
   "La República | El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
-  "Portafolio | Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
-  "Semana (economía) | Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es"
+  "El Colombiano (negocios) | OIT reveló que nunca recomendó subir 23% el salario mínimo en 2026 del gobierno Petro",
+  "Valora Analitik | Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
+  "Bloomberg Línea | ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre",
+  "CBS MoneyWatch | AI hurts the economy by taking over entry-level jobs, analysis finds"
  ],
  "duplicates_skipped": [
   {
@@ -1964,12 +1965,11 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-11T17:39:35.602187+00:00",
+  "checkedAt": "2026-12-11T17:49:21.804928+00:00",
   "stories": 40,
-  "with_analysis": 37,
+  "with_analysis": 38,
   "missing": [
    "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
-   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
    "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
   ],
   "removed": [],
@@ -1977,66 +1977,18 @@
  },
  "insight_checks": [
   {
-   "id": "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 16,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
-  },
-  {
    "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
    "events": [
     "fed_hike"
    ],
-   "rounds": [
-    {
-     "claims": 17,
-     "unsupported": [
-      {
-       "text": "Inflation cooled a little, to 3.7% from about 4%, mostly because gas fell 8.6%. / La inflación bajó un poco ... sobre todo porque la gasolina cayó 8,6 %.",
-       "why": "The source credits the 8.6% gas drop only with the 0.1% monthly decline. Neither the source nor the brief says gas was the main cause of the yearly rate falling from about 4% to 3.7%."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 20,
-     "unsupported": [
-      {
-       "text": "That is still far above the Fed's 2% target. / Sigue muy por encima de la meta de 2 % de la Fed.",
-       "why": "Placed after the core figure, 'that' reads as the 2.9% core rate. The source and brief say the yearly headline rate of 3.7% is far above the 2% target, not core inflation."
-      }
-     ],
-     "numbers_missing": []
-    }
-   ],
-   "result": "rejected"
-  },
-  {
-   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
-   "events": [
-    "fed_hike",
-    "fed_cut"
-   ],
-   "rounds": [
-    {
-     "claims": 20,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
+   "rounds": [],
+   "result": "skipped: call budget reached"
   }
  ],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 5
+   "draft": 0,
+   "review": 0
   },
   "limits": {
    "draft": 30,
@@ -2047,16 +1999,16 @@
   "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 29943,
-    "out": 12069
+    "in": 0,
+    "out": 0
    },
    "review": {
-    "in": 25950,
-    "out": 5502
+    "in": 0,
+    "out": 0
    }
   },
   "money": {
-   "run_usd": 0.3944,
+   "run_usd": 0.0,
    "today_usd": 1.242,
    "allow_today_usd": 1.3333,
    "run_limit_usd": 1.3333,
@@ -2064,7 +2016,8 @@
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.90 of US$1.33 this run)"
+   "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)",
+   "Pro analysis skipped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.33 this run)"
   ]
  }
 }
