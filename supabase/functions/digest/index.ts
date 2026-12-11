@@ -7,7 +7,7 @@
 // Results never include readers' email addresses.
 import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 const RAW = "https://raw.githubusercontent.com/martinfgaleano-crypto/signalpoint";
-const SITE = "https://martinfgaleano-crypto.github.io/signalpoint/";
+const SITE = "https://signalpointnews.com/";
 const FN = (Deno.env.get("SUPABASE_URL") ?? "") + "/functions/v1/digest";
 async function sign(id: string) {
   const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(Deno.env.get("DIGEST_SECRET") ?? ""), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<base href="/signalpoint/">
+<base href="/">
 <meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1941,14 +1941,14 @@ html .dl-s.goal small{white-space:nowrap}
 <meta property="og:description" content="SignalPoint explica en palabras simples los eventos del mercado y la economía, con la fuente a un clic; es contenido educativo, no asesoría de inversión.">
 <meta property="og:locale" content="es_CO">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:image" content="https://martinfgaleano-crypto.github.io/signalpoint/og.png">
+<meta property="og:image" content="https://signalpointnews.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="SignalPoint: el mercado en palabras simples">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SignalPoint · El mercado en palabras simples">
 <meta name="twitter:description" content="SignalPoint explica en palabras simples los eventos del mercado y la economía, con la fuente a un clic; es contenido educativo, no asesoría de inversión.">
-<meta name="twitter:image" content="https://martinfgaleano-crypto.github.io/signalpoint/og.png">
+<meta name="twitter:image" content="https://signalpointnews.com/og.png">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -3555,7 +3555,7 @@ function icsEsc(t){return String(t||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;"
 function icsFile(evs){
   var now=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z",L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//SignalPoint//Calendar//"+(S.lang==="es"?"ES":"EN"),"CALSCALE:GREGORIAN","METHOD:PUBLISH"];
   evs.forEach(function(e){var c=ACAT[e.kind]||{},d=e.due.replace(/-/g,""),nx=new Date(Date.parse(e.due+"T12:00:00Z")+864e5).toISOString().slice(0,10).replace(/-/g,"");
-    var q=e.ws&&!e.topic?T("To be checked: ","Por comprobar: "):"",desc=(e.why||c.why||"")+"\n\n"+(e.items.length?T("To be checked that day:","Por comprobar ese d\u00eda:")+"\n":"")+e.items.slice(0,3).map(function(x){return "- "+x.w.text}).join("\n")+"\n\n"+T("Read it on SignalPoint: ","L\u00e9elo en SignalPoint: ")+"https://martinfgaleano-crypto.github.io/signalpoint/#checkpoints";
+    var q=e.ws&&!e.topic?T("To be checked: ","Por comprobar: "):"",desc=(e.why||c.why||"")+"\n\n"+(e.items.length?T("To be checked that day:","Por comprobar ese d\u00eda:")+"\n":"")+e.items.slice(0,3).map(function(x){return "- "+x.w.text}).join("\n")+"\n\n"+T("Read it on SignalPoint: ","L\u00e9elo en SignalPoint: ")+"https://signalpointnews.com/#checkpoints";
     L.push("BEGIN:VEVENT","UID:"+d+"-"+(e.id?e.id.split("|")[1]:e.kind)+"@signalpoint","DTSTAMP:"+now,"DTSTART;VALUE=DATE:"+d,"DTEND;VALUE=DATE:"+nx,"SUMMARY:"+icsEsc("SignalPoint \u00b7 "+q+((S.lang==="es"&&typeof UI_ES!=="undefined"&&UI_ES[e.title])||e.title)),"DESCRIPTION:"+icsEsc(desc),
       "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(q+e.title),"TRIGGER:-PT15H","END:VALARM","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(q+e.title),"TRIGGER:PT8H","END:VALARM","END:VEVENT")});
   /* RFC 5545: lines over 75 bytes are folded. */
@@ -3787,7 +3787,7 @@ function award(xp){
 }
 function streakNow(){var p=prog(),t=todayISO(),y=new Date();y.setDate(y.getDate()-1);var yi=y.getFullYear()+"-"+String(y.getMonth()+1).padStart(2,"0")+"-"+String(y.getDate()).padStart(2,"0");return p.last===t||p.last===yi?(+p.streak||0):0}
 /* ---------- Onboarding, sharing ---------- */
-var SITE_URL="https://martinfgaleano-crypto.github.io/signalpoint/";
+var SITE_URL="https://signalpointnews.com/";
 /* Entry by need: only points to lessons and calculators that already exist. */
 var NEEDS=[
  {id:"credit",en:"I have a loan",es:"Tengo un crédito",l:["cr1","cr2","cr3","cr8"],c:["loan","rate"]},
