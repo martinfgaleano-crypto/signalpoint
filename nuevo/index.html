@@ -3544,8 +3544,8 @@ var FREE_LIST=3;
 function proLock(what){return '<button class="prolock" data-view="plans" aria-label="'+esc(what)+' is part of Pro. See plans"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pro</button>'}
 /* Prices by market: COP for visitors in Colombia, USD for everyone else. */
 function priceCOP(){return S.lang==="es"}
-function priceMain(){return priceCOP()?T("COP 9,900","COP 9.900"):"US$2.99"}
-function priceNote(){return priceCOP()?T("or COP 99,000 a year (two months free).","o COP 99.000 al año (dos meses gratis)."):T("or US$29 a year (about two months free).","o US$29 al año (cerca de dos meses gratis).")}
+function priceMain(){return priceCOP()?T("COP 9,900","COP 9.900"):"US$4.99"}
+function priceNote(){return priceCOP()?T("or COP 99,000 a year (two months free).","o COP 99.000 al año (dos meses gratis)."):T("or US$49 a year (about two months free).","o US$49 al año (cerca de dos meses gratis).")}
 /* Pro = "avisos a tu medida" (Martin, 10 Dec 2026). The dollar alert is in test: the number is kept in this browser and on the waitlist row. */
 function fxAlert(){try{var a=JSON.parse(localStorage.getItem("signalpoint.fxalert")||"null");return a&&a.n>0&&(a.dir==="up"||a.dir==="down")?a:null}catch(e){return null}}
 function fxNum(v){v=String(v||"").replace(/[^\d.,]/g,"");if(!v)return NaN;v=/,\d{1,2}$/.test(v)?v.replace(/\./g,"").replace(",","."):v.replace(/[.,](?=\d{3}(\D|$))/g,"");return parseFloat(v)}
