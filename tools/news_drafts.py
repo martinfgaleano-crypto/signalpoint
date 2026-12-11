@@ -738,6 +738,11 @@ def selftest():
     sp = json.load(open(os.path.join(OUT, "spend.json")))
     assert abs(sum(sp[day[:7]].values()) - m["today_usd"]) < 1e-6, "spend.json keeps the day's spend"
     assert weekdays_left(datetime(2026, 12, 31).date()) == 1 and weekdays_left(datetime(2026, 12, 26).date()) == 4, "weekdays left"
+    # writer thinking setting (11 Dec 2026): only the writer on Sonnet 5.5 changes; the editor never does
+    g["DRAFT_THINKING"] = "low"
+    assert thinking_fields("claude-sonnet-5-5", "draft") == {"output_config": {"effort": "low"}} and thinking_fields("claude-opus-5-5", "review") == {}, "thinking low"
+    g["DRAFT_THINKING"] = "off"; assert thinking_fields("claude-sonnet-5-5", "draft") == {"thinking": {"type": "between_tools"}}, "thinking off"
+    g["DRAFT_THINKING"] = "default"; assert thinking_fields("claude-sonnet-5-5", "draft") == {}, "thinking default"
     checks_selftest()
     print("selftest ok")
 def checks_selftest():
