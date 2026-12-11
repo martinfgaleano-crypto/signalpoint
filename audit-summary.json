@@ -303,10 +303,7 @@
      "month_usd": 1.242,
      "month_cap_usd": 20.0
     },
-    "hit": [
-     "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.11 this run)",
-     "Pro analysis skipped: call or money budget reached (draft 0/30, review 0/30, US$1.24 of US$1.11 this run)"
-    ]
+    "hit": []
    },
    "short_of_min": 0
   }
