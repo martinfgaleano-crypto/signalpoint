@@ -27,3 +27,6 @@ ol.ord{padding-left:22px;margin:8px 0}ol.ord li{margin:2px 0}
 @media (max-width:420px){h1{font-size:1.7rem}.card{padding:12px 10px}.card b{font-size:1rem}}
 .kinds{display:flex;flex-direction:column;gap:6px;margin:6px 0 4px}.kinds label{display:flex;gap:10px;align-items:center;font-size:1rem;padding:10px 12px;border:2px solid #E3E7F0;border-radius:12px;background:#fff;cursor:pointer}.kinds input{flex:none;width:20px;height:20px;accent-color:#2F5BFF}
 ol.dl li{padding:4px 0;border-bottom:1px solid #EEF1F7}
+table.steps{width:100%;border-collapse:collapse;font-size:.88rem;margin:8px 0;font-variant-numeric:tabular-nums}table.steps th{font-size:.72rem;color:#5B6478;font-weight:700;text-align:right;padding:6px 3px;border-bottom:2px solid #E3E7F0;line-height:1.25;vertical-align:bottom}table.steps th:first-child,table.steps td:first-child{text-align:left}
+.steps-w{overflow-x:auto}table.steps td{text-align:right;padding:8px 3px;border-bottom:1px solid #EEF1F7;white-space:nowrap;vertical-align:top}table.steps td small{display:block;font-size:.75rem;color:#5B6478;font-weight:400}table.steps .up{color:#B42318!important}table.steps .down{color:#0B7A43!important}table.steps tr.now td{font-weight:700;background:#F6F8FC}
+@media (max-width:420px){table.steps{font-size:.82rem}table.steps td,table.steps th{padding-left:2px;padding-right:2px}}
