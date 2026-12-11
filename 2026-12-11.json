@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-11T18:53:19.167997+00:00",
+ "generatedAt": "2026-12-11T19:26:34.208825+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "4 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "1 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
   "Valora Analitik": "50 (first date: 2026-12-11 18:40:00)",
-  "Portafolio": "10 (first date: 2026-12-11T13:10:52-05:00)",
-  "La República": "60 (first date: Fri, 11 Dec 2026 18:31:41 +0000)",
-  "Bloomberg Línea": "22 (first date: Thu, 19 Nov 2026 15:01:35 +0000)",
+  "Portafolio": "10 (first date: 2026-12-11T14:04:22-05:00)",
+  "La República": "60 (first date: Fri, 11 Dec 2026 19:03:37 +0000)",
+  "Bloomberg Línea": "21 (first date: Thu, 19 Nov 2026 15:01:35 +0000)",
   "Bloomberg Línea (economía)": "17 (first date: Mon, 11 Aug 2025 10:00:00 +0000)",
-  "Semana (economía)": "51 (first date: Fri, 11 Dec 2026 18:38:21 +0000)",
+  "Semana (economía)": "52 (first date: Fri, 11 Dec 2026 19:08:47 +0000)",
   "El Colombiano (negocios)": "35 (first date: Fri, 11 Dec 2026 16:48:38 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
@@ -21,7 +21,7 @@
   "NPR Business": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
   "NPR Economy": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
   "PBS NewsHour (economy)": "9 (first date: Fri, 11 Dec 2026 13:46:26 -0500)",
-  "CBS MoneyWatch": "25 (first date: Fri, 11 Dec 2026 13:17:28 -0500)",
+  "CBS MoneyWatch": "24 (first date: Fri, 11 Dec 2026 13:54:01 -0500)",
   "The Guardian (US business)": "6 (first date: Fri, 11 Dec 2026 10:10:35 GMT)"
  },
  "briefs": [
@@ -1612,7 +1612,7 @@
   }
  ],
  "candidates": {
-  "from_feeds": 341,
+  "from_feeds": 340,
   "after_filter": 113,
   "sample": [
    "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
@@ -1627,7 +1627,7 @@
   "dropped": {
    "seen": 43,
    "skip": 7,
-   "no_topic": 149,
+   "no_topic": 148,
    "duplicate": 5
   },
   "raw_sample": [
@@ -1971,7 +1971,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-11T18:53:20.284768+00:00",
+  "checkedAt": "2026-12-11T19:26:35.238182+00:00",
   "stories": 40,
   "with_analysis": 38,
   "missing": [
