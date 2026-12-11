@@ -56,9 +56,11 @@ jobs:
           SP_DAY_MIN: '5'
           SP_DAY_MAX: '12'
           # Money cap (Martin, 11 Dec 2026: the AI credits are shared with LeadLens; this robot may spend at most 50 dollars a month).
-          # 45 leaves a margin. Spread over the weekdays left in the month; a morning run uses at most half of the day's share.
-          # News drafts come first; the Pro analysis only uses what is left in a run. spend.json on the drafts branch keeps the record.
-          SP_MONTH_USD: '45'
+          # Stage 1 (until the free launch, about 5 Jan 2027): 20 dollars, about 4 or 5 stories a day, while there are no readers yet.
+          # Stage 2 (from the launch): raise to 45 (keeps a margin under 50). Spread over the weekdays left in the month; a morning run
+          # uses at most half of the day's share. News drafts come first; the Pro analysis only uses what is left in a run.
+          # spend.json on the drafts branch keeps the record.
+          SP_MONTH_USD: '20'
           SP_INSIGHT_BACKFILL: '0'    # no Pro analysis for older stories (it spent money on stories already on the site)
           # Duplicates and expiry (tools/news_checks.py, no model calls). '1': a live brief that repeats the source of another
           # (or of a withdrawn one) is withdrawn with its reason in retracted.json; a brief whose moment has passed (one-day
