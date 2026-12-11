@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-11T16:13:48.448001+00:00",
+ "generatedAt": "2026-12-11T16:34:18.440005+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "4 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "1 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
   "Valora Analitik": "50 (first date: 2026-12-11 15:30:00)",
-  "Portafolio": "10 (first date: 2026-12-11T10:56:00-05:00)",
-  "La República": "60 (first date: Fri, 11 Dec 2026 15:56:00 +0000)",
+  "Portafolio": "10 (first date: 2026-12-11T11:24:12-05:00)",
+  "La República": "60 (first date: Fri, 11 Dec 2026 16:31:07 +0000)",
   "Bloomberg Línea": "21 (first date: Fri, 11 Dec 2026 16:08:57 +0000)",
   "Bloomberg Línea (economía)": "17 (first date: Fri, 11 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "52 (first date: Fri, 11 Dec 2026 15:56:04 +0000)",
+  "Semana (economía)": "51 (first date: Fri, 11 Dec 2026 15:56:04 +0000)",
   "El Colombiano (negocios)": "35 (first date: Fri, 11 Dec 2026 14:07:29 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "2 (first date: Fri, 11 Dec 2026 10:20:46 -0500)",
+  "US Securities and Exchange Commission": "3 (first date: Fri, 11 Dec 2026 11:18:00 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "11 (first date: Fri, 11 Dec 2026 14:01:23 GMT)",
   "CNBC Finance": "9 (first date: Thu, 10 Dec 2026 21:12:47 GMT)",
@@ -1226,6 +1226,121 @@
      "Cuántas alzas más de tasas hará realmente la Fed el próximo año."
     ]
    }
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-key-interest-rate-to-a-range-",
+   "title": "The Fed raised its key interest rate to a range of 4% to 4.25%, despite Trump's call to cut",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+   },
+   "summary": "The Fed raised its benchmark interest rate by a quarter percentage point on Wednesday, to a range of 4% to 4.25%. All members of its rate-setting committee voted for the increase. It is the second increase this year. Fed members now expect two more quarter-point increases in 2027, up from one projected in September. President Trump had urged the Fed to cut rates.",
+   "actors": [
+    {
+     "name": "US borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher borrowing costs are meant to tamp down demand, which tends to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It acts to bring prices under control while the economy grows at a strong pace, but faces public pressure from the White House."
+    },
+    {
+     "name": "US consumers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The Fed says higher rates are meant to help bring prices under control, though they also aim to cool demand."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Labor Department report on November prices",
+     "due": "2026-12-10",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the report shows inflation easing or staying high."
+    },
+    {
+     "text": "Fed rate decisions in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare actual decisions with the two quarter-point increases members now expect."
+    }
+   ],
+   "unknowns": [
+    "Will falling gasoline prices keep inflation lower in the coming months?",
+    "Will the White House pressure change how the Fed acts?",
+    "Will the two expected 2027 increases actually happen?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "Trump",
+    "Warsh",
+    "GDP"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more for loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher borrowing costs tend to cool spending and slow price increases.",
+      "why_es": "Un crédito más caro suele enfriar el gasto y frenar el aumento de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés a un rango de 4 % a 4,25 %, pese a que Trump pidió bajarla",
+    "summary": "La Fed subió su tasa de referencia en un cuarto de punto porcentual el miércoles, a un rango de 4 % a 4,25 %. Todos los miembros de su comité votaron a favor. Es la segunda subida de este año. Ahora los miembros esperan dos alzas más de un cuarto de punto en 2027, frente a una que proyectaban en septiembre. El presidente Trump había pedido bajar las tasas.",
+    "actors": [
+     {
+      "name": "Personas con deudas en EE. UU.",
+      "reason": "Un crédito más caro busca frenar la demanda, y eso suele encarecer los préstamos y las tarjetas de crédito."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Busca controlar los precios mientras la economía crece con fuerza, pero enfrenta presión pública de la Casa Blanca."
+     },
+     {
+      "name": "Consumidores en EE. UU.",
+      "reason": "La Fed dice que tasas más altas buscan ayudar a controlar los precios, aunque también apuntan a enfriar la demanda."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Informe del Departamento de Trabajo sobre los precios de noviembre",
+      "note": "Revisar si muestra una inflación más baja o que sigue alta."
+     },
+     {
+      "text": "Decisiones de tasas de la Fed en 2027",
+      "note": "Comparar las decisiones reales con las dos alzas de un cuarto de punto que ahora esperan los miembros."
+     }
+    ],
+    "unknowns": [
+     "¿Los precios más bajos de la gasolina mantendrán la inflación contenida en los próximos meses?",
+     "¿Cambiará la presión de la Casa Blanca la forma de actuar de la Fed?",
+     "¿Se darán las dos alzas esperadas para 2027?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -1241,22 +1356,22 @@
  ],
  "candidates": {
   "from_feeds": 339,
-  "after_filter": 116,
+  "after_filter": 111,
   "sample": [
-   "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-   "Dólar abre al alza este viernes y se trepa por encima de los $3.500",
-   "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on ",
-   "¿Tarjetas de crédito o hipotecas?: esta es la deuda que más se atrasa cuando los colombian",
+   "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
    "Stock market sees major selloff amid stubborn inflation, higher interest rates",
+   "El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
+   "Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
    "Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es",
-   "La geopolítica y la economía desinflan el precio del petróleo y lo llevan a mínimos de ago",
+   "Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027",
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
    "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía co"
   ],
   "dropped": {
-   "seen": 43,
-   "skip": 7,
-   "no_topic": 145,
-   "duplicate": 6
+   "seen": 46,
+   "skip": 8,
+   "no_topic": 147,
+   "duplicate": 4
   },
   "raw_sample": [
    [
@@ -1292,25 +1407,18 @@
   ]
  },
  "this_run": [
-  "The Guardian (US business) | Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-  "El Colombiano (negocios) | Dólar abre al alza este viernes y se trepa por encima de los $3.500",
-  "PBS NewsHour (economy) | Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on ",
-  "Portafolio | ¿Tarjetas de crédito o hipotecas?: esta es la deuda que más se atrasa cuando los colombian",
+  "NPR Business | The Federal Reserve raises key interest rate despite pressure from Trump to cut",
   "CBS MoneyWatch | Stock market sees major selloff amid stubborn inflation, higher interest rates",
+  "La República | El precio del dólar cotiza $5,62 a la baja tras conocerse la inflación de Estados Unidos",
+  "Portafolio | Subir $100.000 el salario mínimo elevaría hasta $130.022 el costo mensual por trabajador p",
   "Semana (economía) | Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es",
-  "La República | La geopolítica y la economía desinflan el precio del petróleo y lo llevan a mínimos de ago"
+  "Valora Analitik | Estos son los descuentos confirmados que les harán a los pensionados en Colombia en 2027"
  ],
  "duplicates_skipped": [
   {
    "title": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
    "url": "https://www.elcolombiano.com/negocios/reserva-federal-sube-tasas-interes-estados-unidos-KF44637782",
    "duplicate_of": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Dólar más caro: la moneda supera la barrera de los 3.500 pesos a la espera de las negociaciones del salario mínimo",
-   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-supera-la-barrera-de-los-3500-pesos-a-la-espera-de-las-negociaciones-del-salario-minimo/202633/",
-   "duplicate_of": "Dólar abre al alza este viernes y se trepa por encima de los $3.500",
    "why": "same distinctive figure"
   },
   {
@@ -1330,12 +1438,6 @@
    "url": "https://www.semana.com/economia/empresas/articulo/empresarios-sacan-su-carta-proponen-incremento-de-677-para-el-salario-minimo-2027/202615/",
    "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "Economist discusses latest Consumer Price Index report",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
-   "duplicate_of": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-510-tras-una-reserva-federal-mas-restrictiva-y-un-ipc-en-linea-con-lo-proyectado/",
-   "why": "same indicator and period (cpi same day)"
   }
  ],
  "audit": [
@@ -1531,6 +1633,35 @@
     "checkpoint 2: checkpoint kind and status must agree"
    ],
    "decision": "reject"
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-key-interest-rate-to-a-range-",
+   "title": "The Fed raised its key interest rate to a range of 4% to 4.25%, despite Trump's call to cut",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Actor 'Savers in the US' (ES: 'Ahorradores en EE. UU.') is rated 'favorable' because higher rates lift what bank accounts and deposits pay, but the source never mentions savers, deposits or savings-account rates. The actor's impact is asserted without support in the source. Remove the actor or replace it with one the source supports (e.g., borrowers or consumers facing higher borrowing costs meant to 'tamp down demand')."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "duplicate_of": {
+    "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+    "why": "same distinctive figure (4.25)"
+   }
   }
  ],
  "lifecycle": {
@@ -1538,29 +1669,11 @@
   "expired": [],
   "possible_duplicates": []
  },
- "insight_checks": [
-  {
-   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
-   "events": [
-    "fed_hike",
-    "fed_cut"
-   ],
-   "rounds": [],
-   "result": "skipped: call budget reached"
-  },
-  {
-   "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
-   "events": [
-    "fed_hike"
-   ],
-   "rounds": [],
-   "result": "skipped: call budget reached"
-  }
- ],
+ "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 4
+   "draft": 2,
+   "review": 2
   },
   "limits": {
    "draft": 30,
@@ -1571,25 +1684,24 @@
   "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 38687,
-    "out": 21713
+    "in": 9711,
+    "out": 3278
    },
    "review": {
-    "in": 21773,
-    "out": 6481
+    "in": 7426,
+    "out": 1631
    }
   },
   "money": {
-   "run_usd": 0.5112,
-   "today_usd": 0.5112,
+   "run_usd": 0.1145,
+   "today_usd": 0.6257,
    "allow_today_usd": 1.3333,
-   "run_limit_usd": 0.6667,
-   "month_usd": 0.5112,
+   "run_limit_usd": 0.9223,
+   "month_usd": 0.6257,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 6/30, review 4/30, US$0.51 of US$0.67 this run)",
-   "Pro analysis skipped: call or money budget reached (draft 6/30, review 4/30, US$0.51 of US$0.67 this run)"
+   "drafting stopped: call or money budget reached (draft 2/30, review 2/30, US$0.63 of US$0.92 this run)"
   ]
  }
 }

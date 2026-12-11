@@ -233,16 +233,16 @@
    }
   },
   "2026-12-11": {
-   "drafted": 9,
+   "drafted": 10,
    "rejected_by_gate": 1,
-   "held_by_review": 4,
+   "held_by_review": 5,
    "published": 5,
    "held_by_publish_limit": 0,
    "fixed_then_published": 0,
    "last_run": {
     "calls": {
-     "draft": 6,
-     "review": 4
+     "draft": 2,
+     "review": 2
     },
     "limits": {
      "draft": 30,
@@ -253,25 +253,24 @@
     "fixes": 1,
     "tokens": {
      "draft": {
-      "in": 38687,
-      "out": 21713
+      "in": 9711,
+      "out": 3278
      },
      "review": {
-      "in": 21773,
-      "out": 6481
+      "in": 7426,
+      "out": 1631
      }
     },
     "money": {
-     "run_usd": 0.5112,
-     "today_usd": 0.5112,
+     "run_usd": 0.1145,
+     "today_usd": 0.6257,
      "allow_today_usd": 1.3333,
-     "run_limit_usd": 0.6667,
-     "month_usd": 0.5112,
+     "run_limit_usd": 0.9223,
+     "month_usd": 0.6257,
      "month_cap_usd": 20.0
     },
     "hit": [
-     "drafting stopped: call or money budget reached (draft 6/30, review 4/30, US$0.51 of US$0.67 this run)",
-     "Pro analysis skipped: call or money budget reached (draft 6/30, review 4/30, US$0.51 of US$0.67 this run)"
+     "drafting stopped: call or money budget reached (draft 2/30, review 2/30, US$0.63 of US$0.92 this run)"
     ]
    },
    "short_of_min": 0
