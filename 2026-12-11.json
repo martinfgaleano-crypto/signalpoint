@@ -1,0 +1,1167 @@
+{
+ "generatedAt": "2026-12-11T06:09:16.868768+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "3 (first date: Thu, 10 Dec 2026 16:45:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-11 01:44:31)",
+  "Portafolio": "10 (first date: 2026-12-10T20:35:23-05:00)",
+  "La República": "60 (first date: Fri, 11 Dec 2026 05:04:40 +0000)",
+  "Bloomberg Línea": "19 (first date: Thu, 10 Dec 2026 21:07:41 +0000)",
+  "Bloomberg Línea (economía)": "16 (first date: Fri, 04 Dec 2026 12:46:51 +0000)",
+  "Semana (economía)": "54 (first date: Fri, 11 Dec 2026 01:07:43 +0000)",
+  "El Colombiano (negocios)": "35 (first date: Thu, 10 Dec 2026 22:06:05 GMT)",
+  "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "2 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "3 (first date: Thu, 10 Dec 2026 09:57:00 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Thu, 10 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "12 (first date: Thu, 10 Dec 2026 19:51:51 GMT)",
+  "CNBC Finance": "9 (first date: Thu, 10 Dec 2026 21:12:47 GMT)",
+  "NPR Business": "10 (first date: Thu, 10 Dec 2026 08:40:28 -0500)",
+  "NPR Economy": "8 (first date: Thu, 10 Dec 2026 08:40:28 -0500)",
+  "PBS NewsHour (economy)": "9 (first date: Thu, 10 Dec 2026 12:57:58 -0500)",
+  "CBS MoneyWatch": "26 (first date: Thu, 10 Dec 2026 19:25:18 -0500)",
+  "The Guardian (US business)": "7 (first date: Thu, 10 Dec 2026 22:02:47 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-09-fed-raises-interest-rates-to-a-range-of-4-to-4-2",
+   "title": "Fed raises interest rates to a range of 4% to 4.25%, its second increase this year",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+   },
+   "summary": "The Fed voted unanimously on Wednesday to raise its main interest rate by a quarter of a percentage point, to a range of 4% to 4.25%. It is the second increase this year. In new projections, nine officials expect two more increases by the end of next year and eight expect three. Inflation was 3.8% on an annual basis in October, above the Fed's 2% target. President Trump had asked for lower rates and criticized the decision.",
+   "actors": [
+    {
+     "name": "US households with loans or credit card debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher Fed rates tend to push up what banks charge on loans and cards, and officials signal more increases next year."
+    },
+    {
+     "name": "US savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher interest rates tend to raise what savings accounts and similar products pay."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The Fed says it is using its tools to lower inflation, but higher rates risk raising unemployment, and it faces public pressure from Trump."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Trump asked for the lowest rates in the world and the Fed raised them instead."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed raises rates again at its next meetings, with one analyst quoted saying January or March is possible.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement after each meeting of its rate-setting committee."
+    },
+    {
+     "text": "Whether US inflation, 3.8% annual in October, slows in coming monthly reports.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next US consumer price reports with the October figure."
+    },
+    {
+     "text": "Whether the job market holds after the loss of 6,000 jobs in November.",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly US jobs report for job gains or losses and the unemployment rate, now 4%."
+    }
+   ],
+   "unknowns": [
+    "How many increases the Fed will actually make next year, since officials' projections differ.",
+    "Whether higher fuel prices keep spreading into other prices.",
+    "How the Fed will respond to continued pressure from the White House."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "Warsh",
+    "Trump",
+    "US economy"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and credit cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas de crédito."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que pagan las cuentas de ahorro",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher policy rates tend to lead banks to pay more on savings.",
+      "why_es": "Tasas más altas de la Fed suelen llevar a los bancos a pagar más por el ahorro."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which tends to slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, y eso suele frenar el alza de los precios."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Costlier credit tends to make companies hire and raise pay more slowly.",
+      "why_es": "El crédito más caro suele hacer que las empresas contraten y suban sueldos más despacio."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió las tasas de interés a un rango de 4 % a 4,25 %, su segundo aumento este año",
+    "summary": "La Fed votó por unanimidad el miércoles subir su tasa principal en un cuarto de punto porcentual, a un rango de 4 % a 4,25 %. Es el segundo aumento de este año. En las nuevas proyecciones, nueve funcionarios esperan dos aumentos más antes de que termine el próximo año y ocho esperan tres. La inflación anual fue de 3,8 % en octubre, por encima de la meta de 2 % de la Fed. El presidente Trump había pedido tasas más bajas y criticó la decisión.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU. con créditos o deudas en tarjeta",
+      "reason": "Tasas más altas de la Fed suelen encarecer los préstamos y las tarjetas, y los funcionarios anticipan más alzas el próximo año."
+     },
+     {
+      "name": "Ahorradores de EE. UU.",
+      "reason": "Tasas de interés más altas suelen aumentar lo que pagan las cuentas de ahorro y productos similares."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La Fed dice que usa sus herramientas para bajar la inflación, pero tasas más altas arriesgan más desempleo y enfrenta presión pública de Trump."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "Trump pidió las tasas más bajas del mundo y la Fed las subió."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed vuelve a subir tasas en sus próximas reuniones; una analista citada habla de enero o marzo.",
+      "note": "Revisar el comunicado de la Fed después de cada reunión de su comité de tasas."
+     },
+     {
+      "text": "Si la inflación de EE. UU., de 3,8 % anual en octubre, se desacelera en los próximos reportes mensuales.",
+      "note": "Comparar los próximos reportes de precios al consumidor con la cifra de octubre."
+     },
+     {
+      "text": "Si el mercado laboral aguanta tras la pérdida de 6.000 empleos en noviembre.",
+      "note": "Revisar el próximo informe mensual de empleo de EE. UU. y la tasa de desempleo, hoy en 4 %."
+     }
+    ],
+    "unknowns": [
+     "Cuántos aumentos hará realmente la Fed el próximo año, pues las proyecciones de los funcionarios difieren.",
+     "Si los precios altos del combustible siguen contagiando a otros precios.",
+     "Cómo responderá la Fed a la presión continua de la Casa Blanca."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-colombia-has-the-widest-women-men-unemployment-g",
+   "title": "Colombia has the widest women-men unemployment gap among developed-economy group members",
+   "category": "Macro data",
+   "region": "Colombia / Global",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/globoeconomia/el-desempleo-en-la-ocde-se-mantiene-en-5-y-colombia-registra-la-mayor-brecha-laboral-de-genero-4544014"
+   },
+   "summary": "Unemployment in the Organisation for Economic Co-operation and Development (OECD), a group of developed economies, stayed at 5% in October 2026. It has hovered around that level since March 2022. The number of unemployed people rose by 171,000 from the month before, to 35.5 million. In Colombia, the latest data (September) show unemployment of 10.9% for women and 6.7% for men, a gap of 4.2 percentage points, the widest among members. Youth unemployment (ages 15 to 24) in Colombia was 18.2% in September, against 11.4% for the group in October.",
+   "actors": [
+    {
+     "name": "Women in Colombia's job market",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their unemployment rate of 10.9% in September was 4.2 points above men's, the widest gap among members."
+    },
+    {
+     "name": "Young job seekers in Colombia",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Unemployment for ages 15 to 24 was 18.2% in September, against 7% for people 25 and older."
+    },
+    {
+     "name": "Workers in Finland and Spain",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The two countries kept the highest unemployment rates in the group, at 10.6% and 10.3%."
+    },
+    {
+     "name": "Workers in South Korea",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Korea's rate returned to 2.5%, matching its historic low."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombia's October youth and gender unemployment figures, which were not available for this report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly OECD unemployment report and DANE's labor market release."
+    },
+    {
+     "text": "Whether the group's unemployment rate stays at 5% in the next monthly report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next OECD release with the 5% rate and 35.5 million unemployed reported for October."
+    }
+   ],
+   "unknowns": [
+    "Why is the gap between women's and men's unemployment so much wider in Colombia than in other members?",
+    "Will Colombia's October youth data stay close to the 18.2% seen in September?",
+    "Is the rise of 171,000 unemployed people a trend or a one-month change?"
+   ],
+   "tags": [
+    "OECD",
+    "unemployment",
+    "Colombia",
+    "gender gap",
+    "youth jobs"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Colombia tiene la mayor brecha de desempleo entre mujeres y hombres del grupo de países desarrollados",
+    "summary": "El desempleo en la Organización para la Cooperación y el Desarrollo Económicos (Ocde), un grupo de economías desarrolladas, se mantuvo en 5 % en octubre de 2026. Está cerca de ese nivel desde marzo de 2022. El número de desempleados subió en 171.000 frente al mes anterior y llegó a 35,5 millones. En Colombia, el último dato (septiembre) muestra un desempleo de 10,9 % en mujeres y 6,7 % en hombres, una brecha de 4,2 puntos porcentuales, la más amplia entre los miembros. El desempleo juvenil (de 15 a 24 años) en Colombia fue 18,2 % en septiembre, frente a 11,4 % del grupo en octubre.",
+    "actors": [
+     {
+      "name": "Mujeres en el mercado laboral colombiano",
+      "reason": "Su desempleo de 10,9 % en septiembre fue 4,2 puntos porcentuales más alto que el de los hombres, la mayor brecha entre los miembros."
+     },
+     {
+      "name": "Jóvenes que buscan empleo en Colombia",
+      "reason": "El desempleo de 15 a 24 años fue 18,2 % en septiembre, frente a 7 % de las personas de 25 años o más."
+     },
+     {
+      "name": "Trabajadores en Finlandia y España",
+      "reason": "Los dos países siguieron con las tasas de desempleo más altas del grupo, de 10,6 % y 10,3 %."
+     },
+     {
+      "name": "Trabajadores en Corea del Sur",
+      "reason": "La tasa de Corea volvió a 2,5 %, igual a su mínimo histórico."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Las cifras de octubre de desempleo juvenil y por género en Colombia, que no estaban disponibles en este informe",
+      "note": "Revisar el próximo informe mensual de la Ocde y la publicación del DANE sobre mercado laboral."
+     },
+     {
+      "text": "Si la tasa de desempleo del grupo se mantiene en 5 % en el próximo informe mensual",
+      "note": "Comparar la próxima publicación de la Ocde con la tasa de 5 % y los 35,5 millones de desempleados de octubre."
+     }
+    ],
+    "unknowns": [
+     "¿Por qué la brecha de desempleo entre mujeres y hombres es mucho mayor en Colombia que en los demás miembros?",
+     "¿Los datos de octubre de desempleo juvenil en Colombia se mantendrán cerca del 18,2 % de septiembre?",
+     "¿El aumento de 171.000 desempleados es una tendencia o un cambio de un solo mes?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-us-stocks-fell-about-3-after-inflation-came-in-a",
+   "title": "US stocks fell about 3% after inflation came in at 3.7% and the Fed raised rates",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+   },
+   "summary": "US stocks dropped on Thursday. The Dow fell 1,587 points, or 3.1%, to close at 49,149, and the S&P 500 fell 2.9%. The Nasdaq lost 3%. New data showed consumer prices in November were 3.7% higher than a year earlier, well above the Fed's 2% target. On Wednesday the Fed raised its main interest rate by a quarter of a percentage point and signaled at least two more increases in 2027. Analysts also pointed to worries about spending on artificial intelligence, including a paused $45 billion data center project and a congressional probe of Nvidia.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised rates to fight inflation that is still above its 2% target, while the stock sell-off and fears of going too far add pressure."
+    },
+    {
+     "name": "Households and businesses with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The source says the expected rate increases would lift borrowing costs for consumers and businesses."
+    },
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "impact": "adverse",
+     "reason": "Lawmakers are investigating whether its chief executive jeopardized national security after some of its advanced chips ended up in China."
+    },
+    {
+     "name": "AI data center builders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Nscale paused a $45 billion West Virginia data center for Anthropic because of a financing crunch, which raised doubts about AI spending."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed delivers the at least two more rate increases it signaled for 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed statements and decisions after each policy meeting in 2027."
+    },
+    {
+     "text": "Whether inflation falls next year as the Fed and many economists predict",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare each monthly consumer price report with the 3.7% reading for November."
+    },
+    {
+     "text": "Whether Nscale resumes construction of the West Virginia data center",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for company or Anthropic announcements on financing and the project."
+    }
+   ],
+   "unknowns": [
+    "How much of the stock drop came from inflation and rates versus AI worries?",
+    "How many rate increases the Fed will actually make in 2027?",
+    "What the congressional investigation of Nvidia will conclude?"
+   ],
+   "tags": [
+    "US stocks",
+    "Fed",
+    "inflation",
+    "interest rates",
+    "AI",
+    "Nvidia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its main rate, banks tend to charge more on loans and credit cards.",
+      "why_es": "Cuando la Fed sube su tasa principal, los bancos suelen cobrar más por préstamos y tarjetas de crédito."
+     },
+     {
+      "en": "Interest on savings accounts",
+      "es": "Intereses de las cuentas de ahorro",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lead banks to pay more on savings.",
+      "why_es": "Tasas más altas del banco central suelen llevar a los bancos a pagar más por los ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows price increases over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, lo que con el tiempo suele frenar el aumento de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Las acciones en EE. UU. cayeron cerca de 3 % tras una inflación de 3,7 % y el alza de tasas de la Fed",
+    "summary": "Las acciones en EE. UU. cayeron el jueves. El Dow bajó 1.587 puntos, o 3,1 %, y cerró en 49.149. El S&P 500 cayó 2,9 % y el Nasdaq perdió 3 %. Nuevos datos mostraron que los precios al consumidor en noviembre fueron 3,7 % más altos que un año antes, muy por encima de la meta de 2 % de la Fed. El miércoles la Fed subió su tasa principal un cuarto de punto porcentual y anunció que espera al menos dos alzas más en 2027. Los analistas también señalaron la preocupación por el gasto en inteligencia artificial, con un centro de datos de US$45.000 millones en pausa y una investigación del Congreso a Nvidia.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Subió tasas para frenar una inflación que sigue sobre su meta de 2 %, mientras la caída de las bolsas y el temor a pasarse de la raya añaden presión."
+     },
+     {
+      "name": "Hogares y empresas con deudas",
+      "reason": "La fuente dice que las alzas esperadas encarecerían el crédito para consumidores y empresas."
+     },
+     {
+      "name": "Nvidia",
+      "reason": "Legisladores investigan si su presidente ejecutivo puso en riesgo la seguridad nacional tras llegar a China algunos de sus chips avanzados."
+     },
+     {
+      "name": "Constructores de centros de datos para IA",
+      "reason": "Nscale pausó un centro de datos de US$45.000 millones en Virginia Occidental para Anthropic por falta de financiación, lo que generó dudas sobre el gasto en IA."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed cumple las al menos dos alzas de tasas más que anunció para 2027",
+      "note": "Revisar los comunicados y decisiones de la Fed tras cada reunión de política en 2027."
+     },
+     {
+      "text": "Si la inflación baja el próximo año, como prevén la Fed y muchos economistas",
+      "note": "Comparar cada informe mensual de precios al consumidor con el 3,7 % de noviembre."
+     },
+     {
+      "text": "Si Nscale retoma la construcción del centro de datos en Virginia Occidental",
+      "note": "Buscar anuncios de la empresa o de Anthropic sobre la financiación y el proyecto."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de la caída vino de la inflación y las tasas, y cuánto de las dudas sobre la IA?",
+     "¿Cuántas alzas de tasas hará de verdad la Fed en 2027?",
+     "¿Qué concluirá la investigación del Congreso sobre Nvidia?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "title": "The official dollar rate in Colombia fell 4.15 pesos to 3,486.37 pesos on Dec. 10",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-en-colombia-hoy-10-de-diciembre-asi-amanecio-la-trm-y-estos-son-los-precios-en-casas-de-cambio/202600/"
+   },
+   "summary": "The official dollar rate (TRM, the reference rate certified by the Superintendencia Financiera) is 3,486.37 pesos per dollar for Thursday, Dec. 10, 2026. That is 4.15 pesos, or 0.12%, less than the 3,490.52 pesos that applied on Dec. 8 and 9. Exchange houses set their own prices, so they differ from the TRM and from city to city. In Cartagena they pay 3,750 pesos per dollar, the highest buying price listed, and in Cali they sell at 3,400 pesos, the lowest selling price listed.",
+   "actors": [
+    {
+     "name": "People who sell dollars in cash",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The average buying price runs from 3,200 pesos in Cali to 3,750 pesos in Cartagena, so what they get depends on the city."
+    },
+    {
+     "name": "People who buy dollars in cash",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The average selling price runs from 3,400 pesos in Cali to 3,980 pesos in Cartagena, so the cost depends on where they buy."
+    },
+    {
+     "name": "Exchange houses",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They set their own prices, and the gap between their buying and selling price ranges from 70 pesos in Bogotá and Pereira to 230 pesos in Cartagena."
+    }
+   ],
+   "watch": [
+    {
+     "text": "The next official dollar rate after 3,486.37 pesos",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published by the Superintendencia Financiera for the following day."
+    },
+    {
+     "text": "Whether the average prices in Bogotá exchange houses (3,390 pesos buying, 3,460 pesos selling) change",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the next daily price list published by Semana or the exchange houses."
+    }
+   ],
+   "unknowns": [
+    "What moved the dollar down by 4.15 pesos is not explained.",
+    "Is the gap between the TRM and exchange house prices stable across days?",
+    "How long will the Dec. 10 price differences between cities last?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "exchange houses",
+    "pesos",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "El dólar oficial en Colombia bajó 4,15 pesos y quedó en 3.486,37 pesos este 10 de diciembre",
+    "summary": "La tasa representativa del mercado (TRM, la referencia oficial certificada por la Superintendencia Financiera) es de 3.486,37 pesos por dólar para este jueves 10 de diciembre de 2026. Son 4,15 pesos, o 0,12 %, menos que los 3.490,52 pesos que regían el 8 y el 9 de diciembre. Las casas de cambio fijan sus propios precios, así que cambian frente a la TRM y de una ciudad a otra. En Cartagena pagan 3.750 pesos por dólar, el precio de compra más alto de la lista, y en Cali venden a 3.400 pesos, el precio de venta más bajo.",
+    "actors": [
+     {
+      "name": "Personas que venden dólares en efectivo",
+      "reason": "El precio promedio de compra va de 3.200 pesos en Cali a 3.750 pesos en Cartagena, así que lo que reciben depende de la ciudad."
+     },
+     {
+      "name": "Personas que compran dólares en efectivo",
+      "reason": "El precio promedio de venta va de 3.400 pesos en Cali a 3.980 pesos en Cartagena, así que el costo depende de dónde compren."
+     },
+     {
+      "name": "Casas de cambio",
+      "reason": "Fijan sus propios precios, y la diferencia entre lo que pagan y lo que cobran va de 70 pesos en Bogotá y Pereira a 230 pesos en Cartagena."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La próxima TRM después de 3.486,37 pesos",
+      "note": "Revisar la TRM que publica la Superintendencia Financiera para el día siguiente."
+     },
+     {
+      "text": "Si cambian los precios promedio en las casas de cambio de Bogotá (3.390 pesos de compra, 3.460 pesos de venta)",
+      "note": "Comparar con la próxima lista diaria de precios que publiquen Semana o las casas de cambio."
+     }
+    ],
+    "unknowns": [
+     "La nota no explica qué hizo bajar el dólar 4,15 pesos.",
+     "¿Es estable de un día a otro la diferencia entre la TRM y los precios de las casas de cambio?",
+     "¿Cuánto durarán las diferencias de precio entre ciudades del 10 de diciembre?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
+   "title": "BTG Pactual expects Colombia to grow 1.5% in 2027 as debt interest widens the deficit",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/intereses-colombia-deficit-fiscal-2027-btg/"
+   },
+   "summary": "BTG Pactual forecasts that Colombia's economy will grow 1.5% in 2027 and 2.9% in 2028. It expects government spending to fall 7.5% in 2027. It projects the total fiscal deficit at 7.8% of GDP in 2026, 8.6% in 2027 and 9.4% in 2028, because interest on the debt keeps rising. It also expects inflation to peak near 7.5% in March 2027 and the central bank's rate to stay at 12.25% until June 2027, with cuts starting in July.",
+   "actors": [
+    {
+     "name": "Colombian central government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "BTG expects the total deficit to widen even as the deficit before interest payments shrinks, because interest costs on the debt grow."
+    },
+    {
+     "name": "Households with loans and credit cards",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "BTG expects the policy rate to stay at 12.25% until June 2027 and to remain restrictive even after cuts begin, so credit would stay costly."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "BTG expects it to hold its rate while inflation peaks, then cut from July 2027 as inflation eases."
+    },
+    {
+     "name": "Private investment projects",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "BTG expects lower rates and lower inflation to support a recovery in 2028, with fixed investment growing 3.7%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether annual inflation reaches the near 7.5% peak BTG expects in March 2027",
+     "due": "2027-04-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the DANE inflation (CPI) report for March 2027 with BTG's forecast."
+    },
+    {
+     "text": "Whether BanRep holds its rate at 12.25% until June 2027 and starts cutting in July",
+     "due": "2027-07-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep board decisions and statements through July 2027."
+    },
+    {
+     "text": "Whether the Financing Law or an agreement with the International Monetary Fund is approved",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow official announcements from the government and the IMF."
+    }
+   ],
+   "unknowns": [
+    "How large a role the Financing Law and a possible IMF agreement would play in the deficit path?",
+    "How much of the inflation forecast depends on an El Niño weather event actually happening?",
+    "Do other forecasters see the same 1.5% growth for 2027?"
+   ],
+   "tags": [
+    "BTG Pactual",
+    "fiscal deficit",
+    "GDP",
+    "inflation",
+    "BanRep",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If it happens, the central bank holding its rate high tends to keep loan and card rates high for longer.",
+      "why_es": "Si pasa, que el Banco de la República mantenga su tasa alta suele mantener caros los créditos y las tarjetas por más tiempo."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a higher inflation peak tends to mean faster price increases for rent, services and food for a few months.",
+      "why_es": "Si pasa, un pico de inflación más alto suele significar alzas más rápidas en arriendos, servicios y alimentos durante unos meses."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a wider current account deficit tends to weaken the peso, which makes imported goods and travel costlier.",
+      "why_es": "Si pasa, un mayor déficit de cuenta corriente suele debilitar el peso, lo que encarece los productos importados y los viajes."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, slower growth and less government spending tend to mean fewer new jobs and smaller raises.",
+      "why_es": "Si pasa, un crecimiento más lento y menos gasto del Gobierno suelen traducirse en menos empleos nuevos y aumentos más pequeños."
+     }
+    ]
+   },
+   "es": {
+    "title": "BTG Pactual prevé que Colombia crezca 1,5 % en 2027 y que los intereses de la deuda amplíen el déficit",
+    "summary": "BTG Pactual proyecta que la economía de Colombia crezca 1,5 % en 2027 y 2,9 % en 2028. Espera que el gasto del Gobierno caiga 7,5 % en 2027. Calcula el déficit fiscal total en 7,8 % del PIB en 2026, 8,6 % en 2027 y 9,4 % en 2028, porque los intereses de la deuda siguen subiendo. También espera que la inflación llegue a un pico cercano a 7,5 % en marzo de 2027 y que la tasa del Banco de la República siga en 12,25 % hasta junio de 2027, con recortes desde julio.",
+    "actors": [
+     {
+      "name": "Gobierno Nacional Central",
+      "reason": "BTG espera que el déficit total se amplíe aunque el déficit antes de intereses baje, porque el costo de los intereses de la deuda crece."
+     },
+     {
+      "name": "Hogares con créditos y tarjetas",
+      "reason": "BTG espera que la tasa de política siga en 12,25 % hasta junio de 2027 y que siga siendo restrictiva incluso después de los recortes, así que el crédito seguiría caro."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "BTG espera que mantenga su tasa mientras la inflación llega al pico y que la recorte desde julio de 2027 cuando la inflación ceda."
+     },
+     {
+      "name": "Proyectos de inversión privada",
+      "reason": "BTG espera que menores tasas y menor inflación apoyen una recuperación en 2028, con la inversión fija creciendo 3,7 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la inflación anual llega al pico cercano a 7,5 % que BTG espera en marzo de 2027",
+      "note": "Comparar el reporte de inflación (IPC) del DANE de marzo de 2027 con la proyección de BTG."
+     },
+     {
+      "text": "Si el Banco de la República mantiene su tasa en 12,25 % hasta junio de 2027 y empieza a recortar en julio",
+      "note": "Revisar las decisiones y comunicados de la junta del Banco hasta julio de 2027."
+     },
+     {
+      "text": "Si se aprueban la Ley de Financiamiento o un acuerdo con el Fondo Monetario Internacional",
+      "note": "Seguir los anuncios oficiales del Gobierno y del FMI."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tanto pesarían la Ley de Financiamiento y un posible acuerdo con el FMI en la trayectoria del déficit?",
+     "¿Cuánto de la proyección de inflación depende de que llegue un fenómeno de El Niño?",
+     "¿Otros analistas ven el mismo crecimiento de 1,5 % para 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "title": "US consumer prices were 3.7% higher than a year ago in November, and the Fed raised rates",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "NPR Economy",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report"
+   },
+   "summary": "The Labor Department said consumer prices in November were 3.7% higher than a year earlier. That is the same yearly pace as in September, and NPR says inflation is higher than at the start of the year. Gasoline prices fell sharply between October and November, which offset rising grocery and rent costs. A day earlier, Fed policymakers voted unanimously to raise their benchmark rate by a quarter of a percentage point, and they signaled two or three more quarter-point increases could come in the coming year.",
+   "actors": [
+    {
+     "name": "Households with loans or credit card debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Fed's rate increase makes borrowing more expensive, according to NPR."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised its rate to slow demand and bring inflation down, while President Trump pushes it to cut rates."
+    },
+    {
+     "name": "Companies that ship goods by truck or train",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "AAA says diesel is about US$1.60 per gallon higher than when the war with Iran began, which raises the price of goods moved across the country."
+    },
+    {
+     "name": "Drivers and heating oil users",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Gasoline fell sharply from October to November, and diesel and heating oil are starting to come down, helped by a warm start to winter."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed delivers the further quarter-point rate increases it signaled for the coming year",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed policy statements after each rate-setting meeting."
+    },
+    {
+     "text": "Whether yearly consumer price inflation moves away from 3.7% in the next Labor Department report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next monthly consumer price report with the November figure."
+    },
+    {
+     "text": "Whether gasoline and diesel prices keep falling toward their levels before the war with Iran",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track AAA and GasBuddy fuel price data."
+    }
+   ],
+   "unknowns": [
+    "How many more rate increases the Fed will actually approve, and when.",
+    "Whether lower fuel prices will last or be offset by rising food and rent costs.",
+    "Whether pressure from the White House will change any Fed decision."
+   ],
+   "tags": [
+    "inflation",
+    "Fed",
+    "interest rates",
+    "gasoline",
+    "diesel",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and credit cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas de crédito."
+     },
+     {
+      "en": "What a savings account pays",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay savers.",
+      "why_es": "Tasas más altas del banco central suelen subir lo que los bancos pagan a quienes ahorran."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows the rise in prices over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, y eso suele frenar el alza de los precios con el tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios al consumidor en EE. UU. subieron 3,7 % en un año a noviembre y la Fed subió su tasa",
+    "summary": "El Departamento del Trabajo dijo que los precios al consumidor en noviembre estaban 3,7 % por encima de los de un año antes. Es el mismo ritmo anual de septiembre, y NPR señala que la inflación es mayor que a comienzos del año. La gasolina bajó con fuerza entre octubre y noviembre, lo que compensó el alza de los alimentos y los arriendos. Un día antes, los miembros de la Fed votaron por unanimidad subir su tasa de referencia en un cuarto de punto porcentual, y señalaron que podrían venir dos o tres alzas más de ese tamaño en el próximo año.",
+    "actors": [
+     {
+      "name": "Hogares con préstamos o deudas de tarjeta",
+      "reason": "Según NPR, el alza de tasas de la Fed encarece el crédito."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Subió su tasa para frenar la demanda y bajar la inflación, mientras el presidente Trump la presiona para que la recorte."
+     },
+     {
+      "name": "Empresas que mueven mercancía en camión o tren",
+      "reason": "AAA dice que el diésel cuesta cerca de US$1,60 más por galón que cuando empezó la guerra con Irán, lo que encarece los productos que se transportan por el país."
+     },
+     {
+      "name": "Conductores y usuarios de aceite para calefacción",
+      "reason": "La gasolina bajó con fuerza de octubre a noviembre, y el diésel y el aceite de calefacción empiezan a bajar, ayudados por un inicio de invierno cálido."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed aplica las nuevas alzas de un cuarto de punto que anunció para el próximo año",
+      "note": "Revisar los comunicados de la Fed después de cada reunión de tasas."
+     },
+     {
+      "text": "Si la inflación anual se aleja de 3,7 % en el próximo reporte del Departamento del Trabajo",
+      "note": "Comparar el próximo informe mensual de precios con la cifra de noviembre."
+     },
+     {
+      "text": "Si la gasolina y el diésel siguen bajando hacia los niveles previos a la guerra con Irán",
+      "note": "Seguir los datos de precios de combustibles de AAA y GasBuddy."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas más aprobará la Fed en realidad y cuándo.",
+     "Si la baja de los combustibles se mantendrá o la borrará el alza de alimentos y arriendos.",
+     "Si la presión desde la Casa Blanca cambiará alguna decisión de la Fed."
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 342,
+  "after_filter": 103,
+  "sample": [
+   "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "El desempleo en la Ocde se mantiene en 5% y Colombia registra la mayor brecha laboral de g",
+   "Stocks tumble as investors fret over inflation and interest rates",
+   "Dólar en Colombia hoy 10 de diciembre: así amaneció la TRM y estos son los precios en casa",
+   "Intereses que paga Colombia por deuda presionarían déficit fiscal en 2027 y PIB apenas cre",
+   "Labor Department releases cost-of-living report",
+   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
+   "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on "
+  ],
+  "dropped": {
+   "seen": 52,
+   "skip": 7,
+   "no_topic": 153,
+   "duplicate": 7
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Agencies issue final rules to modernize the regulatory capital framewo"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve issues FOMC statement"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve Board and Federal Open Market Committee release econom"
+   ],
+   [
+    "A",
+    0,
+    "In-state refineries supply most of the transportation fuels consumed i"
+   ]
+  ]
+ },
+ "this_run": [
+  "The Guardian (US business) | Fed votes to raise interest rates for second time this year in bid to curb inflation",
+  "La República | El desempleo en la Ocde se mantiene en 5% y Colombia registra la mayor brecha laboral de g",
+  "CBS MoneyWatch | Stocks tumble as investors fret over inflation and interest rates",
+  "Semana (economía) | Dólar en Colombia hoy 10 de diciembre: así amaneció la TRM y estos son los precios en casa",
+  "Valora Analitik | Intereses que paga Colombia por deuda presionarían déficit fiscal en 2027 y PIB apenas cre",
+  "NPR Economy | Labor Department releases cost-of-living report"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Fed desafía a Trump y sube las tasas de interés: cerrará 2026 entre 4% y 4,25%",
+   "url": "https://www.elcolombiano.com/negocios/reserva-federal-sube-tasas-interes-estados-unidos-KF44637782",
+   "duplicate_of": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Citi proyecta bajonazo del dólar en Colombia a $3.200 en 2027; destaca ajuste fiscal con reforma tributaria",
+   "url": "https://www.valoraanalitik.com/citi-proyecta-bajonazo-del-dolar-en-colombia-en-2027/",
+   "duplicate_of": "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Deuda externa de Colombia llegó a los US$ 252.902 millones en septiembre y alcanzó el 46% del PIB",
+   "url": "https://www.portafolio.co/economia/gobierno/deuda-externa-de-colombia-llego-a-los-us-252-902-millones-en-septiembre-y-alcanzo-el-46-del-pib-508081",
+   "duplicate_of": "https://www.larepublica.co/economia/deuda-externa-totalizo-us-252-902-millones-y-llego-a-46-del-pib-a-septiembre-4544371",
+   "why": "title 73% the same"
+  },
+  {
+   "title": "Ahora | Sindicatos proponen aumentar salario mínimo en 16 %, mientras empresarios plantean un alza de 6,77 %",
+   "url": "https://www.valoraanalitik.com/centrales-obreras-proponen-aumento-de-16-del-salario-minimo-para-2027/",
+   "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "El recaudo tributario nacional frente al PIB es el segundo con cifra más baja de la Ocde",
+   "url": "https://www.larepublica.co/globoeconomia/recaudo-tributario-nacional-frente-al-pib-es-el-segundo-mas-bajo-de-la-ocde-4544411",
+   "duplicate_of": "https://www.valoraanalitik.com/intereses-colombia-deficit-fiscal-2027-btg/",
+   "why": "same indicator and period (gdp same day)"
+  },
+  {
+   "title": "Un salario mínimo cuesta al empleador cerca de 1,6 veces más el salario básico del trabajador. Consejo gremial se pronuncia",
+   "url": "https://www.semana.com/economia/empresas/articulo/un-salario-minimo-cuesta-al-empleador-cerca-de-16-veces-mas-el-salario-basico-del-trabajador-consejo-gremial-se-pronuncia/202624/",
+   "duplicate_of": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Empresarios sacan su carta: proponen incremento de 6,77 % para el salario mínimo 2027",
+   "url": "https://www.semana.com/economia/empresas/articulo/empresarios-sacan-su-carta-proponen-incremento-de-677-para-el-salario-minimo-2027/202615/",
+   "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-09-fed-raises-interest-rates-to-a-range-of-4-to-4-2",
+   "title": "Fed raises interest rates to a range of 4% to 4.25%, its second increase this year",
+   "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "duplicate_of": {
+    "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+    "why": "same distinctive figure (4.25)"
+   }
+  },
+  {
+   "id": "2026-12-10-colombia-has-the-widest-women-men-unemployment-g",
+   "title": "Colombia has the widest women-men unemployment gap among developed-economy group members",
+   "url": "https://www.larepublica.co/globoeconomia/el-desempleo-en-la-ocde-se-mantiene-en-5-y-colombia-registra-la-mayor-brecha-laboral-de-genero-4544014",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The source contradicts itself on the main claim. It says Colombia had the widest women-men unemployment gap among OECD members (4.2 points), but the same article gives Greece at 5.6 points and Türkiye at 4.3 points, both wider. Its own subheading says 'una de las mayores brechas' (one of the widest). The draft's title, summary, women actor reason and ES versions all state 'the widest gap among members' as fact. This claim is not reliably supported and must be corrected to 'one of the widest' or reported with the Greece and Türkiye figures.",
+     "Describing the OECD as 'a group of developed economies' (EN and ES) is the draft's own description, not the source's. Members such as Colombia, Mexico and Türkiye are not typically classed as developed. The headline 'developed-economy group' carries the same unsupported framing; use a neutral description such as 'a group of 38 member countries' or simply 'the OECD'.",
+     "Minor: the Finland actor is listed as 'adverse', but the source also reports Finland's rate fell 0.4 points, one of the largest monthly drops. The reason should note this so the actor's impact is not one-sided."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-us-stocks-fell-about-3-after-inflation-came-in-a",
+   "title": "US stocks fell about 3% after inflation came in at 3.7% and the Fed raised rates",
+   "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+   "gate": "pass",
+   "numbers_missing": [
+    "45.000"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "title": "The official dollar rate in Colombia fell 4.15 pesos to 3,486.37 pesos on Dec. 10",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-en-colombia-hoy-10-de-diciembre-asi-amanecio-la-trm-y-estos-son-los-precios-en-casas-de-cambio/202600/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor wording: the summary says exchange houses 'differ from the TRM' (ES: 'cambian frente a la TRM'), but the source only says the TRM 'no necesariamente corresponde' to their prices. Suggest 'can differ' / 'pueden diferir'. The listed city averages do all differ from the TRM, so this is not a factual error."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-11T06:13:39.089978+00:00"
+  },
+  {
+   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
+   "title": "BTG Pactual expects Colombia to grow 1.5% in 2027 as debt interest widens the deficit",
+   "url": "https://www.valoraanalitik.com/intereses-colombia-deficit-fiscal-2027-btg/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-11T06:14:25.997485+00:00"
+  },
+  {
+   "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "title": "US consumer prices were 3.7% higher than a year ago in November, and the Fed raised rates",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor ES/EN wording mismatch: the Spanish watch item says the Fed 'anunció' further hikes. The English and the source say the Fed 'signaled' two or three more quarter-point hikes. Use 'señaló' so it does not imply a commitment.",
+     "Minor: the 'adverse' impact on companies that ship goods by truck or train is an inference. The source says higher diesel costs affect the price of goods moved by truck or train, not that these companies are harmed. Diesel is also currently falling. Consider rewording the reason to stay closer to the source."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-11T06:15:16.217421+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
+    "date": "2026-12-11",
+    "kind": "weekly",
+    "reason": "Weekly summary; the week it describes is over.",
+    "reason_es": "Resumen semanal: la semana que describe ya terminó."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_checks": [
+  {
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "events": [
+    "trm_down"
+   ],
+   "rounds": [
+    {
+     "claims": 36,
+     "unsupported": [
+      {
+       "text": "If the dip holds, the TRM tends to stay near today's level.",
+       "why": "This is a forecast-style claim about where the TRM will go, not a widely accepted economic mechanism. Neither the source nor the brief backs it, and the historical study shows a median of -0.58% after 20 days, reliability unconfirmed."
+      },
+      {
+       "text": "Si la baja se sostiene, la TRM tiende a quedarse cerca del nivel de hoy.",
+       "why": "This is the Spanish version of the same forecast-style claim about the TRM's future level. Nothing in the sources backs it."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 17,
+     "unsupported": [
+      {
+       "text": "Exchange houses live on the gap between the two (Las casas de cambio viven de la diferencia entre ambos precios)",
+       "why": "Neither the source nor the brief says exchange houses earn their living from the spread. They only report the gap, and the brief rates the impact on exchange houses as undetermined."
+      }
+     ],
+     "numbers_missing": []
+    }
+   ],
+   "result": "rejected"
+  },
+  {
+   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
+   "events": [],
+   "rounds": [],
+   "result": "model error: ValueError('no JSON object')"
+  },
+  {
+   "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "events": [
+    "fed_hike",
+    "fed_cut"
+   ],
+   "rounds": [
+    {
+     "claims": 19,
+     "unsupported": [
+      {
+       "text": "Households with loans or credit card debt feel the higher borrowing cost right away. / Los hogares con préstamos o deudas de tarjeta sienten de inmediato el mayor costo del crédito.",
+       "why": "The source and brief say the hike makes borrowing more expensive. Neither says the effect is immediate, so 'right away' is unsupported."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 16,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 15,
+     "unsupported": [
+      {
+       "text": "If El Niño hits food and energy prices, the peak could be higher. / Si El Niño golpea alimentos y energía, el pico podría ser mayor.",
+       "why": "The source says BTG's near-7.5% peak already factors in the effects of a possible El Niño on food and energy prices. Nothing supports a higher peak if El Niño occurs."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 32,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  },
+  {
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "events": [
+    "trm_down"
+   ],
+   "rounds": [
+    {
+     "claims": 17,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 16,
+   "review": 13
+  },
+  "limits": {
+   "draft": 24,
+   "review": 24
+  },
+  "max_publish": 5,
+  "hit": []
+ }
+}

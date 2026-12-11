@@ -26,3 +26,83 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a-es.png
+
+Los precios al consumidor en EE. UU. subieron 3,7 % en un año a noviembre y la Fed subió su tasa
+
+El Departamento del Trabajo dijo que los precios al consumidor en noviembre estaban 3,7 % por encima de los de un año antes.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga una cuenta de ahorros (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a-en.png
+
+US consumer prices were 3.7% higher than a year ago in November, and the Fed raised rates
+
+The Labor Department said consumer prices in November were 3.7% higher than a year earlier.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a savings account pays (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027-es.png
+
+BTG Pactual prevé que Colombia crezca 1,5 % en 2027 y que los intereses de la deuda amplíen el déficit
+
+BTG Pactual proyecta que la economía de Colombia crezca 1,5 % en 2027 y 2,9 % en 2028.
+
+Qué significa para ti:
+→ Tasas de créditos y tarjetas (malo para ti)
+↑ Qué tan rápido suben los precios (malo para ti)
+↑ El dólar en pesos (malo para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027-en.png
+
+BTG Pactual expects Colombia to grow 1.5% in 2027 as debt interest widens the deficit
+
+BTG Pactual forecasts that Colombia's economy will grow 1.5% in 2027 and 2.9% in 2028.
+
+What it means for you:
+→ Loan and card rates (bad for you)
+↑ How fast prices rise (bad for you)
+↑ The dollar in pesos (bad for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p-es.png
+
+El dólar oficial en Colombia bajó 4,15 pesos y quedó en 3.486,37 pesos este 10 de diciembre
+
+La tasa representativa del mercado (TRM, la referencia oficial certificada por la Superintendencia Financiera) es de 3.486,37 pesos por dólar para este jueves 10 de diciembre de 2026.
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p-en.png
+
+The official dollar rate in Colombia fell 4.15 pesos to 3,486.37 pesos on Dec. 10
+
+The official dollar rate (TRM, the reference rate certified by the Superintendencia Financiera) is 3,486.37 pesos per dollar for Thursday, Dec.
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p/?de=ig
+
+Not investment advice. #markets #investing #economy
+

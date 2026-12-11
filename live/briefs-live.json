@@ -1,6 +1,399 @@
 {
  "briefs": [
   {
+   "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "title": "US consumer prices were 3.7% higher than a year ago in November, and the Fed raised rates",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "NPR Economy",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report"
+   },
+   "summary": "The Labor Department said consumer prices in November were 3.7% higher than a year earlier. That is the same yearly pace as in September, and NPR says inflation is higher than at the start of the year. Gasoline prices fell sharply between October and November, which offset rising grocery and rent costs. A day earlier, Fed policymakers voted unanimously to raise their benchmark rate by a quarter of a percentage point, and they signaled two or three more quarter-point increases could come in the coming year.",
+   "actors": [
+    {
+     "name": "Households with loans or credit card debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Fed's rate increase makes borrowing more expensive, according to NPR."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised its rate to slow demand and bring inflation down, while President Trump pushes it to cut rates."
+    },
+    {
+     "name": "Companies that ship goods by truck or train",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "AAA says diesel is about US$1.60 per gallon higher than when the war with Iran began, which raises the price of goods moved across the country."
+    },
+    {
+     "name": "Drivers and heating oil users",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Gasoline fell sharply from October to November, and diesel and heating oil are starting to come down, helped by a warm start to winter."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed delivers the further quarter-point rate increases it signaled for the coming year",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed policy statements after each rate-setting meeting."
+    },
+    {
+     "text": "Whether yearly consumer price inflation moves away from 3.7% in the next Labor Department report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next monthly consumer price report with the November figure."
+    },
+    {
+     "text": "Whether gasoline and diesel prices keep falling toward their levels before the war with Iran",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track AAA and GasBuddy fuel price data."
+    }
+   ],
+   "unknowns": [
+    "How many more rate increases the Fed will actually approve, and when.",
+    "Whether lower fuel prices will last or be offset by rising food and rent costs.",
+    "Whether pressure from the White House will change any Fed decision."
+   ],
+   "tags": [
+    "inflation",
+    "Fed",
+    "interest rates",
+    "gasoline",
+    "diesel",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and credit cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas de crédito."
+     },
+     {
+      "en": "What a savings account pays",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay savers.",
+      "why_es": "Tasas más altas del banco central suelen subir lo que los bancos pagan a quienes ahorran."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows the rise in prices over time.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, y eso suele frenar el alza de los precios con el tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios al consumidor en EE. UU. subieron 3,7 % en un año a noviembre y la Fed subió su tasa",
+    "summary": "El Departamento del Trabajo dijo que los precios al consumidor en noviembre estaban 3,7 % por encima de los de un año antes. Es el mismo ritmo anual de septiembre, y NPR señala que la inflación es mayor que a comienzos del año. La gasolina bajó con fuerza entre octubre y noviembre, lo que compensó el alza de los alimentos y los arriendos. Un día antes, los miembros de la Fed votaron por unanimidad subir su tasa de referencia en un cuarto de punto porcentual, y señalaron que podrían venir dos o tres alzas más de ese tamaño en el próximo año.",
+    "actors": [
+     {
+      "name": "Hogares con préstamos o deudas de tarjeta",
+      "reason": "Según NPR, el alza de tasas de la Fed encarece el crédito."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Subió su tasa para frenar la demanda y bajar la inflación, mientras el presidente Trump la presiona para que la recorte."
+     },
+     {
+      "name": "Empresas que mueven mercancía en camión o tren",
+      "reason": "AAA dice que el diésel cuesta cerca de US$1,60 más por galón que cuando empezó la guerra con Irán, lo que encarece los productos que se transportan por el país."
+     },
+     {
+      "name": "Conductores y usuarios de aceite para calefacción",
+      "reason": "La gasolina bajó con fuerza de octubre a noviembre, y el diésel y el aceite de calefacción empiezan a bajar, ayudados por un inicio de invierno cálido."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed aplica las nuevas alzas de un cuarto de punto que anunció para el próximo año",
+      "note": "Revisar los comunicados de la Fed después de cada reunión de tasas."
+     },
+     {
+      "text": "Si la inflación anual se aleja de 3,7 % en el próximo reporte del Departamento del Trabajo",
+      "note": "Comparar el próximo informe mensual de precios con la cifra de noviembre."
+     },
+     {
+      "text": "Si la gasolina y el diésel siguen bajando hacia los niveles previos a la guerra con Irán",
+      "note": "Seguir los datos de precios de combustibles de AAA y GasBuddy."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas más aprobará la Fed en realidad y cuándo.",
+     "Si la baja de los combustibles se mantendrá o la borrará el alza de alimentos y arriendos.",
+     "Si la presión desde la Casa Blanca cambiará alguna decisión de la Fed."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
+   "title": "BTG Pactual expects Colombia to grow 1.5% in 2027 as debt interest widens the deficit",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/intereses-colombia-deficit-fiscal-2027-btg/"
+   },
+   "summary": "BTG Pactual forecasts that Colombia's economy will grow 1.5% in 2027 and 2.9% in 2028. It expects government spending to fall 7.5% in 2027. It projects the total fiscal deficit at 7.8% of GDP in 2026, 8.6% in 2027 and 9.4% in 2028, because interest on the debt keeps rising. It also expects inflation to peak near 7.5% in March 2027 and the central bank's rate to stay at 12.25% until June 2027, with cuts starting in July.",
+   "actors": [
+    {
+     "name": "Colombian central government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "BTG expects the total deficit to widen even as the deficit before interest payments shrinks, because interest costs on the debt grow."
+    },
+    {
+     "name": "Households with loans and credit cards",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "BTG expects the policy rate to stay at 12.25% until June 2027 and to remain restrictive even after cuts begin, so credit would stay costly."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "BTG expects it to hold its rate while inflation peaks, then cut from July 2027 as inflation eases."
+    },
+    {
+     "name": "Private investment projects",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "BTG expects lower rates and lower inflation to support a recovery in 2028, with fixed investment growing 3.7%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether annual inflation reaches the near 7.5% peak BTG expects in March 2027",
+     "due": "2027-04-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the DANE inflation (CPI) report for March 2027 with BTG's forecast."
+    },
+    {
+     "text": "Whether BanRep holds its rate at 12.25% until June 2027 and starts cutting in July",
+     "due": "2027-07-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep board decisions and statements through July 2027."
+    },
+    {
+     "text": "Whether the Financing Law or an agreement with the International Monetary Fund is approved",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow official announcements from the government and the IMF."
+    }
+   ],
+   "unknowns": [
+    "How large a role the Financing Law and a possible IMF agreement would play in the deficit path?",
+    "How much of the inflation forecast depends on an El Niño weather event actually happening?",
+    "Do other forecasters see the same 1.5% growth for 2027?"
+   ],
+   "tags": [
+    "BTG Pactual",
+    "fiscal deficit",
+    "GDP",
+    "inflation",
+    "BanRep",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If it happens, the central bank holding its rate high tends to keep loan and card rates high for longer.",
+      "why_es": "Si pasa, que el Banco de la República mantenga su tasa alta suele mantener caros los créditos y las tarjetas por más tiempo."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a higher inflation peak tends to mean faster price increases for rent, services and food for a few months.",
+      "why_es": "Si pasa, un pico de inflación más alto suele significar alzas más rápidas en arriendos, servicios y alimentos durante unos meses."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a wider current account deficit tends to weaken the peso, which makes imported goods and travel costlier.",
+      "why_es": "Si pasa, un mayor déficit de cuenta corriente suele debilitar el peso, lo que encarece los productos importados y los viajes."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, slower growth and less government spending tend to mean fewer new jobs and smaller raises.",
+      "why_es": "Si pasa, un crecimiento más lento y menos gasto del Gobierno suelen traducirse en menos empleos nuevos y aumentos más pequeños."
+     }
+    ]
+   },
+   "es": {
+    "title": "BTG Pactual prevé que Colombia crezca 1,5 % en 2027 y que los intereses de la deuda amplíen el déficit",
+    "summary": "BTG Pactual proyecta que la economía de Colombia crezca 1,5 % en 2027 y 2,9 % en 2028. Espera que el gasto del Gobierno caiga 7,5 % en 2027. Calcula el déficit fiscal total en 7,8 % del PIB en 2026, 8,6 % en 2027 y 9,4 % en 2028, porque los intereses de la deuda siguen subiendo. También espera que la inflación llegue a un pico cercano a 7,5 % en marzo de 2027 y que la tasa del Banco de la República siga en 12,25 % hasta junio de 2027, con recortes desde julio.",
+    "actors": [
+     {
+      "name": "Gobierno Nacional Central",
+      "reason": "BTG espera que el déficit total se amplíe aunque el déficit antes de intereses baje, porque el costo de los intereses de la deuda crece."
+     },
+     {
+      "name": "Hogares con créditos y tarjetas",
+      "reason": "BTG espera que la tasa de política siga en 12,25 % hasta junio de 2027 y que siga siendo restrictiva incluso después de los recortes, así que el crédito seguiría caro."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "BTG espera que mantenga su tasa mientras la inflación llega al pico y que la recorte desde julio de 2027 cuando la inflación ceda."
+     },
+     {
+      "name": "Proyectos de inversión privada",
+      "reason": "BTG espera que menores tasas y menor inflación apoyen una recuperación en 2028, con la inversión fija creciendo 3,7 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la inflación anual llega al pico cercano a 7,5 % que BTG espera en marzo de 2027",
+      "note": "Comparar el reporte de inflación (IPC) del DANE de marzo de 2027 con la proyección de BTG."
+     },
+     {
+      "text": "Si el Banco de la República mantiene su tasa en 12,25 % hasta junio de 2027 y empieza a recortar en julio",
+      "note": "Revisar las decisiones y comunicados de la junta del Banco hasta julio de 2027."
+     },
+     {
+      "text": "Si se aprueban la Ley de Financiamiento o un acuerdo con el Fondo Monetario Internacional",
+      "note": "Seguir los anuncios oficiales del Gobierno y del FMI."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tanto pesarían la Ley de Financiamiento y un posible acuerdo con el FMI en la trayectoria del déficit?",
+     "¿Cuánto de la proyección de inflación depende de que llegue un fenómeno de El Niño?",
+     "¿Otros analistas ven el mismo crecimiento de 1,5 % para 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "title": "The official dollar rate in Colombia fell 4.15 pesos to 3,486.37 pesos on Dec. 10",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-en-colombia-hoy-10-de-diciembre-asi-amanecio-la-trm-y-estos-son-los-precios-en-casas-de-cambio/202600/"
+   },
+   "summary": "The official dollar rate (TRM, the reference rate certified by the Superintendencia Financiera) is 3,486.37 pesos per dollar for Thursday, Dec. 10, 2026. That is 4.15 pesos, or 0.12%, less than the 3,490.52 pesos that applied on Dec. 8 and 9. Exchange houses set their own prices, so they differ from the TRM and from city to city. In Cartagena they pay 3,750 pesos per dollar, the highest buying price listed, and in Cali they sell at 3,400 pesos, the lowest selling price listed.",
+   "actors": [
+    {
+     "name": "People who sell dollars in cash",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The average buying price runs from 3,200 pesos in Cali to 3,750 pesos in Cartagena, so what they get depends on the city."
+    },
+    {
+     "name": "People who buy dollars in cash",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The average selling price runs from 3,400 pesos in Cali to 3,980 pesos in Cartagena, so the cost depends on where they buy."
+    },
+    {
+     "name": "Exchange houses",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They set their own prices, and the gap between their buying and selling price ranges from 70 pesos in Bogotá and Pereira to 230 pesos in Cartagena."
+    }
+   ],
+   "watch": [
+    {
+     "text": "The next official dollar rate after 3,486.37 pesos",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published by the Superintendencia Financiera for the following day."
+    },
+    {
+     "text": "Whether the average prices in Bogotá exchange houses (3,390 pesos buying, 3,460 pesos selling) change",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the next daily price list published by Semana or the exchange houses."
+    }
+   ],
+   "unknowns": [
+    "What moved the dollar down by 4.15 pesos is not explained.",
+    "Is the gap between the TRM and exchange house prices stable across days?",
+    "How long will the Dec. 10 price differences between cities last?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "exchange houses",
+    "pesos",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "El dólar oficial en Colombia bajó 4,15 pesos y quedó en 3.486,37 pesos este 10 de diciembre",
+    "summary": "La tasa representativa del mercado (TRM, la referencia oficial certificada por la Superintendencia Financiera) es de 3.486,37 pesos por dólar para este jueves 10 de diciembre de 2026. Son 4,15 pesos, o 0,12 %, menos que los 3.490,52 pesos que regían el 8 y el 9 de diciembre. Las casas de cambio fijan sus propios precios, así que cambian frente a la TRM y de una ciudad a otra. En Cartagena pagan 3.750 pesos por dólar, el precio de compra más alto de la lista, y en Cali venden a 3.400 pesos, el precio de venta más bajo.",
+    "actors": [
+     {
+      "name": "Personas que venden dólares en efectivo",
+      "reason": "El precio promedio de compra va de 3.200 pesos en Cali a 3.750 pesos en Cartagena, así que lo que reciben depende de la ciudad."
+     },
+     {
+      "name": "Personas que compran dólares en efectivo",
+      "reason": "El precio promedio de venta va de 3.400 pesos en Cali a 3.980 pesos en Cartagena, así que el costo depende de dónde compren."
+     },
+     {
+      "name": "Casas de cambio",
+      "reason": "Fijan sus propios precios, y la diferencia entre lo que pagan y lo que cobran va de 70 pesos en Bogotá y Pereira a 230 pesos en Cartagena."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La próxima TRM después de 3.486,37 pesos",
+      "note": "Revisar la TRM que publica la Superintendencia Financiera para el día siguiente."
+     },
+     {
+      "text": "Si cambian los precios promedio en las casas de cambio de Bogotá (3.390 pesos de compra, 3.460 pesos de venta)",
+      "note": "Comparar con la próxima lista diaria de precios que publiquen Semana o las casas de cambio."
+     }
+    ],
+    "unknowns": [
+     "La nota no explica qué hizo bajar el dólar 4,15 pesos.",
+     "¿Es estable de un día a otro la diferencia entre la TRM y los precios de las casas de cambio?",
+     "¿Cuánto durarán las diferencias de precio entre ciudades del 10 de diciembre?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
    "title": "The Fed raised its interest rate to 4% to 4.25% and the dollar gained ground",
    "category": "Central banks",
@@ -1843,122 +2236,6 @@
      "¿De qué tamaño será el aumento del salario mínimo que proponga cada parte?",
      "¿Un salario mínimo más alto reduciría de verdad la contratación de grupos vulnerables y en qué medida?",
      "¿Por qué empeoraron todos los indicadores laborales de las víctimas indígenas en 2025?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
-   "title": "MSCI Colcap ends week down 2.66% at 2,343.94 points, Valora Analitik reports",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-04",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/video-el-indice-msci-colcap-cae-266-en-su-acumulado-semanal/"
-   },
-   "summary": "The MSCI Colcap index of the Colombia Stock Exchange closed on December 4, 2026 at 2,343.94 points, a weekly change of -2.66%. Year to date the index is up 13.34%. Weekly traded volume was COP 1.19 trillion, up 53.90% from COP 776,438 million the previous week. The biggest weekly decliners were Banco de Bogotá (-7.14%), Grupo Aval preferred shares (-6.54%), Grupo Éxito (-6.33%), Pei (-6.23%) and Ecopetrol (-6.08%), while Grupo Aval ordinary shares rose 5.85%.",
-   "actors": [
-    {
-     "name": "Banco de Bogotá",
-     "ticker": "BOGOTA",
-     "impact": "adverse",
-     "reason": "Its shares were the weakest in the index for the week, falling 7.14%."
-    },
-    {
-     "name": "Grupo Aval preferred shares",
-     "ticker": "PFAVAL",
-     "impact": "adverse",
-     "reason": "The preferred shares fell 6.54% over the week, the second-largest decline in the index."
-    },
-    {
-     "name": "Ecopetrol",
-     "ticker": "ECOPETROL",
-     "impact": "adverse",
-     "reason": "Its shares fell 6.08% over the week, among the five biggest decliners in the index."
-    },
-    {
-     "name": "Grupo Aval ordinary shares",
-     "ticker": "GRUPOAVAL",
-     "impact": "favorable",
-     "reason": "The ordinary shares rose 5.85% and were the best performer of the week, against the index's decline."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the MSCI Colcap holds above the 2,240-point weekly support level cited by Valora Analitik's technical analysis.",
-     "due": "2026-12-11",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next weekly close published by Valora Analitik or the Colombia Stock Exchange with the 2,240-point level."
-    },
-    {
-     "text": "Whether weekly traded volume stays near the COP 1.19 trillion recorded this week.",
-     "due": "2026-12-11",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the next weekly volume figure in Valora Analitik's weekly index summary."
-    },
-    {
-     "text": "Whether the five biggest weekly decliners recover in the following week.",
-     "due": "2026-12-11",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next weekly changes for Banco de Bogotá, PFAval, Éxito, Pei and Ecopetrol."
-    }
-   ],
-   "unknowns": [
-    "What drove the weekly decline in the index and in the five biggest decliners?",
-    "What explains the 53.90% rise in weekly traded volume?",
-    "Why did Grupo Aval ordinary shares rise while the preferred shares fell?"
-   ],
-   "tags": [
-    "MSCI Colcap",
-    "Bolsa de Valores de Colombia",
-    "Ecopetrol",
-    "Grupo Aval",
-    "weekly performance",
-    "equities"
-   ],
-   "es": {
-    "title": "MSCI Colcap cierra la semana con caída de 2,66 % en 2.343,94 puntos, según Valora Analitik",
-    "summary": "El índice MSCI Colcap de la Bolsa de Valores de Colombia cerró el 4 de diciembre de 2026 en 2.343,94 puntos, con una variación semanal de –2,66 %. En lo corrido del año el índice acumula una variación positiva de 13,34 %. El volumen semanal negociado fue de $1,19 billones, un alza de 53,90 % frente a $776.438 millones de la semana anterior. Las mayores caídas semanales fueron Banco de Bogotá (–7,14 %), Grupo Aval preferencial (–6,54 %), Grupo Éxito (–6,33 %), Pei (–6,23 %) y Ecopetrol (–6,08 %), mientras que Grupo Aval ordinaria subió 5,85 %.",
-    "actors": [
-     {
-      "name": "Banco de Bogotá",
-      "reason": "Sus acciones fueron las de peor desempeño del índice en la semana, con una caída de 7,14 %."
-     },
-     {
-      "name": "Grupo Aval preferencial",
-      "reason": "Las acciones preferenciales cayeron 6,54 % en la semana, la segunda mayor baja del índice."
-     },
-     {
-      "name": "Ecopetrol",
-      "reason": "Sus acciones cayeron 6,08 % en la semana, entre las cinco mayores bajas del índice."
-     },
-     {
-      "name": "Grupo Aval ordinaria",
-      "reason": "Las acciones ordinarias subieron 5,85 % y fueron las de mejor desempeño de la semana, frente a la caída del índice."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si el MSCI Colcap se mantiene por encima del nivel de soporte semanal de 2.240 puntos citado en el análisis técnico de Valora Analitik.",
-      "note": "Comparar el próximo cierre semanal publicado por Valora Analitik o la Bolsa de Valores de Colombia con el nivel de 2.240 puntos."
-     },
-     {
-      "text": "Si el volumen semanal negociado se mantiene cerca de los $1,19 billones registrados esta semana.",
-      "note": "Revisar la cifra de volumen semanal en el próximo resumen semanal del índice de Valora Analitik."
-     },
-     {
-      "text": "Si las cinco acciones con mayores caídas semanales se recuperan en la semana siguiente.",
-      "note": "Comparar las próximas variaciones semanales de Banco de Bogotá, PFAval, Éxito, Pei y Ecopetrol."
-     }
-    ],
-    "unknowns": [
-     "¿Qué explicó la caída semanal del índice y de las cinco acciones con mayores bajas?",
-     "¿Qué explica el aumento de 53,90 % en el volumen semanal negociado?",
-     "¿Por qué subieron las acciones ordinarias de Grupo Aval mientras las preferenciales cayeron?"
     ]
    }
   },
@@ -4340,241 +4617,9 @@
      "¿Cómo se relacionan actualmente las tasas de descuento con el rango objetivo de los fondos federales?"
     ]
    }
-  },
-  {
-   "id": "2026-11-23-ecopetrol-reportedly-plans-to-sell-non-core-asse",
-   "title": "Ecopetrol reportedly plans to sell non-core assets to focus on oil and gas, sources say",
-   "category": "Corporate",
-   "region": "Colombia",
-   "eventDate": "2026-11-23",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/exclusivo-ecopetrol-vendera-activos-no-estrategicos-y-concentrara-su-negocio-en-petroleo-y-gas-estaria-isa-incluida/"
-   },
-   "summary": "Valora Analitik reports, citing sources close to the company, that Ecopetrol's new management plans to sell non-strategic assets and buy hydrocarbon assets over the next four years. The sources did not say which assets would be sold. Whether the sale would include Ecopetrol's 51.4% stake in ISA has not been confirmed. Ecopetrol groups 128 companies, and the sources say news is expected in the short term.",
-   "actors": [
-    {
-     "name": "Ecopetrol",
-     "ticker": "EC",
-     "impact": "mixed",
-     "reason": "Asset sales could free capital for oil and gas, but the company would lose diversification and, if ISA is sold, the cash flow from a regulated business."
-    },
-    {
-     "name": "ISA",
-     "ticker": "ISA",
-     "impact": "undetermined",
-     "reason": "The source says a sale of Ecopetrol's stake is possible but unconfirmed, and an analyst expects changes in governance and strategy if it happened."
-    },
-    {
-     "name": "Colombian government (majority shareholder of Ecopetrol)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "An analyst quoted by the source says a sale would bring a one-off inflow of funds, but the government would lose control of a strategic asset and indirect access to ISA dividends."
-    },
-    {
-     "name": "Prospective oil and gas partners",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The sources say Ecopetrol will seek partners for unconventional fields and mature fields, but no terms have been disclosed."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Official Ecopetrol announcements on divestments or hydrocarbon acquisitions, which the sources expect in the short term",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Ecopetrol press releases and filings with the Superintendencia Financiera."
-    },
-    {
-     "text": "Any confirmation or denial that the ISA stake is part of the divestment plan",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review company statements and press coverage on ISA and Ecopetrol."
-    },
-    {
-     "text": "Announcement of partners for unconventional projects in the Magdalena Medio and Catatumbo",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow ANH and Ecopetrol communications and sector press."
-    }
-   ],
-   "unknowns": [
-    "Which assets would be sold and on what timetable?",
-    "Would the ISA stake be sold in whole, in part, or not at all?",
-    "How would any proceeds be used: debt reduction, investment in oil and gas, or extraordinary dividends?"
-   ],
-   "tags": [
-    "Ecopetrol",
-    "divestment",
-    "ISA",
-    "oil and gas",
-    "Colombia",
-    "unconventionals"
-   ],
-   "es": {
-    "title": "Ecopetrol planea vender activos no estratégicos para enfocarse en petróleo y gas, según fuentes",
-    "summary": "Valora Analitik informa, con base en fuentes cercanas a la compañía, que la nueva administración de Ecopetrol planea vender activos no estratégicos y comprar activos de hidrocarburos durante los próximos cuatro años. Las fuentes no precisaron cuáles activos se venderían. No se ha confirmado si la venta incluiría la participación de 51,4 % de Ecopetrol en ISA. Ecopetrol agrupa 128 compañías y las fuentes indican que habrá noticias en el corto plazo.",
-    "actors": [
-     {
-      "name": "Ecopetrol",
-      "reason": "Vender activos podría liberar capital para petróleo y gas, pero la compañía perdería diversificación y, si se vende ISA, el flujo de caja de un negocio regulado."
-     },
-     {
-      "name": "ISA",
-      "reason": "La fuente indica que una venta de la participación de Ecopetrol es posible pero no está confirmada, y un analista prevé cambios de gobierno corporativo y estrategia si ocurriera."
-     },
-     {
-      "name": "Gobierno colombiano (accionista mayoritario de Ecopetrol)",
-      "reason": "Un analista citado por la fuente dice que una venta traería una entrada de recursos única, pero el Gobierno perdería el control de un activo estratégico y el acceso indirecto a los dividendos de ISA."
-     },
-     {
-      "name": "Posibles socios de petróleo y gas",
-      "reason": "Las fuentes dicen que Ecopetrol buscará socios para yacimientos no convencionales y campos maduros, pero no se han revelado condiciones."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Anuncios oficiales de Ecopetrol sobre desinversiones o adquisiciones de hidrocarburos, que las fuentes esperan en el corto plazo",
-      "note": "Revisar comunicados de Ecopetrol y reportes a la Superintendencia Financiera."
-     },
-     {
-      "text": "Cualquier confirmación o desmentido de que la participación en ISA haga parte del plan de desinversión",
-      "note": "Revisar declaraciones de las compañías y cobertura de prensa sobre ISA y Ecopetrol."
-     },
-     {
-      "text": "Anuncio de socios para proyectos no convencionales en el Magdalena Medio y el Catatumbo",
-      "note": "Seguir comunicaciones de la ANH y Ecopetrol, y la prensa del sector."
-     }
-    ],
-    "unknowns": [
-     "¿Qué activos se venderían y en qué plazo?",
-     "¿Se vendería la participación en ISA total, parcialmente o nada?",
-     "¿Cómo se usarían los recursos: reducción de deuda, inversión en petróleo y gas o dividendos extraordinarios?"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-23-bessent-softens-opposition-to-huang-s-return-at-",
-   "title": "Bessent softens opposition to Huang's return at Nvidia, CNBC analysis says",
-   "category": "Geopolitics",
-   "region": "US / China",
-   "eventDate": "2026-11-23",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC Economy",
-    "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html"
-   },
-   "summary": "Nvidia's board reappointed Jensen Huang as CEO at President Trump's urging, saying it had received assurances from top U.S. officials and concluded his return was not a national security risk. A CNBC analysis says Treasury Secretary Scott Bessent, who on Nov. 15 had said the board should look outside the company, softened his stance over the weekend and appears to have lost the policy argument to Commerce Secretary Howard Lutnick. Trump said he intervened because the stock market was falling, saying 'I watched our country lose $5 trillion because of a bad election.' The article says Congress will continue investigating potential violations involving Nvidia chips and Megaspeed.",
-   "actors": [
-    {
-     "name": "Nvidia",
-     "ticker": "NVDA",
-     "impact": "undetermined",
-     "reason": "Huang's reinstatement restores its CEO, but the article notes continuing congressional scrutiny of chips and Megaspeed."
-    },
-    {
-     "name": "Treasury Secretary Scott Bessent",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The analysis says he appears to have been unable to sway Trump after voicing a harder line on Huang."
-    },
-    {
-     "name": "Commerce Secretary Howard Lutnick",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "The analysis describes him as 'riding high' after the outcome aligned with Trump's wishes."
-    },
-    {
-     "name": "Congress and China hawks",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Bipartisan concern persists and an investigation is expected, but its outcome is not described."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Congressional investigation into Nvidia chips and Megaspeed",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check for hearings, letters or reports from Congress on the Nvidia case."
-    },
-    {
-     "text": "Further Commerce Department steps on export restrictions for U.S. chips",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Commerce announcements and press coverage of new or tightened rules."
-    },
-    {
-     "text": "Any decision on blacklisting Megaspeed",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check for Commerce entity-list actions or official statements about the company."
-    }
-   ],
-   "unknowns": [
-    "Whether China used the relationship to divert Nvidia's advanced AI chips to its military.",
-    "What assurances from top U.S. officials the Nvidia board received.",
-    "Whether Commerce will blacklist Megaspeed."
-   ],
-   "tags": [
-    "Nvidia",
-    "Jensen Huang",
-    "Bessent",
-    "Lutnick",
-    "China",
-    "AI chips"
-   ],
-   "es": {
-    "title": "Bessent suaviza su oposición al regreso de Huang a Nvidia, según análisis de CNBC",
-    "summary": "La junta directiva de Nvidia volvió a nombrar a Jensen Huang como CEO por insistencia del presidente Trump, y dijo haber recibido garantías de altos funcionarios de EE. UU. y haber concluido que su regreso no era un riesgo para la seguridad nacional. Un análisis de CNBC señala que el secretario del Tesoro, Scott Bessent, quien el 15 de noviembre había dicho que la junta debía buscar un líder fuera de la empresa, suavizó su postura durante el fin de semana y parece haber perdido el debate de política frente al secretario de Comercio, Howard Lutnick. Trump dijo que intervino porque el mercado bursátil estaba cayendo, y afirmó: «Vi cómo nuestro país perdía US$5 billones por unas malas elecciones». El artículo indica que el Congreso seguirá investigando posibles violaciones relacionadas con chips de Nvidia y Megaspeed.",
-    "actors": [
-     {
-      "name": "Nvidia",
-      "reason": "La reincorporación de Huang le devuelve a su CEO, pero el artículo señala que el Congreso seguirá examinando los chips y a Megaspeed."
-     },
-     {
-      "name": "Secretario del Tesoro Scott Bessent",
-      "reason": "El análisis indica que parece no haber logrado persuadir a Trump tras plantear una línea más dura frente a Huang."
-     },
-     {
-      "name": "Secretario de Comercio Howard Lutnick",
-      "reason": "El análisis lo describe como alguien en buen momento, pues el desenlace coincidió con los deseos de Trump."
-     },
-     {
-      "name": "Congreso y halcones frente a China",
-      "reason": "Persiste la preocupación bipartidista y se espera una investigación, pero no se describe su resultado."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Investigación del Congreso sobre los chips de Nvidia y Megaspeed",
-      "note": "Revisar audiencias, cartas o informes del Congreso sobre el caso Nvidia."
-     },
-     {
-      "text": "Nuevas medidas del Departamento de Comercio sobre restricciones a la exportación de chips de EE. UU.",
-      "note": "Revisar anuncios de Comercio y cobertura de prensa sobre reglas nuevas o más estrictas."
-     },
-     {
-      "text": "Cualquier decisión de incluir a Megaspeed en una lista negra",
-      "note": "Revisar acciones de Comercio sobre su lista de entidades o declaraciones oficiales sobre la empresa."
-     }
-    ],
-    "unknowns": [
-     "Si China aprovechó la relación para desviar chips avanzados de IA de Nvidia hacia su ejército.",
-     "Qué garantías de altos funcionarios de EE. UU. recibió la junta de Nvidia.",
-     "Si Comercio incluirá a Megaspeed en una lista negra."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-10T23:45:08.686550+00:00",
+ "updatedAt": "2026-12-11T06:16:36.586267+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4585,6 +4630,7 @@
   "2026-11-26-dollar-opens-at-cop-3-534-in-colombia-in-next-da",
   "2026-11-27-asian-and-european-stocks-rise-as-ai-shares-rebo",
   "2026-12-01-markets-await-eurozone-november-cpi-as-traders-p",
+  "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
   "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
   "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
   "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
@@ -4592,54 +4638,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-23-bessent-softens-opposition-to-huang-s-return-at-": {
-   "tease": "Nvidia's board brought Jensen Huang back as CEO after President Trump pushed, and Treasury Secretary Bessent dropped his Nov. 15 call to look outside the company. The CNBC analysis reads this as Commerce Secretary Lutnick winning the argument and Trump setting a limit on how hard officials can press on China. The national security question remains unresolved.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If congressional investigators find evidence that Nvidia chips were diverted to China's military, then pressure on Nvidia and on the administration's export approach tends to grow. If the probe stalls or turns up little, then the reinstatement tends to look settled, though bipartisan worry about the episode may still shape later rules."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 13,
-   "es": {
-    "tease": "La junta de Nvidia volvió a nombrar a Jensen Huang como CEO tras la presión del presidente Trump, y el secretario del Tesoro, Bessent, abandonó su postura del 15 de noviembre de buscar un líder fuera de la empresa. El análisis de CNBC lo interpreta como una victoria de Lutnick y un límite de Trump a la presión sobre China. La duda de seguridad nacional sigue abierta.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si los investigadores del Congreso hallan pruebas de que chips de Nvidia se desviaron al ejército de China, la presión sobre Nvidia y sobre el enfoque de exportaciones del gobierno tiende a crecer. Si la investigación se estanca o halla poco, la reincorporación tiende a verse como un tema cerrado, aunque la preocupación bipartidista aún podría influir en reglas futuras."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-23-ecopetrol-reportedly-plans-to-sell-non-core-asse": {
-   "tease": "Reports based on unnamed sources say Ecopetrol's new management wants to sell assets outside oil and gas and buy hydrocarbon assets over four years. That would point capital toward its core business. Nothing is official yet. The assets are not named, and it is not confirmed that the 51.4% ISA stake is part of the plan.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the plan covers only smaller non-core units among its 128 companies, the effect on Ecopetrol tends to be modest and gradual. If the ISA stake is included, proceeds could cut debt or fund oil and gas, but the company would lose a regulated cash flow. If the money goes out as extraordinary dividends, the benefit tends to be weaker."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 15,
-   "es": {
-    "tease": "Según fuentes que no se identifican, la nueva administración de Ecopetrol quiere vender activos ajenos al petróleo y el gas y comprar activos de hidrocarburos durante cuatro años. Eso orientaría el capital hacia su negocio principal. Aún nada es oficial: no se nombran los activos y no está confirmado que la participación de 51,4 % en ISA haga parte del plan.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el plan solo cubre unidades no estratégicas pequeñas entre sus 128 compañías, el efecto sobre Ecopetrol tiende a ser moderado y gradual. Si se incluye la participación en ISA, los recursos podrían reducir deuda o financiar petróleo y gas, pero se perdería un flujo de caja regulado. Si el dinero se reparte como dividendos extraordinarios, el beneficio tiende a ser menor."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-24-fed-board-releases-minutes-of-its-october-19-and": {
    "tease": "The Fed Board published the minutes of its October 19 and October 28, 2026 discount rate meetings. The discount rate is what depository institutions pay to borrow through the discount window. The Board says this process is distinct from the one the Federal Open Market Committee uses for the federal funds target range. The release text gives no rate level or decision; those are in the PDF.",
    "first": {
@@ -5213,30 +5211,6 @@
     ]
    }
   },
-  "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin": {
-   "tease": "The MSCI Colcap closed the week at 2,343.94 points, down 2.66%, though it is still up 13.34% for the year. Weekly traded volume rose 53.90% to COP 1.19 trillion, from COP 776,438 million the week before. Several large names fell more than 6%, but the source does not say what caused the drop.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the index stays above the 2,240-point weekly support cited by Valora Analitik, the fall tends to look like a pause within a still-positive year. If it closes below that level, the technical picture tends to look weaker. If volume stays near COP 1.19 trillion, the move tends to carry more weight than a thin-trading pullback."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 30,
-   "es": {
-    "tease": "El MSCI Colcap cerró la semana en 2.343,94 puntos, con una caída de 2,66 %, aunque en el año sigue con un alza de 13,34 %. El volumen semanal negociado subió 53,90 %, hasta $1,19 billones, desde $776.438 millones la semana anterior. Varias acciones grandes cayeron más de 6 %, pero la fuente no explica la causa de la baja.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el índice se mantiene por encima del soporte semanal de 2.240 puntos citado por Valora Analitik, la caída tiende a verse como una pausa dentro de un año aún positivo. Si cierra por debajo de ese nivel, el panorama técnico tiende a verse más débil. Si el volumen se mantiene cerca de $1,19 billones, el movimiento tiende a pesar más que un retroceso con poca negociación."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-08-dane-unemployment-among-conflict-victims-was-10-": {
    "tease": "DANE reports that unemployment among conflict victims was 10.6% in 2025, above the 8.9% national rate. The gap is uneven: 13.7% for Afro-descendant victims, 10.9% for people displaced by force and 7.0% for Indigenous victims. Semana's point is that the minimum wage talks should consider groups that already struggle to find jobs.",
    "first": {
@@ -5644,14 +5618,106 @@
      "Qué cambiaría las cosas"
     ]
    }
+  },
+  "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a": {
+   "tease": "Consumer prices in November were 3.7% higher than a year earlier. That matches September and is above where inflation stood at the start of the year. The Fed raised its rate by a quarter of a percentage point to cool demand. For people with loans or card debt, borrowing gets more expensive. Cheaper gasoline helped the November number, while groceries and rent kept climbing.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the Fed delivers the two or three more quarter-point hikes it signaled, borrowing tends to stay costly and demand tends to cool. If food and rent keep rising and offset cheaper fuel, inflation tends to stay near 3.7%. The past is mixed: 20 trading days after 41 past hikes, the S&P 500 was up in 23 of 41 cases, which could be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "fed_hike",
+     "n": 41,
+     "en": "The Fed raises rates",
+     "es": "La Fed sube su tasa"
+    },
+    {
+     "event": "fed_cut",
+     "n": 33,
+     "en": "The Fed cuts rates",
+     "es": "La Fed baja su tasa"
+    }
+   ],
+   "checked": 16,
+   "es": {
+    "tease": "Los precios al consumidor en noviembre estaban 3,7 % por encima de los de un año antes. Es igual que en septiembre y más alto que a comienzos del año. La Fed subió su tasa un cuarto de punto porcentual para enfriar la demanda. Para quienes tienen préstamos o deudas de tarjeta, endeudarse sale más caro. La gasolina más barata ayudó, mientras los alimentos y los arriendos siguieron subiendo.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la Fed aplica las dos o tres alzas más de un cuarto de punto que anunció, el crédito tiende a seguir caro y la demanda tiende a enfriarse. Si los alimentos y los arriendos siguen subiendo y borran el alivio de los combustibles, la inflación tiende a quedarse cerca de 3,7 %. El pasado es mixto: 20 ruedas después de 41 alzas previas, el S&P 500 subió en 23 de 41 casos, lo que podría ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027": {
+   "tease": "BTG sees 2027 as a year of adjustment and low growth. It expects the economy to grow 1.5% while government spending falls 7.5%. The total deficit still widens to 8.6% of GDP in 2027, because interest on the debt keeps rising even as the deficit before interest shrinks. Credit would stay costly for much of the year.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If inflation peaks near 7.5% in March 2027 and then eases, the central bank tends to hold its rate at 12.25% until June and cut from July. If prices prove stubborn, cuts tend to come later. If the Financing Law or an IMF deal passes, it could buy time, but Jalil says it would not stabilize the debt alone."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 32,
+   "es": {
+    "tease": "BTG ve 2027 como un año de ajuste y poco crecimiento. Espera que la economía crezca 1,5 % mientras el gasto del Gobierno cae 7,5 %. El déficit total igual se amplía a 8,6 % del PIB en 2027, porque los intereses de la deuda siguen subiendo aunque el déficit antes de intereses baje. El crédito seguiría caro buena parte del año.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la inflación llega a un pico cerca de 7,5 % en marzo de 2027 y luego cede, el Banco de la República suele mantener su tasa en 12,25 % hasta junio y recortar desde julio. Si los precios se resisten a bajar, los recortes tienden a llegar más tarde. Si se aprueba la Ley de Financiamiento o un acuerdo con el FMI, podría ganarse tiempo, pero Jalil dice que no bastaría para estabilizar la deuda."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p": {
+   "tease": "The official rate, the TRM, is 3,486.37 pesos per dollar on Dec. 10. That is 4.15 pesos, or 0.12%, below the 3,490.52 that applied on Dec. 8 and 9. It is a small move. The source does not say what caused it, so one day tells us little.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the dip is just daily noise, the TRM tends to wander near this level over the next few days. Past big-drop studies fit poorly, since they cover falls of 1.5% or more. Even there, the dollar was higher 20 trading days later in 53 of 126 cases. The past is mixed."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "trm_down",
+     "n": 127,
+     "en": "The dollar drops 1.5% or more against the peso in a day",
+     "es": "El dólar cae 1,5% o más en un día frente al peso"
+    }
+   ],
+   "checked": 17,
+   "es": {
+    "tease": "La TRM, la referencia oficial, quedó en 3.486,37 pesos por dólar este 10 de diciembre. Son 4,15 pesos, o 0,12 %, menos que los 3.490,52 que regían el 8 y el 9 de diciembre. Es un movimiento pequeño. La nota no explica qué lo causó, así que un solo día dice poco.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si la baja es solo ruido de un día, la TRM tiende a moverse cerca de este nivel en los próximos días. Los estudios de caídas grandes encajan mal, porque miran bajadas de 1,5% o más. Aun ahí, el dólar estaba más alto 20 días hábiles después en 53 de 126 casos. El pasado es mixto."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
   }
  },
  "track": {
-  "open": 2,
+  "open": 5,
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5741,6 +5807,13 @@
    "kind": "premarket",
    "reason": "Pre-market note for a single day; that session is over.",
    "reason_es": "Nota previa a la apertura de un solo día: esa jornada ya terminó."
+  },
+  {
+   "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "reason": "Weekly summary; the week it describes is over.",
+   "reason_es": "Resumen semanal: la semana que describe ya terminó."
   },
   {
    "id": "2026-12-07-asian-stocks-mostly-fall-europe-is-mixed-and-oil",
