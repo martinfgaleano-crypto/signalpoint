@@ -1,6 +1,13 @@
 name: news-drafts
 on:
   workflow_dispatch:
+    inputs:
+      tick:
+        description: "Automatic call from the Supabase clock (backend/sql/2026-12-11_news_clock.sql): counts as a scheduled run"
+        type: boolean
+        default: false
+  # GitHub starts these hours late or not at all (11 Dec 2026: none of the daytime ones ran; the late ones arrived
+  # between 10 p.m. and 2 a.m.). The Supabase clock calls this workflow on time at 6:30 and 13:00 Bogotá; these stay as a backup.
   schedule:
     # GitHub often starts scheduled runs hours late (Nov 19 - Dec 9: 3 to 16 hours). Several start times raise the chance
     # one fires in time. Since 11 Dec 2026 two runs a day do work (morning and afternoon); the "twice a day" step below
@@ -30,9 +37,15 @@ jobs:
           if git fetch -q --depth 30 origin drafts; then git worktree add -q -B drafts d FETCH_HEAD; else mkdir -p d; fi
       - name: Twice a day for scheduled runs (skip after 2 working runs today, or within 4 hours of the last one, Bogotá time)
         id: once
+        env:
+          EVENT: ${{ (github.event_name == 'schedule' || inputs.tick) && 'schedule' || github.event_name }}
         run: |
-          today=$(TZ=America/Bogota date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -e d/.git ]; then
+          today=$(TZ=America/Bogota date +%F); hour=$(TZ=America/Bogota date +%-H)
+          # A late GitHub run at night would draft yesterday's news and use up one of today's two runs.
+          if [ "$EVENT" = "schedule" ] && { [ "$hour" -lt 5 ] || [ "$hour" -ge 21 ]; }; then
+            echo "Scheduled run at ${hour}:00 Bogotá (night): nothing to do."; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "$EVENT" = "schedule" ] && [ -e d/.git ]; then
             times=$(git -C d log -40 --fixed-strings --grep="(schedule ${today})" --format=%ct)
             n=$(printf '%s' "$times" | grep -c . || true); last=$(printf '%s\n' "$times" | head -1)
             if [ "$n" -ge 2 ] || { [ "$n" -ge 1 ] && [ $(( $(date +%s) - last )) -lt 14400 ]; }; then
@@ -42,7 +55,9 @@ jobs:
       - name: Write, check and publish briefs (automatic; see the limits below)
         if: steps.once.outputs.skip != '1'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # A merge to main (push) re-publishes with the new code but writes nothing with the model: on 11 Dec seven merges
+          # spent the whole day's money by noon and the afternoon had no news.
+          ANTHROPIC_API_KEY: ${{ github.event_name != 'push' && secrets.ANTHROPIC_API_KEY || '' }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           # Spend cap per run (hard limits on model calls). Since 11 Dec: 8 drafts + up to 4 fixes + Pro analysis of what is published.
           # The real tokens of each run are saved in <date>.json -> budget.tokens, to price it.
@@ -75,6 +90,8 @@ jobs:
         run: pip install -q pillow==12.0.0 && python3 tools/social_cards.py d
       - name: Save drafts to the drafts branch
         if: steps.once.outputs.skip != '1'
+        env:
+          EVENT: ${{ (github.event_name == 'schedule' || inputs.tick) && 'schedule' || github.event_name }}
         run: |
           # Each run ADDS a commit on top of the drafts branch (no force push), so the branch keeps the record of what was published when.
           cd d
@@ -85,8 +102,8 @@ jobs:
           fi
           git add -A
           if git diff --cached --quiet; then
-            if [ "${{ github.event_name }}" != "schedule" ]; then echo "Nothing changed in this run; no commit."; exit 0; fi
+            if [ "$EVENT" != "schedule" ]; then echo "Nothing changed in this run; no commit."; exit 0; fi
             echo "Nothing changed, but record that today's scheduled run happened."
           fi
-          git -c user.name="signalpoint-bot" -c user.email="signalpoint-bot@users.noreply.github.com" commit -q --allow-empty -m "Drafts $(date -u +%FT%H:%MZ) (run ${{ github.run_id }})" -m "(${{ github.event_name }} $(TZ=America/Bogota date +%F))"
+          git -c user.name="signalpoint-bot" -c user.email="signalpoint-bot@users.noreply.github.com" commit -q --allow-empty -m "Drafts $(date -u +%FT%H:%MZ) (run ${{ github.run_id }})" -m "($EVENT $(TZ=America/Bogota date +%F))"
           git push -q "$remote" HEAD:refs/heads/drafts
