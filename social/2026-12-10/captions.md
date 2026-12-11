@@ -106,3 +106,33 @@ Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli-es.png
+
+La inflación en EE. UU. fue 3,7 % en noviembre, menos que el 4 % de octubre
+
+El Departamento del Trabajo informó que el índice de precios al consumidor (IPC) subió 3,7 % en noviembre frente a un año antes, por debajo de cerca de 4 % en octubre.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+↑ Lo que paga una cuenta de ahorros (bueno para ti)
+
+La noticia completa, con su fuente: https://martinfgaleano-crypto.github.io/signalpoint/brief/2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli-en.png
+
+US prices rose 3.7% in November from a year earlier, down from about 4% in October
+
+The Labor Department said the consumer price index (CPI) rose 3.7% in November from a year earlier, down from about 4% in October.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↓ How fast prices rise (good for you)
+↑ What a savings account pays (good for you)
+
+Full story, with its source: https://martinfgaleano-crypto.github.io/signalpoint/en/brief/2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli/?de=ig
+
+Not investment advice. #markets #investing #economy
+

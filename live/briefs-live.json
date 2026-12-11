@@ -1,6 +1,286 @@
 {
  "briefs": [
   {
+   "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "title": "US prices rose 3.7% in November from a year earlier, down from about 4% in October",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
+   },
+   "summary": "The Labor Department said the consumer price index (CPI) rose 3.7% in November from a year earlier, down from about 4% in October. Gas prices fell 8.6% in the month, and prices overall fell 0.1% from October. Core prices, which leave out food and energy, rose 2.9% from a year earlier, up from 2.8%. Inflation-adjusted weekly earnings fell 0.4% from a year ago, and the Fed raised its key rate a quarter-point to 4.1% on Wednesday.",
+   "actors": [
+    {
+     "name": "Households that live on a paycheck",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices keep rising faster than average weekly pay, and inflation-adjusted weekly earnings fell 0.4% from a year ago."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Cheaper gas and a smaller monthly core increase help, but yearly inflation of 3.7% is far above its 2% target and the Fed projected two or three more rate hikes next year."
+    },
+    {
+     "name": "Borrowers with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Fed raised its key rate to 4.1%, and more hikes are projected if inflation does not cool faster."
+    },
+    {
+     "name": "Grocery shoppers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grocery prices rose 0.6% from October to November and are 3.1% higher than a year ago, with higher diesel costs raising shipping."
+    }
+   ],
+   "watch": [
+    {
+     "text": "December CPI report, to see whether lower gas prices pull inflation down further",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the yearly CPI rate in the Labor Department release with the 3.7% for November."
+    },
+    {
+     "text": "Whether Fed officials keep signaling two or three more rate hikes next year",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next policy statement, projections and the chair's news conference."
+    },
+    {
+     "text": "Whether grocery and hotel prices keep climbing",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look at the food and lodging lines in the next CPI report."
+    }
+   ],
+   "unknowns": [
+    "How much of today's inflation comes from one-time causes like gas and tariffs, and how much from strong spending.",
+    "Whether the 4.3% jump in hotel prices in one month was a one-off tied to the November 13 air travel grounding.",
+    "How many more rate hikes the Fed will actually make next year."
+   ],
+   "tags": [
+    "CPI",
+    "inflation",
+    "Fed",
+    "gas prices",
+    "wages",
+    "groceries"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its key rate, loan and card rates tend to rise with it.",
+      "why_es": "Cuando la Fed sube su tasa de referencia, las tasas de préstamos y tarjetas suelen subir también."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher interest rates tend to cool spending, which tends to slow the pace of price increases.",
+      "why_es": "Las tasas de interés más altas suelen enfriar el gasto, lo que suele frenar el ritmo de aumento de los precios."
+     },
+     {
+      "en": "What a savings account pays",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Banks tend to pay more on savings when the Fed's key rate goes up.",
+      "why_es": "Los bancos suelen pagar más por los ahorros cuando sube la tasa de referencia de la Fed."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación en EE. UU. fue 3,7 % en noviembre, menos que el 4 % de octubre",
+    "summary": "El Departamento del Trabajo informó que el índice de precios al consumidor (IPC) subió 3,7 % en noviembre frente a un año antes, por debajo de cerca de 4 % en octubre. El precio de la gasolina bajó 8,6 % en el mes, y los precios en general bajaron 0,1 % frente a octubre. Los precios básicos, que no incluyen alimentos ni energía, subieron 2,9 % en un año, frente a 2,8 % el mes anterior. Los ingresos semanales ajustados por inflación cayeron 0,4 % frente a hace un año, y la Fed subió el miércoles su tasa clave un cuarto de punto, a 4,1 %.",
+    "actors": [
+     {
+      "name": "Hogares que viven de su salario",
+      "reason": "Los precios siguen subiendo más rápido que el pago semanal promedio, y los ingresos semanales ajustados por inflación cayeron 0,4 % frente a hace un año."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La gasolina más barata y un alza mensual menor en los precios básicos ayudan, pero la inflación anual de 3,7 % está muy por encima de su meta de 2 %, y la Fed proyectó dos o tres alzas más de tasas el próximo año."
+     },
+     {
+      "name": "Deudores con créditos de tasa variable",
+      "reason": "La Fed subió su tasa clave a 4,1 % y se proyectan más alzas si la inflación no baja más rápido."
+     },
+     {
+      "name": "Compradores de comida en el supermercado",
+      "reason": "Los precios de los alimentos subieron 0,6 % de octubre a noviembre y están 3,1 % más altos que hace un año, con el diésel más caro encareciendo el transporte."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Informe del IPC de diciembre, para ver si la gasolina más barata baja más la inflación",
+      "note": "Comparar la tasa anual del IPC en el comunicado del Departamento del Trabajo con el 3,7 % de noviembre."
+     },
+     {
+      "text": "Si los funcionarios de la Fed siguen anunciando dos o tres alzas de tasas más el próximo año",
+      "note": "Revisar el próximo comunicado de la Fed, sus proyecciones y la rueda de prensa de su presidente."
+     },
+     {
+      "text": "Si los precios de los alimentos y los hoteles siguen subiendo",
+      "note": "Mirar los rubros de alimentos y alojamiento en el próximo informe del IPC."
+     }
+    ],
+    "unknowns": [
+     "Cuánto de la inflación actual viene de causas puntuales como la gasolina y los aranceles, y cuánto del gasto fuerte.",
+     "Si el salto de 4,3 % en los precios de hoteles en un mes fue algo puntual por la suspensión de vuelos del 13 de noviembre.",
+     "Cuántas alzas más de tasas hará realmente la Fed el próximo año."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "title": "Oil prices fell almost 5% to US$85.62 a barrel on hopes the Iran war will ease",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-11",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+   },
+   "summary": "Brent crude, the global oil benchmark, fell almost 5% on Friday to US$85.62 a barrel, its lowest since 27 August. It is still above the US$72.48 it cost just before the conflict began in late February. The drop followed a narrow 213-208 US House vote on a war powers resolution and the swearing-in of Gadi Eisenkot as Israel's prime minister, and analysts say he may step back from calls to renew strikes on Iran. Stock markets also fell on fears the Fed will keep raising interest rates, after it raised them on Wednesday for the second time this year.",
+   "actors": [
+    {
+     "name": "Oil and gas companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Wood Mackenzie estimated the industry would get a US$1 trillion cash boost this year from high prices, so a falling price cuts into that."
+    },
+    {
+     "name": "Companies and households that buy fuel",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Cheaper oil lowers energy costs, and one analyst said a deal could help ease energy flows through the strait of Hormuz."
+    },
+    {
+     "name": "Chipmakers and AI-linked stocks",
+     "ticker": "TSM",
+     "impact": "adverse",
+     "reason": "Worries over AI overspending hit shares: Taiwan's TSMC fell 4.7%, Samsung Electronics 5.6% and SK Hynix 8.1%."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Lower oil eases the war worry, but fears of more Fed rate increases pushed Nasdaq 100 futures down 1% and S&P 500 futures down 0.5%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether Brent stays below US$100 a barrel and keeps near the US$85.62 reached on Friday",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily Brent closing prices in the coming weeks."
+    },
+    {
+     "text": "Whether Israel's new government under Eisenkot holds off on renewing strikes on Iran",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow official statements and news reports on Israeli and US military actions."
+    },
+    {
+     "text": "Whether oil flows through the strait of Hormuz return to normal",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the International Energy Agency monthly reports and shipping data."
+    }
+   ],
+   "unknowns": [
+    "Will the war powers resolution, a symbolic vote, actually change US policy toward Iran?",
+    "Will Eisenkot's government really back away from renewing strikes on Iran?",
+    "How much more will the Fed raise rates next year, as it signalled?"
+   ],
+   "tags": [
+    "oil",
+    "Brent",
+    "Iran",
+    "Fed",
+    "Hormuz",
+    "stock markets"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Gasoline and diesel prices",
+      "es": "Precio de la gasolina y el diésel",
+      "dir": -1,
+      "good": 1,
+      "why_en": "When crude oil gets cheaper, fuel at the pump tends to get cheaper too, with some delay.",
+      "why_es": "Cuando el petróleo baja, el combustible en las estaciones suele bajar también, con algo de retraso."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Cheaper energy tends to ease the cost of transport and goods, which slows the rise in prices.",
+      "why_es": "Una energía más barata suele aliviar el costo del transporte y de los productos, y eso frena el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El petróleo bajó casi 5 % a US$85,62 el barril por esperanzas de que ceda la guerra con Irán",
+    "summary": "El Brent, el petróleo de referencia mundial, bajó casi 5 % el viernes a US$85,62 el barril, su nivel más bajo desde el 27 de agosto. Sigue por encima de los US$72,48 que costaba justo antes de que empezara el conflicto, a finales de febrero. La caída llegó tras una votación estrecha de 213 a 208 en la Cámara de Representantes de EE. UU. sobre una resolución de poderes de guerra y la posesión de Gadi Eisenkot como primer ministro de Israel. Los analistas dicen que podría alejarse de los llamados a renovar los ataques contra Irán. Las bolsas también cayeron por el temor a que la Fed siga subiendo tasas, después de que las subiera el miércoles por segunda vez este año.",
+    "actors": [
+     {
+      "name": "Petroleras y empresas de gas",
+      "reason": "Wood Mackenzie calculó que el sector recibiría este año un impulso de caja de US$1 billón por los precios altos, así que una caída del crudo recorta ese ingreso."
+     },
+     {
+      "name": "Empresas y hogares que compran combustible",
+      "reason": "Un petróleo más barato reduce los costos de energía, y un analista dijo que un acuerdo podría aliviar el flujo de energía por el estrecho de Ormuz."
+     },
+     {
+      "name": "Fabricantes de chips y acciones ligadas a la IA",
+      "reason": "La preocupación por el gasto excesivo en IA golpeó a las acciones: la taiwanesa TSMC cayó 4,7 %, Samsung Electronics 5,6 % y SK Hynix 8,1 %."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "El petróleo barato calma el temor por la guerra, pero el miedo a más alzas de la Fed llevó los futuros del Nasdaq 100 a bajar 1 % y los del S&P 500 a bajar 0,5 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el Brent se mantiene por debajo de US$100 el barril y cerca de los US$85,62 del viernes",
+      "note": "Revisar el cierre diario del Brent en las próximas semanas."
+     },
+     {
+      "text": "Si el nuevo gobierno de Israel con Eisenkot evita renovar los ataques contra Irán",
+      "note": "Seguir los comunicados oficiales y las noticias sobre acciones militares de Israel y EE. UU."
+     },
+     {
+      "text": "Si el flujo de petróleo por el estrecho de Ormuz vuelve a la normalidad",
+      "note": "Revisar los informes mensuales de la Agencia Internacional de Energía y los datos de transporte marítimo."
+     }
+    ],
+    "unknowns": [
+     "¿La resolución de poderes de guerra, que es un voto simbólico, cambiará de verdad la política de EE. UU. hacia Irán?",
+     "¿El gobierno de Eisenkot realmente se alejará de renovar los ataques contra Irán?",
+     "¿Cuánto más subirá tasas la Fed el año próximo, como anunció?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
    "title": "US consumer prices were 3.7% higher than a year ago in November, and the Fed raised rates",
    "category": "Macro data",
@@ -4417,209 +4697,9 @@
      "¿El avance de 2,02 % del MSCI Colcap está vinculado con la noticia de Nvidia o con otros factores?"
     ]
    }
-  },
-  {
-   "id": "2026-11-24-us-consumer-confidence-rises-to-103-3-in-novembe",
-   "title": "US consumer confidence rises to 103.3 in November; inflation worries persist",
-   "category": "Macro data",
-   "region": "US",
-   "eventDate": "2026-11-24",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC Economy",
-    "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html"
-   },
-   "summary": "The Conference Board's consumer confidence index rose to 103.3 in November, up 11.4 points from October and well above the Dow Jones consensus of 92.2. The board said confidence among Democrats and independents improved sharply, while confidence among Republicans fell slightly. Twelve-month inflation expectations fell for a second straight month but remained high at 5.7%. The share of respondents seeing jobs as 'plentiful' rose to 30.8% from 26.2%, while 'hard to get' fell to 18.4%.",
-   "actors": [
-    {
-     "name": "US households",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Respondents are more optimistic about jobs and the economy, but they still voiced frustration with high prices and rising costs."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Inflation expectations of 5.7% remain high while the Fed is expected to raise rates by a quarter point, and the survey does not show how this would change policy."
-    },
-    {
-     "name": "Consumer-facing businesses",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Higher confidence could affect spending, but the source gives no data on actual purchases."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Federal Reserve decision at its next meeting, expected to be a quarter-point rate increase",
-     "due": "2026-12-08",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's policy statement; the date is approximate, based on the source's 'in two weeks'."
-    },
-    {
-     "text": "Whether 12-month inflation expectations in the Conference Board survey keep falling from 5.7%",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare with the next monthly Conference Board release."
-    },
-    {
-     "text": "Whether the gap between 'plentiful' and 'hard to get' jobs stays near 12.4 percentage points",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review the labor differential in the next monthly survey."
-    }
-   ],
-   "unknowns": [
-    "Will the improvement in confidence last beyond the post-election period?",
-    "Will higher confidence translate into actual consumer spending?",
-    "How much of the change reflects the partisan split rather than a broader shift in views?"
-   ],
-   "tags": [
-    "consumer confidence",
-    "Conference Board",
-    "inflation expectations",
-    "Federal Reserve",
-    "midterms",
-    "labor market"
-   ],
-   "es": {
-    "title": "Confianza del consumidor en EE. UU. sube a 103,3 en noviembre; persiste la preocupación por inflación",
-    "summary": "El índice de confianza del consumidor del Conference Board subió a 103,3 en noviembre, 11,4 puntos más que en octubre y muy por encima del consenso de Dow Jones de 92,2. La entidad indicó que la confianza de demócratas e independientes mejoró con fuerza, mientras que la de los republicanos cayó levemente. Las expectativas de inflación a 12 meses bajaron por segundo mes consecutivo, pero siguen altas, en 5,7%. La proporción de encuestados que consideran los empleos «abundantes» subió a 30,8% desde 26,2%, y la de «difíciles de conseguir» bajó a 18,4%.",
-    "actors": [
-     {
-      "name": "Hogares de EE. UU.",
-      "reason": "Los encuestados están más optimistas sobre el empleo y la economía, pero siguen expresando frustración por los precios altos y el aumento de los costos."
-     },
-     {
-      "name": "Reserva Federal",
-      "reason": "Las expectativas de inflación de 5,7% siguen altas mientras se espera que la Fed suba la tasa un cuarto de punto, y la encuesta no muestra cómo cambiaría esto la política monetaria."
-     },
-     {
-      "name": "Empresas orientadas al consumidor",
-      "reason": "Una mayor confianza podría influir en el gasto, pero la fuente no ofrece datos sobre compras efectivas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Decisión de la Reserva Federal en su próxima reunión, en la que se espera un alza de un cuarto de punto",
-      "note": "Revisar el comunicado de política de la Fed; la fecha es aproximada, según el «en dos semanas» de la fuente."
-     },
-     {
-      "text": "Si las expectativas de inflación a 12 meses de la encuesta del Conference Board siguen bajando desde 5,7%",
-      "note": "Comparar con la próxima publicación mensual del Conference Board."
-     },
-     {
-      "text": "Si la brecha entre empleos «abundantes» y «difíciles de conseguir» se mantiene cerca de 12,4 puntos porcentuales",
-      "note": "Revisar el diferencial laboral en la próxima encuesta mensual."
-     }
-    ],
-    "unknowns": [
-     "¿La mejora de la confianza se mantendrá más allá del periodo posterior a las elecciones?",
-     "¿Una mayor confianza se traducirá en gasto real de los consumidores?",
-     "¿Cuánto del cambio refleja la división partidista y no un giro más amplio de opinión?"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-fed-board-releases-minutes-of-its-october-19-and",
-   "title": "Fed Board releases minutes of its October 19 and October 28, 2026 discount rate meetings",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-11-24",
-   "evidence": "A",
-   "source": {
-    "name": "Federal Reserve Board",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
-   },
-   "summary": "On November 24, 2026, the Federal Reserve Board released the minutes of its meetings to review and determine the discount rates offered to depository institutions through the discount window. The minutes cover the Board meetings held on October 19 and October 28, 2026. The Board states that its process for setting the discount rate is distinct from the process the Federal Open Market Committee follows in setting the target range for the federal funds rate. The press release text does not give any rate levels or decisions; those are in the attached PDF.",
-   "actors": [
-    {
-     "name": "Depository institutions",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "They borrow through the discount window, so the discount rate affects their cost of that funding, but the release text gives no rate decision."
-    },
-    {
-     "name": "Federal Reserve Board of Governors",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It sets the discount rate in its own meetings, and the minutes document those meetings."
-    },
-    {
-     "name": "Federal Open Market Committee",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It sets the federal funds rate target range through a separate process, which the Board says is distinct from the discount rate process."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Review the attached PDF minutes for any discount rate decisions or changes discussed on October 19 and October 28, 2026",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the PDF attachment to the Federal Reserve press release."
-    },
-    {
-     "text": "Look for the Federal Reserve's published discount rate schedule to see whether rates changed after these meetings",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the Fed's posted discount window rates with prior published levels."
-    }
-   ],
-   "unknowns": [
-    "Did the Board change the discount rate at either meeting?",
-    "What reasons did the Board record for its discount rate decisions?",
-    "How do the discount rates relate to the federal funds target range at present?"
-   ],
-   "tags": [
-    "Federal Reserve",
-    "discount rate",
-    "discount window",
-    "minutes",
-    "US"
-   ],
-   "es": {
-    "title": "La Fed publica actas de sus reuniones de tasa de descuento del 19 y 28 de octubre de 2026",
-    "summary": "El 24 de noviembre de 2026, la Junta de la Reserva Federal publicó las actas de sus reuniones para revisar y determinar las tasas de descuento ofrecidas a las instituciones depositarias a través de la ventanilla de descuento. Las actas cubren las reuniones de la Junta del 19 y el 28 de octubre de 2026. La Junta señala que su proceso para fijar la tasa de descuento es distinto del que sigue el Comité Federal de Mercado Abierto para establecer el rango objetivo de la tasa de los fondos federales. El texto del comunicado no incluye niveles de tasas ni decisiones; esos datos están en el PDF adjunto.",
-    "actors": [
-     {
-      "name": "Instituciones depositarias",
-      "reason": "Se financian a través de la ventanilla de descuento, por lo que la tasa de descuento afecta el costo de ese financiamiento, pero el texto no informa ninguna decisión sobre tasas."
-     },
-     {
-      "name": "Junta de Gobernadores de la Reserva Federal",
-      "reason": "Fija la tasa de descuento en sus propias reuniones, que las actas documentan."
-     },
-     {
-      "name": "Comité Federal de Mercado Abierto",
-      "reason": "Establece el rango objetivo de la tasa de los fondos federales mediante un proceso aparte, que la Junta describe como distinto del de la tasa de descuento."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Revisar el PDF adjunto de las actas para ver las decisiones o cambios de la tasa de descuento discutidos el 19 y el 28 de octubre de 2026",
-      "note": "Consultar el archivo PDF adjunto al comunicado de la Reserva Federal."
-     },
-     {
-      "text": "Consultar el cuadro publicado de tasas de descuento de la Fed para ver si las tasas cambiaron tras estas reuniones",
-      "note": "Comparar las tasas de la ventanilla de descuento publicadas por la Fed con los niveles previos."
-     }
-    ],
-    "unknowns": [
-     "¿Cambió la Junta la tasa de descuento en alguna de las dos reuniones?",
-     "¿Qué razones registró la Junta para sus decisiones sobre la tasa de descuento?",
-     "¿Cómo se relacionan actualmente las tasas de descuento con el rango objetivo de los fondos federales?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-11T06:16:36.586267+00:00",
+ "updatedAt": "2026-12-11T16:17:16.024645+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4638,61 +4718,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-24-fed-board-releases-minutes-of-its-october-19-and": {
-   "tease": "The Fed Board published the minutes of its October 19 and October 28, 2026 discount rate meetings. The discount rate is what depository institutions pay to borrow through the discount window. The Board says this process is distinct from the one the Federal Open Market Committee uses for the federal funds target range. The release text gives no rate level or decision; those are in the PDF.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the PDF shows no change in discount rates, the release is mainly a record of past meetings. If it shows a change, borrowing costs at the discount window could shift. As loose context, after any Fed meeting the dollar in pesos was up in 104 of 217 past cases (48%), a result that may be chance. These cases cover Fed meetings generally, not these minutes."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "fed_meeting",
-     "n": 217,
-     "en": "Any Fed meeting, whatever the decision",
-     "es": "Reunión de la Fed, cualquiera que sea la decisión"
-    }
-   ],
-   "checked": 28,
-   "es": {
-    "tease": "La Junta de la Fed publicó las actas de sus reuniones de tasa de descuento del 19 y el 28 de octubre de 2026. La tasa de descuento es lo que pagan las instituciones depositarias por financiarse en la ventanilla de descuento. La Junta dice que este proceso es distinto del que usa el Comité Federal de Mercado Abierto para el rango objetivo de los fondos federales. El texto no da niveles ni decisiones; están en el PDF.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el PDF muestra que no hubo cambios en las tasas de descuento, el comunicado sería sobre todo un registro de reuniones pasadas. Si muestra un cambio, el costo de financiarse en la ventanilla podría moverse. Como contexto general, tras cualquier reunión de la Fed el dólar en pesos subió en 104 de 217 casos pasados (48 %), resultado que puede ser azar. Son reuniones de la Fed en general, no estas actas."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-24-us-consumer-confidence-rises-to-103-3-in-novembe": {
-   "tease": "Consumers feel better about jobs and the economy. The index rose to 103.3, well above the 92.2 consensus, and more people call jobs plentiful. But inflation expectations of 5.7% are still high, and much of the lift came from Democrats and independents after the midterms. The mood is better, not settled.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the post-election lift fades, confidence tends to drift back toward earlier levels. If inflation expectations keep falling from 5.7%, households may feel less squeezed, which tends to support spending. If prices keep climbing, frustration could cap the gains. Confidence alone does not show what people actually buy."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 18,
-   "es": {
-    "tease": "Los consumidores se sienten mejor sobre el empleo y la economía. El índice subió a 103,3, muy por encima del consenso de 92,2, y más personas ven empleos abundantes. Pero las expectativas de inflación de 5,7% siguen altas, y buena parte del avance vino de demócratas e independientes tras las elecciones. El ánimo mejora, pero no está asentado.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el impulso posterior a las elecciones se disipa, la confianza tiende a volver hacia niveles previos. Si las expectativas de inflación siguen bajando desde 5,7%, los hogares podrían sentirse menos presionados, lo que tiende a favorecer el gasto. Si los precios siguen subiendo, la frustración podría limitar las mejoras. La confianza por sí sola no muestra qué compran las personas."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark": {
    "tease": "The MSCI Colcap closed on November 23, 2026 at 2,345.96 points, up 2.02%, with a year-to-date gain of 13.44%. Volume was COP 224,284 million, down 15.40% from COP 265,106 million the session before, so the rise came on lighter trading. NVDACO jumped 31.97%. The outlet ties that to Jensen Huang's return as CEO, but only through a related headline.",
    "first": {

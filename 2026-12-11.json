@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-11T06:09:16.868768+00:00",
+ "generatedAt": "2026-12-11T16:13:48.448001+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
-  "Federal Reserve": "3 (first date: Thu, 10 Dec 2026 16:45:00 GMT)",
-  "US Energy Information Administration": "2 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-11 01:44:31)",
-  "Portafolio": "10 (first date: 2026-12-10T20:35:23-05:00)",
-  "La República": "60 (first date: Fri, 11 Dec 2026 05:04:40 +0000)",
-  "Bloomberg Línea": "19 (first date: Thu, 10 Dec 2026 21:07:41 +0000)",
-  "Bloomberg Línea (economía)": "16 (first date: Fri, 04 Dec 2026 12:46:51 +0000)",
-  "Semana (economía)": "54 (first date: Fri, 11 Dec 2026 01:07:43 +0000)",
-  "El Colombiano (negocios)": "35 (first date: Thu, 10 Dec 2026 22:06:05 GMT)",
+  "Federal Reserve": "4 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-11 15:30:00)",
+  "Portafolio": "10 (first date: 2026-12-11T10:56:00-05:00)",
+  "La República": "60 (first date: Fri, 11 Dec 2026 15:56:00 +0000)",
+  "Bloomberg Línea": "21 (first date: Fri, 11 Dec 2026 16:08:57 +0000)",
+  "Bloomberg Línea (economía)": "17 (first date: Fri, 11 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "52 (first date: Fri, 11 Dec 2026 15:56:04 +0000)",
+  "El Colombiano (negocios)": "35 (first date: Fri, 11 Dec 2026 14:07:29 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "2 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "3 (first date: Thu, 10 Dec 2026 09:57:00 -0500)",
-  "US Census Bureau (economic indicators)": "3 (first date: Thu, 10 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "12 (first date: Thu, 10 Dec 2026 19:51:51 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Fri, 11 Dec 2026 10:20:46 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "11 (first date: Fri, 11 Dec 2026 14:01:23 GMT)",
   "CNBC Finance": "9 (first date: Thu, 10 Dec 2026 21:12:47 GMT)",
-  "NPR Business": "10 (first date: Thu, 10 Dec 2026 08:40:28 -0500)",
-  "NPR Economy": "8 (first date: Thu, 10 Dec 2026 08:40:28 -0500)",
-  "PBS NewsHour (economy)": "9 (first date: Thu, 10 Dec 2026 12:57:58 -0500)",
-  "CBS MoneyWatch": "26 (first date: Thu, 10 Dec 2026 19:25:18 -0500)",
-  "The Guardian (US business)": "7 (first date: Thu, 10 Dec 2026 22:02:47 GMT)"
+  "NPR Business": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
+  "NPR Economy": "10 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
+  "PBS NewsHour (economy)": "8 (first date: Thu, 10 Dec 2026 12:57:58 -0500)",
+  "CBS MoneyWatch": "25 (first date: Fri, 11 Dec 2026 11:07:12 -0500)",
+  "The Guardian (US business)": "6 (first date: Fri, 11 Dec 2026 10:10:35 GMT)"
  },
  "briefs": [
   {
@@ -820,27 +820,443 @@
      "Si la presión desde la Casa Blanca cambiará alguna decisión de la Fed."
     ]
    }
+  },
+  {
+   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "title": "Oil prices fell almost 5% to US$85.62 a barrel on hopes the Iran war will ease",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-11",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+   },
+   "summary": "Brent crude, the global oil benchmark, fell almost 5% on Friday to US$85.62 a barrel, its lowest since 27 August. It is still above the US$72.48 it cost just before the conflict began in late February. The drop followed a narrow 213-208 US House vote on a war powers resolution and the swearing-in of Gadi Eisenkot as Israel's prime minister, and analysts say he may step back from calls to renew strikes on Iran. Stock markets also fell on fears the Fed will keep raising interest rates, after it raised them on Wednesday for the second time this year.",
+   "actors": [
+    {
+     "name": "Oil and gas companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Wood Mackenzie estimated the industry would get a US$1 trillion cash boost this year from high prices, so a falling price cuts into that."
+    },
+    {
+     "name": "Companies and households that buy fuel",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Cheaper oil lowers energy costs, and one analyst said a deal could help ease energy flows through the strait of Hormuz."
+    },
+    {
+     "name": "Chipmakers and AI-linked stocks",
+     "ticker": "TSM",
+     "impact": "adverse",
+     "reason": "Worries over AI overspending hit shares: Taiwan's TSMC fell 4.7%, Samsung Electronics 5.6% and SK Hynix 8.1%."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Lower oil eases the war worry, but fears of more Fed rate increases pushed Nasdaq 100 futures down 1% and S&P 500 futures down 0.5%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether Brent stays below US$100 a barrel and keeps near the US$85.62 reached on Friday",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily Brent closing prices in the coming weeks."
+    },
+    {
+     "text": "Whether Israel's new government under Eisenkot holds off on renewing strikes on Iran",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow official statements and news reports on Israeli and US military actions."
+    },
+    {
+     "text": "Whether oil flows through the strait of Hormuz return to normal",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the International Energy Agency monthly reports and shipping data."
+    }
+   ],
+   "unknowns": [
+    "Will the war powers resolution, a symbolic vote, actually change US policy toward Iran?",
+    "Will Eisenkot's government really back away from renewing strikes on Iran?",
+    "How much more will the Fed raise rates next year, as it signalled?"
+   ],
+   "tags": [
+    "oil",
+    "Brent",
+    "Iran",
+    "Fed",
+    "Hormuz",
+    "stock markets"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Gasoline and diesel prices",
+      "es": "Precio de la gasolina y el diésel",
+      "dir": -1,
+      "good": 1,
+      "why_en": "When crude oil gets cheaper, fuel at the pump tends to get cheaper too, with some delay.",
+      "why_es": "Cuando el petróleo baja, el combustible en las estaciones suele bajar también, con algo de retraso."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Cheaper energy tends to ease the cost of transport and goods, which slows the rise in prices.",
+      "why_es": "Una energía más barata suele aliviar el costo del transporte y de los productos, y eso frena el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El petróleo bajó casi 5 % a US$85,62 el barril por esperanzas de que ceda la guerra con Irán",
+    "summary": "El Brent, el petróleo de referencia mundial, bajó casi 5 % el viernes a US$85,62 el barril, su nivel más bajo desde el 27 de agosto. Sigue por encima de los US$72,48 que costaba justo antes de que empezara el conflicto, a finales de febrero. La caída llegó tras una votación estrecha de 213 a 208 en la Cámara de Representantes de EE. UU. sobre una resolución de poderes de guerra y la posesión de Gadi Eisenkot como primer ministro de Israel. Los analistas dicen que podría alejarse de los llamados a renovar los ataques contra Irán. Las bolsas también cayeron por el temor a que la Fed siga subiendo tasas, después de que las subiera el miércoles por segunda vez este año.",
+    "actors": [
+     {
+      "name": "Petroleras y empresas de gas",
+      "reason": "Wood Mackenzie calculó que el sector recibiría este año un impulso de caja de US$1 billón por los precios altos, así que una caída del crudo recorta ese ingreso."
+     },
+     {
+      "name": "Empresas y hogares que compran combustible",
+      "reason": "Un petróleo más barato reduce los costos de energía, y un analista dijo que un acuerdo podría aliviar el flujo de energía por el estrecho de Ormuz."
+     },
+     {
+      "name": "Fabricantes de chips y acciones ligadas a la IA",
+      "reason": "La preocupación por el gasto excesivo en IA golpeó a las acciones: la taiwanesa TSMC cayó 4,7 %, Samsung Electronics 5,6 % y SK Hynix 8,1 %."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "El petróleo barato calma el temor por la guerra, pero el miedo a más alzas de la Fed llevó los futuros del Nasdaq 100 a bajar 1 % y los del S&P 500 a bajar 0,5 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el Brent se mantiene por debajo de US$100 el barril y cerca de los US$85,62 del viernes",
+      "note": "Revisar el cierre diario del Brent en las próximas semanas."
+     },
+     {
+      "text": "Si el nuevo gobierno de Israel con Eisenkot evita renovar los ataques contra Irán",
+      "note": "Seguir los comunicados oficiales y las noticias sobre acciones militares de Israel y EE. UU."
+     },
+     {
+      "text": "Si el flujo de petróleo por el estrecho de Ormuz vuelve a la normalidad",
+      "note": "Revisar los informes mensuales de la Agencia Internacional de Energía y los datos de transporte marítimo."
+     }
+    ],
+    "unknowns": [
+     "¿La resolución de poderes de guerra, que es un voto simbólico, cambiará de verdad la política de EE. UU. hacia Irán?",
+     "¿El gobierno de Eisenkot realmente se alejará de renovar los ataques contra Irán?",
+     "¿Cuánto más subirá tasas la Fed el año próximo, como anunció?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-11-on-dec-11-the-dollar-opened-at-3-531-50-pesos-in",
+   "title": "On Dec. 11 the dollar opened at 3,531.50 pesos in Colombia, 45 pesos above the official rate",
+   "category": "Other",
+   "region": "Colombia",
+   "eventDate": "2026-12-11",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano (negocios), article by Diario La República",
+    "url": "https://www.elcolombiano.com/negocios/dolar-apertura-hoy-viernes-colombia-diciembre-11-AH44707043"
+   },
+   "summary": "On Friday, 11 December, the dollar opened at 3,531.50 pesos in Colombia, 45.13 pesos above the official rate (TRM) of 3,486.37 pesos. It traded between 3,500 and 3,563 pesos, with 1,432 trades worth US$1,514 million. Mauricio Acevedo, a currency and derivatives strategist at Corfi, said the dollar is strong worldwide after US inflation came in at 3.7% in November, as analysts expected. He also said investors expect the Fed, the US central bank, to keep raising interest rates (which makes loans more expensive) for at least two more meetings next year. Oil fell about 5%: Brent, one of the two main international oil price benchmarks, dropped US$4.12 to US$86.06 a barrel, and WTI, the other, dropped US$3.93 to US$77.98.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The dollar opened at 3,531.50 pesos, above the official rate of 3,486.37 pesos, so one dollar costs more pesos."
+    },
+    {
+     "name": "International oil price benchmarks (Brent and WTI)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent fell 4.6% and WTI fell 4.8% as part of the geopolitical risk premium that had held prices up since March eased."
+    },
+    {
+     "name": "US Federal Reserve (Fed)",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source links investors' expectation that it will keep raising rates to demand for the dollar, but does not say what the Fed has decided."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the official rate (TRM) in the next trading sessions is above or below this Friday's 3,486.37 pesos",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the daily TRM published for Colombia with the 3,486.37 pesos of this Friday."
+    },
+    {
+     "text": "Signals on how many more times the Fed will raise interest rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed statements and US data reported after this date."
+    },
+    {
+     "text": "Whether Brent and WTI complete a second straight weekly loss",
+     "due": "2026-12-11",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Friday closing prices of Brent and WTI against the US$86.06 and US$77.98 reported during the session."
+    }
+   ],
+   "unknowns": [
+    "How much of the dollar's rise comes from Fed expectations and how much from the fall in oil?",
+    "Where will the dollar close the year in Colombia?",
+    "Will the fall in oil continue after the US House vote on the Iran war and Netanyahu's exit?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "Fed",
+    "oil",
+    "TRM",
+    "US inflation"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A stronger dollar worldwide tends to push the dollar up against the peso, which helps those who earn in dollars and hurts those who pay in them.",
+      "why_es": "Un dólar más fuerte en el mundo suele subir su precio frente al peso, lo que ayuda a quien recibe dólares y perjudica a quien paga en ellos."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the dollar costs more pesos, imported goods tend to cost more in stores.",
+      "why_es": "Cuando el dólar cuesta más pesos, los productos importados suelen costar más en las tiendas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El 11 de diciembre el dólar abrió en 3.531,50 pesos en Colombia, 45 pesos sobre la tasa oficial",
+    "summary": "El viernes 11 de diciembre el dólar abrió en 3.531,50 pesos en Colombia, 45,13 pesos por encima de la Tasa Representativa del Mercado (TRM), que fue de 3.486,37 pesos. Se negoció entre 3.500 y 3.563 pesos, con 1.432 transacciones por US$1.514 millones. Mauricio Acevedo, estratega de divisas y derivados de Corfi, dijo que el dólar está fuerte en el mundo tras la inflación de Estados Unidos de 3,7 % en noviembre, que era lo que esperaban los analistas. Dijo también que los inversionistas creen que la Fed, el banco central de Estados Unidos, seguirá subiendo las tasas de interés (lo que encarece los créditos) en al menos dos reuniones el próximo año. El petróleo cayó cerca de 5 %: el Brent, uno de los dos principales precios de referencia del petróleo en el mundo, bajó US$4,12 a US$86,06 por barril, y el WTI, el otro, bajó US$3,93 a US$77,98.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "El dólar abrió en 3.531,50 pesos, por encima de la tasa oficial de 3.486,37 pesos, así que un dólar cuesta más pesos."
+     },
+     {
+      "name": "Precios de referencia del petróleo (Brent y WTI)",
+      "reason": "El Brent cayó 4,6 % y el WTI 4,8 % mientras se reducía la prima de riesgo geopolítico que sostenía los precios desde marzo."
+     },
+     {
+      "name": "Reserva Federal de Estados Unidos (Fed)",
+      "reason": "La fuente asocia la expectativa de que siga subiendo las tasas con la demanda por dólares, pero no dice qué ha decidido la Fed."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la TRM de las próximas jornadas queda por encima o por debajo de los 3.486,37 pesos de este viernes",
+      "note": "Comparar la TRM diaria de Colombia con los 3.486,37 pesos de este viernes."
+     },
+     {
+      "text": "Señales sobre cuántas veces más subirá las tasas de interés la Fed",
+      "note": "Revisar comunicados de la Fed y datos de Estados Unidos publicados después de esta fecha."
+     },
+     {
+      "text": "Si el Brent y el WTI completan una segunda semana seguida de pérdidas",
+      "note": "Revisar los precios de cierre del viernes frente a los US$86,06 y US$77,98 reportados durante la jornada."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del alza del dólar se debe a las expectativas sobre la Fed y cuánto a la caída del petróleo?",
+     "¿En cuánto cerrará el dólar el año en Colombia?",
+     "¿Seguirá cayendo el petróleo tras la votación en la Cámara de Estados Unidos sobre la guerra con Irán y la salida de Netanyahu?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "title": "US prices rose 3.7% in November from a year earlier, down from about 4% in October",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
+   },
+   "summary": "The Labor Department said the consumer price index (CPI) rose 3.7% in November from a year earlier, down from about 4% in October. Gas prices fell 8.6% in the month, and prices overall fell 0.1% from October. Core prices, which leave out food and energy, rose 2.9% from a year earlier, up from 2.8%. Inflation-adjusted weekly earnings fell 0.4% from a year ago, and the Fed raised its key rate a quarter-point to 4.1% on Wednesday.",
+   "actors": [
+    {
+     "name": "Households that live on a paycheck",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices keep rising faster than average weekly pay, and inflation-adjusted weekly earnings fell 0.4% from a year ago."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Cheaper gas and a smaller monthly core increase help, but yearly inflation of 3.7% is far above its 2% target and the Fed projected two or three more rate hikes next year."
+    },
+    {
+     "name": "Borrowers with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Fed raised its key rate to 4.1%, and more hikes are projected if inflation does not cool faster."
+    },
+    {
+     "name": "Grocery shoppers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grocery prices rose 0.6% from October to November and are 3.1% higher than a year ago, with higher diesel costs raising shipping."
+    }
+   ],
+   "watch": [
+    {
+     "text": "December CPI report, to see whether lower gas prices pull inflation down further",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the yearly CPI rate in the Labor Department release with the 3.7% for November."
+    },
+    {
+     "text": "Whether Fed officials keep signaling two or three more rate hikes next year",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next policy statement, projections and the chair's news conference."
+    },
+    {
+     "text": "Whether grocery and hotel prices keep climbing",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look at the food and lodging lines in the next CPI report."
+    }
+   ],
+   "unknowns": [
+    "How much of today's inflation comes from one-time causes like gas and tariffs, and how much from strong spending.",
+    "Whether the 4.3% jump in hotel prices in one month was a one-off tied to the November 13 air travel grounding.",
+    "How many more rate hikes the Fed will actually make next year."
+   ],
+   "tags": [
+    "CPI",
+    "inflation",
+    "Fed",
+    "gas prices",
+    "wages",
+    "groceries"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its key rate, loan and card rates tend to rise with it.",
+      "why_es": "Cuando la Fed sube su tasa de referencia, las tasas de préstamos y tarjetas suelen subir también."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher interest rates tend to cool spending, which tends to slow the pace of price increases.",
+      "why_es": "Las tasas de interés más altas suelen enfriar el gasto, lo que suele frenar el ritmo de aumento de los precios."
+     },
+     {
+      "en": "What a savings account pays",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Banks tend to pay more on savings when the Fed's key rate goes up.",
+      "why_es": "Los bancos suelen pagar más por los ahorros cuando sube la tasa de referencia de la Fed."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación en EE. UU. fue 3,7 % en noviembre, menos que el 4 % de octubre",
+    "summary": "El Departamento del Trabajo informó que el índice de precios al consumidor (IPC) subió 3,7 % en noviembre frente a un año antes, por debajo de cerca de 4 % en octubre. El precio de la gasolina bajó 8,6 % en el mes, y los precios en general bajaron 0,1 % frente a octubre. Los precios básicos, que no incluyen alimentos ni energía, subieron 2,9 % en un año, frente a 2,8 % el mes anterior. Los ingresos semanales ajustados por inflación cayeron 0,4 % frente a hace un año, y la Fed subió el miércoles su tasa clave un cuarto de punto, a 4,1 %.",
+    "actors": [
+     {
+      "name": "Hogares que viven de su salario",
+      "reason": "Los precios siguen subiendo más rápido que el pago semanal promedio, y los ingresos semanales ajustados por inflación cayeron 0,4 % frente a hace un año."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La gasolina más barata y un alza mensual menor en los precios básicos ayudan, pero la inflación anual de 3,7 % está muy por encima de su meta de 2 %, y la Fed proyectó dos o tres alzas más de tasas el próximo año."
+     },
+     {
+      "name": "Deudores con créditos de tasa variable",
+      "reason": "La Fed subió su tasa clave a 4,1 % y se proyectan más alzas si la inflación no baja más rápido."
+     },
+     {
+      "name": "Compradores de comida en el supermercado",
+      "reason": "Los precios de los alimentos subieron 0,6 % de octubre a noviembre y están 3,1 % más altos que hace un año, con el diésel más caro encareciendo el transporte."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Informe del IPC de diciembre, para ver si la gasolina más barata baja más la inflación",
+      "note": "Comparar la tasa anual del IPC en el comunicado del Departamento del Trabajo con el 3,7 % de noviembre."
+     },
+     {
+      "text": "Si los funcionarios de la Fed siguen anunciando dos o tres alzas de tasas más el próximo año",
+      "note": "Revisar el próximo comunicado de la Fed, sus proyecciones y la rueda de prensa de su presidente."
+     },
+     {
+      "text": "Si los precios de los alimentos y los hoteles siguen subiendo",
+      "note": "Mirar los rubros de alimentos y alojamiento en el próximo informe del IPC."
+     }
+    ],
+    "unknowns": [
+     "Cuánto de la inflación actual viene de causas puntuales como la gasolina y los aranceles, y cuánto del gasto fuerte.",
+     "Si el salto de 4,3 % en los precios de hoteles en un mes fue algo puntual por la suspensión de vuelos del 13 de noviembre.",
+     "Cuántas alzas más de tasas hará realmente la Fed el próximo año."
+    ]
+   }
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "title": "¿Tarjetas de crédito o hipotecas?: esta es la deuda que más se atrasa cuando los colombianos pierden su empleo",
+   "url": "https://www.portafolio.co/economia/tarjetas-de-credito-o-hipotecas-esta-es-la-deuda-que-mas-se-atrasa-cuando-los-colombianos-pierden-su-empleo-508110",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree",
+    "checkpoint 2: checkpoint kind and status must agree"
+   ]
+  }
+ ],
  "candidates": {
-  "from_feeds": 342,
-  "after_filter": 103,
+  "from_feeds": 339,
+  "after_filter": 116,
   "sample": [
-   "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "El desempleo en la Ocde se mantiene en 5% y Colombia registra la mayor brecha laboral de g",
-   "Stocks tumble as investors fret over inflation and interest rates",
-   "Dólar en Colombia hoy 10 de diciembre: así amaneció la TRM y estos son los precios en casa",
-   "Intereses que paga Colombia por deuda presionarían déficit fiscal en 2027 y PIB apenas cre",
-   "Labor Department releases cost-of-living report",
-   "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta fi",
-   "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on "
+   "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "Dólar abre al alza este viernes y se trepa por encima de los $3.500",
+   "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on ",
+   "¿Tarjetas de crédito o hipotecas?: esta es la deuda que más se atrasa cuando los colombian",
+   "Stock market sees major selloff amid stubborn inflation, higher interest rates",
+   "Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es",
+   "La geopolítica y la economía desinflan el precio del petróleo y lo llevan a mínimos de ago",
+   "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía co"
   ],
   "dropped": {
-   "seen": 52,
+   "seen": 43,
    "skip": 7,
-   "no_topic": 153,
-   "duplicate": 7
+   "no_topic": 145,
+   "duplicate": 6
   },
   "raw_sample": [
    [
@@ -856,6 +1272,11 @@
    [
     "A",
     0,
+    "Federal Reserve Board issues enforcement actions with former employee "
+   ],
+   [
+    "A",
+    0,
     "Agencies issue final rules to modernize the regulatory capital framewo"
    ],
    [
@@ -867,21 +1288,17 @@
     "A",
     2,
     "Federal Reserve Board and Federal Open Market Committee release econom"
-   ],
-   [
-    "A",
-    0,
-    "In-state refineries supply most of the transportation fuels consumed i"
    ]
   ]
  },
  "this_run": [
-  "The Guardian (US business) | Fed votes to raise interest rates for second time this year in bid to curb inflation",
-  "La República | El desempleo en la Ocde se mantiene en 5% y Colombia registra la mayor brecha laboral de g",
-  "CBS MoneyWatch | Stocks tumble as investors fret over inflation and interest rates",
-  "Semana (economía) | Dólar en Colombia hoy 10 de diciembre: así amaneció la TRM y estos son los precios en casa",
-  "Valora Analitik | Intereses que paga Colombia por deuda presionarían déficit fiscal en 2027 y PIB apenas cre",
-  "NPR Economy | Labor Department releases cost-of-living report"
+  "The Guardian (US business) | Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+  "El Colombiano (negocios) | Dólar abre al alza este viernes y se trepa por encima de los $3.500",
+  "PBS NewsHour (economy) | Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on ",
+  "Portafolio | ¿Tarjetas de crédito o hipotecas?: esta es la deuda que más se atrasa cuando los colombian",
+  "CBS MoneyWatch | Stock market sees major selloff amid stubborn inflation, higher interest rates",
+  "Semana (economía) | Banco de la República alerta por aumento de la mora en vivienda y microcrédito: hogares es",
+  "La República | La geopolítica y la economía desinflan el precio del petróleo y lo llevan a mínimos de ago"
  ],
  "duplicates_skipped": [
   {
@@ -891,28 +1308,16 @@
    "why": "same distinctive figure"
   },
   {
-   "title": "Citi proyecta bajonazo del dólar en Colombia a $3.200 en 2027; destaca ajuste fiscal con reforma tributaria",
-   "url": "https://www.valoraanalitik.com/citi-proyecta-bajonazo-del-dolar-en-colombia-en-2027/",
-   "duplicate_of": "2026-11-25-alianza-analyst-usd-cop-may-reach-3-700-3-800-so",
+   "title": "Dólar más caro: la moneda supera la barrera de los 3.500 pesos a la espera de las negociaciones del salario mínimo",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-supera-la-barrera-de-los-3500-pesos-a-la-espera-de-las-negociaciones-del-salario-minimo/202633/",
+   "duplicate_of": "Dólar abre al alza este viernes y se trepa por encima de los $3.500",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "Deuda externa de Colombia llegó a los US$ 252.902 millones en septiembre y alcanzó el 46% del PIB",
-   "url": "https://www.portafolio.co/economia/gobierno/deuda-externa-de-colombia-llego-a-los-us-252-902-millones-en-septiembre-y-alcanzo-el-46-del-pib-508081",
-   "duplicate_of": "https://www.larepublica.co/economia/deuda-externa-totalizo-us-252-902-millones-y-llego-a-46-del-pib-a-septiembre-4544371",
-   "why": "title 73% the same"
   },
   {
    "title": "Ahora | Sindicatos proponen aumentar salario mínimo en 16 %, mientras empresarios plantean un alza de 6,77 %",
    "url": "https://www.valoraanalitik.com/centrales-obreras-proponen-aumento-de-16-del-salario-minimo-para-2027/",
    "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "El recaudo tributario nacional frente al PIB es el segundo con cifra más baja de la Ocde",
-   "url": "https://www.larepublica.co/globoeconomia/recaudo-tributario-nacional-frente-al-pib-es-el-segundo-mas-bajo-de-la-ocde-4544411",
-   "duplicate_of": "https://www.valoraanalitik.com/intereses-colombia-deficit-fiscal-2027-btg/",
-   "why": "same indicator and period (gdp same day)"
   },
   {
    "title": "Un salario mínimo cuesta al empleador cerca de 1,6 veces más el salario básico del trabajador. Consejo gremial se pronuncia",
@@ -925,6 +1330,12 @@
    "url": "https://www.semana.com/economia/empresas/articulo/empresarios-sacan-su-carta-proponen-incremento-de-677-para-el-salario-minimo-2027/202615/",
    "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
    "why": "same distinctive figure"
+  },
+  {
+   "title": "Economist discusses latest Consumer Price Index report",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+   "duplicate_of": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-510-tras-una-reserva-federal-mas-restrictiva-y-un-ipc-en-linea-con-lo-proyectado/",
+   "why": "same indicator and period (cpi same day)"
   }
  ],
  "audit": [
@@ -1035,133 +1446,150 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-11T06:15:16.217421+00:00"
+  },
+  {
+   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "title": "Oil prices fell almost 5% to US$85.62 a barrel on hopes the Iran war will ease",
+   "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": []
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-11T16:17:14.951922+00:00"
+  },
+  {
+   "id": "2026-12-11-on-dec-11-the-dollar-opened-at-3-531-50-pesos-in",
+   "title": "On Dec. 11 the dollar opened at 3,531.50 pesos in Colombia, 45 pesos above the official rate",
+   "url": "https://www.elcolombiano.com/negocios/dolar-apertura-hoy-viernes-colombia-diciembre-11-AH44707043",
+   "gate": "pass",
+   "numbers_missing": [
+    "11"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [
+     "Minor: the category 'Other' is too generic for a story about the dollar/peso exchange rate. A currency or markets category would fit better. This does not affect accuracy."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Jargon: the summary uses 'Fed' without explaining that it is the US central bank, in both EN and ES. A reader with no finance training may not know what it is or what 'raising rates' means.",
+      "Jargon: 'Brent' and 'WTI' appear in the summary without saying they are the main international oil price benchmarks.",
+      "Jargon: 'Corfi' is not explained (Corficolombiana, a Colombian financial firm). The source calls Acevedo a currency and derivatives strategist, which would give the reader context.",
+      "The title has no date. 'Opened at 3,531.50 pesos' does not say which day (Friday, 11 December 2026). The summary only says 'Friday'.",
+      "Actor impact not supported by the source: Ecopetrol is never mentioned. Its 'mixed' impact, and the claim that a stronger dollar raises the peso value of its sales, is the drafter's inference. Importers, households with dollar costs and exporters are also not mentioned. These are standard FX effects, but the source does not assert them.",
+      "Exporters reason is misleading: 'when the dollar is above 3,500 pesos' sets an arbitrary threshold. The benefit comes from the dollar rising, not from crossing 3,500.",
+      "Watch item 1 is inconsistent: it asks whether the dollar stays above 3,500 pesos, but its note compares against the TRM of 3,486.37 pesos, which is already below 3,500.",
+      "Attribution: the source page credits the article to Diario La República while it is hosted on El Colombiano. Consider noting that the original author is La República.",
+      "Category 'Other' fits poorly for an exchange-rate story. A currency or markets category would be better (minor)."
+     ]
+    },
+    "numbers_missing": []
+   }
+  },
+  {
+   "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "title": "US prices rose 3.7% in November from a year earlier, down from about 4% in October",
+   "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [
+     "Minor: the Spanish title says 'menos que el 4 % de octubre' while the English title says 'about 4%'. It also drops the year-over-year basis ('frente a un año antes'). Suggest 'La inflación anual en EE. UU. fue 3,7 % en noviembre, menos que cerca de 4 % en octubre' to match the English and the source.",
+     "Minor: the source says the gas decline 'pushed monthly inflation down 0.1%', which is slightly ambiguous. The summary's 'prices overall fell 0.1% from October' is a reasonable reading, but it could be phrased closer to the source.",
+     "Minor: the borrowers actor says more hikes are projected 'if inflation does not cool faster'. The source states the Fed projected two or three more hikes next year without that condition; the concern about inflation not cooling fast enough was the reason for Wednesday's hike. Suggest restating it as given in the source.",
+     "Minor: 'a quarter-point' in the summary is mild jargon. Consider '0.25 percentage points'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-11T16:17:15.353042+00:00"
+  },
+  {
+   "title": "¿Tarjetas de crédito o hipotecas?: esta es la deuda que más se atrasa cuando los colombianos pierden su empleo",
+   "url": "https://www.portafolio.co/economia/tarjetas-de-credito-o-hipotecas-esta-es-la-deuda-que-mas-se-atrasa-cuando-los-colombianos-pierden-su-empleo-508110",
+   "gate": "fail",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree",
+    "checkpoint 2: checkpoint kind and status must agree"
+   ],
+   "decision": "reject"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-04-msci-colcap-ends-week-down-2-66-at-2-343-94-poin",
-    "date": "2026-12-11",
-    "kind": "weekly",
-    "reason": "Weekly summary; the week it describes is over.",
-    "reason_es": "Resumen semanal: la semana que describe ya terminó."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": []
  },
  "insight_checks": [
   {
-   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
-   "events": [
-    "trm_down"
-   ],
-   "rounds": [
-    {
-     "claims": 36,
-     "unsupported": [
-      {
-       "text": "If the dip holds, the TRM tends to stay near today's level.",
-       "why": "This is a forecast-style claim about where the TRM will go, not a widely accepted economic mechanism. Neither the source nor the brief backs it, and the historical study shows a median of -0.58% after 20 days, reliability unconfirmed."
-      },
-      {
-       "text": "Si la baja se sostiene, la TRM tiende a quedarse cerca del nivel de hoy.",
-       "why": "This is the Spanish version of the same forecast-style claim about the TRM's future level. Nothing in the sources backs it."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 17,
-     "unsupported": [
-      {
-       "text": "Exchange houses live on the gap between the two (Las casas de cambio viven de la diferencia entre ambos precios)",
-       "why": "Neither the source nor the brief says exchange houses earn their living from the spread. They only report the gap, and the brief rates the impact on exchange houses as undetermined."
-      }
-     ],
-     "numbers_missing": []
-    }
-   ],
-   "result": "rejected"
-  },
-  {
-   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
-   "events": [],
-   "rounds": [],
-   "result": "model error: ValueError('no JSON object')"
-  },
-  {
-   "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
    "events": [
     "fed_hike",
     "fed_cut"
    ],
-   "rounds": [
-    {
-     "claims": 19,
-     "unsupported": [
-      {
-       "text": "Households with loans or credit card debt feel the higher borrowing cost right away. / Los hogares con préstamos o deudas de tarjeta sienten de inmediato el mayor costo del crédito.",
-       "why": "The source and brief say the hike makes borrowing more expensive. Neither says the effect is immediate, so 'right away' is unsupported."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 16,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
+   "rounds": [],
+   "result": "skipped: call budget reached"
   },
   {
-   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
-   "events": [],
-   "rounds": [
-    {
-     "claims": 15,
-     "unsupported": [
-      {
-       "text": "If El Niño hits food and energy prices, the peak could be higher. / Si El Niño golpea alimentos y energía, el pico podría ser mayor.",
-       "why": "The source says BTG's near-7.5% peak already factors in the effects of a possible El Niño on food and energy prices. Nothing supports a higher peak if El Niño occurs."
-      }
-     ],
-     "numbers_missing": []
-    },
-    {
-     "claims": 32,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
-  },
-  {
-   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "id": "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
    "events": [
-    "trm_down"
+    "fed_hike"
    ],
-   "rounds": [
-    {
-     "claims": 17,
-     "unsupported": [],
-     "numbers_missing": []
-    }
-   ],
-   "result": "published"
+   "rounds": [],
+   "result": "skipped: call budget reached"
   }
  ],
  "budget": {
   "calls": {
-   "draft": 16,
-   "review": 13
+   "draft": 6,
+   "review": 4
   },
   "limits": {
-   "draft": 24,
-   "review": 24
+   "draft": 30,
+   "review": 30
   },
-  "max_publish": 5,
-  "hit": []
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 38687,
+    "out": 21713
+   },
+   "review": {
+    "in": 21773,
+    "out": 6481
+   }
+  },
+  "money": {
+   "run_usd": 0.5112,
+   "today_usd": 0.5112,
+   "allow_today_usd": 1.3333,
+   "run_limit_usd": 0.6667,
+   "month_usd": 0.5112,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 6/30, review 4/30, US$0.51 of US$0.67 this run)",
+   "Pro analysis skipped: call or money budget reached (draft 6/30, review 4/30, US$0.51 of US$0.67 this run)"
+  ]
  }
 }
