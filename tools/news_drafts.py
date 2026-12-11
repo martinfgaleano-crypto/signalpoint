@@ -29,6 +29,39 @@ MAX_FIXES = max(0, int(os.environ.get("SP_MAX_FIXES", "4")))
 # Only the US and Colombia (Martin, 11 Dec 2026). Another country's story is drafted only when it moves US or Colombian markets, and then its region is that market.
 REGION_OK = re.compile(r"\b(US|Colombia)\b")
 TOKENS = {"draft": {"in": 0, "out": 0}, "review": {"in": 0, "out": 0}}   # real usage reported by the API, to price each run
+# Money cap (Martin, 11 Dec 2026): the AI credits are shared with LeadLens, 100 dollars in all; this robot may never spend more than
+# SP_MONTH_USD a month. Spending is spread over the weekdays left in the month, so the cap is never reached on day 10 and the
+# rest of the month left empty. Before each call the worst case (its input plus the full max_tokens of output) must fit in
+# today's allowance; after it, the real cost from the API's usage is added. Kept in spend.json on the drafts branch.
+MONTH_USD = float(os.environ.get("SP_MONTH_USD", "45"))
+PRICE = {"sonnet": (2.0, 10.0), "opus": (4.0, 20.0), "haiku": (0.5, 2.5), "": (10.0, 50.0)}   # dollars per million tokens (in, out); unknown models priced high
+MAX_OUT = 4000
+def price(model):
+    return next(v for k, v in PRICE.items() if k and k in model) if any(k and k in model for k in PRICE) else PRICE[""]
+SPEND = {"month": 0.0, "today_before": 0.0, "run": 0.0, "allow_today": MONTH_USD, "limit": MONTH_USD, "month_key": "", "day_key": ""}
+def weekdays_left(d):
+    """Weekdays from d to the end of its month, d included (at least 1, so a weekend run still has a share)."""
+    n, x = 0, d
+    while x.month == d.month: n += x.weekday() < 5; x += timedelta(days=1)
+    return max(1, n)
+def spend_load(today):
+    p = os.path.join(OUT, "spend.json"); data = json.load(open(p)) if os.path.exists(p) else {}
+    mk = today[:7]; days = data.get(mk, {})
+    SPEND.update(month_key=mk, day_key=today, run=0.0, today_before=float(days.get(today, 0.0)),
+                 month=sum(float(v) for k, v in days.items() if k != today))
+    left = max(0.0, MONTH_USD - SPEND["month"])
+    SPEND["allow_today"] = left / weekdays_left(datetime.fromisoformat(today).date())
+    # a morning run keeps half of what is left today for the afternoon run
+    SPEND["limit"] = SPEND["allow_today"] if datetime.now(BOGOTA).hour >= 12 else SPEND["today_before"] + max(0.0, SPEND["allow_today"] - SPEND["today_before"]) / 2
+def spend_save():
+    p = os.path.join(OUT, "spend.json"); data = json.load(open(p)) if os.path.exists(p) else {}
+    mk, dk = SPEND["month_key"], SPEND["day_key"]
+    if not mk: return
+    data.setdefault(mk, {})[dk] = round(SPEND["today_before"] + SPEND["run"], 4)
+    json.dump(data, open(p, "w"), indent=1)
+def spend_summary():
+    return {"run_usd": round(SPEND["run"], 4), "today_usd": round(SPEND["today_before"] + SPEND["run"], 4), "allow_today_usd": round(SPEND["allow_today"], 4),
+            "run_limit_usd": round(SPEND["limit"], 4), "month_usd": round(SPEND["month"] + SPEND["today_before"] + SPEND["run"], 4), "month_cap_usd": MONTH_USD}
 # Hard spend cap: model calls allowed in ONE run. "draft" = calls to SP_MODEL (writing briefs and Pro analysis),
 # "review" = calls to SP_REVIEW_MODEL (editor review of briefs and claim check of analysis). Measured runs used 11 to 19 of each (Nov 24-26, 2026); 24 covers a full run (6 briefs + 9 analyses).
 # When a limit is reached the run stops drafting, publishes only what was already fully checked, and records it in the audit.
@@ -38,7 +71,7 @@ BUDGET_HIT = []
 class BudgetExceeded(RuntimeError): pass
 def budget_left(kind): return LIMITS[kind] - CALLS[kind]
 def budget_note(where):
-    msg = "%s: call budget reached (draft %d/%d, review %d/%d)" % (where, CALLS["draft"], LIMITS["draft"], CALLS["review"], LIMITS["review"])
+    msg = "%s: call or money budget reached (draft %d/%d, review %d/%d, US$%.2f of US$%.2f this run)" % (where, CALLS["draft"], LIMITS["draft"], CALLS["review"], LIMITS["review"], SPEND["today_before"] + SPEND["run"], SPEND["limit"])
     if not any(m.startswith(where + ":") for m in BUDGET_HIT): BUDGET_HIT.append(msg); print("BUDGET", msg)
 KEEP_LIVE = 40
 UA = {"User-Agent": "Mozilla/5.0 (SignalPoint news drafts; github.com/martinfgaleano-crypto/signalpoint)"}
@@ -225,17 +258,23 @@ Rules: use ONLY the source text provided; never invent numbers, quotes or dates;
 Never recommend buying, selling or holding anything, never give price targets or confidence scores. Spanish must be neutral Colombian Spanish (no voseo)."""
 def _call(messages, model=None, kind="draft"):
     if budget_left(kind) <= 0: raise BudgetExceeded(kind + " call budget reached")   # checked before any request is sent
+    m = model or MODEL; pin, pout = price(m)
+    body = json.dumps({"model": m, "max_tokens": MAX_OUT, "messages": messages}).encode()
+    worst = (len(body) / 3.0 * pin + MAX_OUT * pout) / 1e6   # about 3 characters a token or more: a generous input count
+    if SPEND["today_before"] + SPEND["run"] + worst > SPEND["limit"]:
+        raise BudgetExceeded("money: this run's share of the monthly cap (US$%.2f today of US$%.0f a month) is used" % (SPEND["allow_today"], MONTH_USD))
     CALLS[kind] += 1
-    body = json.dumps({"model": model or MODEL, "max_tokens": 4000, "messages": messages}).encode()
-    return _http(body, kind)
-def _http(body, kind="draft"):
+    return _http(body, kind, m)
+def _http(body, kind="draft", model=""):
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=180) as r: j = json.load(r)
     except urllib.error.HTTPError as e:
         raise RuntimeError("API %s: %s" % (e.code, e.read()[:300].decode("utf-8", "replace")))
     u = j.get("usage") or {}
-    TOKENS[kind]["in"] += int(u.get("input_tokens") or 0); TOKENS[kind]["out"] += int(u.get("output_tokens") or 0)
+    ti, to = int(u.get("input_tokens") or 0) + int(u.get("cache_creation_input_tokens") or 0) + int(u.get("cache_read_input_tokens") or 0), int(u.get("output_tokens") or 0)
+    TOKENS[kind]["in"] += ti; TOKENS[kind]["out"] += to
+    pin, pout = price(model or MODEL); SPEND["run"] += (ti * pin + to * pout) / 1e6
     return "".join(c.get("text", "") for c in j.get("content", []))
 def _parse(t):
     i = t.find("{")
@@ -300,9 +339,14 @@ def validate(b, today):
     try: return json.loads(r.stdout)
     except Exception: return {"ok": False, "errors": ["validator failed: " + r.stderr[:200]]}
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
+def money_for_draft():
+    """A new draft is started only if a writing call and an editor call both still fit (worst case), so nothing is written that cannot be reviewed."""
+    w = (20000 / 3.0 * price(MODEL)[0] + MAX_OUT * price(MODEL)[1]) / 1e6 + (30000 / 3.0 * price(REVIEW_MODEL)[0] + MAX_OUT * price(REVIEW_MODEL)[1]) / 1e6
+    return SPEND["today_before"] + SPEND["run"] + w <= SPEND["limit"]
 FIXES = [0]
 def main():
     os.makedirs(OUT, exist_ok=True); FIXES[0] = 0
+    spend_load(datetime.now(BOGOTA).date().isoformat())
     today = datetime.now(timezone.utc).date().isoformat()
     seen_p = os.path.join(OUT, "seen.json"); seen = set(json.load(open(seen_p))) if os.path.exists(seen_p) else set()
     cand, feedlog = items()
@@ -351,7 +395,7 @@ def main():
         report["candidates"] = cand[:20]
     for c in (run_now if KEY else []):
         # a new draft needs one writing call and one editor call; without both, stop here (the item stays unseen and comes back next run)
-        if budget_left("draft") < 1 or budget_left("review") < 1: budget_note("drafting stopped"); break
+        if budget_left("draft") < 1 or budget_left("review") < 1 or not money_for_draft(): budget_note("drafting stopped"); break
         if c.get("src"): src = c["src"][:9000]   # BLS: the official figures themselves (the website blocks programs)
         else:
             try: src = text_of(get(c["link"]))[:9000]
@@ -457,7 +501,7 @@ def make_insight(b):
     log = {"id": b["id"], "events": keys, "rounds": []}; INSIGHT_LOG.append(log)
     feedback = ""
     for rnd in range(2):
-        if budget_left("draft") < 1 or budget_left("review") < 1:   # an analysis is only published after its claim check
+        if budget_left("draft") < 1 or budget_left("review") < 1 or not money_for_draft():   # an analysis is only published after its claim check
             budget_note("Pro analysis skipped"); log["result"] = "skipped: call budget reached"; return None
         try: j = claude(prompt + feedback)
         except Exception as e: log["result"] = "model error: " + repr(e)[:200]; print("insight model error", repr(e)[:300]); return None
@@ -596,7 +640,8 @@ def publish(report, today):
     json.dump(track, open(tp, "w"), ensure_ascii=False, indent=1)
     live["track"] = dict(track.get("summary", {}), recent=[{k: p[k] for k in ("id", "event", "asset", "h", "dir", "share", "realized", "held", "closedOn")} for p in track.get("closed", [])[-8:]])
     report["insight_checks"] = INSIGHT_LOG
-    report["budget"] = {"calls": dict(CALLS), "limits": dict(LIMITS), "max_publish": MAX_PUBLISH, "day_max": DAY_MAX, "fixes": FIXES[0], "tokens": json.loads(json.dumps(TOKENS)), "hit": list(BUDGET_HIT)}
+    report["budget"] = {"calls": dict(CALLS), "limits": dict(LIMITS), "max_publish": MAX_PUBLISH, "day_max": DAY_MAX, "fixes": FIXES[0], "tokens": json.loads(json.dumps(TOKENS)), "money": spend_summary(), "hit": list(BUDGET_HIT)}
+    spend_save()
     # "retracted" is the list of ids the home page hides (index.html reads it): withdrawn AND expired briefs.
     # Each brief page tells them apart (tools/build_brief_pages.py reads retracted.json and "expired").
     live["expired"] = sorted(expired.values(), key=lambda x: x["id"])
@@ -628,7 +673,7 @@ def selftest():
     assert validate(dict(_u, actors=[_u["actors"][0], dict(_u["actors"][0], impact="mixed")]), "2026-12-09")["ok"], "one clear actor is enough"
     g = globals(); day = datetime.now(timezone.utc).date().isoformat(); sent = []
     mode = {"strict": False, "region": "US"}   # strict: the editor holds every first draft once; region: what the writer returns
-    def fake_http(body, kind="draft"):
+    def fake_http(body, kind="draft", model=""):
         sent.append(json.loads(body)["model"]); m = json.loads(body)["messages"][0]["content"]
         if m.startswith(REVIEW):
             if mode["strict"] and '"fixed": true' not in m: return json.dumps({"pass": False, "relevance": 4, "issues": ["actor impact unsupported"]})
@@ -671,6 +716,19 @@ def selftest():
     rep, live, summ = run(16, 12, 5)      # day cap of 3: the fourth good draft waits
     assert len(live["briefs"]) == 3 and summ["held_by_publish_limit"] == 1 and summ["short_of_min"] == 2, "day max"
     g["DAY_MAX"] = 12
+    # money cap (11 Dec 2026): the month's spend can never pass SP_MONTH_USD
+    g["MONTH_USD"] = 0.05; rep, live, summ = run(16, 12, 5)   # not even one worst-case draft + review fits: no request at all
+    assert sent == [] and live["briefs"] == [] and rep["budget"]["hit"], "money cap stops before any call"
+    g["MONTH_USD"] = 45.0
+    def costly(body, kind="draft", model=""):   # each answer reports usage, as the real API does
+        out = fake_http(body, kind); pin, pout = price(model); SPEND["run"] += (3000 * pin + 2500 * pout) / 1e6; return out
+    _now = datetime.now(BOGOTA); cap = 0.3 * weekdays_left(_now.date()) * (1 if _now.hour >= 12 else 2)   # a run limit of US$0.30
+    g["_http"] = costly; g["MONTH_USD"] = cap; rep, live, summ = run(16, 12, 5); g["_http"] = fake_http; g["MONTH_USD"] = 45.0
+    m = rep["budget"]["money"]
+    assert m["today_usd"] <= m["run_limit_usd"] <= 0.31 and 0 < len(live["briefs"]) < 4 and rep["budget"]["hit"], ("money cap mid-run", m)
+    sp = json.load(open(os.path.join(OUT, "spend.json")))
+    assert abs(sum(sp[day[:7]].values()) - m["today_usd"]) < 1e-6, "spend.json keeps the day's spend"
+    assert weekdays_left(datetime(2026, 12, 31).date()) == 1 and weekdays_left(datetime(2026, 12, 26).date()) == 4, "weekdays left"
     checks_selftest()
     print("selftest ok")
 def checks_selftest():
