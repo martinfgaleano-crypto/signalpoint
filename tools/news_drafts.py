@@ -14,12 +14,21 @@ BOGOTA = timezone(timedelta(hours=-5))   # Colombia has no daylight saving; a st
 OUT = sys.argv[1] if len(sys.argv) > 1 else "drafts"
 KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 MODEL = os.environ.get("SP_MODEL", "claude-sonnet-5-5")
-MAX_ITEMS = int(os.environ.get("SP_MAX_ITEMS", "6"))
+MAX_ITEMS = int(os.environ.get("SP_MAX_ITEMS", "8"))
 REVIEW_MODEL = os.environ.get("SP_REVIEW_MODEL", "claude-opus-5-5")
 # SP_MAX_PUBLISH: how many new briefs one run may publish (default 5). Set it to 0 to "draft and hold everything for manual
 # approval": the run still drafts, checks and reviews, and still writes <date>.json, seen.json and audit-summary.json, but it adds
 # nothing to live/briefs-live.json and writes no new Pro analysis (no backfill either). Held drafts are marked in the audit.
 MAX_PUBLISH = max(0, int(os.environ.get("SP_MAX_PUBLISH", "5")))
+# Daily target (Martin, 11 Dec 2026): at least 5 good stories a day, about 8 expected, never more than 12, all about the US or Colombia.
+# DAY_MAX caps what all of the day's runs publish together; a day under DAY_MIN is flagged in audit-summary.json ("short_of_min").
+DAY_MIN = int(os.environ.get("SP_DAY_MIN", "5")); DAY_MAX = int(os.environ.get("SP_DAY_MAX", "12"))
+# A draft the editor holds for concrete issues gets ONE rewrite that fixes them, then a second editor review.
+# Each fix costs one writing call and one editor call; at most SP_MAX_FIXES per run. Until 11 Dec about 2 of 3 drafts were held and dropped.
+MAX_FIXES = max(0, int(os.environ.get("SP_MAX_FIXES", "4")))
+# Only the US and Colombia (Martin, 11 Dec 2026). Another country's story is drafted only when it moves US or Colombian markets, and then its region is that market.
+REGION_OK = re.compile(r"\b(US|Colombia)\b")
+TOKENS = {"draft": {"in": 0, "out": 0}, "review": {"in": 0, "out": 0}}   # real usage reported by the API, to price each run
 # Hard spend cap: model calls allowed in ONE run. "draft" = calls to SP_MODEL (writing briefs and Pro analysis),
 # "review" = calls to SP_REVIEW_MODEL (editor review of briefs and claim check of analysis). Measured runs used 11 to 19 of each (Nov 24-26, 2026); 24 covers a full run (6 briefs + 9 analyses).
 # When a limit is reached the run stops drafting, publishes only what was already fully checked, and records it in the audit.
@@ -194,7 +203,7 @@ Return ONE JSON object, no prose, with exactly these keys:
    no market jargon in either title (no "price in"/"descuentan", "tightening"/"ajuste", "hawkish", "dovish", "consensus"/"consenso", "nonfarm payrolls"/"nómina no agrícola", "H2"/"2S", "IPO"/"OPI", "EBITDA", "basis points"/"puntos básicos", "yield"/"rendimiento");
    spell out what an acronym stands for or use a common word instead, except Fed, DANE, BanRep, PIB/GDP, IPC/CPI, S&P 500 and Colcap,
  "category": one of "Central banks","Macro data","Earnings","M&A","Corporate","Regulation","Commodities","Geopolitics","Other",
- "region": e.g. "Colombia", "US", "US / Global",
+ "region": "Colombia" or "US" ("US / Global" when a US event moves markets worldwide). SignalPoint covers only the US and Colombia: a story about another country is acceptable only when the source shows how it moves prices, rates, the dollar, oil or stocks in the US or Colombia, and then region is the market it moves,
  "eventDate": "YYYY-MM-DD" (the day the event happened, not in the future),
  "evidence": "A" if the source is the primary document (central bank, statistics office, company filing), "B" if attributed press reporting, "C" if a single unconfirmed report,
  "source": {"name": who published it, "url": the exact source URL given},
@@ -218,13 +227,15 @@ def _call(messages, model=None, kind="draft"):
     if budget_left(kind) <= 0: raise BudgetExceeded(kind + " call budget reached")   # checked before any request is sent
     CALLS[kind] += 1
     body = json.dumps({"model": model or MODEL, "max_tokens": 4000, "messages": messages}).encode()
-    return _http(body)
-def _http(body):
+    return _http(body, kind)
+def _http(body, kind="draft"):
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=180) as r: j = json.load(r)
     except urllib.error.HTTPError as e:
         raise RuntimeError("API %s: %s" % (e.code, e.read()[:300].decode("utf-8", "replace")))
+    u = j.get("usage") or {}
+    TOKENS[kind]["in"] += int(u.get("input_tokens") or 0); TOKENS[kind]["out"] += int(u.get("output_tokens") or 0)
     return "".join(c.get("text", "") for c in j.get("content", []))
 def _parse(t):
     i = t.find("{")
@@ -265,19 +276,33 @@ Return ONE JSON object: {"pass": true|false, "relevance": 1-5, "issues": ["..."]
 Fail ("pass": false) if ANY of these is true: a fact, number, date, name or attribution in the draft is not supported by the source;
 the eventDate is not the date of the event or publication in the source; the evidence grade is too high for the source (press = B);
 the text recommends buying, selling or holding, or gives a price target; the Spanish and English versions disagree;
-an actor's impact is asserted without support in the source; a "meaning" move contradicts standard textbook economics, is written as a forecast instead of a tendency, or its "good" sign is wrong for an ordinary household. relevance: how useful this is for a young Colombian following markets
+an actor's impact is asserted without support in the source;
+the story is mainly about a country other than the US or Colombia and the source does not show a concrete effect on prices, rates, the dollar, oil or stocks in the US or Colombia;
+the title or summary would confuse a reader with no finance training (unexplained jargon, a figure without its unit or date); a "meaning" move contradicts standard textbook economics, is written as a forecast instead of a tendency, or its "good" sign is wrong for an ordinary household. relevance: how useful this is for a young Colombian following markets
 (5 = central bank, inflation, GDP, the peso, major listed companies; 1 = lifestyle or minor local news). List concrete issues; empty if none."""
 def review(b, src, feed_date=""):
     t = _call([{"role": "user", "content": REVIEW + "\n\nDRAFT:\n" + json.dumps(b, ensure_ascii=False) + "\n\nPUBLICATION DATE (from the publisher's feed): " + (feed_date or "unknown") + "\n\nSOURCE TEXT:\n" + src[:9000] + "\n\nOutput only the JSON object."}], model=REVIEW_MODEL, kind="review")
     return _parse(t)
+FIX = """The editor held your DRAFT brief for the ISSUES listed below. Rewrite the brief so every issue is fixed, using only the SOURCE TEXT.
+Change only what the issues require. When the source cannot support a claim, remove it or mark the actor "undetermined"; never reword an unsupported claim to keep it.
+Keep the same JSON keys and every rule above."""
+def fix(b, src, c, issues):
+    prompt = (f"{SCHEMA}\n\n{FIX}\n\nISSUES:\n" + "\n".join("- " + str(i)[:500] for i in issues[:8]) + "\n\nDRAFT:\n" + json.dumps(b, ensure_ascii=False)
+              + f"\n\nSource: {c['feed']} (evidence grade suggested: {c['grade']})\nURL: {c['link']}\nPublished: {c['date']}\n\nSOURCE TEXT:\n{src}")
+    return claude(prompt)
+def region_check(b, v):
+    if v.get("ok") and not REGION_OK.search(str(b.get("region") or "")):
+        return {"ok": False, "errors": ["region is not the US or Colombia: " + str(b.get("region"))[:60]]}
+    return v
 def validate(b, today):
     js = "const q=require('./tools/quality.cjs');const b=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(q.validateBrief(b,{today:process.argv[1],maxAgeDays:4,requireMeaning:true,requireClearImpact:true})))"
     r = subprocess.run(["node", "-e", js, today], input=json.dumps(b), capture_output=True, text=True)
     try: return json.loads(r.stdout)
     except Exception: return {"ok": False, "errors": ["validator failed: " + r.stderr[:200]]}
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
+FIXES = [0]
 def main():
-    os.makedirs(OUT, exist_ok=True)
+    os.makedirs(OUT, exist_ok=True); FIXES[0] = 0
     today = datetime.now(timezone.utc).date().isoformat()
     seen_p = os.path.join(OUT, "seen.json"); seen = set(json.load(open(seen_p))) if os.path.exists(seen_p) else set()
     cand, feedlog = items()
@@ -341,17 +366,38 @@ def main():
             report["rejected"].append({"title": c["title"], "url": c["link"], "errors": ["no JSON"]}); continue
         b.pop("id", None)
         if isinstance(b.get("source"), dict): b["source"]["url"] = c["link"]
-        v = validate(b, today)
+        v = region_check(b, validate(b, today))
         seen.add(c["link"])
         if v["ok"]:
-            bid = f"{b['eventDate']}-{slug(b['title'])}"
             miss = numbers_supported(b, src)
             try: rv = review(b, src, c["date"])
             except Exception as e: rv = {"pass": False, "relevance": 0, "issues": ["review failed: " + repr(e)[:120]]}
             ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= 3
+            first = None
+            # held for concrete, fixable issues (not for low relevance): one rewrite and a second review
+            issues = list(rv.get("issues") or []) + (["These figures are not in the source text: " + ", ".join(map(str, miss))] if miss else [])
+            if not ok and issues and int(rv.get("relevance") or 0) >= 3 and FIXES[0] < MAX_FIXES and budget_left("draft") >= 1 and budget_left("review") >= 1:
+                FIXES[0] += 1
+                try:
+                    b2 = fix(b, src, c, issues)
+                    if isinstance(b2, dict):
+                        b2.pop("id", None)
+                        if isinstance(b2.get("source"), dict): b2["source"]["url"] = c["link"]
+                        v2 = region_check(b2, validate(b2, today))
+                        if v2["ok"]:
+                            miss2 = numbers_supported(b2, src)
+                            rv2 = review(b2, src, c["date"])
+                            first = {"review": rv, "numbers_missing": miss}
+                            b, miss, rv = b2, miss2, rv2
+                            ok = (not miss) and rv.get("pass") is True and int(rv.get("relevance") or 0) >= 3
+                except BudgetExceeded: budget_note("fix stopped")
+                except Exception as e: first = {"fix_failed": repr(e)[:160]}
+            bid = f"{b['eventDate']}-{slug(b['title'])}"
             report["briefs"].append(dict({"id": bid}, **b))
-            report.setdefault("audit", []).append({"id": bid, "title": b["title"], "url": c["link"], "gate": "pass", "numbers_missing": miss, "jargon": jargon(b),
-                "review": rv, "decision": "publish" if ok else "hold", "reviewModel": REVIEW_MODEL})
+            entry = {"id": bid, "title": b["title"], "url": c["link"], "gate": "pass", "numbers_missing": miss, "jargon": jargon(b),
+                "review": rv, "decision": "publish" if ok else "hold", "reviewModel": REVIEW_MODEL}
+            if first: entry["fixed"] = first   # the first review and what was fixed, for the record
+            report.setdefault("audit", []).append(entry)
         else:
             report["rejected"].append({"title": c["title"], "url": c["link"], "errors": v["errors"][:6]})
             report.setdefault("audit", []).append({"title": c["title"], "url": c["link"], "gate": "fail", "errors": v["errors"][:6], "decision": "reject"})
@@ -517,6 +563,8 @@ def publish(report, today):
     ok_ids = [a["id"] for a in report.get("audit", []) if a.get("decision") == "publish"]
     byid = {b["id"]: b for b in report["briefs"]}
     added = 0
+    prior = sum(1 for a in report.get("audit", []) if a.get("publishedAt"))   # published by earlier runs today
+    room = max(0, min(MAX_PUBLISH, DAY_MAX - prior))
     tp = os.path.join(OUT, "live", "track.json"); track = json.load(open(tp)) if os.path.exists(tp) else {"open": [], "closed": []}
     for i in ok_ids:
         b = byid.get(i)
@@ -526,9 +574,9 @@ def publish(report, today):
             for a in report["audit"]:
                 if a.get("id") == i and not a.get("publishedAt"): a["decision"] = "hold"; a["duplicate_of"] = {"id": dup[0], "why": dup[1]}
             continue
-        if added >= MAX_PUBLISH:   # passed every check but over the publish limit (always the case when SP_MAX_PUBLISH=0): held, not published
+        if added >= room:   # passed every check but over the run or day limit (always the case when SP_MAX_PUBLISH=0): held, not published
             for a in report["audit"]:
-                if a.get("id") == i and not a.get("publishedAt"): a["held"] = "publish limit (SP_MAX_PUBLISH=%d)" % MAX_PUBLISH
+                if a.get("id") == i and not a.get("publishedAt"): a["held"] = "publish limit (SP_MAX_PUBLISH=%d, SP_DAY_MAX=%d)" % (MAX_PUBLISH, DAY_MAX)
             continue
         live["briefs"].insert(0, b); added += 1; have |= {i, NC.norm_url(b["source"]["url"])}
         ins = make_insight(b)
@@ -548,7 +596,7 @@ def publish(report, today):
     json.dump(track, open(tp, "w"), ensure_ascii=False, indent=1)
     live["track"] = dict(track.get("summary", {}), recent=[{k: p[k] for k in ("id", "event", "asset", "h", "dir", "share", "realized", "held", "closedOn")} for p in track.get("closed", [])[-8:]])
     report["insight_checks"] = INSIGHT_LOG
-    report["budget"] = {"calls": dict(CALLS), "limits": dict(LIMITS), "max_publish": MAX_PUBLISH, "hit": list(BUDGET_HIT)}
+    report["budget"] = {"calls": dict(CALLS), "limits": dict(LIMITS), "max_publish": MAX_PUBLISH, "day_max": DAY_MAX, "fixes": FIXES[0], "tokens": json.loads(json.dumps(TOKENS)), "hit": list(BUDGET_HIT)}
     # "retracted" is the list of ids the home page hides (index.html reads it): withdrawn AND expired briefs.
     # Each brief page tells them apart (tools/build_brief_pages.py reads retracted.json and "expired").
     live["expired"] = sorted(expired.values(), key=lambda x: x["id"])
@@ -561,7 +609,9 @@ def publish(report, today):
     au = report.get("audit", [])
     summ["days"][today] = {"drafted": sum(1 for a in au if a.get("gate") == "pass"), "rejected_by_gate": sum(1 for a in au if a.get("gate") == "fail"),
         "held_by_review": sum(1 for a in au if a.get("decision") == "hold"), "published": sum(1 for a in au if a.get("publishedAt")),
-        "held_by_publish_limit": sum(1 for a in au if a.get("held") and not a.get("publishedAt")), "last_run": report["budget"]}
+        "held_by_publish_limit": sum(1 for a in au if a.get("held") and not a.get("publishedAt")), "fixed_then_published": sum(1 for a in au if a.get("fixed") and a.get("publishedAt")), "last_run": report["budget"]}
+    pub = summ["days"][today]["published"]; summ["days"][today]["short_of_min"] = max(0, DAY_MIN - pub)
+    if pub < DAY_MIN: print("::warning::Only %d stories published today (minimum %d)." % (pub, DAY_MIN))
     json.dump(summ, open(sp, "w"), indent=1)
     print("published", added, json.dumps({"feeds": report.get("feeds"), "drafts": len(report["briefs"]), "rejected": len(report["rejected"]), "budget": report["budget"]}))
 def selftest():
@@ -577,11 +627,17 @@ def selftest():
     assert not validate(_u, "2026-12-09")["ok"], "a story where every actor is undetermined must be rejected"
     assert validate(dict(_u, actors=[_u["actors"][0], dict(_u["actors"][0], impact="mixed")]), "2026-12-09")["ok"], "one clear actor is enough"
     g = globals(); day = datetime.now(timezone.utc).date().isoformat(); sent = []
-    def fake_http(body):
+    mode = {"strict": False, "region": "US"}   # strict: the editor holds every first draft once; region: what the writer returns
+    def fake_http(body, kind="draft"):
         sent.append(json.loads(body)["model"]); m = json.loads(body)["messages"][0]["content"]
-        if m.startswith(REVIEW): return json.dumps({"pass": True, "relevance": 5, "issues": []})
-        n = re.search(r"Headline: T(\d+)", m).group(1)
-        return json.dumps({"title": "Test brief " + ["alpha", "bravo", "charlie", "delta"][int(n)], "eventDate": day, "summary": "Nothing with figures.", "source": {"name": "t", "url": ""}, "es": {"summary": "Nada con cifras."}})
+        if m.startswith(REVIEW):
+            if mode["strict"] and '"fixed": true' not in m: return json.dumps({"pass": False, "relevance": 4, "issues": ["actor impact unsupported"]})
+            return json.dumps({"pass": True, "relevance": 5, "issues": []})
+        n = re.search(r"Headline: T(\d+)", m) or re.search(r"Test brief (alpha|bravo|charlie|delta)", m)
+        k = int(n.group(1)) if n.re.pattern.startswith("Headline") else ["alpha", "bravo", "charlie", "delta"].index(n.group(1))
+        out = {"title": "Test brief " + ["alpha", "bravo", "charlie", "delta"][k], "region": mode["region"], "eventDate": day, "summary": "Nothing with figures.", "source": {"name": "t", "url": ""}, "es": {"summary": "Nada con cifras."}}
+        if FIX in m: out["fixed"] = True
+        return json.dumps(out)
     def fake_items(): return [{"feed": "Federal Reserve", "grade": "A", "title": ["T0 inflation", "T1 jobs", "T2 oil", "T3 taxes"][i], "link": "https://example.test/%d" % i, "desc": "", "date": day} for i in range(4)], {}
     g.update(_http=fake_http, items=fake_items, get=lambda url, timeout=40: b"source text", validate=lambda b, today: {"ok": True, "errors": []}, KEY="selftest", SB_KEY="")
     time.sleep = lambda s: None; insight_ml.score = lambda t: t
@@ -602,6 +658,19 @@ def selftest():
     rep, live, summ = run(16, 12, 0)      # SP_MAX_PUBLISH=0: drafts and audit written, nothing goes live
     assert len(rep["briefs"]) == 4 and live["briefs"] == [] and summ["published"] == 0 and summ["held_by_publish_limit"] == 4, "max publish 0"
     assert all(a.get("held") and not a.get("publishedAt") for a in rep["audit"]), "held marks"
+    # 11 Dec 2026: held drafts get one fix and a second review; only the US and Colombia; a day never passes SP_DAY_MAX
+    mode["strict"] = True
+    rep, live, summ = run(16, 12, 5)      # every first draft held, each fixed once and then published
+    assert len(live["briefs"]) == 4 and summ["fixed_then_published"] == 4 and rep["budget"]["fixes"] == 4 and rep["budget"]["calls"] == {"draft": 8, "review": 8}, "fix loop"
+    g["MAX_FIXES"] = 2; rep, live, summ = run(16, 12, 5); g["MAX_FIXES"] = 4   # fix limit: two fixed and published, two held
+    assert len(live["briefs"]) == 2 and rep["budget"]["fixes"] == 2, "fix limit"
+    mode["strict"] = False; mode["region"] = "Japan"
+    rep, live, summ = run(16, 12, 5)      # a story about another market is rejected before the editor (no review call)
+    assert live["briefs"] == [] and len(rep["rejected"]) == 4 and rep["budget"]["calls"]["review"] == 0, "region"
+    mode["region"] = "Colombia"; g["DAY_MAX"] = 3
+    rep, live, summ = run(16, 12, 5)      # day cap of 3: the fourth good draft waits
+    assert len(live["briefs"]) == 3 and summ["held_by_publish_limit"] == 1 and summ["short_of_min"] == 2, "day max"
+    g["DAY_MAX"] = 12
     checks_selftest()
     print("selftest ok")
 def checks_selftest():
