@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Signal Point//Calendario//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Signal Point · Fechas clave
+X-WR-CALNAME:Signal Point · Fechas clave
+DESCRIPTION:Fechas clave de economía con aviso el día antes y el mismo d
+ ía. Salen de las noticias de Signal Point. No es tiempo real ni asesoría
+  de inversión.
+X-WR-CALDESC:Fechas clave de economía con aviso el día antes y el mismo d
+ ía. Salen de las noticias de Signal Point. No es tiempo real ni asesoría
+  de inversión.
+URL:https://signalpointnews.com/#checkpoints
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:20261218-ffd4002ff99e@signalpoint
+DTSTAMP:20261212T123638Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:El Banco de la República decide su tasa de interés
+DESCRIPTION:Esa tasa influye en lo que te cobra un crédito y en lo que te 
+ paga un CDT.\n\nQué vigilar ese día (por comprobar\; todavía no son hec
+ hos):\n- El Banco de la República cambia la tasa de 12\,25% en su decisi
+ ón del 18 de diciembre\n- El Banco de la República sube su tasa en la re
+ unión de diciembre\n- El Banco de la República cambia su tasa en la reun
+ ión de diciembre\n\nFecha de la fuente oficial\, citada en nuestra notici
+ a.\nFuente: Banco de la República\, Monetary Policy Report\, October 2026
+  — https://www.banrep.gov.co/es/publicaciones-investigaciones/informe-po
+ litica-monetaria/octubre-2026\n\nLas fechas pueden cambiar. No es una reco
+ mendación de compra o venta.\nMás en Signal Point: https://signalpointne
+ ws.com/#checkpoints
+URL:https://www.banrep.gov.co/es/publicaciones-investigaciones/informe-poli
+ tica-monetaria/octubre-2026
+TRANSP:TRANSPARENT
+CATEGORIES:Colombia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana: El Banco de la República decide su tasa de interés
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy: El Banco de la República decide su tasa de interés
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

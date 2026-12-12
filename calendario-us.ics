@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Signal Point//Calendario//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Signal Point · United States
+X-WR-CALNAME:Signal Point · United States
+DESCRIPTION:Key economic dates\, with a reminder the day before and on the 
+ day. Taken from Signal Point's stories. Not real time\, not investment adv
+ ice.
+X-WR-CALDESC:Key economic dates\, with a reminder the day before and on the
+  day. Taken from Signal Point's stories. Not real time\, not investment ad
+ vice.
+URL:https://signalpointnews.com/#checkpoints
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Bogota
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0500
+TZNAME:-05
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR
