@@ -1,6 +1,110 @@
 {
  "briefs": [
   {
+   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+   "title": "The dollar fell 16 pesos this week in Colombia, to 3,507 pesos on Dec. 12",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-12",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/el-precio-del-dolar-en-colombia-bajo-16-durante-la-semana-y-se-ubico-por-arriba-de-los-3-508172"
+   },
+   "summary": "The official exchange rate (TRM) fell from 3,523.12 pesos per dollar on Dec. 7 to 3,507.07 pesos on Dec. 12, a drop of 16.05 pesos, or 0.455%. The day before, Dec. 11, it was 3,530.93 pesos, so it fell 23.86 pesos in one day. On Dec. 11 the dollar traded between 3,489.10 and 3,539.90 pesos in the interbank market. Over the past 12 months the exchange rate has changed by -7.3%, and so far this year by -6.0%.",
+   "actors": [
+    {
+     "name": "Importers and households buying imported goods",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the peso cost of imported goods and of dollar debts."
+    },
+    {
+     "name": "Exporters and families receiving remittances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A cheaper dollar means fewer pesos for each dollar earned or received."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Official exchange rate (TRM) in the coming weeks versus 3,507.07 pesos",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily TRM published by the Superintendencia Financiera."
+    },
+    {
+     "text": "Whether the dollar stays below the 3,523 pesos of Dec. 7",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare weekly closes in Portafolio or Banco de la República data."
+    }
+   ],
+   "unknowns": [
+    "What drove the weekly drop in the dollar?",
+    "Will the fall continue into year end?",
+    "Why does the source report a monthly change of 6.9% while the yearly change is negative?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "peso",
+    "exchange rate",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "A lower dollar tends to help those who buy or owe in dollars and hurt those who earn in dollars.",
+      "why_es": "Un dólar más bajo suele favorecer a quien compra o debe en dólares y perjudicar a quien gana en dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to make imports cost fewer pesos.",
+      "why_es": "Un dólar más barato suele hacer que las importaciones cuesten menos pesos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar bajó 16 pesos en la semana en Colombia y cerró en 3.507 pesos el 12 de diciembre",
+    "summary": "La tasa de cambio oficial (TRM) pasó de 3.523,12 pesos por dólar el 7 de diciembre a 3.507,07 pesos el 12 de diciembre. Bajó 16,05 pesos, un 0,455 %. El día anterior, el 11 de diciembre, estaba en 3.530,93 pesos, así que cayó 23,86 pesos en un día. El 11 de diciembre el dólar se movió entre 3.489,10 y 3.539,90 pesos en el mercado interbancario. En 12 meses la tasa de cambio ha variado -7,3 % y en lo corrido del año -6,0 %.",
+    "actors": [
+     {
+      "name": "Importadores y hogares que compran productos importados",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo importado y de las deudas en dólares."
+     },
+     {
+      "name": "Exportadores y familias que reciben remesas",
+      "reason": "Un dólar más barato significa menos pesos por cada dólar ganado o recibido."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La TRM en las próximas semanas frente a 3.507,07 pesos",
+      "note": "Revisar la TRM diaria publicada por la Superintendencia Financiera."
+     },
+     {
+      "text": "Si el dólar se mantiene por debajo de los 3.523 pesos del 7 de diciembre",
+      "note": "Comparar los cierres semanales en Portafolio o datos del Banco de la República."
+     }
+    ],
+    "unknowns": [
+     "¿Qué causó la baja semanal del dólar?",
+     "¿Seguirá la caída hacia el cierre del año?",
+     "¿Por qué la fuente reporta una variación mensual de 6,9 % si la anual es negativa?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab",
    "title": "Wall Street fell sharply as investors worried about stubborn inflation and higher interest rates",
    "category": "Other",
@@ -4616,125 +4720,9 @@
      "¿Cuál será la inflación anual al cierre de 2026?"
     ]
    }
-  },
-  {
-   "id": "2026-11-26-cibest-capital-drops-davivienda-preferred-from-n",
-   "title": "Cibest Capital drops Davivienda preferred from November Top Picks, raises Sura, Argos, Éxito",
-   "category": "Other",
-   "region": "Colombia",
-   "eventDate": "2026-11-26",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/actualizacion-top-picks-de-cibest-capital-estas-son-cuatro-acciones-con-mayor-potencial-de-crecimiento-en-el-mercado-colombiano/"
-   },
-   "summary": "Cibest Capital, the capital markets unit of Grupo Cibest, updated its November 2026 Top Picks portfolio. It removed Davivienda Group's preferred share (previously 20%) and reallocated the weight: Grupo Sura preferred rose to 35%, Grupo Argos preferred to 25% and Grupo Éxito to 20%, while Banco de Bogotá stays at 20%. As of November 23, 2026, the portfolio was up 23.54% year to date including dividends versus 18.76% for the MSCI Colcap, a gap of 478 basis points. Over the last month it fell 4.86% against a 7.6% drop in the Colcap, and Cibest Capital keeps a neutral view on Colombian equities.",
-   "actors": [
-    {
-     "name": "Davivienda Group (preferred share)",
-     "ticker": "PFDAVVNDA",
-     "impact": "undetermined",
-     "reason": "Cibest Capital removed it from the portfolio, saying its fundamental potential is more limited after a gain of about 25% this year."
-    },
-    {
-     "name": "Grupo Sura (preferred share)",
-     "ticker": "PFGRUPSURA",
-     "impact": "favorable",
-     "reason": "Its weight in the portfolio rose to 35%, tied to a debt reduction strategy backed by ordinary and extraordinary dividends of about COP 3.1 trillion."
-    },
-    {
-     "name": "Grupo Éxito",
-     "ticker": "EXITO",
-     "impact": "favorable",
-     "reason": "Its weight doubled to 20%, with the thesis based on its strategic transformation toward 2030 and the real estate business, including Viva Malls."
-    },
-    {
-     "name": "Grupo Argos (preferred share)",
-     "ticker": "PFGRUPOARG",
-     "impact": "favorable",
-     "reason": "Its weight rose to 25%, citing progress on its ACE 1.0 strategy, sales of mature assets and about 60% execution of its share buyback program."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Next Top Picks update from Cibest Capital and any change in the weights of Sura, Argos, Éxito and Banco de Bogotá",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review the next Cibest Capital Top Picks report and its press coverage."
-    },
-    {
-     "text": "Performance of the Top Picks portfolio versus the MSCI Colcap after the November 23 cutoff",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the year-to-date and monthly returns in later Cibest Capital reports with the Colcap."
-    },
-    {
-     "text": "Progress of Grupo Sura's debt reduction and Grupo Argos's buyback program",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check company disclosures and later press reports on net debt and buyback execution."
-    }
-   ],
-   "unknowns": [
-    "How much of Davivienda's preferred share performance reflects fundamentals versus market moves is not detailed.",
-    "The report gives no timeline for the potential inclusion in international indexes.",
-    "It is unclear how the portfolio would respond to the macroeconomic and fiscal risks Cibest Capital cites."
-   ],
-   "tags": [
-    "Cibest Capital",
-    "Top Picks",
-    "Colcap",
-    "Grupo Sura",
-    "Grupo Argos",
-    "Davivienda"
-   ],
-   "es": {
-    "title": "Cibest Capital saca a Davivienda de sus Top Picks de noviembre y sube peso de Sura, Argos y Éxito",
-    "summary": "Cibest Capital, la unidad de mercado de capitales del Grupo Cibest, actualizó su portafolio Top Picks de noviembre de 2026. Retiró la acción preferencial de Davivienda Group (que tenía 20 %) y redistribuyó el peso: la preferencial de Grupo Sura subió a 35 %, la de Grupo Argos a 25 % y Grupo Éxito a 20 %, mientras Banco de Bogotá se mantiene en 20 %. Con corte al 23 de noviembre de 2026, el portafolio acumulaba una valorización de 23,54 % en el año, incluidos dividendos, frente a 18,76 % del MSCI Colcap, una diferencia de 478 puntos básicos. En el último mes cayó 4,86 % frente a un retroceso de 7,6 % del Colcap, y Cibest Capital mantiene una visión neutral sobre la renta variable colombiana.",
-    "actors": [
-     {
-      "name": "Davivienda Group (acción preferencial)",
-      "reason": "Cibest Capital la retiró del portafolio por considerar que su potencial fundamental es más limitado tras una valorización cercana al 25 % en el año."
-     },
-     {
-      "name": "Grupo Sura (acción preferencial)",
-      "reason": "Su peso en el portafolio subió a 35 %, ligado a una estrategia de reducción de deuda respaldada por dividendos ordinarios y extraordinarios cercanos a $3,1 billones."
-     },
-     {
-      "name": "Grupo Éxito",
-      "reason": "Su peso se duplicó a 20 %, con una tesis basada en su transformación estratégica hacia 2030 y el negocio inmobiliario, incluido Viva Malls."
-     },
-     {
-      "name": "Grupo Argos (acción preferencial)",
-      "reason": "Su peso subió a 25 %, por los avances de su estrategia ACE 1.0, la venta de activos maduros y la ejecución de cerca del 60 % de su programa de recompras."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Próxima actualización de Top Picks de Cibest Capital y cualquier cambio en los pesos de Sura, Argos, Éxito y Banco de Bogotá",
-      "note": "Revisar el próximo informe de Top Picks de Cibest Capital y su cobertura en prensa."
-     },
-     {
-      "text": "Desempeño del portafolio Top Picks frente al MSCI Colcap después del corte del 23 de noviembre",
-      "note": "Comparar la rentabilidad anual y mensual en informes posteriores de Cibest Capital con la del Colcap."
-     },
-     {
-      "text": "Avance de la reducción de deuda de Grupo Sura y del programa de recompras de Grupo Argos",
-      "note": "Consultar los comunicados de las compañías y reportes de prensa posteriores sobre deuda neta y ejecución de recompras."
-     }
-    ],
-    "unknowns": [
-     "No se detalla cuánto del desempeño de la preferencial de Davivienda obedece a fundamentales y cuánto a movimientos de mercado.",
-     "El informe no da un cronograma para los posibles ingresos a índices internacionales.",
-     "No es claro cómo respondería el portafolio a los riesgos macroeconómicos y fiscales que cita Cibest Capital."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-12T10:16:25.465166+00:00",
+ "updatedAt": "2026-12-12T18:01:31.668852+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4753,30 +4741,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-26-cibest-capital-drops-davivienda-preferred-from-n": {
-   "tease": "Cibest Capital moved its November Top Picks away from Davivienda's preferred share, after a gain of about 25% this year, and toward Sura, Argos and Éxito. This is one broker unit's view, not a market verdict. The portfolio leads the Colcap this year, 23.54% against 18.76%, yet Cibest stays neutral on Colombian equities.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If dividends of about COP 3.1 trillion reach Grupo Sura and net debt falls by about COP 1.4 trillion, the debt-reduction thesis tends to look sturdier. If Argos keeps executing its buyback, now about 60% done, that support tends to continue. If high rates and fiscal worries weigh on consumption, Éxito's transformation story tends to face a harder backdrop."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 17,
-   "es": {
-    "tease": "Cibest Capital sacó de sus Top Picks de noviembre la preferencial de Davivienda, tras una valorización cercana al 25 % en el año, y dio más peso a Sura, Argos y Éxito. Es la visión de una unidad de una comisionista, no un veredicto del mercado. El portafolio supera al Colcap en el año, 23,54 % frente a 18,76 %, pero Cibest se mantiene neutral en renta variable colombiana.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si los dividendos cercanos a $3,1 billones llegan a Grupo Sura y la deuda neta baja cerca de $1,4 billones, la tesis de reducción de deuda tiende a verse más sólida. Si Argos sigue ejecutando su programa de recompras, hoy en cerca del 60 %, ese apoyo tiende a continuar. Si las tasas altas y la presión fiscal frenan el consumo, la historia de Éxito tiende a enfrentar un entorno más difícil."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-26-amcham-colombia-urges-basing-2027-minimum-wage-t": {
    "tease": "AmCham wants the 2027 minimum wage set on data, not political aspirations. The data point in different directions: productivity per hour worked rose 2.24% in January-September 2026, while productivity per employed person fell 0.98%. Inflation was 6.30% in October, up from 5.51% a year earlier. AmCham has not named a percentage.",
    "first": {
@@ -5794,10 +5758,41 @@
      "Qué cambiaría las cosas"
     ]
    }
+  },
+  "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t": {
+   "tease": "The official dollar rate, the TRM, ended the week at 3,507.07 pesos. On Dec. 7 it was 3,523.12. That is 16.05 pesos less, or 0.455%. Most of the move came in one day, from 3,530.93 on Dec. 11, a drop of 23.86 pesos. Over 12 months the dollar is down 7.3%, so it buys fewer pesos than a year ago.",
+   "first": {
+    "h": "Scenarios",
+    "p": "The study looks at daily drops of 1.5% or more, and this one was smaller, so the match is loose. In those 127 past cases, the dollar was higher 20 trading days later in 53 of 126 (42%). The past is mixed. Colombian stocks in dollars were up 5 trading days later in 65 of 101 cases (64%), a tendency that may be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "trm_down",
+     "n": 127,
+     "en": "The dollar drops 1.5% or more against the peso in a day",
+     "es": "El dólar cae 1,5% o más en un día frente al peso"
+    }
+   ],
+   "checked": 20,
+   "es": {
+    "tease": "La tasa de cambio oficial, la TRM, cerró la semana en 3.507,07 pesos. El 7 de diciembre estaba en 3.523,12. Son 16,05 pesos menos, un 0,455 %. Casi todo el movimiento llegó en un día, desde 3.530,93 el 11 de diciembre, una caída de 23,86 pesos. En 12 meses el dólar baja 7,3 %, así que hoy compra menos pesos que hace un año.",
+    "first": {
+     "h": "Escenarios",
+     "p": "El estudio mira caídas diarias de 1,5 % o más, y esta fue menor, así que la comparación es floja. En esos 127 casos pasados, el dólar estaba más alto 20 días hábiles después en 53 de 126 (42 %). El pasado es mixto. Las acciones colombianas en dólares subieron 5 días hábiles después en 65 de 101 casos (64 %), una tendencia que puede ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
   }
  },
  "track": {
-  "open": 5,
+  "open": 8,
   "closed": 4,
   "held": 3,
   "expected": 67,

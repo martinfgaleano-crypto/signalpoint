@@ -1,48 +1,274 @@
 {
- "generatedAt": "2026-12-12T10:16:23.550863+00:00",
+ "generatedAt": "2026-12-12T18:00:19.579950+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "4 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
-  "US Energy Information Administration": "1 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-12 00:40:00)",
-  "Portafolio": "10 (first date: 2026-12-11T19:30:05-05:00)",
-  "La República": "60 (first date: Sat, 12 Dec 2026 05:10:05 +0000)",
-  "Bloomberg Línea": "20 (first date: Fri, 11 Dec 2026 21:03:17 +0000)",
-  "Bloomberg Línea (economía)": "12 (first date: Wed, 09 Dec 2026 08:00:00 +0000)",
-  "Semana (economía)": "57 (first date: Sat, 12 Dec 2026 04:59:00 +0000)",
-  "El Colombiano (negocios)": "35 (first date: Sat, 12 Dec 2026 00:19:58 GMT)",
+  "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-12 18:00:00)",
+  "Portafolio": "10 (first date: 2026-12-12T12:34:44-05:00)",
+  "La República": "60 (first date: Sat, 12 Dec 2026 17:32:10 +0000)",
+  "Bloomberg Línea": "17 (first date: Sat, 12 Dec 2026 11:00:00 +0000)",
+  "Bloomberg Línea (economía)": "12 (first date: Sat, 12 Dec 2026 11:00:00 +0000)",
+  "Semana (economía)": "47 (first date: Sat, 12 Dec 2026 15:45:29 +0000)",
+  "El Colombiano (negocios)": "28 (first date: Thu, 10 Dec 2026 15:38:52 GMT)",
   "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "5 (first date: Fri, 11 Dec 2026 14:00:00 -0500)",
-  "US Census Bureau (economic indicators)": "3 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "9 (first date: Fri, 11 Dec 2026 20:37:45 GMT)",
-  "CNBC Finance": "7 (first date: Fri, 11 Dec 2026 19:52:02 GMT)",
-  "NPR Business": "10 (first date: Fri, 11 Dec 2026 17:58:14 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "8 (first date: Fri, 11 Dec 2026 20:37:45 GMT)",
+  "CNBC Finance": "7 (first date: Sat, 12 Dec 2026 16:00:01 GMT)",
+  "NPR Business": "10 (first date: Sat, 12 Dec 2026 07:00:00 -0500)",
   "NPR Economy": "7 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
-  "PBS NewsHour (economy)": "9 (first date: Fri, 11 Dec 2026 19:00:20 -0500)",
-  "CBS MoneyWatch": "27 (first date: Fri, 11 Dec 2026 17:11:27 -0500)",
-  "The Guardian (US business)": "6 (first date: Fri, 11 Dec 2026 10:10:35 GMT)"
+  "PBS NewsHour (economy)": "7 (first date: Fri, 11 Dec 2026 19:00:20 -0500)",
+  "CBS MoneyWatch": "22 (first date: Fri, 11 Dec 2026 17:11:27 -0500)",
+  "The Guardian (US business)": "5 (first date: Sat, 12 Dec 2026 12:00:33 GMT)"
  },
- "briefs": [],
+ "briefs": [
+  {
+   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+   "title": "The dollar fell 16 pesos this week in Colombia, to 3,507 pesos on Dec. 12",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-12",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/el-precio-del-dolar-en-colombia-bajo-16-durante-la-semana-y-se-ubico-por-arriba-de-los-3-508172"
+   },
+   "summary": "The official exchange rate (TRM) fell from 3,523.12 pesos per dollar on Dec. 7 to 3,507.07 pesos on Dec. 12, a drop of 16.05 pesos, or 0.455%. The day before, Dec. 11, it was 3,530.93 pesos, so it fell 23.86 pesos in one day. On Dec. 11 the dollar traded between 3,489.10 and 3,539.90 pesos in the interbank market. Over the past 12 months the exchange rate has changed by -7.3%, and so far this year by -6.0%.",
+   "actors": [
+    {
+     "name": "Importers and households buying imported goods",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the peso cost of imported goods and of dollar debts."
+    },
+    {
+     "name": "Exporters and families receiving remittances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A cheaper dollar means fewer pesos for each dollar earned or received."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Official exchange rate (TRM) in the coming weeks versus 3,507.07 pesos",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily TRM published by the Superintendencia Financiera."
+    },
+    {
+     "text": "Whether the dollar stays below the 3,523 pesos of Dec. 7",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare weekly closes in Portafolio or Banco de la República data."
+    }
+   ],
+   "unknowns": [
+    "What drove the weekly drop in the dollar?",
+    "Will the fall continue into year end?",
+    "Why does the source report a monthly change of 6.9% while the yearly change is negative?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "peso",
+    "exchange rate",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "A lower dollar tends to help those who buy or owe in dollars and hurt those who earn in dollars.",
+      "why_es": "Un dólar más bajo suele favorecer a quien compra o debe en dólares y perjudicar a quien gana en dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to make imports cost fewer pesos.",
+      "why_es": "Un dólar más barato suele hacer que las importaciones cuesten menos pesos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar bajó 16 pesos en la semana en Colombia y cerró en 3.507 pesos el 12 de diciembre",
+    "summary": "La tasa de cambio oficial (TRM) pasó de 3.523,12 pesos por dólar el 7 de diciembre a 3.507,07 pesos el 12 de diciembre. Bajó 16,05 pesos, un 0,455 %. El día anterior, el 11 de diciembre, estaba en 3.530,93 pesos, así que cayó 23,86 pesos en un día. El 11 de diciembre el dólar se movió entre 3.489,10 y 3.539,90 pesos en el mercado interbancario. En 12 meses la tasa de cambio ha variado -7,3 % y en lo corrido del año -6,0 %.",
+    "actors": [
+     {
+      "name": "Importadores y hogares que compran productos importados",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo importado y de las deudas en dólares."
+     },
+     {
+      "name": "Exportadores y familias que reciben remesas",
+      "reason": "Un dólar más barato significa menos pesos por cada dólar ganado o recibido."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La TRM en las próximas semanas frente a 3.507,07 pesos",
+      "note": "Revisar la TRM diaria publicada por la Superintendencia Financiera."
+     },
+     {
+      "text": "Si el dólar se mantiene por debajo de los 3.523 pesos del 7 de diciembre",
+      "note": "Comparar los cierres semanales en Portafolio o datos del Banco de la República."
+     }
+    ],
+    "unknowns": [
+     "¿Qué causó la baja semanal del dólar?",
+     "¿Seguirá la caída hacia el cierre del año?",
+     "¿Por qué la fuente reporta una variación mensual de 6,9 % si la anual es negativa?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-0-25-pe",
+   "title": "The Fed raised its main interest rate by 0.25 percentage points despite Trump's protests",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-09",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/video/why-fed-increased-interest-rates-despite-trumps-protests/"
+   },
+   "summary": "The Federal Reserve raised its benchmark interest rate by 0.25 percentage points on Wednesday. The Fed said the economy is growing but inflation remains too high. President Trump had protested the move.",
+   "actors": [
+    {
+     "name": "Households with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher benchmark rate tends to raise what people pay on credit cards and other loans."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher rates tend to raise what banks pay on savings accounts and certificates of deposit."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The president protested the decision, but the source gives no detail on the effect."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Fed statements on whether more rate increases are planned",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next policy statement and meeting minutes."
+    },
+    {
+     "text": "Next US inflation report",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the new CPI reading with the previous one."
+    }
+   ],
+   "unknowns": [
+    "What the new level of the benchmark rate is",
+    "What exactly Trump said in his protest",
+    "Whether the Fed plans more increases"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "Trump"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What savings accounts pay",
+      "es": "Lo que paga una cuenta de ahorros",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay savers.",
+      "why_es": "Una tasa más alta de la Fed suele subir lo que los bancos pagan a los ahorradores."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed subió su tasa de interés principal en 0,25 puntos porcentuales pese a las protestas de Trump",
+    "summary": "La Reserva Federal subió su tasa de interés de referencia en 0,25 puntos porcentuales el miércoles. La Fed dijo que la economía crece, pero que la inflación sigue demasiado alta. El presidente Trump había protestado por la medida.",
+    "actors": [
+     {
+      "name": "Hogares con deudas a tasa variable",
+      "reason": "Una tasa de referencia más alta suele encarecer las tarjetas de crédito y otros préstamos."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas más altas suelen subir lo que los bancos pagan por cuentas de ahorro y certificados de depósito."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "El presidente protestó por la decisión, pero la fuente no da detalles del efecto."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Declaraciones de la Fed sobre si planea más alzas de tasas",
+      "note": "Revisar el próximo comunicado y las actas de la Fed."
+     },
+     {
+      "text": "Próximo reporte de inflación en EE. UU.",
+      "note": "Comparar la nueva cifra del IPC con la anterior."
+     }
+    ],
+    "unknowns": [
+     "Cuál es el nuevo nivel de la tasa de referencia",
+     "Qué dijo exactamente Trump en su protesta",
+     "Si la Fed planea más alzas"
+    ]
+   }
+  }
+ ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 337,
-  "after_filter": 112,
+  "from_feeds": 306,
+  "after_filter": 103,
   "sample": [
+   "El precio del dólar en Colombia bajó $16 durante la semana y se ubicó por arriba de los $3",
    "Why the Fed increased interest rates despite Trump's protests",
    "La próxima semana podría haber salario mínimo concertado para 2027",
+   "Fitch Ratings proyecta un 2027 de petróleo a la baja y gas al alza",
    "La inflación vuelve a poner contra las cuerdas al Banco de la República",
-   "Dólar en Colombia abre a la baja en $3.511,01 en medio de desplome del petróleo y el retro",
-   "ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre",
-   "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hik",
-   "Sindicatos, gremios y Gobierno muestran voluntad de acordar el salario mínimo 2027, despué",
-   "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
+   "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting vol",
+   "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former",
+   "Senior economist discusses latest stock market downturn"
   ],
   "dropped": {
-   "seen": 35,
+   "seen": 26,
    "skip": 10,
-   "no_topic": 157,
+   "no_topic": 147,
    "duplicate": 3
   },
   "raw_sample": [
@@ -79,17 +305,17 @@
   ]
  },
  "this_run": [
+  "Portafolio | El precio del dólar en Colombia bajó $16 durante la semana y se ubicó por arriba de los $3",
   "CBS MoneyWatch | Why the Fed increased interest rates despite Trump's protests",
   "La República | La próxima semana podría haber salario mínimo concertado para 2027",
-  "Semana (economía) | La inflación vuelve a poner contra las cuerdas al Banco de la República",
-  "Valora Analitik | Dólar en Colombia abre a la baja en $3.511,01 en medio de desplome del petróleo y el retro",
-  "Bloomberg Línea | ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre"
+  "Valora Analitik | Fitch Ratings proyecta un 2027 de petróleo a la baja y gas al alza",
+  "Semana (economía) | La inflación vuelve a poner contra las cuerdas al Banco de la República"
  ],
  "duplicates_skipped": [
   {
-   "title": "Dólar más caro: la moneda supera la barrera de los 3.500 pesos a la espera de las negociaciones del salario mínimo",
-   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-supera-la-barrera-de-los-3500-pesos-a-la-espera-de-las-negociaciones-del-salario-minimo/202633/",
-   "duplicate_of": "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega a mínimos de agosto",
+   "title": "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega a mínimos de agosto",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-cae-al-finalizar-la-semana-y-rompe-el-piso-de-los-3-500-petroleo-llega-a-minimos-de-agosto/",
+   "duplicate_of": "El precio del dólar en Colombia bajó $16 durante la semana y se ubicó por arriba de los $3.500",
    "why": "same distinctive figure"
   },
   {
@@ -105,13 +331,62 @@
    "why": "same distinctive figure"
   }
  ],
+ "audit": [
+  {
+   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+   "title": "The dollar fell 16 pesos this week in Colombia, to 3,507 pesos on Dec. 12",
+   "url": "https://www.portafolio.co/economia/finanzas/el-precio-del-dolar-en-colombia-bajo-16-durante-la-semana-y-se-ubico-por-arriba-de-los-3-508172",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The 12-month (-7.3%) and year-to-date (-6.0%) changes are cut off at Dec. 11 in the source; the summary could state that date.",
+     "The Spanish title says the dollar 'cerró en' 3.507 pesos, while the English says 'to'. The TRM is a rate set for Dec. 12–14, not a market close, so 'se ubicó en' would be more precise.",
+     "'Changed by -7.3%' could briefly add that this means the dollar got cheaper in pesos, for readers without finance training.",
+     "'Interbank market' is mild jargon in the summary; a short gloss (the market where banks trade dollars) would help.",
+     "The actors' impacts rest on textbook exchange-rate logic, not on statements in the source. This is acceptable, but the source itself names no affected groups."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-12T18:01:29.691646+00:00"
+  },
+  {
+   "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-0-25-pe",
+   "title": "The Fed raised its main interest rate by 0.25 percentage points despite Trump's protests",
+   "url": "https://www.cbsnews.com/video/why-fed-increased-interest-rates-despite-trumps-protests/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The actor impacts for households with variable-rate debt and for savers come from textbook rate-hike mechanics, not from the source. The source does not mention these groups. The tendency wording ('tends to') keeps this acceptable, but tying the impacts to the meaning section would make the basis clearer.",
+     "The watch note uses 'CPI' without spelling it out. 'Consumer price index (CPI)' would help readers with no finance training.",
+     "The source text contains unrelated page boilerplate and a stray developer comment. None of it was used in the draft, which is correct."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "duplicate_of": {
+    "id": "2026-12-09-the-fed-raised-its-main-interest-rate-by-a-quart",
+    "why": "same distinctive figure (0.25)"
+   }
+  }
+ ],
  "lifecycle": {
   "withdrawn": [],
   "expired": [],
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-12T10:16:24.718492+00:00",
+  "checkedAt": "2026-12-12T18:01:30.064873+00:00",
   "stories": 40,
   "with_analysis": 38,
   "missing": [
@@ -121,11 +396,26 @@
   "removed": [],
   "supabase_checked": true
  },
- "insight_checks": [],
+ "insight_checks": [
+  {
+   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+   "events": [
+    "trm_down"
+   ],
+   "rounds": [
+    {
+     "claims": 20,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
  "budget": {
   "calls": {
-   "draft": 0,
-   "review": 0
+   "draft": 3,
+   "review": 3
   },
   "limits": {
    "draft": 30,
@@ -136,24 +426,24 @@
   "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 0,
-    "out": 0
+    "in": 14653,
+    "out": 5228
    },
    "review": {
-    "in": 0,
-    "out": 0
+    "in": 14981,
+    "out": 3166
    }
   },
   "money": {
-   "run_usd": 0.0,
-   "today_usd": 0.0,
+   "run_usd": 0.2048,
+   "today_usd": 0.2048,
    "allow_today_usd": 0.5517,
-   "run_limit_usd": 0.2759,
-   "month_usd": 1.242,
+   "run_limit_usd": 0.5517,
+   "month_usd": 1.4468,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$0.00 of US$0.28 this run)"
+   "drafting stopped: call or money budget reached (draft 2/30, review 2/30, US$0.12 of US$0.55 this run)"
   ]
  }
 }
