@@ -308,7 +308,23 @@
    "short_of_min": 0
   },
   "2026-12-12": {
-   "insight_checks": [],
+   "insight_checks": [
+    {
+     "at": "2026-12-12T10:53:42.084566+00:00",
+     "missing_before": 2,
+     "removed": [],
+     "missing_after": 2,
+     "money": {
+      "run_usd": 0.0,
+      "today_usd": 0.0,
+      "allow_today_usd": 0.5517,
+      "run_limit_usd": 0.2759,
+      "month_usd": 1.242,
+      "month_cap_usd": 20.0
+     },
+     "log": []
+    }
+   ],
    "insight_status": {
     "with_analysis": 38,
     "missing": [
