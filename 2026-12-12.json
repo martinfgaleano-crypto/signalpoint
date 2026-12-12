@@ -1,0 +1,159 @@
+{
+ "generatedAt": "2026-12-12T10:16:23.550863+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "4 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-12 00:40:00)",
+  "Portafolio": "10 (first date: 2026-12-11T19:30:05-05:00)",
+  "La República": "60 (first date: Sat, 12 Dec 2026 05:10:05 +0000)",
+  "Bloomberg Línea": "20 (first date: Fri, 11 Dec 2026 21:03:17 +0000)",
+  "Bloomberg Línea (economía)": "12 (first date: Wed, 09 Dec 2026 08:00:00 +0000)",
+  "Semana (economía)": "57 (first date: Sat, 12 Dec 2026 04:59:00 +0000)",
+  "El Colombiano (negocios)": "35 (first date: Sat, 12 Dec 2026 00:19:58 GMT)",
+  "Federal Reserve (monetary policy)": "2 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "5 (first date: Fri, 11 Dec 2026 14:00:00 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "9 (first date: Fri, 11 Dec 2026 20:37:45 GMT)",
+  "CNBC Finance": "7 (first date: Fri, 11 Dec 2026 19:52:02 GMT)",
+  "NPR Business": "10 (first date: Fri, 11 Dec 2026 17:58:14 -0500)",
+  "NPR Economy": "7 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
+  "PBS NewsHour (economy)": "9 (first date: Fri, 11 Dec 2026 19:00:20 -0500)",
+  "CBS MoneyWatch": "27 (first date: Fri, 11 Dec 2026 17:11:27 -0500)",
+  "The Guardian (US business)": "6 (first date: Fri, 11 Dec 2026 10:10:35 GMT)"
+ },
+ "briefs": [],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 337,
+  "after_filter": 112,
+  "sample": [
+   "Why the Fed increased interest rates despite Trump's protests",
+   "La próxima semana podría haber salario mínimo concertado para 2027",
+   "La inflación vuelve a poner contra las cuerdas al Banco de la República",
+   "Dólar en Colombia abre a la baja en $3.511,01 en medio de desplome del petróleo y el retro",
+   "ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre",
+   "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hik",
+   "Sindicatos, gremios y Gobierno muestran voluntad de acordar el salario mínimo 2027, despué",
+   "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
+  ],
+  "dropped": {
+   "seen": 35,
+   "skip": 10,
+   "no_topic": 157,
+   "duplicate": 3
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board issues enforcement actions with former employee "
+   ],
+   [
+    "A",
+    0,
+    "Agencies issue final rules to modernize the regulatory capital framewo"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve issues FOMC statement"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve Board and Federal Open Market Committee release econom"
+   ]
+  ]
+ },
+ "this_run": [
+  "CBS MoneyWatch | Why the Fed increased interest rates despite Trump's protests",
+  "La República | La próxima semana podría haber salario mínimo concertado para 2027",
+  "Semana (economía) | La inflación vuelve a poner contra las cuerdas al Banco de la República",
+  "Valora Analitik | Dólar en Colombia abre a la baja en $3.511,01 en medio de desplome del petróleo y el retro",
+  "Bloomberg Línea | ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Dólar más caro: la moneda supera la barrera de los 3.500 pesos a la espera de las negociaciones del salario mínimo",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-supera-la-barrera-de-los-3500-pesos-a-la-espera-de-las-negociaciones-del-salario-minimo/202633/",
+   "duplicate_of": "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega a mínimos de agosto",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Un salario mínimo cuesta al empleador cerca de 1,6 veces más el salario básico del trabajador. Consejo gremial se pronuncia",
+   "url": "https://www.semana.com/economia/empresas/articulo/un-salario-minimo-cuesta-al-empleador-cerca-de-16-veces-mas-el-salario-basico-del-trabajador-consejo-gremial-se-pronuncia/202624/",
+   "duplicate_of": "2026-12-09-dane-says-3-64-million-colombians-earn-near-the-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Empresarios sacan su carta: proponen incremento de 6,77 % para el salario mínimo 2027",
+   "url": "https://www.semana.com/economia/empresas/articulo/empresarios-sacan-su-carta-proponen-incremento-de-677-para-el-salario-minimo-2027/202615/",
+   "duplicate_of": "Consejo Gremial respalda que alza del salario mínimo 2027 sea de 6,77%: subiarlo a $1.869.441",
+   "why": "same distinctive figure"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-12T10:16:24.718492+00:00",
+  "stories": 40,
+  "with_analysis": 38,
+  "missing": [
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 0,
+   "review": 0
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 0,
+  "tokens": {
+   "draft": {
+    "in": 0,
+    "out": 0
+   },
+   "review": {
+    "in": 0,
+    "out": 0
+   }
+  },
+  "money": {
+   "run_usd": 0.0,
+   "today_usd": 0.0,
+   "allow_today_usd": 0.5517,
+   "run_limit_usd": 0.2759,
+   "month_usd": 1.242,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$0.00 of US$0.28 this run)"
+  ]
+ }
+}

@@ -4734,7 +4734,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-11T22:56:32.374812+00:00",
+ "updatedAt": "2026-12-12T10:16:25.465166+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5801,7 +5801,7 @@
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5930,6 +5930,6 @@
  ],
  "insight_failed": {
   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli": 2,
-  "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing": 1
+  "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing": 2
  }
 }
