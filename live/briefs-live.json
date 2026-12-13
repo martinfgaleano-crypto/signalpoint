@@ -1,6 +1,121 @@
 {
  "briefs": [
   {
+   "id": "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "title": "Colombian economists now expect smaller interest rate cuts in 2027, ANIF survey shows",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-13",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-pierde-expectativas-de-un-mayor-alivio-en-las-tasas-de-interes-para-2027/"
+   },
+   "summary": "Economists surveyed by the think tank ANIF now expect the BanRep policy rate to end 2027 at 11%, up from 10.25% in March. The lowest forecast in the survey rose from 8.75% to 10.25%. The rate is 12.25% now, and economists see it staying there or rising to 12.50% at the last meeting of 2026. ANIF cites El Niño, rent and other prices that follow past inflation, and the unknown size of the 2027 minimum wage raise.",
+   "actors": [
+    {
+     "name": "Households and companies with variable-rate loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If the rate falls less in 2027, loans tied to it tend to stay expensive for longer."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised its rate from 9.25% to 12.25% in 2026 to keep inflation expectations in check, and it decides without knowing the 2027 minimum wage raise."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Rates that stay high for longer tend to keep what deposits and CDTs pay high."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BanRep decision on the policy rate at its last meeting of 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the rate stays at 12.25% or rises to 12.50%, per the BanRep statement."
+    },
+    {
+     "text": "Government announcement of the 2027 minimum wage raise",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the raise with inflation and productivity, the benchmark ANIF uses."
+    }
+   ],
+   "unknowns": [
+    "How large will the 2027 minimum wage raise be?",
+    "How strong will El Niño be and how much will it lift food and energy prices?",
+    "Will BanRep hold or raise its rate in December?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "ANIF",
+    "inflation",
+    "minimum wage",
+    "El Niño"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If rate cuts are smaller, loan rates tend to stay high instead of falling.",
+      "why_es": "Si los recortes son menores, las tasas de los créditos suelen mantenerse altas en vez de bajar."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "When the policy rate stays high, CDTs tend to keep paying more.",
+      "why_es": "Cuando la tasa de política se mantiene alta, los CDT suelen seguir pagando más."
+     }
+    ]
+   },
+   "es": {
+    "title": "Economistas en Colombia esperan recortes de tasas más pequeños en 2027, según encuesta de ANIF",
+    "summary": "Los economistas encuestados por ANIF esperan ahora que la tasa del Banco de la República cierre 2027 en 11 %, frente a 10,25 % en marzo. La proyección más baja de la encuesta subió de 8,75 % a 10,25 %. La tasa está hoy en 12,25 % y los economistas ven que se mantiene o sube a 12,50 % en la última reunión de 2026. ANIF menciona El Niño, los arriendos y otros precios que siguen a la inflación pasada, y la incertidumbre sobre el aumento del salario mínimo de 2027.",
+    "actors": [
+     {
+      "name": "Hogares y empresas con créditos de tasa variable",
+      "reason": "Si la tasa baja menos en 2027, los créditos atados a ella suelen seguir caros por más tiempo."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Subió su tasa de 9,25 % a 12,25 % en 2026 para contener las expectativas de inflación y decide sin conocer el aumento del salario mínimo de 2027."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Si las tasas siguen altas más tiempo, lo que pagan los depósitos y los CDT suele mantenerse alto."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión del Banco de la República sobre la tasa en su última reunión de 2026",
+      "note": "Revisar si la tasa sigue en 12,25 % o sube a 12,50 %, según el comunicado del Banco."
+     },
+     {
+      "text": "Anuncio del Gobierno sobre el aumento del salario mínimo de 2027",
+      "note": "Comparar el aumento con la inflación y la productividad, la referencia que usa ANIF."
+     }
+    ],
+    "unknowns": [
+     "¿De cuánto será el aumento del salario mínimo de 2027?",
+     "¿Qué tan fuerte será El Niño y cuánto subirá los precios de alimentos y energía?",
+     "¿Mantendrá o subirá el Banco de la República su tasa en diciembre?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
    "title": "The dollar fell 16 pesos this week in Colombia, to 3,507 pesos on Dec. 12",
    "category": "Macro data",
@@ -4614,115 +4729,9 @@
      "Cómo afectará la nueva ronda de aranceles a los precios y a los flujos comerciales."
     ]
    }
-  },
-  {
-   "id": "2026-11-26-amcham-colombia-urges-basing-2027-minimum-wage-t",
-   "title": "AmCham Colombia urges basing 2027 minimum wage talks on productivity, inflation and jobs",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-11-26",
-   "evidence": "B",
-   "source": {
-    "name": "Portafolio",
-    "url": "https://www.portafolio.co/economia/finanzas/amcham-pide-negociar-el-aumento-del-salario-minimo-de-2027-con-base-en-la-productividad-la-inflacion-y-el-empleo-507174"
-   },
-   "summary": "After DANE released preliminary productivity figures, AmCham Colombia president María Claudia Lacouture said the 2027 minimum wage should be agreed on economic data, citing inflation, productivity, growth, employment and the fiscal situation. DANE reported that labor productivity per hour worked rose 2.24% in January-September 2026 versus the same period of 2025, while productivity per employed person fell 0.98%. Annual inflation was 6.30% in October 2026, against 5.51% a year earlier. AmCham has not proposed a specific percentage increase.",
-   "actors": [
-    {
-     "name": "Minimum wage workers",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The size of the 2027 increase will determine how much purchasing power they keep, and the source gives no figure yet."
-    },
-    {
-     "name": "Employers",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The increase affects labor costs, and AmCham links it to keeping employment growth."
-    },
-    {
-     "name": "Colombian Government (Ministry of Labor)",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It must set the increase by decree if employers and unions do not reach an agreement."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Continuation of the Permanent Commission for Wage and Labor Policy meetings with Government, employers and unions",
-     "due": "2026-11-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Ministry of Labor and press reports on the session."
-    },
-    {
-     "text": "Review of inflation figures and economic outlook within the wage talks",
-     "due": "2026-12-09",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check whether the year-end inflation estimate is discussed and which figure is used."
-    },
-    {
-     "text": "Presentation of increase proposals by employers and workers, and first deadline for an agreement",
-     "due": "2026-12-15",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check whether a deal is announced or whether talks continue or the Government decrees the increase."
-    }
-   ],
-   "unknowns": [
-    "What percentage increase will employers, unions and the Government propose?",
-    "Which productivity figure will the parties agree to use in the negotiation?",
-    "What will annual inflation be at the close of 2026?"
-   ],
-   "tags": [
-    "minimum wage",
-    "Colombia",
-    "AmCham",
-    "productivity",
-    "DANE",
-    "inflation"
-   ],
-   "es": {
-    "title": "AmCham pide basar la negociación del salario mínimo de 2027 en productividad, inflación y empleo",
-    "summary": "Tras conocerse las cifras preliminares de productividad del Dane, la presidenta de AmCham Colombia, María Claudia Lacouture, afirmó que el salario mínimo de 2027 debe concertarse con base en datos, citando la inflación, la productividad, el crecimiento, el empleo y la situación fiscal. El Dane reportó que la productividad laboral por hora trabajada creció 2,24% entre enero y septiembre de 2026 frente al mismo periodo de 2025, mientras que la productividad por persona empleada cayó 0,98%. La inflación anual fue de 6,30% en octubre de 2026, frente a 5,51% un año antes. AmCham no ha planteado un porcentaje concreto de aumento.",
-    "actors": [
-     {
-      "name": "Trabajadores que devengan el salario mínimo",
-      "reason": "El tamaño del aumento de 2027 determinará cuánto poder adquisitivo conservan, y la fuente aún no da una cifra."
-     },
-     {
-      "name": "Empleadores",
-      "reason": "El aumento afecta los costos laborales, y AmCham lo vincula con mantener el crecimiento del empleo."
-     },
-     {
-      "name": "Gobierno colombiano (Ministerio del Trabajo)",
-      "reason": "Debe fijar el aumento por decreto si empleadores y sindicatos no llegan a un acuerdo."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Continuación de las reuniones de la Comisión Permanente de Concertación de Políticas Salariales y Laborales con Gobierno, empleadores y sindicatos",
-      "note": "Revisar comunicados del Ministerio del Trabajo y la prensa sobre la sesión."
-     },
-     {
-      "text": "Revisión de las cifras de inflación y de las perspectivas económicas dentro de la negociación salarial",
-      "note": "Verificar si se discute el estimado de inflación de cierre de año y qué cifra se usa."
-     },
-     {
-      "text": "Presentación de propuestas de aumento de empleadores y trabajadores, y primer plazo para llegar a un acuerdo",
-      "note": "Verificar si se anuncia un acuerdo, si continúan las negociaciones o si el Gobierno decreta el aumento."
-     }
-    ],
-    "unknowns": [
-     "¿Qué porcentaje de aumento propondrán empleadores, sindicatos y Gobierno?",
-     "¿Qué cifra de productividad acordarán usar las partes en la negociación?",
-     "¿Cuál será la inflación anual al cierre de 2026?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-13T11:30:18.702635+00:00",
+ "updatedAt": "2026-12-13T18:01:52.276292+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4741,30 +4750,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-26-amcham-colombia-urges-basing-2027-minimum-wage-t": {
-   "tease": "AmCham wants the 2027 minimum wage set on data, not political aspirations. The data point in different directions: productivity per hour worked rose 2.24% in January-September 2026, while productivity per employed person fell 0.98%. Inflation was 6.30% in October, up from 5.51% a year earlier. AmCham has not named a percentage.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the parties agree on the productivity figure first, then talks tend to move on to the proposals with a shared base. If they weigh the 6.30% inflation more heavily, the case for protecting purchasing power tends to gain ground. If employers stress the per-person drop, the focus tends to shift to employment and costs."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 14,
-   "es": {
-    "tease": "AmCham quiere que el salario mínimo de 2027 se concierte con datos y no con aspiraciones políticas. Las cifras apuntan en direcciones distintas: la productividad por hora trabajada subió 2,24% entre enero y septiembre de 2026, mientras que la productividad por persona empleada cayó 0,98%. La inflación fue 6,30% en octubre, frente a 5,51% un año antes. AmCham no ha dado un porcentaje.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si las partes acuerdan primero la cifra de productividad, las conversaciones tienden a pasar a las propuestas con una base común. Si pesa más la inflación de 6,30%, el argumento de proteger el poder adquisitivo tiende a ganar fuerza. Si los empleadores destacan la caída por persona empleada, el foco tiende a moverse hacia el empleo y los costos."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-": {
    "tease": "Inflation at 3.8% is nearly twice the Fed's 2% target, and core PCE at 3.3% came in 0.1 percentage point above forecast. With third-quarter GDP revised to a 4.3% annualized rate, there is little sign policy is holding growth back. The December quarter-point hike is already fully priced, so the open question is how much more 2027 requires.",
    "first": {
@@ -5783,6 +5768,37 @@
     "first": {
      "h": "Escenarios",
      "p": "El estudio mira caídas diarias de 1,5 % o más, y esta fue menor, así que la comparación es floja. En esos 127 casos pasados, el dólar estaba más alto 20 días hábiles después en 53 de 126 (42 %). El pasado es mixto. Las acciones colombianas en dólares subieron 5 días hábiles después en 65 de 101 casos (64 %), una tendencia que puede ser azar."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
+  },
+  "2026-12-13-colombian-economists-now-expect-smaller-interest": {
+   "tease": "Economists surveyed by ANIF now see the BanRep rate ending 2027 at 11%, up from 10.25% in March. The rate sits at 12.25% today. So relief on loans looks slower and smaller than people hoped. Borrowers with variable rates wait longer for lower payments. Savers keep better CDT returns for longer. It is a survey, so views can shift.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If BanRep holds at 12.25% or moves to 12.50%, and the 2027 minimum wage raise beats what inflation and productivity justify, then expectations for cuts tend to fade further. If the raise is modest and El Niño is mild, the forecast could drift lower. The past is mixed: after 62 earlier BanRep cuts, the dollar in pesos was higher 20 trading days later in 28, and that may be chance."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [
+    {
+     "event": "banrep_cut",
+     "n": 62,
+     "en": "Banco de la República cuts its rate",
+     "es": "El Banco de la República baja su tasa"
+    }
+   ],
+   "checked": 34,
+   "es": {
+    "tease": "Los economistas encuestados por ANIF ven ahora la tasa del Banco de la República cerrando 2027 en 11 %, frente a 10,25 % en marzo. Hoy la tasa está en 12,25 %. Así que el alivio en los créditos se ve más lento y más pequeño de lo que se esperaba. Quien tiene deuda a tasa variable espera más por cuotas menores. Los ahorradores siguen recibiendo buenos rendimientos en CDT por más tiempo. Es una encuesta, y las opiniones pueden cambiar.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el Banco mantiene 12,25 % o sube a 12,50 %, y el aumento del salario mínimo de 2027 supera lo que justifican la inflación y la productividad, las expectativas de recortes tienden a debilitarse más. Si el aumento es moderado y El Niño es suave, la proyección podría bajar. El pasado es mixto: tras 62 recortes anteriores del Banco, el dólar en pesos estaba más alto 20 días hábiles después en 28 casos, y eso puede ser azar."
     },
     "parts": [
      "Quién lo siente primero",

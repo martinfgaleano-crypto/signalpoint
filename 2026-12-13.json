@@ -1,98 +1,403 @@
 {
- "generatedAt": "2026-12-13T11:30:16.506234+00:00",
+ "generatedAt": "2026-12-13T18:00:16.000062+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
-  "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
-  "Federal Reserve": "2 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "US Bureau of Labor Statistics": "error (api.bls.gov): RuntimeError('BLS API: REQUEST_NOT_PROCESSED Request could not be serviced, as the daily threshold for total number of r",
+  "Federal Reserve": "1 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-13 11:30:00)",
-  "Portafolio": "10 (first date: 2026-12-12T15:35:19-05:00)",
-  "La República": "60 (first date: Sun, 13 Dec 2026 05:01:58 +0000)",
-  "Bloomberg Línea": "13 (first date: Sun, 13 Dec 2026 11:00:00 +0000)",
-  "Bloomberg Línea (economía)": "6 (first date: Sun, 13 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "33 (first date: Sun, 13 Dec 2026 10:45:00 +0000)",
-  "El Colombiano (negocios)": "26 (first date: Sat, 12 Dec 2026 22:45:12 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-13 18:00:00)",
+  "Portafolio": "10 (first date: 2026-12-13T12:45:38-05:00)",
+  "La República": "60 (first date: Sun, 13 Dec 2026 17:42:45 +0000)",
+  "Bloomberg Línea": "11 (first date: Sun, 13 Dec 2026 11:00:00 +0000)",
+  "Bloomberg Línea (economía)": "7 (first date: Sun, 13 Dec 2026 17:00:00 +0000)",
+  "Semana (economía)": "22 (first date: Sun, 13 Dec 2026 10:45:00 +0000)",
+  "El Colombiano (negocios)": "13 (first date: Sun, 13 Dec 2026 16:20:57 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "1 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "5 (first date: Fri, 11 Dec 2026 14:00:00 -0500)",
-  "US Census Bureau (economic indicators)": "2 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "5 (first date: Fri, 11 Dec 2026 20:37:45 GMT)",
-  "CNBC Finance": "6 (first date: Sat, 12 Dec 2026 18:00:01 GMT)",
-  "NPR Business": "10 (first date: Sat, 12 Dec 2026 17:35:43 -0500)",
-  "NPR Economy": "4 (first date: Fri, 11 Dec 2026 07:00:00 -0500)",
-  "PBS NewsHour (economy)": "5 (first date: Sat, 12 Dec 2026 19:00:36 -0500)",
-  "CBS MoneyWatch": "18 (first date: Fri, 11 Dec 2026 17:11:27 -0500)",
-  "The Guardian (US business)": "4 (first date: Sat, 12 Dec 2026 12:00:33 GMT)"
+  "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "4 (first date: Fri, 11 Dec 2026 14:00:00 -0500)",
+  "US Census Bureau (economic indicators)": "1 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "3 (first date: Fri, 11 Dec 2026 20:37:45 GMT)",
+  "CNBC Finance": "5 (first date: Sat, 12 Dec 2026 18:00:01 GMT)",
+  "NPR Business": "10 (first date: Sun, 13 Dec 2026 07:15:47 -0500)",
+  "NPR Economy": "4 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
+  "PBS NewsHour (economy)": "5 (first date: Sun, 13 Dec 2026 12:42:10 -0500)",
+  "CBS MoneyWatch": "18 (first date: Sun, 13 Dec 2026 09:55:26 -0500)",
+  "The Guardian (US business)": "5 (first date: Sat, 12 Dec 2026 12:00:33 GMT)"
  },
- "briefs": [],
+ "briefs": [
+  {
+   "id": "2026-12-10-implan-says-ai-has-cut-159-000-entry-level-jobs-",
+   "title": "Implan says AI has cut 159,000 entry-level jobs for ages 22 to 24 in the US since late 2022",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-10",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/"
+   },
+   "summary": "Research firm Implan says employers in industries exposed to AI have hired 159,000 fewer 22- to 24-year-olds since ChatGPT launched in late 2022, citing US Census Bureau data. It estimates that less spending from those lost paychecks cost nearly 80,000 more jobs and cut US GDP by $11.1 billion. The jobless rate for recent college graduates was 5.2% in the third quarter of 2026, according to the New York Fed. Layoffs overall remain low and the national jobless rate has dipped to 4%.",
+   "actors": [
+    {
+     "name": "Recent college graduates",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Implan says AI is taking over routine office tasks, so fewer entry-level white-collar jobs are open to them."
+    },
+    {
+     "name": "Retailers, restaurants and health care providers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Implan says households missing these paychecks spend less on rent, groceries, health care and dining, which hurts local businesses."
+    },
+    {
+     "name": "Businesses adopting AI",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "About a quarter of US businesses use AI, and many economists expect it to eventually raise productivity and growth."
+    }
+   ],
+   "watch": [
+    {
+     "text": "New York Fed data on the jobless rate for recent college graduates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next quarterly reading with 5.2% in the third quarter of 2026."
+    },
+    {
+     "text": "Monthly national jobless rate, now at 4%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next US jobs report for any rise tied to young workers."
+    },
+    {
+     "text": "Congressional action on Sen. Ron Wyden's bill to boost jobless aid",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congress.gov for progress on the bill."
+    }
+   ],
+   "unknowns": [
+    "How much of the hiring drop is caused by AI and how much by other factors?",
+    "Will AI raise productivity enough to bring new hiring?",
+    "Does Implan's estimate of the spending effect hold up under other methods?"
+   ],
+   "tags": [
+    "AI",
+    "jobs",
+    "graduates",
+    "GDP",
+    "Implan",
+    "United States"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises for young workers",
+      "es": "Empleo y aumentos para jóvenes",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, fewer entry-level openings tends to make first jobs harder to find and slow early pay growth.",
+      "why_es": "Si pasa, menos vacantes de entrada suele hacer más difícil el primer empleo y frenar los primeros aumentos."
+     },
+     {
+      "en": "Household spending",
+      "es": "El gasto de los hogares",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, fewer paychecks tends to mean less spending at local stores and restaurants.",
+      "why_es": "Si pasa, menos sueldos suele significar menos gasto en tiendas y restaurantes locales."
+     }
+    ]
+   },
+   "es": {
+    "title": "Implan dice que la IA ha reducido en 159.000 los empleos de entrada para jóvenes de 22 a 24 años en EE. UU. desde 2022",
+    "summary": "La firma Implan dice que las empresas de sectores expuestos a la IA han contratado a 159.000 jóvenes de 22 a 24 años menos desde que salió ChatGPT, a fines de 2022, con datos de la Oficina del Censo. Estima que el menor gasto de esos sueldos costó casi 80.000 empleos más y redujo el PIB de EE. UU. en US$11,1 mil millones. El desempleo de los recién graduados fue 5,2 % en el tercer trimestre de 2026, según la Fed de Nueva York. Los despidos siguen bajos y el desempleo nacional bajó a 4 %.",
+    "actors": [
+     {
+      "name": "Recién graduados universitarios",
+      "reason": "Según Implan, la IA asume tareas rutinarias de oficina, así que hay menos empleos de entrada para ellos."
+     },
+     {
+      "name": "Comercios, restaurantes y prestadores de salud",
+      "reason": "Según Implan, los hogares sin esos sueldos gastan menos en arriendo, mercado, salud y comidas fuera, lo que golpea a los negocios locales."
+     },
+     {
+      "name": "Empresas que adoptan IA",
+      "reason": "Cerca de una cuarta parte de las empresas de EE. UU. usa IA, y muchos economistas esperan que a la larga suba la productividad y el crecimiento."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Datos de la Fed de Nueva York sobre el desempleo de recién graduados",
+      "note": "Comparar la próxima cifra trimestral con 5,2 % del tercer trimestre de 2026."
+     },
+     {
+      "text": "Tasa mensual de desempleo nacional, hoy en 4 %",
+      "note": "Revisar el próximo informe de empleo de EE. UU. por alzas ligadas a jóvenes."
+     },
+     {
+      "text": "Trámite del proyecto del senador Ron Wyden para ampliar el subsidio por desempleo",
+      "note": "Consultar congress.gov para ver su avance."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de la caída en contratación se debe a la IA y cuánto a otros factores?",
+     "¿La IA subirá la productividad lo suficiente para generar nuevas contrataciones?",
+     "¿La estimación de Implan sobre el efecto en el gasto se sostiene con otros métodos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "title": "Colombian economists now expect smaller interest rate cuts in 2027, ANIF survey shows",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-13",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-pierde-expectativas-de-un-mayor-alivio-en-las-tasas-de-interes-para-2027/"
+   },
+   "summary": "Economists surveyed by the think tank ANIF now expect the BanRep policy rate to end 2027 at 11%, up from 10.25% in March. The lowest forecast in the survey rose from 8.75% to 10.25%. The rate is 12.25% now, and economists see it staying there or rising to 12.50% at the last meeting of 2026. ANIF cites El Niño, rent and other prices that follow past inflation, and the unknown size of the 2027 minimum wage raise.",
+   "actors": [
+    {
+     "name": "Households and companies with variable-rate loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If the rate falls less in 2027, loans tied to it tend to stay expensive for longer."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised its rate from 9.25% to 12.25% in 2026 to keep inflation expectations in check, and it decides without knowing the 2027 minimum wage raise."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Rates that stay high for longer tend to keep what deposits and CDTs pay high."
+    }
+   ],
+   "watch": [
+    {
+     "text": "BanRep decision on the policy rate at its last meeting of 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the rate stays at 12.25% or rises to 12.50%, per the BanRep statement."
+    },
+    {
+     "text": "Government announcement of the 2027 minimum wage raise",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the raise with inflation and productivity, the benchmark ANIF uses."
+    }
+   ],
+   "unknowns": [
+    "How large will the 2027 minimum wage raise be?",
+    "How strong will El Niño be and how much will it lift food and energy prices?",
+    "Will BanRep hold or raise its rate in December?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "ANIF",
+    "inflation",
+    "minimum wage",
+    "El Niño"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If rate cuts are smaller, loan rates tend to stay high instead of falling.",
+      "why_es": "Si los recortes son menores, las tasas de los créditos suelen mantenerse altas en vez de bajar."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "When the policy rate stays high, CDTs tend to keep paying more.",
+      "why_es": "Cuando la tasa de política se mantiene alta, los CDT suelen seguir pagando más."
+     }
+    ]
+   },
+   "es": {
+    "title": "Economistas en Colombia esperan recortes de tasas más pequeños en 2027, según encuesta de ANIF",
+    "summary": "Los economistas encuestados por ANIF esperan ahora que la tasa del Banco de la República cierre 2027 en 11 %, frente a 10,25 % en marzo. La proyección más baja de la encuesta subió de 8,75 % a 10,25 %. La tasa está hoy en 12,25 % y los economistas ven que se mantiene o sube a 12,50 % en la última reunión de 2026. ANIF menciona El Niño, los arriendos y otros precios que siguen a la inflación pasada, y la incertidumbre sobre el aumento del salario mínimo de 2027.",
+    "actors": [
+     {
+      "name": "Hogares y empresas con créditos de tasa variable",
+      "reason": "Si la tasa baja menos en 2027, los créditos atados a ella suelen seguir caros por más tiempo."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Subió su tasa de 9,25 % a 12,25 % en 2026 para contener las expectativas de inflación y decide sin conocer el aumento del salario mínimo de 2027."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Si las tasas siguen altas más tiempo, lo que pagan los depósitos y los CDT suele mantenerse alto."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decisión del Banco de la República sobre la tasa en su última reunión de 2026",
+      "note": "Revisar si la tasa sigue en 12,25 % o sube a 12,50 %, según el comunicado del Banco."
+     },
+     {
+      "text": "Anuncio del Gobierno sobre el aumento del salario mínimo de 2027",
+      "note": "Comparar el aumento con la inflación y la productividad, la referencia que usa ANIF."
+     }
+    ],
+    "unknowns": [
+     "¿De cuánto será el aumento del salario mínimo de 2027?",
+     "¿Qué tan fuerte será El Niño y cuánto subirá los precios de alimentos y energía?",
+     "¿Mantendrá o subirá el Banco de la República su tasa en diciembre?"
+    ]
+   }
+  }
+ ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 262,
-  "after_filter": 85,
+  "from_feeds": 229,
+  "after_filter": 65,
   "sample": [
-   "How the Fed interest rate hike impacts your bank account",
+   "AI hurts the economy by taking over entry-level jobs, analysis finds",
    "Colombia pierde expectativas de un mayor alivio en las tasas de interés para 2027",
-   "Desde esta fecha de 2027 los pensionados en Colombia reciben las mesadas con nuevo aumento",
-   "“2027 será un año de un crecimiento muy mediocre”, anticipa Juan Camilo Restrepo. “Ruge la",
-   "Sindicatos, gremios y Gobierno muestran voluntad de acordar el salario mínimo 2027, despué",
    "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hik",
+   "Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de un aumento por encima",
+   "Sindicatos, gremios y Gobierno muestran voluntad de acordar el salario mínimo 2027, despué",
+   "Alcaldes y líderes colombianos regresan de Harvard y MIT con convenios firmados por más de",
    "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former",
-   "Senior economist discusses latest stock market downturn"
+   "Vietnam reducirá a cero los aranceles sobre los productos industriales de Estados Unidos"
   ],
   "dropped": {
-   "seen": 15,
-   "skip": 11,
-   "no_topic": 141,
+   "seen": 6,
+   "skip": 10,
+   "no_topic": 137,
    "duplicate": 0
   },
   "raw_sample": [
-   [
-    "A",
-    1,
-    "The Employment Situation: November 2026 (BLS data)"
-   ],
-   [
-    "A",
-    4,
-    "Consumer Price Index: November 2026 (BLS data)"
-   ],
    [
     "A",
     0,
     "Federal Reserve Board issues enforcement actions with former employee "
    ],
    [
-    "A",
-    0,
-    "Agencies issue final rules to modernize the regulatory capital framewo"
+    "B",
+    3,
+    "Itaú recorta su proyección de crecimiento para Colombia en 2026 y 2027"
+   ],
+   [
+    "B",
+    2,
+    "Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de u"
    ],
    [
     "B",
     1,
-    "Desde esta fecha de 2027 los pensionados en Colombia reciben las mesad"
+    "Gobernador Rendón: Antioquia eliminará cobro de tasa de seguridad en 2"
    ],
    [
     "B",
     0,
-    "Toyota presenta la nueva Hilux en Argentina: novedades y funcionalidad"
+    "Alianza entre Éxito y la fintech SUMAS permite financiar compras en me"
+   ],
+   [
+    "B",
+    1,
+    "De $2.000 a $100.000: ¿cuáles son los billetes que más se fabrican en "
    ]
   ]
  },
  "this_run": [
-  "CBS MoneyWatch | How the Fed interest rate hike impacts your bank account",
+  "CBS MoneyWatch | AI hurts the economy by taking over entry-level jobs, analysis finds",
   "Bloomberg Línea (economía) | Colombia pierde expectativas de un mayor alivio en las tasas de interés para 2027",
-  "Valora Analitik | Desde esta fecha de 2027 los pensionados en Colombia reciben las mesadas con nuevo aumento",
-  "Semana (economía) | “2027 será un año de un crecimiento muy mediocre”, anticipa Juan Camilo Restrepo. “Ruge la",
-  "El Colombiano (negocios) | Sindicatos, gremios y Gobierno muestran voluntad de acordar el salario mínimo 2027, despué"
+  "CNBC Finance | Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hik",
+  "Valora Analitik | Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de un aumento por encima",
+  "El Colombiano (negocios) | Sindicatos, gremios y Gobierno muestran voluntad de acordar el salario mínimo 2027, despué",
+  "Semana (economía) | Alcaldes y líderes colombianos regresan de Harvard y MIT con convenios firmados por más de"
  ],
  "duplicates_skipped": [],
+ "audit": [
+  {
+   "id": "2026-12-10-implan-says-ai-has-cut-159-000-entry-level-jobs-",
+   "title": "Implan says AI has cut 159,000 entry-level jobs for ages 22 to 24 in the US since late 2022",
+   "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "The title says AI 'has cut 159,000 entry-level jobs', but the source says employers in AI-exposed industries 'hired 159,000 fewer' 22- to 24-year-olds. The summary words this correctly; the title could match it.",
+     "The Spanish title says 'desde 2022', while the English title says 'since late 2022'. This is a small wording gap.",
+     "The 'Businesses adopting AI' actor does not name the Yale Budget Lab as the source of the 'about a quarter of US businesses' figure (as of September). Its reason also does not explain the downside behind the 'mixed' label."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "title": "Colombian economists now expect smaller interest rate cuts in 2027, ANIF survey shows",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-pierde-expectativas-de-un-mayor-alivio-en-las-tasas-de-interes-para-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The 11% figure is the survey median as of October; the summary says economists 'now expect' 11% without saying 'median' or 'October'. Suggested wording: 'the median forecast rose from 10.25% in March to 11% in October'.",
+     "The 'adverse' impact for variable-rate borrowers and 'favorable' impact for savers are not stated in the source. They follow from standard textbook reasoning and are worded as tendencies, so they are acceptable, but they are inferences.",
+     "The English summary uses the abbreviation 'BanRep' without expanding it, while the Spanish says 'Banco de la República'. Consider 'Colombia's central bank (BanRep)'.",
+     "The English summary calls ANIF a 'think tank'; the Spanish summary drops 'centro de pensamiento'. This is a small wording difference between versions.",
+     "The source says 'last meeting of the year' and does not name the month. Saying 'December' in the unknowns is a reasonable inference from the 13 December publication date and the pending decision.",
+     "'CDT' is not explained in the English text. It is familiar to Colombian readers, but a short gloss such as 'term deposits (CDTs)' would help."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 5,
+     "issues": [],
+     "minor": [
+      "The summary says economists 'now expect' 11%. The source gives this as the median forecast from the October survey, so 'the median forecast in October' would be more precise.",
+      "'BanRep' is not explained in the English summary. A short gloss such as 'Colombia's central bank, BanRep' would help readers without finance training.",
+      "The 'meaning' moves use dir 0 while the explanation says rates stay high 'instead of falling.' This is consistent, but readers may not see that the comparison is with earlier expectations."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "publishedAt": "2026-12-13T18:01:51.541315+00:00"
+  }
+ ],
  "lifecycle": {
   "withdrawn": [],
   "expired": [],
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-13T11:30:17.490807+00:00",
+  "checkedAt": "2026-12-13T18:01:51.928556+00:00",
   "stories": 40,
   "with_analysis": 38,
   "missing": [
@@ -102,11 +407,26 @@
   "removed": [],
   "supabase_checked": true
  },
- "insight_checks": [],
+ "insight_checks": [
+  {
+   "id": "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "events": [
+    "banrep_cut"
+   ],
+   "rounds": [
+    {
+     "claims": 34,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
  "budget": {
   "calls": {
-   "draft": 0,
-   "review": 0
+   "draft": 4,
+   "review": 4
   },
   "limits": {
    "draft": 30,
@@ -114,27 +434,27 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 0,
+  "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 0,
-    "out": 0
+    "in": 22898,
+    "out": 7717
    },
    "review": {
-    "in": 0,
-    "out": 0
+    "in": 22045,
+    "out": 4456
    }
   },
   "money": {
-   "run_usd": 0.0,
-   "today_usd": 0.0,
+   "run_usd": 0.3003,
+   "today_usd": 0.3003,
    "allow_today_usd": 0.5622,
-   "run_limit_usd": 0.2811,
-   "month_usd": 1.4468,
+   "run_limit_usd": 0.5622,
+   "month_usd": 1.7471,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 0/30, review 0/30, US$0.00 of US$0.28 this run)"
+   "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.22 of US$0.56 this run)"
   ]
  }
 }
