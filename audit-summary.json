@@ -519,6 +519,21 @@
       "month_cap_usd": 20.0
      },
      "log": []
+    },
+    {
+     "at": "2026-12-14T07:27:20.504601+00:00",
+     "missing_before": 2,
+     "removed": [],
+     "missing_after": 2,
+     "money": {
+      "run_usd": 0.0,
+      "today_usd": 0.0,
+      "allow_today_usd": 1.1408,
+      "run_limit_usd": 0.5704,
+      "month_usd": 1.7471,
+      "month_cap_usd": 20.0
+     },
+     "log": []
     }
    ]
   }
