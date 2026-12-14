@@ -23,6 +23,7 @@ def load_history():
 # Conservative keyword rules: a brief maps to an event only when its text clearly describes it.
 UP = r"(rais|hike|increas|sube|subi|aument|alza|eleva|jump|surg|climb|rise|rose|dispar)"
 DOWN = r"(cut|lower|reduc|baj|recort|ca[ei]|descend|drop|fall|fell|slid|retroce)"
+EXPECT = r"(expect|forecast|survey|poll|analyst|economist|could|may |might|would|predict|project|bet|estimate|esper|prev[eé]|pron[oó]stic|encuesta|sondeo|analista|economista|podr[ií]a|proyect|apuest|estim|anticip)"
 RULES = [
     ("banrep_hike", r"(banco de la rep|banrep|emisor)", UP + r"[^.]{0,60}(tasa|rate)|(tasa|rate)[^.]{0,40}" + UP),
     ("banrep_cut", r"(banco de la rep|banrep|emisor)", DOWN + r"[^.]{0,60}(tasa|rate)|(tasa|rate)[^.]{0,40}" + DOWN),
@@ -41,9 +42,14 @@ def match_events(b):
     out = []
     sents = re.split(r"(?<=[.!?;])\s+|\s+[|\u2013\u2014-]\s+", t)
     for key, subj, verb in RULES:   # subject and movement must appear in the same sentence
-        if any(re.search(subj, x) and re.search(verb, x) for x in sents): out.append(key)
+        cb = key in ("banrep_hike", "banrep_cut", "fed_hike", "fed_cut")
+        # Panel 14 dic: a survey or forecast about future cuts is not a cut. The ANIF survey story got "62 past BanRep cuts"
+        # while the bank had just raised rates. Central-bank events only match sentences that report a decision.
+        if any(re.search(subj, x) and re.search(verb, x) and not (cb and re.search(EXPECT, x)) for x in sents): out.append(key)
     if "fed_hike" in out or "fed_cut" in out:
         out = [k for k in out if k != "fed_meeting"]
+    for a_, b_ in (("banrep_hike", "banrep_cut"), ("fed_hike", "fed_cut")):   # both directions in one story: unclear, use neither
+        if a_ in out and b_ in out: out = [k for k in out if k not in (a_, b_)]
     if "trm_up" in out and "trm_down" in out:
         out = [k for k in out if k not in ("trm_up", "trm_down")]
     return out[:3]

@@ -261,16 +261,16 @@ Return ONE JSON object, no prose, with exactly these keys:
  "category": one of "Central banks","Macro data","Earnings","M&A","Corporate","Regulation","Commodities","Geopolitics","Other" (the dollar, interest rates, inflation, jobs and stock-market moves are "Macro data", or "Central banks" when a central bank decided or said it; "Other" only when nothing else fits),
  "region": "Colombia" or "US" ("US / Global" when a US event moves markets worldwide). SignalPoint covers only the US and Colombia: a story about another country is acceptable only when the source shows how it moves prices, rates, the dollar, oil or stocks in the US or Colombia, and then region is the market it moves,
  "eventDate": "YYYY-MM-DD" (the day the event happened, not in the future),
- "evidence": "A" if the source is the primary document (central bank, statistics office, company filing), "B" if attributed press reporting, "C" if a single unconfirmed report,
+ "evidence": "A" if the source is the primary document (central bank, statistics office, company filing, the survey's own publisher), "B" if attributed press reporting, "C" if a single unconfirmed report; when the press article names an official document (a survey, a report, a decision), say who published it in the summary (e.g. "according to the ANIF survey"),
  "source": {"name": who published it, "url": the exact source URL given},
  "summary": 2-4 English sentences with only figures that appear in the source text, in plain words; if a technical term is unavoidable, explain it in the same sentence,
  "actors": 2-4 items {"name": who is affected, "ticker": "" or a real ticker, "impact": "favorable"|"adverse"|"mixed"|"undetermined", "reason": one sentence on the channel},
- "watch": 2-3 items {"text": an observable follow-up, "due": "YYYY-MM-DD" or "", "status": "open", "kind": "observation", "note": how it will be checked},
+ "watch": 2-3 items {"text": an observable follow-up, "due": "YYYY-MM-DD" or "", "status": "open", "kind": "observation", "note": how it will be checked}; a follow-up never limits what can happen ("Will the bank hold or raise?" leaves out a cut: write "What will the bank decide on its next meeting?"), and when the source gives the date of the next decision, put it in "due"; a legal deadline is a deadline, not the date it will happen ("by December 30 at the latest"),
  "unknowns": 2-3 short open questions the source leaves unanswered,
  "tags": up to 6 short tags,
  "meaning": {"moves": 0-4 items {"en": an everyday thing a reader in the story's country pays, earns, saves or owes (e.g. "Loan and card rates", "What a CDT pays", "The dollar in pesos", "Prices at the store", "Jobs and raises"), "es": the same in Spanish,
    "dir": 1 if standard textbook economics says it tends to go up after this event, -1 down, 0 stays, "good": 1 if that movement is good for an ordinary household, -1 bad, 0 depends on the person,
-   "why_en"/"why_es": one plain sentence on the usual mechanism, written as a tendency ("tends to", "suele"), never a forecast or a date. When prices keep rising but more slowly, do not write "Prices at the store" with dir -1 (it reads as prices falling): write "How fast prices rise" / "Qué tan rápido suben los precios" with dir -1}};
+   "why_en"/"why_es": one plain sentence on the usual mechanism, written as a tendency ("tends to", "suele"), never a forecast or a date. When prices keep rising but more slowly, do not write "Prices at the store" with dir -1 (it reads as prices falling): write "How fast prices rise" / "Qué tan rápido suben los precios" with dir -1. "The dollar in pesos" always has good 0: a higher dollar hurts whoever pays in dollars and helps whoever receives them (remittances, exporters, freelancers paid abroad)}};
    use an empty list when the story does not move anything a household feels; only widely accepted mechanisms (central-bank rates and loans, inflation and purchasing power, the exchange rate and imports, oil and the peso, jobs and spending); for an opinion, a forecast or a proposal, describe what tends to happen IF it happens and start why with "If it happens," / "Si pasa,",
  "es": {"title": Spanish title, "summary": Spanish summary, "actors": [{"name","reason"} same order], "watch": [{"text","note"} same order], "unknowns": [same order]}}
 Voice (both languages): write like a person explaining the news to a friend who is smart but not in finance. Short sentences, plain verbs (is, rose, fell, has; es, subió, bajó, tiene).
@@ -349,7 +349,7 @@ the eventDate is not the date of the event or publication in the source; the evi
 the text recommends buying, selling or holding, or gives a price target; the Spanish and English versions disagree;
 an actor's impact is asserted without support in the source;
 the story is mainly about a country other than the US or Colombia and the source does not show a concrete effect on prices, rates, the dollar, oil or stocks in the US or Colombia;
-the title or summary would confuse a reader with no finance training (unexplained jargon, a figure without its unit or date); a "meaning" move contradicts standard textbook economics, is written as a forecast instead of a tendency, or its "good" sign is wrong for an ordinary household. relevance: how useful this is for a young Colombian following markets
+the title or summary would confuse a reader with no finance training (unexplained jargon, a figure without its unit or date); a "meaning" move contradicts standard textbook economics, is written as a forecast instead of a tendency, or its "good" sign is wrong for an ordinary household (the dollar in pesos is always "good": 0); a "watch" item leaves out a possible outcome (e.g. only "hold or raise"). relevance: how useful this is for a young Colombian following markets
 (5 = central bank, inflation, GDP, the peso, major listed companies; 1 = lifestyle or minor local news). List concrete issues; empty if none.
 Cosmetic points that leave the brief neither wrong nor confusing (category choice, a small wording difference, style) go in "minor": {"minor": ["..."]}. They never fail the draft."""
 def settle(rv):
@@ -678,6 +678,10 @@ def check_insights(live, report):
         i = b["id"]
         if i not in ins: st["missing"].append(i); continue
         why = insight_problems(ins[i]) + (["Pro part not stored in Supabase"] if stored is not None and i not in stored else [])
+        # Panel 14 dic: an analysis grounded on a history study that the stricter matcher no longer links to this story
+        # (a forecast read as a decision, both directions at once) is withdrawn and rewritten inside the usual money cap.
+        old_ev = {x.get("event") for x in (ins[i].get("basis") or []) if isinstance(x, dict)}
+        if old_ev and not old_ev <= set(insight_ml.match_events(b)): why.append("history study does not match the story")
         if why: del ins[i]; st["removed"].append({"id": i, "why": why}); st["missing"].append(i)
         else: st["with_analysis"] += 1
     report["insight_status"] = st
@@ -793,6 +797,10 @@ def selftest():
     import tempfile
     # Rule since 9 Dec 2026: every new story carries "what it means for you" (meaning.moves), checked by the editor.
     assert '"meaning"' in SCHEMA and "meaning" in REVIEW, "the meaning rule left the prompts"
+    # Panel 14 dic: the dollar is always "depends"; a forecast of cuts is not a cut.
+    assert "always has good 0" in SCHEMA and "always \"good\": 0" in REVIEW, "the dollar rule left the prompts"
+    assert insight_ml.match_events({"title": "Economists expect smaller rate cuts", "summary": "A survey of analysts says the Banco de la República could cut its rate next year."}) == [], "a forecast matched a central-bank decision"
+    assert insight_ml.match_events({"title": "El Banco de la República recortó su tasa a 9 %", "summary": ""}) == ["banrep_cut"], "a real cut stopped matching"
     _m = {"title": "t", "category": "Macro data", "region": "Colombia", "eventDate": "2026-12-08", "evidence": "B", "source": {"name": "x", "url": "https://a.co/x"}, "summary": "s",
           "actors": [{"name": "a", "ticker": "", "impact": "adverse", "reason": "r"}], "watch": [{"text": "w", "due": "", "status": "open", "kind": "observation", "note": "n"}] * 2, "unknowns": ["u", "v"], "tags": ["t"]}
     assert not validate(_m, "2026-12-09")["ok"], "a new story without meaning must be rejected"
