@@ -76,6 +76,7 @@ jobs:
           # uses at most half of the day's share. News drafts come first; the Pro analysis only uses what is left in a run.
           # spend.json on the drafts branch keeps the record.
           SP_MONTH_USD: '20'
+          SP_INSIGHTS: 'off'          # Pro analyses paused while Pro is not on sale (Martin, 14 Dec 2026); 'on' turns them back on
           SP_INSIGHT_BACKFILL: '2'    # live stories still without their Pro analysis get it automatically, 2 a run, after the new ones and inside the cap
           # The writer thinks briefly before writing (11 Dec test, 4 stories x 3 settings, editor review on each): "low" cost
           # US$0.026 a draft vs US$0.057 with the default and passed the editor as often; the default once ran out of room and broke its JSON.

@@ -27,6 +27,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           SP_MONTH_USD: '20'          # keep equal to news-drafts.yml
+          SP_INSIGHTS: 'off'          # Pro analyses paused while Pro is not on sale (Martin, 14 Dec 2026); 'on' turns them back on
           SP_INSIGHT_BACKFILL: '3'
         run: python3 tools/news_drafts.py d --insights-only
       - name: Save to the drafts branch
