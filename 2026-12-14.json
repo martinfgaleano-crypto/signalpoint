@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-14T15:58:40.010140+00:00",
+ "generatedAt": "2026-12-14T17:52:52.220423+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
-  "Federal Reserve": "1 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-14 15:30:00)",
-  "Portafolio": "10 (first date: 2026-12-14T10:33:04-05:00)",
-  "La República": "60 (first date: Mon, 14 Dec 2026 15:50:59 +0000)",
-  "Bloomberg Línea": "13 (first date: Mon, 14 Dec 2026 15:47:12 +0000)",
-  "Bloomberg Línea (economía)": "8 (first date: Mon, 14 Dec 2026 15:09:28 +0000)",
-  "Semana (economía)": "14 (first date: Mon, 14 Dec 2026 15:45:05 +0000)",
-  "El Colombiano (negocios)": "11 (first date: Mon, 14 Dec 2026 14:16:28 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-14 17:40:00)",
+  "Portafolio": "10 (first date: 2026-12-14T12:44:34-05:00)",
+  "La República": "60 (first date: Mon, 14 Dec 2026 17:52:23 +0000)",
+  "Bloomberg Línea": "12 (first date: Mon, 14 Dec 2026 16:03:02 +0000)",
+  "Bloomberg Línea (economía)": "9 (first date: Mon, 14 Dec 2026 16:28:19 +0000)",
+  "Semana (economía)": "15 (first date: Mon, 14 Dec 2026 16:58:49 +0000)",
+  "El Colombiano (negocios)": "13 (first date: Mon, 14 Dec 2026 15:35:21 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "3 (first date: Fri, 11 Dec 2026 14:00:00 -0500)",
+  "US Securities and Exchange Commission": "2 (first date: Mon, 14 Dec 2026 11:45:00 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "4 (first date: Mon, 14 Dec 2026 11:07:32 GMT)",
   "CNBC Finance": "5 (first date: Mon, 14 Dec 2026 14:35:08 GMT)",
   "NPR Business": "7 (first date: Sun, 13 Dec 2026 07:15:47 -0500)",
   "NPR Economy": "1 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
   "PBS NewsHour (economy)": "5 (first date: Sun, 13 Dec 2026 12:42:10 -0500)",
-  "CBS MoneyWatch": "11 (first date: Mon, 14 Dec 2026 10:36:44 -0500)",
-  "The Guardian (US business)": "3 (first date: Mon, 14 Dec 2026 11:00:21 GMT)"
+  "CBS MoneyWatch": "11 (first date: Mon, 14 Dec 2026 12:20:27 -0500)",
+  "The Guardian (US business)": "6 (first date: Mon, 14 Dec 2026 17:21:14 GMT)"
  },
  "briefs": [
   {
@@ -151,19 +151,19 @@
  ],
  "candidates": [
   {
-   "feed": "CNBC Finance",
+   "feed": "The Guardian (US business)",
    "grade": "B",
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "desc": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+   "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
+   "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "desc": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination. Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, levying allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time. Continue ",
    "date": "2026-12-14"
   },
   {
    "feed": "Portafolio",
    "grade": "B",
-   "title": "Ley de Rescate y tasa de interés pondrá a prueba al dólar: así podría reaccionar la divisa esta semana en Colombia",
-   "link": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-y-tasa-de-interes-pondra-a-prueba-al-dolar-asi-podria-reaccionar-la-divisa-esta-semana-en-colombia-508252",
-   "desc": "Entre el lunes 14 y el miércoles 16 de diciembre, el Congreso discutirá la Ley de Rescate.",
+   "title": "Esmeraldas colombianas enfrentan retos para crecer en 2027: altos costos, dólar y aranceles amenazan al sector",
+   "link": "https://www.portafolio.co/economia/crecimiento/esmeraldas-colombianas-enfrentan-retos-para-crecer-en-2027-altos-costos-dolar-y-aranceles-amenazan-al-sector-508272",
+   "desc": "Exportaciones suman US$136,5 millones a noviembre. Fedesmeraldas quiere recuperar el mercado estadounidense.",
    "date": "2026-12-14"
   },
   {
@@ -175,28 +175,28 @@
    "date": "2026-12-14"
   },
   {
-   "feed": "El Colombiano (negocios)",
+   "feed": "Semana (economía)",
    "grade": "B",
-   "title": "Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
-   "link": "https://www.elcolombiano.com/negocios/aumento-incremento-salario-minimo-2026-2027-colombia-AA44776053",
-   "desc": "La negociación del salario mínimo para 2027 entró en una etapa decisiva. Según fuentes consultadas por EL COLOMBIANO, empresarios, centrales obreras y Gobierno Nacional alcanzaron un preacuerdo para negociar dentro de un rango de incremento de entre 10% y 14%, pero todavía no existe un porcentaje definitivo. El entendimiento permitiría acercar las posiciones de los representantes de los trabajadores y los gremios empresariales, con el propósito de alcanzar un consenso en la mesa tripartita y evitar que el Gobierno tenga que establecer el aumento por decreto. Con ese rango, el salario mínimo bá",
+   "title": "Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados envían carta directa a MinTrabajo",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/sin-voz-en-mesa-de-negociacion-del-salario-minimo-2027-pensionados-de-fondos-privados-envian-carta-directa-a-mintrabajo/202607/",
+   "desc": "",
    "date": "2026-12-14"
   },
   {
    "feed": "Valora Analitik",
    "grade": "B",
-   "title": "Cierre de la inflación en Colombia estará condicionado por este factor: Es inevitable un nuevo repunte",
-   "link": "https://www.valoraanalitik.com/cierre-de-la-inflacion-en-colombia-estara-condicionado-por-este-factor-es-inevitable-un-nuevo-repunte/",
-   "desc": "El golpe por la inflación en Colombia lo sentirán los hogares hasta casi mediados del año entrante",
+   "title": "Impuesto al carbono: el mayor costo de la generación térmica pone presión sobre tarifas de energía y seguridad eléctrica de Colombia",
+   "link": "https://www.valoraanalitik.com/impuesto-al-carbono-presionaria-las-tarifas-de-energia-en-colombia/",
+   "desc": "La Ley de Rescate Económico busca triplicar el impuesto al carbono, lo que subiría entre 5 % y 6 % la luz en hogares y hasta 9 % para el sector industrial.",
    "date": "2026-12-14"
   },
   {
-   "feed": "Federal Reserve",
-   "grade": "A",
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "desc": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "date": "2026-12-11"
+   "feed": "CNBC Finance",
+   "grade": "B",
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "desc": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+   "date": "2026-12-14"
   },
   {
    "feed": "CBS MoneyWatch",
@@ -273,9 +273,9 @@
   {
    "feed": "Portafolio",
    "grade": "B",
-   "title": "Salario mínimo, Ley de Rescate y tasas de interés: qué está en juego y qué se definirá en esta semana clave",
-   "link": "https://www.portafolio.co/economia/finanzas/salario-minimo-ley-de-rescate-y-tasas-de-interes-que-esta-en-juego-y-que-se-definira-en-esta-semana-clave-508242",
-   "desc": "El 15, 16 y 18 de diciembre se marcaron como fechas clave para estas tres decisiones. Vea qué puede aplazarse.",
+   "title": "El Niño: eventual apagón sumaría 42 puntos básicos a la inflación y restaría 1 punto al crecimiento del PIB",
+   "link": "https://www.portafolio.co/economia/gobierno/el-nino-eventual-apagon-sumaria-42-puntos-basicos-a-la-inflacion-y-restaria-1-punto-al-crecimiento-del-pib-508261",
+   "desc": "El reporte usa como referencia el episodio de 1992-1993, cuando el sistema dejó de atender 6,8% de la demanda.",
    "date": "2026-12-14"
   },
   {
@@ -295,36 +295,30 @@
    "date": "2026-12-14"
   },
   {
-   "feed": "Semana (economía)",
-   "grade": "B",
-   "title": "Precio del dólar hoy en Colombia: así se mueve la divisa y cuánto pagan las casas de cambio",
-   "link": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-en-colombia-asi-se-mueve-la-divisa-y-cuanto-pagan-las-casas-de-cambio/202605/",
-   "desc": "",
-   "date": "2026-12-14"
-  },
-  {
    "feed": "Valora Analitik",
    "grade": "B",
    "title": "Fitch: Tasas de interés e inflación presionarán a los bancos colombianos en 2027; activos y liquidez seguirán estables",
    "link": "https://www.valoraanalitik.com/fitch-presion-bancos-colombianos-2027/",
    "desc": "Fitch espera que créditos comerciales impulsen una recuperación gradual; capacidad de pago de los hogares restringirá préstamos de consumo.",
    "date": "2026-12-14"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
+   "link": "https://www.elcolombiano.com/negocios/aumento-incremento-salario-minimo-2026-2027-colombia-AA44776053",
+   "desc": "La negociación del salario mínimo para 2027 entró en una etapa decisiva. Según fuentes consultadas por EL COLOMBIANO, empresarios, centrales obreras y Gobierno Nacional alcanzaron un preacuerdo para negociar dentro de un rango de incremento de entre 10% y 14%, pero todavía no existe un porcentaje definitivo. El entendimiento permitiría acercar las posiciones de los representantes de los trabajadores y los gremios empresariales, con el propósito de alcanzar un consenso en la mesa tripartita y evitar que el Gobierno tenga que establecer el aumento por decreto. Con ese rango, el salario mínimo bá",
+   "date": "2026-12-14"
   }
  ],
  "this_run": [
-  "CNBC Finance | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-  "Portafolio | Ley de Rescate y tasa de interés pondrá a prueba al dólar: así podría reaccionar la divisa",
+  "The Guardian (US business) | White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
+  "Portafolio | Esmeraldas colombianas enfrentan retos para crecer en 2027: altos costos, dólar y arancele",
   "La República | Oro cae por temor a un aumento de las tasas debido al alza de los precios del petróleo",
-  "El Colombiano (negocios) | Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
-  "Valora Analitik | Cierre de la inflación en Colombia estará condicionado por este factor: Es inevitable un n"
+  "Semana (economía) | Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados env",
+  "Valora Analitik | Impuesto al carbono: el mayor costo de la generación térmica pone presión sobre tarifas de"
  ],
  "duplicates_skipped": [
-  {
-   "title": "Dólar inicia la semana abajo del lunes anterior, tras jornadas de estabilidad alrededor de los $3.500: así cotiza",
-   "url": "https://www.portafolio.co/economia/finanzas/dolar-inicia-la-semana-abajo-del-lunes-anterior-tras-jornadas-de-estabilidad-alrededor-de-los-3-500-asi-cotiza-508237",
-   "duplicate_of": "Dólar abre al alza este 14 de diciembre y se mantiene por encima de los $3.500",
-   "why": "same distinctive figure"
-  },
   {
    "title": "Salario mínimo de 2027: este sería el poder adquisitivo real con un alza del 6,77 % frente a una del 16 %",
    "url": "https://www.semana.com/economia/macroeconomia/articulo/salario-minimo-2027-este-seria-el-poder-adquisitivo-real-con-un-alza-del-677-frente-a-una-del-16/202655/",
@@ -388,7 +382,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-14T15:58:40.851766+00:00",
+  "checkedAt": "2026-12-14T17:52:53.020780+00:00",
   "stories": 40,
   "with_analysis": 29,
   "missing": [
@@ -404,62 +398,7 @@
    "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
    "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
   ],
-  "removed": [
-   {
-    "id": "2026-12-13-colombian-economists-now-expect-smaller-interest",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
-    "why": [
-     "history study does not match the story"
-    ]
-   },
-   {
-    "id": "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
-    "why": [
-     "history study does not match the story"
-    ]
-   }
-  ],
+  "removed": [],
   "supabase_checked": true
  },
  "insight_checks": [],
@@ -489,7 +428,7 @@
    "run_usd": 0.0,
    "today_usd": 0.3068,
    "allow_today_usd": 1.1408,
-   "run_limit_usd": 0.7238,
+   "run_limit_usd": 1.1408,
    "month_usd": 2.0539,
    "month_cap_usd": 20.0
   },

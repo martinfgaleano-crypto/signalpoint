@@ -1,30 +1,6 @@
 {
  "open": [
   {
-   "event": "trm_up",
-   "asset": "colo",
-   "h": 5,
-   "dir": "down",
-   "share": 40,
-   "base": 52,
-   "n": 106,
-   "level": "suggestive",
-   "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
-   "date": "2026-12-07"
-  },
-  {
-   "event": "trm_up",
-   "asset": "colo",
-   "h": 5,
-   "dir": "down",
-   "share": 40,
-   "base": 52,
-   "n": 106,
-   "level": "suggestive",
-   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
-   "date": "2026-12-07"
-  },
-  {
    "event": "trm_down",
    "asset": "colo",
    "h": 5,
@@ -157,13 +133,43 @@
    "closedOn": "2026-11-30",
    "realized": 8.7,
    "held": true
+  },
+  {
+   "event": "trm_up",
+   "asset": "colo",
+   "h": 5,
+   "dir": "down",
+   "share": 40,
+   "base": 52,
+   "n": 106,
+   "level": "suggestive",
+   "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+   "date": "2026-12-07",
+   "closedOn": "2026-12-14",
+   "realized": 0.96,
+   "held": false
+  },
+  {
+   "event": "trm_up",
+   "asset": "colo",
+   "h": 5,
+   "dir": "down",
+   "share": 40,
+   "base": 52,
+   "n": 106,
+   "level": "suggestive",
+   "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+   "date": "2026-12-07",
+   "closedOn": "2026-12-14",
+   "realized": 0.96,
+   "held": false
   }
  ],
  "summary": {
-  "open": 8,
-  "closed": 4,
+  "open": 6,
+  "closed": 6,
   "held": 3,
-  "expected": 67,
+  "expected": 64,
   "updatedAt": "2026-12-14"
  }
 }

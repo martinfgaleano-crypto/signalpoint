@@ -4739,7 +4739,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-14T15:58:41.314551+00:00",
+ "updatedAt": "2026-12-14T17:52:53.368236+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5512,10 +5512,10 @@
   }
  },
  "track": {
-  "open": 8,
-  "closed": 4,
+  "open": 6,
+  "closed": 6,
   "held": 3,
-  "expected": 67,
+  "expected": 64,
   "updatedAt": "2026-12-14",
   "recent": [
    {
@@ -5561,6 +5561,28 @@
     "realized": 8.7,
     "held": true,
     "closedOn": "2026-11-30"
+   },
+   {
+    "id": "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
+    "event": "trm_up",
+    "asset": "colo",
+    "h": 5,
+    "dir": "down",
+    "share": 40,
+    "realized": 0.96,
+    "held": false,
+    "closedOn": "2026-12-14"
+   },
+   {
+    "id": "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
+    "event": "trm_up",
+    "asset": "colo",
+    "h": 5,
+    "dir": "down",
+    "share": 40,
+    "realized": 0.96,
+    "held": false,
+    "closedOn": "2026-12-14"
    }
   ]
  },
