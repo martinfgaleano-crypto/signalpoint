@@ -76,7 +76,17 @@ Deno.serve(async (req) => {
     const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to, subject: "[Prueba] " + m.subject, html: m.html }) });
     return new Response(JSON.stringify({ test: true, sent: r.ok ? 1 : 0, status: r.status }), { status: r.ok ? 200 : 502, headers: { "Content-Type": "application/json" } });
   }
-  const { data: subs } = await admin.from("digest_subs").select("*").eq("enabled", true).or(`last_sent.is.null,last_sent.lt.${today}`).limit(500);
+  // Readers: only those who turned it on AND accepted the privacy policy when they did (consent_version, Dec 14, 2026).
+  // Someone who turned it on before the consent box existed is not emailed until they turn it on again with the box.
+  const due = () => admin.from("digest_subs").select("*").eq("enabled", true).not("consent_version", "is", null).or(`last_sent.is.null,last_sent.lt.${today}`);
+  // ?mode=dry: counts only, nothing sent and nothing written. The reply has no addresses or ids (the GitHub log is public).
+  if (u.searchParams.get("mode") === "dry") {
+    const [{ count: send }, { count: noConsent }] = await Promise.all([
+      admin.from("digest_subs").select("user_id", { count: "exact", head: true }).eq("enabled", true).not("consent_version", "is", null).or(`last_sent.is.null,last_sent.lt.${today}`),
+      admin.from("digest_subs").select("user_id", { count: "exact", head: true }).eq("enabled", true).is("consent_version", null)]);
+    return new Response(JSON.stringify({ dry: true, would_send: send ?? 0, on_without_consent: noConsent ?? 0, sender_ready: !!(key && from) }), { headers: { "Content-Type": "application/json" } });
+  }
+  const { data: subs } = await due().limit(500);
   const out: unknown[] = [];
   for (const s of subs ?? []) {
     const unsub = await unsubUrl(s.user_id);

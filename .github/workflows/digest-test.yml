@@ -4,7 +4,7 @@
 name: Morning summary test (founder only)
 on:
   schedule:
-    - cron: "0 12 * * 1-5"   # 7:00 in Bogotá, Monday to Friday
+    - cron: "0 12 * * 1-5"   # 7:00 in Bogotá, Monday to Friday. Stops by itself once DIGEST_LIVE = 1 (the founder then gets the readers' email, if subscribed).
   workflow_dispatch:
 permissions: {}
 jobs:
@@ -16,6 +16,7 @@ jobs:
         env:
           DIGEST_SECRET: ${{ secrets.DIGEST_SECRET }}
         run: |
+          if [ "${{ vars.DIGEST_LIVE }}" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "Readers' summary is live: no separate test email."; exit 0; fi
           if [ -z "$DIGEST_SECRET" ]; then echo "DIGEST_SECRET is not set in GitHub secrets: nothing sent."; exit 0; fi
           code=$(curl -s -o out.json -w '%{http_code}' -X POST -H "x-digest-secret: $DIGEST_SECRET" \
             "https://nfygddhczgwdurwuzjya.supabase.co/functions/v1/digest?mode=test")
