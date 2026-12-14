@@ -223,6 +223,11 @@ def text_of(raw):
     return re.sub(r"\s+", " ", s).strip()
 import news_checks as NC
 LIFECYCLE = os.environ.get("SP_LIFECYCLE", "1") != "0"
+OPINION_URL = re.compile(r"/(analisis|opinion|columnistas?|columnas?|blogs?)/", re.I)
+OPINION_TXT = re.compile(r"columna de opini|opinion column|\bcolumnist|op-ed", re.I)
+def opinion_piece(c):
+    """An opinion column, by its address or its description (the robot publishes facts, not opinion)."""
+    return bool(OPINION_URL.search(c.get("link", "")) or OPINION_TXT.search(c.get("title", "") + " " + c.get("desc", "")))
 def items():
     out, log = [], {}
     try:   # BLS through its official API (its website, and so its RSS feed, refuses programs: HTTP 403)
@@ -395,6 +400,7 @@ def main():
     raw_cand = list(cand)
     def score(c): return len(PRIORITY.findall(c["title"] + " " + c["desc"]))
     cand = [c for c in cand if c["link"] not in seen and not SKIP.search(c["title"]) and (c["grade"] == "A" or score(c) >= 1)]
+    cand = [c for c in cand if not opinion_piece(c)]   # Panel 14 dic: a column under /analisis/ passed as news of the day
     cand.sort(key=lambda c: (not fresh(c), -min(pocket(c), 4), c["grade"], -score(c)))   # today's news first (Martin, 11 Dec: "no veo las noticias de hoy")   # what touches a household.s money first, then official before media
     cand = [c for c in cand if not ((c["feed"].startswith("US Securities") or c["feed"].startswith("US Energy")) and score(c) < 1)]   # EIA: national fuel and oil prices, not one state's market
     cand = [c for c in cand if c["feed"] not in LATAM_FEEDS or COLOMBIA_ANGLE.search(c["title"] + " " + c["desc"])]
@@ -989,6 +995,8 @@ def checks_selftest():
     assert h == [], "two stories a day per outlet at most"
     assert off_topic({"feed": "CNBC Economy", "title": "Peterson: Why this could be the last boring Fed meeting", "desc": ""}) and not off_topic({"feed": "Valora Analitik", "title": "Villar: el salario mínimo debe subir", "desc": ""}), "columns"
     assert SKIP.search("JPMorgan ve un 2027 difícil: los países y acciones que prefiere"), "buy-advice style"
+    assert opinion_piece({"link": "https://www.larepublica.co/analisis/juan-pablo-lievano-vegalara-2858000/la-eterna-discordia", "title": "La eterna discordia decembrina por el salario mínimo", "desc": ""}), "a column under /analisis/ is opinion"
+    assert not opinion_piece({"link": "https://www.larepublica.co/economia/inflacion-noviembre", "title": "La inflación subió a 6,62 %", "desc": ""}), "a news story is not opinion"
     q2 = [{"feed": "CNBC Economy"}, {"feed": "CNBC Finance"}, {"feed": "NPR Business"}]
     assert [c["feed"] for c in by_source(q2)] == ["NPR Business", "CNBC Economy", "CNBC Finance"], "outlets rotate"
     assert COLOMBIA_ANGLE.search("Dólar en Colombia sube") and not COLOMBIA_ANGLE.search("Dólar en Argentina: expertos advierten"), "latam filter"
