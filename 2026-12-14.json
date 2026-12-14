@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-14T17:52:52.220423+00:00",
+ "generatedAt": "2026-12-14T18:00:15.951063+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
   "Valora Analitik": "50 (first date: 2026-12-14 17:40:00)",
-  "Portafolio": "10 (first date: 2026-12-14T12:44:34-05:00)",
+  "Portafolio": "10 (first date: 2026-12-14T11:54:46-05:00)",
   "La República": "60 (first date: Mon, 14 Dec 2026 17:52:23 +0000)",
   "Bloomberg Línea": "12 (first date: Mon, 14 Dec 2026 16:03:02 +0000)",
-  "Bloomberg Línea (economía)": "9 (first date: Mon, 14 Dec 2026 16:28:19 +0000)",
-  "Semana (economía)": "15 (first date: Mon, 14 Dec 2026 16:58:49 +0000)",
+  "Bloomberg Línea (economía)": "9 (first date: Thu, 22 Oct 2026 10:00:00 +0000)",
+  "Semana (economía)": "16 (first date: Mon, 14 Dec 2026 17:51:36 +0000)",
   "El Colombiano (negocios)": "13 (first date: Mon, 14 Dec 2026 15:35:21 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
@@ -138,6 +138,621 @@
      "¿La informalidad seguirá cerca de 55 % tras el próximo aumento?"
     ]
    }
+  },
+  {
+   "id": "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "title": "White House holds closed-door hearing on removing Fed governor Lisa Cook",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+   },
+   "summary": "White House officials held a closed-door hearing on Monday on whether to move ahead with removing Fed governor Lisa Cook. In June, the US Supreme Court ruled her 2025 firing illegal because she was not given procedural protections. A White House letter said there is no active Justice Department criminal investigation into her, according to reports. Cook did not take part, and her lawyers cited concerns about fairness. Senator Elizabeth Warren called the hearing an attempt to intimidate Cook over her vote.",
+   "actors": [
+    {
+     "name": "Lisa Cook",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "She faces a renewed effort to remove her from the Fed board, despite the Supreme Court ruling."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Pressure on a governor over rate votes raises concerns about the central bank's independence, which economists say supports economic stability."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It keeps pursuing Cook's removal, but says there is no active criminal investigation and faces opposition in Congress."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the White House decide to move forward with Cook's removal after the hearing?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check White House statements and court filings from Cook's lawyers."
+    },
+    {
+     "text": "What will the Fed decide on rates at its next meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's published decision and votes."
+    }
+   ],
+   "unknowns": [
+    "Will the White House try to fire Cook again after the hearing?",
+    "Will courts get involved again if it does?",
+    "Is the Justice Department still involved in any way?"
+   ],
+   "tags": [
+    "Fed",
+    "Lisa Cook",
+    "Trump",
+    "Fed independence",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, political pressure that weakens the Fed's independence tends to raise doubts about inflation, which tends to push borrowing costs up.",
+      "why_es": "Si pasa, la presión política que debilite la independencia de la Fed suele generar dudas sobre la inflación, y eso tiende a encarecer los créditos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Casa Blanca hace una audiencia a puerta cerrada para sacar a Lisa Cook de la Fed",
+    "summary": "Funcionarios de la Casa Blanca hicieron el lunes una audiencia a puerta cerrada sobre si siguen adelante con la salida de Lisa Cook, gobernadora de la Fed. En junio, la Corte Suprema de EE. UU. dijo que su despido de 2025 fue ilegal porque no se le dieron garantías de procedimiento. Una carta de la Casa Blanca dice que no hay una investigación penal activa del Departamento de Justicia en su contra, según reportes. Cook no participó y sus abogados alegaron dudas sobre la imparcialidad. La senadora Elizabeth Warren dijo que la audiencia busca intimidar a Cook por su voto.",
+    "actors": [
+     {
+      "name": "Lisa Cook",
+      "reason": "Enfrenta un nuevo intento de sacarla de la junta de la Fed, pese al fallo de la Corte Suprema."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "La presión sobre una gobernadora por sus votos de tasas genera dudas sobre la independencia del banco central, que según economistas ayuda a la estabilidad económica."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "Sigue buscando sacar a Cook, pero dice que no hay investigación penal activa y enfrenta oposición en el Congreso."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿La Casa Blanca decidirá seguir adelante con la salida de Cook tras la audiencia?",
+      "note": "Revisar comunicados de la Casa Blanca y escritos de los abogados de Cook ante la justicia."
+     },
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas en su próxima reunión?",
+      "note": "Revisar la decisión y los votos publicados por la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿Intentará la Casa Blanca despedir otra vez a Cook tras la audiencia?",
+     "¿Intervendrán de nuevo los tribunales si lo hace?",
+     "¿Sigue involucrado el Departamento de Justicia de alguna forma?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "title": "Bancolombia: power rationing in 2027 could cut Colombia's growth by up to 1 point and add to inflation",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/gobierno/el-nino-eventual-apagon-sumaria-42-puntos-basicos-a-la-inflacion-y-restaria-1-punto-al-crecimiento-del-pib-508261"
+   },
+   "summary": "A Bancolombia analysis says that if Colombia had power rationing between February and May 2027 during El Niño, GDP growth in 2027 could be 0.2 to 1.0 percentage points lower. It says inflation could be 5 to 42 hundredths of a percentage point higher, mostly through electricity, gas and food prices. Tax revenue could fall by 0.8 to 3.3 trillion pesos. Bancolombia says this is not a forecast that rationing will happen. It used the 1992-1993 episode, when the system failed to supply 6.8% of demand, as its reference.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Bancolombia says higher electricity, gas and food prices would hit lower-income homes hardest."
+    },
+    {
+     "name": "Industry, trade and services",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Fewer working hours, halted processes and lost cold-chain inventory would cut output, according to the report."
+    },
+    {
+     "name": "Colombian public finances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher power subsidies and lower tax revenue would add pressure to the 2027 deficit."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Higher inflation could delay the start of its interest rate cuts, according to the report."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the CREG keeps the reliability mechanism that requires minimum thermal generation",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check CREG announcements and reservoir level reports."
+    },
+    {
+     "text": "What the government decides on energy policy to avoid rationing",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Ministry of Mines and Energy announcements."
+    },
+    {
+     "text": "What BanRep will decide at its next meeting on interest rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's statement after the meeting."
+    }
+   ],
+   "unknowns": [
+    "Will rationing happen at all, and for how long?",
+    "Which regions and users would be affected first?",
+    "How much would the government's measures reduce the impact?"
+   ],
+   "tags": [
+    "El Niño",
+    "Bancolombia",
+    "rationing",
+    "inflation",
+    "GDP",
+    "energy"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, rationing tends to raise electricity, gas and food costs, so prices keep rising faster.",
+      "why_es": "Si pasa, el racionamiento suele encarecer la energía, el gas y los alimentos, y los precios siguen subiendo más rápido."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos salariales",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, slower growth and fewer production hours tend to weigh on hiring and pay.",
+      "why_es": "Si pasa, un menor crecimiento y menos horas de producción suelen frenar la contratación y los salarios."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": 0,
+      "why_en": "If it happens, higher inflation tends to delay interest rate cuts, so loan rates stay high longer.",
+      "why_es": "Si pasa, una inflación más alta suele retrasar los recortes de tasas, y los créditos siguen caros por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Bancolombia: un racionamiento de energía en 2027 podría restar hasta 1 punto al crecimiento y subir la inflación",
+    "summary": "Un análisis de Bancolombia dice que, si Colombia tuviera racionamiento de energía entre febrero y mayo de 2027 por El Niño, el crecimiento del PIB de 2027 sería entre 0,2 y 1,0 puntos porcentuales menor. La inflación podría ser entre 5 y 42 centésimas de punto porcentual más alta, sobre todo por las tarifas de luz y gas y los alimentos. El recaudo de impuestos podría caer entre 0,8 y 3,3 billones de pesos. Bancolombia aclara que no pronostica que haya racionamiento. Tomó como referencia 1992 y 1993, cuando el sistema no pudo atender 6,8 % de la demanda.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Bancolombia dice que las mayores tarifas de luz y gas y los alimentos más caros golpearían más a los hogares de menores ingresos."
+     },
+     {
+      "name": "Industria, comercio y servicios",
+      "reason": "Según el informe, menos horas de trabajo, procesos detenidos y pérdida de inventarios en cadena de frío reducirían la producción."
+     },
+     {
+      "name": "Finanzas públicas de Colombia",
+      "reason": "Mayores subsidios de energía y menos recaudo de impuestos aumentarían la presión sobre el déficit de 2027."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Según el informe, una inflación más alta podría retrasar el inicio de los recortes de tasas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la CREG mantiene el mecanismo que exige un mínimo de generación térmica",
+      "note": "Revisar los anuncios de la CREG y los reportes del nivel de los embalses."
+     },
+     {
+      "text": "Qué decide el Gobierno en política energética para evitar el racionamiento",
+      "note": "Revisar los anuncios del Ministerio de Minas y Energía."
+     },
+     {
+      "text": "Qué decidirá BanRep sobre las tasas de interés en su próxima reunión",
+      "note": "Revisar el comunicado de BanRep tras la reunión."
+     }
+    ],
+    "unknowns": [
+     "¿Habrá racionamiento y por cuánto tiempo?",
+     "¿Qué regiones y usuarios serían los primeros afectados?",
+     "¿Cuánto reducirían el impacto las medidas del Gobierno?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-gold-fell-1-to-us-3-694-1-an-ounce-as-oil-rose-a",
+   "title": "Gold fell 1% to US$3,694.1 an ounce as oil rose and investors expected higher US rates",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/oro-cae-por-temor-a-un-aumento-de-las-tasas-debido-al-alza-de-los-precios-del-petroleo-4546151"
+   },
+   "summary": "Spot gold fell 1% to US$3,694.1 an ounce on Monday, and US February gold futures fell 0.9% to US$3,710.6. Oil rose from four-month lows after new Houthi attacks on Saudi Arabia, which fed fears of higher inflation. The Fed raised rates on Wednesday and pointed to more increases next year. According to CME's FedWatch tool, investors see an 83% chance of a rate rise in January. Higher rates make gold less attractive because it pays no interest, and the dollar near 21-month highs makes it costlier for foreign buyers.",
+   "actors": [
+    {
+     "name": "Gold investors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher expected rates and a strong dollar reduce gold's appeal, since it pays no interest."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Oil prices rose from four-month lows after the attacks on Saudi Arabia."
+    },
+    {
+     "name": "Silver, platinum and palladium holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Silver fell 2.2%, platinum 1.4% and palladium 2.9% the same day."
+    },
+    {
+     "name": "US dollar holders",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Expectations of higher rates pushed the dollar near 21-month highs."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement and the CME FedWatch probability."
+    },
+    {
+     "text": "Where will oil prices go as hostilities in the Middle East continue?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily oil price quotes."
+    },
+    {
+     "text": "Will gold stay below US$3,700 an ounce?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check spot gold quotes."
+    }
+   ],
+   "unknowns": [
+    "How long will the Middle East attacks keep oil prices up?",
+    "How much more will the Fed raise rates next year?",
+    "Will the dollar keep rising?"
+   ],
+   "tags": [
+    "gold",
+    "oil",
+    "Fed",
+    "dollar",
+    "interest rates",
+    "inflation"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If rate rises in the US continue, the dollar tends to strengthen against other currencies.",
+      "why_es": "Si las alzas de tasas en EE. UU. continúan, el dólar suele fortalecerse frente a otras monedas."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, borrowing tends to get more expensive.",
+      "why_es": "Cuando la Fed sube su tasa, endeudarse suele salir más caro."
+     }
+    ]
+   },
+   "es": {
+    "title": "El oro bajó 1 % a US$3.694,1 por onza al subir el petróleo y esperarse más alzas de tasas en EE. UU.",
+    "summary": "El oro al contado bajó 1 % el lunes, a US$3.694,1 por onza, y los futuros del oro en EE. UU. para febrero bajaron 0,9 %, a US$3.710,6. El petróleo subió desde mínimos de cuatro meses tras nuevos ataques hutíes contra Arabia Saudita, lo que avivó el temor a más inflación. La Fed subió sus tasas el miércoles y anunció nuevas alzas para el próximo año. Según la herramienta FedWatch de CME, los inversionistas ven una probabilidad de 83 % de otra alza en enero. Con tasas altas el oro pierde atractivo porque no paga intereses, y el dólar cerca de máximos de 21 meses lo encarece para compradores extranjeros.",
+    "actors": [
+     {
+      "name": "Inversionistas en oro",
+      "reason": "Las tasas altas esperadas y un dólar fuerte le quitan atractivo al oro, que no paga intereses."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "El crudo subió desde mínimos de cuatro meses tras los ataques contra Arabia Saudita."
+     },
+     {
+      "name": "Tenedores de plata, platino y paladio",
+      "reason": "Ese día la plata bajó 2,2 %, el platino 1,4 % y el paladio 2,9 %."
+     },
+     {
+      "name": "Quienes tienen dólares",
+      "reason": "La expectativa de tasas más altas llevó el dólar cerca de máximos de 21 meses."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de enero?",
+      "note": "Revisar el anuncio de la Fed y la probabilidad de FedWatch de CME."
+     },
+     {
+      "text": "¿Hacia dónde irá el precio del petróleo mientras sigan las hostilidades en Oriente Medio?",
+      "note": "Revisar las cotizaciones diarias del crudo."
+     },
+     {
+      "text": "¿Se mantendrá el oro por debajo de US$3.700 por onza?",
+      "note": "Revisar las cotizaciones del oro al contado."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto durarán los ataques en Oriente Medio y su efecto en el petróleo?",
+     "¿Cuánto más subirá la Fed sus tasas el próximo año?",
+     "¿Seguirá subiendo el dólar?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "title": "The dollar opened Monday at 3,510 pesos, 3 pesos above the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-inicia-la-semana-al-alza-a-la-espera-de-la-definicion-del-salario-minimo/202612/"
+   },
+   "summary": "The dollar opened on Monday, December 14, at 3,510 pesos. That is 3 pesos above the official rate for the day, 3,507 pesos, set by the Superfinanciera (the financial regulator). In early trading it ranged from 3,500 to 3,512 pesos, with an average of 3,508 pesos. Abroad, the dollar index, which compares the US dollar with six other currencies, fell 0.18% to 70.905 points.",
+   "actors": [
+    {
+     "name": "Importers and buyers of imported goods",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "According to Semana, a higher dollar can raise the cost of some imported products."
+    },
+    {
+     "name": "People and companies with payments in dollars",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Semana says a falling dollar favors them, so a rising one tends to work against them."
+    },
+    {
+     "name": "Colombian economy and oil exports",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Semana says oil prices matter for the country's external accounts and may shape the dollar's direction."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar closes in pesos in the coming days versus the 3,507 peso official rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily official rate published by the Superfinanciera."
+    },
+    {
+     "text": "Signals from the Fed on US interest rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Fed statements and the dollar index."
+    }
+   ],
+   "unknowns": [
+    "Where the dollar will close the day",
+    "How oil prices will move",
+    "What the Fed will decide on its next meeting"
+   ],
+   "tags": [
+    "dollar",
+    "pesos",
+    "exchange rate",
+    "Colombia",
+    "oil"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A higher dollar tends to hurt whoever pays in dollars and help whoever receives them.",
+      "why_es": "Un dólar más alto suele perjudicar a quien paga en dólares y favorecer a quien recibe dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A pricier dollar tends to make imported goods cost more in pesos.",
+      "why_es": "Un dólar más caro suele encarecer en pesos los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió el lunes en 3.510 pesos, 3 pesos por encima de la tasa oficial",
+    "summary": "El dólar abrió este lunes 14 de diciembre en 3.510 pesos. Eso son 3 pesos más que la tasa oficial del día, 3.507 pesos, fijada por la Superfinanciera. En las primeras horas se movió entre 3.500 y 3.512 pesos, con promedio de 3.508 pesos. A nivel global, el índice del dólar, que compara la moneda estadounidense con seis monedas más, bajó 0,18 % hasta 70,905 puntos.",
+    "actors": [
+     {
+      "name": "Importadores y compradores de productos importados",
+      "reason": "Según Semana, un dólar más alto puede encarecer algunos productos importados."
+     },
+     {
+      "name": "Personas y empresas con pagos en dólares",
+      "reason": "Semana indica que un dólar a la baja las favorece, así que uno al alza tiende a perjudicarlas."
+     },
+     {
+      "name": "Economía colombiana y exportaciones de petróleo",
+      "reason": "Semana señala que el petróleo pesa en las cuentas externas del país y puede definir el rumbo del dólar."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde cierra el dólar en pesos en los próximos días frente a la tasa oficial de 3.507 pesos",
+      "note": "Revisar la tasa diaria publicada por la Superfinanciera."
+     },
+     {
+      "text": "Señales de la Fed sobre las tasas de interés en Estados Unidos",
+      "note": "Revisar comunicados de la Fed y el índice del dólar."
+     }
+    ],
+    "unknowns": [
+     "Dónde cerrará el dólar el día",
+     "Cómo se moverá el precio del petróleo",
+     "Qué decidirá la Fed en su próxima reunión"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-colombia-s-2027-minimum-wage-talks-reach-a-10-to",
+   "title": "Colombia's 2027 minimum wage talks reach a 10% to 14% raise range, no final figure yet",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/aumento-incremento-salario-minimo-2026-2027-colombia-AA44776053"
+   },
+   "summary": "According to sources cited by El Colombiano, business groups, unions and the government agreed to negotiate within a 10% to 14% raise range for the 2027 minimum wage. No final percentage exists yet. The monthly wage would go from 1,750,905 pesos to between about 1,925,996 and 1,996,032 pesos, not counting the transport allowance. The article gives 1,926,996 pesos for the 10% case, but 10% of 1,750,905 is 175,091, which gives 1,925,996. Unions had asked for 16% and business groups proposed 6.77%. Annual inflation was 6.62% in November.",
+   "actors": [
+    {
+     "name": "Minimum-wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A raise of 10% to 14% would add between 175,091 and 245,127 pesos a month to their base pay."
+    },
+    {
+     "name": "Colombian employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The source says business owners worry that a high raise would increase their operating costs."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A deal at the table would spare it from setting the raise by decree, which it can only do after the legal steps fail."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the three sides announce an agreed percentage by December 15?",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check announcements from the Ministry of Labor and the tripartite table."
+    },
+    {
+     "text": "If there is no deal, what will the government set by decree?",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "December 30 is the latest date for a decree; check the official decree and its stated reasons."
+    }
+   ],
+   "unknowns": [
+    "What final percentage will be agreed?",
+    "Will unions and business groups both sign the deal?",
+    "How much will employers' costs rise?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "2027",
+    "unions",
+    "inflation",
+    "labor"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay for minimum-wage earners",
+      "es": "Pago de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for people who earn it and often sets a reference for other wages.",
+      "why_es": "Un salario mínimo más alto suele subir el pago de quienes lo ganan y sirve de referencia para otros salarios."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a large raise tends to push business costs up, and some firms pass them on to prices.",
+      "why_es": "Si pasa, un alza grande suele subir los costos de las empresas, y algunas los trasladan a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Salario mínimo 2027 en Colombia: la negociación va entre 10 % y 14 % de aumento, sin cifra final",
+    "summary": "Según fuentes consultadas por El Colombiano, empresarios, centrales obreras y Gobierno acordaron negociar dentro de un rango de aumento de 10 % a 14 % para el salario mínimo de 2027. Todavía no hay un porcentaje definitivo. El salario mensual pasaría de $1.750.905 a entre unos $1.925.996 y $1.996.032, sin el auxilio de transporte. El artículo da $1.926.996 para el caso de 10 %, pero el 10 % de $1.750.905 es $175.091, lo que da $1.925.996. Los sindicatos pedían 16 % y los gremios proponían 6,77 %. La inflación anual fue de 6,62 % en noviembre.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "Un aumento de 10 % a 14 % sumaría entre $175.091 y $245.127 al mes a su salario básico."
+     },
+     {
+      "name": "Empresarios colombianos",
+      "reason": "La fuente dice que les preocupa que un alza alta aumente sus gastos de operación."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Un acuerdo en la mesa evitaría que tenga que fijar el aumento por decreto, algo que solo puede hacer si fallan los pasos legales."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Anunciarán las tres partes un porcentaje acordado antes del 15 de diciembre?",
+      "note": "Revisar los anuncios del Ministerio de Trabajo y de la mesa tripartita."
+     },
+     {
+      "text": "Si no hay acuerdo, ¿qué porcentaje fijará el Gobierno por decreto?",
+      "note": "El 30 de diciembre es la fecha límite para el decreto; revisar el decreto y sus razones."
+     }
+    ],
+    "unknowns": [
+     "¿Qué porcentaje final se acordará?",
+     "¿Firmarán el acuerdo tanto los sindicatos como los gremios?",
+     "¿Cuánto subirán los costos de las empresas?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -149,174 +764,64 @@
    ]
   }
  ],
- "candidates": [
-  {
-   "feed": "The Guardian (US business)",
-   "grade": "B",
-   "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-   "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "desc": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination. Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, levying allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal because the president did not offer her “procedural protections” at the time. Continue ",
-   "date": "2026-12-14"
+ "candidates": {
+  "from_feeds": 213,
+  "after_filter": 67,
+  "sample": [
+   "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
+   "El Niño: eventual apagón sumaría 42 puntos básicos a la inflación y restaría 1 punto al cr",
+   "Oro cae por temor a un aumento de las tasas debido al alza de los precios del petróleo",
+   "Dólar más caro: la moneda inicia la semana al alza a la espera de la definición del salari",
+   "Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
+   "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+   "Fed's Warsh may not be able to avoid the Cook case much longer"
+  ],
+  "dropped": {
+   "seen": 5,
+   "skip": 7,
+   "no_topic": 121,
+   "duplicate": 1
   },
-  {
-   "feed": "Portafolio",
-   "grade": "B",
-   "title": "Esmeraldas colombianas enfrentan retos para crecer en 2027: altos costos, dólar y aranceles amenazan al sector",
-   "link": "https://www.portafolio.co/economia/crecimiento/esmeraldas-colombianas-enfrentan-retos-para-crecer-en-2027-altos-costos-dolar-y-aranceles-amenazan-al-sector-508272",
-   "desc": "Exportaciones suman US$136,5 millones a noviembre. Fedesmeraldas quiere recuperar el mercado estadounidense.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "La República",
-   "grade": "B",
-   "title": "Oro cae por temor a un aumento de las tasas debido al alza de los precios del petróleo",
-   "link": "https://www.larepublica.co/finanzas/oro-cae-por-temor-a-un-aumento-de-las-tasas-debido-al-alza-de-los-precios-del-petroleo-4546151",
-   "desc": "El oro al contado bajó 1%, a US$3.694,1 por onza, los futuros del oro en Estados Unidos para entrega en febrero, restaban 0,9% a US$3.710",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "Semana (economía)",
-   "grade": "B",
-   "title": "Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados envían carta directa a MinTrabajo",
-   "link": "https://www.semana.com/economia/macroeconomia/articulo/sin-voz-en-mesa-de-negociacion-del-salario-minimo-2027-pensionados-de-fondos-privados-envian-carta-directa-a-mintrabajo/202607/",
-   "desc": "",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "Valora Analitik",
-   "grade": "B",
-   "title": "Impuesto al carbono: el mayor costo de la generación térmica pone presión sobre tarifas de energía y seguridad eléctrica de Colombia",
-   "link": "https://www.valoraanalitik.com/impuesto-al-carbono-presionaria-las-tarifas-de-energia-en-colombia/",
-   "desc": "La Ley de Rescate Económico busca triplicar el impuesto al carbono, lo que subiría entre 5 % y 6 % la luz en hogares y hasta 9 % para el sector industrial.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CNBC Finance",
-   "grade": "B",
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "desc": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CBS MoneyWatch",
-   "grade": "B",
-   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-   "link": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/",
-   "desc": "The Fed is signaling that policymakers won't come to the stock market's rescue, according to Wall Street analysts. That's rattling investors.",
-   "date": "2026-12-11"
-  },
-  {
-   "feed": "Semana (economía)",
-   "grade": "B",
-   "title": "Dólar más caro: la moneda inicia la semana al alza a la espera de la definición del salario mínimo",
-   "link": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-inicia-la-semana-al-alza-a-la-espera-de-la-definicion-del-salario-minimo/202612/",
-   "desc": "",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CNBC Economy",
-   "grade": "B",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "desc": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "Valora Analitik",
-   "grade": "B",
-   "title": "Morgan Stanley prevé dólar al alza en Colombia; ve importante oportunidad en tasas de interés",
-   "link": "https://www.valoraanalitik.com/morgan-stanley-preve-dolar-al-alza-en-colombia-ve-importante-oportunidad-en-tasas-de-interes/",
-   "desc": "El banco espera que el peso se debilite de forma gradual, a medida que el Banco de la República empiece a recortar tasas.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CBS MoneyWatch",
-   "grade": "B",
-   "title": "5 reasons investors are freaking out about AI and fleeing stocks",
-   "link": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
-   "desc": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
-   "date": "2026-12-11"
-  },
-  {
-   "feed": "El Colombiano (negocios)",
-   "grade": "B",
-   "title": "Dólar abre al alza este 14 de diciembre y se mantiene por encima de los $3.500",
-   "link": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-cotizacion-precio-trm-FP44782106",
-   "desc": "El dólar comenzó la jornada de este lunes en Colombia con una cotización promedio de $3.510, lo que representa un incremento de $2,93 frente a la Tasa Representativa del Mercado (TRM) , establecida en $3.507,07. Durante la apertura, la divisa registró un precio máximo de $3.510 y un mínimo del mismo valor. Hasta ese momento se habían realizado dos transacciones por un monto total de US$750.000. El comportamiento del mercado cambiario colombiano se produce en medio de un fortalecimiento internacional del dólar, que cotiza cerca de sus niveles más altos en 21 meses y mantiene a otras monedas baj",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CNBC Finance",
-   "grade": "B",
-   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "desc": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-   "date": "2026-12-11"
-  },
-  {
-   "feed": "Bloomberg Línea (economía)",
-   "grade": "B",
-   "title": "Los colombianos pierden apetito por endeudarse en medio del alza de las tasas de interés",
-   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/los-colombianos-pierden-apetito-por-endeudarse-en-medio-del-alza-de-las-tasas-de-interes/",
-   "desc": "Davivienda advierte que la disposición de los consumidores a adquirir nuevas obligaciones financieras cayó a su nivel más bajo desde julio de 2024, mientras que la confianza en la economía colombiana volvió a terreno negativo.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CNBC Economy",
-   "grade": "B",
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "desc": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-   "date": "2026-12-11"
-  },
-  {
-   "feed": "Portafolio",
-   "grade": "B",
-   "title": "El Niño: eventual apagón sumaría 42 puntos básicos a la inflación y restaría 1 punto al crecimiento del PIB",
-   "link": "https://www.portafolio.co/economia/gobierno/el-nino-eventual-apagon-sumaria-42-puntos-basicos-a-la-inflacion-y-restaria-1-punto-al-crecimiento-del-pib-508261",
-   "desc": "El reporte usa como referencia el episodio de 1992-1993, cuando el sistema dejó de atender 6,8% de la demanda.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CNBC Finance",
-   "grade": "B",
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "desc": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-   "date": "2026-12-12"
-  },
-  {
-   "feed": "La República",
-   "grade": "B",
-   "title": "El dólar cotiza $8,27 a la baja, el mercado espera las decisiones de los bancos centrales",
-   "link": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-14-de-diciembre-4546203",
-   "desc": "Los futuros del crudo brent LCOc1 subieron US$62, o 0,7%, a US$85,39 por barril. El crudo estadounidense WTI ganó US$62 centavos",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "Valora Analitik",
-   "grade": "B",
-   "title": "Fitch: Tasas de interés e inflación presionarán a los bancos colombianos en 2027; activos y liquidez seguirán estables",
-   "link": "https://www.valoraanalitik.com/fitch-presion-bancos-colombianos-2027/",
-   "desc": "Fitch espera que créditos comerciales impulsen una recuperación gradual; capacidad de pago de los hogares restringirá préstamos de consumo.",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "El Colombiano (negocios)",
-   "grade": "B",
-   "title": "Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
-   "link": "https://www.elcolombiano.com/negocios/aumento-incremento-salario-minimo-2026-2027-colombia-AA44776053",
-   "desc": "La negociación del salario mínimo para 2027 entró en una etapa decisiva. Según fuentes consultadas por EL COLOMBIANO, empresarios, centrales obreras y Gobierno Nacional alcanzaron un preacuerdo para negociar dentro de un rango de incremento de entre 10% y 14%, pero todavía no existe un porcentaje definitivo. El entendimiento permitiría acercar las posiciones de los representantes de los trabajadores y los gremios empresariales, con el propósito de alcanzar un consenso en la mesa tripartita y evitar que el Gobierno tenga que establecer el aumento por decreto. Con ese rango, el salario mínimo bá",
-   "date": "2026-12-14"
-  }
- ],
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    0,
+    "Un magnate minero está detrás del Mamelodi Sundowns, el club africano "
+   ],
+   [
+    "B",
+    3,
+    "Colombianos podrán invertir en acciones de Estados Unidos desde su cel"
+   ],
+   [
+    "B",
+    0,
+    "Alex José Saltarín es el nuevo gerente del aeropuerto Ernesto Cortisso"
+   ],
+   [
+    "B",
+    2,
+    "Impuesto al carbono: el mayor costo de la generación térmica pone pres"
+   ]
+  ]
+ },
  "this_run": [
   "The Guardian (US business) | White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-  "Portafolio | Esmeraldas colombianas enfrentan retos para crecer en 2027: altos costos, dólar y arancele",
+  "Portafolio | El Niño: eventual apagón sumaría 42 puntos básicos a la inflación y restaría 1 punto al cr",
   "La República | Oro cae por temor a un aumento de las tasas debido al alza de los precios del petróleo",
-  "Semana (economía) | Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados env",
-  "Valora Analitik | Impuesto al carbono: el mayor costo de la generación térmica pone presión sobre tarifas de"
+  "Semana (economía) | Dólar más caro: la moneda inicia la semana al alza a la espera de la definición del salari",
+  "El Colombiano (negocios) | Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe"
  ],
  "duplicates_skipped": [
   {
@@ -326,7 +831,6 @@
    "why": "same distinctive figure"
   }
  ],
- "note": "ANTHROPIC_API_KEY is not set: candidates listed, no drafts written.",
  "audit": [
   {
    "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -374,6 +878,148 @@
     "numbers_missing": []
    },
    "publishedAt": "2026-12-14T11:31:57.468127+00:00"
+  },
+  {
+   "id": "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "title": "White House holds closed-door hearing on removing Fed governor Lisa Cook",
+   "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The Federal Reserve actor's reason says 'pressure on a governor over rate votes' as if it were fact. In the source, the link to her vote is Senator Warren's claim. Better: 'Pressure that critics link to rate votes…'.",
+     "The Spanish title 'audiencia … para sacar a Lisa Cook' suggests the hearing's purpose is to remove her. The English and the source say it is a hearing on whether to move forward with removal. Better: 'audiencia sobre si sacar a Lisa Cook'.",
+     "The summary never explains that the Fed is the US central bank, which sets interest rates. A short gloss would help readers with no finance background.",
+     "Cook's lawyers also cited the Justice Department's participation, not only fairness. The omission is acceptable but slightly incomplete."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-14T18:03:08.242182+00:00"
+  },
+  {
+   "id": "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "title": "Bancolombia: power rationing in 2027 could cut Colombia's growth by up to 1 point and add to inflation",
+   "url": "https://www.portafolio.co/economia/gobierno/el-nino-eventual-apagon-sumaria-42-puntos-basicos-a-la-inflacion-y-restaria-1-punto-al-crecimiento-del-pib-508261",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The title says 'up to 1 point' without 'percentage point'. The summary clarifies it, but 'percentage point' in the title would be clearer.",
+     "The Spanish summary says growth 'sería' (would be) 0.2 to 1.0 points lower, while the English says 'could be'. 'Podría ser' would match the English and the conditional tone of the source.",
+     "The 'Loan and card rates' move is marked dir 0 / good 0, but its explanation says rates would stay high longer than they otherwise would. That is unfavorable for borrowing households, so the neutral 'good' sign is debatable. It is internally consistent as 'no change', though.",
+     "BanRep's 'mixed' impact label is vague. The source only says higher inflation could delay its rate cuts, which is a constraint rather than a mixed effect on the institution."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "meaning.moves 'How fast prices rise' has dir -1. The source says rationing would add 5 to 42 basis points to 2027 inflation, and the draft's own why_en/why_es says prices 'keep rising faster'. Inflation goes up, so dir should be +1; good -1 is correct."
+     ],
+     "minor": [
+      "Title says 'up to 1 point' without 'percentage'. The summary clarifies '0.2 to 1.0 percentage points', but 'up to 1 percentage point' in the title would be clearer.",
+      "'Loan and card rates' uses dir 0 / good 0. Delayed BanRep cuts keep rates higher than they would otherwise be, which is unfavorable for borrowers, so good -1 (and dir +1 versus the no-rationing case) would describe the tendency more precisely.",
+      "Spanish summary says growth 'sería' 0.2 to 1.0 points lower, while the English says 'could be'. 'Podría ser' would match the hypothetical framing better."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-14T18:03:08.243015+00:00"
+  },
+  {
+   "id": "2026-12-14-gold-fell-1-to-us-3-694-1-an-ounce-as-oil-rose-a",
+   "title": "Gold fell 1% to US$3,694.1 an ounce as oil rose and investors expected higher US rates",
+   "url": "https://www.larepublica.co/finanzas/oro-cae-por-temor-a-un-aumento-de-las-tasas-debido-al-alza-de-los-precios-del-petroleo-4546151",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The summary uses unexplained finance jargon that would confuse a reader with no finance training: 'spot gold' (EN) / 'oro al contado' (ES), 'February gold futures' / 'futuros del oro para febrero', and 'CME's FedWatch tool' / 'herramienta FedWatch de CME' are never explained. 'Fed' is also never introduced as the US central bank (Federal Reserve)."
+    ],
+    "minor": [
+     "The 'Loan and card rates' move does not say it refers to US borrowing costs. For a Colombian reader, local loan and card rates are set mainly by Banco de la República, so the why could say the Fed's rises can indirectly push up borrowing costs elsewhere.",
+     "The 'Will gold stay below US$3,700 an ounce?' watch item picks a threshold of the draft's own choosing; it is not referenced in the source."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "title": "The dollar opened Monday at 3,510 pesos, 3 pesos above the official rate",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-inicia-la-semana-al-alza-a-la-espera-de-la-definicion-del-salario-minimo/202612/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "Actor 'People and companies with payments in dollars' is marked 'mixed', but its own reason (a rising dollar tends to work against them) points to 'adverse'. The source only says a falling dollar favors them, so 'adverse' fits better than 'mixed'.",
+     "The dollar index level of 70.905 points (source: '70,905 unidades') is unusually low for that index. It is faithfully taken from the source, but worth double-checking upstream.",
+     "Unknowns wording: 'decide on its next meeting' should read 'decide at its next meeting'.",
+     "Category 'Macro data' could arguably be 'Currency' or 'Markets' for a daily exchange-rate brief."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-14T18:03:08.243883+00:00"
+  },
+  {
+   "id": "2026-12-14-colombia-s-2027-minimum-wage-talks-reach-a-10-to",
+   "title": "Colombia's 2027 minimum wage talks reach a 10% to 14% raise range, no final figure yet",
+   "url": "https://www.elcolombiano.com/negocios/aumento-incremento-salario-minimo-2026-2027-colombia-AA44776053",
+   "gate": "pass",
+   "numbers_missing": [
+    "1,925,996",
+    "1.925.996"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The source gives $1.926.996 for the 10% case. The draft openly corrects this to $1.925.996, and the arithmetic is right (1,750,905 × 1.10 ≈ 1,925,996). The correction sentence is a little technical for a general reader and could be shortened.",
+     "The Colombian government's 'mixed' impact is only loosely backed. The reason given (avoiding a decree) describes a benefit, not a mix of upsides and downsides. Consider rewording the reason or the label.",
+     "The first watch item says 'by December 15' in English but 'antes del 15 de diciembre' in Spanish. The source uses 'antes del 15', so the English could match it more closely.",
+     "The summary says 'agreed to negotiate', while the source calls it a 'preacuerdo' (pre-agreement). The wording is acceptable but could say 'reached a pre-agreement'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "The 10% figure is wrong. The draft copies the source's 1,926,996 pesos, but 1,750,905 + 10% (175,091) = 1,925,996 pesos. The summary and the workers' actor reason in both languages now give inconsistent numbers (base + 175,091 ≠ 1,926,996). Correct it to 1,925,996 or flag the discrepancy. The 14% figure (1,996,032) checks out.",
+      "The 'meaning' move 'Jobs and raises' / 'Empleo y salarios' (dir 1, good 1) implies jobs go up. Standard textbook economics says a minimum wage raise above market levels tends to reduce formal employment or raise informality, not increase jobs. The 'why' text only supports higher pay, so the label should be limited to wages (e.g. 'Pay for minimum-wage earners')."
+     ],
+     "minor": [
+      "The government's impact is 'mixed', but the reason given only describes a benefit (avoiding a decree). Either explain the downside or change the impact.",
+      "Watch item 1 says 'by December 15' in English but 'antes del 15 de diciembre' in Spanish. These differ slightly: one includes the 15th and the other does not. Align them; the source calls Dec 15 the first deadline.",
+      "The summary could say 'Annual inflation was 6.62% in November 2026' to make the year explicit."
+     ]
+    },
+    "numbers_missing": []
+   }
   }
  ],
  "lifecycle": {
@@ -382,10 +1028,13 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-14T17:52:53.020780+00:00",
+  "checkedAt": "2026-12-14T18:03:08.950425+00:00",
   "stories": 40,
-  "with_analysis": 29,
+  "with_analysis": 26,
   "missing": [
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
    "2026-12-13-colombian-economists-now-expect-smaller-interest",
    "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
    "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
@@ -404,8 +1053,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 0,
-   "review": 0
+   "draft": 7,
+   "review": 7
   },
   "limits": {
    "draft": 30,
@@ -413,23 +1062,23 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 0,
+  "fixes": 2,
   "tokens": {
    "draft": {
-    "in": 0,
-    "out": 0
+    "in": 41681,
+    "out": 13126
    },
    "review": {
-    "in": 0,
-    "out": 0
+    "in": 36316,
+    "out": 9320
    }
   },
   "money": {
-   "run_usd": 0.0,
-   "today_usd": 0.3068,
+   "run_usd": 0.5463,
+   "today_usd": 0.8531,
    "allow_today_usd": 1.1408,
    "run_limit_usd": 1.1408,
-   "month_usd": 2.0539,
+   "month_usd": 2.6002,
    "month_cap_usd": 20.0
   },
   "hit": []

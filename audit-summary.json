@@ -567,8 +567,11 @@
     }
    ],
    "insight_status": {
-    "with_analysis": 29,
+    "with_analysis": 26,
     "missing": [
+     "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+     "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+     "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
      "2026-12-13-colombian-economists-now-expect-smaller-interest",
      "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
      "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
@@ -583,16 +586,16 @@
     ],
     "removed": []
    },
-   "drafted": 1,
+   "drafted": 6,
    "rejected_by_gate": 1,
-   "held_by_review": 0,
-   "published": 1,
+   "held_by_review": 2,
+   "published": 4,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 1,
+   "fixed_then_published": 2,
    "last_run": {
     "calls": {
-     "draft": 0,
-     "review": 0
+     "draft": 7,
+     "review": 7
     },
     "limits": {
      "draft": 30,
@@ -600,28 +603,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 0,
+    "fixes": 2,
     "tokens": {
      "draft": {
-      "in": 0,
-      "out": 0
+      "in": 41681,
+      "out": 13126
      },
      "review": {
-      "in": 0,
-      "out": 0
+      "in": 36316,
+      "out": 9320
      }
     },
     "money": {
-     "run_usd": 0.0,
-     "today_usd": 0.3068,
+     "run_usd": 0.5463,
+     "today_usd": 0.8531,
      "allow_today_usd": 1.1408,
      "run_limit_usd": 1.1408,
-     "month_usd": 2.0539,
+     "month_usd": 2.6002,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 4
+   "short_of_min": 1
   }
  }
 }

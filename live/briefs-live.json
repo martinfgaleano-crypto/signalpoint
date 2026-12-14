@@ -1,6 +1,370 @@
 {
  "briefs": [
   {
+   "id": "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "title": "The dollar opened Monday at 3,510 pesos, 3 pesos above the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-caro-la-moneda-inicia-la-semana-al-alza-a-la-espera-de-la-definicion-del-salario-minimo/202612/"
+   },
+   "summary": "The dollar opened on Monday, December 14, at 3,510 pesos. That is 3 pesos above the official rate for the day, 3,507 pesos, set by the Superfinanciera (the financial regulator). In early trading it ranged from 3,500 to 3,512 pesos, with an average of 3,508 pesos. Abroad, the dollar index, which compares the US dollar with six other currencies, fell 0.18% to 70.905 points.",
+   "actors": [
+    {
+     "name": "Importers and buyers of imported goods",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "According to Semana, a higher dollar can raise the cost of some imported products."
+    },
+    {
+     "name": "People and companies with payments in dollars",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Semana says a falling dollar favors them, so a rising one tends to work against them."
+    },
+    {
+     "name": "Colombian economy and oil exports",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Semana says oil prices matter for the country's external accounts and may shape the dollar's direction."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar closes in pesos in the coming days versus the 3,507 peso official rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily official rate published by the Superfinanciera."
+    },
+    {
+     "text": "Signals from the Fed on US interest rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Fed statements and the dollar index."
+    }
+   ],
+   "unknowns": [
+    "Where the dollar will close the day",
+    "How oil prices will move",
+    "What the Fed will decide on its next meeting"
+   ],
+   "tags": [
+    "dollar",
+    "pesos",
+    "exchange rate",
+    "Colombia",
+    "oil"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A higher dollar tends to hurt whoever pays in dollars and help whoever receives them.",
+      "why_es": "Un dólar más alto suele perjudicar a quien paga en dólares y favorecer a quien recibe dólares."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A pricier dollar tends to make imported goods cost more in pesos.",
+      "why_es": "Un dólar más caro suele encarecer en pesos los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió el lunes en 3.510 pesos, 3 pesos por encima de la tasa oficial",
+    "summary": "El dólar abrió este lunes 14 de diciembre en 3.510 pesos. Eso son 3 pesos más que la tasa oficial del día, 3.507 pesos, fijada por la Superfinanciera. En las primeras horas se movió entre 3.500 y 3.512 pesos, con promedio de 3.508 pesos. A nivel global, el índice del dólar, que compara la moneda estadounidense con seis monedas más, bajó 0,18 % hasta 70,905 puntos.",
+    "actors": [
+     {
+      "name": "Importadores y compradores de productos importados",
+      "reason": "Según Semana, un dólar más alto puede encarecer algunos productos importados."
+     },
+     {
+      "name": "Personas y empresas con pagos en dólares",
+      "reason": "Semana indica que un dólar a la baja las favorece, así que uno al alza tiende a perjudicarlas."
+     },
+     {
+      "name": "Economía colombiana y exportaciones de petróleo",
+      "reason": "Semana señala que el petróleo pesa en las cuentas externas del país y puede definir el rumbo del dólar."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde cierra el dólar en pesos en los próximos días frente a la tasa oficial de 3.507 pesos",
+      "note": "Revisar la tasa diaria publicada por la Superfinanciera."
+     },
+     {
+      "text": "Señales de la Fed sobre las tasas de interés en Estados Unidos",
+      "note": "Revisar comunicados de la Fed y el índice del dólar."
+     }
+    ],
+    "unknowns": [
+     "Dónde cerrará el dólar el día",
+     "Cómo se moverá el precio del petróleo",
+     "Qué decidirá la Fed en su próxima reunión"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "title": "Bancolombia: power rationing in 2027 could cut Colombia's growth by up to 1 point and add to inflation",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/gobierno/el-nino-eventual-apagon-sumaria-42-puntos-basicos-a-la-inflacion-y-restaria-1-punto-al-crecimiento-del-pib-508261"
+   },
+   "summary": "A Bancolombia analysis says that if Colombia had power rationing between February and May 2027 during El Niño, GDP growth in 2027 could be 0.2 to 1.0 percentage points lower. It says inflation could be 5 to 42 hundredths of a percentage point higher, mostly through electricity, gas and food prices. Tax revenue could fall by 0.8 to 3.3 trillion pesos. Bancolombia says this is not a forecast that rationing will happen. It used the 1992-1993 episode, when the system failed to supply 6.8% of demand, as its reference.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Bancolombia says higher electricity, gas and food prices would hit lower-income homes hardest."
+    },
+    {
+     "name": "Industry, trade and services",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Fewer working hours, halted processes and lost cold-chain inventory would cut output, according to the report."
+    },
+    {
+     "name": "Colombian public finances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher power subsidies and lower tax revenue would add pressure to the 2027 deficit."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Higher inflation could delay the start of its interest rate cuts, according to the report."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the CREG keeps the reliability mechanism that requires minimum thermal generation",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check CREG announcements and reservoir level reports."
+    },
+    {
+     "text": "What the government decides on energy policy to avoid rationing",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Ministry of Mines and Energy announcements."
+    },
+    {
+     "text": "What BanRep will decide at its next meeting on interest rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's statement after the meeting."
+    }
+   ],
+   "unknowns": [
+    "Will rationing happen at all, and for how long?",
+    "Which regions and users would be affected first?",
+    "How much would the government's measures reduce the impact?"
+   ],
+   "tags": [
+    "El Niño",
+    "Bancolombia",
+    "rationing",
+    "inflation",
+    "GDP",
+    "energy"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, rationing tends to raise electricity, gas and food costs, so prices keep rising faster.",
+      "why_es": "Si pasa, el racionamiento suele encarecer la energía, el gas y los alimentos, y los precios siguen subiendo más rápido."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos salariales",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, slower growth and fewer production hours tend to weigh on hiring and pay.",
+      "why_es": "Si pasa, un menor crecimiento y menos horas de producción suelen frenar la contratación y los salarios."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": 0,
+      "why_en": "If it happens, higher inflation tends to delay interest rate cuts, so loan rates stay high longer.",
+      "why_es": "Si pasa, una inflación más alta suele retrasar los recortes de tasas, y los créditos siguen caros por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Bancolombia: un racionamiento de energía en 2027 podría restar hasta 1 punto al crecimiento y subir la inflación",
+    "summary": "Un análisis de Bancolombia dice que, si Colombia tuviera racionamiento de energía entre febrero y mayo de 2027 por El Niño, el crecimiento del PIB de 2027 sería entre 0,2 y 1,0 puntos porcentuales menor. La inflación podría ser entre 5 y 42 centésimas de punto porcentual más alta, sobre todo por las tarifas de luz y gas y los alimentos. El recaudo de impuestos podría caer entre 0,8 y 3,3 billones de pesos. Bancolombia aclara que no pronostica que haya racionamiento. Tomó como referencia 1992 y 1993, cuando el sistema no pudo atender 6,8 % de la demanda.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Bancolombia dice que las mayores tarifas de luz y gas y los alimentos más caros golpearían más a los hogares de menores ingresos."
+     },
+     {
+      "name": "Industria, comercio y servicios",
+      "reason": "Según el informe, menos horas de trabajo, procesos detenidos y pérdida de inventarios en cadena de frío reducirían la producción."
+     },
+     {
+      "name": "Finanzas públicas de Colombia",
+      "reason": "Mayores subsidios de energía y menos recaudo de impuestos aumentarían la presión sobre el déficit de 2027."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Según el informe, una inflación más alta podría retrasar el inicio de los recortes de tasas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la CREG mantiene el mecanismo que exige un mínimo de generación térmica",
+      "note": "Revisar los anuncios de la CREG y los reportes del nivel de los embalses."
+     },
+     {
+      "text": "Qué decide el Gobierno en política energética para evitar el racionamiento",
+      "note": "Revisar los anuncios del Ministerio de Minas y Energía."
+     },
+     {
+      "text": "Qué decidirá BanRep sobre las tasas de interés en su próxima reunión",
+      "note": "Revisar el comunicado de BanRep tras la reunión."
+     }
+    ],
+    "unknowns": [
+     "¿Habrá racionamiento y por cuánto tiempo?",
+     "¿Qué regiones y usuarios serían los primeros afectados?",
+     "¿Cuánto reducirían el impacto las medidas del Gobierno?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "title": "White House holds closed-door hearing on removing Fed governor Lisa Cook",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+   },
+   "summary": "White House officials held a closed-door hearing on Monday on whether to move ahead with removing Fed governor Lisa Cook. In June, the US Supreme Court ruled her 2025 firing illegal because she was not given procedural protections. A White House letter said there is no active Justice Department criminal investigation into her, according to reports. Cook did not take part, and her lawyers cited concerns about fairness. Senator Elizabeth Warren called the hearing an attempt to intimidate Cook over her vote.",
+   "actors": [
+    {
+     "name": "Lisa Cook",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "She faces a renewed effort to remove her from the Fed board, despite the Supreme Court ruling."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Pressure on a governor over rate votes raises concerns about the central bank's independence, which economists say supports economic stability."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It keeps pursuing Cook's removal, but says there is no active criminal investigation and faces opposition in Congress."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the White House decide to move forward with Cook's removal after the hearing?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check White House statements and court filings from Cook's lawyers."
+    },
+    {
+     "text": "What will the Fed decide on rates at its next meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's published decision and votes."
+    }
+   ],
+   "unknowns": [
+    "Will the White House try to fire Cook again after the hearing?",
+    "Will courts get involved again if it does?",
+    "Is the Justice Department still involved in any way?"
+   ],
+   "tags": [
+    "Fed",
+    "Lisa Cook",
+    "Trump",
+    "Fed independence",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, political pressure that weakens the Fed's independence tends to raise doubts about inflation, which tends to push borrowing costs up.",
+      "why_es": "Si pasa, la presión política que debilite la independencia de la Fed suele generar dudas sobre la inflación, y eso tiende a encarecer los créditos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Casa Blanca hace una audiencia a puerta cerrada para sacar a Lisa Cook de la Fed",
+    "summary": "Funcionarios de la Casa Blanca hicieron el lunes una audiencia a puerta cerrada sobre si siguen adelante con la salida de Lisa Cook, gobernadora de la Fed. En junio, la Corte Suprema de EE. UU. dijo que su despido de 2025 fue ilegal porque no se le dieron garantías de procedimiento. Una carta de la Casa Blanca dice que no hay una investigación penal activa del Departamento de Justicia en su contra, según reportes. Cook no participó y sus abogados alegaron dudas sobre la imparcialidad. La senadora Elizabeth Warren dijo que la audiencia busca intimidar a Cook por su voto.",
+    "actors": [
+     {
+      "name": "Lisa Cook",
+      "reason": "Enfrenta un nuevo intento de sacarla de la junta de la Fed, pese al fallo de la Corte Suprema."
+     },
+     {
+      "name": "Reserva Federal (Fed)",
+      "reason": "La presión sobre una gobernadora por sus votos de tasas genera dudas sobre la independencia del banco central, que según economistas ayuda a la estabilidad económica."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "Sigue buscando sacar a Cook, pero dice que no hay investigación penal activa y enfrenta oposición en el Congreso."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿La Casa Blanca decidirá seguir adelante con la salida de Cook tras la audiencia?",
+      "note": "Revisar comunicados de la Casa Blanca y escritos de los abogados de Cook ante la justicia."
+     },
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas en su próxima reunión?",
+      "note": "Revisar la decisión y los votos publicados por la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿Intentará la Casa Blanca despedir otra vez a Cook tras la audiencia?",
+     "¿Intervendrán de nuevo los tribunales si lo hace?",
+     "¿Sigue involucrado el Departamento de Justicia de alguna forma?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
    "title": "Businesses ask for a 6.77% minimum wage rise in Colombia, unions ask for 16%, a columnist writes",
    "category": "Macro data",
@@ -4399,347 +4763,9 @@
      "¿Qué requisitos operativos o de elegibilidad se aplicarán a los intermediarios?"
     ]
    }
-  },
-  {
-   "id": "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top",
-   "title": "BOJ's Ueda says monthly core inflation could top 3% by end of fiscal year to March 2027",
-   "category": "Central banks",
-   "region": "Japan",
-   "eventDate": "2026-11-30",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
-   },
-   "summary": "Bank of Japan Governor Kazuo Ueda said monthly core inflation could exceed 3% toward the end of the financial year ending March 2027. He cited producer prices running at about 7%, driven by AI-related demand, high oil prices and yen depreciation, passing through to consumer goods. The BOJ is expected to raise rates by 25 basis points to 1.5% at its Dec. 18 meeting. October inflation was 2.3% and core inflation 2.2%, and the 10-year JGB yield rose about 4 basis points to 2.682% on Monday.",
-   "actors": [
-    {
-     "name": "Bank of Japan",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Inflation above target supports further normalization, but HSBC's Frederic Neumann says letting it rise further could imperil the recovery."
-    },
-    {
-     "name": "Japanese households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Price pass-through from producer to consumer goods raises living costs, and Neumann noted households feeling the pressure."
-    },
-    {
-     "name": "Japanese government bond holders",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Expectations of further rate hikes accompanied a rise of about 4 basis points in the 10-year yield to 2.682%, which lowers bond prices."
-    }
-   ],
-   "watch": [
-    {
-     "text": "BOJ policy decision at its Dec. 18 meeting, where a 25 basis point hike to 1.5% is expected",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the BOJ's official announcement of the policy rate decision."
-    },
-    {
-     "text": "Whether monthly core inflation readings move toward 3% as Ueda indicated for the period toward March 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare upcoming Japanese national core CPI releases against the 2.2% October reading."
-    },
-    {
-     "text": "Direction of producer price inflation relative to the 7.1% October reading",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review subsequent PPI releases for oil, yen and AI-related demand effects."
-    }
-   ],
-   "unknowns": [
-    "How much of the expected rise in core inflation depends on oil prices and the yen versus domestic demand?",
-    "Will the BOJ move beyond 1.5% after December, and on what timetable?",
-    "How will government subsidies affect consumer price readings going forward?"
-   ],
-   "tags": [
-    "Bank of Japan",
-    "Ueda",
-    "inflation",
-    "PPI",
-    "JGB yields",
-    "rate hike"
-   ],
-   "es": {
-    "title": "Ueda: inflación subyacente mensual podría superar 3 % hacia el cierre del año fiscal a marzo de 2027",
-    "summary": "El gobernador del Banco de Japón, Kazuo Ueda, afirmó que la inflación subyacente mensual podría superar 3 % hacia el final del año fiscal que termina en marzo de 2027. Citó precios al productor en torno a 7 %, impulsados por la demanda ligada a la IA, los altos precios del petróleo y la depreciación del yen, que se trasladan a los bienes de consumo. Se espera que el BOJ suba las tasas 25 puntos básicos, hasta 1,5 %, en su reunión del 18 de diciembre. En octubre la inflación fue 2,3 % y la subyacente 2,2 %, y el rendimiento del bono japonés a 10 años subió cerca de 4 puntos básicos, hasta 2,682 %, el lunes.",
-    "actors": [
-     {
-      "name": "Banco de Japón",
-      "reason": "Una inflación por encima de la meta respalda una mayor normalización, pero Frederic Neumann, de HSBC, advierte que dejarla subir más podría poner en riesgo la recuperación."
-     },
-     {
-      "name": "Hogares japoneses",
-      "reason": "El traspaso de precios de productor a bienes de consumo eleva el costo de vida, y Neumann señaló que los hogares sienten la presión."
-     },
-     {
-      "name": "Tenedores de bonos del gobierno japonés",
-      "reason": "Las expectativas de nuevas alzas de tasas coincidieron con un aumento de cerca de 4 puntos básicos en el rendimiento a 10 años, hasta 2,682 %, lo que reduce los precios de los bonos."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Decisión de política del BOJ en su reunión del 18 de diciembre, donde se espera un alza de 25 puntos básicos hasta 1,5 %",
-      "note": "Revisar el anuncio oficial del BOJ sobre la tasa de política."
-     },
-     {
-      "text": "Si las lecturas mensuales de inflación subyacente se acercan a 3 %, como indicó Ueda para el período hacia marzo de 2027",
-      "note": "Comparar los próximos datos de IPC subyacente de Japón con el 2,2 % de octubre."
-     },
-     {
-      "text": "Evolución de la inflación de precios al productor frente al 7,1 % de octubre",
-      "note": "Revisar las siguientes publicaciones del IPP en cuanto a petróleo, yen y demanda ligada a la IA."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto del aumento esperado de la inflación subyacente depende del petróleo y del yen frente a la demanda interna?",
-     "¿Subirá el BOJ las tasas por encima de 1,5 % después de diciembre y en qué plazo?",
-     "¿Cómo influirán los subsidios del gobierno en los precios al consumidor en adelante?"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-banrep-s-acosta-says-2027-minimum-wage-rise-shou",
-   "title": "BanRep's Acosta says 2027 minimum wage rise should be around 8%",
-   "category": "Central banks",
-   "region": "Colombia",
-   "eventDate": "2026-11-27",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/incremento-del-minimo-debe-alinearse-con-inflacion-y-productividad-para-no-deteriorar-el-empleo-codirectora-banrep/"
-   },
-   "summary": "In an interview with Bloomberg Línea, as reported by Valora Analitik, Banco de la República co-director Olga Lucía Acosta said the 2027 minimum wage increase should be around 8%. She based this on inflation closing 2026 at 7% at most and labor productivity growth near 1%. She said the 23% rise set for 2026 was followed by weaker formal employment in labor-intensive sectors, and that the central bank expects 2027 growth slightly below 2%. She also said conditions for gradual rate cuts could emerge in the second half of 2027 if fiscal and monetary policy align.",
-   "actors": [
-    {
-     "name": "Minimum wage earners and their households",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Acosta called the 2026 rise favorable for families individually, but said it was followed by weaker formal employment in sectors with many minimum-wage workers."
-    },
-    {
-     "name": "Small and medium-sized businesses",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Acosta said they generate 70% of employment and many could not absorb the 2026 increase, with labor reform adding costs."
-    },
-    {
-     "name": "Colombian borrowers and consumers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Restrictive monetary policy keeps rates higher for now, while Acosta sees possible gradual cuts in the second half of 2027 if fiscal adjustment advances."
-    },
-    {
-     "name": "Colombian public finances",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Acosta described the government's tax reform as a key signal on debt sustainability, but said the adjustment will take several periods."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Official 2027 minimum wage decision and how it compares with the roughly 8% suggested by Acosta",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the government decree or announcement of the 2027 minimum wage increase."
-    },
-    {
-     "text": "Fourth-quarter 2026 GDP data, after 0.5% growth in the third quarter",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the DANE release with Acosta's moderate optimism about reconstruction effects."
-    },
-    {
-     "text": "BanRep board rate decisions and inflation readings relative to the 3% target",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review board statements and DANE inflation releases for signs of the easing Acosta described."
-    }
-   ],
-   "unknowns": [
-    "Will the government and unions adopt a minimum wage figure close to 8%?",
-    "How quickly will the fiscal adjustment move through Congress and affect inflation and rates?",
-    "How large will the effects of El Niño and subsidy revisions be on inflation?"
-   ],
-   "tags": [
-    "BanRep",
-    "minimum wage",
-    "inflation",
-    "interest rates",
-    "Colombia",
-    "fiscal reform"
-   ],
-   "es": {
-    "title": "Codirectora del BanRep, Acosta, plantea que el mínimo de 2027 suba cerca de 8 %",
-    "summary": "En una entrevista con Bloomberg Línea, reportada por Valora Analitik, la codirectora del Banco de la República, Olga Lucía Acosta, dijo que el aumento del salario mínimo para 2027 debería ubicarse en torno al 8 %. Se basó en una inflación que cerraría 2026 «a lo sumo en 7 %» y un avance de la productividad laboral cercano al 1 %. Afirmó que tras el alza de 23 % fijada para 2026 se deterioró el empleo formal en sectores intensivos en mano de obra, y que el banco prevé un crecimiento ligeramente inferior a 2 % en 2027. Añadió que en el segundo semestre de 2027 podrían darse las condiciones para una reducción gradual de las tasas si la política fiscal y la monetaria se armonizan.",
-    "actors": [
-     {
-      "name": "Trabajadores que ganan el salario mínimo y sus hogares",
-      "reason": "Acosta calificó el alza de 2026 como favorable para las familias individualmente, pero dijo que se asoció con un deterioro del empleo formal en sectores con muchos trabajadores atados al mínimo."
-     },
-     {
-      "name": "Pequeñas y medianas empresas",
-      "reason": "Acosta dijo que generan el 70 % del empleo y que muchas no pudieron absorber el aumento de 2026, con costos adicionales por la reforma laboral."
-     },
-     {
-      "name": "Deudores y consumidores colombianos",
-      "reason": "La política monetaria restrictiva mantiene tasas altas por ahora, mientras Acosta ve posibles recortes graduales en el segundo semestre de 2027 si avanza el ajuste fiscal."
-     },
-     {
-      "name": "Finanzas públicas de Colombia",
-      "reason": "Acosta describió la reforma tributaria del Gobierno como una señal clave sobre la sostenibilidad de la deuda, pero dijo que el ajuste tardará varios periodos."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Decisión oficial sobre el salario mínimo de 2027 y su comparación con el 8 % aproximado sugerido por Acosta",
-      "note": "Revisar el decreto o anuncio del Gobierno sobre el aumento del mínimo de 2027."
-     },
-     {
-      "text": "Datos del PIB del cuarto trimestre de 2026, tras el crecimiento de 0,5 % del tercer trimestre",
-      "note": "Comparar la publicación del DANE con el moderado optimismo de Acosta sobre los efectos de la reconstrucción."
-     },
-     {
-      "text": "Decisiones de tasas de la Junta del BanRep y datos de inflación frente a la meta de 3 %",
-      "note": "Revisar los comunicados de la Junta y las publicaciones de inflación del DANE en busca de señales de la flexibilización que describió Acosta."
-     }
-    ],
-    "unknowns": [
-     "¿El Gobierno y los sindicatos adoptarán una cifra de salario mínimo cercana al 8 %?",
-     "¿Con qué rapidez avanzará el ajuste fiscal en el Congreso y cómo afectará la inflación y las tasas?",
-     "¿Qué tan grandes serán los efectos de El Niño y de la revisión de subsidios sobre la inflación?"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-fund-managers-flag-ai-linked-recession-risk-and-",
-   "title": "Fund managers flag AI-linked recession risk and rising asset correlations at Singapore panel",
-   "category": "Other",
-   "region": "US / Global",
-   "eventDate": "2026-11-26",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html"
-   },
-   "summary": "At the iConnections Global Alts Asia conference in Singapore, DSC Meridian Capital's Sheru Chowdhry said the AI boom could lead to a recession, through either an investment collapse or job losses. He still sees opportunities in data centers and cited yields of around 8.5% on U.S. high-yield bonds and 9.5% on leveraged loans. R.G. Niederhoffer Capital Management's Dan Gelernter cited research showing average monthly correlations across investable assets rose from around 5% to roughly 11% to 12% by 2020. He said his own analysis puts the figure at around 15% to 16% in 2026.",
-   "actors": [
-    {
-     "name": "Data center developers and operators",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Chowdhry said data centers that secure permits and power access within two years present a significant opportunity, as power and grid connections are bottlenecks."
-    },
-    {
-     "name": "U.S. high-yield bond and leveraged loan investors",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Chowdhry described yields of around 8.5% and 9.5% as a chance to 'get paid to wait'."
-    },
-    {
-     "name": "Multi-asset portfolio holders",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Gelernter said portfolios are more levered, less liquid and more correlated than they appear, which raises vulnerability to volatility."
-    },
-    {
-     "name": "Housing and discretionary spending sectors",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Chowdhry said widespread AI-driven job losses could affect housing and consumer spending, but he gave no timing or estimate."
-    }
-   ],
-   "watch": [
-    {
-     "text": "U.S. high-yield bond and leveraged loan yields relative to the roughly 8.5% and 9.5% levels cited",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare published high-yield and leveraged loan index yields with the figures cited by Chowdhry."
-    },
-    {
-     "text": "Data center projects securing permits and power or grid connections",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Track company announcements and utility or regulatory approvals for data center projects."
-    },
-    {
-     "text": "Direction of average cross-asset correlations versus Gelernter's 15% to 16% estimate for 2026",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check later research or market commentary on cross-asset correlation measures."
-    }
-   ],
-   "unknowns": [
-    "Which methodology and asset universe underlie Gelernter's correlation figures?",
-    "What timing or evidence supports the AI-led or unemployment-led recession scenario?",
-    "Would the cited credit yields hold if a recession or higher volatility materialized?"
-   ],
-   "tags": [
-    "AI",
-    "data centers",
-    "high yield",
-    "leveraged loans",
-    "correlation",
-    "recession risk"
-   ],
-   "es": {
-    "title": "Gestores advierten en Singapur sobre recesión ligada a la IA y mayor correlación entre activos",
-    "summary": "En la conferencia iConnections Global Alts Asia en Singapur, Sheru Chowdhry, de DSC Meridian Capital, dijo que el auge de la IA podría llevar a una recesión, ya sea por un colapso de la inversión o por pérdida de empleos. Aun así, ve oportunidades en los centros de datos y citó rendimientos de alrededor de 8,5 % en bonos de alto rendimiento de EE. UU. y de 9,5 % en préstamos apalancados. Dan Gelernter, de R.G. Niederhoffer Capital Management, citó una investigación según la cual las correlaciones mensuales promedio entre activos invertibles subieron de alrededor de 5 % a cerca de 11 % a 12 % hacia 2020. Dijo que su propio análisis ubica la cifra en alrededor de 15 % a 16 % en 2026.",
-    "actors": [
-     {
-      "name": "Desarrolladores y operadores de centros de datos",
-      "reason": "Chowdhry dijo que los centros de datos que consigan permisos y acceso a energía en los próximos dos años representan una oportunidad significativa, pues la energía y las conexiones a la red son cuellos de botella."
-     },
-     {
-      "name": "Inversionistas en bonos de alto rendimiento y préstamos apalancados de EE. UU.",
-      "reason": "Chowdhry describió rendimientos de alrededor de 8,5 % y 9,5 % como una oportunidad de «cobrar por esperar»."
-     },
-     {
-      "name": "Tenedores de portafolios multiactivo",
-      "reason": "Gelernter dijo que los portafolios están más apalancados, son menos líquidos y están más correlacionados de lo que parece, lo que aumenta su vulnerabilidad a la volatilidad."
-     },
-     {
-      "name": "Sectores de vivienda y gasto discrecional",
-      "reason": "Chowdhry dijo que una pérdida masiva de empleos por la IA podría afectar la vivienda y el consumo, pero no dio plazos ni estimaciones."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Rendimientos de bonos de alto rendimiento y préstamos apalancados de EE. UU. frente a los niveles citados de cerca de 8,5 % y 9,5 %",
-      "note": "Comparar los rendimientos publicados de índices de alto rendimiento y préstamos apalancados con las cifras citadas por Chowdhry."
-     },
-     {
-      "text": "Proyectos de centros de datos que obtengan permisos y conexiones de energía o de red",
-      "note": "Seguir anuncios de empresas y aprobaciones de servicios públicos o reguladores para proyectos de centros de datos."
-     },
-     {
-      "text": "Dirección de las correlaciones promedio entre activos frente a la estimación de Gelernter de 15 % a 16 % para 2026",
-      "note": "Revisar investigaciones o comentarios de mercado posteriores sobre medidas de correlación entre activos."
-     }
-    ],
-    "unknowns": [
-     "¿Qué metodología y universo de activos sustentan las cifras de correlación de Gelernter?",
-     "¿Qué plazos o evidencia respaldan el escenario de recesión liderada por la IA o por el desempleo?",
-     "¿Se mantendrían los rendimientos de crédito citados si llegara una recesión o mayor volatilidad?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-14T17:52:53.368236+00:00",
+ "updatedAt": "2026-12-14T18:03:09.859599+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4758,85 +4784,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-26-fund-managers-flag-ai-linked-recession-risk-and-": {
-   "tease": "Chowdhry warns that the AI boom could lead to a recession, either through a collapse in AI investment or through job losses. He still sees opportunity in data centers and in credit yields of around 8.5% and 9.5%. Gelernter adds that portfolios are more correlated than they look, putting the figure at around 15% to 16% in 2026.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If AI investment stalls or job losses spread, then housing and discretionary spending tends to come under pressure, though Chowdhry gave no timing. If volatility rises while correlations stay high, then diversification tends to protect less than investors expect. If data centers secure permits and power within two years, the opportunity he describes tends to hold."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 14,
-   "es": {
-    "tease": "Chowdhry advierte que el auge de la IA podría llevar a una recesión, ya sea por un colapso de la inversión en IA o por pérdida de empleos. Aun así, ve oportunidades en los centros de datos y en rendimientos de crédito de alrededor de 8,5 % y 9,5 %. Gelernter agrega que los portafolios están más correlacionados de lo que parece, con una cifra de alrededor de 15 % a 16 % en 2026.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la inversión en IA se frena o se extiende la pérdida de empleos, la vivienda y el gasto discrecional tenderían a sufrir presión, aunque Chowdhry no dio plazos. Si sube la volatilidad y las correlaciones siguen altas, la diversificación tendería a proteger menos de lo esperado. Si los centros de datos consiguen permisos y energía en dos años, la oportunidad que describe tendería a sostenerse."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-27-banrep-s-acosta-says-2027-minimum-wage-rise-shou": {
-   "tease": "A BanRep co-director says the 2027 minimum wage rise should be around 8%, built from inflation closing 2026 at 7% at most plus labor productivity growth near 1%. This is one official's view, not a decision. It suggests the central bank worries that another jump like the 23% rise for 2026 could hurt formal jobs and keep price pressure high.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the government sets a rise close to 8%, then cost pressure on employers tends to stay more contained, and gradual rate cuts in the second half of 2027 look more plausible. If the figure lands well above it, then business costs and inflation pressure tend to rise, and easing could be pushed back. Slow fiscal adjustment could have a similar effect."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 16,
-   "es": {
-    "tease": "Una codirectora del BanRep plantea que el alza del salario mínimo de 2027 ronde el 8 %, calculada con una inflación que cerraría 2026 «a lo sumo en 7 %» y una productividad laboral cercana al 1 %. Es la opinión de una funcionaria, no una decisión. Sugiere preocupación de que otro salto como el 23 % de 2026 golpee el empleo formal y mantenga la presión sobre los precios.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el Gobierno fija un aumento cercano al 8 %, la presión de costos sobre los empleadores tiende a ser más contenida y los recortes graduales de tasas en el segundo semestre de 2027 se ven más plausibles. Si la cifra queda muy por encima, los costos y la presión inflacionaria tienden a subir, y la flexibilización podría aplazarse. Un ajuste fiscal lento tendría un efecto similar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-11-30-boj-s-ueda-says-monthly-core-inflation-could-top": {
-   "tease": "Ueda is signaling that price pressure is moving from producers to shops. Monthly core inflation could top 3% toward the end of the year to March 2027, up from 2.2% in October. That supports the expected 25 basis point hike to 1.5% on Dec. 18 and keeps further tightening on the table.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If oil and the weak yen keep producer prices near 7%, then inflation tends to stay high and the BOJ tends to keep tightening. If oil eases, pressure for hikes may fade. As a loose US analogy, after 115 jumps of 0.12 points or more in the 10-year Treasury yield, the S&P 500 was higher 20 days later in 66 cases (57%): not reliable, could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "us10y_jump",
-     "n": 115,
-     "en": "The 10-year Treasury yield rises 0.12 points or more in a day",
-     "es": "El bono del Tesoro a 10 años sube 0,12 puntos o más en un día"
-    }
-   ],
-   "checked": 12,
-   "es": {
-    "tease": "Ueda señala que la presión de precios pasa de los productores a las tiendas. La inflación subyacente mensual podría superar 3 % hacia el final del año a marzo de 2027, frente a 2,2 % en octubre. Eso respalda el alza esperada de 25 puntos básicos, hasta 1,5 %, el 18 de diciembre y mantiene abierta otra subida.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el petróleo y el yen débil mantienen los precios al productor cerca de 7 %, la inflación tiende a seguir alta y el BOJ tiende a seguir endureciendo. Si el petróleo cede, la presión por alzas puede disiparse. Como analogía lejana de EE. UU., tras 115 saltos de 0,12 puntos o más en el bono del Tesoro a 10 años, el S&P 500 estaba más alto 20 días después en 66 casos (57 %): no es fiable, puede ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi": {
    "tease": "The Fed has loosened a design limit on FedNow. Until now, a transfer could include only two U.S. banks. Under the final rule, banks and credit unions can bring in intermediaries, such as correspondent banks handling the international portion of a cross-border payment. It is a rule change for the system. It does not yet show any new payment product.",
    "first": {
