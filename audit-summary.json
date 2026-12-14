@@ -567,12 +567,76 @@
     }
    ],
    "insight_status": {
-    "with_analysis": 38,
+    "with_analysis": 29,
     "missing": [
+     "2026-12-13-colombian-economists-now-expect-smaller-interest",
+     "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
      "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+     "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+     "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+     "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+     "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+     "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+     "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
+     "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
      "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
     ],
-    "removed": []
+    "removed": [
+     {
+      "id": "2026-12-13-colombian-economists-now-expect-smaller-interest",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
+      "why": [
+       "history study does not match the story"
+      ]
+     },
+     {
+      "id": "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
+      "why": [
+       "history study does not match the story"
+      ]
+     }
+    ]
    },
    "drafted": 1,
    "rejected_by_gate": 1,
@@ -582,8 +646,8 @@
    "fixed_then_published": 1,
    "last_run": {
     "calls": {
-     "draft": 5,
-     "review": 4
+     "draft": 0,
+     "review": 0
     },
     "limits": {
      "draft": 30,
@@ -591,28 +655,26 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 1,
+    "fixes": 0,
     "tokens": {
      "draft": {
-      "in": 24753,
-      "out": 9263
+      "in": 0,
+      "out": 0
      },
      "review": {
-      "in": 20637,
-      "out": 4104
+      "in": 0,
+      "out": 0
      }
     },
     "money": {
-     "run_usd": 0.3068,
+     "run_usd": 0.0,
      "today_usd": 0.3068,
      "allow_today_usd": 1.1408,
-     "run_limit_usd": 0.5704,
+     "run_limit_usd": 0.7238,
      "month_usd": 2.0539,
      "month_cap_usd": 20.0
     },
-    "hit": [
-     "drafting stopped: call or money budget reached (draft 3/30, review 2/30, US$0.16 of US$0.57 this run)"
-    ]
+    "hit": []
    },
    "short_of_min": 4
   }

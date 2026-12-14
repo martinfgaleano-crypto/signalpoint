@@ -4739,7 +4739,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-14T11:31:58.167379+00:00",
+ "updatedAt": "2026-12-14T15:58:41.314551+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4885,37 +4885,6 @@
     ]
    }
   },
-  "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p": {
-   "tease": "Deutsche Bank expects a gradually weaker peso, at 3,900 per dollar at end-2027 and 4,100 at end-2028, even as Banco de la República starts cutting rates in June 2027. Its argument is that fiscal and external imbalances outweigh a narrowing rate gap. This is one bank's forecast, not a certainty, and its 10.75% year-end rate sits below the 12.25% it says the market implies.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If Congress waters down the fiscal package and spending stays rigid, pressure on the peso tends to persist, as the bank assumes. If the adjustment passes largely intact and talks with multilateral bodies go well, the currency case could improve. In 28 of 62 past Banco de la República cuts, the dollar in pesos was higher 20 trading days later (45%). That is not reliable and could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "banrep_cut",
-     "n": 62,
-     "en": "Banco de la República cuts its rate",
-     "es": "El Banco de la República baja su tasa"
-    }
-   ],
-   "checked": 18,
-   "es": {
-    "tease": "Deutsche Bank espera un peso que se deprecia gradualmente, con el dólar en $3.900 al cierre de 2027 y en $4.100 al cierre de 2028, aun cuando el Banco de la República empiece a recortar tasas en junio de 2027. Su argumento es que los desequilibrios fiscales y externos pesan más que un menor diferencial de tasas. Es el pronóstico de un banco, no una certeza, y su tasa de 10,75 % está por debajo del 12,25 % que dice reflejar el mercado.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el Congreso reduce el alcance del paquete fiscal y el gasto sigue rígido, la presión sobre el peso tiende a persistir, como supone el banco. Si el ajuste pasa casi completo y las conversaciones con organismos multilaterales salen bien, el panorama de la moneda podría mejorar. En 28 de 62 recortes pasados del Banco de la República, el dólar en pesos estaba más alto 20 días hábiles después (45 %). Esto no es confiable y podría ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-04-anif-says-colombia-s-dollar-rise-in-november-ref": {
    "tease": "ANIF reads November's dollar jump in Colombia as a mix of outside and local pressure. Abroad, higher US inflation expectations led the market to price about 75 basis points of Federal Reserve hikes during 2027. At home, the peso had strengthened more than fundamentals justified, and doubts over fiscal adjustment added risk. ANIF sees that fiscal doubt as perhaps the more decisive local factor.",
    "first": {
@@ -5019,37 +4988,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si la inflación, incluida la básica, sigue moderándose en el primer semestre de 2027, la discusión de recortes en el segundo semestre tiende a ser más plausible. Si el aumento salarial es grande o los precios de alimentos y energía suben, las tasas tienden a seguir altas por más tiempo. En 28 de 62 recortes pasados, el dólar estaba más alto 20 días hábiles después (45 %); el pasado es mixto y podría ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-12-07-markets-price-fed-hike-this-week-economists-spli": {
-   "tease": "Markets have fully priced a quarter-point hike on Wednesday, which would lift the range to 4% to 4.25%. The decision itself is expected; the harder question is what comes next. Inflation is 3.8% by the Fed's preferred gauge, while November payrolls fell by 6,000 and the three-month average job gain is 47,000. Economists disagree on whether more hikes are justified.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Fed hikes and signals more to come, as January pricing implies, then borrowing costs tend to stay a drag on housing. If it hints at a pause, pricing for January may shift. The past is mixed: in 15 of 41 past hikes the dollar in pesos was higher 20 trading days later (37%), median -0.69%, not a reliable pattern."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    }
-   ],
-   "checked": 16,
-   "es": {
-    "tease": "Los mercados descuentan por completo un alza de un cuarto de punto el miércoles, que llevaría el rango a 4% a 4,25%. La decisión en sí es esperada; lo difícil es lo que viene después. La inflación es de 3,8% según el indicador preferido de la Fed, mientras el empleo de noviembre cayó en 6.000 y el promedio de tres meses es de 47.000. Los economistas discrepan sobre si más alzas se justifican.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la Fed sube la tasa y señala más alzas, como sugieren los precios para enero, entonces el costo del crédito tiende a seguir pesando sobre la vivienda. Si insinúa una pausa, los precios para enero podrían cambiar. El pasado es mixto: en 15 de 41 alzas anteriores el dólar en pesos estaba más alto 20 días hábiles después (37%), mediana -0,69%, un patrón no confiable."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5201,74 +5139,6 @@
     ]
    }
   },
-  "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-": {
-   "tease": "The Fed is widely expected to raise its main rate by 0.25 percentage points, to a range of 4% to 4.25%. Trump wants cuts instead. Inflation has climbed from 2.4% in January to 3.7% in September, and the Fed's goal is 2%. So the White House pressure runs straight into the Fed's own inflation numbers.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Fed hikes as expected, the past gives no clear read on the dollar in pesos. In 20 of 41 past hikes the TRM was up five trading days later, with a median of -0.03%. That is mixed and could be chance. If the Fed signals more hikes, borrowing costs tend to stay high for longer."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    },
-    {
-     "event": "fed_cut",
-     "n": 33,
-     "en": "The Fed cuts rates",
-     "es": "La Fed baja su tasa"
-    }
-   ],
-   "checked": 16,
-   "es": {
-    "tease": "Se espera de forma generalizada que la Fed suba su tasa principal en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %. Trump pide recortes. La inflación pasó de 2,4 % en enero a 3,7 % en septiembre, y la meta de la Fed es 2 %. La presión de la Casa Blanca choca con las cifras que mira la Fed.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la Fed sube la tasa como se espera, el pasado no da una señal clara sobre el dólar en pesos. En 20 de 41 alzas anteriores la TRM estaba más alta cinco días hábiles después, con una mediana de -0,03 %. Es un historial mixto y podría ser azar. Si la Fed anuncia más alzas, el crédito tiende a seguir caro más tiempo."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
-  "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w": {
-   "tease": "The Fed is expected to raise rates on Wednesday to fight inflation. That tends to make borrowing pricier. NPR points to car loans and credit card balances. Higher rates also tend to cool spending, which can slow price increases over time. Savers may see a bit more interest too. The report gives no size for the increase.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Fed raises rates and lenders pass it on fast, car loans and card balances tend to cost more soon. If spending cools, price increases tend to slow later. Past hikes give a mixed picture for Colombia. In 15 of 41 cases, the dollar in pesos was higher 20 trading days later, with a median of -0.69%. That could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    }
-   ],
-   "checked": 19,
-   "es": {
-    "tease": "Se espera que la Fed suba las tasas el miércoles para frenar la inflación. Eso suele encarecer los préstamos. NPR menciona los créditos de carro y los saldos de tarjeta de crédito. Tasas más altas también suelen enfriar el gasto, y eso puede frenar el aumento de precios con el tiempo. Los ahorradores podrían recibir algo más de interés. El reporte no da el tamaño del aumento.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la Fed sube las tasas y los prestamistas lo trasladan rápido, los créditos de carro y los saldos de tarjeta suelen costar más pronto. Si el gasto se enfría, el aumento de precios suele frenarse después. El pasado es mixto para Colombia. En 15 de 41 casos, el dólar en pesos estaba más alto 20 días hábiles después, con una mediana de -0,69 %. Pudo ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s": {
    "tease": "BBVA Research thinks El Niño will keep pushing prices up in Colombia. It sees annual inflation at 7.0% at the end of 2026 and a peak near 7.35% in April 2027. Food, energy and contracts tied to past inflation drive it. The 3% target looks far away, and shoppers tend to notice first at the store.",
    "first": {
@@ -5286,37 +5156,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si El Niño sigue fuerte hasta el segundo trimestre de 2027, la inflación tiende a seguir el camino de BBVA, con un máximo cerca de 7,35 %. Si el choque del clima se disipa, el pronóstico la baja a 5,4 % a fin de 2027 y a 4,1 % en 2028. Si los precios suben más rápido de lo previsto, BanRep tiende a esperar más para recortar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
-  "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter": {
-   "tease": "CBS News says the Fed is expected to raise interest rates to get inflation under control. The source gives no size for the increase, no decision date and no inflation figures. If it happens, loans and credit cards tend to cost more. Savings accounts tend to pay more. Store prices tend to rise more slowly.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Fed raises rates and spending cools, then price increases tend to slow over time. If inflation stays hot, the Fed may keep pushing. For Colombia, the past is mixed. In 15 of 41 past hikes, the dollar in pesos was higher 20 trading days later (37%), with a median move of 0.69% down. That could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    }
-   ],
-   "checked": 17,
-   "es": {
-    "tease": "CBS News dice que se espera que la Fed suba las tasas de interés para controlar la inflación. La fuente no da el tamaño del aumento, la fecha de la decisión ni cifras de inflación. Si pasa, los préstamos y las tarjetas suelen salir más caros. Las cuentas de ahorro suelen pagar más. Los precios suelen subir más despacio.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la Fed sube las tasas y el gasto se enfría, el aumento de los precios suele frenarse con el tiempo. Si la inflación sigue alta, la Fed podría seguir subiendo. Para Colombia, el pasado es mixto. En 15 de 41 alzas anteriores, el dólar en pesos estaba más alto 20 días hábiles después (37 %), con una mediana de 0,69 % a la baja. Podría ser azar."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5537,43 +5376,6 @@
     ]
    }
   },
-  "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a": {
-   "tease": "Consumer prices in November were 3.7% higher than a year earlier. That matches September and is above where inflation stood at the start of the year. The Fed raised its rate by a quarter of a percentage point to cool demand. For people with loans or card debt, borrowing gets more expensive. Cheaper gasoline helped the November number, while groceries and rent kept climbing.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Fed delivers the two or three more quarter-point hikes it signaled, borrowing tends to stay costly and demand tends to cool. If food and rent keep rising and offset cheaper fuel, inflation tends to stay near 3.7%. The past is mixed: 20 trading days after 41 past hikes, the S&P 500 was up in 23 of 41 cases, which could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    },
-    {
-     "event": "fed_cut",
-     "n": 33,
-     "en": "The Fed cuts rates",
-     "es": "La Fed baja su tasa"
-    }
-   ],
-   "checked": 16,
-   "es": {
-    "tease": "Los precios al consumidor en noviembre estaban 3,7 % por encima de los de un año antes. Es igual que en septiembre y más alto que a comienzos del año. La Fed subió su tasa un cuarto de punto porcentual para enfriar la demanda. Para quienes tienen préstamos o deudas de tarjeta, endeudarse sale más caro. La gasolina más barata ayudó, mientras los alimentos y los arriendos siguieron subiendo.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la Fed aplica las dos o tres alzas más de un cuarto de punto que anunció, el crédito tiende a seguir caro y la demanda tiende a enfriarse. Si los alimentos y los arriendos siguen subiendo y borran el alivio de los combustibles, la inflación tiende a quedarse cerca de 3,7 %. El pasado es mixto: 20 ruedas después de 41 alzas previas, el S&P 500 subió en 23 de 41 casos, lo que podría ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027": {
    "tease": "BTG sees 2027 as a year of adjustment and low growth. It expects the economy to grow 1.5% while government spending falls 7.5%. The total deficit still widens to 8.6% of GDP in 2027, because interest on the debt keeps rising even as the deficit before interest shrinks. Credit would stay costly for much of the year.",
    "first": {
@@ -5629,37 +5431,6 @@
     ]
    }
   },
-  "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow": {
-   "tease": "Furman says the Fed is expected to raise rates on December 9, and markets have already adjusted. So borrowing costs are already higher. He says that cools consumer spending a little and housing more. The aim is to bring inflation down toward the Fed's 2% target. He names tariffs, the Iran war and data centers as drivers of inflation.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the decision matches what markets expected, Furman's view is that prices already reflect it. The past is mixed. In 23 of 41 past hikes, the S&P 500 was higher 20 trading days later (56%), with a median of +0.40%. Brent was higher in 21 of 41 (51%). Both could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    }
-   ],
-   "checked": 17,
-   "es": {
-    "tease": "Furman dice que se espera que la Fed suba sus tasas el 9 de diciembre y que los mercados ya se ajustaron. Por eso endeudarse ya cuesta más. Según él, eso enfría un poco el gasto de los hogares y más la vivienda. La meta es bajar la inflación hacia el 2 % de la Fed. Cita los aranceles, la guerra en Irán y los centros de datos como motores de la inflación.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la decisión coincide con lo que esperaban los mercados, Furman ve que los precios ya la reflejan. El pasado es mixto. En 23 de 41 alzas anteriores, el S&P 500 estaba más alto 20 días de bolsa después (56 %), con una mediana de +0,40 %. El Brent subió en 21 de 41 (51 %). Ambos datos podrían ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab": {
    "tease": "Wall Street had a major selloff on Thursday. Investors worry that inflation is not easing and that higher interest rates could derail the AI boom. The source gives no index levels or percentage moves, so we know the mood but not the size of the drop. If stocks stay down, retirement and investment accounts tend to lose value.",
    "first": {
@@ -5677,43 +5448,6 @@
     "first": {
      "h": "Escenarios",
      "p": "Si el próximo reporte de inflación muestra precios todavía altos, las dudas sobre las tasas suelen seguir y la presión sobre las acciones, sobre todo las de IA, puede continuar. Si la inflación afloja, el temor a las tasas tiende a bajar y la caída podría perder fuerza. Si el golpe se queda en tecnología, el resto del mercado podría aguantar mejor."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
-  "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on": {
-   "tease": "Brent crude fell almost 5% on Friday to $85.62 a barrel, its lowest since 27 August. Traders are betting on less fighting. One analyst said markets are pricing in the possibility of peace, and peace itself has not arrived. Oil is still above the $72.48 it cost before the war began. Cheaper crude tends to lower fuel costs and slow price increases.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If Israel's new government holds off on strikes and oil moves through Hormuz normally, crude tends to drift lower. If strikes return, it tends to climb again. The Fed adds noise. After 41 past hikes, the S&P 500 was up 20 trading days later in 23 of 41 cases (56%). Brent was up in 21 of 41 (51%). The past is mixed, and chance could explain it."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    },
-    {
-     "event": "fed_cut",
-     "n": 33,
-     "en": "The Fed cuts rates",
-     "es": "La Fed baja su tasa"
-    }
-   ],
-   "checked": 20,
-   "es": {
-    "tease": "El Brent bajó casi 5 % el viernes a US$85,62 el barril, su nivel más bajo desde el 27 de agosto. Los inversionistas apuestan a menos combates. Un analista dijo que el mercado está descontando la posibilidad de paz, y la paz como tal no ha llegado. El crudo sigue por encima de los US$72,48 de antes de la guerra. Un petróleo más barato tiende a bajar el combustible y frenar el alza de precios.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el nuevo gobierno de Israel evita los ataques y el petróleo fluye normal por Ormuz, el crudo tiende a seguir bajando. Si los ataques vuelven, tiende a subir otra vez. La Fed suma ruido. Tras 41 alzas pasadas, el S&P 500 estaba arriba 20 ruedas después en 23 de 41 casos (56 %). El Brent, en 21 de 41 (51 %). El pasado es mixto y podría ser azar."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5745,37 +5479,6 @@
     "first": {
      "h": "Escenarios",
      "p": "El estudio mira caídas diarias de 1,5 % o más, y esta fue menor, así que la comparación es floja. En esos 127 casos pasados, el dólar estaba más alto 20 días hábiles después en 53 de 126 (42 %). El pasado es mixto. Las acciones colombianas en dólares subieron 5 días hábiles después en 65 de 101 casos (64 %), una tendencia que puede ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
-  "2026-12-13-colombian-economists-now-expect-smaller-interest": {
-   "tease": "Economists surveyed by ANIF now see the BanRep rate ending 2027 at 11%, up from 10.25% in March. The rate sits at 12.25% today. So relief on loans looks slower and smaller than people hoped. Borrowers with variable rates wait longer for lower payments. Savers keep better CDT returns for longer. It is a survey, so views can shift.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If BanRep holds at 12.25% or moves to 12.50%, and the 2027 minimum wage raise beats what inflation and productivity justify, then expectations for cuts tend to fade further. If the raise is modest and El Niño is mild, the forecast could drift lower. The past is mixed: after 62 earlier BanRep cuts, the dollar in pesos was higher 20 trading days later in 28, and that may be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "banrep_cut",
-     "n": 62,
-     "en": "Banco de la República cuts its rate",
-     "es": "El Banco de la República baja su tasa"
-    }
-   ],
-   "checked": 34,
-   "es": {
-    "tease": "Los economistas encuestados por ANIF ven ahora la tasa del Banco de la República cerrando 2027 en 11 %, frente a 10,25 % en marzo. Hoy la tasa está en 12,25 %. Así que el alivio en los créditos se ve más lento y más pequeño de lo que se esperaba. Quien tiene deuda a tasa variable espera más por cuotas menores. Los ahorradores siguen recibiendo buenos rendimientos en CDT por más tiempo. Es una encuesta, y las opiniones pueden cambiar.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el Banco mantiene 12,25 % o sube a 12,50 %, y el aumento del salario mínimo de 2027 supera lo que justifican la inflación y la productividad, las expectativas de recortes tienden a debilitarse más. Si el aumento es moderado y El Niño es suave, la proyección podría bajar. El pasado es mixto: tras 62 recortes anteriores del Banco, el dólar en pesos estaba más alto 20 días hábiles después en 28 casos, y eso puede ser azar."
     },
     "parts": [
      "Quién lo siente primero",
@@ -5942,6 +5645,8 @@
  ],
  "insight_failed": {
   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli": 2,
-  "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing": 2
+  "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing": 2,
+  "2026-12-13-colombian-economists-now-expect-smaller-interest": 1,
+  "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow": 1
  }
 }
