@@ -1,0 +1,34 @@
+# The morning summary for readers (Dec 14, 2026). Every weekday at 7:00 in Bogotá it calls the digest function.
+# It sends to readers ONLY when the repository variable DIGEST_LIVE is "1" (the founder sets it: Settings > Secrets and
+# variables > Actions > Variables). Without it, it does a dry run that only counts who would get it, and sends nothing.
+# The function emails only readers who turned the summary on and accepted the privacy policy. Logs show counts and
+# status codes only, never addresses.
+name: Morning summary (readers)
+on:
+  schedule:
+    - cron: "0 12 * * 1-5"   # 7:00 in Bogotá, Monday to Friday
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry = only count (default); live = send now (still needs DIGEST_LIVE = 1)"
+        default: dry
+permissions: {}
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Call the digest function
+        env:
+          DIGEST_SECRET: ${{ secrets.DIGEST_SECRET }}
+          LIVE: ${{ vars.DIGEST_LIVE }}
+          ASKED: ${{ github.event.inputs.mode }}
+        run: |
+          if [ -z "$DIGEST_SECRET" ]; then echo "DIGEST_SECRET is not set in GitHub secrets: nothing sent."; exit 0; fi
+          q="?mode=dry"
+          if [ "$LIVE" = "1" ] && [ "${ASKED:-live}" = "live" ]; then q=""; fi
+          echo "Mode: ${q:-live}"
+          code=$(curl -s -o out.json -w '%{http_code}' -X POST -H "x-digest-secret: $DIGEST_SECRET" \
+            "https://nfygddhczgwdurwuzjya.supabase.co/functions/v1/digest$q")
+          python3 -c "import json;d=json.load(open('out.json'));print({k:d[k] for k in ('dry','would_send','on_without_consent','sender_ready','sent') if k in d})"
+          test "$code" = "200"
