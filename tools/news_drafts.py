@@ -28,6 +28,9 @@ MIN_RELEVANCE = int(os.environ.get("SP_MIN_RELEVANCE", "4"))
 # Every story goes live WITH its Pro analysis (Martin, 11 Dec 2026). Before a new draft starts, the run keeps this much
 # money aside for the analysis of each story it will publish (a typical analysis: one or two writing + claim-check rounds).
 INSIGHT_USD = float(os.environ.get("SP_INSIGHT_USD", "0.15"))
+# Pro analyses on/off (Martin, 14 Dec 2026: paused while Pro is not on sale, so the whole money cap goes to news).
+# "off": no analysis is written, no money is kept aside for one, and a story goes live without waiting for it.
+PRO_ON = [os.environ.get("SP_INSIGHTS", "on").strip().lower() != "off"]
 # A draft the editor holds for concrete issues gets ONE rewrite that fixes them, then a second editor review.
 # Each fix costs one writing call and one editor call; at most SP_MAX_FIXES per run. Until 11 Dec about 2 of 3 drafts were held and dropped.
 MAX_FIXES = max(0, int(os.environ.get("SP_MAX_FIXES", "4")))
@@ -435,7 +438,7 @@ def main():
     for c in (run_now if KEY else []):
         # a new draft needs one writing call and one editor call; without both, stop here (the item stays unseen and comes back next run)
         will_publish = sum(1 for a in report.get("audit", []) if a.get("decision") == "publish")
-        keep_aside = INSIGHT_USD * (will_publish + 1) if SB_KEY else 0.0   # the analysis of each story to publish, this one included
+        keep_aside = INSIGHT_USD * (will_publish + 1) if SB_KEY and PRO_ON[0] else 0.0   # the analysis of each story to publish, this one included
         if budget_left("draft") < 1 or budget_left("review") < 1 or not money_for_draft(keep_aside): budget_note("drafting stopped"); break
         if c.get("src"): src = c["src"][:9000]   # BLS: the official figures themselves (the website blocks programs)
         else:
@@ -537,7 +540,7 @@ def _make_insight(b):
     """Pro analysis for a published brief, grounded in SignalPoint's event studies and checked claim by claim.
     Public part (first section free) goes to briefs-live.json; the rest only to Supabase."""
     global HIST
-    if not KEY or not SB_KEY: return None
+    if not KEY or not SB_KEY or not PRO_ON[0]: return None
     try: src = text_of(get(b["source"]["url"]))[:9000]
     except Exception: return None
     if HIST is None: HIST = insight_ml.load_history() or {}
@@ -690,6 +693,7 @@ def check_insights(live, report):
 def fill_missing(live, track):
     """Any live story without its Pro analysis gets it automatically, newest first, a few per run and inside the money cap
     (Martin, 11 Dec 2026: "debería ser automático"). An analysis that fails twice is not paid for again (live["insight_failed"])."""
+    if not PRO_ON[0]: return   # Pro analyses paused: nothing is written or paid for
     done_back = 0
     failed = live.setdefault("insight_failed", {})
     for b in live["briefs"]:
@@ -704,6 +708,7 @@ def fill_missing(live, track):
     live["insight_failed"] = {k: v for k, v in failed.items() if k in {x["id"] for x in live["briefs"]}}
 def insights_only():
     """Short check run (several times a day): every live story has a correct analysis; missing ones are written within the money cap."""
+    if not PRO_ON[0]: print("Pro analyses paused (SP_INSIGHTS=off): nothing to do."); return
     os.makedirs(os.path.join(OUT, "live"), exist_ok=True)
     spend_load(datetime.now(BOGOTA).date().isoformat())
     lp = os.path.join(OUT, "live", "briefs-live.json")
@@ -752,7 +757,7 @@ def publish(report, today):
                 if a.get("id") == i and not a.get("publishedAt"): a["held"] = "publish limit (SP_MAX_PUBLISH=%d, SP_DAY_MAX=%d)" % (MAX_PUBLISH, DAY_MAX)
             continue
         ins = make_insight(b)
-        if SB_KEY and not ins:   # a story goes live only with its Pro analysis; it waits for the next run (same day) instead
+        if SB_KEY and PRO_ON[0] and not ins:   # a story goes live only with its Pro analysis; it waits for the next run (same day) instead
             why = (INSIGHT_LOG[-1].get("result") if INSIGHT_LOG else "") or "no analysis"
             for a in report["audit"]:
                 if a.get("id") == i and not a.get("publishedAt"):
@@ -908,6 +913,11 @@ def selftest():
     r = {}; st = check_insights(lv, r); assert st["removed"][0]["why"] == ["Pro part not stored in Supabase"] and "ok" not in lv["insights"], "Supabase check"
     g["sb_stored"] = lambda ids: None
     g["make_insight"] = real_mi; g["SB_KEY"] = ""; g["_track_add"] = real_ta; g["sb_stored"] = real_sb
+    # Pro analyses paused: no money kept aside, no analysis written, the story is not held waiting for one
+    PRO_ON[0] = False; g["SB_KEY"] = "selftest"
+    assert _make_insight({"id": "x", "source": {"url": "u"}}) is None, "paused: no analysis is written"
+    lv2 = {"briefs": [{"id": "x"}], "insights": {}}; fill_missing(lv2, {"open": [], "closed": []}); assert lv2["insights"] == {}, "paused: no backfill"
+    PRO_ON[0] = True; g["SB_KEY"] = ""
     g["MIN_RELEVANCE"] = 6; rep, live, summ = run(16, 12, 5); g["MIN_RELEVANCE"] = 4   # relevance below the bar: held
     assert live["briefs"] == [] and all(a["decision"] == "hold" for a in rep["audit"]), "relevance bar"
     # writer thinking setting (11 Dec 2026): only the writer on Sonnet 5.5 changes; the editor never does
