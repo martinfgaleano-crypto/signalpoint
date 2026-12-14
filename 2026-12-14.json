@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-14T18:09:43.347258+00:00",
+ "generatedAt": "2026-12-14T19:52:35.614387+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-14 18:00:37)",
-  "Portafolio": "10 (first date: 2026-12-14T12:44:34-05:00)",
-  "La República": "60 (first date: Mon, 14 Dec 2026 17:52:23 +0000)",
+  "Valora Analitik": "50 (first date: 2026-12-14 19:35:00)",
+  "Portafolio": "10 (first date: 2026-12-14T14:48:21-05:00)",
+  "La República": "60 (first date: Mon, 14 Dec 2026 19:30:46 +0000)",
   "Bloomberg Línea": "12 (first date: Mon, 14 Dec 2026 16:03:02 +0000)",
   "Bloomberg Línea (economía)": "9 (first date: Mon, 14 Dec 2026 15:09:28 +0000)",
-  "Semana (economía)": "17 (first date: Mon, 14 Dec 2026 18:06:03 +0000)",
+  "Semana (economía)": "18 (first date: Mon, 14 Dec 2026 18:15:21 +0000)",
   "El Colombiano (negocios)": "15 (first date: Mon, 14 Dec 2026 17:16:56 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "2 (first date: Mon, 14 Dec 2026 11:45:00 -0500)",
+  "US Securities and Exchange Commission": "1 (first date: Mon, 14 Dec 2026 11:45:00 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "4 (first date: Mon, 14 Dec 2026 11:07:32 GMT)",
-  "CNBC Finance": "5 (first date: Mon, 14 Dec 2026 14:35:08 GMT)",
+  "CNBC Finance": "4 (first date: Mon, 14 Dec 2026 14:35:08 GMT)",
   "NPR Business": "7 (first date: Sun, 13 Dec 2026 07:15:47 -0500)",
   "NPR Economy": "1 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
-  "PBS NewsHour (economy)": "6 (first date: Mon, 14 Dec 2026 13:00:47 -0500)",
-  "CBS MoneyWatch": "12 (first date: Mon, 14 Dec 2026 13:06:37 -0500)",
+  "PBS NewsHour (economy)": "5 (first date: Mon, 14 Dec 2026 13:00:47 -0500)",
+  "CBS MoneyWatch": "11 (first date: Mon, 14 Dec 2026 14:30:56 -0500)",
   "The Guardian (US business)": "6 (first date: Mon, 14 Dec 2026 17:21:14 GMT)"
  },
  "briefs": [
@@ -832,9 +832,9 @@
   {
    "feed": "CBS MoneyWatch",
    "grade": "B",
-   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-   "link": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/",
-   "desc": "The Fed is signaling that policymakers won't come to the stock market's rescue, according to Wall Street analysts. That's rattling investors.",
+   "title": "5 reasons investors are freaking out about AI and fleeing stocks",
+   "link": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+   "desc": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
    "date": "2026-12-11"
   },
   {
@@ -854,35 +854,11 @@
    "date": "2026-12-14"
   },
   {
-   "feed": "CBS MoneyWatch",
-   "grade": "B",
-   "title": "5 reasons investors are freaking out about AI and fleeing stocks",
-   "link": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
-   "desc": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
-   "date": "2026-12-11"
-  },
-  {
    "feed": "La República",
    "grade": "B",
-   "title": "El dólar cerró $3,8 a la baja mientras se esperan las decisiones de los bancos centrales",
-   "link": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-14-de-diciembre-4546203",
-   "desc": "Los futuros del crudo brent LCOc1 subieron US$62, o 0,7%, a US$85,39 por barril. El crudo estadounidense WTI ganó US$62 centavos",
-   "date": "2026-12-14"
-  },
-  {
-   "feed": "CNBC Finance",
-   "grade": "B",
-   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "desc": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-   "date": "2026-12-11"
-  },
-  {
-   "feed": "Portafolio",
-   "grade": "B",
-   "title": "Ley de Rescate y tasa de interés pondrá a prueba al dólar: así podría reaccionar la divisa esta semana en Colombia",
-   "link": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-y-tasa-de-interes-pondra-a-prueba-al-dolar-asi-podria-reaccionar-la-divisa-esta-semana-en-colombia-508252",
-   "desc": "Entre el lunes 14 y el miércoles 16 de diciembre, el Congreso discutirá la Ley de Rescate.",
+   "title": "Gobierno busca cerrar la negociación del salario mínimo a través de consenso",
+   "link": "https://www.larepublica.co/economia/gobierno-busca-cerrar-la-negociacion-del-salario-minimo-a-traves-de-consenso-4546590",
+   "desc": "La ministra también señaló que la discusión debe tener en cuenta los efectos que tendrá la decisión sobre las relaciones laborales, las empresas y los hogares colombianos",
    "date": "2026-12-14"
   },
   {
@@ -894,20 +870,28 @@
    "date": "2026-12-11"
   },
   {
-   "feed": "Semana (economía)",
-   "grade": "B",
-   "title": "Precio del dólar hoy en Colombia: así se mueve la divisa y cuánto pagan las casas de cambio",
-   "link": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-en-colombia-asi-se-mueve-la-divisa-y-cuanto-pagan-las-casas-de-cambio/202605/",
-   "desc": "",
-   "date": "2026-12-14"
-  },
-  {
    "feed": "CNBC Finance",
    "grade": "B",
    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
    "desc": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
    "date": "2026-12-12"
+  },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "¿Cuántos colombianos ganan el salario mínimo? Dane aclara las cifras y revela nuevos datos",
+   "link": "https://www.portafolio.co/economia/gobierno/cuantos-colombianos-ganan-el-salario-minimo-dane-aclara-las-cifras-y-revela-nuevos-datos-508262",
+   "desc": "La entidad reportó una caída superior al 50 % en el número de trabajadores que reciben el salario mínimo.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Semana (economía)",
+   "grade": "B",
+   "title": "Dólar más barato; la divisa mostró una tendencia a la baja a lo largo de la jornada",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-la-divisa-mostro-una-tendencia-a-la-baja-a-lo-largo-de-la-jornada/202621/",
+   "desc": "",
+   "date": "2026-12-14"
   },
   {
    "feed": "Valora Analitik",
@@ -923,6 +907,22 @@
    "title": "Alerta financiera en EE. UU.: ocho de los diez grandes bancos entraron en mercado bajista",
    "link": "https://www.elcolombiano.com/negocios/wall-street-ocho-grandes-bancos-eeuu-mercado-bajista-AP44784859",
    "desc": "El sector financiero estadounidense atraviesa uno de sus momentos más complejos en el mercado bursátil. La caída de las acciones de los principales bancos de Wall Street ya no es un episodio aislado y comienza a generar inquietud por sus posibles repercusiones sobre el crédito, la inversión y el desempeño de la economía. Ocho de los diez bancos más grandes de Estados Unidos entraron en territorio de mercado bajista, luego de registrar pérdidas de al menos 20% frente a sus máximos de los últimos 12 meses. Entre las entidades afectadas están Bank of America, Goldman Sachs, Morgan Stanley, Capita",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "El dólar cerró $3,8 a la baja mientras se esperan decisiones de bancos centrales",
+   "link": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-14-de-diciembre-4546203",
+   "desc": "Los futuros del crudo brent LCOc1 subieron US$62, o 0,7%, a US$85,39 por barril. El crudo estadounidense WTI ganó US$62 centavos",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Bloomberg Línea (economía)",
+   "grade": "B",
+   "title": "De la Espriella tiene en sus manos dos decisiones clave para que las tasas puedan bajar en 2027",
+   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/de-la-espriella-tiene-en-sus-manos-dos-decisiones-clave-para-que-las-tasas-puedan-bajar-en-2027/",
+   "desc": "El incremento del salario mínimo y el alcance de la Ley de Rescate condicionarán el margen del Banco de la República para flexibilizar su política monetaria el próximo año.",
    "date": "2026-12-14"
   }
  ],
@@ -1141,7 +1141,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-14T18:09:44.111689+00:00",
+  "checkedAt": "2026-12-14T19:52:36.532653+00:00",
   "stories": 40,
   "with_analysis": 26,
   "missing": [
