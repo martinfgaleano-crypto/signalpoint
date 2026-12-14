@@ -594,8 +594,8 @@
    "fixed_then_published": 2,
    "last_run": {
     "calls": {
-     "draft": 7,
-     "review": 7
+     "draft": 0,
+     "review": 0
     },
     "limits": {
      "draft": 30,
@@ -603,19 +603,19 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 2,
+    "fixes": 0,
     "tokens": {
      "draft": {
-      "in": 41681,
-      "out": 13126
+      "in": 0,
+      "out": 0
      },
      "review": {
-      "in": 36316,
-      "out": 9320
+      "in": 0,
+      "out": 0
      }
     },
     "money": {
-     "run_usd": 0.5463,
+     "run_usd": 0.0,
      "today_usd": 0.8531,
      "allow_today_usd": 1.1408,
      "run_limit_usd": 1.1408,

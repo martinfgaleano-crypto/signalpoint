@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-14T18:00:15.951063+00:00",
+ "generatedAt": "2026-12-14T18:09:43.347258+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-14 17:40:00)",
-  "Portafolio": "10 (first date: 2026-12-14T11:54:46-05:00)",
+  "Valora Analitik": "50 (first date: 2026-12-14 18:00:37)",
+  "Portafolio": "10 (first date: 2026-12-14T12:44:34-05:00)",
   "La República": "60 (first date: Mon, 14 Dec 2026 17:52:23 +0000)",
   "Bloomberg Línea": "12 (first date: Mon, 14 Dec 2026 16:03:02 +0000)",
-  "Bloomberg Línea (economía)": "9 (first date: Thu, 22 Oct 2026 10:00:00 +0000)",
-  "Semana (economía)": "16 (first date: Mon, 14 Dec 2026 17:51:36 +0000)",
-  "El Colombiano (negocios)": "13 (first date: Mon, 14 Dec 2026 15:35:21 GMT)",
+  "Bloomberg Línea (economía)": "9 (first date: Mon, 14 Dec 2026 15:09:28 +0000)",
+  "Semana (economía)": "17 (first date: Mon, 14 Dec 2026 18:06:03 +0000)",
+  "El Colombiano (negocios)": "15 (first date: Mon, 14 Dec 2026 17:16:56 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "2 (first date: Mon, 14 Dec 2026 11:45:00 -0500)",
@@ -20,8 +20,8 @@
   "CNBC Finance": "5 (first date: Mon, 14 Dec 2026 14:35:08 GMT)",
   "NPR Business": "7 (first date: Sun, 13 Dec 2026 07:15:47 -0500)",
   "NPR Economy": "1 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
-  "PBS NewsHour (economy)": "5 (first date: Sun, 13 Dec 2026 12:42:10 -0500)",
-  "CBS MoneyWatch": "11 (first date: Mon, 14 Dec 2026 12:20:27 -0500)",
+  "PBS NewsHour (economy)": "6 (first date: Mon, 14 Dec 2026 13:00:47 -0500)",
+  "CBS MoneyWatch": "12 (first date: Mon, 14 Dec 2026 13:06:37 -0500)",
   "The Guardian (US business)": "6 (first date: Mon, 14 Dec 2026 17:21:14 GMT)"
  },
  "briefs": [
@@ -764,64 +764,176 @@
    ]
   }
  ],
- "candidates": {
-  "from_feeds": 213,
-  "after_filter": 67,
-  "sample": [
-   "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-   "El Niño: eventual apagón sumaría 42 puntos básicos a la inflación y restaría 1 punto al cr",
-   "Oro cae por temor a un aumento de las tasas debido al alza de los precios del petróleo",
-   "Dólar más caro: la moneda inicia la semana al alza a la espera de la definición del salari",
-   "Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
-   "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-   "Fed's Warsh may not be able to avoid the Cook case much longer"
-  ],
-  "dropped": {
-   "seen": 5,
-   "skip": 7,
-   "no_topic": 121,
-   "duplicate": 1
+ "candidates": [
+  {
+   "feed": "CBS MoneyWatch",
+   "grade": "B",
+   "title": "Repaying student loans? You have until year-end for a rate cut.",
+   "link": "https://www.cbsnews.com/news/student-loan-autopay-rate-reduction-deadline/",
+   "desc": "Savings will vary depending on the size of a borrower's loan, the repayment timeline and the original interest rate.",
+   "date": "2026-12-14"
   },
-  "raw_sample": [
-   [
-    "A",
-    1,
-    "The Employment Situation: November 2026 (BLS data)"
-   ],
-   [
-    "A",
-    4,
-    "Consumer Price Index: November 2026 (BLS data)"
-   ],
-   [
-    "B",
-    0,
-    "Un magnate minero está detrás del Mamelodi Sundowns, el club africano "
-   ],
-   [
-    "B",
-    3,
-    "Colombianos podrán invertir en acciones de Estados Unidos desde su cel"
-   ],
-   [
-    "B",
-    0,
-    "Alex José Saltarín es el nuevo gerente del aeropuerto Ernesto Cortisso"
-   ],
-   [
-    "B",
-    2,
-    "Impuesto al carbono: el mayor costo de la generación térmica pone pres"
-   ]
-  ]
- },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "Esmeraldas colombianas enfrentan retos para crecer en 2027: altos costos, dólar y aranceles amenazan al sector",
+   "link": "https://www.portafolio.co/economia/crecimiento/esmeraldas-colombianas-enfrentan-retos-para-crecer-en-2027-altos-costos-dolar-y-aranceles-amenazan-al-sector-508272",
+   "desc": "Exportaciones suman US$136,5 millones a noviembre. Fedesmeraldas quiere recuperar el mercado estadounidense.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "CNBC Finance",
+   "grade": "B",
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "desc": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Semana (economía)",
+   "grade": "B",
+   "title": "Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados envían carta directa a MinTrabajo",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/sin-voz-en-mesa-de-negociacion-del-salario-minimo-2027-pensionados-de-fondos-privados-envian-carta-directa-a-mintrabajo/202607/",
+   "desc": "",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "PBS NewsHour (economy)",
+   "grade": "B",
+   "title": "How a cap on credit card interest rates could impact borrowers and rewards programs",
+   "link": "https://www.pbs.org/newshour/economy/how-a-cap-on-credit-card-interest-rates-could-impact-borrowers-and-rewards-programs",
+   "desc": "Those with low credit scores might lose access to credit cards altogether if a cap is implemented.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Bloomberg Línea (economía)",
+   "grade": "B",
+   "title": "Los colombianos pierden apetito por endeudarse en medio del alza de las tasas de interés",
+   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/los-colombianos-pierden-apetito-por-endeudarse-en-medio-del-alza-de-las-tasas-de-interes/",
+   "desc": "Davivienda advierte que la disposición de los consumidores a adquirir nuevas obligaciones financieras cayó a su nivel más bajo desde julio de 2024, mientras que la confianza en la economía colombiana volvió a terreno negativo.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Impuesto al carbono: el mayor costo de la generación térmica pone presión sobre tarifas de energía y seguridad eléctrica de Colombia",
+   "link": "https://www.valoraanalitik.com/impuesto-al-carbono-presionaria-las-tarifas-de-energia-en-colombia/",
+   "desc": "La Ley de Rescate Económico busca triplicar el impuesto al carbono, lo que subiría entre 5 % y 6 % la luz en hogares y hasta 9 % para el sector industrial.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Morgan Stanley prevé dólar al alza en Colombia; ve importante oportunidad en tasas de interés",
+   "link": "https://www.valoraanalitik.com/morgan-stanley-preve-dolar-al-alza-en-colombia-ve-importante-oportunidad-en-tasas-de-interes/",
+   "desc": "El banco espera que el peso se debilite de forma gradual, a medida que el Banco de la República empiece a recortar tasas.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "CBS MoneyWatch",
+   "grade": "B",
+   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+   "link": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/",
+   "desc": "The Fed is signaling that policymakers won't come to the stock market's rescue, according to Wall Street analysts. That's rattling investors.",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "Dólar abre al alza este 14 de diciembre y se mantiene por encima de los $3.500",
+   "link": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-cotizacion-precio-trm-FP44782106",
+   "desc": "El dólar comenzó la jornada de este lunes en Colombia con una cotización promedio de $3.510, lo que representa un incremento de $2,93 frente a la Tasa Representativa del Mercado (TRM) , establecida en $3.507,07. Durante la apertura, la divisa registró un precio máximo de $3.510 y un mínimo del mismo valor. Hasta ese momento se habían realizado dos transacciones por un monto total de US$750.000. El comportamiento del mercado cambiario colombiano se produce en medio de un fortalecimiento internacional del dólar, que cotiza cerca de sus niveles más altos en 21 meses y mantiene a otras monedas baj",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "CNBC Economy",
+   "grade": "B",
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "desc": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "CBS MoneyWatch",
+   "grade": "B",
+   "title": "5 reasons investors are freaking out about AI and fleeing stocks",
+   "link": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+   "desc": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "El dólar cerró $3,8 a la baja mientras se esperan las decisiones de los bancos centrales",
+   "link": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-14-de-diciembre-4546203",
+   "desc": "Los futuros del crudo brent LCOc1 subieron US$62, o 0,7%, a US$85,39 por barril. El crudo estadounidense WTI ganó US$62 centavos",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "CNBC Finance",
+   "grade": "B",
+   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "desc": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "Ley de Rescate y tasa de interés pondrá a prueba al dólar: así podría reaccionar la divisa esta semana en Colombia",
+   "link": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-y-tasa-de-interes-pondra-a-prueba-al-dolar-asi-podria-reaccionar-la-divisa-esta-semana-en-colombia-508252",
+   "desc": "Entre el lunes 14 y el miércoles 16 de diciembre, el Congreso discutirá la Ley de Rescate.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "CNBC Economy",
+   "grade": "B",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "desc": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Semana (economía)",
+   "grade": "B",
+   "title": "Precio del dólar hoy en Colombia: así se mueve la divisa y cuánto pagan las casas de cambio",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-en-colombia-asi-se-mueve-la-divisa-y-cuanto-pagan-las-casas-de-cambio/202605/",
+   "desc": "",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "CNBC Finance",
+   "grade": "B",
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "desc": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "date": "2026-12-12"
+  },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Fitch: Tasas de interés e inflación presionarán a los bancos colombianos en 2027; activos y liquidez seguirán estables",
+   "link": "https://www.valoraanalitik.com/fitch-presion-bancos-colombianos-2027/",
+   "desc": "Fitch espera que créditos comerciales impulsen una recuperación gradual; capacidad de pago de los hogares restringirá préstamos de consumo.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "Alerta financiera en EE. UU.: ocho de los diez grandes bancos entraron en mercado bajista",
+   "link": "https://www.elcolombiano.com/negocios/wall-street-ocho-grandes-bancos-eeuu-mercado-bajista-AP44784859",
+   "desc": "El sector financiero estadounidense atraviesa uno de sus momentos más complejos en el mercado bursátil. La caída de las acciones de los principales bancos de Wall Street ya no es un episodio aislado y comienza a generar inquietud por sus posibles repercusiones sobre el crédito, la inversión y el desempeño de la economía. Ocho de los diez bancos más grandes de Estados Unidos entraron en territorio de mercado bajista, luego de registrar pérdidas de al menos 20% frente a sus máximos de los últimos 12 meses. Entre las entidades afectadas están Bank of America, Goldman Sachs, Morgan Stanley, Capita",
+   "date": "2026-12-14"
+  }
+ ],
  "this_run": [
-  "The Guardian (US business) | White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-  "Portafolio | El Niño: eventual apagón sumaría 42 puntos básicos a la inflación y restaría 1 punto al cr",
-  "La República | Oro cae por temor a un aumento de las tasas debido al alza de los precios del petróleo",
-  "Semana (economía) | Dólar más caro: la moneda inicia la semana al alza a la espera de la definición del salari",
-  "El Colombiano (negocios) | Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe"
+  "CBS MoneyWatch | Repaying student loans? You have until year-end for a rate cut.",
+  "Portafolio | Esmeraldas colombianas enfrentan retos para crecer en 2027: altos costos, dólar y arancele",
+  "CNBC Finance | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+  "Semana (economía) | Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados env",
+  "PBS NewsHour (economy) | How a cap on credit card interest rates could impact borrowers and rewards programs",
+  "Bloomberg Línea (economía) | Los colombianos pierden apetito por endeudarse en medio del alza de las tasas de interés",
+  "Valora Analitik | Impuesto al carbono: el mayor costo de la generación térmica pone presión sobre tarifas de"
  ],
  "duplicates_skipped": [
   {
@@ -831,6 +943,7 @@
    "why": "same distinctive figure"
   }
  ],
+ "note": "ANTHROPIC_API_KEY is not set: candidates listed, no drafts written.",
  "audit": [
   {
    "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -1028,7 +1141,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-14T18:03:08.950425+00:00",
+  "checkedAt": "2026-12-14T18:09:44.111689+00:00",
   "stories": 40,
   "with_analysis": 26,
   "missing": [
@@ -1053,8 +1166,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 7,
-   "review": 7
+   "draft": 0,
+   "review": 0
   },
   "limits": {
    "draft": 30,
@@ -1062,19 +1175,19 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 2,
+  "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 41681,
-    "out": 13126
+    "in": 0,
+    "out": 0
    },
    "review": {
-    "in": 36316,
-    "out": 9320
+    "in": 0,
+    "out": 0
    }
   },
   "money": {
-   "run_usd": 0.5463,
+   "run_usd": 0.0,
    "today_usd": 0.8531,
    "allow_today_usd": 1.1408,
    "run_limit_usd": 1.1408,
