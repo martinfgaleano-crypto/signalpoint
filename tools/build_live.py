@@ -76,8 +76,33 @@ def fed_stat():
             "note": f"Range in effect since {sd.strftime('%B')} {sd.day}, {sd.year}, from the Federal Reserve's daily series.",
             "source": {"name": "Federal Reserve, federal funds target range, via FRED (series DFEDTARL and DFEDTARU)", "url": "https://fred.stlouisfed.org/series/DFEDTARU"},
             "es": {"valueText": f"{l:.2f}%–{u:.2f}%".replace(".", ","), "note": f"Rango vigente desde el {sd.day} de {mes} de {sd.year}, según la serie diaria de la Reserva Federal."}}
+MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+def usura_stat():
+    """Usury cap for consumer credit and credit cards in Colombia: 1.5 times the consumer interés bancario corriente
+    that the Superintendencia Financiera certifies each month. Only a rate in force today, within plausible bounds."""
+    p = os.path.join(D, "tibc.json")
+    if not os.path.exists(p): return None
+    try: rows = json.load(open(p))
+    except Exception: return None
+    for r in rows if isinstance(rows, list) else []:
+        if str(r.get("modalidad", "")).strip().upper() != "CONSUMO Y ORDINARIO": continue
+        try:
+            d0, d1 = date.fromisoformat(r["vigencia_desde"][:10]), date.fromisoformat(r["vigencia_hasta"][:10])
+            tibc = float(str(r["interes_bancario_corriente"]).replace("%", "").replace(",", ".").strip())
+        except Exception: continue
+        if not (d0 <= today <= d1) or not (5 <= tibc <= 60): continue
+        u = round(tibc * 1.5 + 1e-9, 2); f = lambda x, sep: f"{x:.2f}".replace(".", sep)
+        return {"valueText": f"{u:.2f}%", "asOf": d0.isoformat(), "until": d1.isoformat(), "tibc": tibc,
+                "note": f"Highest rate a credit card or consumer loan may charge from {d0.strftime('%B')} {d0.day} to {d1.strftime('%B')} {d1.day}, {d1.year}: 1.5 times the consumer bank rate of {tibc:.2f}% certified by the Superintendencia Financiera (effective annual).",
+                "source": {"name": "Superintendencia Financiera de Colombia, interés bancario corriente (resolution " + str(r.get("resolucion", "")).strip() + "), via datos.gov.co", "url": "https://www.datos.gov.co/d/pare-7x5i"},
+                "es": {"valueText": f(u, ",") + "%", "note": f"Lo máximo que puede cobrar una tarjeta de crédito o un crédito de consumo del {d0.day} de {MES[d0.month - 1]} al {d1.day} de {MES[d1.month - 1]} de {d1.year}: 1,5 veces el interés bancario corriente de consumo de " + f(tibc, ",") + " % que certificó la Superintendencia Financiera (efectivo anual)."}}
+    return None
+us = usura_stat()
 fs = fed_stat()
-if fs: out["stats"] = {"fed": fs}
+out["stats"] = {}
+if fs: out["stats"]["fed"] = fs
 else: out["skipped"]["fed"] = "no recent FRED range"
+if us: out["stats"]["usura"] = us
+else: out["skipped"]["usura"] = "no consumer rate in force today"
 json.dump(out, open(os.path.join(D, "markets-live.json"), "w"), indent=1)
 print("live:", sorted(out["markets"]), "skipped:", out["skipped"])

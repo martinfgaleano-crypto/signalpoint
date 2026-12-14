@@ -15,6 +15,13 @@ def save(name, url):
         log[name] = {"ok": True, "bytes": len(b), "url": url, "head": b[:160].decode("utf-8", "replace")}
     except Exception as e:
         log[name] = {"ok": False, "url": url, "error": repr(e)[:300]}
+# Credit rates for Colombian readers (Panel 14 dic: card debt and mortgages in UVR).
+# Interés bancario corriente certified monthly by the Superintendencia Financiera; the usury cap is 1.5 times the consumer rate.
+save("tibc.json", "https://www.datos.gov.co/resource/pare-7x5i.json?" + urllib.parse.urlencode({"$limit": "120", "$order": "vigencia_desde DESC"}))
+# UVR and IBR from Banco de la República's SDMX service. Saved raw only: the site does not show them until the format is checked
+# (on Dec 14, 2026 the service answered 500 for every series, the TRM included).
+for _df in ("DF_UVR", "DF_IBR"):
+    save(f"banrep_{_df.lower()}.csv", f"https://totoro.banrep.gov.co/sdmx/rest/data/BANREP.CIE,{_df}?format=csvfile&lastNObservations=30")
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
 for sid in ["DFEDTARU", "DFEDTARL", "DFEDTAR", "SP500", "NASDAQCOM", "DJIA", "DCOILBRENTEU", "DEXUSEU", "DEXUSAL", "DGS10", "DGS2", "DGS30", "DTB3", "CBBTCUSD", "CPIAUCSL"]:
     save(f"fred_{sid}.csv", FRED + sid)
