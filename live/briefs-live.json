@@ -1,6 +1,120 @@
 {
  "briefs": [
   {
+   "id": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
+   "title": "Businesses ask for a 6.77% minimum wage rise in Colombia, unions ask for 16%, a columnist writes",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/analisis/juan-pablo-lievano-vegalara-2858000/la-eterna-discordia-decembrina-por-el-salario-minimo-4545497"
+   },
+   "summary": "In this opinion column, Juan Pablo Liévano Vegalara, a former head of the Superintendencia de Sociedades, says business groups propose a 6.77% minimum wage rise, based on 6.62% annual inflation to November plus 0.15% productivity. Labor unions propose 16%, citing the idea of a «living wage». He expects no deal, so the Government would have to set the raise by decree. He says that after the 23% rise, workers earning exactly the minimum fell from 2.34 million in 2025 to 1.13 million in 2026, while informality stayed near 55%.",
+   "actors": [
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The columnist says a raise far above 6.77% would raise labor costs, slow business growth and push informality up, but the raise has not been set yet."
+    },
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A bigger raise lifts pay for those with formal jobs, but the columnist says it can cut formal jobs."
+    },
+    {
+     "name": "National Government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must set the raise by decree using the criteria in Law 278 of 1996."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Government decree setting the 2027 minimum wage raise",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the decree against the 6.77% and 16% proposals."
+    },
+    {
+     "text": "Council of State ruling on lawsuits against the previous minimum wage decree",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Council of State's published rulings."
+    }
+   ],
+   "unknowns": [
+    "What raise will the Government set?",
+    "When will the Council of State rule?",
+    "Will informality stay near 55% after the next raise?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "unions",
+    "inflation",
+    "informality"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleos y aumentos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If it happens, a larger minimum wage raise tends to lift pay for formal workers but can make firms hire fewer people.",
+      "why_es": "Si pasa, un aumento mayor del salario mínimo suele subir el pago de quienes tienen empleo formal, pero puede hacer que las empresas contraten menos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a large raise tends to push business costs up, and firms often pass part of them on to prices.",
+      "why_es": "Si pasa, un aumento grande suele subir los costos de las empresas, y estas suelen trasladar parte a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Empresarios piden subir el salario mínimo 6,77 % y las centrales obreras 16 %, escribe un columnista",
+    "summary": "En esta columna de opinión, Juan Pablo Liévano Vegalara, exsuperintendente de Sociedades, dice que los empresarios proponen subir el salario mínimo 6,77 %, con la inflación anual a noviembre de 6,62 % más 0,15 % de productividad. Las centrales obreras piden 16 % con el argumento del «salario vital». Él espera que no haya acuerdo y que el Gobierno fije el aumento por decreto. Dice que tras el alza de 23 %, quienes ganan exactamente el mínimo pasaron de 2,34 millones en 2025 a 1,13 millones en 2026, y la informalidad sigue cerca de 55 %.",
+    "actors": [
+     {
+      "name": "Empresarios",
+      "reason": "El columnista dice que un aumento muy superior a 6,77 % subiría los costos laborales, frenaría el crecimiento de las empresas y aumentaría la informalidad, pero el aumento aún no está definido."
+     },
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "Un aumento mayor sube el pago de quienes tienen empleo formal, pero el columnista dice que puede reducir esos empleos."
+     },
+     {
+      "name": "Gobierno nacional",
+      "reason": "Debe fijar el aumento por decreto con los criterios de la Ley 278 de 1996."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decreto del Gobierno con el aumento del salario mínimo de 2027",
+      "note": "Comparar el decreto con las propuestas de 6,77 % y 16 %."
+     },
+     {
+      "text": "Fallo del Consejo de Estado sobre las demandas contra el decreto anterior",
+      "note": "Revisar las decisiones publicadas por el Consejo de Estado."
+     }
+    ],
+    "unknowns": [
+     "¿Qué aumento fijará el Gobierno?",
+     "¿Cuándo decidirá el Consejo de Estado?",
+     "¿La informalidad seguirá cerca de 55 % tras el próximo aumento?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-13-colombian-economists-now-expect-smaller-interest",
    "title": "Colombian economists now expect smaller interest rate cuts in 2027, ANIF survey shows",
    "category": "Central banks",
@@ -4623,115 +4737,9 @@
      "¿Se mantendrían los rendimientos de crédito citados si llegara una recesión o mayor volatilidad?"
     ]
    }
-  },
-  {
-   "id": "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-",
-   "title": "US PCE inflation rose to 3.8% in October; core at 3.3%, Commerce Department says",
-   "category": "Macro data",
-   "region": "US",
-   "eventDate": "2026-11-25",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
-   },
-   "summary": "The personal consumption expenditures price index rose at a seasonally adjusted 3.8% annual rate in October, in line with the Dow Jones consensus and 0.1 percentage point higher than September. Core PCE, which excludes food and energy, was 3.3%, 0.1 percentage point above the forecast, the Commerce Department reported. A separate revised estimate put third-quarter GDP growth at a 4.3% annualized rate. CNBC reports that the market is fully pricing in a quarter-point Fed rate hike at the Dec. 8-9 meeting.",
-   "actors": [
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Inflation remains well above the 2% target and growth is strong, which supports the case for more tightening, but the source says it is unclear how much more is needed."
-    },
-    {
-     "name": "US households",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Income rose 0.7% in October and the saving rate rose to 4.1%, while consumer prices continue to climb at a 3.8% annual rate."
-    },
-    {
-     "name": "Treasury market investors",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Treasury yields were sharply lower after the release and traders trimmed odds of a third 2027 hike, but the source does not explain the broader effect on holders."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Outcome of the Fed's Dec. 8-9 policy meeting, where the market is fully pricing in a quarter-point hike",
-     "due": "2026-12-09",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Federal Reserve's post-meeting statement and the CME FedWatch probabilities."
-    },
-    {
-     "text": "Implementation details of the new tariffs announced on 14 trading partners including China, the EU and Japan",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check White House and trade agency announcements and subsequent press coverage."
-    },
-    {
-     "text": "Weekly initial jobless claims after the 189,000 reading for the week ending Nov. 21",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare upcoming Labor Department weekly releases with the recent low levels."
-    }
-   ],
-   "unknowns": [
-    "How much more the Fed will need to raise rates in 2027 to bring inflation back to 2%.",
-    "Whether the effects of tariffs and supply shocks are becoming embedded in the wider economy.",
-    "How the new round of tariffs will affect prices and trade flows."
-   ],
-   "tags": [
-    "PCE",
-    "inflation",
-    "Federal Reserve",
-    "rate hike",
-    "GDP",
-    "tariffs"
-   ],
-   "es": {
-    "title": "La inflación PCE de EE. UU. subió a 3,8 % en octubre; la subyacente fue 3,3 %, según Comercio",
-    "summary": "El índice de precios del gasto de consumo personal (PCE) subió a una tasa anual de 3,8 % ajustada estacionalmente en octubre, en línea con el consenso de Dow Jones y 0,1 punto porcentual por encima de septiembre. El PCE subyacente, que excluye alimentos y energía, fue 3,3 %, 0,1 punto porcentual por encima del pronóstico, según el Departamento de Comercio. Una estimación revisada y separada ubicó el crecimiento del PIB del tercer trimestre en una tasa anualizada de 4,3 %. CNBC informa que el mercado descuenta por completo un alza de un cuarto de punto de la Fed en la reunión del 8 y 9 de diciembre.",
-    "actors": [
-     {
-      "name": "Reserva Federal",
-      "reason": "La inflación sigue muy por encima de la meta de 2 % y el crecimiento es fuerte, lo que respalda más ajustes, pero la fuente dice que no está claro cuánto más se necesitará."
-     },
-     {
-      "name": "Hogares de EE. UU.",
-      "reason": "El ingreso subió 0,7 % en octubre y la tasa de ahorro aumentó a 4,1 %, mientras los precios al consumidor siguen subiendo a una tasa anual de 3,8 %."
-     },
-     {
-      "name": "Inversionistas del mercado de Tesoros",
-      "reason": "Los rendimientos de los Tesoros cayeron con fuerza tras el informe y los operadores recortaron la probabilidad de una tercera alza en 2027, pero la fuente no explica el efecto general para los tenedores."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Resultado de la reunión de la Fed del 8 y 9 de diciembre, en la que el mercado descuenta por completo un alza de un cuarto de punto",
-      "note": "Revisar el comunicado de la Reserva Federal tras la reunión y las probabilidades de CME FedWatch."
-     },
-     {
-      "text": "Detalles de la aplicación de los nuevos aranceles anunciados a 14 socios comerciales, entre ellos China, la UE y Japón",
-      "note": "Revisar los anuncios de la Casa Blanca y de las agencias comerciales, y la cobertura de prensa posterior."
-     },
-     {
-      "text": "Solicitudes semanales de subsidio por desempleo tras la cifra de 189.000 de la semana que terminó el 21 de noviembre",
-      "note": "Comparar las próximas publicaciones semanales del Departamento de Trabajo con los niveles bajos recientes."
-     }
-    ],
-    "unknowns": [
-     "Cuánto más tendrá que subir tasas la Fed en 2027 para llevar la inflación de nuevo a 2 %.",
-     "Si los efectos de los aranceles y de los choques de oferta se están arraigando en el resto de la economía.",
-     "Cómo afectará la nueva ronda de aranceles a los precios y a los flujos comerciales."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-13T18:01:52.276292+00:00",
+ "updatedAt": "2026-12-14T11:31:58.167379+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4750,37 +4758,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-11-25-us-pce-inflation-rose-to-3-8-in-october-core-at-": {
-   "tease": "Inflation at 3.8% is nearly twice the Fed's 2% target, and core PCE at 3.3% came in 0.1 percentage point above forecast. With third-quarter GDP revised to a 4.3% annualized rate, there is little sign policy is holding growth back. The December quarter-point hike is already fully priced, so the open question is how much more 2027 requires.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If core inflation stays hot and demand stays strong, then markets tend to price more 2027 hikes, now about 1-in-3 for a third. If prices cool, that odds figure tends to fall further. History is mixed: in 15 of 41 past hikes the dollar in pesos was higher 20 trading days later, median -0.69%, and that could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    }
-   ],
-   "checked": 18,
-   "es": {
-    "tease": "Una inflación de 3,8 % es casi el doble de la meta de 2 % de la Fed, y el PCE subyacente de 3,3 % quedó 0,1 punto porcentual por encima del pronóstico. Con el PIB del tercer trimestre revisado a una tasa anualizada de 4,3 %, hay pocas señales de que la política frene el crecimiento. El alza de un cuarto de punto en diciembre ya está descontada; la duda es cuánto más exigirá 2027.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la inflación subyacente sigue alta y la demanda fuerte, los mercados tienden a descontar más alzas en 2027; hoy la probabilidad de una tercera es de una entre tres. Si los precios se enfrían, esa probabilidad tiende a bajar. El pasado es mixto: en 15 de 41 alzas previas el dólar en pesos subió 20 ruedas después, con mediana de -0,69 %, y podría ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-11-26-fund-managers-flag-ai-linked-recession-risk-and-": {
    "tease": "Chowdhry warns that the AI boom could lead to a recession, either through a collapse in AI investment or through job losses. He still sees opportunity in data centers and in credit yields of around 8.5% and 9.5%. Gelernter adds that portfolios are more correlated than they look, putting the figure at around 15% to 16% in 2026.",
    "first": {
@@ -5805,6 +5782,30 @@
      "Qué cambiaría las cosas"
     ]
    }
+  },
+  "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c": {
+   "tease": "Business groups and unions are far apart. Employers ask for 6.77%, built from 6.62% inflation to November plus 0.15% productivity. Unions ask for 16%, citing a 'living wage'. The columnist expects no deal, so the Government would set the raise by decree. This is one writer's opinion, and the final number is still open.",
+   "first": {
+    "h": "Scenarios",
+    "p": "If the Government lands close to the business figure, firm costs tend to rise less and price pressure tends to stay lower. If it moves toward 16%, formal pay tends to rise more, but the columnist warns of higher costs, more informality and fewer formal jobs. After the 23% rise, workers paid exactly the minimum fell from 2.34 million to 1.13 million."
+   },
+   "parts": [
+    "Who feels it first",
+    "What would change things"
+   ],
+   "basis": [],
+   "checked": 14,
+   "es": {
+    "tease": "Empresarios y centrales obreras están muy lejos. Los empresarios piden 6,77 %, que sale de 6,62 % de inflación a noviembre más 0,15 % de productividad. Las centrales piden 16 %, con el argumento del «salario vital». El columnista espera que no haya acuerdo y que el Gobierno fije el aumento por decreto. Es la opinión de un autor, y la cifra final sigue abierta.",
+    "first": {
+     "h": "Escenarios",
+     "p": "Si el Gobierno se queda cerca de la cifra de los empresarios, los costos de las firmas suelen subir menos y la presión sobre los precios suele ser menor. Si se acerca a 16 %, el pago formal suele subir más, pero el columnista advierte más costos, más informalidad y menos empleo formal. Tras el alza de 23 %, quienes ganan exactamente el mínimo pasaron de 2,34 millones a 1,13 millones."
+    },
+    "parts": [
+     "Quién lo siente primero",
+     "Qué cambiaría las cosas"
+    ]
+   }
   }
  },
  "track": {
@@ -5812,7 +5813,7 @@
   "closed": 4,
   "held": 3,
   "expected": 67,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",

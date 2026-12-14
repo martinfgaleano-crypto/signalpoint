@@ -1,0 +1,340 @@
+{
+ "generatedAt": "2026-12-14T11:30:15.335932+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "1 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-14 11:26:28)",
+  "Portafolio": "10 (first date: 2026-12-13T15:46:43-05:00)",
+  "La República": "60 (first date: Mon, 14 Dec 2026 11:25:07 +0000)",
+  "Bloomberg Línea": "11 (first date: Mon, 14 Dec 2026 10:00:00 +0000)",
+  "Bloomberg Línea (economía)": "8 (first date: Mon, 14 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "8 (first date: Mon, 14 Dec 2026 10:29:53 +0000)",
+  "El Colombiano (negocios)": "6 (first date: Sun, 13 Dec 2026 19:48:03 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "4 (first date: Fri, 11 Dec 2026 14:00:00 -0500)",
+  "US Census Bureau (economic indicators)": "1 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "4 (first date: Mon, 14 Dec 2026 11:07:32 GMT)",
+  "CNBC Finance": "3 (first date: Sat, 12 Dec 2026 18:00:01 GMT)",
+  "NPR Business": "8 (first date: Sun, 13 Dec 2026 07:15:47 -0500)",
+  "NPR Economy": "3 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
+  "PBS NewsHour (economy)": "5 (first date: Sun, 13 Dec 2026 12:42:10 -0500)",
+  "CBS MoneyWatch": "11 (first date: Sun, 13 Dec 2026 09:55:26 -0500)",
+  "The Guardian (US business)": "2 (first date: Sun, 13 Dec 2026 12:00:05 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
+   "title": "Businesses ask for a 6.77% minimum wage rise in Colombia, unions ask for 16%, a columnist writes",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/analisis/juan-pablo-lievano-vegalara-2858000/la-eterna-discordia-decembrina-por-el-salario-minimo-4545497"
+   },
+   "summary": "In this opinion column, Juan Pablo Liévano Vegalara, a former head of the Superintendencia de Sociedades, says business groups propose a 6.77% minimum wage rise, based on 6.62% annual inflation to November plus 0.15% productivity. Labor unions propose 16%, citing the idea of a «living wage». He expects no deal, so the Government would have to set the raise by decree. He says that after the 23% rise, workers earning exactly the minimum fell from 2.34 million in 2025 to 1.13 million in 2026, while informality stayed near 55%.",
+   "actors": [
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The columnist says a raise far above 6.77% would raise labor costs, slow business growth and push informality up, but the raise has not been set yet."
+    },
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A bigger raise lifts pay for those with formal jobs, but the columnist says it can cut formal jobs."
+    },
+    {
+     "name": "National Government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must set the raise by decree using the criteria in Law 278 of 1996."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Government decree setting the 2027 minimum wage raise",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the decree against the 6.77% and 16% proposals."
+    },
+    {
+     "text": "Council of State ruling on lawsuits against the previous minimum wage decree",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Council of State's published rulings."
+    }
+   ],
+   "unknowns": [
+    "What raise will the Government set?",
+    "When will the Council of State rule?",
+    "Will informality stay near 55% after the next raise?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "unions",
+    "inflation",
+    "informality"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleos y aumentos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If it happens, a larger minimum wage raise tends to lift pay for formal workers but can make firms hire fewer people.",
+      "why_es": "Si pasa, un aumento mayor del salario mínimo suele subir el pago de quienes tienen empleo formal, pero puede hacer que las empresas contraten menos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a large raise tends to push business costs up, and firms often pass part of them on to prices.",
+      "why_es": "Si pasa, un aumento grande suele subir los costos de las empresas, y estas suelen trasladar parte a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Empresarios piden subir el salario mínimo 6,77 % y las centrales obreras 16 %, escribe un columnista",
+    "summary": "En esta columna de opinión, Juan Pablo Liévano Vegalara, exsuperintendente de Sociedades, dice que los empresarios proponen subir el salario mínimo 6,77 %, con la inflación anual a noviembre de 6,62 % más 0,15 % de productividad. Las centrales obreras piden 16 % con el argumento del «salario vital». Él espera que no haya acuerdo y que el Gobierno fije el aumento por decreto. Dice que tras el alza de 23 %, quienes ganan exactamente el mínimo pasaron de 2,34 millones en 2025 a 1,13 millones en 2026, y la informalidad sigue cerca de 55 %.",
+    "actors": [
+     {
+      "name": "Empresarios",
+      "reason": "El columnista dice que un aumento muy superior a 6,77 % subiría los costos laborales, frenaría el crecimiento de las empresas y aumentaría la informalidad, pero el aumento aún no está definido."
+     },
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "Un aumento mayor sube el pago de quienes tienen empleo formal, pero el columnista dice que puede reducir esos empleos."
+     },
+     {
+      "name": "Gobierno nacional",
+      "reason": "Debe fijar el aumento por decreto con los criterios de la Ley 278 de 1996."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Decreto del Gobierno con el aumento del salario mínimo de 2027",
+      "note": "Comparar el decreto con las propuestas de 6,77 % y 16 %."
+     },
+     {
+      "text": "Fallo del Consejo de Estado sobre las demandas contra el decreto anterior",
+      "note": "Revisar las decisiones publicadas por el Consejo de Estado."
+     }
+    ],
+    "unknowns": [
+     "¿Qué aumento fijará el Gobierno?",
+     "¿Cuándo decidirá el Consejo de Estado?",
+     "¿La informalidad seguirá cerca de 55 % tras el próximo aumento?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "errors": [
+    "invalid meaning"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 197,
+  "after_filter": 56,
+  "sample": [
+   "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "La eterna discordia decembrina por el salario mínimo",
+   "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former",
+   "De la Espriella tiene en sus manos dos decisiones clave para que las tasas puedan bajar en",
+   "Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por p",
+   "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega",
+   "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+   "Empezó una semana clave para la definición del salario mínimo de 2027: se vence el primer "
+  ],
+  "dropped": {
+   "seen": 5,
+   "skip": 8,
+   "no_topic": 117,
+   "duplicate": 0
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board issues enforcement actions with former employee "
+   ],
+   [
+    "B",
+    1,
+    "Augusto Beltrán, nuevo presidente de Fedegán, pone foco en la producti"
+   ],
+   [
+    "B",
+    1,
+    "Así será el billonario recorte en el gasto del gobierno De la Espriell"
+   ],
+   [
+    "B",
+    0,
+    "Ley de rescate en recta final: entrará a discusiones en plenarias del "
+   ]
+  ]
+ },
+ "this_run": [
+  "CNBC Economy | India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+  "La República | La eterna discordia decembrina por el salario mínimo",
+  "Federal Reserve | Federal Reserve Board issues enforcement actions with former employee of BancFirst, former",
+  "Bloomberg Línea (economía) | De la Espriella tiene en sus manos dos decisiones clave para que las tasas puedan bajar en",
+  "El Colombiano (negocios) | Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por p",
+  "Valora Analitik | Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega"
+ ],
+ "duplicates_skipped": [],
+ "audit": [
+  {
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "gate": "fail",
+   "errors": [
+    "invalid meaning"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
+   "title": "Businesses ask for a 6.77% minimum wage rise in Colombia, unions ask for 16%, a columnist writes",
+   "url": "https://www.larepublica.co/analisis/juan-pablo-lievano-vegalara-2858000/la-eterna-discordia-decembrina-por-el-salario-minimo-4545497",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The summary leaves out that the 2.34 million vs 1.13 million figures are data through September of each year; adding 'as of September' would be more precise.",
+     "'After the 23% rise' could say it was the previous (2026) minimum wage raise, to help readers unfamiliar with the context.",
+     "'0.15% productivity' could be briefly explained (a productivity growth estimate added to inflation) for non-finance readers.",
+     "The source also reports that workers earning below the minimum rose from 11.44 million to 12.68 million (+10.8%). This context is omitted but its absence is not misleading."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The 'Employers' actor is labeled impact 'mixed', but both the source and the draft's own reason give only negative effects: higher labor costs, slower business growth and more informality. Nothing in the source supports a positive side for employers. The label should be 'negative', or 'undetermined' because the raise has not been set yet."
+     ],
+     "minor": [
+      "The summary's 'after the 23% rise' does not say which year's raise this was (the previous decree). A lay reader may not know this.",
+      "The source says the 2.34 million to 1.13 million figures are measured to September. The draft leaves out that cutoff.",
+      "The 'National Government' actor reason says it 'must set the raise by decree'. The columnist presents this as his expectation that talks will end without a deal, not a settled fact. Wording such as 'would have to set the raise by decree if there is no deal' would be more precise.",
+      "Evidence grade B is allowed for press, but this is an opinion column. Consider noting its lower factual weight."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-14T11:31:57.468127+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-14T11:31:57.855054+00:00",
+  "stories": 40,
+  "with_analysis": 38,
+  "missing": [
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [
+  {
+   "id": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
+   "events": [],
+   "rounds": [
+    {
+     "claims": 18,
+     "unsupported": [
+      {
+       "text": "Employers feel it first, because payroll costs change right away. (ES: Los empresarios lo sienten primero, porque la nómina cambia de inmediato.)",
+       "why": "Neither the source nor the brief says who is affected first or that payroll changes immediately. This is a new outcome claim."
+      },
+      {
+       "text": "Workers paid exactly the minimum come next. (ES: Después vienen quienes ganan exactamente el mínimo.)",
+       "why": "The order in which groups are affected is not stated in the source or the brief."
+      }
+     ],
+     "numbers_missing": []
+    },
+    {
+     "claims": 14,
+     "unsupported": [],
+     "numbers_missing": []
+    }
+   ],
+   "result": "published"
+  }
+ ],
+ "budget": {
+  "calls": {
+   "draft": 5,
+   "review": 4
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 24753,
+    "out": 9263
+   },
+   "review": {
+    "in": 20637,
+    "out": 4104
+   }
+  },
+  "money": {
+   "run_usd": 0.3068,
+   "today_usd": 0.3068,
+   "allow_today_usd": 1.1408,
+   "run_limit_usd": 0.5704,
+   "month_usd": 2.0539,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 3/30, review 2/30, US$0.16 of US$0.57 this run)"
+  ]
+ }
+}
