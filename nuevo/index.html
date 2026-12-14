@@ -1295,6 +1295,8 @@ main h2,#view h2{letter-spacing:-.02em}
 .s15-card h3,.slip h3{font-size:18px;letter-spacing:-.01em}
 @media (prefers-reduced-motion:no-preference){#view.enter>*{animation:spUp .45s cubic-bezier(.2,.7,.2,1) both}#view.enter>*:nth-child(2){animation-delay:.05s}#view.enter>*:nth-child(3){animation-delay:.1s}#view.enter>*:nth-child(4){animation-delay:.15s}
  .pc-tile{animation:spUp .5s cubic-bezier(.2,.7,.2,1) both}.pc-tile:nth-child(2){animation-delay:.06s}.pc-tile:nth-child(3){animation-delay:.12s}.pc-tile:nth-child(4){animation-delay:.18s}}
+/* Story reader on phones (14 dic): the page-enter animation keeps a transform on .desk, which traps the fixed full-screen reader inside a 0-px box, so an opened story looked empty. */
+#view.enter>.desk.open{animation:none}
 @keyframes spUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--lift:0 0 0 1px rgba(255,255,255,.07),0 12px 30px rgba(0,0,0,.45)}}
 :root[data-theme=dark]{--lift:0 0 0 1px rgba(255,255,255,.07),0 12px 30px rgba(0,0,0,.45)}
