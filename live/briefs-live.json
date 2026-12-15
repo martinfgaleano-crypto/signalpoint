@@ -1,6 +1,242 @@
 {
  "briefs": [
   {
+   "id": "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "title": "Pensioners in private funds ask Labor Ministry to weigh minimum wage hike's effect on their pensions",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/sin-voz-en-mesa-de-negociacion-del-salario-minimo-2027-pensionados-de-fondos-privados-envian-carta-directa-a-mintrabajo/202607/"
+   },
+   "summary": "Apenpri, an association of pensioners from private pension funds, sent a letter to Labor Minister Natalia López. They have no seat at the three-party table that is negotiating the 2027 minimum wage. Óscar Vásquez of Apenpri says any raise above 7 % would hit them right away, because their pensions only rise with the CPI, Colombia's consumer price index. He also says some pensions have dropped by as much as 30 % to 40 %. They ask that the effect on their pensions be recorded in the commission's minutes or in the decree.",
+   "actors": [
+    {
+     "name": "Pensioners in programmed withdrawal at private funds",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their pensions rise only with the CPI, so a minimum wage raise above inflation raises their costs faster than their income, according to Apenpri."
+    },
+    {
+     "name": "Labor Ministry",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It mediates the negotiation and has received the request, but the source gives no response."
+    },
+    {
+     "name": "Workers earning the minimum wage",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A larger raise lifts their pay directly, the source implies."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the minimum wage decree or commission minutes say about pensioners in programmed withdrawal?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the decree text and the commission minutes once the 2027 raise is set."
+    },
+    {
+     "text": "What raise will be set for the 2027 minimum wage?",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Labor Ministry announcement; the source mentions December 15 as the reference date."
+    }
+   ],
+   "unknowns": [
+    "Has the Labor Ministry answered the letter?",
+    "What raise will the minimum wage get for 2027?",
+    "How many pensioners are affected?"
+   ],
+   "tags": [
+    "minimum wage",
+    "pensions",
+    "Apenpri",
+    "Labor Ministry",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay of minimum wage earners",
+      "es": "Pago de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for those who keep earning it.",
+      "why_es": "Un salario mínimo más alto suele subir el pago de quienes siguen ganándolo."
+     },
+     {
+      "en": "What CPI-tied pensions buy",
+      "es": "Lo que alcanzan a comprar las pensiones atadas al IPC",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If the minimum wage rises faster than inflation, pensions that only follow the CPI tend to lose ground against costs tied to the minimum wage.",
+      "why_es": "Si el salario mínimo sube más que la inflación, las pensiones que solo siguen el IPC suelen quedar rezagadas frente a costos ligados al mínimo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Pensionados de fondos privados piden a MinTrabajo tener en cuenta el efecto del alza del salario mínimo en sus mesadas",
+    "summary": "Apenpri, asociación de pensionados de fondos privados, envió una carta a la ministra de Trabajo, Natalia López. No tienen voz en la mesa tripartita que negocia el salario mínimo de 2027. Óscar Vásquez, de Apenpri, dice que cualquier aumento por encima de 7 % los afectaría de inmediato, pues sus mesadas solo suben con el IPC, el índice de precios al consumidor. Afirma que algunas mesadas han bajado hasta 30 % o 40 %. Piden que el efecto quede en el acta de la comisión o en el decreto.",
+    "actors": [
+     {
+      "name": "Pensionados en retiro programado de fondos privados",
+      "reason": "Según Apenpri, sus mesadas solo suben con el IPC, así que un aumento del mínimo por encima de la inflación eleva sus costos más rápido que sus ingresos."
+     },
+     {
+      "name": "Ministerio de Trabajo",
+      "reason": "Media en la negociación y recibió la solicitud, pero la fuente no trae respuesta."
+     },
+     {
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "Un aumento mayor sube directamente su pago, según se desprende de la fuente."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué dirán el decreto del salario mínimo o el acta de la comisión sobre los pensionados en retiro programado?",
+      "note": "Revisar el texto del decreto y las actas cuando se fije el aumento de 2027."
+     },
+     {
+      "text": "¿Qué aumento se fijará para el salario mínimo de 2027?",
+      "note": "Revisar el anuncio del Ministerio de Trabajo; la fuente menciona el 15 de diciembre como fecha de referencia."
+     }
+    ],
+    "unknowns": [
+     "¿El Ministerio de Trabajo respondió la carta?",
+     "¿Cuánto subirá el salario mínimo en 2027?",
+     "¿Cuántos pensionados están afectados?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "title": "St. Louis Fed president Musalem expects a few more interest rate increases to bring inflation down",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Finance",
+    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+   },
+   "summary": "Alberto Musalem, president of the St. Louis Fed, said on CNBC that he expects a few more rate increases through the spring. He did not say how many. Less than a week earlier, the Fed raised its key rate by a quarter of a percentage point, the second increase since September. CPI inflation was 3.7% in November, or 2.9% without food and energy, and Fed officials projected at least two more increases in 2027 and inflation back at 2% only in 2029.",
+   "actors": [
+    {
+     "name": "Borrowers in the US",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "More rate increases tend to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Savers in the US",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher rates tend to raise what savings accounts and deposits pay."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It has missed its 2% inflation target for more than 5½ years and faces criticism from President Trump, who said it is «KILLING THE MARKET»."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its next meeting on interest rates?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next policy statement and the officials' new projections."
+    },
+    {
+     "text": "Will US inflation readings move toward the Fed's 2% target?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next monthly CPI reports with the 3.7% reading for November."
+    }
+   ],
+   "unknowns": [
+    "How many more rate increases Musalem thinks are needed.",
+    "Whether inflation falls as fast as Fed officials project.",
+    "How the economy will respond to higher rates."
+   ],
+   "tags": [
+    "Fed",
+    "Musalem",
+    "interest rates",
+    "inflation",
+    "CPI"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its key rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a savings account or CDT pays",
+      "es": "Lo que paga una cuenta de ahorros o un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central-bank rates tend to lift what banks pay savers.",
+      "why_es": "Tasas más altas del banco central suelen subir lo que los bancos pagan a quienes ahorran."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which slows price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, lo que frena el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Musalem, de la Fed de San Luis, espera unas cuantas alzas más de tasas para bajar la inflación",
+    "summary": "Alberto Musalem, presidente de la Fed de San Luis, dijo en CNBC que espera unas cuantas alzas más de tasas hasta la primavera. No dijo cuántas. Menos de una semana antes, la Fed subió su tasa clave en un cuarto de punto porcentual, la segunda alza desde septiembre. El IPC de noviembre fue 3,7 %, o 2,9 % sin alimentos ni energía. Los funcionarios de la Fed proyectaron al menos dos alzas más en 2027 y una inflación de 2 % solo en 2029.",
+    "actors": [
+     {
+      "name": "Deudores en EE. UU.",
+      "reason": "Más alzas de tasas suelen encarecer los préstamos y las tarjetas de crédito."
+     },
+     {
+      "name": "Ahorradores en EE. UU.",
+      "reason": "Tasas más altas suelen subir lo que pagan las cuentas de ahorro y los depósitos."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Lleva más de 5½ años sin cumplir su meta de inflación de 2 % y recibe críticas del presidente Trump, quien dijo que «está MATANDO EL MERCADO»."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas en su próxima reunión?",
+      "note": "Revisar el próximo comunicado de la Fed y las nuevas proyecciones de sus funcionarios."
+     },
+     {
+      "text": "¿Se acercará la inflación de EE. UU. a la meta de 2 % de la Fed?",
+      "note": "Comparar los próximos informes mensuales del IPC con el 3,7 % de noviembre."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas más cree Musalem que hacen falta.",
+     "Si la inflación baja tan rápido como proyectan los funcionarios de la Fed.",
+     "Cómo responderá la economía a tasas más altas."
+    ]
+   }
+  },
+  {
    "id": "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
    "title": "The dollar opened Monday at 3,510 pesos, 3 pesos above the official rate",
    "category": "Macro data",
@@ -4552,220 +4788,9 @@
      "¿Nasdaq admitió o negó los hallazgos y qué otros compromisos se aplican?"
     ]
    }
-  },
-  {
-   "id": "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no",
-   "title": "ADP: US private employers added 76,000 jobs in November, 1,000 above consensus",
-   "category": "Macro data",
-   "region": "US",
-   "eventDate": "2026-12-02",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC Economy",
-    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
-   },
-   "summary": "ADP reported that US private-sector employment rose by 76,000 in November, up from a downwardly revised 67,000 in October and 1,000 above the Dow Jones consensus. Education and health services led with 40,000 jobs, followed by leisure and hospitality (18,000), financial activities (13,000) and construction (12,000). Professional and business services and manufacturing each lost 5,000 jobs, and natural resources and mining lost 4,000. ADP said base pay rose 3.3% from a year earlier and gross pay rose 4.8%, both up 0.1 percentage point.",
-   "actors": [
-    {
-     "name": "Education and health services employers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "The sector led November hiring with 40,000 new jobs, according to ADP."
-    },
-    {
-     "name": "Manufacturing and professional and business services",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Each sector lost 5,000 jobs in November in the ADP data."
-    },
-    {
-     "name": "Large companies (more than 500 workers)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Job gains tilted away from large firms, which added just 13,000 positions."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Officials have described the jobs picture as solid and have shifted their attention to inflation, which has been above the 2% target for about 5½ years."
-    }
-   ],
-   "watch": [
-    {
-     "text": "BLS November nonfarm payrolls release, with consensus at 86,000 jobs",
-     "due": "2026-12-04",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the BLS headline figure with the 86,000 consensus and with ADP's 76,000."
-    },
-    {
-     "text": "US unemployment rate in the BLS report, expected to hold at 4.1%",
-     "due": "2026-12-04",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the November unemployment rate in the BLS release against the 4.1% expectation."
-    },
-    {
-     "text": "Next ADP report and any revision to the November figure",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check whether the 76,000 estimate is revised in ADP's next monthly release."
-    }
-   ],
-   "unknowns": [
-    "Will the BLS payrolls count confirm the pace shown by ADP?",
-    "Will the low-fire, low-hire pattern persist, given that hiring remains below prior trends?",
-    "Will wage growth stay modest enough not to add to inflation pressure?"
-   ],
-   "tags": [
-    "ADP",
-    "US jobs",
-    "private payrolls",
-    "labor market",
-    "Federal Reserve",
-    "wages"
-   ],
-   "es": {
-    "title": "ADP: empleadores privados de EE. UU. sumaron 76.000 empleos en noviembre, 1.000 más que el consenso",
-    "summary": "ADP informó que el empleo del sector privado de EE. UU. aumentó en 76.000 en noviembre, frente a 67.000 en octubre (revisado a la baja) y 1.000 por encima del consenso de Dow Jones. Educación y servicios de salud lideraron con 40.000 empleos, seguidos por ocio y hostelería (18.000), actividades financieras (13.000) y construcción (12.000). Servicios profesionales y empresariales y manufactura perdieron 5.000 empleos cada uno, y recursos naturales y minería perdió 4.000. ADP indicó que el salario base subió 3,3 % anual y el salario bruto 4,8 %, ambos 0,1 punto porcentual más que en la lectura previa.",
-    "actors": [
-     {
-      "name": "Empleadores de educación y servicios de salud",
-      "reason": "El sector lideró la contratación de noviembre con 40.000 empleos nuevos, según ADP."
-     },
-     {
-      "name": "Manufactura y servicios profesionales y empresariales",
-      "reason": "Cada sector perdió 5.000 empleos en noviembre según los datos de ADP."
-     },
-     {
-      "name": "Grandes empresas (más de 500 trabajadores)",
-      "reason": "Las ganancias de empleo se inclinaron lejos de las grandes empresas, que sumaron solo 13.000 puestos."
-     },
-     {
-      "name": "Reserva Federal",
-      "reason": "Sus funcionarios han descrito el panorama laboral como sólido y han centrado su atención en la inflación, que lleva unos 5,5 años por encima de la meta de 2 %."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Publicación del BLS de nóminas no agrícolas de noviembre, con consenso de 86.000 empleos",
-      "note": "Comparar la cifra del BLS con el consenso de 86.000 y con los 76.000 de ADP."
-     },
-     {
-      "text": "Tasa de desempleo de EE. UU. en el informe del BLS, que se espera se mantenga en 4,1 %",
-      "note": "Verificar la tasa de desempleo de noviembre en el reporte del BLS frente a la expectativa de 4,1 %."
-     },
-     {
-      "text": "Próximo informe de ADP y posible revisión de la cifra de noviembre",
-      "note": "Revisar si la estimación de 76.000 se modifica en la próxima publicación mensual de ADP."
-     }
-    ],
-    "unknowns": [
-     "¿Confirmará el conteo de nóminas del BLS el ritmo que muestra ADP?",
-     "¿Persistirá el patrón de pocos despidos y pocas contrataciones, con la contratación por debajo de las tendencias previas?",
-     "¿Seguirá el crecimiento salarial siendo lo bastante moderado para no añadir presión inflacionaria?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi",
-   "title": "Fed Board finalizes rule letting banks and credit unions use intermediaries on FedNow",
-   "category": "Regulation",
-   "region": "US",
-   "eventDate": "2026-12-01",
-   "evidence": "A",
-   "source": {
-    "name": "Federal Reserve Board",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-   },
-   "summary": "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service. The final rule is consistent with the proposal issued in April 2026. The Board says it would, for example, allow FedNow participants to transact with correspondent banks for the international portion of a cross-border payment. Before the amendments, a FedNow transfer could include only two U.S. banks; the rule becomes effective 30 days after publication in the Federal Register.",
-   "actors": [
-    {
-     "name": "U.S. banks participating in FedNow",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "They gain flexibility to route FedNow transfers through intermediaries, including correspondent banks, instead of being limited to two U.S. banks per transfer."
-    },
-    {
-     "name": "U.S. credit unions",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "The rule explicitly extends the ability to use intermediaries to credit unions, widening the payment arrangements available to them on FedNow."
-    },
-    {
-     "name": "Correspondent banks",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "They could be used by FedNow participants for the international portion of cross-border payments, but the source does not describe the effect on their business."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Publication of the final rule in the Federal Register, which starts the 30-day period before it takes effect",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Federal Register for the Regulation J notice and its stated effective date."
-    },
-    {
-     "text": "Announcements of new private sector FedNow use cases involving intermediaries, including cross-border payments",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review Federal Reserve Financial Services and participant announcements after the rule takes effect."
-    }
-   ],
-   "unknowns": [
-    "On what exact date will the rule take effect, given it depends on Federal Register publication?",
-    "Which intermediaries and participants will start using the new capability, and when?",
-    "What operational or eligibility requirements will apply to intermediaries?"
-   ],
-   "tags": [
-    "FedNow",
-    "Regulation J",
-    "instant payments",
-    "cross-border",
-    "credit unions",
-    "Federal Reserve"
-   ],
-   "es": {
-    "title": "La Fed finaliza regla que permite a bancos y cooperativas de crédito usar intermediarios en FedNow",
-    "summary": "La Junta de la Reserva Federal finalizó el martes una regla que permitirá a los bancos y cooperativas de crédito de EE. UU. usar intermediarios para transferir fondos a través del servicio FedNow. La regla final es coherente con la propuesta emitida en abril de 2026. Según la Junta, permitiría, por ejemplo, que los participantes de FedNow operen con bancos corresponsales para facilitar el tramo internacional de un pago transfronterizo. Antes de las modificaciones, una transferencia por FedNow solo podía incluir dos bancos estadounidenses; la regla entrará en vigor 30 días después de su publicación en el Federal Register.",
-    "actors": [
-     {
-      "name": "Bancos de EE. UU. participantes en FedNow",
-      "reason": "Ganan flexibilidad para enrutar transferencias de FedNow mediante intermediarios, incluidos bancos corresponsales, en lugar de limitarse a dos bancos estadounidenses por transferencia."
-     },
-     {
-      "name": "Cooperativas de crédito de EE. UU.",
-      "reason": "La regla extiende expresamente a las cooperativas de crédito la posibilidad de usar intermediarios, ampliando los esquemas de pago disponibles en FedNow."
-     },
-     {
-      "name": "Bancos corresponsales",
-      "reason": "Podrían ser utilizados por los participantes de FedNow para el tramo internacional de pagos transfronterizos, pero la fuente no describe el efecto sobre su negocio."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Publicación de la regla final en el Federal Register, que inicia el plazo de 30 días antes de su entrada en vigor",
-      "note": "Revisar en el Federal Register el aviso sobre la Regulación J y la fecha de vigencia indicada."
-     },
-     {
-      "text": "Anuncios de nuevos casos de uso privados de FedNow con intermediarios, incluidos los pagos transfronterizos",
-      "note": "Revisar los anuncios de Federal Reserve Financial Services y de los participantes una vez la regla entre en vigor."
-     }
-    ],
-    "unknowns": [
-     "¿En qué fecha exacta entrará en vigor la regla, dado que depende de su publicación en el Federal Register?",
-     "¿Qué intermediarios y participantes empezarán a usar la nueva capacidad y cuándo?",
-     "¿Qué requisitos operativos o de elegibilidad se aplicarán a los intermediarios?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-14T19:52:36.956152+00:00",
+ "updatedAt": "2026-12-15T10:21:50.740057+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4784,54 +4809,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-12-01-fed-board-finalizes-rule-letting-banks-and-credi": {
-   "tease": "The Fed has loosened a design limit on FedNow. Until now, a transfer could include only two U.S. banks. Under the final rule, banks and credit unions can bring in intermediaries, such as correspondent banks handling the international portion of a cross-border payment. It is a rule change for the system. It does not yet show any new payment product.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If participants and intermediaries build services once the rule takes effect, FedNow tends to see more varied payment uses, cross-border ones included. If operating requirements for intermediaries prove heavy, uptake tends to be slower and narrower. If the rule is adopted without much private sector interest, the practical change tends to stay small."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 32,
-   "es": {
-    "tease": "La Fed flexibilizó un límite de diseño de FedNow. Hasta ahora, una transferencia podía incluir solo dos bancos de EE. UU. Con la regla final, los bancos y las cooperativas de crédito pueden incorporar intermediarios, como bancos corresponsales que gestionen el tramo internacional de un pago transfronterizo. Es un cambio de reglas del sistema. Todavía no muestra ningún producto de pago nuevo.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si los participantes y los intermediarios desarrollan servicios cuando la regla entre en vigor, FedNow tiende a ver usos de pago más variados, incluidos los transfronterizos. Si los requisitos operativos para los intermediarios resultan pesados, la adopción tiende a ser más lenta y limitada. Si hay poco interés del sector privado, el cambio práctico tiende a ser pequeño."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-12-02-adp-us-private-employers-added-76-000-jobs-in-no": {
-   "tease": "ADP's 76,000 private jobs for November is a steady, modest gain, just 1,000 above consensus and up from a downwardly revised 67,000 in October. Hiring is concentrated in healthcare and hospitality, while manufacturing and professional services shrank. Pay growth edged up 0.1 point to 3.3% for base pay. The picture is stable rather than strong.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the BLS count on Friday lands near the 86,000 consensus with unemployment at 4.1%, the low-fire, low-hire reading tends to hold and the Fed's focus stays on inflation. If it comes in well below ADP's 76,000, concern about weakening hiring tends to grow. A much stronger print would tend to shift attention back to wages."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 20,
-   "es": {
-    "tease": "Los 76.000 empleos privados de noviembre según ADP muestran un avance estable y modesto: 1.000 por encima del consenso y más que los 67.000 de octubre, revisados a la baja. La contratación se concentra en salud y hostelería, mientras manufactura y servicios profesionales retrocedieron. El salario base subió 0,1 punto, a 3,3 %. El panorama es estable, no fuerte.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el dato del BLS del viernes queda cerca del consenso de 86.000 y el desempleo en 4,1 %, la lectura de pocos despidos y pocas contrataciones tiende a mantenerse y la Fed seguiría centrada en la inflación. Si resulta muy inferior a los 76.000 de ADP, tendería a crecer la preocupación por una contratación débil. Un dato mucho más fuerte devolvería la atención a los salarios."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-04-anif-says-colombia-s-dollar-rise-in-november-ref": {
    "tease": "ANIF reads November's dollar jump in Colombia as a mix of outside and local pressure. Abroad, higher US inflation expectations led the market to price about 75 basis points of Federal Reserve hikes during 2027. At home, the peso had strengthened more than fundamentals justified, and doubts over fiscal adjustment added risk. ANIF sees that fiscal doubt as perhaps the more decisive local factor.",
    "first": {
@@ -5463,7 +5440,7 @@
   "closed": 6,
   "held": 3,
   "expected": 64,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",

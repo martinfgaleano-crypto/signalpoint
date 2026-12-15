@@ -1,0 +1,812 @@
+{
+ "generatedAt": "2026-12-15T10:18:57.741267+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-15 02:24:00)",
+  "Portafolio": "10 (first date: 2026-12-14T21:13:09-05:00)",
+  "La República": "60 (first date: Tue, 15 Dec 2026 06:31:00 +0000)",
+  "Bloomberg Línea": "13 (first date: Tue, 15 Dec 2026 06:46:00 +0000)",
+  "Bloomberg Línea (economía)": "14 (first date: Tue, 15 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "26 (first date: Tue, 15 Dec 2026 09:58:07 +0000)",
+  "El Colombiano (negocios)": "24 (first date: Tue, 15 Dec 2026 01:28:19 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "1 (first date: Mon, 14 Dec 2026 11:45:00 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "4 (first date: Tue, 15 Dec 2026 03:30:00 GMT)",
+  "CNBC Finance": "6 (first date: Tue, 15 Dec 2026 03:30:00 GMT)",
+  "NPR Business": "6 (first date: Tue, 15 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "1 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
+  "PBS NewsHour (economy)": "5 (first date: Mon, 14 Dec 2026 16:38:58 -0500)",
+  "CBS MoneyWatch": "9 (first date: Mon, 14 Dec 2026 16:08:00 -0500)",
+  "The Guardian (US business)": "6 (first date: Mon, 14 Dec 2026 17:21:14 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "title": "St. Louis Fed president Musalem expects a few more interest rate increases to bring inflation down",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Finance",
+    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+   },
+   "summary": "Alberto Musalem, president of the St. Louis Fed, said on CNBC that he expects a few more rate increases through the spring. He did not say how many. Less than a week earlier, the Fed raised its key rate by a quarter of a percentage point, the second increase since September. CPI inflation was 3.7% in November, or 2.9% without food and energy, and Fed officials projected at least two more increases in 2027 and inflation back at 2% only in 2029.",
+   "actors": [
+    {
+     "name": "Borrowers in the US",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "More rate increases tend to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Savers in the US",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher rates tend to raise what savings accounts and deposits pay."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It has missed its 2% inflation target for more than 5½ years and faces criticism from President Trump, who said it is «KILLING THE MARKET»."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its next meeting on interest rates?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next policy statement and the officials' new projections."
+    },
+    {
+     "text": "Will US inflation readings move toward the Fed's 2% target?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next monthly CPI reports with the 3.7% reading for November."
+    }
+   ],
+   "unknowns": [
+    "How many more rate increases Musalem thinks are needed.",
+    "Whether inflation falls as fast as Fed officials project.",
+    "How the economy will respond to higher rates."
+   ],
+   "tags": [
+    "Fed",
+    "Musalem",
+    "interest rates",
+    "inflation",
+    "CPI"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its key rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a savings account or CDT pays",
+      "es": "Lo que paga una cuenta de ahorros o un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central-bank rates tend to lift what banks pay savers.",
+      "why_es": "Tasas más altas del banco central suelen subir lo que los bancos pagan a quienes ahorran."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which slows price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, lo que frena el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Musalem, de la Fed de San Luis, espera unas cuantas alzas más de tasas para bajar la inflación",
+    "summary": "Alberto Musalem, presidente de la Fed de San Luis, dijo en CNBC que espera unas cuantas alzas más de tasas hasta la primavera. No dijo cuántas. Menos de una semana antes, la Fed subió su tasa clave en un cuarto de punto porcentual, la segunda alza desde septiembre. El IPC de noviembre fue 3,7 %, o 2,9 % sin alimentos ni energía. Los funcionarios de la Fed proyectaron al menos dos alzas más en 2027 y una inflación de 2 % solo en 2029.",
+    "actors": [
+     {
+      "name": "Deudores en EE. UU.",
+      "reason": "Más alzas de tasas suelen encarecer los préstamos y las tarjetas de crédito."
+     },
+     {
+      "name": "Ahorradores en EE. UU.",
+      "reason": "Tasas más altas suelen subir lo que pagan las cuentas de ahorro y los depósitos."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Lleva más de 5½ años sin cumplir su meta de inflación de 2 % y recibe críticas del presidente Trump, quien dijo que «está MATANDO EL MERCADO»."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas en su próxima reunión?",
+      "note": "Revisar el próximo comunicado de la Fed y las nuevas proyecciones de sus funcionarios."
+     },
+     {
+      "text": "¿Se acercará la inflación de EE. UU. a la meta de 2 % de la Fed?",
+      "note": "Comparar los próximos informes mensuales del IPC con el 3,7 % de noviembre."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas más cree Musalem que hacen falta.",
+     "Si la inflación baja tan rápido como proyectan los funcionarios de la Fed.",
+     "Cómo responderá la economía a tasas más altas."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-g20-leaders-meet-in-miami-trump-hopes-to-extend-",
+   "title": "G20 leaders meet in Miami; Trump hopes to extend the 20% US-China tariff truce",
+   "category": "Geopolitics",
+   "region": "US / Global",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/globoeconomia/el-g20-reune-85-del-pib-mundial-en-miami-4546975"
+   },
+   "summary": "President Donald Trump hosted G20 leaders on Monday at his golf club in South Florida. The group represents 85% of world GDP and 75% of international trade. Trump has said he hopes to extend a truce that caps tariffs between the US and China at 20%. Chinese president Xi Jinping said trade imbalances should be handled with more cooperation, not trade restrictions, and Brazil's president Lula criticized broad tariff increases. The White House said no major announcements are expected from the Trump and Xi dinner on Tuesday.",
+   "actors": [
+    {
+     "name": "US and Chinese exporters",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "An extension of the 20% tariff cap would keep their trade costs from rising, but the source says the White House expects no major announcements."
+    },
+    {
+     "name": "Brazil",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Lula criticized discriminatory tariffs and Brazil says it will not give in to US tariff threats."
+    },
+    {
+     "name": "Ukraine",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Zelenski was left out of the summit while Putin was invited to speak by videoconference."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether Trump and Xi extend the tariff truce after their Tuesday dinner",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check White House and Chinese government statements after the dinner."
+    },
+    {
+     "text": "Whether the summit produces any trade agreements or a joint statement",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the summit's final communications and press reports."
+    }
+   ],
+   "unknowns": [
+    "Will the US-China tariff truce be extended, and for how long?",
+    "Will the divisions over Ukraine affect trade decisions?",
+    "Will any new tariffs follow the summit?"
+   ],
+   "tags": [
+    "G20",
+    "Trump",
+    "Xi Jinping",
+    "tariffs",
+    "US-China",
+    "Ukraine"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Líderes del G20 se reúnen en Miami; Trump espera prorrogar la tregua de aranceles de 20 % con China",
+    "summary": "El presidente Donald Trump recibió el lunes a los líderes del G20 en su club de golf del sur de Florida. El grupo representa 85 % del PIB mundial y 75 % del comercio internacional. Trump dijo que espera prorrogar una tregua que limita a 20 % los aranceles entre Estados Unidos y China. El presidente chino, Xi Jinping, dijo que los desequilibrios comerciales se resuelven con más cooperación y no con restricciones, y el presidente de Brasil, Lula, criticó las subidas generalizadas de aranceles. La Casa Blanca dijo que no espera anuncios importantes de la cena del martes entre Trump y Xi.",
+    "actors": [
+     {
+      "name": "Exportadores de Estados Unidos y China",
+      "reason": "Prorrogar el tope de 20 % evitaría que suban sus costos de comercio, pero la fuente dice que la Casa Blanca no espera anuncios importantes."
+     },
+     {
+      "name": "Brasil",
+      "reason": "Lula criticó los aranceles discriminatorios y Brasil dice que no cederá ante las amenazas arancelarias de Estados Unidos."
+     },
+     {
+      "name": "Ucrania",
+      "reason": "Zelenski quedó fuera de la cumbre mientras Putin fue invitado a intervenir por videoconferencia."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si Trump y Xi prorrogan la tregua de aranceles tras su cena del martes",
+      "note": "Revisar los comunicados de la Casa Blanca y del gobierno chino después de la cena."
+     },
+     {
+      "text": "Si la cumbre deja acuerdos comerciales o una declaración conjunta",
+      "note": "Revisar las comunicaciones finales de la cumbre y la prensa."
+     }
+    ],
+    "unknowns": [
+     "¿Se prorrogará la tregua de aranceles entre Estados Unidos y China, y por cuánto tiempo?",
+     "¿Afectarán las divisiones por Ucrania las decisiones comerciales?",
+     "¿Habrá nuevos aranceles después de la cumbre?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-a-10-cap-on-us-credit-card-rates-could-save-fami",
+   "title": "A 10% cap on US credit card rates could save families hundreds of dollars but cut rewards and access",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/how-a-cap-on-credit-card-interest-rates-could-impact-borrowers-and-rewards-programs"
+   },
+   "summary": "The new Congress will likely debate a cap on credit card interest rates, an idea President Donald Trump supports. The most discussed proposal is 10%, while the current median rate is 22.2%. Using the New York Fed's median balance of $6,700, a 10% cap would cut yearly interest from about $1,480 to about $668, a saving of $814. Banks say a cap would hurt lending, and the Vanderbilt Policy Accelerator estimated that issuers would likely cut rewards by $27 billion a year. The number of people who would lose access to cards is unknown.",
+   "actors": [
+    {
+     "name": "Cardholders who carry a balance",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A lower rate cuts the interest they pay each year, about $814 on the median balance."
+    },
+    {
+     "name": "Cardholders who pay in full each month",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Banks would likely cut rewards such as points and cash back, which interest and merchant fees help fund."
+    },
+    {
+     "name": "Borrowers with low credit scores",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Vanderbilt estimated those with scores below 600 would likely lose card access under a 10% cap."
+    },
+    {
+     "name": "Credit card issuers such as Citigroup",
+     "ticker": "C",
+     "impact": "adverse",
+     "reason": "Citigroup CEO Jane Fraser said a 10% cap would make lending so unprofitable that banks would cut credit to 100 million Americans."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether Congress introduces and votes on a credit card rate cap bill",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional records for bills and votes."
+    },
+    {
+     "text": "What rate level any proposal sets, 10% or higher",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Vanderbilt found little impact at 15%, so the level matters."
+    },
+    {
+     "text": "Whether banks announce cuts to rewards or card lending",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review bank announcements and earnings calls."
+    }
+   ],
+   "unknowns": [
+    "How many Americans would lose access to credit cards under a cap?",
+    "Would the cap apply to existing balances, as the proposals describe?",
+    "How much would banks really lose, given revenue from fees besides interest?"
+   ],
+   "tags": [
+    "credit cards",
+    "interest rate cap",
+    "Congress",
+    "rewards",
+    "banks"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If it happens, a legal cap tends to push the rates banks can charge on cards down.",
+      "why_es": "Si pasa, un tope legal suele bajar las tasas que los bancos pueden cobrar en las tarjetas."
+     },
+     {
+      "en": "Card rewards and perks",
+      "es": "Puntos y beneficios de tarjetas",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, banks tend to cut rewards when they earn less from interest.",
+      "why_es": "Si pasa, los bancos suelen recortar beneficios cuando ganan menos por intereses."
+     },
+     {
+      "en": "Access to credit for risky borrowers",
+      "es": "Acceso a crédito de quienes tienen mal historial",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, lenders tend to avoid borrowers whose risk is too high for the capped rate.",
+      "why_es": "Si pasa, los bancos suelen evitar a quienes tienen un riesgo demasiado alto para la tasa topada."
+     }
+    ]
+   },
+   "es": {
+    "title": "Un tope de 10 % a las tasas de tarjetas en EE. UU. ahorraría cientos de dólares, pero recortaría beneficios y acceso",
+    "summary": "El nuevo Congreso probablemente debatirá un tope a las tasas de interés de las tarjetas de crédito, idea que apoya el presidente Donald Trump. La propuesta más comentada es de 10 %, mientras la tasa mediana actual es de 22,2 %. Con el saldo mediano de 6.700 dólares, según la Fed de Nueva York, un tope de 10 % bajaría el interés anual de unos 1.480 dólares a unos 668, un ahorro de 814 dólares. Los bancos dicen que un tope afectaría el crédito, y el Vanderbilt Policy Accelerator estimó que los emisores recortarían beneficios por unos 27.000 millones de dólares al año. Se desconoce cuántas personas perderían acceso a tarjetas.",
+    "actors": [
+     {
+      "name": "Clientes que mantienen saldo en la tarjeta",
+      "reason": "Una tasa menor reduce el interés anual que pagan, unos 814 dólares sobre el saldo mediano."
+     },
+     {
+      "name": "Clientes que pagan el total cada mes",
+      "reason": "Los bancos probablemente recortarían beneficios como puntos y devolución de dinero, que se financian con intereses y comisiones de comercios."
+     },
+     {
+      "name": "Personas con puntaje de crédito bajo",
+      "reason": "Vanderbilt estimó que quienes tienen puntajes por debajo de 600 probablemente perderían acceso con un tope de 10 %."
+     },
+     {
+      "name": "Emisores de tarjetas como Citigroup",
+      "reason": "La presidenta ejecutiva de Citigroup, Jane Fraser, dijo que un tope de 10 % haría tan poco rentable prestar que los bancos reducirían el crédito a 100 millones de estadounidenses."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el Congreso presenta y vota un proyecto de tope a las tasas de tarjetas",
+      "note": "Revisar los registros del Congreso."
+     },
+     {
+      "text": "Qué nivel de tasa fija cualquier propuesta, 10 % o más",
+      "note": "Vanderbilt encontró poco efecto con 15 %, así que el nivel importa."
+     },
+     {
+      "text": "Si los bancos anuncian recortes de beneficios o de crédito en tarjetas",
+      "note": "Revisar comunicados y presentaciones de resultados de los bancos."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántos estadounidenses perderían acceso a tarjetas con un tope?",
+     "¿El tope se aplicaría a los saldos existentes, como describen las propuestas?",
+     "¿Cuánto perderían realmente los bancos, dado que tienen ingresos distintos a los intereses?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "title": "Pensioners in private funds ask Labor Ministry to weigh minimum wage hike's effect on their pensions",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-14",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/sin-voz-en-mesa-de-negociacion-del-salario-minimo-2027-pensionados-de-fondos-privados-envian-carta-directa-a-mintrabajo/202607/"
+   },
+   "summary": "Apenpri, an association of pensioners from private pension funds, sent a letter to Labor Minister Natalia López. They have no seat at the three-party table that is negotiating the 2027 minimum wage. Óscar Vásquez of Apenpri says any raise above 7 % would hit them right away, because their pensions only rise with the CPI, Colombia's consumer price index. He also says some pensions have dropped by as much as 30 % to 40 %. They ask that the effect on their pensions be recorded in the commission's minutes or in the decree.",
+   "actors": [
+    {
+     "name": "Pensioners in programmed withdrawal at private funds",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their pensions rise only with the CPI, so a minimum wage raise above inflation raises their costs faster than their income, according to Apenpri."
+    },
+    {
+     "name": "Labor Ministry",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It mediates the negotiation and has received the request, but the source gives no response."
+    },
+    {
+     "name": "Workers earning the minimum wage",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A larger raise lifts their pay directly, the source implies."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the minimum wage decree or commission minutes say about pensioners in programmed withdrawal?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the decree text and the commission minutes once the 2027 raise is set."
+    },
+    {
+     "text": "What raise will be set for the 2027 minimum wage?",
+     "due": "2026-12-15",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Labor Ministry announcement; the source mentions December 15 as the reference date."
+    }
+   ],
+   "unknowns": [
+    "Has the Labor Ministry answered the letter?",
+    "What raise will the minimum wage get for 2027?",
+    "How many pensioners are affected?"
+   ],
+   "tags": [
+    "minimum wage",
+    "pensions",
+    "Apenpri",
+    "Labor Ministry",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay of minimum wage earners",
+      "es": "Pago de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for those who keep earning it.",
+      "why_es": "Un salario mínimo más alto suele subir el pago de quienes siguen ganándolo."
+     },
+     {
+      "en": "What CPI-tied pensions buy",
+      "es": "Lo que alcanzan a comprar las pensiones atadas al IPC",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If the minimum wage rises faster than inflation, pensions that only follow the CPI tend to lose ground against costs tied to the minimum wage.",
+      "why_es": "Si el salario mínimo sube más que la inflación, las pensiones que solo siguen el IPC suelen quedar rezagadas frente a costos ligados al mínimo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Pensionados de fondos privados piden a MinTrabajo tener en cuenta el efecto del alza del salario mínimo en sus mesadas",
+    "summary": "Apenpri, asociación de pensionados de fondos privados, envió una carta a la ministra de Trabajo, Natalia López. No tienen voz en la mesa tripartita que negocia el salario mínimo de 2027. Óscar Vásquez, de Apenpri, dice que cualquier aumento por encima de 7 % los afectaría de inmediato, pues sus mesadas solo suben con el IPC, el índice de precios al consumidor. Afirma que algunas mesadas han bajado hasta 30 % o 40 %. Piden que el efecto quede en el acta de la comisión o en el decreto.",
+    "actors": [
+     {
+      "name": "Pensionados en retiro programado de fondos privados",
+      "reason": "Según Apenpri, sus mesadas solo suben con el IPC, así que un aumento del mínimo por encima de la inflación eleva sus costos más rápido que sus ingresos."
+     },
+     {
+      "name": "Ministerio de Trabajo",
+      "reason": "Media en la negociación y recibió la solicitud, pero la fuente no trae respuesta."
+     },
+     {
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "Un aumento mayor sube directamente su pago, según se desprende de la fuente."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué dirán el decreto del salario mínimo o el acta de la comisión sobre los pensionados en retiro programado?",
+      "note": "Revisar el texto del decreto y las actas cuando se fije el aumento de 2027."
+     },
+     {
+      "text": "¿Qué aumento se fijará para el salario mínimo de 2027?",
+      "note": "Revisar el anuncio del Ministerio de Trabajo; la fuente menciona el 15 de diciembre como fecha de referencia."
+     }
+    ],
+    "unknowns": [
+     "¿El Ministerio de Trabajo respondió la carta?",
+     "¿Cuánto subirá el salario mínimo en 2027?",
+     "¿Cuántos pensionados están afectados?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Repaying student loans? You have until year-end for a rate cut.",
+   "url": "https://www.cbsnews.com/news/student-loan-autopay-rate-reduction-deadline/",
+   "errors": [
+    "invalid translation"
+   ]
+  },
+  {
+   "title": "El subsidio que De la Espriella no quiso tocar y que podría costarle a Colombia COP$21,8 billones",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/el-subsidio-que-de-la-espriella-no-quiso-tocar-y-que-podria-costarle-a-colombia-cop218-billones/",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree",
+    "checkpoint 2: checkpoint kind and status must agree"
+   ]
+  },
+  {
+   "title": "Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por persona",
+   "url": "https://www.elcolombiano.com/negocios/carne-res-consumo-subio-crecio-salario-minimo-PB44769574",
+   "errors": [
+    "invalid translation"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 237,
+  "after_filter": 64,
+  "sample": [
+   "Repaying student loans? You have until year-end for a rate cut.",
+   "El subsidio que De la Espriella no quiso tocar y que podría costarle a Colombia COP$21,8 b",
+   "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "El G20 reúne 85% del PIB mundial, tensiones comerciales y geopolíticas, temas a tratar",
+   "How a cap on credit card interest rates could impact borrowers and rewards programs",
+   "Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por p",
+   "Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados env",
+   "Fed's Warsh may not be able to avoid the Cook case much longer"
+  ],
+  "dropped": {
+   "seen": 7,
+   "skip": 12,
+   "no_topic": 141,
+   "duplicate": 2
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    0,
+    "Reforma tributaria sube los impuestos a vehículos eléctricos e híbrido"
+   ],
+   [
+    "B",
+    0,
+    "Colombia rompe relaciones con Cuba y Nicaragua: diplomáticos tienen 24"
+   ],
+   [
+    "B",
+    0,
+    "Tributaria crea a impuesto a bebidas hidratantes y sueros tipo Electro"
+   ],
+   [
+    "B",
+    0,
+    "Ahora | De la Espriella anuncia billonaria rebaja de gastos para 2026;"
+   ]
+  ]
+ },
+ "this_run": [
+  "CBS MoneyWatch | Repaying student loans? You have until year-end for a rate cut.",
+  "Bloomberg Línea (economía) | El subsidio que De la Espriella no quiso tocar y que podría costarle a Colombia COP$21,8 b",
+  "CNBC Finance | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+  "La República | El G20 reúne 85% del PIB mundial, tensiones comerciales y geopolíticas, temas a tratar",
+  "PBS NewsHour (economy) | How a cap on credit card interest rates could impact borrowers and rewards programs",
+  "El Colombiano (negocios) | Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por p",
+  "Semana (economía) | Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados env"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Ni 6,77%, ni 16%: estas son las nuevas propuestas de salario mínimo 2027; empresarios se sube y sindicatos se bajan",
+   "url": "https://www.portafolio.co/economia/ni-6-77-ni-16-estas-son-las-nuevas-propuestas-de-salario-minimo-2027-empresarios-se-sube-y-sindicatos-se-bajan-508290",
+   "duplicate_of": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Salario mínimo de 2027: este sería el poder adquisitivo real con un alza del 6,77 % frente a una del 16 %",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/salario-minimo-2027-este-seria-el-poder-adquisitivo-real-con-un-alza-del-677-frente-a-una-del-16/202655/",
+   "duplicate_of": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "title": "Repaying student loans? You have until year-end for a rate cut.",
+   "url": "https://www.cbsnews.com/news/student-loan-autopay-rate-reduction-deadline/",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
+  },
+  {
+   "title": "El subsidio que De la Espriella no quiso tocar y que podría costarle a Colombia COP$21,8 billones",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/el-subsidio-que-de-la-espriella-no-quiso-tocar-y-que-podria-costarle-a-colombia-cop218-billones/",
+   "gate": "fail",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree",
+    "checkpoint 2: checkpoint kind and status must agree"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "title": "St. Louis Fed president Musalem expects a few more interest rate increases to bring inflation down",
+   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The English summary says 'CPI inflation' without spelling it out. Writing 'consumer prices (CPI)' would help readers with no finance training. The Spanish 'IPC' is familiar to Colombian readers.",
+     "The savings move mentions a 'CDT', which is a Colombian product. The Fed does not set Colombian CDT rates, so the link is indirect. Consider saying 'savings accounts and deposits in the US' or explaining the indirect channel.",
+     "Region 'US / Global' could simply be 'US', since the story is about US monetary policy.",
+     "The source quotes Musalem as saying 'through the spring of this year' in a December interview, which is ambiguous. The draft's 'through the spring' handles it reasonably."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-15T10:21:48.679324+00:00"
+  },
+  {
+   "id": "2026-12-14-g20-leaders-meet-in-miami-trump-hopes-to-extend-",
+   "title": "G20 leaders meet in Miami; Trump hopes to extend the 20% US-China tariff truce",
+   "url": "https://www.larepublica.co/globoeconomia/el-g20-reune-85-del-pib-mundial-en-miami-4546975",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Actor 'Brazil' is marked 'adverse' without support. The source only reports Lula criticizing discriminatory tariffs and broad tariff increases. It reports no tariff, cost or other concrete harm to Brazil from the summit or US-China talks.",
+     "Brazil's reason says 'Brazil says it will not give in to US tariff threats'. That claim comes only from a related-article link headline embedded in the page ('Brasil advierte que no cederá a amenazas arancelarias de Estados Unidos'), not from the article body. It is not supported by this source's reporting. The same error appears in the Spanish version."
+    ],
+    "minor": [
+     "Actor 'Ukraine' is marked 'adverse' for being excluded from the summit. This is a diplomatic setback, not a market or economic impact, and may not belong in actors.",
+     "The summary does not say the truce refers to Trump's second term ('durante su segundo mandato'). This adds slight ambiguity about when the 20% cap began.",
+     "The title's 'tariff truce' would read more clearly with a short gloss, such as 'deal capping tariffs at 20%'. The summary explains it."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-14-a-10-cap-on-us-credit-card-rates-could-save-fami",
+   "title": "A 10% cap on US credit card rates could save families hundreds of dollars but cut rewards and access",
+   "url": "https://www.pbs.org/newshour/economy/how-a-cap-on-credit-card-interest-rates-could-impact-borrowers-and-rewards-programs",
+   "gate": "pass",
+   "numbers_missing": [
+    "27.000"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "Watch item 'What rate level any proposal sets, 10% or higher' / 'Qué nivel de tasa fija cualquier propuesta, 10 % o más' leaves out a possible outcome: a cap set below 10%. It should cover below 10%, 10%, and above 10%, for example 'below, at, or above 10%'."
+    ],
+    "minor": [
+     "Spanish summary says 'unos 27.000 millones de dólares' (approximate), while the English gives '$27 billion' without 'about'. The source gives the figure without a qualifier.",
+     "Spanish watch note 'Revisar los registros del Congreso.' drops 'for bills and votes' from the English note.",
+     "The Fraser line merges a paraphrase ('reduce credit card lending to 100 million Americans') with a direct quote ('It would make it so unprofitable for us to lend'). The meaning is preserved, but the source says she gave no specifics on who would be affected.",
+     "Unknown 'Would the cap apply to existing balances, as the proposals describe?' is oddly framed. The source states that all proposals involve a retroactive reduction, so this is less an unknown than a question of final bill design.",
+     "Relevance for a Colombian reader is limited: this is US consumer-credit regulation with no shown effect on Colombian prices, rates, or the peso. It is region-tagged US, so it is acceptable."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por persona",
+   "url": "https://www.elcolombiano.com/negocios/carne-res-consumo-subio-crecio-salario-minimo-PB44769574",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "title": "Pensioners in private funds ask Labor Ministry to weigh minimum wage hike's effect on their pensions",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/sin-voz-en-mesa-de-negociacion-del-salario-minimo-2027-pensionados-de-fondos-privados-envian-carta-directa-a-mintrabajo/202607/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The 'Workers earning the minimum wage' actor (favorable) rests on an implication: the source only says the raise's impact goes beyond those who earn it. The direction follows from basic economics, but the reason could say so instead of 'the source implies'.",
+     "'Programmed withdrawal' (retiro programado) appears in actor names and watch items without a short explanation. One line saying it is the private funds' payout scheme would help readers.",
+     "'Three-party table' could name the parties (employers, unions, government via the Labor Ministry) for clarity.",
+     "Category 'Macro data' is a loose fit; 'Policy' or 'Labor/Pensions' may suit better.",
+     "The source calls Apenpri a 'sindicato' (union) and an association; 'association' is acceptable."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The meaning move labelled 'Jobs and raises' / 'Empleo y salarios' shows dir 1 (up) with good 1. This implies employment rises with a higher minimum wage. Standard textbook economics holds that a minimum wage raised above market levels tends to raise pay for those who keep their jobs but can reduce employment, especially formal jobs. The why text only covers pay, so either relabel the move as pay only or drop 'Jobs' from the label.",
+      "The meaning move 'Pensions tied to the CPI' has dir 0 but good -1. Its why text says these pensions 'tend to lose ground', which is a downward move in their real value relative to costs tied to the minimum wage. The direction contradicts the explanation and would confuse a reader."
+     ],
+     "minor": [
+      "Category 'Macro data' is a loose fit; this is a minimum wage and pensions policy story, not a data release.",
+      "Source calls Apenpri a 'sindicato' (union) and the draft calls it an 'association'. Its full name supports this, so the wording is acceptable.",
+      "The 'favorable' impact for minimum wage earners is inferred ('the source implies'). The source only says the raise affects those who earn it. This is acceptable as hedged, but it could be stated more cautiously.",
+      "The summary omits the letter's request for measures to soften the negative effect on pensions, which the source lists alongside recording it in the minutes or decree.",
+      "'Three-party table' could briefly name the three parties (business groups, unions, government) for clarity."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-15T10:21:48.680540+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-15T10:21:50.004341+00:00",
+  "stories": 40,
+  "with_analysis": 24,
+  "missing": [
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+   "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
+   "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
+   "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 8,
+   "review": 5
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 42113,
+    "out": 15029
+   },
+   "review": {
+    "in": 22569,
+    "out": 6944
+   }
+  },
+  "money": {
+   "run_usd": 0.4637,
+   "today_usd": 0.4637,
+   "allow_today_usd": 1.16,
+   "run_limit_usd": 0.58,
+   "month_usd": 3.0639,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}

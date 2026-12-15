@@ -110,3 +110,61 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-14-whi
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t-es.png
+
+Pensionados de fondos privados piden a MinTrabajo tener en cuenta el efecto del alza del salario mínimo en sus mesadas
+
+Apenpri, asociación de pensionados de fondos privados, envió una carta a la ministra de Trabajo, Natalia López.
+
+Qué significa para ti:
+↑ Pago de quienes ganan el mínimo (bueno para ti)
+↓ Lo que alcanzan a comprar las pensiones atadas al IPC (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t-en.png
+
+Pensioners in private funds ask Labor Ministry to weigh minimum wage hike's effect on their pensions
+
+Apenpri, an association of pensioners from private pension funds, sent a letter to Labor Minister Natalia López.
+
+What it means for you:
+↑ Pay of minimum wage earners (good for you)
+↓ What CPI-tied pensions buy (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor-es.png
+
+Musalem, de la Fed de San Luis, espera unas cuantas alzas más de tasas para bajar la inflación
+
+Alberto Musalem, presidente de la Fed de San Luis, dijo en CNBC que espera unas cuantas alzas más de tasas hasta la primavera.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga una cuenta de ahorros o un CDT (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor-en.png
+
+St. Louis Fed president Musalem expects a few more interest rate increases to bring inflation down
+
+Alberto Musalem, president of the St.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a savings account or CDT pays (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor/?de=ig
+
+Not investment advice. #markets #investing #economy
+

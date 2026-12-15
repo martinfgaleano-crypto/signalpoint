@@ -625,6 +625,70 @@
     "hit": []
    },
    "short_of_min": 1
+  },
+  "2026-12-15": {
+   "insight_checks": [],
+   "insight_status": {
+    "with_analysis": 24,
+    "missing": [
+     "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+     "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+     "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+     "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+     "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+     "2026-12-13-colombian-economists-now-expect-smaller-interest",
+     "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+     "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+     "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+     "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+     "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+     "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+     "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+     "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
+     "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
+     "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
+    ],
+    "removed": []
+   },
+   "drafted": 4,
+   "rejected_by_gate": 3,
+   "held_by_review": 2,
+   "published": 2,
+   "held_by_publish_limit": 0,
+   "fixed_then_published": 1,
+   "last_run": {
+    "calls": {
+     "draft": 8,
+     "review": 5
+    },
+    "limits": {
+     "draft": 30,
+     "review": 30
+    },
+    "max_publish": 8,
+    "day_max": 12,
+    "fixes": 1,
+    "tokens": {
+     "draft": {
+      "in": 42113,
+      "out": 15029
+     },
+     "review": {
+      "in": 22569,
+      "out": 6944
+     }
+    },
+    "money": {
+     "run_usd": 0.4637,
+     "today_usd": 0.4637,
+     "allow_today_usd": 1.16,
+     "run_limit_usd": 0.58,
+     "month_usd": 3.0639,
+     "month_cap_usd": 20.0
+    },
+    "hit": []
+   },
+   "short_of_min": 3
   }
  }
 }
