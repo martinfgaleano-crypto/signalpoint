@@ -1,6 +1,132 @@
 {
  "briefs": [
   {
+   "id": "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "title": "Colombia's official dollar rate is 3,502.50 pesos, 4.57 pesos lower, as Congress and BanRep decide",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-15",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-se-mantiene-sobre-los-3-500-y-a-la-espera-de-ley-de-rescate-y-tasa-de-interes-508324"
+   },
+   "summary": "The official dollar rate (TRM) for December 15 is 3,502.50 pesos, 4.57 pesos below the previous day's 3,507.07 pesos. Daniel Londoño Tapia of Global66 expects the dollar to move between 3,440 and 3,580 pesos this week. Congress debates the Rescue Law until December 16, and BanRep's board meets on December 18 to decide on its 12.25% rate. According to Portafolio, some in the market expect a rise to 12.50%, although surveys pointed to no change.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A timely approval without cuts to expected revenue could lower fiscal risk, while a long process could push the dollar up."
+    },
+    {
+     "name": "Households and firms paying in dollars",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A dollar near 3,500 pesos raises or lowers import and debt costs depending on where it goes this week."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its December 18 decision on the 12.25% rate could widen the gap with rates abroad if it raises."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will Congress do with the Rescue Law by December 16?",
+     "due": "2026-12-16",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional reports on whether the bill passes or extraordinary sessions are called."
+    },
+    {
+     "text": "What will BanRep's board decide on its rate on December 18?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's announcement after the meeting."
+    },
+    {
+     "text": "Where will the dollar trade against the 3,440 to 3,580 peso range this week?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily official rates published by Portafolio or the Superfinanciera."
+    }
+   ],
+   "unknowns": [
+    "Will the Rescue Law keep the revenue the government expects?",
+    "Will BanRep hold or change its rate?",
+    "How will US data and other central banks' decisions move the dollar?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "BanRep",
+    "Rescue Law",
+    "Colombia",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If it happens, a delayed Rescue Law tends to raise fiscal risk and push the dollar up.",
+      "why_es": "Si pasa, una Ley de Rescate demorada suele aumentar el riesgo fiscal y empujar el dólar al alza."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a BanRep rate rise tends to make loans and cards more expensive.",
+      "why_es": "Si pasa, un alza de la tasa del Banco de la República suele encarecer créditos y tarjetas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar oficial en Colombia es de $3.502,50, bajó $4,57, con Congreso y BanRep por decidir",
+    "summary": "La tasa oficial del dólar (TRM) para el 15 de diciembre es de $3.502,50, es decir $4,57 menos que los $3.507,07 del día anterior. Daniel Londoño Tapia, de Global66, espera que el dólar se mueva esta semana entre $3.440 y $3.580. El Congreso debate la Ley de Rescate hasta el 16 de diciembre y la junta del Banco de la República se reúne el 18 para decidir sobre su tasa de 12,25 %. Según Portafolio, una parte del mercado prevé un alza a 12,50 %, aunque las encuestas apuntaban a dejarla igual.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Una aprobación a tiempo y sin recortes a los ingresos previstos podría bajar el riesgo fiscal, y un trámite largo podría subir el dólar."
+     },
+     {
+      "name": "Hogares y empresas que pagan en dólares",
+      "reason": "Un dólar cerca de $3.500 encarece o abarata importaciones y deudas según hacia dónde se mueva esta semana."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su decisión del 18 de diciembre sobre la tasa de 12,25 % podría ampliar la diferencia con las tasas de otros países si la sube."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué hará el Congreso con la Ley de Rescate antes del 16 de diciembre?",
+      "note": "Revisar los reportes del Congreso sobre si se aprueba o se convocan sesiones extraordinarias."
+     },
+     {
+      "text": "¿Qué decidirá la junta del Banco de la República sobre su tasa el 18 de diciembre?",
+      "note": "Revisar el comunicado del Banco tras la reunión."
+     },
+     {
+      "text": "¿Dónde cerrará el dólar frente al rango de $3.440 a $3.580 esta semana?",
+      "note": "Comparar la TRM diaria publicada por Portafolio o la Superfinanciera."
+     }
+    ],
+    "unknowns": [
+     "¿La Ley de Rescate mantendrá el recaudo que espera el Gobierno?",
+     "¿El Banco de la República dejará su tasa igual o la cambiará?",
+     "¿Cómo moverán el dólar los datos de Estados Unidos y las decisiones de otros bancos centrales?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
    "title": "Pensioners in private funds ask Labor Ministry to weigh minimum wage hike's effect on their pensions",
    "category": "Macro data",
@@ -4682,115 +4808,9 @@
      "¿Cuánto frenarán la desinflación el fenómeno de El Niño y la indexación de precios y salarios?"
     ]
    }
-  },
-  {
-   "id": "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing",
-   "title": "SEC: Nasdaq to pay US$8 million to settle listing-rule charge over microcap IPO reviews",
-   "category": "Regulation",
-   "region": "US",
-   "eventDate": "2026-12-04",
-   "evidence": "A",
-   "source": {
-    "name": "US Securities and Exchange Commission",
-    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
-   },
-   "summary": "The SEC announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an US$8 million civil penalty. The payment settles the SEC's charge that Nasdaq failed to comply with a Nasdaq listing rule when reviewing microcap IPO applications. The excerpt provided does not give further details on the rule or the period involved.",
-   "actors": [
-    {
-     "name": "Nasdaq Stock Market LLC",
-     "ticker": "NDAQ",
-     "impact": "adverse",
-     "reason": "It pays an US$8 million civil penalty and is charged with failing to comply with its own listing rule."
-    },
-    {
-     "name": "Microcap IPO applicants",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Nasdaq's review of their applications is the subject of the charge, but the excerpt does not say how they are affected."
-    },
-    {
-     "name": "Investors in microcap listings",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The case concerns the quality of listing reviews, but the excerpt does not describe any effect on investors."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Publication of the SEC order or further details describing the rule and the review failures",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the SEC press release and the related administrative order on sec.gov."
-    },
-    {
-     "text": "Any change by Nasdaq to its microcap IPO review procedures or listing standards",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review Nasdaq announcements and rule filings for amendments."
-    },
-    {
-     "text": "Any Nasdaq public statement or filing on the settlement",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Nasdaq's press releases and regulatory filings."
-    }
-   ],
-   "unknowns": [
-    "Which Nasdaq listing rule was not complied with, and over what period?",
-    "How many microcap IPO applications were affected?",
-    "Did Nasdaq admit or deny the findings, and what other undertakings apply?"
-   ],
-   "tags": [
-    "SEC",
-    "Nasdaq",
-    "microcap",
-    "IPO",
-    "listing rules",
-    "civil penalty"
-   ],
-   "es": {
-    "title": "SEC: Nasdaq pagará US$8 millones por cargo de incumplir regla de listado en revisión de OPI microcap",
-    "summary": "La SEC anunció que The Nasdaq Stock Market LLC, una bolsa de valores nacional, pagará una multa civil de US$8 millones. El pago resuelve el cargo de la SEC de que Nasdaq incumplió una regla de listado propia al revisar solicitudes de OPI de empresas de microcapitalización. El extracto disponible no ofrece más detalles sobre la regla ni sobre el periodo involucrado.",
-    "actors": [
-     {
-      "name": "Nasdaq Stock Market LLC",
-      "reason": "Paga una multa civil de US$8 millones y enfrenta el cargo de incumplir su propia regla de listado."
-     },
-     {
-      "name": "Solicitantes de OPI de microcapitalización",
-      "reason": "La revisión de sus solicitudes por parte de Nasdaq es objeto del cargo, pero el extracto no indica cómo los afecta."
-     },
-     {
-      "name": "Inversionistas en listados de microcapitalización",
-      "reason": "El caso se refiere a la calidad de las revisiones de listado, pero el extracto no describe efectos sobre los inversionistas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Publicación de la orden de la SEC o de más detalles sobre la regla y las fallas en las revisiones",
-      "note": "Consultar el comunicado de la SEC y la orden administrativa relacionada en sec.gov."
-     },
-     {
-      "text": "Cualquier cambio de Nasdaq en sus procedimientos de revisión de OPI microcap o en sus estándares de listado",
-      "note": "Revisar los anuncios de Nasdaq y sus presentaciones regulatorias sobre modificaciones."
-     },
-     {
-      "text": "Cualquier pronunciamiento o presentación pública de Nasdaq sobre el acuerdo",
-      "note": "Consultar los comunicados y las presentaciones regulatorias de Nasdaq."
-     }
-    ],
-    "unknowns": [
-     "¿Qué regla de listado de Nasdaq se incumplió y durante qué periodo?",
-     "¿Cuántas solicitudes de OPI de microcapitalización se vieron afectadas?",
-     "¿Nasdaq admitió o negó los hallazgos y qué otros compromisos se aplican?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-15T10:21:50.740057+00:00",
+ "updatedAt": "2026-12-15T14:48:38.237622+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",

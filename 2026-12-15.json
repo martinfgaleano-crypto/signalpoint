@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-15T10:18:57.741267+00:00",
+ "generatedAt": "2026-12-15T14:47:24.404228+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
-  "US Bureau of Labor Statistics": "2 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data))",
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-15 02:24:00)",
-  "Portafolio": "10 (first date: 2026-12-14T21:13:09-05:00)",
-  "La República": "60 (first date: Tue, 15 Dec 2026 06:31:00 +0000)",
-  "Bloomberg Línea": "13 (first date: Tue, 15 Dec 2026 06:46:00 +0000)",
-  "Bloomberg Línea (economía)": "14 (first date: Tue, 15 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "26 (first date: Tue, 15 Dec 2026 09:58:07 +0000)",
-  "El Colombiano (negocios)": "24 (first date: Tue, 15 Dec 2026 01:28:19 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-15 14:40:00)",
+  "Portafolio": "10 (first date: 2026-12-15T09:25:31-05:00)",
+  "La República": "60 (first date: Tue, 15 Dec 2026 14:38:55 +0000)",
+  "Bloomberg Línea": "15 (first date: Tue, 15 Dec 2026 14:42:29 +0000)",
+  "Bloomberg Línea (economía)": "15 (first date: Tue, 15 Dec 2026 14:43:25 +0000)",
+  "Semana (economía)": "29 (first date: Tue, 15 Dec 2026 14:20:08 +0000)",
+  "El Colombiano (negocios)": "27 (first date: Tue, 15 Dec 2026 13:21:52 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "1 (first date: Mon, 14 Dec 2026 11:45:00 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "4 (first date: Tue, 15 Dec 2026 03:30:00 GMT)",
+  "CNBC Economy": "6 (first date: Tue, 15 Dec 2026 14:45:59 GMT)",
   "CNBC Finance": "6 (first date: Tue, 15 Dec 2026 03:30:00 GMT)",
-  "NPR Business": "6 (first date: Tue, 15 Dec 2026 05:00:00 -0500)",
-  "NPR Economy": "1 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
+  "NPR Business": "6 (first date: Tue, 15 Dec 2026 06:30:00 -0500)",
+  "NPR Economy": "2 (first date: Tue, 15 Dec 2026 06:30:00 -0500)",
   "PBS NewsHour (economy)": "5 (first date: Mon, 14 Dec 2026 16:38:58 -0500)",
-  "CBS MoneyWatch": "9 (first date: Mon, 14 Dec 2026 16:08:00 -0500)",
-  "The Guardian (US business)": "6 (first date: Mon, 14 Dec 2026 17:21:14 GMT)"
+  "CBS MoneyWatch": "10 (first date: Tue, 15 Dec 2026 09:11:18 -0500)",
+  "The Guardian (US business)": "7 (first date: Tue, 15 Dec 2026 00:34:43 GMT)"
  },
  "briefs": [
   {
@@ -501,6 +501,257 @@
      "¿Cuántos pensionados están afectados?"
     ]
    }
+  },
+  {
+   "id": "2026-12-15-us-wholesale-prices-fell-0-1-in-november-but-pri",
+   "title": "US wholesale prices fell 0.1% in November, but prices excluding food and energy rose 0.4%",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-15",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Economy",
+    "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+   },
+   "summary": "The Bureau of Labor Statistics reported that the producer price index, which tracks what businesses receive for what they sell, fell 0.1% in November. The yearly rate was 5.7%, below the 6% economists surveyed by Dow Jones expected. A 15.6% drop in gasoline prices drove the decline. Excluding food and energy, prices rose 0.4%, double the 0.2% forecast. The Fed raised its key interest rate by a quarter percentage point last week and officials pointed to at least two more increases in 2027.",
+   "actors": [
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Headline wholesale prices fell, but prices excluding food and energy rose more than expected, which complicates its effort to bring inflation back to 2%."
+    },
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher business costs for fuel and inputs can later reach store prices, and more Fed rate increases would make loans costlier."
+    },
+    {
+     "name": "Makers of circuit boards, modules and modems",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Prices for these items jumped 31.2%, which the source links to possible demand from the artificial intelligence buildout."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed do on its next rate decision, given the stronger underlying prices?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next policy statement and its rate decision."
+    },
+    {
+     "text": "How much will the core personal consumption expenditures price index rise in November?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Commerce Department reading with Citigroup's estimate of 3.4%."
+    },
+    {
+     "text": "Will businesses pass higher fuel and input costs on to consumers?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow the next consumer price index and producer price index reports."
+    }
+   ],
+   "unknowns": [
+    "Will the gasoline drop last or reverse?",
+    "How much of the jump in circuit board prices comes from artificial intelligence demand?",
+    "How many rate increases will the Fed actually make in 2027?"
+   ],
+   "tags": [
+    "PPI",
+    "inflation",
+    "Fed",
+    "gasoline",
+    "United States"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If underlying inflation stays firm, the Fed tends to keep raising rates, and loan rates tend to follow.",
+      "why_es": "Si la inflación de fondo sigue firme, la Fed suele seguir subiendo su tasa y las tasas de los préstamos suelen seguirla."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher costs for businesses tend to reach store prices over time.",
+      "why_es": "Los mayores costos de las empresas suelen llegar con el tiempo a los precios de las tiendas."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios al por mayor en EE. UU. bajaron 0,1 % en noviembre, pero sin alimentos ni energía subieron 0,4 %",
+    "summary": "La Oficina de Estadísticas Laborales informó que el índice de precios al productor, que mide lo que reciben las empresas por lo que venden, bajó 0,1 % en noviembre. La tasa anual fue 5,7 %, por debajo del 6 % que esperaban los economistas consultados por Dow Jones. Una caída de 15,6 % en la gasolina explicó la baja. Sin alimentos ni energía, los precios subieron 0,4 %, el doble del 0,2 % previsto. La Fed subió su tasa de interés un cuarto de punto porcentual la semana pasada y sus funcionarios apuntaron a al menos dos alzas más en 2027.",
+    "actors": [
+     {
+      "name": "Reserva Federal",
+      "reason": "Los precios al por mayor totales bajaron, pero sin alimentos ni energía subieron más de lo esperado, lo que dificulta llevar la inflación de nuevo a 2 %."
+     },
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Los mayores costos de combustible e insumos pueden llegar luego a los precios de las tiendas, y más alzas de la Fed encarecerían los préstamos."
+     },
+     {
+      "name": "Fabricantes de tarjetas de circuitos, módulos y módems",
+      "reason": "Los precios de estos productos subieron 31,2 %, y la fuente lo vincula con la posible demanda por la inteligencia artificial."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su próxima reunión de tasas, dados los precios de fondo más fuertes?",
+      "note": "Revisar el próximo comunicado y la decisión de tasas de la Fed."
+     },
+     {
+      "text": "¿Cuánto subirá en noviembre el índice básico de precios del gasto de consumo personal?",
+      "note": "Comparar la cifra del Departamento de Comercio con el estimado de Citigroup de 3,4 %."
+     },
+     {
+      "text": "¿Trasladarán las empresas a los consumidores los mayores costos de combustible e insumos?",
+      "note": "Seguir los próximos reportes de precios al consumidor y al productor."
+     }
+    ],
+    "unknowns": [
+     "¿La caída de la gasolina durará o se revertirá?",
+     "¿Cuánto del salto en los precios de las tarjetas de circuitos viene de la demanda por inteligencia artificial?",
+     "¿Cuántas alzas hará realmente la Fed en 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "title": "Colombia's official dollar rate is 3,502.50 pesos, 4.57 pesos lower, as Congress and BanRep decide",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-15",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-se-mantiene-sobre-los-3-500-y-a-la-espera-de-ley-de-rescate-y-tasa-de-interes-508324"
+   },
+   "summary": "The official dollar rate (TRM) for December 15 is 3,502.50 pesos, 4.57 pesos below the previous day's 3,507.07 pesos. Daniel Londoño Tapia of Global66 expects the dollar to move between 3,440 and 3,580 pesos this week. Congress debates the Rescue Law until December 16, and BanRep's board meets on December 18 to decide on its 12.25% rate. According to Portafolio, some in the market expect a rise to 12.50%, although surveys pointed to no change.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A timely approval without cuts to expected revenue could lower fiscal risk, while a long process could push the dollar up."
+    },
+    {
+     "name": "Households and firms paying in dollars",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A dollar near 3,500 pesos raises or lowers import and debt costs depending on where it goes this week."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its December 18 decision on the 12.25% rate could widen the gap with rates abroad if it raises."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will Congress do with the Rescue Law by December 16?",
+     "due": "2026-12-16",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional reports on whether the bill passes or extraordinary sessions are called."
+    },
+    {
+     "text": "What will BanRep's board decide on its rate on December 18?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's announcement after the meeting."
+    },
+    {
+     "text": "Where will the dollar trade against the 3,440 to 3,580 peso range this week?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily official rates published by Portafolio or the Superfinanciera."
+    }
+   ],
+   "unknowns": [
+    "Will the Rescue Law keep the revenue the government expects?",
+    "Will BanRep hold or change its rate?",
+    "How will US data and other central banks' decisions move the dollar?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "BanRep",
+    "Rescue Law",
+    "Colombia",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If it happens, a delayed Rescue Law tends to raise fiscal risk and push the dollar up.",
+      "why_es": "Si pasa, una Ley de Rescate demorada suele aumentar el riesgo fiscal y empujar el dólar al alza."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a BanRep rate rise tends to make loans and cards more expensive.",
+      "why_es": "Si pasa, un alza de la tasa del Banco de la República suele encarecer créditos y tarjetas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar oficial en Colombia es de $3.502,50, bajó $4,57, con Congreso y BanRep por decidir",
+    "summary": "La tasa oficial del dólar (TRM) para el 15 de diciembre es de $3.502,50, es decir $4,57 menos que los $3.507,07 del día anterior. Daniel Londoño Tapia, de Global66, espera que el dólar se mueva esta semana entre $3.440 y $3.580. El Congreso debate la Ley de Rescate hasta el 16 de diciembre y la junta del Banco de la República se reúne el 18 para decidir sobre su tasa de 12,25 %. Según Portafolio, una parte del mercado prevé un alza a 12,50 %, aunque las encuestas apuntaban a dejarla igual.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Una aprobación a tiempo y sin recortes a los ingresos previstos podría bajar el riesgo fiscal, y un trámite largo podría subir el dólar."
+     },
+     {
+      "name": "Hogares y empresas que pagan en dólares",
+      "reason": "Un dólar cerca de $3.500 encarece o abarata importaciones y deudas según hacia dónde se mueva esta semana."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su decisión del 18 de diciembre sobre la tasa de 12,25 % podría ampliar la diferencia con las tasas de otros países si la sube."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué hará el Congreso con la Ley de Rescate antes del 16 de diciembre?",
+      "note": "Revisar los reportes del Congreso sobre si se aprueba o se convocan sesiones extraordinarias."
+     },
+     {
+      "text": "¿Qué decidirá la junta del Banco de la República sobre su tasa el 18 de diciembre?",
+      "note": "Revisar el comunicado del Banco tras la reunión."
+     },
+     {
+      "text": "¿Dónde cerrará el dólar frente al rango de $3.440 a $3.580 esta semana?",
+      "note": "Comparar la TRM diaria publicada por Portafolio o la Superfinanciera."
+     }
+    ],
+    "unknowns": [
+     "¿La Ley de Rescate mantendrá el recaudo que espera el Gobierno?",
+     "¿El Banco de la República dejará su tasa igual o la cambiará?",
+     "¿Cómo moverán el dólar los datos de Estados Unidos y las decisiones de otros bancos centrales?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -529,23 +780,23 @@
   }
  ],
  "candidates": {
-  "from_feeds": 237,
-  "after_filter": 64,
+  "from_feeds": 252,
+  "after_filter": 67,
   "sample": [
-   "Repaying student loans? You have until year-end for a rate cut.",
-   "El subsidio que De la Espriella no quiso tocar y que podría costarle a Colombia COP$21,8 b",
-   "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "El G20 reúne 85% del PIB mundial, tensiones comerciales y geopolíticas, temas a tratar",
-   "How a cap on credit card interest rates could impact borrowers and rewards programs",
-   "Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por p",
-   "Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados env",
-   "Fed's Warsh may not be able to avoid the Cook case much longer"
+   "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "Precio del dólar en Colombia se mantiene sobre los $3.500 y a la espera de ley de rescate ",
+   "Aumento del salario mínimo por encima de inflación y productividad costaría $61 billones e",
+   "Empresarios no descartan subir más del 8,86% para el salario mínimo, ¿podría subir al 10%?",
+   "La Ley de Rescate Económico no subiría los impuestos para los rendimientos financieros",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "Gobierno mantiene cambios en el impuesto al carbono en Colombia: Hay alerta por importante"
   ],
   "dropped": {
-   "seen": 7,
-   "skip": 12,
-   "no_topic": 141,
-   "duplicate": 2
+   "seen": 14,
+   "skip": 11,
+   "no_topic": 147,
+   "duplicate": 3
   },
   "raw_sample": [
    [
@@ -559,41 +810,45 @@
     "Consumer Price Index: November 2026 (BLS data)"
    ],
    [
-    "B",
-    0,
-    "Reforma tributaria sube los impuestos a vehículos eléctricos e híbrido"
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
    ],
    [
     "B",
     0,
-    "Colombia rompe relaciones con Cuba y Nicaragua: diplomáticos tienen 24"
+    "Gobierno mantuvo aumento del diésel y desmonte de subsidios al SOAT en"
+   ],
+   [
+    "B",
+    2,
+    "Dólar en Colombia abre al alza este 15 de diciembre y se cotiza por en"
    ],
    [
     "B",
     0,
-    "Tributaria crea a impuesto a bebidas hidratantes y sueros tipo Electro"
-   ],
-   [
-    "B",
-    0,
-    "Ahora | De la Espriella anuncia billonaria rebaja de gastos para 2026;"
+    "Centro Democrático abre la puerta a apoyar la reforma tributaria de De"
    ]
   ]
  },
  "this_run": [
-  "CBS MoneyWatch | Repaying student loans? You have until year-end for a rate cut.",
-  "Bloomberg Línea (economía) | El subsidio que De la Espriella no quiso tocar y que podría costarle a Colombia COP$21,8 b",
-  "CNBC Finance | St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-  "La República | El G20 reúne 85% del PIB mundial, tensiones comerciales y geopolíticas, temas a tratar",
-  "PBS NewsHour (economy) | How a cap on credit card interest rates could impact borrowers and rewards programs",
-  "El Colombiano (negocios) | Salario mínimo e inflación cambian la proteína del plato: carne de res subió a 18 kg por p",
-  "Semana (economía) | Sin voz en mesa de negociación del salario mínimo 2027, pensionados de fondos privados env"
+  "CNBC Economy | Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+  "Portafolio | Precio del dólar en Colombia se mantiene sobre los $3.500 y a la espera de ley de rescate ",
+  "Semana (economía) | Aumento del salario mínimo por encima de inflación y productividad costaría $61 billones e",
+  "El Colombiano (negocios) | Empresarios no descartan subir más del 8,86% para el salario mínimo, ¿podría subir al 10%?",
+  "La República | La Ley de Rescate Económico no subiría los impuestos para los rendimientos financieros"
  ],
  "duplicates_skipped": [
   {
-   "title": "Ni 6,77%, ni 16%: estas son las nuevas propuestas de salario mínimo 2027; empresarios se sube y sindicatos se bajan",
-   "url": "https://www.portafolio.co/economia/ni-6-77-ni-16-estas-son-las-nuevas-propuestas-de-salario-minimo-2027-empresarios-se-sube-y-sindicatos-se-bajan-508290",
-   "duplicate_of": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
+   "title": "Dólar abre al alza este 14 de diciembre y se mantiene por encima de los $3.500",
+   "url": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-cotizacion-precio-trm-FP44782106",
+   "duplicate_of": "Precio del dólar en Colombia se mantiene sobre los $3.500 y a la espera de ley de rescate y tasa de interés",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Empresarios aumentan propuesta de salario mínimo a 8,86 %, mientras sindicatos piden alza de 14,4 %",
+   "url": "https://www.valoraanalitik.com/empresarios-aumentan-propuesta-de-salario-minimo-sindicatos-piden-alza/",
+   "duplicate_of": "Empresarios no descartan subir más del 8,86% para el salario mínimo, ¿podría subir al 10%?",
    "why": "same distinctive figure"
   },
   {
@@ -744,6 +999,65 @@
     "numbers_missing": []
    },
    "publishedAt": "2026-12-15T10:21:48.680540+00:00"
+  },
+  {
+   "id": "2026-12-15-us-wholesale-prices-fell-0-1-in-november-but-pri",
+   "title": "US wholesale prices fell 0.1% in November, but prices excluding food and energy rose 0.4%",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Watch item 2 ('How much will the core personal consumption expenditures price index rise in November?' / '¿Cuánto subirá en noviembre…?') assumes the index will rise and leaves out the chance that it holds or falls.",
+     "The same watch item's note compares the answer with 'Citigroup's estimate of 3.4%' without saying that 3.4% is the annual rate (the source says core PCE would 'rise to 3.4%', 0.1 percentage point above October). A reader could take 3.4% as the monthly increase, so the figure lacks its unit and period."
+    ],
+    "minor": [
+     "The 'favorable' impact for circuit board, module and modem makers rests only on a 31.2% rise in their selling prices; the source says nothing about their profits or sales volumes.",
+     "The summary could note that the monthly -0.1% matched economists' forecast; only the annual rate came in below expectations."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "Evidence grade is 'A', but the source is a press report (CNBC), so the maximum allowed grade is 'B'."
+     ],
+     "minor": [
+      "The 'favorable' impact for circuit board, module and modem makers is an inference from the 31.2% price rise. The source only says the rise 'could be influenced' by the AI buildout and says nothing about the makers' earnings.",
+      "The watch item on the core personal consumption expenditures price index does not explain that it is the Fed's main inflation gauge, nor that Citigroup's 3.4% estimate is a yearly rate."
+     ]
+    },
+    "numbers_missing": []
+   }
+  },
+  {
+   "id": "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "title": "Colombia's official dollar rate is 3,502.50 pesos, 4.57 pesos lower, as Congress and BanRep decide",
+   "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-se-mantiene-sobre-los-3-500-y-a-la-espera-de-ley-de-rescate-y-tasa-de-interes-508324",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English title and summary use 'BanRep' without spelling it out as Banco de la República (Colombia's central bank), while the Spanish version writes the full name. A short gloss would help readers without finance training.",
+     "'its 12.25% rate' could say 'its benchmark interest rate (12.25%)' so the reader knows which rate is meant.",
+     "The 'Households and firms paying in dollars' actor rests on a general economic inference (exchange-rate moves change import and debt costs) rather than on anything the source says directly. It is conditional and reasonable, but not sourced.",
+     "Small EN/ES wording gaps: 'by December 16' vs 'antes del 16 de diciembre', and 'Where will the dollar trade' vs '¿Dónde cerrará el dólar'. The meaning is essentially the same.",
+     "The source names the 'Ley de Rescate Económico'. The draft shortens it to 'Rescue Law' and never says what the law does (a fiscal revenue and spending bill)."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-15T14:48:36.398669+00:00"
   }
  ],
  "lifecycle": {
@@ -752,10 +1066,11 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-15T10:21:50.004341+00:00",
+  "checkedAt": "2026-12-15T14:48:37.637881+00:00",
   "stories": 40,
   "with_analysis": 24,
   "missing": [
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
    "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
    "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
    "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
@@ -770,8 +1085,7 @@
    "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
    "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
    "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
-   "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p",
-   "2026-12-04-sec-nasdaq-to-pay-us-8-million-to-settle-listing"
+   "2026-12-04-deutsche-bank-projects-colombian-peso-at-3-900-p"
   ],
   "removed": [],
   "supabase_checked": true
@@ -779,8 +1093,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 8,
-   "review": 5
+   "draft": 3,
+   "review": 3
   },
   "limits": {
    "draft": 30,
@@ -791,22 +1105,24 @@
   "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 42113,
-    "out": 15029
+    "in": 15843,
+    "out": 6136
    },
    "review": {
-    "in": 22569,
-    "out": 6944
+    "in": 13630,
+    "out": 3302
    }
   },
   "money": {
-   "run_usd": 0.4637,
-   "today_usd": 0.4637,
+   "run_usd": 0.2136,
+   "today_usd": 0.6773,
    "allow_today_usd": 1.16,
-   "run_limit_usd": 0.58,
-   "month_usd": 3.0639,
+   "run_limit_usd": 0.8118,
+   "month_usd": 3.2775,
    "month_cap_usd": 20.0
   },
-  "hit": []
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.68 of US$0.81 this run)"
+  ]
  }
 }
