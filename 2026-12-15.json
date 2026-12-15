@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-15T14:47:24.404228+00:00",
+ "generatedAt": "2026-12-15T17:24:32.454620+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-15 14:40:00)",
-  "Portafolio": "10 (first date: 2026-12-15T09:25:31-05:00)",
-  "La República": "60 (first date: Tue, 15 Dec 2026 14:38:55 +0000)",
-  "Bloomberg Línea": "15 (first date: Tue, 15 Dec 2026 14:42:29 +0000)",
-  "Bloomberg Línea (economía)": "15 (first date: Tue, 15 Dec 2026 14:43:25 +0000)",
-  "Semana (economía)": "29 (first date: Tue, 15 Dec 2026 14:20:08 +0000)",
-  "El Colombiano (negocios)": "27 (first date: Tue, 15 Dec 2026 13:21:52 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-15 17:20:00)",
+  "Portafolio": "10 (first date: 2026-12-15T11:38:13-05:00)",
+  "La República": "60 (first date: Tue, 15 Dec 2026 17:22:01 +0000)",
+  "Bloomberg Línea": "18 (first date: Tue, 15 Dec 2026 17:05:13 +0000)",
+  "Bloomberg Línea (economía)": "16 (first date: Tue, 15 Dec 2026 15:25:40 +0000)",
+  "Semana (economía)": "36 (first date: Tue, 15 Dec 2026 17:00:18 +0000)",
+  "El Colombiano (negocios)": "30 (first date: Tue, 15 Dec 2026 15:45:58 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "1 (first date: Mon, 14 Dec 2026 11:45:00 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "6 (first date: Tue, 15 Dec 2026 14:45:59 GMT)",
-  "CNBC Finance": "6 (first date: Tue, 15 Dec 2026 03:30:00 GMT)",
-  "NPR Business": "6 (first date: Tue, 15 Dec 2026 06:30:00 -0500)",
-  "NPR Economy": "2 (first date: Tue, 15 Dec 2026 06:30:00 -0500)",
+  "CNBC Economy": "6 (first date: Tue, 15 Dec 2026 17:00:32 GMT)",
+  "CNBC Finance": "5 (first date: Tue, 15 Dec 2026 03:30:00 GMT)",
+  "NPR Business": "5 (first date: Tue, 15 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "1 (first date: Sun, 13 Dec 2026 07:15:50 -0500)",
   "PBS NewsHour (economy)": "5 (first date: Mon, 14 Dec 2026 16:38:58 -0500)",
-  "CBS MoneyWatch": "10 (first date: Tue, 15 Dec 2026 09:11:18 -0500)",
-  "The Guardian (US business)": "7 (first date: Tue, 15 Dec 2026 00:34:43 GMT)"
+  "CBS MoneyWatch": "11 (first date: Tue, 15 Dec 2026 11:38:44 -0500)",
+  "The Guardian (US business)": "8 (first date: Tue, 15 Dec 2026 17:03:47 GMT)"
  },
  "briefs": [
   {
@@ -779,70 +779,181 @@
    ]
   }
  ],
- "candidates": {
-  "from_feeds": 252,
-  "after_filter": 67,
-  "sample": [
-   "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "Precio del dólar en Colombia se mantiene sobre los $3.500 y a la espera de ley de rescate ",
-   "Aumento del salario mínimo por encima de inflación y productividad costaría $61 billones e",
-   "Empresarios no descartan subir más del 8,86% para el salario mínimo, ¿podría subir al 10%?",
-   "La Ley de Rescate Económico no subiría los impuestos para los rendimientos financieros",
-   "Producer Price Index: November 2026 (BLS data)",
-   "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "Gobierno mantiene cambios en el impuesto al carbono en Colombia: Hay alerta por importante"
-  ],
-  "dropped": {
-   "seen": 14,
-   "skip": 11,
-   "no_topic": 147,
-   "duplicate": 3
+ "candidates": [
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "El costo pensional de subir el salario mínimo sería de $61 billones",
+   "link": "https://www.larepublica.co/economia/el-costo-pensional-de-subir-el-salario-minimo-seria-de-61-billones-en-30-anos-4547313",
+   "desc": "Fedesarrollo advirtió que un incremento de cinco puntos porcentuales por encima de la inflación y la productividad tendría un impacto fiscal equivalente a 3% del PIB y 19% del recaudo tributario de 2026",
+   "date": "2026-12-15"
   },
-  "raw_sample": [
-   [
-    "A",
-    1,
-    "The Employment Situation: November 2026 (BLS data)"
-   ],
-   [
-    "A",
-    4,
-    "Consumer Price Index: November 2026 (BLS data)"
-   ],
-   [
-    "A",
-    2,
-    "Producer Price Index: November 2026 (BLS data)"
-   ],
-   [
-    "B",
-    0,
-    "Gobierno mantuvo aumento del diésel y desmonte de subsidios al SOAT en"
-   ],
-   [
-    "B",
-    2,
-    "Dólar en Colombia abre al alza este 15 de diciembre y se cotiza por en"
-   ],
-   [
-    "B",
-    0,
-    "Centro Democrático abre la puerta a apoyar la reforma tributaria de De"
-   ]
-  ]
- },
+  {
+   "feed": "CNBC Economy",
+   "grade": "B",
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "desc": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Semana (economía)",
+   "grade": "B",
+   "title": "Aumento del salario mínimo por encima de inflación y productividad costaría $61 billones en 30 años: Fedesarrollo",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/aumento-del-salario-minimo-por-encima-de-inflacion-y-productividad-costaria-61-billones-en-30-anos-fedesarrollo/202608/",
+   "desc": "",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "¿Tiene un CDT? Reforma tributaria conserva beneficio para ahorradores y tasas superan el 13 %",
+   "link": "https://www.portafolio.co/economia/finanzas/tiene-un-cdt-reforma-tributaria-conserva-beneficio-para-ahorradores-y-tasas-superan-el-508342",
+   "desc": "Evita que los ahorradores paguen impuesto de renta sobre la totalidad de los intereses generados por sus CDT.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Dólar en Colombia abre al alza este 15 de diciembre y se cotiza por encima de $3.515",
+   "link": "https://www.valoraanalitik.com/dolar-colombia-abre-al-alza-15-de-diciembre/",
+   "desc": "En el panorama local, el mercado sigue de cerca el inicio del segundo debate de la reforma tributaria en las plenarias de Cámara y Senado.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "US Bureau of Labor Statistics",
+   "grade": "A",
+   "title": "Producer Price Index: November 2026 (BLS data)",
+   "link": "https://www.bls.gov/news.release/ppi.nr0.htm#2026-11",
+   "desc": "US Bureau of Labor Statistics, Producer Price Index, data for November 2026, read from the BLS Public Data API on 2026-12-15. Percent changes are computed by SignalPoint from the published index values and are rounded; BLS publishes its own rounded figures in the release. PPI for final demand, seasonally adjusted index: 159.731 in November 2026, 159.931 in October 2026; change from the previous month: -0.1%. PPI for final demand, not seasonally adjusted index: 159.184 in November 2026, 150.580 a year earlier; change over 12 months: 5.7%. Notes from BLS: Preliminary. All indexes are subject to ",
+   "src": "US Bureau of Labor Statistics, Producer Price Index, data for November 2026, read from the BLS Public Data API on 2026-12-15. Percent changes are computed by SignalPoint from the published index values and are rounded; BLS publishes its own rounded figures in the release. PPI for final demand, seasonally adjusted index: 159.731 in November 2026, 159.931 in October 2026; change from the previous month: -0.1%. PPI for final demand, not seasonally adjusted index: 159.184 in November 2026, 150.580 a year earlier; change over 12 months: 5.7%. Notes from BLS: Preliminary. All indexes are subject to monthly revisions up to four months after original publication.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "Salario mínimo de 2027: sector de vigilancia advierte que podrían perderse cerca de 20.000 empleos",
+   "link": "https://www.portafolio.co/economia/empleo/salario-minimo-de-2027-sector-de-vigilancia-advierte-que-podrian-perderse-cerca-de-20-000-empleos-508351",
+   "desc": "FedeSeguridad explica que los mayores costos laborales están llevando a la cancelación y reducción de contratos.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Cuota de administración en conjuntos residenciales de Colombia: ¿sube en 2027 con inflación o salario mínimo?",
+   "link": "https://www.valoraanalitik.com/cuota-de-administracion-en-conjuntos-residenciales-de-colombia-sube-en-2027-con-inflacion-o-salario-minimo/",
+   "desc": "El ajuste de la cuota de administración depende de varios factores. Hay algunos límites claramente establecidos",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "Empresarios no descartan subir más del 8,86% para el salario mínimo, ¿podría subir al 10%?",
+   "link": "https://www.elcolombiano.com/negocios/salario-minimo-2027-aumento-incremento-cuanto-sera-KL44838075",
+   "desc": "Los empresarios colombianos no descartan aumentar su propuesta de incremento del salario mínimo para 2027, que actualmente se ubica en 8,86% tras subir del 6,77% inicial. La posibilidad dependerá de las conversaciones que se desarrollen este martes 15 de diciembre en la mesa de concertación salarial, cuando vence el primer plazo legal para intentar alcanzar un acuerdo entre el Gobierno, los gremios y las centrales obreras. Así lo manifestó Luz Stella Murgas, presidenta de la Asociación Nacional de Empresarios de Colombia (Andi) , en una entrevista con Blu Radio, en la que sostuvo que los emple",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Bloomberg Línea",
+   "grade": "B",
+   "title": "S&P 500 avanza con el impulso de Oracle, aunque inflación refuerza apuestas por alzas de tasas",
+   "link": "https://www.bloomberglinea.com/mercados/sp-500-avanza-con-el-impulso-de-oracle-aunque-inflacion-refuerza-apuestas-por-alzas-de-tasas/",
+   "desc": "El crecimiento de los ingresos de Oracle en la nube devuelve algo de confianza a Wall Street, pero persisten las dudas sobre los costos de financiar la expansión de la inteligencia artificial.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "Los ingresos récord de dólares de China señalan la fuente del apoyo al yuan",
+   "link": "https://www.larepublica.co/globoeconomia/los-ingresos-record-de-dolares-de-china-senalan-la-fuente-del-apoyo-al-yuan-4547298",
+   "desc": "Los ingresos transfronterizos en dólares alcanzaron aproximadamente US$421.000 millones durante noviembre",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Semana (economía)",
+   "grade": "B",
+   "title": "Salario mínimo e inteligencia artificial: los retos que enfrentan las áreas de gestión humana en Colombia",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/salario-minimo-e-inteligencia-artificial-los-retos-que-enfrentan-las-areas-de-gestion-humana-en-colombia/202618/",
+   "desc": "",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Gobierno mantiene cambios en el impuesto al carbono en Colombia: Hay alerta por importantes alzas de precios",
+   "link": "https://www.valoraanalitik.com/gobierno-mantiene-cambios-en-el-impuesto-al-carbono-en-colombia-hay-alerta-por-importantes-alzas-de-precios/",
+   "desc": "Industrias y expertos piden revisar el cambio sobre el impuesto al carbono en Colombia con la reforma tributaria",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "Tarifas de energía subirían por nuevo cobro incluido en la reforma tributaria de Abelardo",
+   "link": "https://www.elcolombiano.com/negocios/tarifas-energia-subirian-ley-fiscal-reforma-tributaria-FM44843565",
+   "desc": "Un nuevo cobro para las empresas de la cadena de energía podría terminar reflejándose en las tarifas de energía de los hogares colombianos . La ponencia para el último debate de la Ley de Rescate Económico (reforma tributaria) incluyó una contribución de $29 por cada kilovatio hora (kWh) , cuyo valor crecería cada año con la inflación. Si bien, la obligación formal de pagarla recaería sobre las empresas del sector eléctrico, el articulado establece que la Comisión de Regulación de Energía y Gas (CREG) debe reconocer la totalidad de ese costo en la remuneración de cada actividad. Esto abre la p",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Bloomberg Línea (economía)",
+   "grade": "B",
+   "title": "El Niño pone a EPM e Isagen bajo presión y Fitch advierte un mayor riesgo en Colombia",
+   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/el-nino-pone-a-epm-e-isagen-bajo-presion-y-fitch-advierte-un-mayor-riesgo-en-colombia/",
+   "desc": "La calificadora asegura que una sequía más intensa o prolongada podría deteriorar la rentabilidad y elevar el endeudamiento de las generadoras de energía. La capacidad térmica resulta insuficiente para frenar el agotamiento de las reservas hídricas.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "Inflación de España cerró noviembre en 4,1% gracias a combustibles menos costosos",
+   "link": "https://www.larepublica.co/globoeconomia/inflacion-de-espana-fue-de-4-1-en-noviembre-por-combustibles-mas-baratos-4547122",
+   "desc": "Inflación interanual de España, armonizada con la de UE, descendió hasta 4,1% en noviembre, frente a 4,9% de octubre",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "Impuesto al carbono del combustible de aviación pasaría de $286 a $1.257 por galón en 2030 con la Ley de Rescate",
+   "link": "https://www.portafolio.co/economia/impuesto-al-carbono-del-combustible-de-aviacion-pasaria-de-286-a-1-257-por-galon-en-2030-con-la-ley-de-rescate-508349",
+   "desc": "El sobrecosto para el sector aéreo ascendería a unos $328.000 millones, según las cifras que divulgó la Iata.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Semana (economía)",
+   "grade": "B",
+   "title": "Precio del dólar en casas de cambio de Bogotá hoy, 15 de diciembre de 2026: compra y venta",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-en-casas-de-cambio-de-bogota-hoy-15-de-diciembre-de-2026-compra-y-venta/202654/",
+   "desc": "",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "Criptomonedas en Colombia: Congreso recibirá proyecto para poner reglas al mercado de criptoactivos, ¿de qué se trata?",
+   "link": "https://www.elcolombiano.com/negocios/proyecto-ley-crypto-ya-regular-criptomonedas-colombia-PM44843941",
+   "desc": "El mercado de criptoactivos en Colombia tendrá una nueva iniciativa legislativa sobre la mesa. Este martes 15 de diciembre será radicado ante el Congreso el proyecto de ley Crypto Ya: Regular es proteger, que busca establecer reglas claras para las operaciones con criptomonedas y otros activos digitales en el país. La iniciativa será presentada en la Sala de Prensa del Senado y es impulsada por los congresistas María Camila Salas, Mauricio Toro, Mar Pizarro, María Lucía Villalba, Héctor Chaparro, Daniel Briceño y Andrea Padilla. El proyecto parte de una preocupación por el crecimiento del merc",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Bloomberg Línea",
+   "grade": "B",
+   "title": "Bitcoin perfora los US$45.000 y Wall Street advierte que se comporta como una acción tecnológica",
+   "link": "https://www.bloomberglinea.com/mercados/bitcoin-perfora-los-us45000-y-wall-street-advierte-que-se-comporta-como-una-accion-tecnologica/",
+   "desc": "La criptomoneda acumula pérdidas superiores al 20% desde el 2 de diciembre, mientras su correlación con el S&P 500 supera el promedio de los últimos tres años.",
+   "date": "2026-12-15"
+  }
+ ],
  "this_run": [
-  "CNBC Economy | Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-  "Portafolio | Precio del dólar en Colombia se mantiene sobre los $3.500 y a la espera de ley de rescate ",
+  "La República | El costo pensional de subir el salario mínimo sería de $61 billones",
+  "CNBC Economy | Fed's Warsh may not be able to avoid the Cook case much longer",
   "Semana (economía) | Aumento del salario mínimo por encima de inflación y productividad costaría $61 billones e",
-  "El Colombiano (negocios) | Empresarios no descartan subir más del 8,86% para el salario mínimo, ¿podría subir al 10%?",
-  "La República | La Ley de Rescate Económico no subiría los impuestos para los rendimientos financieros"
+  "Portafolio | ¿Tiene un CDT? Reforma tributaria conserva beneficio para ahorradores y tasas superan el 1",
+  "Valora Analitik | Dólar en Colombia abre al alza este 15 de diciembre y se cotiza por encima de $3.515"
  ],
  "duplicates_skipped": [
   {
-   "title": "Dólar abre al alza este 14 de diciembre y se mantiene por encima de los $3.500",
-   "url": "https://www.elcolombiano.com/negocios/dolar-hoy-colombia-cotizacion-precio-trm-FP44782106",
-   "duplicate_of": "Precio del dólar en Colombia se mantiene sobre los $3.500 y a la espera de ley de rescate y tasa de interés",
+   "title": "Expertos anticipan que el Banco de la República mantendría la tasa de interés en 12,25 % durante gran parte de 2027",
+   "url": "https://www.portafolio.co/economia/gobierno/expertos-anticipan-que-el-banco-de-la-republica-mantendria-la-tasa-de-interes-en-12-25-durante-gran-parte-de-508345",
+   "duplicate_of": "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t",
    "why": "same distinctive figure"
   },
   {
@@ -858,6 +969,7 @@
    "why": "same distinctive figure"
   }
  ],
+ "note": "ANTHROPIC_API_KEY is not set: candidates listed, no drafts written.",
  "audit": [
   {
    "title": "Repaying student loans? You have until year-end for a rate cut.",
@@ -1066,7 +1178,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-15T14:48:37.637881+00:00",
+  "checkedAt": "2026-12-15T17:24:33.593728+00:00",
   "stories": 40,
   "with_analysis": 24,
   "missing": [
@@ -1093,8 +1205,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 3,
-   "review": 3
+   "draft": 0,
+   "review": 0
   },
   "limits": {
    "draft": 30,
@@ -1102,27 +1214,25 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 1,
+  "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 15843,
-    "out": 6136
+    "in": 0,
+    "out": 0
    },
    "review": {
-    "in": 13630,
-    "out": 3302
+    "in": 0,
+    "out": 0
    }
   },
   "money": {
-   "run_usd": 0.2136,
+   "run_usd": 0.0,
    "today_usd": 0.6773,
    "allow_today_usd": 1.16,
-   "run_limit_usd": 0.8118,
+   "run_limit_usd": 1.16,
    "month_usd": 3.2775,
    "month_cap_usd": 20.0
   },
-  "hit": [
-   "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.68 of US$0.81 this run)"
-  ]
+  "hit": []
  }
 }

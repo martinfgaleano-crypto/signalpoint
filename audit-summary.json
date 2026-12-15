@@ -658,8 +658,8 @@
    "fixed_then_published": 1,
    "last_run": {
     "calls": {
-     "draft": 3,
-     "review": 3
+     "draft": 0,
+     "review": 0
     },
     "limits": {
      "draft": 30,
@@ -667,28 +667,26 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 1,
+    "fixes": 0,
     "tokens": {
      "draft": {
-      "in": 15843,
-      "out": 6136
+      "in": 0,
+      "out": 0
      },
      "review": {
-      "in": 13630,
-      "out": 3302
+      "in": 0,
+      "out": 0
      }
     },
     "money": {
-     "run_usd": 0.2136,
+     "run_usd": 0.0,
      "today_usd": 0.6773,
      "allow_today_usd": 1.16,
-     "run_limit_usd": 0.8118,
+     "run_limit_usd": 1.16,
      "month_usd": 3.2775,
      "month_cap_usd": 20.0
     },
-    "hit": [
-     "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.68 of US$0.81 this run)"
-    ]
+    "hit": []
    },
    "short_of_min": 2
   }
