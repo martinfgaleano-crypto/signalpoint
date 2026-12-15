@@ -42,9 +42,13 @@ def fetch(sym):
     for _ in range(2):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r: j = json.load(r)
-            res = j["chart"]["result"][0]; rows = {}
-            for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]):
-                if c is not None: rows[datetime.fromtimestamp(t, timezone.utc).date().isoformat()] = float(c)
+            res = j["chart"]["result"][0]; rows = {}; q = res["indicators"]["quote"][0]; prev = None
+            # Panel v9 (15 dic 2026): on a market holiday (8 dic in Colombia) Yahoo returns a row with zero volume that
+            # repeats the previous close. It made "week" count one trading day short. Skip those rows.
+            for t, c, v in zip(res["timestamp"], q["close"], q.get("volume") or [None] * len(q["close"])):
+                if c is None: continue
+                if v == 0 and prev is not None and float(c) == prev: continue
+                rows[datetime.fromtimestamp(t, timezone.utc).date().isoformat()] = prev = float(c)
             meta = dict(res.get("meta", {}))
             dv = ((res.get("events") or {}).get("dividends") or {}).values()
             meta["_divs"] = sorted([[datetime.fromtimestamp(x["date"], timezone.utc).date().isoformat(), round(float(x["amount"]), 4)] for x in dv if x.get("amount")])
