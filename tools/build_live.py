@@ -1,7 +1,7 @@
 """Build markets-live.json: the latest daily series for the board's markets, from the files fetch_history.py downloaded.
 Only sources that match each market's named source are used. A market is left out (the site keeps its last reviewed data)
 if its data is stale, too short, or has an implausible jump."""
-import csv, json, sys, os
+import csv, json, sys, os, time
 from datetime import date, timedelta
 D = sys.argv[1] if len(sys.argv) > 1 else "out"
 N = 12
@@ -40,7 +40,11 @@ def yahoo(sym):
     try:
         j = json.load(open(p))["chart"]["result"][0]
         rows = {}
-        for t, c in zip(j["timestamp"], j["indicators"]["quote"][0]["close"]):
+        # Leave out today's row while the session is open: a late-started nightly run must not save a mid-day price as the close.
+        reg = ((j.get("meta") or {}).get("currentTradingPeriod") or {}).get("regular") or {}
+        n = len(j["timestamp"])
+        if reg.get("start") and reg.get("end") and n and j["timestamp"][-1] >= reg["start"] and time.time() < reg["end"] + 30 * 60: n -= 1
+        for t, c in list(zip(j["timestamp"], j["indicators"]["quote"][0]["close"]))[:n]:
             if c is not None: rows[datetime.fromtimestamp(t, timezone.utc).date().isoformat()] = float(c)
         return sorted(rows.items())
     except Exception:

@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '37 23 * * 1-5'   # weeknights, after the US close (18:37 Bogotá)
+    - cron: '7 4 * * 2-6'     # second try (23:07 Bogotá): GitHub sometimes starts the first one hours late, even mid-session
   push:
     branches: [main]
     paths: ['tools/fetch_history.py', 'tools/event_study.py', 'tools/parse_fomc.py', 'tools/build_live.py', 'tools/build_stocks.py', 'tools/build_ics.py', '.github/workflows/fetch-history.yml']
