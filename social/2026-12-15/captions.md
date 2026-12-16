@@ -84,3 +84,63 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-15-fed
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener-es.png
+
+Los precios al por mayor en EE. UU. bajaron 0,1 % en noviembre por la energía, pero suben 5,7 % en un año
+
+El Departamento de Trabajo informó que su índice de precios al productor, que mide la inflación antes de que llegue a los consumidores, bajó 0,1 % en noviembre frente a octubre.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga un CDT (bueno para ti)
+↓ Precio de la gasolina (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener-en.png
+
+US wholesale prices fell 0.1% in November as energy costs dropped, but are up 5.7% in a year
+
+The Labor Department reported that its producer price index, which measures inflation before it reaches consumers, fell 0.1% in November from October.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CD pays (good for you)
+↓ Gasoline prices (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg-es.png
+
+En Colombia, el alza del salario mínimo de 10,1 % sube algunos pagos legales y podría encarecer servicios
+
+El salario mínimo de 2027 en Colombia sube 10,1 % y queda en $1.927.746 al mes, o $2.222.000 con el auxilio de transporte.
+
+Qué significa para ti:
+↑ Salarios del mínimo (bueno para ti)
+↑ Qué tan rápido suben los precios (malo para ti)
+→ Tasas de créditos y tarjetas (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg-en.png
+
+Colombia's 10.1% minimum wage rise lifts some legal payments and could raise some service prices
+
+The 2027 minimum wage in Colombia rises 10.1% to 1,927,746 Colombian pesos a month, or 2,222,000 Colombian pesos with the transport allowance.
+
+What it means for you:
+↑ Pay for minimum wage jobs (good for you)
+↑ How fast prices rise (bad for you)
+→ Loan and card rates (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg/?de=ig
+
+Not investment advice. #markets #investing #economy
+

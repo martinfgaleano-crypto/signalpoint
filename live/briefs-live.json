@@ -1,6 +1,283 @@
 {
  "briefs": [
   {
+   "id": "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "title": "US wholesale prices fell 0.1% in November as energy costs dropped, but are up 5.7% in a year",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-15",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/wholesale-prices-dropped-0-1-last-month-on-plunging-energy-prices-but-inflation-remains-high"
+   },
+   "summary": "The Labor Department reported that its producer price index, which measures inflation before it reaches consumers, fell 0.1% in November from October. Energy prices dropped 6.8%. Compared with November 2025, wholesale prices were up 5.7%, down from 6.3% in October. Excluding energy and food, prices rose 0.4% in the month and 4.9% in a year. Last week the Fed voted unanimously to raise its benchmark interest rate and signaled more increases in 2027.",
+   "actors": [
+    {
+     "name": "Households and consumers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Lower energy and food wholesale prices can ease costs, but yearly wholesale inflation of 5.7% still points to high prices."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation remains well above its 2% target, so officials face pressure to keep raising rates."
+    },
+    {
+     "name": "Technology companies building data centers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Wholesale prices of computers rose 6.3% and electronic components 12.3% in the month, raising their costs."
+    },
+    {
+     "name": "Oil tanker shipping through the Strait of Hormuz",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "U.S. Navy escorts have helped bring Brent crude down from $116 a barrel in October."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide on interest rates at its next meetings in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed announcements; the source says officials signaled more increases are likely."
+    },
+    {
+     "text": "How will US consumer inflation move in the next monthly report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Labor Department consumer price report with the 3.7% yearly rate for November."
+    },
+    {
+     "text": "Where will Brent oil prices go as tankers keep moving through the Strait of Hormuz?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track Brent crude prices against the $116 peak in October."
+    }
+   ],
+   "unknowns": [
+    "Will lower energy prices reach consumer prices?",
+    "How many rate increases will the Fed actually make in 2027?",
+    "Will the rise in computer and electronics prices continue?"
+   ],
+   "tags": [
+    "producer prices",
+    "inflation",
+    "Fed",
+    "energy",
+    "Brent oil",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate to fight inflation, loan and card rates tend to rise too.",
+      "why_es": "Cuando la Fed sube su tasa para frenar la inflación, las tasas de préstamos y tarjetas suelen subir."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to push up what banks pay savers on CDs.",
+      "why_es": "Tasas más altas de la Fed suelen aumentar lo que los bancos pagan a quienes ahorran."
+     },
+     {
+      "en": "Gasoline prices",
+      "es": "Precio de la gasolina",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Lower wholesale gasoline prices tend to reach the pump over time.",
+      "why_es": "Una gasolina más barata al por mayor suele llegar con el tiempo a los surtidores."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios al por mayor en EE. UU. bajaron 0,1 % en noviembre por la energía, pero suben 5,7 % en un año",
+    "summary": "El Departamento de Trabajo informó que su índice de precios al productor, que mide la inflación antes de que llegue a los consumidores, bajó 0,1 % en noviembre frente a octubre. Los precios de la energía cayeron 6,8 %. Frente a noviembre de 2025, los precios al por mayor subieron 5,7 %, menos que el 6,3 % de octubre. Sin energía ni alimentos, subieron 0,4 % en el mes y 4,9 % en un año. La semana pasada la Fed votó por unanimidad subir su tasa de interés y anunció que probablemente habrá más alzas en 2027.",
+    "actors": [
+     {
+      "name": "Hogares y consumidores",
+      "reason": "Los precios más bajos de energía y alimentos al por mayor pueden aliviar costos, pero una inflación anual de 5,7 % sigue indicando precios altos."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La inflación sigue muy por encima de su meta de 2 %, así que hay presión para seguir subiendo la tasa."
+     },
+     {
+      "name": "Empresas de tecnología que construyen centros de datos",
+      "reason": "Los precios al por mayor de computadores subieron 6,3 % y los de componentes electrónicos 12,3 % en el mes, lo que eleva sus costos."
+     },
+     {
+      "name": "Transporte de petróleo por el estrecho de Ormuz",
+      "reason": "La Armada de EE. UU. escolta los buques y el petróleo Brent bajó desde los US$116 por barril de octubre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas de interés en sus próximas reuniones de 2027?",
+      "note": "Revisar los anuncios de la Fed; la fuente dice que se anticipan más alzas."
+     },
+     {
+      "text": "¿Cómo se moverá la inflación al consumidor en EE. UU. en el próximo informe mensual?",
+      "note": "Comparar el próximo informe del Departamento de Trabajo con el 3,7 % anual de noviembre."
+     },
+     {
+      "text": "¿Hacia dónde irá el precio del petróleo Brent mientras los buques siguen pasando por Ormuz?",
+      "note": "Seguir el precio del Brent frente al máximo de US$116 de octubre."
+     }
+    ],
+    "unknowns": [
+     "¿La baja de la energía llegará a los precios al consumidor?",
+     "¿Cuántas alzas de tasas hará realmente la Fed en 2027?",
+     "¿Seguirá la subida de precios de computadores y electrónicos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "title": "Colombia's 10.1% minimum wage rise lifts some legal payments and could raise some service prices",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-15",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/cuales-gastos-aumentaran-con-el-salario-minimo-en-2027-KJ44902877"
+   },
+   "summary": "The 2027 minimum wage in Colombia rises 10.1% to 1,927,746 Colombian pesos a month, or 2,222,000 Colombian pesos with the transport allowance. According to El Colombiano, some payments are tied by law to the minimum wage, such as the price caps on social housing, the minimum pension and contributions on the minimum base. Other services, such as building administration fees, restaurants and public transport, could rise because labor costs go up, but not automatically by 10.1%. Rent, tolls and school fees follow their own rules.",
+   "actors": [
+    {
+     "name": "Minimum wage workers and pensioners",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their monthly income and the minimum pension rise to 1,927,746 Colombian pesos."
+    },
+    {
+     "name": "Small businesses and security and cleaning firms",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "According to the article, these firms must take on a costlier payroll."
+    },
+    {
+     "name": "Independent workers and domestic employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Contributions cannot be calculated on less than one minimum wage, so they must pay more."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Analysts quoted say the rise could add pressure on inflation, and its decision will depend on prices."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How much building administration fees, restaurants and public transport raise prices in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare price announcements and DANE inflation data for these items."
+    },
+    {
+     "text": "What BanRep decides on interest rates at its next meetings",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep decisions and statements after the wage rise."
+    }
+   ],
+   "unknowns": [
+    "How much of the higher labor cost businesses will pass on to prices",
+    "Whether the wage rise will change BanRep's interest rate path",
+    "How many contracts for housing bought off plan will need review"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "inflation",
+    "2027",
+    "housing",
+    "BanRep"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay for minimum wage jobs",
+      "es": "Salarios del mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for those who earn it.",
+      "why_es": "Un salario mínimo más alto suele subir el ingreso de quienes lo ganan."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on to prices of services.",
+      "why_es": "Los mayores costos laborales suelen trasladarse a los precios de los servicios."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If inflation pressure grows, the central bank tends to keep rates high, which keeps loans costly.",
+      "why_es": "Si crece la presión sobre la inflación, el banco central suele mantener las tasas altas y los créditos siguen caros."
+     }
+    ]
+   },
+   "es": {
+    "title": "En Colombia, el alza del salario mínimo de 10,1 % sube algunos pagos legales y podría encarecer servicios",
+    "summary": "El salario mínimo de 2027 en Colombia sube 10,1 % y queda en $1.927.746 al mes, o $2.222.000 con el auxilio de transporte. Según El Colombiano, algunos pagos están atados por ley al salario mínimo, como los topes de la vivienda de interés social, la pensión mínima y los aportes sobre la base mínima. Otros servicios, como la administración de conjuntos, los restaurantes y el transporte público, podrían subir por mayores costos laborales, pero no automáticamente 10,1 %. El arriendo, los peajes y las pensiones de colegios tienen sus propias reglas.",
+    "actors": [
+     {
+      "name": "Trabajadores y pensionados del mínimo",
+      "reason": "Su ingreso mensual y la pensión mínima suben a $1.927.746."
+     },
+     {
+      "name": "Pequeños negocios y empresas de vigilancia y aseo",
+      "reason": "Según el artículo, estas empresas deben asumir una nómina más costosa."
+     },
+     {
+      "name": "Independientes y empleadores de servicio doméstico",
+      "reason": "El aporte no puede calcularse sobre menos de un salario mínimo, así que deben pagar más."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Los analistas citados dicen que el alza podría presionar la inflación, y su decisión dependerá de los precios."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cuánto suben sus precios en 2027 las administraciones de conjuntos, los restaurantes y el transporte público",
+      "note": "Comparar los anuncios de tarifas y los datos de inflación del DANE para estos rubros."
+     },
+     {
+      "text": "Qué decide el BanRep sobre las tasas de interés en sus próximas reuniones",
+      "note": "Revisar las decisiones y comunicados del BanRep tras el alza salarial."
+     }
+    ],
+    "unknowns": [
+     "Cuánto del mayor costo laboral trasladarán las empresas a los precios",
+     "Si el alza salarial cambiará el rumbo de las tasas del BanRep",
+     "Cuántos contratos de vivienda sobre planos tendrán que revisarse"
+    ]
+   }
+  },
+  {
    "id": "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
    "title": "Colombia's 2027 minimum wage rises 10.1%, but higher salaries and pensions follow other rules",
    "category": "Macro data",
@@ -4678,231 +4955,9 @@
      "¿Qué parte de la inflación actual se debe a la oferta y cuánto puede influir la política monetaria?"
     ]
    }
-  },
-  {
-   "id": "2026-12-07-banrep-s-villar-says-minimum-wage-rise-must-exce",
-   "title": "BanRep's Villar says minimum wage rise must exceed inflation; rate cuts possible in H2 2027",
-   "category": "Central banks",
-   "region": "Colombia",
-   "eventDate": "2026-12-07",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/banco-de-la-republica-se-destapa-revela-de-cuanto-debe-ser-el-aumento-del-salario-minimo-y-cuando-bajarian-las-tasas-de-interes/"
-   },
-   "summary": "In an interview with El Colombiano, Banco de la República governor Leonardo Villar declined to give a specific figure for the 2027 minimum wage increase. He said it must exceed observed inflation, which he said was 6.3% and possibly somewhat higher by year-end, and must take into account productivity, formal employment and price risks. He said that if inflation keeps moderating in the first half of 2027, rate cuts could be considered in the second half, with no commitment from the board. The policy rate is 12.25% and the next board decision is scheduled for December 18.",
-   "actors": [
-    {
-     "name": "Minimum-wage workers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Villar says the increase must exceed inflation, which would support purchasing power, but he also warns against pass-through to prices and risks to formalization."
-    },
-    {
-     "name": "Employers and formal employment",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Business proposals of 8% to 9.5% and the Consejo Gremial's 7% reference sit far from union demands, and Villar flags formalization as a constraint."
-    },
-    {
-     "name": "Households and firms with credit",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "A policy rate of 12.25% keeps borrowing costs high, while possible cuts in H2 2027 depend on inflation moderating."
-    },
-    {
-     "name": "Public finances",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Villar said the 2026 wage increase raised state obligations, particularly pension payments, at a time of pressure on public finances."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Banco de la República board decision on the policy rate, currently 12.25%",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the central bank's official statement after the December 18 meeting."
-    },
-    {
-     "text": "Outcome of the 2027 minimum wage negotiation, which began on November 18, against the 7% to 9.5% employer references and the unions' double-digit demand",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the official announcement or decree and compare the percentage with inflation at 6.3%."
-    },
-    {
-     "text": "Core inflation and medium-term inflation expectations in the first half of 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review DANE inflation releases and Banco de la República expectations surveys."
-    }
-   ],
-   "unknowns": [
-    "What increase will be agreed or decreed for the 2027 minimum wage?",
-    "Will inflation moderate enough in the first half of 2027 for the board to consider cuts?",
-    "How will El Niño and international conflicts affect food and energy prices?"
-   ],
-   "tags": [
-    "Banco de la República",
-    "minimum wage",
-    "interest rates",
-    "inflation",
-    "Colombia",
-    "Leonardo Villar"
-   ],
-   "es": {
-    "title": "Villar: el salario mínimo debe subir más que la inflación; recortes de tasas, posibles en 2S de 2027",
-    "summary": "En una entrevista con El Colombiano, el gerente del Banco de la República, Leonardo Villar, evitó dar una cifra concreta para el aumento del salario mínimo de 2027. Dijo que debe superar la inflación observada, que según él es de 6,3 % y posiblemente algo mayor al cierre del año, y que debe considerar la productividad, la formalización del empleo y los riesgos sobre los precios. Señaló que, si la inflación sigue moderándose en el primer semestre de 2027, podrían considerarse recortes de tasas en el segundo semestre, sin compromiso de la Junta Directiva. La tasa de política es de 12,25 % y la próxima decisión de la Junta está prevista para el 18 de diciembre.",
-    "actors": [
-     {
-      "name": "Trabajadores con salario mínimo",
-      "reason": "Villar afirma que el aumento debe superar la inflación, lo que apoyaría el poder adquisitivo, pero también advierte sobre el traslado a precios y los riesgos para la formalización."
-     },
-     {
-      "name": "Empleadores y empleo formal",
-      "reason": "Las propuestas empresariales de 8 % a 9,5 % y la referencia de 7 % del Consejo Gremial están lejos de lo que piden las centrales obreras, y Villar señala la formalización como una restricción."
-     },
-     {
-      "name": "Hogares y empresas con crédito",
-      "reason": "Una tasa de política de 12,25 % mantiene altos los costos de financiación, y los posibles recortes en el segundo semestre de 2027 dependen de que la inflación se modere."
-     },
-     {
-      "name": "Finanzas públicas",
-      "reason": "Villar dijo que el aumento de 2026 elevó obligaciones del Estado, en particular los pagos de pensiones, en un momento de presión sobre las finanzas públicas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Decisión de la Junta Directiva del Banco de la República sobre la tasa de política, hoy en 12,25 %",
-      "note": "Revisar el comunicado oficial del banco central tras la reunión del 18 de diciembre."
-     },
-     {
-      "text": "Resultado de la negociación del salario mínimo de 2027, iniciada el 18 de noviembre, frente a las referencias empresariales de 7 % a 9,5 % y la exigencia de dos dígitos de las centrales",
-      "note": "Revisar el anuncio oficial o el decreto y comparar el porcentaje con la inflación de 6,3 %."
-     },
-     {
-      "text": "Inflación básica y expectativas de inflación a mediano plazo en el primer semestre de 2027",
-      "note": "Consultar los reportes de inflación del DANE y las encuestas de expectativas del Banco de la República."
-     }
-    ],
-    "unknowns": [
-     "¿Qué aumento se acordará o decretará para el salario mínimo de 2027?",
-     "¿Se moderará la inflación lo suficiente en el primer semestre de 2027 para que la Junta considere recortes?",
-     "¿Cómo afectarán el fenómeno de El Niño y los conflictos internacionales los precios de alimentos y energía?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t",
-   "title": "Citi survey sees Colombia's rate held at 12.25% through 2026 and 2026 GDP growth at 2.1%",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-06",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/crecimiento-economico-de-colombia-se-moderaria-y-el-banrep-mantendria-las-tasas-inalteradas-lo-que-queda-del-ano/"
-   },
-   "summary": "Citi's November expectations survey shows analysts now expect the Banco de la República to hold its policy rate at 12.25% through the end of 2026, compared with 12.50% expected in October. Citi projects the rate at 11.25% at the end of 2027, while the BanRep survey and Fedesarrollo see possible hikes of up to 50 basis points in early 2027. Citi's median inflation forecast for end-2026 is 6.79% (from 6.81%) and for end-2027 is 5.32% (from 5.22%). Citi forecasts GDP growth of 2.1% for 2026 and 2.0% for 2027, while Fedesarrollo cut its forecasts to 2.3% and 2.2%.",
-   "actors": [
-    {
-     "name": "Colombian borrowers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "The article says a stable 12.25% rate eases pressure on borrowing costs through year-end, though restrictive policy is expected to persist."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Inflation expectations remain above the 2%–4% target range through 2027, which per the survey supports a cautious, restrictive stance."
-    },
-    {
-     "name": "Colombian economic activity",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Analysts trimmed growth forecasts for 2026 and 2027, and DANE reported Q3 growth of only 0.5% year over year."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Banco de la República's next policy rate decision, to see whether it keeps the rate at 12.25%",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the central bank's policy statement after its next board meeting."
-    },
-    {
-     "text": "December 2026 CPI inflation versus the 6.70%–6.78% expected by the BanRep survey and Fedesarrollo",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the DANE inflation release with the survey medians cited."
-    },
-    {
-     "text": "Next Citi expectations survey for changes in 2027 rate and GDP forecasts",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the new survey's 2027 rate (11.25%) and GDP (2.0%) forecasts with the November values."
-    }
-   ],
-   "unknowns": [
-    "Will the BanRep hike in early 2027, as some surveys project, or hold as Citi expects?",
-    "Will inflation expectations for 2027 keep rising above the 5.32% median?",
-    "Is the Q3 slowdown to 0.5% year over year a one-off or the start of a longer slowdown?"
-   ],
-   "tags": [
-    "Colombia",
-    "BanRep",
-    "interest rates",
-    "inflation",
-    "GDP",
-    "Citi survey"
-   ],
-   "es": {
-    "title": "Encuesta de Citi: analistas prevén tasa del BanRep estable en 12,25 % en 2026 y PIB de 2,1 %",
-    "summary": "La encuesta de expectativas de noviembre de Citi muestra que los analistas ahora esperan que el Banco de la República mantenga su tasa de política en 12,25 % hasta fin de 2026, frente al 12,50 % que esperaban en octubre. Citi proyecta la tasa en 11,25 % al cierre de 2027, mientras que la encuesta del BanRep y Fedesarrollo ven posibles alzas de hasta 50 puntos básicos a comienzos de 2027. La mediana de inflación de Citi para fin de 2026 es 6,79 % (desde 6,81 %) y para fin de 2027 es 5,32 % (desde 5,22 %). Citi proyecta un crecimiento del PIB de 2,1 % para 2026 y 2,0 % para 2027, mientras que Fedesarrollo recortó sus previsiones a 2,3 % y 2,2 %.",
-    "actors": [
-     {
-      "name": "Deudores en Colombia",
-      "reason": "El artículo indica que una tasa estable en 12,25 % alivia la presión sobre el costo del endeudamiento hasta fin de año, aunque se espera que la política restrictiva persista."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "Las expectativas de inflación siguen por encima del rango meta de 2 % a 4 % durante 2027, lo que según la encuesta respalda una postura cauta y restrictiva."
-     },
-     {
-      "name": "Actividad económica de Colombia",
-      "reason": "Los analistas recortaron sus proyecciones de crecimiento para 2026 y 2027, y el DANE reportó un crecimiento de solo 0,5 % anual en el tercer trimestre."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Próxima decisión de tasa del Banco de la República, para ver si mantiene la tasa en 12,25 %",
-      "note": "Revisar el comunicado de política monetaria tras la próxima reunión de la junta."
-     },
-     {
-      "text": "Inflación (IPC) de diciembre de 2026 frente al 6,70 %–6,78 % esperado por la encuesta del BanRep y Fedesarrollo",
-      "note": "Comparar el dato de inflación del DANE con las medianas de las encuestas citadas."
-     },
-     {
-      "text": "Próxima encuesta de expectativas de Citi, para ver cambios en las proyecciones de tasa y PIB de 2027",
-      "note": "Comparar las proyecciones de tasa (11,25 %) y PIB (2,0 %) para 2027 con las de noviembre."
-     }
-    ],
-    "unknowns": [
-     "¿Subirá el BanRep las tasas a comienzos de 2027, como proyectan algunas encuestas, o las mantendrá como espera Citi?",
-     "¿Seguirán subiendo las expectativas de inflación para 2027 por encima de la mediana de 5,32 %?",
-     "¿Es la desaceleración a 0,5 % anual en el tercer trimestre un hecho aislado o el inicio de una moderación más prolongada?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-16T11:32:36.374972+00:00",
+ "updatedAt": "2026-12-16T18:03:51.001559+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4921,61 +4976,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-12-06-citi-survey-sees-colombia-s-rate-held-at-12-25-t": {
-   "tease": "Citi's November survey now sees the Banco de la República holding its policy rate at 12.25% through the end of 2026, instead of the 12.50% expected in October. Inflation is still seen above the 2%–4% target through 2027, so policy is expected to stay restrictive while growth forecasts are trimmed.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the board keeps 12.25% and 2027 inflation expectations keep rising from 5.32%, restrictive policy tends to last longer. If the other surveys prove right and the rate rises by up to 50 basis points in early 2027, borrowing costs tend to tighten again. If growth stays weak, that tends to weigh on activity."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 14,
-   "es": {
-    "tease": "La encuesta de noviembre de Citi ahora ve al Banco de la República manteniendo su tasa de política en 12,25 % hasta fin de 2026, en lugar del 12,50 % que se esperaba en octubre. Se sigue viendo la inflación por encima de la meta de 2 %–4 % hasta 2027, así que se espera una política restrictiva, mientras se recortan las proyecciones de crecimiento.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la junta mantiene 12,25 % y las expectativas de inflación para 2027 siguen subiendo desde 5,32 %, la política restrictiva tiende a durar más. Si las otras encuestas aciertan y la tasa sube hasta 50 puntos básicos a inicios de 2027, el costo del crédito tiende a apretarse otra vez. Si el crecimiento sigue débil, eso tiende a pesar sobre la actividad."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
-  "2026-12-07-banrep-s-villar-says-minimum-wage-rise-must-exce": {
-   "tease": "Villar signals that the central bank will stay restrictive for now. The policy rate is 12.25%, inflation is 6.3% against a 3% target, and he says the minimum wage rise must exceed inflation without feeding prices. Rate cuts are only a possibility for the second half of 2027, with no board commitment.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If inflation, including core inflation, keeps easing in the first half of 2027, talk of cuts in the second half tends to become more plausible. If the wage rise is large or food and energy prices jump, rates tend to stay high longer. In 28 of 62 past cuts, the dollar was higher 20 trading days later (45%); the past is mixed and could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [
-    {
-     "event": "banrep_cut",
-     "n": 62,
-     "en": "Banco de la República cuts its rate",
-     "es": "El Banco de la República baja su tasa"
-    }
-   ],
-   "checked": 19,
-   "es": {
-    "tease": "Villar indica que el banco central seguirá con una política restrictiva por ahora. La tasa de política es de 12,25 %, la inflación es de 6,3 % frente a una meta de 3 %, y dice que el aumento del salario mínimo debe superar la inflación sin alimentar los precios. Los recortes solo son una posibilidad para el segundo semestre de 2027, sin compromiso de la Junta.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la inflación, incluida la básica, sigue moderándose en el primer semestre de 2027, la discusión de recortes en el segundo semestre tiende a ser más plausible. Si el aumento salarial es grande o los precios de alimentos y energía suben, las tasas tienden a seguir altas por más tiempo. En 28 de 62 recortes pasados, el dólar estaba más alto 20 días hábiles después (45 %); el pasado es mixto y podría ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-08-moody-s-says-fiscal-imbalance-is-main-challenge-": {
    "tease": "Moody's keeps Colombia at Baa3 with a stable outlook, but says fiscal strength is now the main challenge. Deficits, debt and interest costs have risen over the past two years. Debt near 60%-64% of GDP is not alarming by itself. The concern is the upward trend and the sharp decline in debt affordability, meaning interest payments relative to government revenue.",
    "first": {

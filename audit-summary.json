@@ -693,8 +693,10 @@
   "2026-12-16": {
    "insight_checks": [],
    "insight_status": {
-    "with_analysis": 22,
+    "with_analysis": 20,
     "missing": [
+     "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+     "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
      "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
      "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
      "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
@@ -716,16 +718,16 @@
     ],
     "removed": []
    },
-   "drafted": 3,
-   "rejected_by_gate": 3,
-   "held_by_review": 0,
-   "published": 3,
+   "drafted": 7,
+   "rejected_by_gate": 4,
+   "held_by_review": 2,
+   "published": 5,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 0,
+   "fixed_then_published": 1,
    "last_run": {
     "calls": {
-     "draft": 7,
-     "review": 3
+     "draft": 8,
+     "review": 7
     },
     "limits": {
      "draft": 30,
@@ -733,28 +735,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 0,
+    "fixes": 3,
     "tokens": {
      "draft": {
-      "in": 40857,
-      "out": 15572
+      "in": 53538,
+      "out": 17498
      },
      "review": {
-      "in": 16146,
-      "out": 3490
+      "in": 41960,
+      "out": 9985
      }
     },
     "money": {
-     "run_usd": 0.3718,
-     "today_usd": 0.3718,
+     "run_usd": 0.6496,
+     "today_usd": 1.0214,
      "allow_today_usd": 1.1945,
-     "run_limit_usd": 0.5972,
-     "month_usd": 3.6493,
+     "run_limit_usd": 1.1945,
+     "month_usd": 4.2989,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 2
+   "short_of_min": 0
   }
  }
 }
