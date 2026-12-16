@@ -37,15 +37,25 @@ STOCKS = [
     ("aval", "PFAVAL.CL", "Grupo Aval", "co", "COP", ("Banks", "Bancos"), ["grupo aval", "banco de bogotá"]),
     ("ec", "EC", "Ecopetrol ADR (NYSE)", "co", "USD", ("Oil and gas", "Petróleo y gas"), ["ecopetrol"]),
 ]
+def partial_today(res, now=None):
+    """True when the last row is today's session still in progress (or just closed and not yet settled).
+    GitHub can start the nightly run hours late, even mid-session: on 15 dic 2026 it ran at 11:57 Bogotá and saved
+    Ecopetrol at 2,170 as the day's close (it closed at 2,115). Yahoo says when the current session starts and ends."""
+    now = time.time() if now is None else now
+    reg = ((res.get("meta") or {}).get("currentTradingPeriod") or {}).get("regular") or {}
+    ts = res.get("timestamp") or []
+    if not ts or not reg.get("start") or not reg.get("end"): return False
+    return ts[-1] >= reg["start"] and now < reg["end"] + 30 * 60
 def fetch(sym):
     url = f"https://query2.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(sym)}?range=1y&interval=1d&events=div"
     for _ in range(2):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r: j = json.load(r)
             res = j["chart"]["result"][0]; rows = {}; q = res["indicators"]["quote"][0]; prev = None
+            n = len(res["timestamp"]) - (1 if partial_today(res) else 0)
             # Panel v9 (15 dic 2026): on a market holiday (8 dic in Colombia) Yahoo returns a row with zero volume that
             # repeats the previous close. It made "week" count one trading day short. Skip those rows.
-            for t, c, v in zip(res["timestamp"], q["close"], q.get("volume") or [None] * len(q["close"])):
+            for t, c, v in list(zip(res["timestamp"], q["close"], q.get("volume") or [None] * len(q["close"])))[:n]:
                 if c is None: continue
                 if v == 0 and prev is not None and float(c) == prev: continue
                 rows[datetime.fromtimestamp(t, timezone.utc).date().isoformat()] = prev = float(c)
