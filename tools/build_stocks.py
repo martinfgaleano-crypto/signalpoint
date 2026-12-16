@@ -55,7 +55,15 @@ def fetch(sym):
             n = len(res["timestamp"]) - (1 if partial_today(res) else 0)
             # Panel v9 (15 dic 2026): on a market holiday (8 dic in Colombia) Yahoo returns a row with zero volume that
             # repeats the previous close. It made "week" count one trading day short. Skip those rows.
-            for t, c, v in list(zip(res["timestamp"], q["close"], q.get("volume") or [None] * len(q["close"])))[:n]:
+            closes = list(q["close"])
+            # Panel v11 (15 dic 2026): for hours after the US close, Yahoo's one-year series leaves the last day's close empty
+            # (the five-day series has it), so the US stocks stayed a day behind. Fill it with the regular-session price
+            # Yahoo reports for that same session, only once that session is over.
+            m0 = res.get("meta") or {}; reg0 = (m0.get("currentTradingPeriod") or {}).get("regular") or {}
+            if n == len(closes) and closes and closes[-1] is None and m0.get("regularMarketPrice") and reg0.get("start") and reg0.get("end") \
+                    and res["timestamp"][-1] >= reg0["start"] and reg0["start"] <= (m0.get("regularMarketTime") or 0) <= reg0["end"] + 60 and time.time() > reg0["end"] + 30 * 60:
+                closes[-1] = float(m0["regularMarketPrice"])
+            for t, c, v in list(zip(res["timestamp"], closes, q.get("volume") or [None] * len(closes)))[:n]:
                 if c is None: continue
                 if v == 0 and prev is not None and float(c) == prev: continue
                 rows[datetime.fromtimestamp(t, timezone.utc).date().isoformat()] = prev = float(c)
