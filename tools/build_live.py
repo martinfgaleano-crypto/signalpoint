@@ -53,6 +53,13 @@ def yahoo(sym):
 SRC["colcap"] = (yahoo("ICOLCAP.CL"), 0, 0.12, {"name": "iShares MSCI COLCAP ETF (ICOLCAP) on the Bolsa de Valores de Colombia, via Yahoo Finance", "url": "https://finance.yahoo.com/quote/ICOLCAP.CL/"})
 OVERRIDE = {"colcap": {"name": "Colombian stocks (MSCI Colcap ETF)", "prefix": "$", "decimals": 0, "note": "Price of one unit of the iShares MSCI COLCAP ETF, in pesos. It follows the MSCI Colcap index; it is not the index level.",
                         "es": {"name": "Acciones colombianas (ETF del MSCI Colcap)", "note": "Precio de una unidad del ETF iShares MSCI COLCAP, en pesos. Sigue al índice MSCI Colcap; no es el nivel del índice."}}}
+# Panel v10 (15 dic 2026): FRED posts the S&P 500 a day late, so Home said "to Dec 14" while the stock cards said Dec 15.
+# Yahoo's final close of the same index fills only the days FRED has not posted yet (never a session still open).
+_sp, _gs = SRC["sp500"][0], yahoo("GSPC")
+if _sp and _gs:
+    _extra = [(d, v) for d, v in _gs if d > _sp[-1][0]]
+    if _extra and abs(_extra[0][1] / _sp[-1][1] - 1) < 0.12:
+        SRC["sp500"] = (_sp + _extra,) + SRC["sp500"][1:3] + ({"name": "S&P Dow Jones Indices, via FRED (series SP500); the latest close via Yahoo Finance until FRED posts it", "url": "https://fred.stlouisfed.org/series/SP500"},)
 today = date.today(); out = {"asOf": today.isoformat(), "markets": {}, "skipped": {}}
 for k, (ser, dec, maxjump, src) in SRC.items():
     ser = ser[-N:]
@@ -101,11 +108,29 @@ def usura_stat():
                 "source": {"name": "Superintendencia Financiera de Colombia, interés bancario corriente (resolution " + str(r.get("resolucion", "")).strip() + "), via datos.gov.co", "url": "https://www.datos.gov.co/d/pare-7x5i"},
                 "es": {"valueText": f(u, ",") + "%", "note": f"Lo máximo que puede cobrar una tarjeta de crédito o un crédito de consumo del {d0.day} de {MES[d0.month - 1]} al {d1.day} de {MES[d1.month - 1]} de {d1.year}: 1,5 veces el interés bancario corriente de consumo de " + f(tibc, ",") + " % que certificó la Superintendencia Financiera (efectivo anual)."}}
     return None
+def cpi_stat():
+    """US inflation over 12 months from the BLS consumer price index (CPIAUCSL, seasonally adjusted) on FRED.
+    Panel v10 (15 dic 2026): the page showed October's one-month change while the stories quoted November's yearly rate."""
+    s = dict(fred("CPIAUCSL")); ms = sorted(s)
+    if not ms: return None
+    last = ms[-1]; y, m = int(last[:4]), int(last[5:7]); prev_y = f"{y - 1}-{m:02d}-01"; prev_m = f"{y if m > 1 else y - 1}-{(m - 1) or 12:02d}-01"
+    if prev_y not in s or prev_m not in s or (today - date.fromisoformat(last)).days > 75: return None
+    yoy = (s[last] / s[prev_y] - 1) * 100; mom = (s[last] / s[prev_m] - 1) * 100
+    if not (-5 < yoy < 25 and -3 < mom < 3): return None
+    MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    e1 = f"{yoy:.1f}"; e2 = f"{mom:+.1f}"
+    return {"month": last[:7], "yoy": round(yoy, 2), "valueText": f"{e1}% a year in {MON[m - 1]}",
+            "note": f"Over the 12 months to {MON[m - 1]} {y}; {e2}% in the month (seasonally adjusted).",
+            "source": {"name": "US Bureau of Labor Statistics, consumer price index (CPIAUCSL), via FRED", "url": "https://fred.stlouisfed.org/series/CPIAUCSL"},
+            "es": {"valueText": e1.replace(".", ",") + f"% anual en {MES[m - 1]}", "note": f"En los 12 meses hasta {MES[m - 1]} de {y}; {e2.replace('.', ',')}% en el mes (ajustado por estacionalidad)."}}
 us = usura_stat()
+cs = cpi_stat()
 fs = fed_stat()
 out["stats"] = {}
 if fs: out["stats"]["fed"] = fs
 else: out["skipped"]["fed"] = "no recent FRED range"
+if cs: out["stats"]["cpi"] = cs
+else: out["skipped"]["cpi"] = "no recent CPI"
 if us: out["stats"]["usura"] = us
 else: out["skipped"]["usura"] = "no consumer rate in force today"
 json.dump(out, open(os.path.join(D, "markets-live.json"), "w"), indent=1)
