@@ -689,6 +689,72 @@
     "hit": []
    },
    "short_of_min": 2
+  },
+  "2026-12-16": {
+   "insight_checks": [],
+   "insight_status": {
+    "with_analysis": 22,
+    "missing": [
+     "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+     "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+     "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+     "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+     "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+     "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+     "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+     "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+     "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+     "2026-12-13-colombian-economists-now-expect-smaller-interest",
+     "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+     "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+     "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+     "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+     "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+     "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+     "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+     "2026-12-07-markets-price-fed-hike-this-week-economists-spli"
+    ],
+    "removed": []
+   },
+   "drafted": 3,
+   "rejected_by_gate": 3,
+   "held_by_review": 0,
+   "published": 3,
+   "held_by_publish_limit": 0,
+   "fixed_then_published": 0,
+   "last_run": {
+    "calls": {
+     "draft": 7,
+     "review": 3
+    },
+    "limits": {
+     "draft": 30,
+     "review": 30
+    },
+    "max_publish": 8,
+    "day_max": 12,
+    "fixes": 0,
+    "tokens": {
+     "draft": {
+      "in": 40857,
+      "out": 15572
+     },
+     "review": {
+      "in": 16146,
+      "out": 3490
+     }
+    },
+    "money": {
+     "run_usd": 0.3718,
+     "today_usd": 0.3718,
+     "allow_today_usd": 1.1945,
+     "run_limit_usd": 0.5972,
+     "month_usd": 3.6493,
+     "month_cap_usd": 20.0
+    },
+    "hit": []
+   },
+   "short_of_min": 2
   }
  }
 }

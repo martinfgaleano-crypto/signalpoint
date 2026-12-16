@@ -1,0 +1,756 @@
+{
+ "generatedAt": "2026-12-16T11:30:15.566378+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-16 11:30:00)",
+  "Portafolio": "10 (first date: 2026-12-15T22:46:19-05:00)",
+  "La República": "60 (first date: Wed, 16 Dec 2026 05:02:44 +0000)",
+  "Bloomberg Línea": "18 (first date: Wed, 16 Dec 2026 11:00:01 +0000)",
+  "Bloomberg Línea (economía)": "28 (first date: Wed, 16 Dec 2026 11:00:01 +0000)",
+  "Semana (economía)": "57 (first date: Wed, 16 Dec 2026 10:34:37 +0000)",
+  "El Colombiano (negocios)": "45 (first date: Wed, 16 Dec 2026 00:52:19 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Tue, 15 Dec 2026 13:00:14 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Fri, 11 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "7 (first date: Wed, 16 Dec 2026 01:30:39 GMT)",
+  "CNBC Finance": "6 (first date: Tue, 15 Dec 2026 19:25:23 GMT)",
+  "NPR Business": "5 (first date: Tue, 15 Dec 2026 17:37:17 -0500)",
+  "NPR Economy": "2 (first date: Wed, 16 Dec 2026 04:07:57 -0500)",
+  "PBS NewsHour (economy)": "7 (first date: Tue, 15 Dec 2026 16:49:30 -0500)",
+  "CBS MoneyWatch": "16 (first date: Wed, 16 Dec 2026 05:16:29 -0500)",
+  "The Guardian (US business)": "10 (first date: Tue, 15 Dec 2026 17:03:47 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "title": "US inflation may ease in 2027 as the Fed keeps raising rates, economists say",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-16",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/"
+   },
+   "summary": "Most economists quoted by CBS News expect US inflation to ease in 2027 as the energy shock from the Iran war fades. The Consumer Price Index rose at an annual rate of 3.7% in November, up from 2.4% in January. EY-Parthenon economist Lydia Boussour says inflation could fall to 2.1% by the end of 2027, but prices will stay high. The Fed forecast on Dec. 9 that it expects two more rate hikes in 2027, and Mark Zandi of Moody's Analytics expects GDP growth to slow to 2.1% from 2.5%.",
+   "actors": [
+    {
+     "name": "Homebuyers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Realtor.com expects mortgage rates to average 6.9% in 2027, above the 2026 average of 6.6%, and Zillow expects higher monthly payments."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Banks could likely raise rates on certificates of deposit and savings accounts if the Fed keeps hiking."
+    },
+    {
+     "name": "Borrowers with credit card debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher Fed rates make credit card debt and some loans more expensive to carry."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Wall Street forecasts put the S&P 500 at 8,250 at the end of 2027, but AI worries and more rate hikes could keep swings large."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its January meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed announcement; CME FedWatch put an 83% chance on a quarter-point hike."
+    },
+    {
+     "text": "What will the Fed decide at its March meeting?",
+     "due": "2027-03-17",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed announcement; CME FedWatch put a 56% chance on a quarter-point hike."
+    },
+    {
+     "text": "How will annual CPI inflation move from 3.7% in the coming monthly reports?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare each monthly CPI release with the 2.1% end-2027 estimate."
+    }
+   ],
+   "unknowns": [
+    "Will the energy shock from the Iran war fade as economists expect?",
+    "Will AI spending keep supporting growth in 2027?",
+    "Will the Fed raise rates as often as it forecasts?"
+   ],
+   "tags": [
+    "Fed",
+    "inflation",
+    "mortgages",
+    "2027 outlook",
+    "jobs",
+    "S&P 500"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the Fed keeps raising its rate, borrowing tends to get more expensive.",
+      "why_es": "Si la Fed sigue subiendo su tasa, endeudarse suele costar más."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Banks tend to raise what they pay savers when the Fed raises rates.",
+      "why_es": "Los bancos suelen subir lo que pagan a los ahorradores cuando la Fed sube tasas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates and a fading energy shock tend to slow price increases.",
+      "why_es": "Tasas más altas y un choque de energía que se disipa suelen frenar las alzas de precios."
+     },
+     {
+      "en": "Mortgage payments",
+      "es": "Cuotas de la vivienda",
+      "dir": 0,
+      "good": -1,
+      "why_en": "Mortgage rates that stay high tend to keep monthly payments heavy.",
+      "why_es": "Si las tasas de hipoteca siguen altas, las cuotas mensuales suelen seguir pesadas."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación en EE. UU. bajaría en 2027 con más alzas de tasas de la Fed, según economistas",
+    "summary": "La mayoría de los economistas citados por CBS News espera que la inflación en EE. UU. baje en 2027 a medida que se disipe el choque de energía por la guerra con Irán. El índice de precios al consumidor subió a una tasa anual de 3,7 % en noviembre, desde 2,4 % en enero. Lydia Boussour, de EY-Parthenon, dice que la inflación podría bajar a 2,1 % a fines de 2027, pero que los precios seguirán altos. La Fed proyectó el 9 de diciembre dos alzas más de tasas en 2027, y Mark Zandi, de Moody's Analytics, prevé que el PIB crezca 2,1 %, frente a 2,5 %.",
+    "actors": [
+     {
+      "name": "Compradores de vivienda",
+      "reason": "Realtor.com espera que la tasa de hipoteca promedie 6,9 % en 2027, por encima del 6,6 % de 2026, y Zillow prevé cuotas mensuales más altas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Los bancos probablemente subirían lo que pagan por CDT y cuentas de ahorro si la Fed sigue subiendo tasas."
+     },
+     {
+      "name": "Deudores con tarjeta de crédito",
+      "reason": "Tasas más altas de la Fed encarecen la deuda de tarjetas y algunos préstamos."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Los pronósticos de Wall Street ubican el S&P 500 en 8.250 a fines de 2027, pero las dudas sobre la inteligencia artificial y más alzas de tasas podrían mantener las oscilaciones."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de enero?",
+      "note": "Revisar el anuncio de la Fed; CME FedWatch daba 83 % de probabilidad a un alza de un cuarto de punto."
+     },
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de marzo?",
+      "note": "Revisar el anuncio de la Fed; CME FedWatch daba 56 % de probabilidad a un alza de un cuarto de punto."
+     },
+     {
+      "text": "¿Cómo se moverá la inflación anual de 3,7 % en los próximos reportes mensuales?",
+      "note": "Comparar cada reporte mensual del IPC con el estimado de 2,1 % a fines de 2027."
+     }
+    ],
+    "unknowns": [
+     "¿Se disipará el choque de energía por la guerra con Irán, como esperan los economistas?",
+     "¿Seguirá la inversión en inteligencia artificial apoyando el crecimiento en 2027?",
+     "¿Subirá la Fed las tasas tantas veces como proyecta?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "title": "Fed's Williams says more rate hikes will likely be appropriate next year",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-15",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+   },
+   "summary": "New York Fed President John Williams said more interest rate increases will likely be appropriate next year. He said inflation is much too high and that price pressure from the AI boom has become a lasting driver of inflation. He expects unemployment to fall as low as 3.75% and inflation to return to the Fed's 2% target by 2029. Less than a week earlier, the Fed raised its key rate by a quarter point to a range of 4% to 4.25%, and officials signaled at least two more increases in 2027.",
+   "actors": [
+    {
+     "name": "Borrowers in the US",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Further rate increases would tend to raise the cost of loans and credit cards."
+    },
+    {
+     "name": "Savers in the US",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher Fed rates tend to lift what savings accounts and CDs pay."
+    },
+    {
+     "name": "Housing sector",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Williams said residential investment is weak, and higher rates tend to weigh further on home buying."
+    },
+    {
+     "name": "AI-related companies",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Williams said AI is fueling strong spending, but it is also pushing up inflation, which prompts higher rates."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its next meeting on Jan. 26-27?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement after the meeting."
+    },
+    {
+     "text": "Will inflation readings slow in the coming months?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next CPI releases with earlier months."
+    },
+    {
+     "text": "Will unemployment keep falling toward 3.75%?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check monthly jobs reports from the Labor Department."
+    }
+   ],
+   "unknowns": [
+    "How many more rate increases Williams thinks are needed.",
+    "How long AI-driven price pressure will last.",
+    "How much tariffs and energy prices will add to inflation."
+   ],
+   "tags": [
+    "Fed",
+    "Williams",
+    "interest rates",
+    "inflation",
+    "AI"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por créditos y tarjetas."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CD",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay on CDs and savings.",
+      "why_es": "Con tasas más altas de la Fed, los bancos suelen pagar más por CD y ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which tends to slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, lo que suele frenar el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Williams, de la Fed, dice que más alzas de tasas serán probablemente apropiadas el próximo año",
+    "summary": "John Williams, presidente de la Fed de Nueva York, dijo que más alzas de tasas de interés serán probablemente apropiadas el próximo año. Afirmó que la inflación es demasiado alta y que la presión sobre los precios por el auge de la inteligencia artificial se volvió un motor persistente. Espera que el desempleo baje hasta 3,75 % y que la inflación vuelva a la meta de 2 % de la Fed en 2029. Hace menos de una semana la Fed subió su tasa un cuarto de punto, a un rango de 4 % a 4,25 %, y sus funcionarios anticiparon al menos dos alzas más en 2027.",
+    "actors": [
+     {
+      "name": "Deudores en EE. UU.",
+      "reason": "Nuevas alzas de tasas suelen encarecer los créditos y las tarjetas."
+     },
+     {
+      "name": "Ahorradores en EE. UU.",
+      "reason": "Tasas más altas de la Fed suelen mejorar lo que pagan las cuentas de ahorro y los CD."
+     },
+     {
+      "name": "Sector de vivienda",
+      "reason": "Williams dijo que la inversión residencial está débil, y tasas más altas suelen pesar más sobre la compra de vivienda."
+     },
+     {
+      "name": "Empresas ligadas a la inteligencia artificial",
+      "reason": "Williams dijo que la IA impulsa un gasto fuerte, pero también sube la inflación, lo que lleva a tasas más altas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su próxima reunión del 26 y 27 de enero?",
+      "note": "Revisar el comunicado de la Fed tras la reunión."
+     },
+     {
+      "text": "¿Se moderarán las cifras de inflación en los próximos meses?",
+      "note": "Comparar los próximos datos del IPC con los meses previos."
+     },
+     {
+      "text": "¿Seguirá bajando el desempleo hacia 3,75 %?",
+      "note": "Revisar los informes mensuales de empleo del Departamento de Trabajo."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas más de tasas cree Williams que se necesitan.",
+     "Cuánto durará la presión sobre los precios por la inteligencia artificial.",
+     "Cuánto sumarán los aranceles y la energía a la inflación."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "title": "Colombia's 2027 minimum wage rises 10.1%, but higher salaries and pensions follow other rules",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-15",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/reajuste-salarios-pensiones-colombia-2027-aumento-minimo-AP44877153"
+   },
+   "summary": "The minimum wage in Colombia will rise 10.1% in 2027, from 1,750,905 pesos to 1,927,746 pesos a month. The transport allowance rises 18.13% to 294,254 pesos, so a worker who gets it will receive up to 2,222,000 pesos. According to lawyer Linndsay Ordóñez, no general law forces companies to raise salaries above the minimum by 10.1%. Pensions equal to the minimum rise 10.1%, while larger pensions rise with 2026 inflation (CPI) as certified by DANE.",
+   "actors": [
+    {
+     "name": "Workers paid the minimum wage",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their basic pay rises 10.1% to 1,927,746 pesos, and the transport allowance rises 18.13%."
+    },
+    {
+     "name": "Workers earning above the minimum",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their raise depends on contract, collective agreement or company policy, not on the 10.1%."
+    },
+    {
+     "name": "Pensioners with pensions above the minimum",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Their increase follows 2026 inflation, so it may differ from 10.1%."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They must lift any salary below 1,927,746 pesos up to that floor."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will DANE report for 2026 inflation, which sets the increase for pensions above the minimum?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE annual CPI release in early January 2027."
+    },
+    {
+     "text": "How much will companies raise salaries above the minimum for 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for company and union wage agreements reported in early 2027."
+    }
+   ],
+   "unknowns": [
+    "What will 2026 inflation be, and so how much will larger pensions rise?",
+    "How many workers earn below the new minimum and need an adjustment?",
+    "How many companies will pass the 10.1% on to higher salaries?"
+   ],
+   "tags": [
+    "minimum wage",
+    "pensions",
+    "Colombia",
+    "CPI",
+    "wages",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay for minimum-wage workers",
+      "es": "El sueldo de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher legal minimum tends to raise the pay of those who earn it.",
+      "why_es": "Un mínimo legal más alto suele subir lo que reciben quienes ganan ese sueldo."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A big minimum wage rise tends to push business costs and prices up.",
+      "why_es": "Un alza grande del mínimo suele subir los costos de las empresas y, con ellos, los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El salario mínimo de Colombia sube 10,1 % en 2027, pero salarios altos y pensiones siguen otras reglas",
+    "summary": "El salario mínimo en Colombia subirá 10,1 % en 2027, de 1.750.905 pesos a 1.927.746 pesos al mes. El auxilio de transporte sube 18,13 % y llega a 294.254 pesos, así que quien lo recibe tendrá hasta 2.222.000 pesos. Según la abogada Linndsay Ordóñez, ninguna ley obliga a las empresas a subir 10,1 % los salarios que superan el mínimo. Las pensiones iguales al mínimo suben 10,1 %, y las más altas suben con la inflación de 2026 (IPC) certificada por el DANE.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "Su salario básico sube 10,1 % a 1.927.746 pesos y el auxilio de transporte sube 18,13 %."
+     },
+     {
+      "name": "Trabajadores que ganan más del mínimo",
+      "reason": "Su aumento depende del contrato, de un acuerdo colectivo o de la política de la empresa, no del 10,1 %."
+     },
+     {
+      "name": "Pensionados con mesadas superiores al mínimo",
+      "reason": "Su aumento sigue la inflación de 2026, así que puede ser distinto de 10,1 %."
+     },
+     {
+      "name": "Empleadores",
+      "reason": "Deben subir cualquier salario por debajo de 1.927.746 pesos hasta ese piso."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Cuál será la inflación de 2026 que reporte el DANE y que define el aumento de las pensiones superiores al mínimo?",
+      "note": "Revisar el dato anual del IPC del DANE a comienzos de enero de 2027."
+     },
+     {
+      "text": "¿Cuánto subirán las empresas los salarios superiores al mínimo en 2027?",
+      "note": "Buscar acuerdos salariales de empresas y sindicatos a comienzos de 2027."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál será la inflación de 2026 y, con ella, cuánto subirán las pensiones más altas?",
+     "¿Cuántos trabajadores ganan menos del nuevo mínimo y necesitan ajuste?",
+     "¿Cuántas empresas trasladarán el 10,1 % a los salarios más altos?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Salario mínimo: entre lo ideal y lo pragmático. Los efectos en la inflación que tendría el aumento por encima del cálculo técnico",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/salario-minimo-entre-lo-ideal-y-lo-pragmatico-los-efectos-en-la-inflacion-que-tendria-el-aumento-por-encima-del-calculo-tecnico/202620/",
+   "errors": [
+    "invalid translation"
+   ]
+  },
+  {
+   "title": "Así votaría la Junta del Banco de la República en la última decisión de tasas de interés",
+   "url": "https://www.valoraanalitik.com/asi-votaria-la-junta-del-banco-de-la-republica-en-la-ultima-decision-de-tasas-de-interes/",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree"
+   ]
+  },
+  {
+   "title": "En julio, Dólar cayó por debajo de $3.100, tasas subieron a 12% y Nutresa compró Tío Rico",
+   "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/en-julio-dolar-cayo-por-debajo-de-3-100-tasas-subieron-a-12-y-nutresa-compro-tio-rico-4547953",
+   "errors": [
+    "event is outside freshness window"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 326,
+  "after_filter": 117,
+  "sample": [
+   "Will inflation ever drop, and other key economic questions for 2027",
+   "Salario mínimo: entre lo ideal y lo pragmático. Los efectos en la inflación que tendría el",
+   "Así votaría la Junta del Banco de la República en la última decisión de tasas de interés",
+   "En julio, Dólar cayó por debajo de $3.100, tasas subieron a 12% y Nutresa compró Tío Rico",
+   "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "Si gana más del salario mínimo o es pensionado, ¿le subirán el 10,1 % en 2027? Así funcion",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Wholesale prices dropped 0.1% last month on plunging energy prices, but inflation remains "
+  ],
+  "dropped": {
+   "seen": 17,
+   "skip": 11,
+   "no_topic": 156,
+   "duplicate": 10
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    3,
+    "Ecopetrol recibirá en efectivo $1,56 billones que le adeuda el Gobiern"
+   ],
+   [
+    "B",
+    0,
+    "Gobierno De la Espriella citó a sesiones extraordinarias del Congreso "
+   ],
+   [
+    "B",
+    4,
+    "Así votaría la Junta del Banco de la República en la última decisión d"
+   ]
+  ]
+ },
+ "this_run": [
+  "CBS MoneyWatch | Will inflation ever drop, and other key economic questions for 2027",
+  "Semana (economía) | Salario mínimo: entre lo ideal y lo pragmático. Los efectos en la inflación que tendría el",
+  "Valora Analitik | Así votaría la Junta del Banco de la República en la última decisión de tasas de interés",
+  "La República | En julio, Dólar cayó por debajo de $3.100, tasas subieron a 12% y Nutresa compró Tío Rico",
+  "CNBC Finance | New York Fed President Williams points to more rate hikes, cites AI's impact",
+  "El Colombiano (negocios) | Si gana más del salario mínimo o es pensionado, ¿le subirán el 10,1 % en 2027? Así funcion"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Se salvan los CDT: se cae artículo de la ley de rescate que subía impuestos a 2,6 millones de ahorradores",
+   "url": "https://www.elcolombiano.com/negocios/cdt-ley-rescate-descarta-impuestos-rendimientos-ahorradores-FN44850162",
+   "duplicate_of": "https://www.valoraanalitik.com/cdt-impuestos-reforma-tributaria/",
+   "why": "same distinctive figure (2.6)"
+  },
+  {
+   "title": "Salario mínimo en Colombia subirá 10,1% en 2027: De la Espriella anuncia acuerdo con empresarios y trabajadores",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/",
+   "duplicate_of": "Si gana más del salario mínimo o es pensionado, ¿le subirán el 10,1 % en 2027? Así funcionan los reajustes",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia cierra a la baja, pero logra sostenerse por encima de los $3.500",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-a-la-baja-pero-logra-sostenerse-por-encima-de-los-3-500/",
+   "duplicate_of": "Dólar abre al alza este 14 de diciembre y se mantiene por encima de los $3.500",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Atención | Salario mínimo en Colombia subirá 10,1 % para 2027: quedará en $2.222.000 con auxilio de transporte",
+   "url": "https://www.valoraanalitik.com/atencion-salario-minimo-en-colombia-subira-11-para-2027-quedara-en-1-943-505/",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/reajuste-salarios-pensiones-colombia-2027-aumento-minimo-AP44877153",
+   "why": "same distinctive figure (10.1)"
+  },
+  {
+   "title": "Alza del salario mínimo se acordó en 10,10% para 2027 y llegará a $1.927.746",
+   "url": "https://www.larepublica.co/economia/salario-minimo-en-colombia-subira-un-10-10-para-2027-y-llegara-a-1-927-746-4547429",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/acuerdo-salario-minimo-2027-gobierno-empresas-sindicatos-en-cuanto-quedo-PO44867945",
+   "why": "same distinctive figure (10.10)"
+  },
+  {
+   "title": "Más gremios respaldan el alza del 10,1 % para el salario mínimo de 2027: así reaccionaron los sectores",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/mas-gremios-respaldan-el-alza-del-101-para-el-salario-minimo-de-2027-asi-reaccionaron-los-sectores/202654/",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/reajuste-salarios-pensiones-colombia-2027-aumento-minimo-AP44877153",
+   "why": "same distinctive figure (10.1)"
+  },
+  {
+   "title": "Contratar a un trabajador con aumento del salario mínimo al 10,1% le costará a una empresa $3,1 millones en 2027",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/contratar-a-un-trabajador-con-aumento-del-salario-minimo-al-101-le-costara-a-una-empresa-31-millones-en-2027/202624/",
+   "duplicate_of": "Si gana más del salario mínimo o es pensionado, ¿le subirán el 10,1 % en 2027? Así funcionan los reajustes",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Salario mínimo en Colombia sube un 10,1 % para 2027: así reaccionan los gremios del sector automotor",
+   "url": "https://www.semana.com/vehiculos/articulo/salario-minimo-en-colombia-sube-a-un-101-para-el-2027-asi-reaccionan-los-gremios-del-sector-automotor/202615/",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/reajuste-salarios-pensiones-colombia-2027-aumento-minimo-AP44877153",
+   "why": "same distinctive figure (10.1)"
+  },
+  {
+   "title": "La razón de la CUT para apartarse del acuerdo que llevó al salario mínimo a más de $2,2 millones para 2027",
+   "url": "https://www.semana.com/economia/empresas/articulo/la-razon-de-la-cut-para-apartarse-del-acuerdo-que-llevo-al-salario-minimo-a-mas-de-22-millones-para-2027/202609/",
+   "duplicate_of": "Se logró un acuerdo del salario mínimo en $2,2 millones incluyendo auxilio de transporte",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Gobierno anunció que salario mínimo aumentará 10,1 % para 2027: este es el valor fijado tras varios días de discusión",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/gobierno-anuncio-que-salario-minimo-aumentara-1010-para-2027-este-es-el-valor-fijado-tras-varios-dias-de-discusion/202619/",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/reajuste-salarios-pensiones-colombia-2027-aumento-minimo-AP44877153",
+   "why": "same distinctive figure (10.1)"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "title": "US inflation may ease in 2027 as the Fed keeps raising rates, economists say",
+   "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The 'Mortgage payments' move uses dir 0 ('stay high'), but the source quotes Zillow expecting monthly payments to be higher than a year earlier, and the actor line says the same. dir 1 would match the source better.",
+     "The Spanish summary says the GDP will grow '2,1 %, frente a 2,5 %' and drops the idea of slowing that the English version has ('slow to 2.1% from 2.5%'). 'se desacelere a 2,1 % desde 2,5 %' would be closer.",
+     "The summary uses 'GDP' without explaining it (e.g., 'economic growth (GDP)'). The watch notes say 'quarter-point hike' without spelling out that this is a 0.25 percentage-point rate increase.",
+     "In the stock-investor reason, the source calls 8,250 the median Wall Street forecast and an 18% jump from the current level. Adding that would give readers context.",
+     "The Spanish stock-investor reason says 'mantener las oscilaciones'. The English says 'keep swings large'. 'mantener altas las oscilaciones' would match."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-16T11:32:34.682007+00:00"
+  },
+  {
+   "title": "Salario mínimo: entre lo ideal y lo pragmático. Los efectos en la inflación que tendría el aumento por encima del cálculo técnico",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/salario-minimo-entre-lo-ideal-y-lo-pragmatico-los-efectos-en-la-inflacion-que-tendria-el-aumento-por-encima-del-calculo-tecnico/202620/",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
+  },
+  {
+   "title": "Así votaría la Junta del Banco de la República en la última decisión de tasas de interés",
+   "url": "https://www.valoraanalitik.com/asi-votaria-la-junta-del-banco-de-la-republica-en-la-ultima-decision-de-tasas-de-interes/",
+   "gate": "fail",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree"
+   ],
+   "decision": "reject"
+  },
+  {
+   "title": "En julio, Dólar cayó por debajo de $3.100, tasas subieron a 12% y Nutresa compró Tío Rico",
+   "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/en-julio-dolar-cayo-por-debajo-de-3-100-tasas-subieron-a-12-y-nutresa-compro-tio-rico-4547953",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "title": "Fed's Williams says more rate hikes will likely be appropriate next year",
+   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "'CD' (certificate of deposit) appears in the meaning and actors sections without explanation. A Colombian reader may know it as 'CDT', so a short gloss would help.",
+     "Spanish 'la inflación es demasiado alta' is slightly weaker than 'much too high' ('mucho más alta de lo debido'). This is a wording nuance only.",
+     "Region 'US / Global' could simply be 'US', since the story is about US monetary policy."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-16T11:32:34.682763+00:00"
+  },
+  {
+   "id": "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "title": "Colombia's 2027 minimum wage rises 10.1%, but higher salaries and pensions follow other rules",
+   "url": "https://www.elcolombiano.com/negocios/reajuste-salarios-pensiones-colombia-2027-aumento-minimo-AP44877153",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The title's 'higher salaries' is slightly ambiguous; 'salaries above the minimum' would be clearer.",
+     "DANE is not explained for readers new to finance; a short gloss such as 'the national statistics agency' would help.",
+     "In the summary, 'up to 2,222,000 pesos' could add 'a month' for consistency with the earlier figure.",
+     "The 'Employers: adverse' and price-pressure points are reasonable inferences, but the source does not spell them out."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-16T11:32:34.683470+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-16T11:32:35.710957+00:00",
+  "stories": 40,
+  "with_analysis": 22,
+  "missing": [
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+   "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
+   "2026-12-07-markets-price-fed-hike-this-week-economists-spli"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 7,
+   "review": 3
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 0,
+  "tokens": {
+   "draft": {
+    "in": 40857,
+    "out": 15572
+   },
+   "review": {
+    "in": 16146,
+    "out": 3490
+   }
+  },
+  "money": {
+   "run_usd": 0.3718,
+   "today_usd": 0.3718,
+   "allow_today_usd": 1.1945,
+   "run_limit_usd": 0.5972,
+   "month_usd": 3.6493,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}
