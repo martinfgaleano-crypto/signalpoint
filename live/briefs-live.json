@@ -1,6 +1,264 @@
 {
  "briefs": [
   {
+   "id": "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "title": "Banco Pichincha pays 13.50% a year on 360-day CDs, the highest average among Colombian banks",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/pichincha-y-banco-de-bogota-lideran-las-tasas-de-los-cdt-en-la-temporada-de-fin-de-ano-4548037"
+   },
+   "summary": "Banco Pichincha has the highest average rate on 360-day CDs (fixed-term deposits) among banks, at 13.50% effective annual, according to Superfinanciera figures as of December 15. Banco de Bogotá follows with 13.37% and Finandina with 13.34%. Among finance companies, KOA leads with 13.37%, and the best cooperative, Cooperativa Financiera de Antioquia, pays 10.97%. On 5 million pesos over 360 days, Pichincha would pay 665,164 pesos in interest and Banco de Bogotá 658,764 pesos.",
+   "actors": [
+    {
+     "name": "CD savers in Colombia",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Rates above 13% a year on some terms let savers lock in a high return."
+    },
+    {
+     "name": "Banco Pichincha (Pibank)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised its digital CDT rate to 13.50%, which can draw deposits but raises what it pays to funders."
+    },
+    {
+     "name": "KOA Compañía de Financiamiento",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Its CEO expects CDT demand to stay firm early next year, and it holds 439,000 million pesos in digital CDTs."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will CDT rates at banks and finance companies stay above 13% a year in early 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Superfinanciera weekly average rates by term."
+    },
+    {
+     "text": "What will BanRep decide at its next meeting on interest rates?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's decision statement, since CDT rates tend to follow its rate."
+    }
+   ],
+   "unknowns": [
+    "How long the current high CDT rates will last.",
+    "Whether other banks will raise their rates to match Pichincha.",
+    "When BanRep might start cutting its rate."
+   ],
+   "tags": [
+    "CDT",
+    "Superfinanciera",
+    "Banco Pichincha",
+    "savings",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "While BanRep keeps its rate high, CDT rates tend to stay high, which favors savers.",
+      "why_es": "Mientras BanRep mantenga su tasa alta, las tasas de los CDT suelen seguir altas, lo que favorece a los ahorradores."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When banks pay more for deposits, loans tend to stay expensive.",
+      "why_es": "Cuando los bancos pagan más por los depósitos, los créditos suelen seguir caros."
+     }
+    ]
+   },
+   "es": {
+    "title": "Banco Pichincha paga 13,50 % efectivo anual en CDT a 360 días, la tasa promedio más alta entre los bancos",
+    "summary": "Banco Pichincha tiene la tasa promedio más alta en CDT a 360 días entre los bancos, con 13,50 % efectivo anual, según cifras de la Superfinanciera con corte al 15 de diciembre. Le siguen Banco de Bogotá con 13,37 % y Finandina con 13,34 %. Entre las compañías de financiamiento, KOA lidera con 13,37 %, y la mejor cooperativa, la Cooperativa Financiera de Antioquia, paga 10,97 %. Con $5 millones a 360 días, Pichincha pagaría $665.164 en intereses y Banco de Bogotá $658.764.",
+    "actors": [
+     {
+      "name": "Ahorradores en CDT en Colombia",
+      "reason": "Tasas superiores a 13 % anual en algunos plazos les permiten fijar un buen rendimiento."
+     },
+     {
+      "name": "Banco Pichincha (Pibank)",
+      "reason": "Subió la tasa de su CDT digital a 13,50 %, lo que puede atraer depósitos pero le cuesta más."
+     },
+     {
+      "name": "KOA Compañía de Financiamiento",
+      "reason": "Su presidenta espera que la demanda de CDT siga firme a comienzos del año, y tiene $439.000 millones en CDT digitales."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las tasas de CDT en bancos y compañías de financiamiento se mantienen sobre 13 % anual a comienzos de 2027.",
+      "note": "Comparar los próximos promedios semanales de tasas por plazo de la Superfinanciera."
+     },
+     {
+      "text": "Qué decidirá BanRep en su próxima reunión sobre las tasas de interés.",
+      "note": "Revisar el comunicado de BanRep, pues las tasas de los CDT suelen seguir la suya."
+     }
+    ],
+    "unknowns": [
+     "Cuánto tiempo seguirán estas tasas altas en los CDT.",
+     "Si otros bancos subirán sus tasas para igualar a Pichincha.",
+     "Cuándo podría BanRep empezar a bajar su tasa."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "title": "Colombia's 2027 minimum wage rises 10.1% to 1,927,746 pesos; some analysts say it is too high",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-2027-de-colombia-el-acuerdo-en-la-mesa-no-opaco-a-los-inconformes/"
+   },
+   "summary": "The agreed minimum wage for 2027 goes from 1,750,905 pesos to 1,927,746 pesos, a 10.1% rise. The transport allowance rises 18.13% to 294,254 pesos, so eligible workers get 2,222,000 pesos a month, 11.1% more combined. The CUT union says the raise is not enough. According to a Grupo Cibest report, the technical benchmark is about 7.1%, and the raise could add up to 43 basis points (hundredths of a percentage point) to inflation and cost the public finances 1.3 to 2.6 trillion pesos in 2027. Banco de Bogotá sees a smaller effect on inflation, between 28 and 40 basis points.",
+   "actors": [
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their monthly pay rises 10.1%, or 11.1% with the transport allowance, though the CUT says it still falls short of a living wage."
+    },
+    {
+     "name": "Small and medium businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grupo Cibest says they may struggle to absorb higher labor costs and could hire less, cut hours or raise prices."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grupo Cibest says the extra inflation pressure could limit room to cut interest rates."
+    },
+    {
+     "name": "Colombian public finances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grupo Cibest estimates a cost of 1.3 to 2.6 trillion pesos in 2027, mainly from pensions and public payroll."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How BanRep reacts to the wage raise in its interest rate decisions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep statements and minutes after its next meetings."
+    },
+    {
+     "text": "Inflation at the end of 2027 versus the forecasts of 5.4% to 5.6% from Banco de Bogotá",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE inflation data with the forecast."
+    },
+    {
+     "text": "Formal job creation and informality in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE labor market reports against the 54.8% informality average of 2026."
+    }
+   ],
+   "unknowns": [
+    "How much of the higher labor costs businesses will pass on to prices?",
+    "Will formal hiring fall as Grupo Cibest warns?",
+    "How will BanRep weigh the wage raise in its rate decisions?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "inflation",
+    "BanRep",
+    "CUT",
+    "labor costs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for those who earn it, though it may slow formal hiring.",
+      "why_es": "Un salario mínimo más alto suele subir el ingreso de quienes lo ganan, aunque puede frenar la contratación formal."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on to prices, which can keep inflation higher.",
+      "why_es": "Los mayores costos laborales suelen trasladarse a los precios, lo que puede mantener la inflación más alta."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If inflation stays high, the central bank tends to keep rates high for longer.",
+      "why_es": "Si la inflación sigue alta, el banco central suele mantener las tasas altas por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "El salario mínimo de Colombia para 2027 sube 10,1 % a 1.927.746 pesos; algunos analistas lo ven alto",
+    "summary": "El salario mínimo acordado para 2027 pasa de 1.750.905 pesos a 1.927.746 pesos, un alza de 10,1 %. El auxilio de transporte sube 18,13 % hasta 294.254 pesos, así que quienes lo reciben tendrán 2.222.000 pesos al mes, 11,1 % más en conjunto. La CUT dice que el aumento es insuficiente. Según un informe de Grupo Cibest, el referente técnico es cerca de 7,1 % y el aumento podría sumar hasta 43 puntos básicos (centésimas de punto porcentual) a la inflación y costar a las finanzas públicas entre 1,3 y 2,6 billones de pesos en 2027. El Banco de Bogotá ve un efecto menor en la inflación, entre 28 y 40 puntos básicos.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "Su pago mensual sube 10,1 %, o 11,1 % con el auxilio de transporte, aunque la CUT dice que sigue lejos de un salario vital."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "Grupo Cibest dice que les costaría absorber los mayores costos laborales y podrían contratar menos, reducir horas o subir precios."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Grupo Cibest dice que la presión adicional sobre la inflación podría limitar el espacio para bajar las tasas de interés."
+     },
+     {
+      "name": "Finanzas públicas de Colombia",
+      "reason": "Grupo Cibest calcula un costo de 1,3 a 2,6 billones de pesos en 2027, sobre todo por pensiones y nómina pública."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo reacciona el BanRep al aumento salarial en sus decisiones de tasas de interés",
+      "note": "Revisar comunicados y actas del BanRep tras sus próximas reuniones."
+     },
+     {
+      "text": "La inflación a fin de 2027 frente al pronóstico de 5,4 % a 5,6 % del Banco de Bogotá",
+      "note": "Comparar los datos de inflación del DANE con el pronóstico."
+     },
+     {
+      "text": "Creación de empleo formal e informalidad en 2027",
+      "note": "Revisar los reportes laborales del DANE frente al promedio de informalidad de 54,8 % en 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de los mayores costos laborales trasladarán las empresas a los precios?",
+     "¿Caerá la contratación formal como advierte Grupo Cibest?",
+     "¿Cómo pesará el aumento salarial en las decisiones de tasas del BanRep?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
    "title": "US wholesale prices fell 0.1% in November as energy costs dropped, but are up 5.7% in a year",
    "category": "Macro data",
@@ -4743,221 +5001,9 @@
      "¿Cómo influirá la cifra de inflación en la decisión sobre el salario mínimo de 2027 y en la política monetaria?"
     ]
    }
-  },
-  {
-   "id": "2026-12-08-moody-s-says-fiscal-imbalance-is-main-challenge-",
-   "title": "Moody's says fiscal imbalance is main challenge to Colombia's Baa3 sovereign rating",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-08",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/desbalance-fiscal-de-colombia-amenaza-la-sostenibilidad-de-su-calificacion-soberana-segun-moodys/"
-   },
-   "summary": "Moody's analysts William Foster and Ariane Ortiz-Bollin said fiscal strength is the main challenge for Colombia's Baa3 rating, which has a stable outlook, citing higher deficits, debt and interest costs over the past two years. They said a fiscal adjustment considerably larger than past efforts is needed. Moody's projects debt of about 60%-64% of GDP and said debt affordability, meaning interest payments relative to government revenue, has deteriorated sharply. The government has announced a budget cut of nearly COP 14 trillion that could be expanded, and it seeks a tax reform to raise about COP 95 trillion.",
-   "actors": [
-    {
-     "name": "Colombian government",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Moody's says institutional strength supports the rating, but the government faces pressure to deliver a much larger fiscal adjustment, including a budget cut and a tax reform."
-    },
-    {
-     "name": "Colombia's sovereign credit rating (Moody's Baa3, stable)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Moody's cites institutional resilience as support, but says rising debt and interest burden pose downside credit pressure."
-    },
-    {
-     "name": "Congress (tax reform debate)",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Moody's says passing the reform, even in reduced form, would signal political will, although it would defer part of the needed adjustment."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Congress plenary debate and outcome on the tax reform that seeks about COP 95 trillion",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Congress records and press coverage for the plenary vote and the final scope of the reform."
-    },
-    {
-     "text": "Whether the budget cut of nearly COP 14 trillion is expanded",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Finance Ministry announcements and decrees."
-    },
-    {
-     "text": "Moody's next six-month review window for Colombia's rating or outlook",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Moody's Ratings publications on Colombia."
-    }
-   ],
-   "unknowns": [
-    "How large a fiscal adjustment Moody's considers sufficient to contain downward credit pressure.",
-    "What scope the tax reform will have if Congress approves it.",
-    "Whether debt will stabilize toward 2027, as the text says could happen."
-   ],
-   "tags": [
-    "Colombia",
-    "Moody's",
-    "sovereign rating",
-    "fiscal deficit",
-    "public debt",
-    "tax reform"
-   ],
-   "es": {
-    "title": "Moody's: el desbalance fiscal es el mayor desafío para la calificación Baa3 de Colombia",
-    "summary": "Los analistas de Moody's William Foster y Ariane Ortiz-Bollin afirmaron que la fortaleza fiscal es el mayor desafío para la calificación Baa3 de Colombia, que tiene perspectiva estable, y citaron los mayores déficits, deuda y costo de intereses de los últimos dos años. Señalaron que se requiere un ajuste fiscal de una magnitud considerablemente mayor al de épocas pasadas. Moody's proyecta una deuda cercana al 60 % – 64 % del PIB y advirtió que la asequibilidad de la deuda, es decir, el peso de los intereses frente a los ingresos del Gobierno, se ha deteriorado con fuerza. El Gobierno anunció un recorte presupuestal de casi $14 billones que podría ampliarse y busca una reforma tributaria para recaudar alrededor de $95 billones.",
-    "actors": [
-     {
-      "name": "Gobierno colombiano",
-      "reason": "Moody's dice que la solidez institucional respalda la calificación, pero el Gobierno enfrenta presión para lograr un ajuste fiscal mucho mayor, con recorte presupuestal y reforma tributaria."
-     },
-     {
-      "name": "Calificación soberana de Colombia (Moody's Baa3, estable)",
-      "reason": "Moody's cita la resistencia institucional como apoyo, pero señala que el aumento de la deuda y de la carga de intereses genera presiones crediticias a la baja."
-     },
-     {
-      "name": "Congreso (debate de la reforma tributaria)",
-      "reason": "Moody's afirma que aprobar la reforma, incluso recortada, enviaría una señal de voluntad política, aunque postergaría parte del ajuste necesario."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Debate y resultado en plenarias del Congreso de la reforma tributaria que busca cerca de $95 billones",
-      "note": "Revisar los registros del Congreso y la prensa sobre la votación en plenaria y el alcance final de la reforma."
-     },
-     {
-      "text": "Si se amplía el recorte presupuestal de casi $14 billones",
-      "note": "Revisar anuncios y decretos del Ministerio de Hacienda."
-     },
-     {
-      "text": "Próxima ventana de revisión semestral de Moody's sobre la calificación o la perspectiva de Colombia",
-      "note": "Revisar las publicaciones de Moody's Ratings sobre Colombia."
-     }
-    ],
-    "unknowns": [
-     "Qué tan grande considera Moody's que debe ser el ajuste fiscal para contener las presiones crediticias a la baja.",
-     "Cuál será el alcance de la reforma tributaria si el Congreso la aprueba.",
-     "Si la deuda se estabilizará hacia 2027, como indica el texto que podría ocurrir."
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-markets-price-fed-hike-this-week-economists-spli",
-   "title": "Markets price Fed hike this week; economists split on further tightening as jobs weaken",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-12-07",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
-   },
-   "summary": "CNBC reports that markets have fully priced a quarter-point rate increase when the FOMC concludes its meeting on Wednesday, which would lift the benchmark rate to a range of 4% to 4.25%. November payrolls fell by 6,000, with downward revisions of 78,000 for September and October, bringing the three-month average job gain to 47,000, while the unemployment rate edged down to 4%. Inflation was 3.8% in October by the Fed's preferred gauge. JPMorgan Asset Management's David Kelly and Apollo's Torsten Slok argue further hikes are unwarranted, while Bank of America's Mark Cabana says the Fed will ultimately need to do more.",
-   "actors": [
-    {
-     "name": "Federal Reserve (FOMC)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "It faces inflation of 3.8% against weakening payroll data, which makes further hikes harder to justify, according to the article."
-    },
-    {
-     "name": "US housing market",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Kelly says the impact of higher borrowing costs is largely concentrated in housing, which he describes as 'in the doldrums'."
-    },
-    {
-     "name": "Fed funds futures traders",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Pricing shows a January hike and odds above 70% of one more increase before the end of 2027, so outcomes depend on how data and Fed guidance evolve."
-    }
-   ],
-   "watch": [
-    {
-     "text": "FOMC decision on whether to raise the target range by a quarter point to 4%-4.25%",
-     "due": "2026-12-09",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Federal Reserve's post-meeting statement and Chair Warsh's press conference."
-    },
-    {
-     "text": "Changes in market pricing for a January hike and for another increase before the end of 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the CME FedWatch probabilities before and after the meeting."
-    },
-    {
-     "text": "Next nonfarm payrolls report and whether the recent revisions and weak job gains persist",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the next Bureau of Labor Statistics release against the 47,000 three-month average."
-    }
-   ],
-   "unknowns": [
-    "Will the FOMC signal further hikes or a pause in its guidance?",
-    "Is the weakness in payrolls temporary, given the unemployment rate fell to 4% as the labor force shrank?",
-    "How much of current inflation is supply-driven, and how much can policy influence it?"
-   ],
-   "tags": [
-    "Fed",
-    "interest rates",
-    "FOMC",
-    "payrolls",
-    "inflation",
-    "Warsh"
-   ],
-   "es": {
-    "title": "Los mercados descuentan un alza de la Fed esta semana; economistas divididos sobre más ajustes",
-    "summary": "CNBC informa que los mercados descuentan por completo un aumento de un cuarto de punto cuando el FOMC concluya su reunión el miércoles, lo que llevaría la tasa de referencia a un rango de 4% a 4,25%. El empleo no agrícola de noviembre cayó en 6.000 puestos, con revisiones a la baja de 78.000 para septiembre y octubre, y el promedio de tres meses quedó en 47.000, mientras la tasa de desempleo bajó a 4%. La inflación fue de 3,8% en octubre según el indicador preferido de la Fed. David Kelly, de JPMorgan Asset Management, y Torsten Slok, de Apollo, sostienen que más alzas no están justificadas, mientras que Mark Cabana, de Bank of America, dice que la Fed deberá hacer más.",
-    "actors": [
-     {
-      "name": "Reserva Federal (FOMC)",
-      "reason": "Enfrenta una inflación de 3,8% frente a datos de empleo más débiles, lo que dificulta justificar nuevas alzas, según el artículo."
-     },
-     {
-      "name": "Mercado inmobiliario de EE. UU.",
-      "reason": "Kelly afirma que el impacto del mayor costo del crédito se concentra en gran medida en la vivienda, que describe como 'en el marasmo'."
-     },
-     {
-      "name": "Operadores de futuros de fondos federales",
-      "reason": "Los precios reflejan un alza en enero y probabilidades superiores a 70% de otro aumento antes de fin de 2027, por lo que el resultado dependerá de los datos y de la guía de la Fed."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Decisión del FOMC sobre subir el rango objetivo en un cuarto de punto a 4%-4,25%",
-      "note": "Revisar el comunicado de la Reserva Federal y la rueda de prensa del presidente Warsh."
-     },
-     {
-      "text": "Cambios en los precios del mercado para un alza en enero y otro aumento antes de fin de 2027",
-      "note": "Comparar las probabilidades de CME FedWatch antes y después de la reunión."
-     },
-     {
-      "text": "Próximo reporte de empleo no agrícola y si persisten las revisiones y los bajos aumentos de empleo",
-      "note": "Revisar la próxima publicación de la Oficina de Estadísticas Laborales frente al promedio de tres meses de 47.000."
-     }
-    ],
-    "unknowns": [
-     "¿El FOMC señalará más alzas o una pausa en su guía?",
-     "¿La debilidad del empleo es temporal, dado que el desempleo bajó a 4% mientras la fuerza laboral se redujo?",
-     "¿Qué parte de la inflación actual se debe a la oferta y cuánto puede influir la política monetaria?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-16T18:03:51.001559+00:00",
+ "updatedAt": "2026-12-17T11:32:53.340490+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -4976,30 +5022,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-12-08-moody-s-says-fiscal-imbalance-is-main-challenge-": {
-   "tease": "Moody's keeps Colombia at Baa3 with a stable outlook, but says fiscal strength is now the main challenge. Deficits, debt and interest costs have risen over the past two years. Debt near 60%-64% of GDP is not alarming by itself. The concern is the upward trend and the sharp decline in debt affordability, meaning interest payments relative to government revenue.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If Congress passes the tax reform, even in reduced form, Moody's says it would signal political will, though it would defer part of the needed adjustment. If the budget cut of nearly COP 14 trillion is expanded, that adds to the effort to contain pressure. If the adjustment stays smaller than past efforts, downside credit pressure tends to remain."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 15,
-   "es": {
-    "tease": "Moody's mantiene a Colombia en Baa3 con perspectiva estable, pero afirma que la fortaleza fiscal es hoy el mayor desafío. Los déficits, la deuda y el costo de los intereses han aumentado en los últimos dos años. Una deuda cercana al 60 % – 64 % del PIB no es alarmante por sí sola. Preocupan la tendencia ascendente y el fuerte deterioro de la asequibilidad de la deuda, es decir, los intereses frente a los ingresos del Gobierno.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el Congreso aprueba la reforma tributaria, incluso recortada, Moody's dice que enviaría una señal de voluntad política, aunque postergaría parte del ajuste necesario. Si se amplía el recorte presupuestal de casi $14 billones, aumenta el esfuerzo para contener las presiones. Si el ajuste sigue siendo menor al de épocas pasadas, la presión crediticia a la baja tiende a persistir."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem": {
    "tease": "Annual inflation in Colombia rose to 6.62% in November from 6.30% in October, and it is above the 5.30% of November 2025. Prices are climbing faster than a year ago. Monthly CPI rose 0.37%. The pressure is broad: food, restaurants and hotels, education and health all ran above the national average.",
    "first": {
@@ -5497,7 +5519,7 @@
   "closed": 6,
   "held": 3,
   "expected": 64,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",

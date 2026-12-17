@@ -1,0 +1,812 @@
+{
+ "generatedAt": "2026-12-17T11:30:15.561548+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-17 04:55:00)",
+  "Portafolio": "10 (first date: 2026-12-17T06:21:07-05:00)",
+  "La República": "60 (first date: Thu, 17 Dec 2026 09:59:44 +0000)",
+  "Bloomberg Línea": "25 (first date: Thu, 17 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "33 (first date: Thu, 17 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "63 (first date: Thu, 17 Dec 2026 10:38:02 +0000)",
+  "El Colombiano (negocios)": "46 (first date: Thu, 17 Dec 2026 01:24:55 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "3 (first date: Wed, 16 Dec 2026 09:30:24 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Wed, 16 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "9 (first date: Thu, 17 Dec 2026 08:56:23 GMT)",
+  "CNBC Finance": "10 (first date: Thu, 17 Dec 2026 05:07:40 GMT)",
+  "NPR Business": "8 (first date: Thu, 17 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "3 (first date: Wed, 16 Dec 2026 17:54:29 -0500)",
+  "PBS NewsHour (economy)": "9 (first date: Wed, 16 Dec 2026 15:48:01 -0500)",
+  "CBS MoneyWatch": "22 (first date: Wed, 16 Dec 2026 19:15:52 -0500)",
+  "The Guardian (US business)": "11 (first date: Wed, 16 Dec 2026 12:00:37 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "title": "Colombia's 2027 minimum wage rises 10.1% to 1,927,746 pesos; some analysts say it is too high",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-2027-de-colombia-el-acuerdo-en-la-mesa-no-opaco-a-los-inconformes/"
+   },
+   "summary": "The agreed minimum wage for 2027 goes from 1,750,905 pesos to 1,927,746 pesos, a 10.1% rise. The transport allowance rises 18.13% to 294,254 pesos, so eligible workers get 2,222,000 pesos a month, 11.1% more combined. The CUT union says the raise is not enough. According to a Grupo Cibest report, the technical benchmark is about 7.1%, and the raise could add up to 43 basis points (hundredths of a percentage point) to inflation and cost the public finances 1.3 to 2.6 trillion pesos in 2027. Banco de Bogotá sees a smaller effect on inflation, between 28 and 40 basis points.",
+   "actors": [
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their monthly pay rises 10.1%, or 11.1% with the transport allowance, though the CUT says it still falls short of a living wage."
+    },
+    {
+     "name": "Small and medium businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grupo Cibest says they may struggle to absorb higher labor costs and could hire less, cut hours or raise prices."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grupo Cibest says the extra inflation pressure could limit room to cut interest rates."
+    },
+    {
+     "name": "Colombian public finances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Grupo Cibest estimates a cost of 1.3 to 2.6 trillion pesos in 2027, mainly from pensions and public payroll."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How BanRep reacts to the wage raise in its interest rate decisions",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep statements and minutes after its next meetings."
+    },
+    {
+     "text": "Inflation at the end of 2027 versus the forecasts of 5.4% to 5.6% from Banco de Bogotá",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE inflation data with the forecast."
+    },
+    {
+     "text": "Formal job creation and informality in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE labor market reports against the 54.8% informality average of 2026."
+    }
+   ],
+   "unknowns": [
+    "How much of the higher labor costs businesses will pass on to prices?",
+    "Will formal hiring fall as Grupo Cibest warns?",
+    "How will BanRep weigh the wage raise in its rate decisions?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "inflation",
+    "BanRep",
+    "CUT",
+    "labor costs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for those who earn it, though it may slow formal hiring.",
+      "why_es": "Un salario mínimo más alto suele subir el ingreso de quienes lo ganan, aunque puede frenar la contratación formal."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on to prices, which can keep inflation higher.",
+      "why_es": "Los mayores costos laborales suelen trasladarse a los precios, lo que puede mantener la inflación más alta."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If inflation stays high, the central bank tends to keep rates high for longer.",
+      "why_es": "Si la inflación sigue alta, el banco central suele mantener las tasas altas por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "El salario mínimo de Colombia para 2027 sube 10,1 % a 1.927.746 pesos; algunos analistas lo ven alto",
+    "summary": "El salario mínimo acordado para 2027 pasa de 1.750.905 pesos a 1.927.746 pesos, un alza de 10,1 %. El auxilio de transporte sube 18,13 % hasta 294.254 pesos, así que quienes lo reciben tendrán 2.222.000 pesos al mes, 11,1 % más en conjunto. La CUT dice que el aumento es insuficiente. Según un informe de Grupo Cibest, el referente técnico es cerca de 7,1 % y el aumento podría sumar hasta 43 puntos básicos (centésimas de punto porcentual) a la inflación y costar a las finanzas públicas entre 1,3 y 2,6 billones de pesos en 2027. El Banco de Bogotá ve un efecto menor en la inflación, entre 28 y 40 puntos básicos.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "Su pago mensual sube 10,1 %, o 11,1 % con el auxilio de transporte, aunque la CUT dice que sigue lejos de un salario vital."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "Grupo Cibest dice que les costaría absorber los mayores costos laborales y podrían contratar menos, reducir horas o subir precios."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Grupo Cibest dice que la presión adicional sobre la inflación podría limitar el espacio para bajar las tasas de interés."
+     },
+     {
+      "name": "Finanzas públicas de Colombia",
+      "reason": "Grupo Cibest calcula un costo de 1,3 a 2,6 billones de pesos en 2027, sobre todo por pensiones y nómina pública."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo reacciona el BanRep al aumento salarial en sus decisiones de tasas de interés",
+      "note": "Revisar comunicados y actas del BanRep tras sus próximas reuniones."
+     },
+     {
+      "text": "La inflación a fin de 2027 frente al pronóstico de 5,4 % a 5,6 % del Banco de Bogotá",
+      "note": "Comparar los datos de inflación del DANE con el pronóstico."
+     },
+     {
+      "text": "Creación de empleo formal e informalidad en 2027",
+      "note": "Revisar los reportes laborales del DANE frente al promedio de informalidad de 54,8 % en 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de los mayores costos laborales trasladarán las empresas a los precios?",
+     "¿Caerá la contratación formal como advierte Grupo Cibest?",
+     "¿Cómo pesará el aumento salarial en las decisiones de tasas del BanRep?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-16-bank-of-england-and-ecb-expected-to-raise-intere",
+   "title": "Bank of England and ECB expected to raise interest rates on Thursday as energy costs keep inflation high",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-16",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+   },
+   "summary": "Investors expect the Bank of England to raise its main rate to 4.25% on Thursday, with close to an 80% chance according to CNBC. They give the European Central Bank (ECB) a 97.3% chance of raising its deposit rate by a quarter point to 2.75%, according to LSEG data. Both banks follow the Fed, and energy costs tied to the Iran war keep inflation high. ING says a drop in euro zone business activity makes it more likely this ECB hike will be the last of the cycle.",
+   "actors": [
+    {
+     "name": "Bank of England",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "UK inflation held at 3.6% in November, above its 2% target, which supports a rate hike."
+    },
+    {
+     "name": "European Central Bank",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Euro zone inflation eased to 3.7% but energy prices rose 18.1% from a year earlier, while business activity is slowing."
+    },
+    {
+     "name": "UK and euro zone borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher central bank rates tend to make loans more expensive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Bank of England decide on Thursday?",
+     "due": "2026-12-17",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Bank of England announcement at 7 a.m. ET."
+    },
+    {
+     "text": "What will the ECB decide on Thursday and what will its new inflation projections say?",
+     "due": "2026-12-17",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the ECB announcement at 8:15 a.m. ET and its projections."
+    },
+    {
+     "text": "Will the ECB signal more rate changes in early 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the ECB statement and press conference; markets see roughly a 50% chance of another hike."
+    }
+   ],
+   "unknowns": [
+    "Will the decisions match what investors expect?",
+    "How much will energy prices keep pushing inflation?",
+    "Does the source show any effect on US or Colombian markets?"
+   ],
+   "tags": [
+    "Bank of England",
+    "ECB",
+    "interest rates",
+    "inflation",
+    "energy"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Se espera que el Banco de Inglaterra y el BCE suban las tasas el jueves por la inflación ligada a la energía",
+    "summary": "Los inversionistas esperan que el Banco de Inglaterra suba su tasa principal a 4,25 % el jueves, con una probabilidad cercana a 80 %, según CNBC. Para el Banco Central Europeo (BCE) ven una probabilidad de 97,3 % de que suba su tasa de depósito un cuarto de punto a 2,75 %, según datos de LSEG. Ambos bancos siguen a la Fed, y los costos de energía ligados a la guerra con Irán mantienen alta la inflación. ING dice que la caída en la actividad empresarial de la zona euro hace más probable que esta sea la última alza del ciclo del BCE.",
+    "actors": [
+     {
+      "name": "Banco de Inglaterra",
+      "reason": "La inflación del Reino Unido se mantuvo en 3,6 % en noviembre, por encima de su meta de 2 %, lo que respalda una alza de tasas."
+     },
+     {
+      "name": "Banco Central Europeo",
+      "reason": "La inflación de la zona euro bajó a 3,7 %, pero la energía subió 18,1 % frente a un año antes, mientras la actividad empresarial se frena."
+     },
+     {
+      "name": "Deudores del Reino Unido y la zona euro",
+      "reason": "Tasas más altas de los bancos centrales suelen encarecer los préstamos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el Banco de Inglaterra el jueves?",
+      "note": "Revisar el anuncio del banco a las 7 a. m. hora del este de EE. UU."
+     },
+     {
+      "text": "¿Qué decidirá el BCE el jueves y qué dirán sus nuevas proyecciones de inflación?",
+      "note": "Revisar el anuncio a las 8:15 a. m. hora del este y las proyecciones."
+     },
+     {
+      "text": "¿Dará el BCE señales de más cambios de tasas a comienzos de 2027?",
+      "note": "Leer el comunicado y la rueda de prensa; el mercado ve cerca de 50 % de probabilidad de otra alza."
+     }
+    ],
+    "unknowns": [
+     "¿Las decisiones coincidirán con lo que esperan los inversionistas?",
+     "¿Cuánto seguirá empujando la energía a la inflación?",
+     "¿Muestra la fuente algún efecto en los mercados de EE. UU. o Colombia?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "title": "Banco Pichincha pays 13.50% a year on 360-day CDs, the highest average among Colombian banks",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/pichincha-y-banco-de-bogota-lideran-las-tasas-de-los-cdt-en-la-temporada-de-fin-de-ano-4548037"
+   },
+   "summary": "Banco Pichincha has the highest average rate on 360-day CDs (fixed-term deposits) among banks, at 13.50% effective annual, according to Superfinanciera figures as of December 15. Banco de Bogotá follows with 13.37% and Finandina with 13.34%. Among finance companies, KOA leads with 13.37%, and the best cooperative, Cooperativa Financiera de Antioquia, pays 10.97%. On 5 million pesos over 360 days, Pichincha would pay 665,164 pesos in interest and Banco de Bogotá 658,764 pesos.",
+   "actors": [
+    {
+     "name": "CD savers in Colombia",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Rates above 13% a year on some terms let savers lock in a high return."
+    },
+    {
+     "name": "Banco Pichincha (Pibank)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised its digital CDT rate to 13.50%, which can draw deposits but raises what it pays to funders."
+    },
+    {
+     "name": "KOA Compañía de Financiamiento",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Its CEO expects CDT demand to stay firm early next year, and it holds 439,000 million pesos in digital CDTs."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will CDT rates at banks and finance companies stay above 13% a year in early 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Superfinanciera weekly average rates by term."
+    },
+    {
+     "text": "What will BanRep decide at its next meeting on interest rates?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's decision statement, since CDT rates tend to follow its rate."
+    }
+   ],
+   "unknowns": [
+    "How long the current high CDT rates will last.",
+    "Whether other banks will raise their rates to match Pichincha.",
+    "When BanRep might start cutting its rate."
+   ],
+   "tags": [
+    "CDT",
+    "Superfinanciera",
+    "Banco Pichincha",
+    "savings",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "While BanRep keeps its rate high, CDT rates tend to stay high, which favors savers.",
+      "why_es": "Mientras BanRep mantenga su tasa alta, las tasas de los CDT suelen seguir altas, lo que favorece a los ahorradores."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When banks pay more for deposits, loans tend to stay expensive.",
+      "why_es": "Cuando los bancos pagan más por los depósitos, los créditos suelen seguir caros."
+     }
+    ]
+   },
+   "es": {
+    "title": "Banco Pichincha paga 13,50 % efectivo anual en CDT a 360 días, la tasa promedio más alta entre los bancos",
+    "summary": "Banco Pichincha tiene la tasa promedio más alta en CDT a 360 días entre los bancos, con 13,50 % efectivo anual, según cifras de la Superfinanciera con corte al 15 de diciembre. Le siguen Banco de Bogotá con 13,37 % y Finandina con 13,34 %. Entre las compañías de financiamiento, KOA lidera con 13,37 %, y la mejor cooperativa, la Cooperativa Financiera de Antioquia, paga 10,97 %. Con $5 millones a 360 días, Pichincha pagaría $665.164 en intereses y Banco de Bogotá $658.764.",
+    "actors": [
+     {
+      "name": "Ahorradores en CDT en Colombia",
+      "reason": "Tasas superiores a 13 % anual en algunos plazos les permiten fijar un buen rendimiento."
+     },
+     {
+      "name": "Banco Pichincha (Pibank)",
+      "reason": "Subió la tasa de su CDT digital a 13,50 %, lo que puede atraer depósitos pero le cuesta más."
+     },
+     {
+      "name": "KOA Compañía de Financiamiento",
+      "reason": "Su presidenta espera que la demanda de CDT siga firme a comienzos del año, y tiene $439.000 millones en CDT digitales."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las tasas de CDT en bancos y compañías de financiamiento se mantienen sobre 13 % anual a comienzos de 2027.",
+      "note": "Comparar los próximos promedios semanales de tasas por plazo de la Superfinanciera."
+     },
+     {
+      "text": "Qué decidirá BanRep en su próxima reunión sobre las tasas de interés.",
+      "note": "Revisar el comunicado de BanRep, pues las tasas de los CDT suelen seguir la suya."
+     }
+    ],
+    "unknowns": [
+     "Cuánto tiempo seguirán estas tasas altas en los CDT.",
+     "Si otros bancos subirán sus tasas para igualar a Pichincha.",
+     "Cuándo podría BanRep empezar a bajar su tasa."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-16-us-government-says-ai-is-changing-jobs-so-far-no",
+   "title": "US government says AI is changing jobs so far, not cutting them, in a new tracker",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-16",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/ap-report-trump-administration-says-ai-is-changing-jobs-so-far-not-eliminating-them-in-a-new-tracker"
+   },
+   "summary": "The Trump administration launched a hub to track how artificial intelligence is affecting the US economy and jobs. Its first analysis, described to the Associated Press, found about 3.7 million job openings since 2023 tied to AI infrastructure. It also found a record number of applications to start businesses. Microsoft data in the report shows no statistical link between how exposed a job is to AI and how many people hold that job. The report says more study is needed on workers just starting their careers.",
+   "actors": [
+    {
+     "name": "Construction workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The analysis points to job openings tied to building data centers, chip factories and other AI facilities."
+    },
+    {
+     "name": "Workers with AI skills",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The analysis says more job postings require AI skills and those postings offer higher salaries."
+    },
+    {
+     "name": "Workers just starting their careers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The report says the effect of AI on early-career workers still needs study."
+    },
+    {
+     "name": "AI companies such as Microsoft and Nvidia",
+     "ticker": "MSFT",
+     "impact": "mixed",
+     "reason": "They supply data to the hub, but public doubts about AI and a lawsuit by four states seek stricter safety rules."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will future updates from the hub show about hiring of workers just starting their careers?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check new releases from the Labor Department and the White House hub."
+    },
+    {
+     "text": "What will the court do with the lawsuit by four states seeking stricter AI safety measures?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check court filings and news reports on the case."
+    }
+   ],
+   "unknowns": [
+    "How the hub will measure job changes over time.",
+    "Whether the data from private companies can be checked independently.",
+    "How AI will affect hiring of young workers."
+   ],
+   "tags": [
+    "AI",
+    "jobs",
+    "US economy",
+    "Labor Department",
+    "data centers"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If AI keeps creating openings in construction and AI skills, jobs and pay in those fields tend to rise.",
+      "why_es": "Si la IA sigue creando vacantes en construcción y habilidades de IA, el empleo y el pago en esos campos suelen subir."
+     }
+    ]
+   },
+   "es": {
+    "title": "El gobierno de EE. UU. dice que la IA por ahora cambia empleos, no los elimina, según un nuevo monitor",
+    "summary": "El gobierno de Trump lanzó un centro para seguir cómo la inteligencia artificial afecta la economía y el empleo en EE. UU. Su primer análisis, descrito a Associated Press, encontró cerca de 3,7 millones de vacantes desde 2023 ligadas a la infraestructura de IA. También halló un récord de solicitudes para crear empresas. Datos de Microsoft en el informe no muestran relación estadística entre qué tan expuesto está un oficio a la IA y cuánta gente lo ejerce. El informe dice que falta estudiar a quienes apenas empiezan su carrera.",
+    "actors": [
+     {
+      "name": "Trabajadores de la construcción",
+      "reason": "El análisis señala vacantes ligadas a construir centros de datos, fábricas de chips y otras instalaciones de IA."
+     },
+     {
+      "name": "Trabajadores con habilidades en IA",
+      "reason": "El análisis dice que más avisos de empleo piden habilidades de IA y ofrecen salarios más altos."
+     },
+     {
+      "name": "Trabajadores que apenas empiezan su carrera",
+      "reason": "El informe dice que el efecto de la IA en ellos aún debe estudiarse."
+     },
+     {
+      "name": "Empresas de IA como Microsoft y Nvidia",
+      "reason": "Aportan datos al centro, pero hay dudas públicas sobre la IA y una demanda de cuatro estados que busca reglas de seguridad más estrictas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué mostrarán las próximas actualizaciones del centro sobre la contratación de quienes apenas empiezan su carrera?",
+      "note": "Revisar nuevas publicaciones del Departamento de Trabajo y del centro de la Casa Blanca."
+     },
+     {
+      "text": "¿Qué hará el tribunal con la demanda de cuatro estados que piden medidas de seguridad más estrictas para la IA?",
+      "note": "Revisar documentos judiciales y noticias sobre el caso."
+     }
+    ],
+    "unknowns": [
+     "Cómo medirá el centro los cambios en el empleo con el tiempo.",
+     "Si los datos de las empresas privadas pueden verificarse de forma independiente.",
+     "Cómo afectará la IA la contratación de jóvenes."
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 367,
+  "after_filter": 119,
+  "sample": [
+   "Salario mínimo 2027 de Colombia: el acuerdo en la mesa no opacó a los inconformes",
+   "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "Pichincha y Banco de Bogotá lideran las tasas de los CDT en la temporada de fin de año",
+   "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in ",
+   "Alza del salario mínimo impacta precio del dólar: así iniciaron las negociaciones cambiari",
+   "Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, s",
+   "Producer Price Index: November 2026 (BLS data)",
+   "¿Le sube el arriendo con el aumento del salario mínimo? Esto es lo que debe saber si le va"
+  ],
+  "dropped": {
+   "seen": 23,
+   "skip": 9,
+   "no_topic": 187,
+   "duplicate": 7
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    0,
+    "Atención | Cámara ya votó el 25 % de la tributaria; Senado revisó un t"
+   ],
+   [
+    "B",
+    0,
+    "Reforma tributaria: subsidio de SOAT para motos seguirá vigente y Sena"
+   ],
+   [
+    "B",
+    0,
+    "Gobierno habría aceptado mantener sin IVA boletas de conciertos, parti"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea (economía) | Salario mínimo 2027 de Colombia: el acuerdo en la mesa no opacó a los inconformes",
+  "CNBC Economy | Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+  "La República | Pichincha y Banco de Bogotá lideran las tasas de los CDT en la temporada de fin de año",
+  "PBS NewsHour (economy) | AP report: Trump administration says AI is changing jobs so far, not eliminating them, in ",
+  "Semana (economía) | Alza del salario mínimo impacta precio del dólar: así iniciaron las negociaciones cambiari",
+  "Portafolio | Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, s"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Pensionados que apoyaron alza del 10,1 % en salario mínimo 2027 para que saliera por acuerdo, presentaron pliego de peticiones",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/pensionados-que-apoyaron-alza-del-101-en-salario-minimo-2027-para-que-saliera-por-acuerdo-presentaron-pliego-de-peticiones/202655/",
+   "duplicate_of": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Salario mínimo en Colombia subirá 10,1% en 2027: De la Espriella anuncia acuerdo con empresarios y trabajadores",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/",
+   "duplicate_of": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "¿Qué cambia para los trabajadores y las empresas con el aumento del 10,10 % del salario mínimo? Expertos responden",
+   "url": "https://www.elcolombiano.com/negocios/salario-minimo-que-cambia-trabajadores-empresas-aumento-10-10-abogados-responden-KM44951913",
+   "duplicate_of": "Atención: ¡Hay acuerdo! Salario mínimo para 2027 aumentará 10,10% y auxilio de transporte 18,13%",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Piden que la Ley de Rescate garantice un ajuste fiscal de al menos 4% del PIB",
+   "url": "https://www.larepublica.co/economia/piden-que-la-ley-de-rescate-garantice-un-ajuste-fiscal-de-al-menos-4-del-pib-4548241",
+   "duplicate_of": "https://www.portafolio.co/economia/deuda-de-colombia-podria-llegar-al-91-2-del-pib-en-2030-si-no-se-hace-un-ajuste-fiscal-segun-expertos-508478",
+   "why": "same indicator and period (gdp same day)"
+  },
+  {
+   "title": "Contratar a un trabajador con aumento del salario mínimo al 10,1% le costará a una empresa $3,1 millones en 2027",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/contratar-a-un-trabajador-con-aumento-del-salario-minimo-al-101-le-costara-a-una-empresa-31-millones-en-2027/202624/",
+   "duplicate_of": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Adiós al arancel del 12,5 %: De la Espriella anuncia acuerdo comercial entre Colombia y Estados Unidos",
+   "url": "https://www.portafolio.co/economia/gobierno/adios-al-arancel-del-12-5-de-la-espriella-anuncia-acuerdo-comercial-entre-colombia-y-estados-unidos-508480",
+   "duplicate_of": "De la Espriella anunció acuerdo con EE. UU.: Estos productos colombianos entrarían sin aranceles del 12,5%",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "¿Planea hacer el eurotrip en Navidad? Viajar por estos días es hasta $2,2 millones más barato que hace un año",
+   "url": "https://www.elcolombiano.com/negocios/eurotrip-cuando-es-mas-barato-viajar-europa-ahorro-EI44914642",
+   "duplicate_of": "La razón de la CUT para apartarse del acuerdo que llevó al salario mínimo a más de $2,2 millones para 2027",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "title": "Colombia's 2027 minimum wage rises 10.1% to 1,927,746 pesos; some analysts say it is too high",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-2027-de-colombia-el-acuerdo-en-la-mesa-no-opaco-a-los-inconformes/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The summary's 'technical benchmark is about 7.1%' could be clearer. Adding 'the raise implied by expected inflation plus productivity' would help readers with no finance training.",
+     "The 'Jobs and raises' move mixes two effects (higher pay, possibly slower formal hiring) under one upward direction. The why text acknowledges the trade-off, but a narrower label such as 'Pay for minimum-wage earners' would be cleaner.",
+     "Small EN/ES wording difference: 'still falls short of a living wage' vs 'sigue lejos de un salario vital' ('far from'). The source only says the CUT considers the raise insufficient and defends a 'salario mínimo vital'.",
+     "The public finances reason omits the lower corporate income tax revenue that Grupo Cibest also cites as a source of fiscal cost."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 5,
+     "issues": [],
+     "minor": [
+      "The summary's 'technical benchmark is about 7.1%' could briefly say it means expected inflation plus productivity growth, so readers with no finance training understand it.",
+      "Labeling Banco de la República's impact as 'adverse' is a stretch. The source only says the raise could limit room to cut rates, which is a constraint on policy rather than harm to the bank. 'Mixed' or a neutral framing would fit better.",
+      "The Spanish workers' reason says 'sigue lejos de un salario vital' ('still far from a living wage'), slightly stronger than the English 'still falls short of a living wage'.",
+      "For SMEs, the source's list of possible reactions (hire less, cut hours, raise prices) refers to companies in general. Only the difficulty absorbing costs is tied specifically to micro, small and medium firms.",
+      "In the 'meaning' section, 'Loan and card rates' with dir 0 ('keep rates high for longer') is consistent but could be clearer about rates being higher than they would otherwise be.",
+      "The public finances reason omits a third cost source the article names: lower corporate income tax revenue."
+     ]
+    },
+    "numbers_missing": [
+     "0,43",
+     "0.43"
+    ]
+   },
+   "publishedAt": "2026-12-17T11:32:51.689898+00:00"
+  },
+  {
+   "id": "2026-12-16-bank-of-england-and-ecb-expected-to-raise-intere",
+   "title": "Bank of England and ECB expected to raise interest rates on Thursday as energy costs keep inflation high",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "The story is mainly about the UK and euro zone (Bank of England and ECB decisions). The source shows no concrete effect on prices, rates, the dollar, oil or stocks in the US or Colombia. The only US link is that both banks 'follow the Federal Reserve', which is not an effect on US markets. The draft's own unknowns admit this: 'Does the source show any effect on US or Colombian markets?'",
+     "The 'UK and euro zone borrowers' actor is rated 'adverse' on general reasoning only. The source says nothing about the impact on borrowers, so this impact is asserted without support in the source."
+    ],
+    "minor": [
+     "Region 'US / Global' is misleading; the story concerns the UK and euro zone.",
+     "'a quarter point' in the summary could be briefly explained as 0.25 percentage points for readers with no finance training.",
+     "The summary attributes the ~80% Bank of England probability to 'CNBC'. The source describes it as market pricing reported by CNBC, so 'according to market pricing reported by CNBC' would be more precise."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "title": "Banco Pichincha pays 13.50% a year on 360-day CDs, the highest average among Colombian banks",
+   "url": "https://www.larepublica.co/finanzas/pichincha-y-banco-de-bogota-lideran-las-tasas-de-los-cdt-en-la-temporada-de-fin-de-ano-4548037",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "Category 'Macro data' fits poorly. This is a bank deposit-rate comparison, so a banking or personal-finance category would suit it better.",
+     "The English text switches between 'CDs' in the title and summary and 'CDT' in the actor reasons and watch items without linking the two terms. Using one term consistently would help a reader with no finance training.",
+     "KOA's 'favorable' impact rests mainly on the company's own expectation of firm demand and its digital CDT balance. A clearer reason would be that it leads the finance-company ranking at 13.37%.",
+     "Pichincha's reason ('raises what it pays to funders') is a reasonable inference from the rate increase, but the source does not state it explicitly.",
+     "The English calls Lina Galindo 'CEO' and the Spanish calls her 'presidenta'. The source uses 'CEO'. This is a small wording difference."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "eventDate is 2026-12-15, but that is only the Superfinanciera data cutoff ('con corte al 15 de diciembre'), not an event. The article was published on 2026-12-17, and the date of Pibank's rate increase is not given, so eventDate should be 2026-12-17."
+     ],
+     "minor": [
+      "Category 'Macro data' fits poorly. This is a bank-rate/personal-savings comparison, not a macroeconomic data release.",
+      "The English KOA actor reason uses Spanish number formatting ('439.000 millones de pesos'). It should read '439 billion pesos' for English readers.",
+      "KOA's 'favorable' impact rests mainly on its own CEO's expectation of firm demand. Its stated digital CDT balance makes this acceptable but weakly supported."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-17T11:32:51.691005+00:00"
+  },
+  {
+   "id": "2026-12-16-us-government-says-ai-is-changing-jobs-so-far-no",
+   "title": "US government says AI is changing jobs so far, not cutting them, in a new tracker",
+   "url": "https://www.pbs.org/newshour/economy/ap-report-trump-administration-says-ai-is-changing-jobs-so-far-not-eliminating-them-in-a-new-tracker",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The actor 'AI companies such as Microsoft and Nvidia' is rated 'mixed' without support in the source. The source says only that these firms are among the private partners supplying data to the hub. It does not name the defendants in the four-state lawsuit; it says only 'AI developers' and 'AI companies'. It also gives no effect of the lawsuit or of public doubts on Microsoft's or Nvidia's business, earnings or stock. The reason (EN and ES) implies that the lawsuit targets these companies, which the source does not say. Either remove this actor or rate it 'undetermined' with a reason limited to what the source states."
+    ],
+    "minor": [
+     "The actor lists two companies (Microsoft and Nvidia) but gives only the MSFT ticker. Use either one company per actor or both tickers.",
+     "Nvidia is mainly a chipmaker. Calling it an 'AI company' alongside Microsoft is loose wording.",
+     "'Macro data' fits only loosely, since this is a new government analysis initiative rather than a scheduled data release. 'Labor/Policy' might fit better."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-17T11:32:52.705342+00:00",
+  "stories": 40,
+  "with_analysis": 19,
+  "missing": [
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+   "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 6,
+   "review": 6
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 2,
+  "tokens": {
+   "draft": {
+    "in": 38195,
+    "out": 12031
+   },
+   "review": {
+    "in": 33221,
+    "out": 7982
+   }
+  },
+  "money": {
+   "run_usd": 0.4892,
+   "today_usd": 0.4892,
+   "allow_today_usd": 1.2078,
+   "run_limit_usd": 0.6039,
+   "month_usd": 4.7881,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 6/30, review 6/30, US$0.49 of US$0.60 this run)"
+  ]
+ }
+}
