@@ -1,108 +1,6 @@
 {
  "briefs": [
   {
-   "id": "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
-   "title": "Colombia's inflation rose to 6.62% in November, above the central bank's 4% ceiling",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-17",
-   "evidence": "B",
-   "source": {
-    "name": "Bloomberg Línea",
-    "url": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
-   },
-   "summary": "Bloomberg Línea reports that Colombia's yearly inflation reached 6.62% in November, up from 6.3% the month before. That is 3.62 percentage points above the 3% target of the Banco de la República and well above the top of its tolerance range, which is 4%. In the region, Peru (6.27%), Brazil (4.82%), Chile (4.8%) and Mexico (3.88%) also rose, and the article says fuel prices are pushing inflation up.",
-   "actors": [
-    {
-     "name": "Colombian households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Inflation of 6.62% a year means prices rise faster, which reduces what each peso can buy."
-    },
-    {
-     "name": "Banco de la República (BanRep)",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Inflation is 3.62 points above its 3% target and above its 4% tolerance ceiling, which makes its job harder."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Colombia's inflation figure for December",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the DANE release to see whether yearly inflation rises, holds or falls compared with 6.62%."
-    },
-    {
-     "text": "What BanRep will decide at its next meeting",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep's statement after its next board meeting."
-    }
-   ],
-   "unknowns": [
-    "How much of the increase comes from fuel prices in Colombia?",
-    "How will BanRep respond to inflation above its tolerance range?"
-   ],
-   "tags": [
-    "inflation",
-    "Colombia",
-    "BanRep",
-    "fuel",
-    "Latin America"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When yearly inflation climbs, prices tend to rise faster and wages buy less.",
-      "why_es": "Cuando la inflación anual sube, los precios suelen aumentar más rápido y el salario rinde menos."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": -1,
-      "why_en": "Inflation far above target tends to keep central-bank rates, and so loan rates, high.",
-      "why_es": "Una inflación muy por encima de la meta suele mantener altas las tasas del banco central y, con ellas, las de los créditos."
-     }
-    ]
-   },
-   "es": {
-    "title": "La inflación en Colombia subió a 6,62 % en noviembre, sobre el techo de 4 % del Banco de la República",
-    "summary": "Según Bloomberg Línea, la inflación anual de Colombia llegó a 6,62 % en noviembre, desde 6,3 % el mes anterior. Está 3,62 puntos porcentuales por encima de la meta de 3 % del Banco de la República y muy por encima del techo de su rango de tolerancia, que es 4 %. En la región también subió en Perú (6,27 %), Brasil (4,82 %), Chile (4,8 %) y México (3,88 %), y el artículo dice que los combustibles empujan la inflación.",
-    "actors": [
-     {
-      "name": "Hogares colombianos",
-      "reason": "Con una inflación de 6,62 % anual, los precios suben más rápido y cada peso compra menos."
-     },
-     {
-      "name": "Banco de la República (BanRep)",
-      "reason": "La inflación está 3,62 puntos sobre su meta de 3 % y por encima de su techo de 4 %, lo que le complica la tarea."
-     }
-    ],
-    "watch": [
-     {
-      "text": "El dato de inflación de Colombia para diciembre",
-      "note": "Revisar el boletín del DANE para ver si la inflación anual sube, se mantiene o baja frente a 6,62 %."
-     },
-     {
-      "text": "Qué decidirá BanRep en su próxima reunión",
-      "note": "Revisar el comunicado de BanRep tras su próxima junta."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto del aumento en Colombia se debe a los precios de los combustibles?",
-     "¿Cómo responderá BanRep a una inflación por encima de su rango de tolerancia?"
-    ]
-   }
-  },
-  {
    "id": "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
    "title": "Banco Pichincha pays 13.50% a year on 360-day CDs, the highest average among Colombian banks",
    "category": "Macro data",
@@ -4999,7 +4897,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-17T23:16:16.919859+00:00",
+ "updatedAt": "2026-12-17T23:35:11.810145+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5015,7 +4913,8 @@
   "2026-12-07-colombian-dollar-closes-almost-flat-at-3-498-10-",
   "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
   "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
-  "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
+  "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+  "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab"
  ],
  "insights": {
   "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f": {
