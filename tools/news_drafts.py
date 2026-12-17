@@ -436,9 +436,10 @@ def main():
     lp0 = os.path.join(OUT, "live", "briefs-live.json")
     _d0 = datetime.fromisoformat(today).date()   # briefs that expire today are not "already live" for a new story
     live0 = [b for b in ((json.load(open(lp0)).get("briefs") or []) if os.path.exists(lp0) else []) if not NC.expiry(b, _d0)]
+    past0 = past_briefs(today)
     dup_drop, _kept = [], []
     for c in cand:
-        d = NC.duplicate_of(c, live0 + _kept)
+        d = NC.duplicate_of(c, live0 + _kept) or NC.same_release(c, past0)
         if d: dup_drop.append({"title": c["title"], "url": c["link"], "duplicate_of": d[0], "why": d[1]}); seen.add(c["link"]); continue
         twin = next((o for o in live0 + _kept if same_figure(c["title"], o)), None)
         if twin: dup_drop.append({"title": c["title"], "url": c["link"], "duplicate_of": twin.get("id") or twin.get("title", ""), "why": "same distinctive figure"}); continue
@@ -625,6 +626,12 @@ def _source_urls():
         for b in d.get("briefs") or []:
             if isinstance(b, dict) and b.get("id") and isinstance(b.get("source"), dict): out.setdefault(b["id"], b["source"].get("url"))
     return out
+def past_briefs(today):
+    """Published briefs that already left the live list (read from the dated run files), for the once-a-period check."""
+    lp = os.path.join(OUT, "live", "briefs-live.json"); rp = os.path.join(OUT, "retracted.json")
+    live_ids = {b.get("id") for b in ((json.load(open(lp)).get("briefs") or []) if os.path.exists(lp) else [])}
+    ret = set(NC.load_retracted(json.load(open(rp)))) if os.path.exists(rp) else set()
+    return NC.past_published(OUT, live_ids | ret, today=today)
 def lifecycle(live, ret_map, expired, today, report):
     """Withdraw live briefs that repeat a source, and expire the ones whose moment has passed. Visible, never silent:
     each one gets a dated reason in retracted.json or in live["expired"], and a line in the run's audit."""
@@ -656,6 +663,17 @@ def lifecycle(live, ret_map, expired, today, report):
             expired[b["id"]] = {"id": b["id"], "date": now, "kind": x[0], "reason": x[1], "reason_es": x[2]}
             log["expired"].append(expired[b["id"]])
     keep = [b for b in live["briefs"] if b["id"] not in ret_map and b["id"] not in expired]
+    # The same monthly or quarterly release as a brief published earlier that already left the live list (Dec 17: November's
+    # inflation came back nine days later from another outlet): withdrawn with a visible reason; the first one keeps its page.
+    past = past_briefs(today)
+    for b in keep:
+        d = NC.same_release(b, past)
+        if not d: continue
+        ret_map[b["id"]] = {"id": b["id"], "date": now, "url": b["source"]["url"],
+            "reason": "Duplicate: the same release as brief %s, published earlier (%s)." % (d[0], d[1]),
+            "reason_es": "Duplicada: el mismo dato que la nota %s, publicada antes (mismo indicador y periodo)." % d[0]}
+        log["withdrawn"].append(dict(ret_map[b["id"]]))
+    keep = [b for b in keep if b["id"] not in ret_map]
     # Same event from two outlets. A strong match (same distinctive figure, or same indicator and period, same country) is
     # withdrawn with a visible reason: the earlier brief stays. A looser match (similar titles) is only reported.
     for i, b in enumerate(keep):
@@ -777,7 +795,7 @@ def publish(report, today):
     for i in ok_ids:
         b = byid.get(i)
         if not b or i in have or NC.norm_url(b["source"]["url"]) in have or i in retracted: continue
-        dup = NC.duplicate_of(b, live["briefs"])   # also catches two drafts of one story in the same run (the Nov 18 Fed twin)
+        dup = NC.duplicate_of(b, live["briefs"]) or NC.same_release(b, past_briefs(today))   # also catches two drafts of one story in the same run (the Nov 18 Fed twin)
         if dup:
             for a in report["audit"]:
                 if a.get("id") == i and not a.get("publishedAt"): a["decision"] = "hold"; a["duplicate_of"] = {"id": dup[0], "why": dup[1]}
@@ -1087,6 +1105,18 @@ def checks_selftest():
     assert not NC.duplicate_of(dict(i2, title="Colombia annual inflation rises to 6.62% in December"), [i1]), "next month's inflation is new"
     assert not NC.duplicate_of({"title": "Banrep raises its rate to 9.75% after annual inflation hits 6.62%", "link": "https://x.test/r", "date": "2026-12-08"}, [i1]), "the rate decision is its own story"
     assert not NC.topic_keys("Banrep raises its rate to 9.75% after annual inflation hits 6.62% in November", "co"), "a rate decision is not the inflation release"
+    # Dec 17: the same release nine days later, after the first brief left the live list
+    i3 = {"id": "i3", "title": "Colombia's inflation rose to 6.62% in November, above the central bank's 4% ceiling", "region": "Colombia", "eventDate": "2026-12-17", "source": {"url": "https://www.bloomberglinea.com/c"}}
+    assert NC.duplicate_of(i3, [i1]) is None and NC.same_release(i3, [i1])[0] == "i1", "same release after the 4-day window"
+    assert NC.same_release(dict(i3, title="Colombia's inflation rose to 6.9% in December"), [i1]) is None, "next month is new"
+    assert NC.same_release(dict(i3, region="US", title="US inflation rose to 3.1% in November"), [i1]) is None, "other country"
+    assert NC.same_release({"title": "Banrep raises its rate to 9.75% after annual inflation hits 6.62% in November", "link": "x", "date": "2026-12-17"}, [i1]) is None, "a rate decision is not the release"
+    assert NC.same_release(dict(i3, eventDate="2027-11-20"), [i1]) is None, "November next year is new"
+    import tempfile
+    with tempfile.TemporaryDirectory() as _t:
+        json.dump({"audit": [{"id": "i1", "publishedAt": "2026-12-08T00:41:34"}, {"id": "h1", "decision": "hold"}], "briefs": [i1, dict(i1, id="h1")]}, open(os.path.join(_t, "2026-12-08.json"), "w"))
+        assert [b["id"] for b in NC.past_published(_t, set(), today="2026-12-17")] == ["i1"], "only published briefs"
+        assert NC.past_published(_t, {"i1"}, today="2026-12-17") == [], "live or withdrawn ones are skipped"
     rm = NC.load_retracted(["x-old", {"id": "y", "reason": "r"}]); assert NC.dump_retracted(rm) == ["x-old", {"id": "y", "reason": "r"}], "retracted.json round trip"
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
