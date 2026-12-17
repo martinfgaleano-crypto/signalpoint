@@ -1,6 +1,108 @@
 {
  "briefs": [
   {
+   "id": "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
+   "title": "Colombia's inflation rose to 6.62% in November, above the central bank's 4% ceiling",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+   },
+   "summary": "Bloomberg Línea reports that Colombia's yearly inflation reached 6.62% in November, up from 6.3% the month before. That is 3.62 percentage points above the 3% target of the Banco de la República and well above the top of its tolerance range, which is 4%. In the region, Peru (6.27%), Brazil (4.82%), Chile (4.8%) and Mexico (3.88%) also rose, and the article says fuel prices are pushing inflation up.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation of 6.62% a year means prices rise faster, which reduces what each peso can buy."
+    },
+    {
+     "name": "Banco de la República (BanRep)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation is 3.62 points above its 3% target and above its 4% tolerance ceiling, which makes its job harder."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombia's inflation figure for December",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE release to see whether yearly inflation rises, holds or falls compared with 6.62%."
+    },
+    {
+     "text": "What BanRep will decide at its next meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's statement after its next board meeting."
+    }
+   ],
+   "unknowns": [
+    "How much of the increase comes from fuel prices in Colombia?",
+    "How will BanRep respond to inflation above its tolerance range?"
+   ],
+   "tags": [
+    "inflation",
+    "Colombia",
+    "BanRep",
+    "fuel",
+    "Latin America"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When yearly inflation climbs, prices tend to rise faster and wages buy less.",
+      "why_es": "Cuando la inflación anual sube, los precios suelen aumentar más rápido y el salario rinde menos."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "Inflation far above target tends to keep central-bank rates, and so loan rates, high.",
+      "why_es": "Una inflación muy por encima de la meta suele mantener altas las tasas del banco central y, con ellas, las de los créditos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación en Colombia subió a 6,62 % en noviembre, sobre el techo de 4 % del Banco de la República",
+    "summary": "Según Bloomberg Línea, la inflación anual de Colombia llegó a 6,62 % en noviembre, desde 6,3 % el mes anterior. Está 3,62 puntos porcentuales por encima de la meta de 3 % del Banco de la República y muy por encima del techo de su rango de tolerancia, que es 4 %. En la región también subió en Perú (6,27 %), Brasil (4,82 %), Chile (4,8 %) y México (3,88 %), y el artículo dice que los combustibles empujan la inflación.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Con una inflación de 6,62 % anual, los precios suben más rápido y cada peso compra menos."
+     },
+     {
+      "name": "Banco de la República (BanRep)",
+      "reason": "La inflación está 3,62 puntos sobre su meta de 3 % y por encima de su techo de 4 %, lo que le complica la tarea."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El dato de inflación de Colombia para diciembre",
+      "note": "Revisar el boletín del DANE para ver si la inflación anual sube, se mantiene o baja frente a 6,62 %."
+     },
+     {
+      "text": "Qué decidirá BanRep en su próxima reunión",
+      "note": "Revisar el comunicado de BanRep tras su próxima junta."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del aumento en Colombia se debe a los precios de los combustibles?",
+     "¿Cómo responderá BanRep a una inflación por encima de su rango de tolerancia?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
    "title": "Banco Pichincha pays 13.50% a year on 360-day CDs, the highest average among Colombian banks",
    "category": "Macro data",
@@ -4895,115 +4997,9 @@
      "¿Cuánto de los US$45,3 millones de Capex de integración ya se ha ejecutado?"
     ]
    }
-  },
-  {
-   "id": "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem",
-   "title": "Colombia annual inflation rises to 6.62% in November, from 6.30% in October, DANE reports",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-08",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/inflacion-en-colombia-llego-al-662-anual-en-noviembre-y-supero-la-proyeccion-del-mercado/"
-   },
-   "summary": "Valora Analitik, citing DANE, reports that Colombia's annual inflation was 6.62% in November 2026, up from 6.30% in October and 5.30% in November 2025. Monthly CPI rose 0.37% and the January-November cumulative rate was 6.33%. Restaurants and hotels (9.65%), food and non-alcoholic beverages (8.27%), education (7.43%) and health (7.19%) ran above the national average. Housing, water, electricity, gas and other fuels contributed the most to the annual figure, at 1.94 percentage points. The headline says the result exceeded the market projection, but the text gives no forecast figure.",
-   "actors": [
-    {
-     "name": "Colombian households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Higher annual price increases in food, restaurants, utilities and rent raise the cost of living and erode purchasing power."
-    },
-    {
-     "name": "Minimum wage negotiation for 2027",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The source says inflation is one of the indicators considered in the talks, but it does not say how this figure will affect the outcome."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The inflation reading is relevant to interest rate policy, but the source text does not describe any decision linked to this figure."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Outcome of the minimum wage increase for 2027 and the inflation figures used in the negotiation",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check official announcements on the 2027 minimum wage and the data cited."
-    },
-    {
-     "text": "Next DANE monthly CPI release, to see whether annual inflation keeps rising from 6.62%",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next DANE bulletin with the November annual rate of 6.62%."
-    },
-    {
-     "text": "Banco de la República's next communications on interest rates in light of the November reading",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review the central bank's statements and minutes after this inflation release."
-    }
-   ],
-   "unknowns": [
-    "What was the specific market projection that the November figure exceeded?",
-    "Will the electricity and gas price increases seen in November persist in coming months?",
-    "How will the inflation figure influence the 2027 minimum wage decision and monetary policy?"
-   ],
-   "tags": [
-    "Colombia",
-    "inflation",
-    "CPI",
-    "DANE",
-    "minimum wage",
-    "cost of living"
-   ],
-   "es": {
-    "title": "La inflación anual en Colombia sube a 6,62 % en noviembre desde 6,30 % en octubre, según el DANE",
-    "summary": "Valora Analitik, citando al DANE, informa que la inflación anual en Colombia fue de 6,62 % en noviembre de 2026, frente a 6,30 % en octubre y 5,30 % en noviembre de 2025. El IPC mensual subió 0,37 % y el acumulado entre enero y noviembre fue de 6,33 %. Restaurantes y hoteles (9,65 %), alimentos y bebidas no alcohólicas (8,27 %), educación (7,43 %) y salud (7,19 %) superaron el promedio nacional. Alojamiento, agua, electricidad, gas y otros combustibles fue la división que más aportó a la cifra anual, con 1,94 puntos porcentuales. El titular indica que el resultado superó la proyección del mercado, pero el texto no entrega la cifra esperada.",
-    "actors": [
-     {
-      "name": "Hogares colombianos",
-      "reason": "Los mayores aumentos anuales de precios en alimentos, restaurantes, servicios públicos y arriendos elevan el costo de vida y reducen el poder adquisitivo."
-     },
-     {
-      "name": "Negociación del salario mínimo de 2027",
-      "reason": "La fuente indica que la inflación es uno de los indicadores que se tienen en cuenta en la concertación, pero no dice cómo influirá esta cifra en el resultado."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "El dato de inflación es relevante para la política de tasas de interés, pero el texto no describe ninguna decisión vinculada a esta cifra."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Resultado del aumento del salario mínimo para 2027 y las cifras de inflación usadas en la negociación",
-      "note": "Revisar los anuncios oficiales sobre el salario mínimo de 2027 y los datos citados."
-     },
-     {
-      "text": "Próximo reporte mensual del IPC del DANE, para ver si la inflación anual sigue subiendo desde 6,62 %",
-      "note": "Comparar el siguiente boletín del DANE con la tasa anual de noviembre de 6,62 %."
-     },
-     {
-      "text": "Próximas comunicaciones del Banco de la República sobre tasas de interés tras el dato de noviembre",
-      "note": "Revisar los comunicados y actas del banco central posteriores a este reporte de inflación."
-     }
-    ],
-    "unknowns": [
-     "¿Cuál era la proyección específica del mercado que la cifra de noviembre superó?",
-     "¿Se mantendrán en los próximos meses los aumentos de precios de electricidad y gas vistos en noviembre?",
-     "¿Cómo influirá la cifra de inflación en la decisión sobre el salario mínimo de 2027 y en la política monetaria?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-17T11:32:53.340490+00:00",
+ "updatedAt": "2026-12-17T16:23:35.839290+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5022,30 +5018,6 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p"
  ],
  "insights": {
-  "2026-12-08-colombia-annual-inflation-rises-to-6-62-in-novem": {
-   "tease": "Annual inflation in Colombia rose to 6.62% in November from 6.30% in October, and it is above the 5.30% of November 2025. Prices are climbing faster than a year ago. Monthly CPI rose 0.37%. The pressure is broad: food, restaurants and hotels, education and health all ran above the national average.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If electricity and gas, which rose 4.01% and 3.21% in the month, stop rising, the monthly pace tends to cool and the annual rate may stop climbing. If those increases continue, housing-related costs tend to keep pushing the annual figure up. The source does not say which path is more likely."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change the reading"
-   ],
-   "basis": [],
-   "checked": 17,
-   "es": {
-    "tease": "La inflación anual en Colombia subió a 6,62 % en noviembre desde 6,30 % en octubre, y supera el 5,30 % de noviembre de 2025. Los precios suben más rápido que hace un año. El IPC mensual aumentó 0,37 %. La presión es amplia: alimentos, restaurantes y hoteles, educación y salud superaron el promedio nacional.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la electricidad y el gas, que subieron 4,01 % y 3,21 % en el mes, dejan de aumentar, el ritmo mensual tiende a enfriarse y la tasa anual podría dejar de subir. Si esos aumentos continúan, los costos de vivienda tienden a seguir empujando la cifra anual. La fuente no indica cuál camino es más probable."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría la lectura"
-    ]
-   }
-  },
   "2026-12-07-nuam-s-nine-month-net-profit-and-ebitda-exceed-f": {
    "tease": "nuam reports that January-September EBITDA of CLP 64,600 million and net profit of CLP 35,100 million are already above full-year 2025. Third-quarter revenue rose 27.6%. In dollars, nine-month revenue grew 28.1%, but only 13.3% when exchange-rate effects are excluded, so part of the headline growth reflects currency moves.",
    "first": {

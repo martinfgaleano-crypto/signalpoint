@@ -56,3 +56,31 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-17-col
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab-es.png
+
+La inflación en Colombia subió a 6,62 % en noviembre, sobre el techo de 4 % del Banco de la República
+
+Según Bloomberg Línea, la inflación anual de Colombia llegó a 6,62 % en noviembre, desde 6,3 % el mes anterior.
+
+Qué significa para ti:
+↑ Qué tan rápido suben los precios (malo para ti)
+→ Tasas de créditos y tarjetas (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab-en.png
+
+Colombia's inflation rose to 6.62% in November, above the central bank's 4% ceiling
+
+Bloomberg Línea reports that Colombia's yearly inflation reached 6.62% in November, up from 6.3% the month before.
+
+What it means for you:
+↑ How fast prices rise (bad for you)
+→ Loan and card rates (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab/?de=ig
+
+Not investment advice. #markets #investing #economy
+

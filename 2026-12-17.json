@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-17T11:30:15.561548+00:00",
+ "generatedAt": "2026-12-17T16:22:23.146154+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
-  "Federal Reserve": "0 (first date: Fri, 11 Dec 2026 16:00:00 GMT)",
-  "US Energy Information Administration": "0 (first date: Wed, 9 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-17 04:55:00)",
-  "Portafolio": "10 (first date: 2026-12-17T06:21:07-05:00)",
-  "La República": "60 (first date: Thu, 17 Dec 2026 09:59:44 +0000)",
-  "Bloomberg Línea": "25 (first date: Thu, 17 Dec 2026 08:00:00 +0000)",
-  "Bloomberg Línea (economía)": "33 (first date: Thu, 17 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "63 (first date: Thu, 17 Dec 2026 10:38:02 +0000)",
-  "El Colombiano (negocios)": "46 (first date: Thu, 17 Dec 2026 01:24:55 GMT)",
+  "Federal Reserve": "2 (first date: Thu, 17 Dec 2026 16:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Thu, 17 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-17 16:18:59)",
+  "Portafolio": "10 (first date: 2026-12-17T10:20:03-05:00)",
+  "La República": "60 (first date: Thu, 17 Dec 2026 16:08:17 +0000)",
+  "Bloomberg Línea": "25 (first date: Thu, 17 Dec 2026 15:35:16 +0000)",
+  "Bloomberg Línea (economía)": "33 (first date: Wed, 16 Dec 2026 23:53:31 +0000)",
+  "Semana (economía)": "60 (first date: Thu, 17 Dec 2026 16:05:46 +0000)",
+  "El Colombiano (negocios)": "39 (first date: Thu, 17 Dec 2026 14:17:21 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "3 (first date: Wed, 16 Dec 2026 09:30:24 -0500)",
-  "US Census Bureau (economic indicators)": "2 (first date: Wed, 16 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "9 (first date: Thu, 17 Dec 2026 08:56:23 GMT)",
-  "CNBC Finance": "10 (first date: Thu, 17 Dec 2026 05:07:40 GMT)",
+  "US Census Bureau (economic indicators)": "3 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "8 (first date: Thu, 17 Dec 2026 15:09:51 GMT)",
+  "CNBC Finance": "11 (first date: Thu, 17 Dec 2026 14:30:01 GMT)",
   "NPR Business": "8 (first date: Thu, 17 Dec 2026 05:00:00 -0500)",
   "NPR Economy": "3 (first date: Wed, 16 Dec 2026 17:54:29 -0500)",
-  "PBS NewsHour (economy)": "9 (first date: Wed, 16 Dec 2026 15:48:01 -0500)",
-  "CBS MoneyWatch": "22 (first date: Wed, 16 Dec 2026 19:15:52 -0500)",
-  "The Guardian (US business)": "11 (first date: Wed, 16 Dec 2026 12:00:37 GMT)"
+  "PBS NewsHour (economy)": "10 (first date: Thu, 17 Dec 2026 09:12:52 -0500)",
+  "CBS MoneyWatch": "21 (first date: Thu, 17 Dec 2026 10:18:00 -0500)",
+  "The Guardian (US business)": "10 (first date: Thu, 17 Dec 2026 13:16:11 GMT)"
  },
  "briefs": [
   {
@@ -506,27 +506,255 @@
      "Cómo afectará la IA la contratación de jóvenes."
     ]
    }
+  },
+  {
+   "id": "2026-12-17-european-central-bank-raises-its-main-rate-to-2-",
+   "title": "European Central Bank raises its main rate to 2.75% as the Bank of England leaves its rate at 4%",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   },
+   "summary": "The European Central Bank raised its deposit rate from 2.5% to 2.75% on Thursday, its third increase of 2026. It said the energy shock that began in March has lasted longer than expected, and its staff forecast inflation of 3.1% in both 2026 and 2027. The Bank of England surprised investors by keeping its rate at 4%, with five members voting to hold and four voting to raise. The article notes that the US Federal Reserve raised rates by 0.25 percentage points on Dec. 9 and signaled the possibility of two more increases in 2027.",
+   "actors": [
+    {
+     "name": "Euro zone households and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher central bank rate tends to make loans more expensive, while energy prices were up 17.9% from a year earlier in November."
+    },
+    {
+     "name": "US households and borrowers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The article says the Fed raised rates on Dec. 9 and signaled possible further increases in 2027, which tends to raise loan costs and what savings pay."
+    },
+    {
+     "name": "British pound holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The pound fell 0.4% against the euro after the Bank of England's hold, and was slightly lower against the US dollar."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Bank of England decide at its February meeting, after the Bank flagged a possible hike?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Bank of England's announcement after its February meeting."
+    },
+    {
+     "text": "What will the Fed decide on rates in 2027, after signaling possible further increases?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed statements and projections after its next meetings."
+    },
+    {
+     "text": "What will the new European Central Bank president Pablo Hernandez de Cos decide on rates after Lagarde leaves on Feb. 7?",
+     "due": "2027-02-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the bank's decisions after the change of president."
+    }
+   ],
+   "unknowns": [
+    "Will energy prices pass through to underlying inflation and wages in the euro zone?",
+    "Will the ECB's December hike be its last of this cycle?",
+    "How much will the Fed and ECB moves affect the dollar and US borrowing costs?"
+   ],
+   "tags": [
+    "ECB",
+    "Fed",
+    "Bank of England",
+    "interest rates",
+    "inflation",
+    "energy"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lead banks to pay more on savings.",
+      "why_es": "Tasas más altas de los bancos centrales suelen llevar a los bancos a pagar más por el ahorro."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Banco Central Europeo subió su tasa principal a 2,75 % y el Banco de Inglaterra dejó la suya en 4 %",
+    "summary": "El Banco Central Europeo subió su tasa de depósito de 2,5 % a 2,75 % este jueves, su tercer aumento de 2026. Dijo que el choque de energía que empezó en marzo ha durado más de lo esperado, y sus técnicos prevén una inflación de 3,1 % en 2026 y en 2027. El Banco de Inglaterra sorprendió a los inversionistas al mantener su tasa en 4 %, con cinco miembros a favor de mantenerla y cuatro de subirla. El artículo indica que la Reserva Federal de EE. UU. subió sus tasas 0,25 puntos porcentuales el 9 de diciembre y dejó abierta la posibilidad de dos aumentos más en 2027.",
+    "actors": [
+     {
+      "name": "Hogares y deudores de la zona euro",
+      "reason": "Una tasa más alta del banco central suele encarecer los préstamos, y la energía costaba 17,9 % más que un año atrás en noviembre."
+     },
+     {
+      "name": "Hogares y deudores en EE. UU.",
+      "reason": "El artículo dice que la Fed subió tasas el 9 de diciembre y dejó abiertos más aumentos en 2027, lo que suele encarecer los créditos y mejorar lo que paga el ahorro."
+     },
+     {
+      "name": "Quienes tienen libras esterlinas",
+      "reason": "La libra cayó 0,4 % frente al euro tras la decisión del Banco de Inglaterra y bajó levemente frente al dólar."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá el Banco de Inglaterra en su reunión de febrero, tras advertir que podría subir la tasa.",
+      "note": "Revisar el anuncio del Banco de Inglaterra después de su reunión de febrero."
+     },
+     {
+      "text": "Qué decidirá la Fed sobre sus tasas en 2027, tras dejar abiertos más aumentos.",
+      "note": "Revisar los comunicados y proyecciones de la Fed tras sus próximas reuniones."
+     },
+     {
+      "text": "Qué decidirá el nuevo presidente del Banco Central Europeo, Pablo Hernández de Cos, sobre las tasas cuando Lagarde se vaya el 7 de febrero.",
+      "note": "Revisar las decisiones del banco tras el cambio de presidente."
+     }
+    ],
+    "unknowns": [
+     "¿La subida de los precios de la energía llegará a la inflación de fondo y a los salarios en la zona euro?",
+     "¿Será esta la última alza del Banco Central Europeo en este ciclo?",
+     "¿Cuánto afectarán las decisiones de la Fed y del BCE al dólar y al costo del crédito en EE. UU.?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
+   "title": "Colombia's inflation rose to 6.62% in November, above the central bank's 4% ceiling",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/"
+   },
+   "summary": "Bloomberg Línea reports that Colombia's yearly inflation reached 6.62% in November, up from 6.3% the month before. That is 3.62 percentage points above the 3% target of the Banco de la República and well above the top of its tolerance range, which is 4%. In the region, Peru (6.27%), Brazil (4.82%), Chile (4.8%) and Mexico (3.88%) also rose, and the article says fuel prices are pushing inflation up.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation of 6.62% a year means prices rise faster, which reduces what each peso can buy."
+    },
+    {
+     "name": "Banco de la República (BanRep)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation is 3.62 points above its 3% target and above its 4% tolerance ceiling, which makes its job harder."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombia's inflation figure for December",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE release to see whether yearly inflation rises, holds or falls compared with 6.62%."
+    },
+    {
+     "text": "What BanRep will decide at its next meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's statement after its next board meeting."
+    }
+   ],
+   "unknowns": [
+    "How much of the increase comes from fuel prices in Colombia?",
+    "How will BanRep respond to inflation above its tolerance range?"
+   ],
+   "tags": [
+    "inflation",
+    "Colombia",
+    "BanRep",
+    "fuel",
+    "Latin America"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When yearly inflation climbs, prices tend to rise faster and wages buy less.",
+      "why_es": "Cuando la inflación anual sube, los precios suelen aumentar más rápido y el salario rinde menos."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "Inflation far above target tends to keep central-bank rates, and so loan rates, high.",
+      "why_es": "Una inflación muy por encima de la meta suele mantener altas las tasas del banco central y, con ellas, las de los créditos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación en Colombia subió a 6,62 % en noviembre, sobre el techo de 4 % del Banco de la República",
+    "summary": "Según Bloomberg Línea, la inflación anual de Colombia llegó a 6,62 % en noviembre, desde 6,3 % el mes anterior. Está 3,62 puntos porcentuales por encima de la meta de 3 % del Banco de la República y muy por encima del techo de su rango de tolerancia, que es 4 %. En la región también subió en Perú (6,27 %), Brasil (4,82 %), Chile (4,8 %) y México (3,88 %), y el artículo dice que los combustibles empujan la inflación.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Con una inflación de 6,62 % anual, los precios suben más rápido y cada peso compra menos."
+     },
+     {
+      "name": "Banco de la República (BanRep)",
+      "reason": "La inflación está 3,62 puntos sobre su meta de 3 % y por encima de su techo de 4 %, lo que le complica la tarea."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El dato de inflación de Colombia para diciembre",
+      "note": "Revisar el boletín del DANE para ver si la inflación anual sube, se mantiene o baja frente a 6,62 %."
+     },
+     {
+      "text": "Qué decidirá BanRep en su próxima reunión",
+      "note": "Revisar el comunicado de BanRep tras su próxima junta."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del aumento en Colombia se debe a los precios de los combustibles?",
+     "¿Cómo responderá BanRep a una inflación por encima de su rango de tolerancia?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 367,
-  "after_filter": 119,
+  "from_feeds": 360,
+  "after_filter": 115,
   "sample": [
-   "Salario mínimo 2027 de Colombia: el acuerdo en la mesa no opacó a los inconformes",
-   "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "Pichincha y Banco de Bogotá lideran las tasas de los CDT en la temporada de fin de año",
-   "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in ",
-   "Alza del salario mínimo impacta precio del dólar: así iniciaron las negociaciones cambiari",
-   "Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, s",
-   "Producer Price Index: November 2026 (BLS data)",
-   "¿Le sube el arriendo con el aumento del salario mínimo? Esto es lo que debe saber si le va"
+   "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "Así cerró la inflación de noviembre 2026 en América Latina, de México a Argentina",
+   "El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave de",
+   "BCE ajusta la tasa de interés al nivel más restrictivo en casi dos años a 2,75%",
+   "“Salario mínimo 2027 no recoge las expectativas de los trabajadores”: CUT y Confederación ",
+   "Federal Reserve Board issues enforcement action with former employee of Heritage State Ban",
+   "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+   "Oro sube mientras repunte del dólar se estanca y la atención se centra en la FED"
   ],
   "dropped": {
-   "seen": 23,
-   "skip": 9,
-   "no_topic": 187,
-   "duplicate": 7
+   "seen": 26,
+   "skip": 8,
+   "no_topic": 179,
+   "duplicate": 10
   },
   "raw_sample": [
    [
@@ -545,41 +773,58 @@
     "Producer Price Index: November 2026 (BLS data)"
    ],
    [
-    "B",
+    "A",
     0,
-    "Atención | Cámara ya votó el 25 % de la tributaria; Senado revisó un t"
+    "Federal Reserve Board issues enforcement action with former employee o"
    ],
    [
-    "B",
+    "A",
     0,
-    "Reforma tributaria: subsidio de SOAT para motos seguirá vigente y Sena"
+    "Federal Reserve Board announces termination of enforcement action with"
    ],
    [
-    "B",
+    "A",
     0,
-    "Gobierno habría aceptado mantener sin IVA boletas de conciertos, parti"
+    "Global seaborne diesel exports recovered in October"
    ]
   ]
  },
  "this_run": [
-  "Bloomberg Línea (economía) | Salario mínimo 2027 de Colombia: el acuerdo en la mesa no opacó a los inconformes",
-  "CNBC Economy | Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-  "La República | Pichincha y Banco de Bogotá lideran las tasas de los CDT en la temporada de fin de año",
-  "PBS NewsHour (economy) | AP report: Trump administration says AI is changing jobs so far, not eliminating them, in ",
-  "Semana (economía) | Alza del salario mínimo impacta precio del dólar: así iniciaron las negociaciones cambiari",
-  "Portafolio | Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, s"
+  "CNBC Economy | European Central Bank follows Fed with rate hike after surprise UK hold",
+  "Bloomberg Línea (economía) | Así cerró la inflación de noviembre 2026 en América Latina, de México a Argentina",
+  "Portafolio | El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave de",
+  "La República | BCE ajusta la tasa de interés al nivel más restrictivo en casi dos años a 2,75%",
+  "El Colombiano (negocios) | “Salario mínimo 2027 no recoge las expectativas de los trabajadores”: CUT y Confederación "
  ],
  "duplicates_skipped": [
   {
+   "title": "Salario mínimo sube 10,1 % en 2027: más ingreso en hogares podría reactivar la venta de autopartes, dice gremio",
+   "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-sube-10-1-en-2027-mas-ingreso-en-hogares-podria-reactivar-la-venta-de-autopartes-dice-gremio-508527",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure (10.1)"
+  },
+  {
+   "title": "El precio del dólar cotiza $25 por debajo de la TRM del día, a un valor promedio de $3.450",
+   "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-17-de-diciembre-4548937",
+   "duplicate_of": "El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave del Banco de la República",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Tras eliminación arancelaria de EE. UU. a flores nacionales, se beneficiarán 240.000 empleos: las otras reacciones de los gremios",
+   "url": "https://www.elcolombiano.com/negocios/1-eeuu-elimina-aranceles-flores-colombianas-240000-empleos-reacciones-gremios-HP44966032",
+   "duplicate_of": "https://www.portafolio.co/economia/agro/recuperamos-la-competitividad-y-protegemos-240-000-empleos-asocolflores-tras-eliminacion-de-aranceles-de-ee-uu-508508",
+   "why": "same distinctive figure (240.000)"
+  },
+  {
    "title": "Pensionados que apoyaron alza del 10,1 % en salario mínimo 2027 para que saliera por acuerdo, presentaron pliego de peticiones",
    "url": "https://www.semana.com/economia/macroeconomia/articulo/pensionados-que-apoyaron-alza-del-101-en-salario-minimo-2027-para-que-saliera-por-acuerdo-presentaron-pliego-de-peticiones/202655/",
-   "duplicate_of": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
    "why": "same distinctive figure"
   },
   {
    "title": "Salario mínimo en Colombia subirá 10,1% en 2027: De la Espriella anuncia acuerdo con empresarios y trabajadores",
    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/",
-   "duplicate_of": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
    "why": "same distinctive figure"
   },
   {
@@ -589,21 +834,21 @@
    "why": "same distinctive figure"
   },
   {
-   "title": "Piden que la Ley de Rescate garantice un ajuste fiscal de al menos 4% del PIB",
-   "url": "https://www.larepublica.co/economia/piden-que-la-ley-de-rescate-garantice-un-ajuste-fiscal-de-al-menos-4-del-pib-4548241",
-   "duplicate_of": "https://www.portafolio.co/economia/deuda-de-colombia-podria-llegar-al-91-2-del-pib-en-2030-si-no-se-hace-un-ajuste-fiscal-segun-expertos-508478",
-   "why": "same indicator and period (gdp same day)"
+   "title": "Dólar en Colombia se desploma más de $40 y cierra por debajo de $3.500",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-desploma-mas-de-40-y-cierra-por-debajo-de-3-500/",
+   "duplicate_of": "Dólar en Colombia se mantiene por debajo de $3.500 mientras mercados siguen atentos a ley de rescate",
+   "why": "same distinctive figure"
   },
   {
    "title": "Contratar a un trabajador con aumento del salario mínimo al 10,1% le costará a una empresa $3,1 millones en 2027",
    "url": "https://www.semana.com/economia/macroeconomia/articulo/contratar-a-un-trabajador-con-aumento-del-salario-minimo-al-101-le-costara-a-una-empresa-31-millones-en-2027/202624/",
-   "duplicate_of": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
    "why": "same distinctive figure"
   },
   {
-   "title": "Adiós al arancel del 12,5 %: De la Espriella anuncia acuerdo comercial entre Colombia y Estados Unidos",
-   "url": "https://www.portafolio.co/economia/gobierno/adios-al-arancel-del-12-5-de-la-espriella-anuncia-acuerdo-comercial-entre-colombia-y-estados-unidos-508480",
-   "duplicate_of": "De la Espriella anunció acuerdo con EE. UU.: Estos productos colombianos entrarían sin aranceles del 12,5%",
+   "title": "Ecopetrol va a invertir de US$9.000 millones a US$13.000 millones al año hasta 2030",
+   "url": "https://www.larepublica.co/economia/inversiones-de-ecopetrol-hasta-2030-4548763",
+   "duplicate_of": "Ecopetrol invertirá hasta US$13.000 millones anuales para impulsar su crecimiento",
    "why": "same distinctive figure"
   },
   {
@@ -737,6 +982,70 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-17-european-central-bank-raises-its-main-rate-to-2-",
+   "title": "European Central Bank raises its main rate to 2.75% as the Bank of England leaves its rate at 4%",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25",
+    "0.25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Scope: the story is mainly about the euro zone (ECB) and the UK (Bank of England). The source shows no concrete effect of these decisions on US or Colombian prices, rates, the dollar, oil or stocks. Its only US-related market line is that sterling was 'marginally lower' against the dollar, with no figure. The Fed hike it mentions is a separate, earlier event (Dec. 9) given only as background.",
+     "The 'meaning' moves rest on the Fed's Dec. 9 hike ('When the Fed raises its rate...'), not on this brief's event (the ECB hike and BoE hold of Dec. 17). That makes the household-impact section about a different event than the title and summary.",
+     "The Spanish 'meaning' uses 'Lo que paga un CDT' (a Colombian savings product), which implies an effect on Colombian savings rates. The source gives no support for any Colombian effect, and the English uses the generic US 'CD', so the two versions point at different markets."
+    ],
+    "minor": [
+     "Region 'US / Global' is odd for a story centered on Europe and the UK.",
+     "The third watch item's due date (2027-02-07) is Lagarde's exit date, not a decision date. The first rate decision under de Cos would come later.",
+     "'Main rate' in the title vs 'deposit rate' in the summary: the source calls it the 'key deposit rate', so this is acceptable, but the wording could be consistent."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
+   "title": "Colombia's inflation rose to 6.62% in November, above the central bank's 4% ceiling",
+   "url": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The title does not say the 6.62% is a yearly (12-month) rate, though the summary does. Adding 'yearly' to the title would help readers with no finance training.",
+     "The title's '4% ceiling' is explained only in the summary as the top of a tolerance range around a 3% target. The title could hint at this.",
+     "The source does not say BanRep's job gets harder. 'Adverse' for BanRep is a reasonable reading of inflation far above target, but it is inferred rather than stated.",
+     "'Previous month' / 'mes anterior' turns the source's 'registro anterior' (previous reading) into a timing claim. For monthly CPI data this is effectively the same."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Watch item 'Colombia's inflation figure for December' leaves out possible outcomes. Its note (EN: 'whether yearly inflation keeps rising above 6.62%'; ES: 'si la inflación anual sigue subiendo por encima de 6,62 %') covers only a further rise, not inflation holding steady or falling. Rewrite it to cover all outcomes in both languages.",
+      "Actor 'Borrowers with variable-rate loans' has an impact the source does not support. The source says nothing about interest rates, loans or borrowers, and the draft's own reason admits 'the source does not mention any rate decision'. The label 'mixed' also contradicts the reason, which describes only a harmful effect (rates staying high). Remove this actor or tie it to something in the source."
+     ],
+     "minor": [
+      "BanRep 'adverse' ('makes its job harder') is an inference. The source only says inflation is far above the 4% tolerance ceiling. A wording closer to the source would be safer.",
+      "The fuel-price driver is stated in the source for the region as a whole ('la mayoría de las principales economías'), not specifically for Colombia. The summary's phrasing is acceptable, and the related unknown correctly flags this."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-17T16:23:34.150188+00:00"
   }
  ],
  "lifecycle": {
@@ -745,10 +1054,11 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-17T11:32:52.705342+00:00",
+  "checkedAt": "2026-12-17T16:23:35.110932+00:00",
   "stories": 40,
-  "with_analysis": 19,
+  "with_analysis": 18,
   "missing": [
+   "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
    "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
    "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
    "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
@@ -777,8 +1087,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 6
+   "draft": 3,
+   "review": 3
   },
   "limits": {
    "draft": 30,
@@ -786,27 +1096,27 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 2,
+  "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 38195,
-    "out": 12031
+    "in": 16661,
+    "out": 5321
    },
    "review": {
-    "in": 33221,
-    "out": 7982
+    "in": 13806,
+    "out": 3557
    }
   },
   "money": {
-   "run_usd": 0.4892,
-   "today_usd": 0.4892,
+   "run_usd": 0.2129,
+   "today_usd": 0.7021,
    "allow_today_usd": 1.2078,
-   "run_limit_usd": 0.6039,
-   "month_usd": 4.7881,
+   "run_limit_usd": 0.8485,
+   "month_usd": 5.001,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 6/30, review 6/30, US$0.49 of US$0.60 this run)"
+   "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.70 of US$0.85 this run)"
   ]
  }
 }
