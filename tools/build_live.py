@@ -82,11 +82,14 @@ def fed_stat():
         if up[d] != u or lo[d] != l: break
         since = d
     if since == days[0]: return None   # the range's start is not in the file: no honest date to show
+    # Panel (16 dic): "Fed keeps raising" read as wrong next to a card that only said "in effect since". Say the previous range too.
+    pd = days[days.index(since) - 1]; pu, pl = up[pd], lo[pd]
+    prev = {"prevText": f"{pl:.2f}%–{pu:.2f}%", "move": "up" if pu < u else "down" if pu > u else "same"}
     sd = date.fromisoformat(since); mes = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][sd.month - 1]
     return {"valueText": f"{l:.2f}%–{u:.2f}%", "asOf": since,
             "note": f"Range in effect since {sd.strftime('%B')} {sd.day}, {sd.year}, from the Federal Reserve's daily series.",
             "source": {"name": "Federal Reserve, federal funds target range, via FRED (series DFEDTARL and DFEDTARU)", "url": "https://fred.stlouisfed.org/series/DFEDTARU"},
-            "es": {"valueText": f"{l:.2f}%–{u:.2f}%".replace(".", ","), "note": f"Rango vigente desde el {sd.day} de {mes} de {sd.year}, según la serie diaria de la Reserva Federal."}}
+            "es": {"valueText": f"{l:.2f}%–{u:.2f}%".replace(".", ","), "prevText": prev["prevText"].replace(".", ","), "note": f"Rango vigente desde el {sd.day} de {mes} de {sd.year}, según la serie diaria de la Reserva Federal."}, **prev}
 MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 def usura_stat():
     """Usury cap for consumer credit and credit cards in Colombia: 1.5 times the consumer interés bancario corriente
