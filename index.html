@@ -2604,25 +2604,25 @@ function mnRows(r){
     R(1,"New mortgage rates","Tasas de hipotecas nuevas","They tend to move the same way, with a lag.","Suelen moverse igual, con retraso.",-1),
     R(-1,"Stock funds and 401(k)s","Fondos de acciones y 401(k)","Borrowing costs more, so companies are worth less on paper.","Endeudarse cuesta más y las empresas valen menos en el papel.",1)];
   if(r.k==="rate"&&r.us)return [
-    R(1,"The dollar in pesos","El dólar en pesos","Higher US rates tend to pull money toward the dollar.","Tasas más altas en EE. UU. tienden a llevar plata hacia el dólar.",0),
+    R(1,"The dollar in pesos","El dólar en pesos","Higher US rates tend to pull money toward the dollar; lower ones, away from it.","Tasas más altas en EE. UU. tienden a llevar plata hacia el dólar; más bajas, a sacarla.",0),
     R(1,"Dollar loans","Créditos en dólares","They are priced off US rates.","Se fijan a partir de las tasas de EE. UU.",-1),
     R(-1,"Stock markets","Las bolsas","Borrowing costs more, so companies are worth less on paper.","Endeudarse cuesta más y las empresas valen menos en el papel.",1)];
   if(r.k==="rate")return [
     R(1,"Loan, mortgage and card rates","Tasas de créditos, vivienda y tarjetas","Banks move their rates in the same direction as the central bank.","Los bancos mueven sus tasas en la misma dirección que el Banco de la República.",-1),
     R(1,"What a CDT pays","Lo que paga un CDT","Savings rates follow the central bank's rate.","Las tasas del ahorro siguen la del Banco de la República.",1),
     R(-1,"Spending and credit","Consumo y crédito","Credit costs more, so people and firms borrow and spend less.","El crédito cuesta más, así que personas y empresas piden prestado y gastan menos.",0),
-    R(-1,"The dollar in pesos","El dólar en pesos","Higher local rates tend to attract dollars and strengthen the peso.","Tasas locales más altas tienden a atraer dólares y fortalecer el peso.",0)];
+    R(-1,"The dollar in pesos","El dólar en pesos","Higher local rates tend to attract dollars and strengthen the peso; lower ones, the opposite.","Tasas locales más altas tienden a atraer dólares y fortalecer el peso; más bajas, lo contrario.",0)];
   if(r.k==="usd")return [
-    R(1,"Trips and online purchases in dollars","Viajes y compras por internet en dólares","You need more pesos for each dollar.","Necesitas más pesos por cada dólar.",-1),
-    R(1,"Imported goods","Productos importados","Importers pay more pesos and tend to pass it on.","Los importadores pagan más pesos y tienden a trasladarlo.",-1),
-    R(1,"Debts in dollars","Deudas en dólares","Each dollar owed costs more pesos.","Cada dólar que debes cuesta más pesos.",-1),
-    R(1,"Exporters' income in pesos","Ingresos de exportadores en pesos","They are paid in dollars and get more pesos.","Les pagan en dólares y reciben más pesos.",1)];
+    R(1,"Trips and online purchases in dollars","Viajes y compras por internet en dólares","When the dollar rises you need more pesos for each dollar; when it falls, fewer.","Cuando el dólar sube necesitas más pesos por cada dólar; cuando baja, menos.",-1),
+    R(1,"Imported goods","Productos importados","Importers pay more pesos when the dollar rises and fewer when it falls, and tend to pass it on.","Los importadores pagan más pesos cuando el dólar sube y menos cuando baja, y tienden a trasladarlo.",-1),
+    R(1,"Debts in dollars","Deudas en dólares","Each dollar owed costs more pesos when the dollar rises and fewer when it falls.","Cada dólar que debes cuesta más pesos cuando el dólar sube y menos cuando baja.",-1),
+    R(1,"Exporters' income in pesos","Ingresos de exportadores en pesos","They are paid in dollars: they get more pesos when it rises and fewer when it falls.","Les pagan en dólares: reciben más pesos cuando sube y menos cuando baja.",1)];
   if(r.k==="rtg")return [
     R(-1,"Loan rates in Colombia","Tasas de créditos en Colombia","The grade measures the risk of lending to the country: a worse one tends to make its debt cost more, a better one less, and that can reach loans.","La nota mide el riesgo de prestarle al país: una peor suele encarecer su deuda y una mejor abaratarla, y eso puede llegar a los créditos.",-1),
     R(-1,"The dollar in pesos","El dólar en pesos","A worse grade tends to push foreign money out, which tends to lift the dollar; a better one, the opposite.","Una peor nota suele sacar plata extranjera del país, y eso suele subir el dólar; una mejor, lo contrario.",0)];
   if(r.k==="oil")return [
     R(1,"Ecopetrol's and the State's income","Ingresos de Ecopetrol y del Estado","Oil is one of Colombia's main exports.","El petróleo es una de las principales exportaciones de Colombia.",1),
-    R(-1,"The dollar in pesos","El dólar en pesos","More dollars come in from oil sales, which tends to strengthen the peso.","Entran más dólares por la venta de petróleo, lo que tiende a fortalecer el peso.",0),
+    R(-1,"The dollar in pesos","El dólar en pesos","Pricier oil brings more dollars into the country, which tends to strengthen the peso; cheaper oil, the opposite.","El petróleo más caro trae más dólares al país, y eso tiende a fortalecer el peso; más barato, lo contrario.",0),
     R(1,"Fuel and transport costs abroad","Costos de combustible y transporte afuera","Where fuel prices are not regulated they follow oil.","Donde el combustible no está regulado, sigue al petróleo.",-1)];
   if(r.k==="jobs")return [
     R(-1,"Household spending","Consumo de los hogares","Spending tends to follow how many people have an income.","El gasto suele seguir a cuántas personas tienen ingresos.",0),
