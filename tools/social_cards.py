@@ -1,6 +1,6 @@
 """Render shareable 1080x1350 images (Instagram, TikTok, X) for recently published briefs, in English and Spanish.
 Usage: python3 tools/social_cards.py <drafts_dir>. Writes <drafts_dir>/social/<date>/<id>-<lang>.png and captions.md."""
-import json, os, sys, textwrap
+import json, os, re, subprocess, sys, textwrap
 from datetime import datetime, timezone, timedelta
 from PIL import Image, ImageDraw, ImageFont
 
@@ -27,10 +27,11 @@ def wrap(draw, text, font, width, max_lines):
         lines[-1] += "…"
     return lines
 
+# A period after an abbreviation ("EE. UU.", "U.S.", "Sr.") or a single capital does not end the sentence (Dec 17: "en EE.").
+_END = re.compile(r"(?<!\bEE)(?<!\bUU)(?<!\bU\.S)(?<!\bSr)(?<!\bDr)(?<!\bNo)(?<!\b[A-Z])[.;]\s")
 def first_sentence(s):
-    for sep in (". ", "; "):
-        if sep in s: return s.split(sep)[0].rstrip(".") + "."
-    return s
+    m = _END.search(s)
+    return s[:m.start()].rstrip(".") + "." if m else s
 
 def card(b, lang):
     v = b if lang == "en" else {**b, **(b.get("es") or {})}
@@ -48,18 +49,17 @@ def card(b, lang):
     sf = F("Regular", 34)
     for ln in wrap(d, first_sentence(v.get("summary", "")), sf, W - 2 * M, 4): d.text((M, y), ln, font=sf, fill=DIM); y += 48
     acts = (v.get("actors") or [])[:3]; base = b.get("actors") or []
-    mv = moves(b)
+    mv = rows(b, lang)
     if mv and y < H - 380:   # Signal Point rule: what it means for you comes first; arrow = direction, colour = good/bad for the reader
         y += 34; d.text((M, y), L[lang]["mean"], font=F("SemiBold", 30), fill=MUTE)
         kx, kf = W - M, F("Regular", 24)
         for t, c in reversed([(("bueno" if lang == "es" else "good"), UP), (("malo" if lang == "es" else "bad"), DOWN), (("depende" if lang == "es" else "depends"), MUTE)]):
             kx -= d.textlength(t, font=kf); d.text((kx, y + 6), t, font=kf, fill=c); kx -= 22
         y += 52
-        for m in mv[:3]:
-            dr, g = int(m.get("dir") or 0), int(m.get("good") or 0)
-            col = UP if g > 0 else DOWN if g < 0 else MUTE
-            d.text((M, y), "↑" if dr > 0 else "↓" if dr < 0 else "→", font=F("Bold", 34), fill=col)
-            name = wrap(d, m[lang], F("SemiBold", 34), W - 2 * M - 52, 1)
+        for dr, label, _why, g in mv[:3]:
+            col = UP if g > 0 and dr != 2 else DOWN if g < 0 and dr != 2 else MUTE
+            d.text((M, y), "↕" if dr == 2 else "↑" if dr > 0 else "↓" if dr < 0 else "=", font=F("Bold", 34), fill=col)
+            name = wrap(d, label, F("SemiBold", 34), W - 2 * M - 52, 1)
             d.text((M + 52, y - 2), name[0] if name else "", font=F("SemiBold", 34), fill=INK); y += 56
             if y > H - 260: break
         acts = []
@@ -80,14 +80,34 @@ def card(b, lang):
 
 BASE = "https://signalpointnews.com/"
 def moves(b): return [m for m in ((b.get("meaning") or {}).get("moves") or []) if isinstance(m, dict) and m.get("es") and m.get("en")][:4]
+# "What it means for you" exactly as the site and the morning email show it: the site's own rules first (index.html, copied to
+# supabase/functions/digest/meaning.js by tools/sync_meaning.mjs), then the robot's rows, then the rule by topic (Dec 17:
+# the robot's own rows had said "dollar up" on a day the dollar fell, and "CDT" in a US story). No model calls.
+ROWS = {}
+def site_rows(briefs):
+    js = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "supabase", "functions", "digest", "meaning.js")
+    code = ("import {makeMeaning} from " + json.dumps("file://" + os.path.abspath(js)) + ";const M=makeMeaning();let d='';"
+            "process.stdin.on('data',c=>d+=c).on('end',()=>{const o={};for(const b of JSON.parse(d))"
+            "o[b.id]={es:M.rows(b,'es','co'),en:M.rows(b,'en','us')};process.stdout.write(JSON.stringify(o))})")
+    try:
+        r = subprocess.run(["node", "--input-type=module", "-e", code], input=json.dumps(briefs), capture_output=True, text=True, timeout=60)
+        ROWS.update(json.loads(r.stdout) if r.returncode == 0 else {})
+        if r.returncode: print("site rules unavailable, using the robot's rows:", r.stderr[:200])
+    except Exception as e: print("site rules unavailable, using the robot's rows:", repr(e)[:200])
+def rows(b, lang):
+    if b.get("id") in ROWS: return [x for x in ROWS[b["id"]][lang] if x and x[1]][:4]
+    return [[int(m.get("dir") or 0), m[lang], "", int(m.get("good") or 0)] for m in moves(b)]
 def link(b, lang, de): return BASE + ("en/" if lang == "en" else "") + "brief/" + b["id"] + "/?de=" + de
 def mean_lines(b, lang):
     out = []
-    for m in moves(b)[:3]:
-        dr, g = int(m.get("dir") or 0), int(m.get("good") or 0)
-        tag = (("bueno para ti" if g > 0 else "malo para ti" if g < 0 else "depende de tu caso") if lang == "es"
-               else ("good for you" if g > 0 else "bad for you" if g < 0 else "depends on your case"))
-        out.append(("↑ " if dr > 0 else "↓ " if dr < 0 else "→ ") + m[lang] + " (" + tag + ")")
+    es = lang == "es"
+    for dr, label, _why, g in rows(b, lang)[:3]:
+        if dr == 2: tag = "puede subir o bajar" if es else "can go up or down"
+        elif g > 0: tag = "bueno para ti" if es else "good for you"
+        elif g < 0: tag = ("sigue igual, no te ayuda" if es else "stays the same, no help to you") if dr == 0 else ("malo para ti" if es else "bad for you")
+        elif dr == 0: tag = "suele quedarse igual" if es else "tends to hold"
+        else: tag = "depende de tu caso" if es else "depends on your case"
+        out.append(("↕ " if dr == 2 else "↑ " if dr > 0 else "↓ " if dr < 0 else "= ") + label + " (" + tag + ")")
     return out
 def caption(b, lang):
     v = b if lang == "en" else {**b, **(b.get("es") or {})}
@@ -109,10 +129,11 @@ def kit(b):
             f"## Grupos de finanzas personales (solo donde las reglas del grupo lo permitan)\n\n{grp}\n")
 def pick(briefs):
     """The story for the kit: one with 'what it means', Colombia first, official sources (A) before press."""
-    return sorted(briefs, key=lambda b: (not moves(b), "colombia" not in str(b.get("region", "")).lower(), b.get("evidence", "C")))[0] if briefs else None
+    return sorted(briefs, key=lambda b: (not rows(b, "es"), "colombia" not in str(b.get("region", "")).lower(), b.get("evidence", "C")))[0] if briefs else None
 
 def main():
     live = json.load(open(os.path.join(OUT, "live", "briefs-live.json")))
+    site_rows([b for b in live.get("briefs", []) if isinstance(b, dict) and b.get("id")])
     cutoff = (datetime.now(timezone.utc) - timedelta(days=2)).date().isoformat()
     done = 0
     sk = os.path.join(OUT, "social", "skip.json"); skip = set(json.load(open(sk))) if os.path.exists(sk) else set()
@@ -126,11 +147,16 @@ def main():
             card(b, lang).save(p, optimize=True); done += 1
             with open(caps, "a", encoding="utf-8") as f: f.write(f"## {os.path.basename(p)}\n\n{caption(b, lang)}\n\n")
     today = [b for b in live.get("briefs", []) if b.get("eventDate", "") >= cutoff and b["id"] not in set(live.get("retracted") or []) and b["id"] not in skip]
-    top = pick(today)
-    if top:
-        kp = os.path.join(OUT, "social", top["eventDate"], "kit.md")
-        if not os.path.exists(kp):   # one kit per day; written once so the founder's copy does not change under them
-            with open(kp, "w", encoding="utf-8") as f: f.write(kit(top))
+    # One kit per day in TODAY's folder (Bogotá date), with a story no earlier kit used. Until Dec 17 it went to the story's own
+    # date, so a day whose best story was from the day before got no kit (Dec 16).
+    day = (datetime.now(timezone.utc) - timedelta(hours=5)).date().isoformat()
+    kj = os.path.join(OUT, "social", "kits.json"); used = json.load(open(kj)) if os.path.exists(kj) else {}
+    kp = os.path.join(OUT, "social", day, "kit.md")
+    top = pick([b for b in today if b["id"] not in set(used.values())])
+    if top and not os.path.exists(kp):   # written once so the founder's copy does not change under them
+        os.makedirs(os.path.dirname(kp), exist_ok=True)
+        with open(kp, "w", encoding="utf-8") as f: f.write(kit(top))
+        used[day] = top["id"]; json.dump(used, open(kj, "w"), indent=1)
     print("cards", done)
 
 if __name__ == "__main__": main()

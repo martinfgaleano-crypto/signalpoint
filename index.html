@@ -2546,7 +2546,7 @@ function mnRead(b){
   for(var i=0;i<MN_EV.length;i++){var ev=MN_EV[i];
     for(var j=0;j<2;j++){var t=[es,en][j].toLowerCase().replace(/\bee\. ?uu\./g,"eeuu").replace(/\bu\.s\./g,"us");if(!t)continue;
       if(/\b(?:proyecta|prev[eé]n?|podr[ií]a|descuentan|plantea|propone|debe|projects?|forecasts?|expects?|sees|could|would|should|may|might)\b/.test(t))return null;   // a view or a forecast, not an event
-      var m=new RegExp(ev.rx+"([^;:.?!]{0,45}?)\\b("+MN_UP+"|"+MN_DN+"|"+MN_EQ+")(?![a-z0-9áéíóúñü])").exec(t);   // not \\b: in JS \\b ignores accents, so "subió" never matched
+      var m=new RegExp(ev.rx+"((?:[^;:.?!]|\\.(?=\\d{3}(?!\\d))){0,45}?)\\b("+MN_UP+"|"+MN_DN+"|"+MN_EQ+")(?![a-z0-9áéíóúñü])").exec(t);   // not \\b: in JS \\b ignores accents, so "subió" never matched; a thousands dot ("$3.502,50") no longer ends the clause; a decimal dot ("3.7%") still does (Dec 17: the dollar story that fell showed "dollar up")
       if(!m)continue;
       if(/\b(?:debe|deber[ií]a|podr[ií]a|could|would|should|may|might|expected|espera|esperan|proyecta|pron[oó]stic|forecast)\b/.test(m[1]))continue;   // a view, not an event
       var v=m[2],dir=new RegExp("^"+MN_UP+"$").test(v)?1:new RegExp("^"+MN_DN+"$").test(v)?-1:0;
