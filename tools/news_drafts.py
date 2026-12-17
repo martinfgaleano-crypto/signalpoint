@@ -278,7 +278,7 @@ Return ONE JSON object, no prose, with exactly these keys:
  "tags": up to 6 short tags,
  "meaning": {"moves": 0-4 items {"en": an everyday thing a reader in the story's country pays, earns, saves or owes (e.g. "Loan and card rates", "What a CDT pays" (in a US story say "CD", never "CDT"), "The dollar in pesos", "Prices at the store", "Jobs and raises"), "es": the same in Spanish,
    "dir": 1 if standard textbook economics says it tends to go up after this event, -1 down, 0 stays, "good": 1 if that movement is good for an ordinary household, -1 bad, 0 depends on the person (with dir 0, judge what staying put means: loan rates that stay high are -1, what a CDT pays staying high is 1),
-   "why_en"/"why_es": one plain sentence on the usual mechanism, written as a tendency ("tends to", "suele"), never a forecast or a date. When prices keep rising but more slowly, do not write "Prices at the store" with dir -1 (it reads as prices falling): write "How fast prices rise" / "Qué tan rápido suben los precios" with dir -1. "The dollar in pesos" always has good 0: a higher dollar hurts whoever pays in dollars and helps whoever receives them (remittances, exporters, freelancers paid abroad)}};
+   "why_en"/"why_es": one plain sentence on the usual mechanism, written as a tendency ("tends to", "suele"), never a forecast or a date. When prices keep rising but more slowly, do not write "Prices at the store" with dir -1 (it reads as prices falling): write "How fast prices rise" / "Qué tan rápido suben los precios" with dir -1. "The dollar in pesos" always has good 0: a higher dollar hurts whoever pays in dollars and helps whoever receives them (remittances, exporters, freelancers paid abroad); when the story reports the dollar's own move, its row follows that move (it fell: dir -1), never a later "if it happens"}};
    use an empty list when the story does not move anything a household feels; only widely accepted mechanisms (central-bank rates and loans, inflation and purchasing power, the exchange rate and imports, oil and the peso, jobs and spending); for an opinion, a forecast or a proposal, describe what tends to happen IF it happens and start why with "If it happens," / "Si pasa,",
  "es": {"title": Spanish title, "summary": Spanish summary, "actors": [{"name","reason"} same order], "watch": [{"text","note"} same order], "unknowns": [same order]}}
 Voice (both languages): write like a person explaining the news to a friend who is smart but not in finance. Short sentences, plain verbs (is, rose, fell, has; es, subió, bajó, tiene).
@@ -375,6 +375,27 @@ def fix(b, src, c, issues):
     prompt = (f"{SCHEMA}\n\n{FIX}\n\nISSUES:\n" + "\n".join("- " + str(i)[:500] for i in issues[:8]) + "\n\nDRAFT:\n" + json.dumps(b, ensure_ascii=False)
               + f"\n\nSource: {c['feed']} (evidence grade suggested: {c['grade']})\nURL: {c['link']}\nPublished: {c['date']}\n\nSOURCE TEXT:\n{src}")
     return claude(prompt)
+# Dec 17, 2026: on Dec 15 the title said the dollar fell ("bajó $4,57") while the robot's own row said "The dollar in pesos" up
+# ("If it happens, ..." about a later event). A row about the dollar itself that points against the move the title reports is
+# dropped before the checks; the rest of the story stays. A thousands dot ("$3.502,50") does not end the clause, a decimal one does.
+_USD_DOWN = r"baj[oó]|baja|bajan|cay[oó]|cae|caen|retrocedi[oó]|retrocede|cedi[oó]|fell|falls|dropped|drops|declined|declines|lower|down"
+_USD_UP = r"subi[oó]|sube|suben|aument[oó]|gan[oó]|repunt[oó]|rose|rises|climbed|climbs|gained|gains|jumped|higher|up"
+_USD_RX = re.compile(r"\b(?:d[oó]lar|dollar|trm)\b(?:[^;:.?!]|\.(?=\d{3}(?!\d))){0,60}?\b(" + _USD_DOWN + "|" + _USD_UP + r")(?![a-z0-9áéíóúñü])", re.I)
+def headline_usd_dir(b):
+    """1 or -1 when the title (English or Spanish) says the dollar itself rose or fell; 0 when it does not say, or both ways."""
+    dirs = set()
+    for t in (b.get("title"), (b.get("es") or {}).get("title")):
+        m = _USD_RX.search(str(t or "").lower())
+        if m: dirs.add(-1 if re.fullmatch(_USD_DOWN, m.group(1), re.I) else 1)
+    return dirs.pop() if len(dirs) == 1 else 0
+def drop_contradicting_usd(b):
+    """Removes meaning rows about the dollar's own price that point against the move the title reports. Returns what it removed."""
+    d, m = headline_usd_dir(b), b.get("meaning")
+    if not d or not isinstance(m, dict) or not isinstance(m.get("moves"), list): return []
+    bad = [x for x in m["moves"] if isinstance(x, dict) and re.search(r"d[oó]lar|dollar", f"{x.get('en','')} {x.get('es','')}", re.I)
+           and not re.search(r"cr[eé]dit|loan|deuda|debt", f"{x.get('en','')} {x.get('es','')}", re.I) and x.get("dir") == -d]
+    if bad: m["moves"] = [x for x in m["moves"] if x not in bad]
+    return [x.get("en") for x in bad]
 def region_check(b, v):
     if v.get("ok") and not REGION_OK.search(str(b.get("region") or "")):
         return {"ok": False, "errors": ["region is not the US or Colombia: " + str(b.get("region"))[:60]]}
@@ -460,6 +481,7 @@ def main():
             report["rejected"].append({"title": c["title"], "url": c["link"], "errors": ["no JSON"]}); continue
         b.pop("id", None)
         if isinstance(b.get("source"), dict): b["source"]["url"] = c["link"]
+        dropped = drop_contradicting_usd(b)
         v = region_check(b, validate(b, today))
         seen.add(c["link"])
         if v["ok"]:
@@ -477,6 +499,7 @@ def main():
                     if isinstance(b2, dict):
                         b2.pop("id", None)
                         if isinstance(b2.get("source"), dict): b2["source"]["url"] = c["link"]
+                        dropped = dropped + drop_contradicting_usd(b2)
                         v2 = region_check(b2, validate(b2, today))
                         if v2["ok"]:
                             miss2 = numbers_supported(b2, src, c["date"])
@@ -491,6 +514,7 @@ def main():
             entry = {"id": bid, "title": b["title"], "url": c["link"], "gate": "pass", "numbers_missing": miss, "jargon": jargon(b),
                 "review": rv, "decision": "publish" if ok else "hold", "reviewModel": REVIEW_MODEL}
             if first: entry["fixed"] = first   # the first review and what was fixed, for the record
+            if dropped: entry["meaning_dropped"] = dropped   # rows about the dollar that went against the title
             report.setdefault("audit", []).append(entry)
         else:
             report["rejected"].append({"title": c["title"], "url": c["link"], "errors": v["errors"][:6]})
@@ -819,6 +843,15 @@ def selftest():
     _u = dict(_m, meaning={"moves": []}, actors=[{"name": "a", "ticker": "", "impact": "undetermined", "reason": "r"}] * 2)
     assert not validate(_u, "2026-12-09")["ok"], "a story where every actor is undetermined must be rejected"
     assert validate(dict(_u, actors=[_u["actors"][0], dict(_u["actors"][0], impact="mixed")]), "2026-12-09")["ok"], "one clear actor is enough"
+    # Dec 17: a dollar row against the title's move is dropped; one that agrees, and other rows, stay.
+    _d = dict(_m, title="Colombia's official dollar rate is 3,502.50 pesos, 4.57 pesos lower", es={"title": "El dólar oficial en Colombia es de $3.502,50, bajó $4,57"},
+              meaning={"moves": [{"en": "The dollar in pesos", "es": "El dólar en pesos", "dir": 1, "good": 0, "why_en": "w", "why_es": "w"},
+                                 {"en": "Loan and card rates", "es": "Tasas", "dir": 1, "good": -1, "why_en": "w", "why_es": "w"}]})
+    assert headline_usd_dir(_d) == -1 and drop_contradicting_usd(_d) == ["The dollar in pesos"] and [x["en"] for x in _d["meaning"]["moves"]] == ["Loan and card rates"], "dollar row against the title"
+    _d2 = dict(_m, title="The dollar opened Monday at 3,510 pesos", es={"title": "El dólar abrió el lunes en 3.510 pesos"}, meaning={"moves": [{"en": "The dollar in pesos", "es": "El dólar en pesos", "dir": 1, "good": 0, "why_en": "w", "why_es": "w"}]})
+    assert headline_usd_dir(_d2) == 0 and drop_contradicting_usd(_d2) == [], "a title with no direction keeps its rows"
+    _d3 = dict(_m, title="The dollar fell 16 pesos this week", es={"title": "El dólar bajó 16 pesos en la semana"}, meaning={"moves": [{"en": "The dollar in pesos", "es": "El dólar en pesos", "dir": -1, "good": 0, "why_en": "w", "why_es": "w"}]})
+    assert drop_contradicting_usd(_d3) == [], "a row that agrees with the title stays"
     g = globals(); day = datetime.now(timezone.utc).date().isoformat(); sent = []
     mode = {"strict": False, "region": "US"}   # strict: the editor holds every first draft once; region: what the writer returns
     def fake_http(body, kind="draft", model=""):
