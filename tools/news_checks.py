@@ -121,6 +121,45 @@ def duplicate_of(b, others, window=4, sim=0.6):
                     return oid, "same indicator and period (%s %s)" % (ia, pa or "same day")
     return None
 
+# ---------- published before, no longer on the live list ----------
+# Dec 17, 2026: Colombia's November inflation (6.62 %, published Dec 8) came back from another outlet on Dec 17 and went live
+# again. The live list keeps only the newest 40 briefs and the checks above look 4 days back, so the first brief was no
+# longer there to compare with. Briefs that left the live list are read from the dated run files (the same ones the brief
+# pages use), and a release that comes out once a month or quarter is matched against them for 75 days.
+def past_published(out_dir, skip_ids, days=75, today=None):
+    """Briefs the dated run files show as published (publishedAt) in the last `days` days, minus `skip_ids` (live or withdrawn)."""
+    import glob, json, os
+    today = today or date.today().isoformat()
+    pub, arch = set(), {}
+    for p in sorted(glob.glob(os.path.join(out_dir, "*.json"))):
+        n = os.path.basename(p)
+        if not re.match(r"^\d{4}-\d{2}-\d{2}\.json$", n) or _days(n[:10], today) > days: continue
+        try: d = json.load(open(p, encoding="utf-8"))
+        except Exception: continue
+        for a in d.get("audit") or []:
+            if isinstance(a, dict) and a.get("publishedAt") and isinstance(a.get("id"), str): pub.add(a["id"])
+        for b in d.get("briefs") or []:
+            if isinstance(b, dict) and isinstance(b.get("id"), str) and b.get("title"): arch[b["id"]] = b
+    return [b for i, b in arch.items() if i in pub and i not in skip_ids]
+def same_release(b, past, days=75):
+    """(other_id, why) if b reports the same once-a-period release (same indicator, country and month or quarter) as a brief
+    published earlier, else None. Only the indicator rule: a figure alone can come back in a later story about something else."""
+    when = b.get("eventDate") or b.get("date") or ""
+    keys = set()
+    for t in all_titles(b): keys |= topic_keys(t, country(b) if b.get("region") else "*")
+    keys = {k for k in keys if k.split("|")[2]}
+    if not keys: return None
+    for o in past:
+        if o is b or o.get("id") == b.get("id") or _days(when, o.get("eventDate") or "") > days: continue
+        for t in all_titles(o):
+            for kb in topic_keys(t, country(o) if o.get("region") else "*"):
+                ib, rb, pb = kb.split("|")
+                for ka in keys:
+                    ia, ra, pa = ka.split("|")
+                    if ia == ib and pa == pb and (ra == rb or "*" in (ra, rb)):
+                        return o.get("id"), "same indicator and period (%s %s), published earlier" % (ia, pa)
+    return None
+
 # ---------- expiry ----------
 def business_days_after(d, today):
     """Weekdays strictly after d up to and including today."""
