@@ -49,7 +49,9 @@ Deno.serve(async (req) => {
   if (u.searchParams.get("mode") === "test") {
     const to = Deno.env.get("DIGEST_TEST_TO");
     if (!to) return new Response(JSON.stringify({ test: true, error: "DIGEST_TEST_TO is not set" }), { status: 400, headers: { "Content-Type": "application/json" } });
-    const m = email("es", [], briefs, markets, SITE, opts);
+    // ?country=co shows the founder the Colombian version; without it, the version for an account with no country.
+    const c = u.searchParams.get("country");
+    const m = email("es", [], briefs, markets, SITE, { ...opts, country: c === "co" || c === "us" ? c : null });
     if (!key || !from) return new Response(JSON.stringify({ test: true, subject: m.subject, dry_run: true }), { headers: { "Content-Type": "application/json" } });
     const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to, subject: "[Prueba] " + m.subject, html: m.html }) });
     return new Response(JSON.stringify({ test: true, sent: r.ok ? 1 : 0, status: r.status }), { status: r.ok ? 200 : 502, headers: { "Content-Type": "application/json" } });
@@ -68,7 +70,7 @@ Deno.serve(async (req) => {
   const out: unknown[] = [];
   for (const s of subs ?? []) {
     const unsub = await unsubUrl(s.user_id);
-    const m = email(s.lang, s.watch ?? [], briefs, markets, unsub, opts);
+    const m = email(s.lang, s.watch ?? [], briefs, markets, unsub, { ...opts, country: s.country ?? null });
     if (!key || !from) { out.push({ subject: m.subject, dry_run: true }); continue; }
     const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to: s.email, subject: m.subject, html: m.html, headers: { "List-Unsubscribe": `<${unsub}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }) });
     if (r.ok) await admin.from("digest_subs").update({ last_sent: today }).eq("user_id", s.user_id);
