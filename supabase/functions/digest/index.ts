@@ -6,6 +6,9 @@
 // still requires the secret header, and the unsubscribe path only accepts a valid signature.
 // Results never include readers' email addresses.
 import { createClient } from "npm:@supabase/supabase-js@2.45.4";
+// The email itself (plan of 16 Dec 2026): mail.js, with the site's "what it means for you" rules copied into meaning.js
+// by tools/sync_meaning.mjs. Preview it with: node tools/digest_preview.mjs
+import { email, bogotaToday } from "./mail.js";
 const RAW = "https://raw.githubusercontent.com/martinfgaleano-crypto/signalpoint";
 const SITE = "https://signalpointnews.com/";
 const FN = (Deno.env.get("SUPABASE_URL") ?? "") + "/functions/v1/digest";
@@ -21,34 +24,8 @@ function page(lang: string, ok: boolean) {
     : (en ? "This link is not valid. Turn the summary off in your account, or reply to the email." : "Este enlace no es válido. Apaga el resumen en tu cuenta o responde el correo.");
   return new Response(`<!DOCTYPE html><html lang="${en ? "en" : "es"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SignalPoint</title><body style="font-family:-apple-system,Segoe UI,Inter,sans-serif;max-width:520px;margin:60px auto;padding:0 20px;color:#111"><p style="font-weight:700">SignalPoint</p><p style="font-size:18px;line-height:1.5">${msg}</p><p><a href="${SITE}" style="color:#2F5BFF">${en ? "Open SignalPoint" : "Abrir SignalPoint"}</a></p></body></html>`, { status: ok ? 200 : 400, headers: { "Content-Type": "text/html; charset=utf-8" } });
 }
-const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
-type Brief = { id: string; title: string; summary: string; eventDate: string; source?: { name?: string }; tags?: string[]; es?: { title?: string; summary?: string } };
-type Market = { id?: string; name?: string; name_es?: string; series?: [string, number][]; decimals?: number; prefix?: string };
-const NAMES: Record<string, [string, string]> = { usdcop: ["Dollar in pesos (TRM)", "Dólar en pesos (TRM)"], colcap: ["Colombian stocks", "Acciones colombianas"], sp500: ["S&P 500", "S&P 500"], nasdaq: ["Nasdaq", "Nasdaq"], dow: ["Dow Jones", "Dow Jones"], us10y: ["10-year Treasury yield", "Bono del Tesoro a 10 años"], brent: ["Brent oil", "Petróleo Brent"], btc: ["Bitcoin", "Bitcoin"], eurusd: ["Euro in dollars", "Euro en dólares"] };
-
-function line(id: string, m: Market, lang: string) {
-  const s = m.series ?? []; if (s.length < 2) return "";
-  const a = s[s.length - 2][1], b = s[s.length - 1][1], ch = (b / a - 1) * 100;
-  const n = (NAMES[id] ?? [m.name ?? id, m.name_es ?? m.name ?? id])[lang === "en" ? 0 : 1];
-  const v = b.toLocaleString(lang === "en" ? "en-US" : "es-CO", { maximumFractionDigits: m.decimals ?? 2 });
-  const c = (ch >= 0 ? "▲ +" : "▼ ") + ch.toFixed(2).replace(".", lang === "en" ? "." : ",") + "%";
-  return `<tr><td style="padding:6px 0">${esc(n)}</td><td style="padding:6px 0;text-align:right">${esc((m.prefix ?? "") + v)}</td><td style="padding:6px 0 6px 12px;text-align:right;color:${ch >= 0 ? "#0E7A37" : "#B42318"}">${c}</td></tr>`;
-}
-function email(lang: string, watch: string[], briefs: Brief[], markets: Record<string, Market>, unsub: string) {
-  const en = lang === "en", ids = (watch.length ? watch : ["usdcop", "colcap", "sp500", "brent"]).filter((i) => markets[i]).slice(0, 6);
-  const top = briefs.slice(0, 4).map((b) => {
-    const t = en ? b.title : (b.es?.title ?? b.title), s = en ? b.summary : (b.es?.summary ?? b.summary);
-    return `<div style="margin:0 0 18px"><a href="${SITE}#briefing" style="color:#111;font-weight:700;font-size:16px;text-decoration:none">${esc(t)}</a><p style="margin:4px 0 0;color:#444;font-size:14px;line-height:1.5">${esc(s.split(". ")[0])}.</p><p style="margin:4px 0 0;color:#777;font-size:12px">${esc(b.source?.name ?? "")}</p></div>`;
-  }).join("");
-  const subject = en ? `Your markets this morning: ${briefs[0]?.title ?? "SignalPoint"}` : `Tus mercados esta mañana: ${briefs[0]?.es?.title ?? briefs[0]?.title ?? "SignalPoint"}`;
-  const html = `<div style="font-family:-apple-system,Segoe UI,Inter,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#111">
-<p style="margin:0 0 4px;font-weight:700">SignalPoint</p><h1 style="font-size:22px;margin:0 0 16px">${en ? "Your morning, in one minute" : "Tu mañana, en un minuto"}</h1>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin:0 0 20px">${ids.map((i) => line(i, markets[i], lang)).join("")}</table>
-<h2 style="font-size:15px;margin:0 0 10px">${en ? "The news behind the numbers" : "Las noticias detrás de los números"}</h2>${top}
-<p style="margin:20px 0"><a href="${SITE}" style="background:#2F5BFF;color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600">${en ? "Open SignalPoint" : "Abrir SignalPoint"}</a></p>
-<p style="color:#777;font-size:12px;line-height:1.5">${en ? "Last market closes, not real time. Not investment advice. You get this because you turned on the morning summary." : "Últimos cierres, no tiempo real. No es asesoría de inversión. Lo recibes porque activaste el resumen de la mañana."} <a href="${esc(unsub)}" style="color:#777">${en ? "Unsubscribe" : "Darme de baja"}</a></p></div>`;
-  return { subject, html };
-}
+type Brief = { id: string; title: string; summary: string; eventDate: string; private?: boolean };
+type Market = { series?: [string, number][] };
 Deno.serve(async (req) => {
   const u = new URL(req.url), uid = u.searchParams.get("unsub");
   if (uid !== null) {
@@ -64,6 +41,7 @@ Deno.serve(async (req) => {
   const briefs: Brief[] = (lb.briefs ?? []).filter((b: Brief) => !(lb.retracted ?? []).includes(b.id));
   const markets: Record<string, Market> = lm.markets ?? lm;
   const today = new Date().toISOString().slice(0, 10);
+  const opts = { stats: lm.stats ?? {}, today: bogotaToday() };
   const key = Deno.env.get("RESEND_API_KEY"), from = Deno.env.get("DIGEST_FROM");
   // Test mode (step 1 of the plan to get readers to pay): ?mode=test sends ONE email to the founder's own address,
   // set only as the secret DIGEST_TEST_TO. It never reads or writes the subscriber list, so it cannot reach a reader.
@@ -71,7 +49,7 @@ Deno.serve(async (req) => {
   if (u.searchParams.get("mode") === "test") {
     const to = Deno.env.get("DIGEST_TEST_TO");
     if (!to) return new Response(JSON.stringify({ test: true, error: "DIGEST_TEST_TO is not set" }), { status: 400, headers: { "Content-Type": "application/json" } });
-    const m = email("es", [], briefs, markets, SITE);
+    const m = email("es", [], briefs, markets, SITE, opts);
     if (!key || !from) return new Response(JSON.stringify({ test: true, subject: m.subject, dry_run: true }), { headers: { "Content-Type": "application/json" } });
     const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to, subject: "[Prueba] " + m.subject, html: m.html }) });
     return new Response(JSON.stringify({ test: true, sent: r.ok ? 1 : 0, status: r.status }), { status: r.ok ? 200 : 502, headers: { "Content-Type": "application/json" } });
@@ -90,7 +68,7 @@ Deno.serve(async (req) => {
   const out: unknown[] = [];
   for (const s of subs ?? []) {
     const unsub = await unsubUrl(s.user_id);
-    const m = email(s.lang, s.watch ?? [], briefs, markets, unsub);
+    const m = email(s.lang, s.watch ?? [], briefs, markets, unsub, opts);
     if (!key || !from) { out.push({ subject: m.subject, dry_run: true }); continue; }
     const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" }, body: JSON.stringify({ from, to: s.email, subject: m.subject, html: m.html, headers: { "List-Unsubscribe": `<${unsub}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }) });
     if (r.ok) await admin.from("digest_subs").update({ last_sent: today }).eq("user_id", s.user_id);
