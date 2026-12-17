@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-17T16:22:23.146154+00:00",
+ "generatedAt": "2026-12-17T23:16:14.826873+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
-  "Federal Reserve": "2 (first date: Thu, 17 Dec 2026 16:00:00 GMT)",
+  "Federal Reserve": "3 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
   "US Energy Information Administration": "1 (first date: Thu, 17 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-17 16:18:59)",
-  "Portafolio": "10 (first date: 2026-12-17T10:20:03-05:00)",
-  "La República": "60 (first date: Thu, 17 Dec 2026 16:08:17 +0000)",
-  "Bloomberg Línea": "25 (first date: Thu, 17 Dec 2026 15:35:16 +0000)",
-  "Bloomberg Línea (economía)": "33 (first date: Wed, 16 Dec 2026 23:53:31 +0000)",
-  "Semana (economía)": "60 (first date: Thu, 17 Dec 2026 16:05:46 +0000)",
-  "El Colombiano (negocios)": "39 (first date: Thu, 17 Dec 2026 14:17:21 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-17 22:30:00)",
+  "Portafolio": "10 (first date: 2026-12-17T17:47:11-05:00)",
+  "La República": "60 (first date: Thu, 17 Dec 2026 22:57:56 +0000)",
+  "Bloomberg Línea": "26 (first date: Thu, 09 Oct 2025 15:44:40 +0000)",
+  "Bloomberg Línea (economía)": "37 (first date: Thu, 17 Dec 2026 21:25:02 +0000)",
+  "Semana (economía)": "51 (first date: Thu, 17 Dec 2026 22:37:00 +0000)",
+  "El Colombiano (negocios)": "34 (first date: Thu, 17 Dec 2026 21:38:54 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "3 (first date: Wed, 16 Dec 2026 09:30:24 -0500)",
+  "US Securities and Exchange Commission": "2 (first date: Wed, 16 Dec 2026 09:30:24 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "8 (first date: Thu, 17 Dec 2026 15:09:51 GMT)",
   "CNBC Finance": "11 (first date: Thu, 17 Dec 2026 14:30:01 GMT)",
-  "NPR Business": "8 (first date: Thu, 17 Dec 2026 05:00:00 -0500)",
+  "NPR Business": "10 (first date: Thu, 17 Dec 2026 17:09:22 -0500)",
   "NPR Economy": "3 (first date: Wed, 16 Dec 2026 17:54:29 -0500)",
-  "PBS NewsHour (economy)": "10 (first date: Thu, 17 Dec 2026 09:12:52 -0500)",
-  "CBS MoneyWatch": "21 (first date: Thu, 17 Dec 2026 10:18:00 -0500)",
-  "The Guardian (US business)": "10 (first date: Thu, 17 Dec 2026 13:16:11 GMT)"
+  "PBS NewsHour (economy)": "9 (first date: Thu, 17 Dec 2026 17:27:14 -0500)",
+  "CBS MoneyWatch": "21 (first date: Thu, 17 Dec 2026 18:00:00 -0500)",
+  "The Guardian (US business)": "10 (first date: Thu, 17 Dec 2026 19:15:50 GMT)"
  },
  "briefs": [
   {
@@ -737,83 +737,188 @@
   }
  ],
  "rejected": [],
- "candidates": {
-  "from_feeds": 360,
-  "after_filter": 115,
-  "sample": [
-   "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "Así cerró la inflación de noviembre 2026 en América Latina, de México a Argentina",
-   "El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave de",
-   "BCE ajusta la tasa de interés al nivel más restrictivo en casi dos años a 2,75%",
-   "“Salario mínimo 2027 no recoge las expectativas de los trabajadores”: CUT y Confederación ",
-   "Federal Reserve Board issues enforcement action with former employee of Heritage State Ban",
-   "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
-   "Oro sube mientras repunte del dólar se estanca y la atención se centra en la FED"
-  ],
-  "dropped": {
-   "seen": 26,
-   "skip": 8,
-   "no_topic": 179,
-   "duplicate": 10
+ "candidates": [
+  {
+   "feed": "Federal Reserve",
+   "grade": "A",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "desc": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "date": "2026-12-17"
   },
-  "raw_sample": [
-   [
-    "A",
-    1,
-    "The Employment Situation: November 2026 (BLS data)"
-   ],
-   [
-    "A",
-    4,
-    "Consumer Price Index: November 2026 (BLS data)"
-   ],
-   [
-    "A",
-    2,
-    "Producer Price Index: November 2026 (BLS data)"
-   ],
-   [
-    "A",
-    0,
-    "Federal Reserve Board issues enforcement action with former employee o"
-   ],
-   [
-    "A",
-    0,
-    "Federal Reserve Board announces termination of enforcement action with"
-   ],
-   [
-    "A",
-    0,
-    "Global seaborne diesel exports recovered in October"
-   ]
-  ]
- },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Inflación en Colombia subiría más por aumento mayor al esperado del salario mínimo del 2027",
+   "link": "https://www.valoraanalitik.com/inflacion-en-colombia-subiria-mas-por-aumento-mayor-al-esperado-del-salario-minimo-del-2027/",
+   "desc": "La inflación en Colombia depende, en muchos aspectos, del aumento del salario mínimo definido para 2027",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "Semana (economía)",
+   "grade": "B",
+   "title": "Precio del dólar se desploma: la moneda cierra más barata la jornada del jueves",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-se-desploma-la-moneda-cierra-mas-barata-la-jornada-del-jueves/202650/",
+   "desc": "",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "BCE ajusta la tasa de interés a su nivel más restrictivo en casi dos años a 2,75% en diciembre",
+   "link": "https://www.larepublica.co/globoeconomia/bce-ajusta-la-tasa-de-interes-al-nivel-mas-restrictivo-en-casi-dos-anos-a-2-75-4549116",
+   "desc": "Institución presidida por Lagarde vuelve a subir a tasa para combatir la inflación provocada por el shock energético de la guerra de Oriente Próximo",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "Giro total en Ecopetrol: vuelve a priorizar el petróleo, alista <i>fracking </i>en 2027 y planea entrar a Venezuela",
+   "link": "https://www.elcolombiano.com/negocios/ecopetrol-estrategia-petroleo-fracking-2027-venezuela-AM44954554",
+   "desc": "Ecopetrol presentó este 16 de diciembre su nueva estrategia corporativa, denominada ‘El Renacer, la nueva era de Ecopetrol’ , con la que busca recuperar el crecimiento de su negocio de hidrocarburos, aumentar las reservas, fortalecer su participación en el mercado colombiano de gas y mejorar la rentabilidad de sus operaciones. El plan, aprobado por la Junta Directiva, comprende el periodo 2027-2030 y constituye la primera fase de una visión de largo plazo hasta 2040. La compañía concentrará sus esfuerzos en la exploración y producción de petróleo y gas , tanto en Colombia como en el exterior, ",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "CNBC Finance",
+   "grade": "B",
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "desc": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "Oro sube mientras repunte del dólar se estanca y la atención se centra en la FED",
+   "link": "https://www.larepublica.co/finanzas/oro-sube-mientras-repunte-del-dolar-se-estanca-y-la-atencion-se-centra-en-la-fed-4548895",
+   "desc": "El oro subió hasta 0,8%, superando los US$3.686 la onza y reduciendo las pérdidas del miércoles; el metal subió en medio de un optimismo de los mercados",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "The Guardian (US business)",
+   "grade": "B",
+   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+   "desc": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening. Continue reading...",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "Salario mínimo 2027 traerá 222.000 pesos adicionales a trabajadores: tres recomendaciones para mejorar las finanzas",
+   "link": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-traera-222-000-pesos-adicionales-a-trabajadores-tres-recomendaciones-para-mejorar-las-finanzas-508558",
+   "desc": "Fincomercio recomienda destinar parte del alza del mínimo en 2027 al ahorro familiar.",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "US Bureau of Labor Statistics",
+   "grade": "A",
+   "title": "Producer Price Index: November 2026 (BLS data)",
+   "link": "https://www.bls.gov/news.release/ppi.nr0.htm#2026-11",
+   "desc": "US Bureau of Labor Statistics, Producer Price Index, data for November 2026, read from the BLS Public Data API on 2026-12-17. Percent changes are computed by SignalPoint from the published index values and are rounded; BLS publishes its own rounded figures in the release. PPI for final demand, seasonally adjusted index: 159.731 in November 2026, 159.931 in October 2026; change from the previous month: -0.1%. PPI for final demand, not seasonally adjusted index: 159.184 in November 2026, 150.580 a year earlier; change over 12 months: 5.7%. Notes from BLS: Preliminary. All indexes are subject to ",
+   "src": "US Bureau of Labor Statistics, Producer Price Index, data for November 2026, read from the BLS Public Data API on 2026-12-17. Percent changes are computed by SignalPoint from the published index values and are rounded; BLS publishes its own rounded figures in the release. PPI for final demand, seasonally adjusted index: 159.731 in November 2026, 159.931 in October 2026; change from the previous month: -0.1%. PPI for final demand, not seasonally adjusted index: 159.184 in November 2026, 150.580 a year earlier; change over 12 months: 5.7%. Notes from BLS: Preliminary. All indexes are subject to monthly revisions up to four months after original publication.",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "NPR Business",
+   "grade": "B",
+   "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+   "desc": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "El Colombiano (negocios)",
+   "grade": "B",
+   "title": "¡Qué nostalgia! La Pony Malta, Chocorramo y Bon Bon Bum lideraron ventas de colombianos en el extranjero en 2026",
+   "link": "https://www.elcolombiano.com/negocios/exportaciones-productos-nostalgia-colombia-584-millones-2026-IB45000448",
+   "desc": "En diciembre, los sabores colombianos también cruzan fronteras. Confites, galletas, chocolates, harina para arepas y bebidas llegaron a los hogares de millones de compatriotas en el exterior. Entre enero y octubre de 2026, estas exportaciones sumaron US$584,3 millones, aunque registraron una caída de 5,3% frente al mismo periodo de 2025. La Pony Malta, el Chocoramo, los Bon Bon Bum, las galletas Festival, la harina de maíz y el arequipe hacen parte de los productos que acompañan las celebraciones de Navidad de los colombianos que viven fuera del país. De acuerdo con cifras de la Dian, analizad",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "Federal Reserve",
+   "grade": "A",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "desc": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "Bloomberg Línea (economía)",
+   "grade": "B",
+   "title": "Moody’s rebaja perspectiva de Colombia a negativa y advierte que ajuste fiscal sería insuficiente",
+   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/moodys-rebaja-perspectiva-de-colombia-a-negativa-y-advierte-que-ajuste-fiscal-seria-insuficiente/",
+   "desc": "La calificadora mantuvo la nota soberana del país en Baa3, el último escalón del grado de inversión, pero alertó sobre el creciente endeudamiento, los elevados costos de financiación y los riesgos de implementación de las reformas de De la Espriella.",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "CNBC Finance",
+   "grade": "B",
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "desc": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "Valora Analitik",
+   "grade": "B",
+   "title": "Tasas de interés en Colombia podrían bajar hasta el 11 % el próximo año",
+   "link": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-podrian-bajar-hasta-el-11-el-proximo-ano/",
+   "desc": "El gerente del Banco de la República, Leonardo Villar, dijo que el movimiento de las tasas de interés en Colombia va a depender de lo que pase con la inflación",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "Federal Reserve",
+   "grade": "A",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "desc": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "La República",
+   "grade": "B",
+   "title": "El precio del dólar cerró $16,69 por debajo de la TRM del día, a un valor promedio de $3.459",
+   "link": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-17-de-diciembre-4548937",
+   "desc": "Los futuros del Brent LCOc1 ganaron US$1,39, o 1,6%, a US$87,57 dólares, mientras que los del West Texas Intermediate en Estados Unidos CLc1 avanzaron US$1,37",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "CNBC Finance",
+   "grade": "B",
+   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "desc": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "Portafolio",
+   "grade": "B",
+   "title": "Moody’s cambia a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión",
+   "link": "https://www.portafolio.co/economia/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-pone-en-riesgo-su-grado-de-inversion-508568",
+   "desc": "La firma mantuvo la nota soberana en el último escalón del grado de inversión y dio los riesgos del gasto público.",
+   "date": "2026-12-17"
+  }
+ ],
  "this_run": [
-  "CNBC Economy | European Central Bank follows Fed with rate hike after surprise UK hold",
-  "Bloomberg Línea (economía) | Así cerró la inflación de noviembre 2026 en América Latina, de México a Argentina",
-  "Portafolio | El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave de",
-  "La República | BCE ajusta la tasa de interés al nivel más restrictivo en casi dos años a 2,75%",
-  "El Colombiano (negocios) | “Salario mínimo 2027 no recoge las expectativas de los trabajadores”: CUT y Confederación "
+  "Federal Reserve | Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thre",
+  "Valora Analitik | Inflación en Colombia subiría más por aumento mayor al esperado del salario mínimo del 202",
+  "Semana (economía) | Precio del dólar se desploma: la moneda cierra más barata la jornada del jueves",
+  "La República | BCE ajusta la tasa de interés a su nivel más restrictivo en casi dos años a 2,75% en dicie",
+  "El Colombiano (negocios) | Giro total en Ecopetrol: vuelve a priorizar el petróleo, alista <i>fracking </i>en 2027 y "
  ],
  "duplicates_skipped": [
   {
-   "title": "Salario mínimo sube 10,1 % en 2027: más ingreso en hogares podría reactivar la venta de autopartes, dice gremio",
-   "url": "https://www.portafolio.co/economia/gobierno/salario-minimo-sube-10-1-en-2027-mas-ingreso-en-hogares-podria-reactivar-la-venta-de-autopartes-dice-gremio-508527",
+   "title": "Aumento del 10,1 % en el salario mínimo no sería el mayor golpe para las empresas: estos costos subirían más",
+   "url": "https://www.portafolio.co/economia/empleo/aumento-del-10-1-en-el-salario-minimo-no-seria-el-mayor-golpe-para-las-empresas-estos-costos-subirian-mas-508549",
    "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
-   "why": "same distinctive figure (10.1)"
-  },
-  {
-   "title": "El precio del dólar cotiza $25 por debajo de la TRM del día, a un valor promedio de $3.450",
-   "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-17-de-diciembre-4548937",
-   "duplicate_of": "El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave del Banco de la República",
    "why": "same distinctive figure"
   },
   {
-   "title": "Tras eliminación arancelaria de EE. UU. a flores nacionales, se beneficiarán 240.000 empleos: las otras reacciones de los gremios",
-   "url": "https://www.elcolombiano.com/negocios/1-eeuu-elimina-aranceles-flores-colombianas-240000-empleos-reacciones-gremios-HP44966032",
-   "duplicate_of": "https://www.portafolio.co/economia/agro/recuperamos-la-competitividad-y-protegemos-240-000-empleos-asocolflores-tras-eliminacion-de-aranceles-de-ee-uu-508508",
-   "why": "same distinctive figure (240.000)"
+   "title": "El salario mínimo subió 10,1%: contratar a un trabajador en Colombia podría costar más de $3 millones",
+   "url": "https://www.portafolio.co/economia/el-salario-minimo-subio-10-1-contratar-a-un-trabajador-en-colombia-podria-costar-mas-de-3-millones-508548",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure"
   },
   {
    "title": "Pensionados que apoyaron alza del 10,1 % en salario mínimo 2027 para que saliera por acuerdo, presentaron pliego de peticiones",
@@ -826,38 +931,9 @@
    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/",
    "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "¿Qué cambia para los trabajadores y las empresas con el aumento del 10,10 % del salario mínimo? Expertos responden",
-   "url": "https://www.elcolombiano.com/negocios/salario-minimo-que-cambia-trabajadores-empresas-aumento-10-10-abogados-responden-KM44951913",
-   "duplicate_of": "Atención: ¡Hay acuerdo! Salario mínimo para 2027 aumentará 10,10% y auxilio de transporte 18,13%",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Dólar en Colombia se desploma más de $40 y cierra por debajo de $3.500",
-   "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-desploma-mas-de-40-y-cierra-por-debajo-de-3-500/",
-   "duplicate_of": "Dólar en Colombia se mantiene por debajo de $3.500 mientras mercados siguen atentos a ley de rescate",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Contratar a un trabajador con aumento del salario mínimo al 10,1% le costará a una empresa $3,1 millones en 2027",
-   "url": "https://www.semana.com/economia/macroeconomia/articulo/contratar-a-un-trabajador-con-aumento-del-salario-minimo-al-101-le-costara-a-una-empresa-31-millones-en-2027/202624/",
-   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Ecopetrol va a invertir de US$9.000 millones a US$13.000 millones al año hasta 2030",
-   "url": "https://www.larepublica.co/economia/inversiones-de-ecopetrol-hasta-2030-4548763",
-   "duplicate_of": "Ecopetrol invertirá hasta US$13.000 millones anuales para impulsar su crecimiento",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "¿Planea hacer el eurotrip en Navidad? Viajar por estos días es hasta $2,2 millones más barato que hace un año",
-   "url": "https://www.elcolombiano.com/negocios/eurotrip-cuando-es-mas-barato-viajar-europa-ahorro-EI44914642",
-   "duplicate_of": "La razón de la CUT para apartarse del acuerdo que llevó al salario mínimo a más de $2,2 millones para 2027",
-   "why": "same distinctive figure"
   }
  ],
+ "note": "ANTHROPIC_API_KEY is not set: candidates listed, no drafts written.",
  "audit": [
   {
    "id": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
@@ -1054,7 +1130,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-17T16:23:35.110932+00:00",
+  "checkedAt": "2026-12-17T23:16:16.222891+00:00",
   "stories": 40,
   "with_analysis": 18,
   "missing": [
@@ -1087,8 +1163,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 3,
-   "review": 3
+   "draft": 0,
+   "review": 0
   },
   "limits": {
    "draft": 30,
@@ -1096,27 +1172,25 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 1,
+  "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 16661,
-    "out": 5321
+    "in": 0,
+    "out": 0
    },
    "review": {
-    "in": 13806,
-    "out": 3557
+    "in": 0,
+    "out": 0
    }
   },
   "money": {
-   "run_usd": 0.2129,
+   "run_usd": 0.0,
    "today_usd": 0.7021,
    "allow_today_usd": 1.2078,
-   "run_limit_usd": 0.8485,
+   "run_limit_usd": 1.2078,
    "month_usd": 5.001,
    "month_cap_usd": 20.0
   },
-  "hit": [
-   "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.70 of US$0.85 this run)"
-  ]
+  "hit": []
  }
 }
