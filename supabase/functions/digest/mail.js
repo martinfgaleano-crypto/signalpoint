@@ -20,9 +20,11 @@ const pct = (v, en) => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2).replace("
 function regionOf(b) { const r = String(b.region || "").toLowerCase(); return { co: r.includes("colombia"), us: /^us|united states|ee\. ?uu/.test(r) }; }
 
 // The story of the day for the reader's country: the newest one about that country (the list comes newest first).
+// A Colombian story only goes to an account set to Colombia (Martin, 16 Dec 2026): everyone else gets the US or world one.
 export function storyOfDay(briefs, cc) {
-  const mine = briefs.filter((b) => !b.private && regionOf(b)[cc]);
-  const pool = mine.length ? mine : briefs.filter((b) => !b.private);
+  const open = briefs.filter((b) => !b.private && (cc === "co" || !(regionOf(b).co && !regionOf(b).us)));
+  const mine = open.filter((b) => regionOf(b)[cc]);
+  const pool = mine.length ? mine : open;
   const top = pool.reduce((d, b) => (b.eventDate > d ? b.eventDate : d), "");
   return pool.filter((b) => b.eventDate === top)[0] || pool[0] || null;
 }
@@ -58,8 +60,10 @@ function marketLine(id, m, en) {
   return `<tr><td style="padding:5px 0;color:${C.soft}">${esc(n)}</td><td style="padding:5px 0;text-align:right">${esc((m.prefix || "") + num(b, en, m.decimals ?? 2))}</td><td style="padding:5px 0 5px 10px;text-align:right;color:${ch >= 0 ? C.good : C.bad}">${ch >= 0 ? "▲" : "▼"} ${pct(ch, en)}</td></tr>`;
 }
 
+// opts.country is the country saved on the reader's account: "co" gets the Colombian email (TRM, BanRep, Colombian story);
+// "us", none or any other gets the US and world one (Fed rate, Fed date, a story that is not only about Colombia).
 export function email(lang, watch, briefs, markets, unsub, opts = {}) {
-  const en = lang === "en", cc = en ? "us" : "co", today = opts.today || bogotaToday();
+  const en = lang === "en", cc = opts.country === "co" ? "co" : "us", today = opts.today || bogotaToday();
   const T = (e, s) => (en ? e : s), H = (t) => `<h2 style="font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:${C.mute};margin:24px 0 10px">${t}</h2>`;
   const stats = opts.stats || {};
   const parts = [];
@@ -108,7 +112,7 @@ export function email(lang, watch, briefs, markets, unsub, opts = {}) {
     parts.push(H(T("The story of the day", "La noticia del día")) + `<a href="${SITE}#briefing" style="color:${C.ink};font-weight:700;font-size:17px;line-height:1.35;text-decoration:none">${esc(title(st))}</a><p style="margin:6px 0 0;color:${C.soft};font-size:14.5px;line-height:1.5">${esc(first)}</p><p style="margin:4px 0 0;color:${C.mute};font-size:12.5px">${T("Source: ", "Fuente: ")}${esc((st.source && st.source.name) || "")} · ${dayName(st.eventDate, en)}</p>`);
     if (!subject) subject = T("Your morning: ", "Tu mañana: ") + title(st);
   }
-  const more = briefs.filter((b) => !b.private && b !== st).slice(0, 2);
+  const more = briefs.filter((b) => !b.private && b !== st && (cc === "co" || !(regionOf(b).co && !regionOf(b).us))).slice(0, 2);
   if (more.length) parts.push(`<ul style="margin:16px 0 0;padding-left:18px;font-size:14.5px;line-height:1.45">${more.map((b) => `<li style="margin:0 0 6px"><a href="${SITE}#briefing" style="color:${C.ink};text-decoration:none">${esc(title(b))}</a></li>`).join("")}</ul>`);
 
   // 5. The markets the reader follows.

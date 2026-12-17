@@ -1,6 +1,7 @@
 # Step 1 of the plan to get readers to pay: send the morning summary ONLY to the founder, to check it arrives.
 # It calls the digest function with ?mode=test, which sends one email to the DIGEST_TEST_TO secret in Supabase
-# and never touches the subscriber list. Without the DIGEST_SECRET GitHub secret it does nothing.
+# and never touches the subscriber list. The repository variable DIGEST_TEST_COUNTRY (co or us) picks the version;
+# unset, it is the email of an account with no country. Without the DIGEST_SECRET GitHub secret it does nothing.
 name: Morning summary test (founder only)
 on:
   schedule:
@@ -19,6 +20,6 @@ jobs:
           if [ "${{ vars.DIGEST_LIVE }}" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "Readers' summary is live: no separate test email."; exit 0; fi
           if [ -z "$DIGEST_SECRET" ]; then echo "DIGEST_SECRET is not set in GitHub secrets: nothing sent."; exit 0; fi
           code=$(curl -s -o out.json -w '%{http_code}' -X POST -H "x-digest-secret: $DIGEST_SECRET" \
-            "https://nfygddhczgwdurwuzjya.supabase.co/functions/v1/digest?mode=test")
+            "https://nfygddhczgwdurwuzjya.supabase.co/functions/v1/digest?mode=test&country=${{ vars.DIGEST_TEST_COUNTRY }}")
           cat out.json; echo
           test "$code" = "200"
