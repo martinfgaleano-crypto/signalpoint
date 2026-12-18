@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-18T11:30:17.356462+00:00",
+ "generatedAt": "2026-12-18T16:07:31.654400+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "3 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
-  "US Energy Information Administration": "1 (first date: Thu, 17 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-18 11:00:00)",
-  "Portafolio": "10 (first date: 2026-12-17T20:26:42-05:00)",
-  "La República": "60 (first date: Fri, 18 Dec 2026 05:46:21 +0000)",
-  "Bloomberg Línea": "23 (first date: Fri, 18 Dec 2026 08:00:00 +0000)",
-  "Bloomberg Línea (economía)": "37 (first date: Fri, 18 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "52 (first date: Fri, 18 Dec 2026 11:23:28 +0000)",
-  "El Colombiano (negocios)": "38 (first date: Fri, 18 Dec 2026 01:02:27 GMT)",
+  "US Energy Information Administration": "2 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-18 16:00:00)",
+  "Portafolio": "10 (first date: 2026-12-18T10:54:48-05:00)",
+  "La República": "60 (first date: Fri, 18 Dec 2026 16:02:59 +0000)",
+  "Bloomberg Línea": "24 (first date: Fri, 18 Dec 2026 14:46:27 +0000)",
+  "Bloomberg Línea (economía)": "35 (first date: Fri, 18 Dec 2026 13:54:53 +0000)",
+  "Semana (economía)": "51 (first date: Fri, 18 Dec 2026 15:14:22 +0000)",
+  "El Colombiano (negocios)": "39 (first date: Fri, 18 Dec 2026 15:56:42 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "2 (first date: Wed, 16 Dec 2026 09:30:24 -0500)",
+  "US Bureau of Economic Analysis": "1 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "3 (first date: Fri, 18 Dec 2026 08:50:00 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
-  "CNBC Economy": "8 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
-  "CNBC Finance": "9 (first date: Thu, 17 Dec 2026 14:30:01 GMT)",
-  "NPR Business": "8 (first date: Thu, 17 Dec 2026 17:09:22 -0500)",
-  "NPR Economy": "3 (first date: Wed, 16 Dec 2026 17:54:29 -0500)",
+  "CNBC Economy": "7 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
+  "CNBC Finance": "11 (first date: Fri, 18 Dec 2026 15:02:49 GMT)",
+  "NPR Business": "10 (first date: Fri, 18 Dec 2026 10:52:14 -0500)",
+  "NPR Economy": "4 (first date: Fri, 18 Dec 2026 07:00:00 -0500)",
   "PBS NewsHour (economy)": "9 (first date: Thu, 17 Dec 2026 17:27:14 -0500)",
-  "CBS MoneyWatch": "22 (first date: Thu, 17 Dec 2026 20:40:44 -0500)",
-  "The Guardian (US business)": "10 (first date: Thu, 17 Dec 2026 19:15:50 GMT)"
+  "CBS MoneyWatch": "22 (first date: Fri, 18 Dec 2026 10:34:24 -0500)",
+  "The Guardian (US business)": "11 (first date: Fri, 18 Dec 2026 11:00:05 GMT)"
  },
  "briefs": [
   {
@@ -618,27 +618,306 @@
      "¿Qué aliados compartirán la inversión y el riesgo?"
     ]
    }
+  },
+  {
+   "id": "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "title": "Fed's Williams says AI-driven demand is raising prices and will likely need somewhat higher interest rates",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+   },
+   "summary": "New York Fed President John Williams told CNBC that spending on artificial intelligence is creating demand that pushes up consumer and business prices. He said this likely means \"somewhat higher\" interest rates, without saying how much more. The Fed voted unanimously a little over a week ago to raise its benchmark rate by a quarter percentage point, the second increase since September. According to CME Group's FedWatch tool, markets see an 85% chance of another increase at the January meeting. The White House disagrees: Kevin Hassett said six-month inflation is 1.9%, while the full-year rate was 3.7% in November.",
+   "actors": [
+    {
+     "name": "Borrowers in the US",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Further Fed rate increases would tend to raise the cost of loans and credit cards."
+    },
+    {
+     "name": "Savers in the US",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher benchmark rates tend to raise what savings accounts and CDs pay."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Williams sees stronger demand needing higher rates, while the White House argues fading supply shocks allow cuts."
+    },
+    {
+     "name": "White House",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It believes supply shocks are waning and the Fed could cut rates, a view that differs from Williams' outlook."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide on rates at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Open Market Committee statement after the January meeting."
+    },
+    {
+     "text": "How will US consumer price inflation move in the coming monthly reports?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next consumer price index releases with the 3.7% full-year rate for November."
+    },
+    {
+     "text": "Will other Fed officials back Williams' view on AI-driven demand?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow public remarks by Fed policymakers, such as Goolsbee."
+    }
+   ],
+   "unknowns": [
+    "How much higher will rates need to go?",
+    "Will AI-related spending keep pushing prices up for years?",
+    "Will the White House pressure on the Fed change its decisions?"
+   ],
+   "tags": [
+    "Fed",
+    "Williams",
+    "inflation",
+    "interest rates",
+    "AI",
+    "Hassett"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its benchmark rate, loan and card rates tend to rise too.",
+      "why_es": "Cuando la Fed sube su tasa de referencia, las tasas de préstamos y tarjetas suelen subir."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher benchmark rates tend to lift what banks pay on CDs and savings.",
+      "why_es": "Tasas de referencia más altas suelen subir lo que pagan los bancos por CD y ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool demand, which slows price increases over time.",
+      "why_es": "Tasas más altas suelen enfriar la demanda, y eso frena el aumento de precios con el tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Williams, de la Fed, dice que la demanda por inteligencia artificial sube los precios y pediría tasas algo más altas",
+    "summary": "John Williams, presidente de la Fed de Nueva York, dijo a CNBC que el gasto en inteligencia artificial crea una demanda que empuja los precios de consumidores y empresas. Según él, esto probablemente exige tasas de interés «algo más altas», sin precisar cuánto más. Hace poco más de una semana la Fed votó por unanimidad subir su tasa de referencia en un cuarto de punto porcentual, el segundo aumento desde septiembre. Según la herramienta FedWatch del CME Group, los mercados ven una probabilidad de 85 % de otra subida en la reunión de enero. La Casa Blanca no está de acuerdo: Kevin Hassett dijo que la inflación de seis meses es 1,9 %, mientras que la anual fue 3,7 % en noviembre.",
+    "actors": [
+     {
+      "name": "Deudores en EE. UU.",
+      "reason": "Nuevas subidas de tasas de la Fed suelen encarecer los préstamos y las tarjetas de crédito."
+     },
+     {
+      "name": "Ahorradores en EE. UU.",
+      "reason": "Tasas de referencia más altas suelen aumentar lo que pagan las cuentas de ahorro y los CDT."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Williams ve que una demanda más fuerte exige tasas más altas, mientras la Casa Blanca sostiene que el fin de los choques de oferta permite bajarlas."
+     },
+     {
+      "name": "Casa Blanca",
+      "reason": "Cree que los choques de oferta se están debilitando y que la Fed podría bajar las tasas, una visión distinta a la de Williams."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas en su reunión de enero?",
+      "note": "Revisar el comunicado del Comité Federal de Mercado Abierto tras la reunión de enero."
+     },
+     {
+      "text": "¿Cómo se moverá la inflación al consumidor en EE. UU. en los próximos reportes mensuales?",
+      "note": "Comparar los próximos datos del índice de precios al consumidor con el 3,7 % anual de noviembre."
+     },
+     {
+      "text": "¿Otros funcionarios de la Fed respaldarán la visión de Williams sobre la demanda por IA?",
+      "note": "Seguir las declaraciones públicas de miembros de la Fed, como Goolsbee."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto más tendrán que subir las tasas?",
+     "¿El gasto en IA seguirá empujando los precios durante años?",
+     "¿La presión de la Casa Blanca cambiará las decisiones de la Fed?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "title": "Colombian dollar opens up 11 pesos at 3,469 pesos before BanRep rate decision",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-pendiente-de-tributaria-y-decision-de-tasas-del-banrep/"
+   },
+   "summary": "The dollar opened in Colombia at 3,469 pesos, 11 pesos more than the previous close. The day's low so far is 3,460 pesos and the average price is 3,464 pesos, 5 pesos above the official market rate reported by the Superintendencia Financiera. Valora Analitik says the tax reform debate in Congress and the Banco de la República decision on interest rates this afternoon weigh on the exchange rate. Local analysts weigh two scenarios: a new rate rise of 25 basis points (a quarter of a percentage point) or no change. Brent oil trades near US$87, almost 3% more than the day before.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar raises the cost in pesos of imported goods and dollar payments."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its rate decision this afternoon is one of the events the market is watching."
+    },
+    {
+     "name": "Colombian companies",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The tax reform in Congress would change the income tax rate on companies and add some new taxes."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide on interest rates this afternoon, its last decision of the year?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep statement after the board meeting."
+    },
+    {
+     "text": "How will the tax reform move through the plenary sessions of Congress?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow reports on articles approved in the plenary sessions."
+    },
+    {
+     "text": "Where will the dollar close today?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the official market rate from the Superintendencia Financiera."
+    }
+   ],
+   "unknowns": [
+    "What will the final tax rate on companies be?",
+    "Will BanRep raise rates or leave them unchanged?",
+    "Will the Brent rise last through the day?"
+   ],
+   "tags": [
+    "dollar",
+    "BanRep",
+    "tax reform",
+    "Brent",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "It rose at the open, which hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Subió en la apertura, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a BanRep rate rise tends to make loans and cards more expensive.",
+      "why_es": "Si pasa, una subida de tasas del BanRep suele encarecer los créditos y las tarjetas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia abre 11 pesos más alto, en 3.469 pesos, antes de la decisión del BanRep",
+    "summary": "El dólar abrió en Colombia en 3.469 pesos, 11 pesos más que el cierre anterior. El mínimo del día hasta ahora es 3.460 pesos y el precio promedio es 3.464 pesos, 5 pesos por encima de la tasa representativa del mercado que informa la Superintendencia Financiera. Según Valora Analitik, la discusión de la reforma tributaria en el Congreso y la decisión de tasas del Banco de la República esta tarde pesan sobre la tasa de cambio. Los analistas locales ven dos escenarios: un nuevo aumento de 25 puntos básicos (un cuarto de punto porcentual) o que las tasas no cambien. El Brent se cotiza cerca de US$87, casi 3 % más que el día anterior.",
+    "actors": [
+     {
+      "name": "Importadores colombianos y quienes pagan en dólares",
+      "reason": "Un dólar más alto encarece en pesos los bienes importados y los pagos en dólares."
+     },
+     {
+      "name": "Exportadores y quienes reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su decisión de tasas de esta tarde es uno de los hechos que sigue el mercado."
+     },
+     {
+      "name": "Empresas colombianas",
+      "reason": "La reforma tributaria en el Congreso cambiaría la tarifa de renta a empresas y traería algunos impuestos nuevos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el BanRep sobre las tasas de interés esta tarde, su última decisión del año?",
+      "note": "Revisar el comunicado del BanRep tras la junta."
+     },
+     {
+      "text": "¿Cómo avanzará la reforma tributaria en las plenarias del Congreso?",
+      "note": "Seguir los reportes sobre artículos aprobados en plenaria."
+     },
+     {
+      "text": "¿En cuánto cerrará hoy el dólar?",
+      "note": "Comparar con la tasa representativa del mercado de la Superintendencia Financiera."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál será la tarifa final de renta para las empresas?",
+     "¿El BanRep subirá las tasas o las dejará iguales?",
+     "¿La subida del Brent se sostendrá en el día?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 351,
-  "after_filter": 101,
+  "from_feeds": 358,
+  "after_filter": 94,
   "sample": [
-   "Nuevo informe alerta por golpe al empleo por aumento “no técnico” del salario mínimo en Co",
-   "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thre",
-   "Hoy, última reunión del año de la Junta Directiva del Banco de la República. ¿Cómo cerrará",
-   "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "Giro total en Ecopetrol: vuelve a priorizar el petróleo, alista <i>fracking </i>en 2027 y ",
-   "Producer Price Index: November 2026 (BLS data)",
-   "El precio que podría pagar el agro colombiano por el acuerdo de De la Espriella con Trump",
-   "Fired Apple employees set up worker-owned ‘Genius Bar’ service"
+   "New York Fed President Williams says AI-driven inflation likely will require higher intere",
+   "Dólar en Colombia arranca al alza pendiente de tributaria y decisión de tasas del BanRep",
+   "Sobretasa de renta para empresas dependerá del crecimiento del PIB, así aprobó el Senado",
+   "Airbnb tendría plazo para pagar impuesto al consumo, pero clínicas no logran alivio en par",
+   "Este es el salario mínimo integral 2027 con el aumento del salario mínimo en Colombia",
+   "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+   "Dólar en Colmbia inicia cerca de los $3.450 a punto de conocer importante decisión del Ban",
+   "Producer Price Index: November 2026 (BLS data)"
   ],
   "dropped": {
-   "seen": 18,
+   "seen": 22,
    "skip": 7,
-   "no_topic": 200,
-   "duplicate": 2
+   "no_topic": 208,
+   "duplicate": 4
   },
   "raw_sample": [
    [
@@ -674,17 +953,29 @@
   ]
  },
  "this_run": [
-  "Valora Analitik | Nuevo informe alerta por golpe al empleo por aumento “no técnico” del salario mínimo en Co",
-  "Federal Reserve | Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thre",
-  "Semana (economía) | Hoy, última reunión del año de la Junta Directiva del Banco de la República. ¿Cómo cerrará",
-  "CNBC Economy | Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-  "El Colombiano (negocios) | Giro total en Ecopetrol: vuelve a priorizar el petróleo, alista <i>fracking </i>en 2027 y "
+  "CNBC Finance | New York Fed President Williams says AI-driven inflation likely will require higher intere",
+  "Valora Analitik | Dólar en Colombia arranca al alza pendiente de tributaria y decisión de tasas del BanRep",
+  "La República | Sobretasa de renta para empresas dependerá del crecimiento del PIB, así aprobó el Senado",
+  "Portafolio | Airbnb tendría plazo para pagar impuesto al consumo, pero clínicas no logran alivio en par",
+  "Bloomberg Línea (economía) | Este es el salario mínimo integral 2027 con el aumento del salario mínimo en Colombia"
  ],
  "duplicates_skipped": [
   {
-   "title": "Pensionados que apoyaron alza del 10,1 % en salario mínimo 2027 para que saliera por acuerdo, presentaron pliego de peticiones",
-   "url": "https://www.semana.com/economia/macroeconomia/articulo/pensionados-que-apoyaron-alza-del-101-en-salario-minimo-2027-para-que-saliera-por-acuerdo-presentaron-pliego-de-peticiones/202655/",
-   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "title": "Senado aprueba cambios tributarios para empresas: sobretasa de renta dependerá del crecimiento del PIB",
+   "url": "https://www.valoraanalitik.com/senado-aprueba-cambios-tributarios-para-empresas-sobretasa-de-renta-dependera-del-crecimiento-del-pib/",
+   "duplicate_of": "https://www.larepublica.co/economia/sobretasa-de-renta-para-empresas-dependera-del-crecimiento-del-pib-asi-aprobo-el-senado-4549723",
+   "why": "same indicator and period (gdp same day)"
+  },
+  {
+   "title": "Tasas de interés se mantendrán inalteradas en 12,25% en la última junta del año del Emisor",
+   "url": "https://www.larepublica.co/economia/tasas-de-interes-se-mantendran-inalteradas-en-12-25-en-la-ultima-junta-del-ano-4549725",
+   "duplicate_of": "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "La economía colombiana pierde fuerza: apenas creció 0,59 % en octubre y sigue la desaceleración",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/la-economia-colombiana-pierde-fuerza-apenas-crecio-059-en-octubre-y-sigue-la-desaceleracion/202622/",
+   "duplicate_of": "En octubre la actividad económica del país creció levemente 0,59%",
    "why": "same distinctive figure"
   },
   {
@@ -823,6 +1114,83 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-18T11:32:42.245209+00:00"
+  },
+  {
+   "id": "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "title": "Fed's Williams says AI-driven demand is raising prices and will likely need somewhat higher interest rates",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The source already says Goolsbee expressed similar views in a CNBC interview on Thursday. The watch item asking whether other Fed officials will back Williams could state that Goolsbee already has.",
+     "The summary leaves out that Williams himself expects inflation to cool in the years ahead. Adding this would give a more balanced picture.",
+     "'Six-month inflation is 1.9%' could say it is the six-month rate derived from the consumer price index, to help non-expert readers.",
+     "'CDs' (certificates of deposit) is not explained in the English text. The Spanish uses the Colombian term 'CDT' for a US product, and the meaning label adds 'en EE. UU.' only in Spanish.",
+     "The unknown about 'White House pressure' is a characterization. The source reports the White House view and Hassett's remarks but does not use the word pressure."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "Actor 'White House' is given an 'adverse' impact, but the source shows no effect on the White House. It only reports that the White House disagrees with Williams. A disagreement over views is a position, not an impact. As written, the impact is asserted without support.",
+      "Actor 'Federal Reserve' is given a 'mixed' impact, but the source describes no favorable or adverse effect on the Fed. The reason given only restates the policy debate, so the impact is asserted without support."
+     ],
+     "minor": [
+      "The watch item 'Will other Fed officials back Williams' view' names Goolsbee as someone to follow. The source says Goolsbee already expressed similar views, so the note could say so. This would avoid implying his position is still unknown.",
+      "Kevin Hassett is mentioned without his role (National Economic Council Director). Adding it would help readers.",
+      "The summary could briefly note that Williams also expects inflation to cool in the years ahead. This would give fuller context."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-18T16:09:03.156414+00:00"
+  },
+  {
+   "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "title": "Colombian dollar opens up 11 pesos at 3,469 pesos before BanRep rate decision",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-pendiente-de-tributaria-y-decision-de-tasas-del-banrep/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English title says 'Colombian dollar', which is loose wording. 'Dollar in Colombia opens up 11 pesos...' matches the source and the Spanish title better.",
+     "The category 'Macro data' fits loosely. The story is mainly about the exchange rate, so a currency or markets category might suit it better.",
+     "The loan-rate move shows dir 1 although the source gives a no-change scenario too. The explanation is properly conditional ('If it happens... tends to'), so it is acceptable, but a reader may read the arrow as expected."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 5,
+     "issues": [],
+     "minor": [
+      "Category 'Macro data' could be 'Currency/FX', since the story is mainly about the peso-dollar exchange rate.",
+      "Title phrase 'Colombian dollar' is a loose rendering of 'dólar en Colombia'. 'Dollar in Colombia' would be clearer.",
+      "The Brent price could say 'per barrel' to help readers with no finance training. The source also omits the unit.",
+      "'BanRep' appears in the title without expansion. The summary does spell out Banco de la República."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "publishedAt": "2026-12-18T16:09:03.167319+00:00"
   }
  ],
  "lifecycle": {
@@ -831,10 +1199,12 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-18T11:32:43.486068+00:00",
+  "checkedAt": "2026-12-18T16:09:04.302359+00:00",
   "stories": 40,
-  "with_analysis": 16,
+  "with_analysis": 15,
   "missing": [
+   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
    "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
    "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
    "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
@@ -857,8 +1227,7 @@
    "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
    "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
    "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
-   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
-   "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-"
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w"
   ],
   "removed": [],
   "supabase_checked": true
@@ -866,8 +1235,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 6
+   "draft": 4,
+   "review": 4
   },
   "limits": {
    "draft": 30,
@@ -875,25 +1244,27 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 1,
+  "fixes": 2,
   "tokens": {
    "draft": {
-    "in": 33019,
-    "out": 11145
+    "in": 19700,
+    "out": 8458
    },
    "review": {
-    "in": 29298,
-    "out": 6806
+    "in": 15208,
+    "out": 4214
    }
   },
   "money": {
-   "run_usd": 0.4308,
-   "today_usd": 0.4308,
+   "run_usd": 0.2691,
+   "today_usd": 0.6999,
    "allow_today_usd": 1.2499,
-   "run_limit_usd": 0.625,
-   "month_usd": 5.4318,
+   "run_limit_usd": 0.8404,
+   "month_usd": 5.7009,
    "month_cap_usd": 20.0
   },
-  "hit": []
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 4/30, review 4/30, US$0.70 of US$0.84 this run)"
+  ]
  }
 }

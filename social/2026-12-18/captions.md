@@ -56,3 +56,61 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-18-ani
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso-es.png
+
+El dólar en Colombia abre 11 pesos más alto, en 3.469 pesos, antes de la decisión del BanRep
+
+El dólar abrió en Colombia en 3.469 pesos, 11 pesos más que el cierre anterior.
+
+Qué significa para ti:
+↑ El dólar en pesos (depende de tu caso)
+↑ Tasas de créditos y tarjetas (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso-en.png
+
+Colombian dollar opens up 11 pesos at 3,469 pesos before BanRep rate decision
+
+The dollar opened in Colombia at 3,469 pesos, 11 pesos more than the previous close.
+
+What it means for you:
+↑ The dollar in pesos (depends on your case)
+↑ Loan and card rates (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising--es.png
+
+Williams, de la Fed, dice que la demanda por inteligencia artificial sube los precios y pediría tasas algo más altas
+
+John Williams, presidente de la Fed de Nueva York, dijo a CNBC que el gasto en inteligencia artificial crea una demanda que empuja los precios de consumidores y empresas.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga un CD en EE. UU. (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising--en.png
+
+Fed's Williams says AI-driven demand is raising prices and will likely need somewhat higher interest rates
+
+New York Fed President John Williams told CNBC that spending on artificial intelligence is creating demand that pushes up consumer and business prices.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CD pays (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-/?de=ig
+
+Not investment advice. #markets #investing #economy
+

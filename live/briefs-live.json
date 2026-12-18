@@ -1,6 +1,285 @@
 {
  "briefs": [
   {
+   "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "title": "Colombian dollar opens up 11 pesos at 3,469 pesos before BanRep rate decision",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-pendiente-de-tributaria-y-decision-de-tasas-del-banrep/"
+   },
+   "summary": "The dollar opened in Colombia at 3,469 pesos, 11 pesos more than the previous close. The day's low so far is 3,460 pesos and the average price is 3,464 pesos, 5 pesos above the official market rate reported by the Superintendencia Financiera. Valora Analitik says the tax reform debate in Congress and the Banco de la República decision on interest rates this afternoon weigh on the exchange rate. Local analysts weigh two scenarios: a new rate rise of 25 basis points (a quarter of a percentage point) or no change. Brent oil trades near US$87, almost 3% more than the day before.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar raises the cost in pesos of imported goods and dollar payments."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its rate decision this afternoon is one of the events the market is watching."
+    },
+    {
+     "name": "Colombian companies",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The tax reform in Congress would change the income tax rate on companies and add some new taxes."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide on interest rates this afternoon, its last decision of the year?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep statement after the board meeting."
+    },
+    {
+     "text": "How will the tax reform move through the plenary sessions of Congress?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow reports on articles approved in the plenary sessions."
+    },
+    {
+     "text": "Where will the dollar close today?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the official market rate from the Superintendencia Financiera."
+    }
+   ],
+   "unknowns": [
+    "What will the final tax rate on companies be?",
+    "Will BanRep raise rates or leave them unchanged?",
+    "Will the Brent rise last through the day?"
+   ],
+   "tags": [
+    "dollar",
+    "BanRep",
+    "tax reform",
+    "Brent",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "It rose at the open, which hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Subió en la apertura, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a BanRep rate rise tends to make loans and cards more expensive.",
+      "why_es": "Si pasa, una subida de tasas del BanRep suele encarecer los créditos y las tarjetas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia abre 11 pesos más alto, en 3.469 pesos, antes de la decisión del BanRep",
+    "summary": "El dólar abrió en Colombia en 3.469 pesos, 11 pesos más que el cierre anterior. El mínimo del día hasta ahora es 3.460 pesos y el precio promedio es 3.464 pesos, 5 pesos por encima de la tasa representativa del mercado que informa la Superintendencia Financiera. Según Valora Analitik, la discusión de la reforma tributaria en el Congreso y la decisión de tasas del Banco de la República esta tarde pesan sobre la tasa de cambio. Los analistas locales ven dos escenarios: un nuevo aumento de 25 puntos básicos (un cuarto de punto porcentual) o que las tasas no cambien. El Brent se cotiza cerca de US$87, casi 3 % más que el día anterior.",
+    "actors": [
+     {
+      "name": "Importadores colombianos y quienes pagan en dólares",
+      "reason": "Un dólar más alto encarece en pesos los bienes importados y los pagos en dólares."
+     },
+     {
+      "name": "Exportadores y quienes reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su decisión de tasas de esta tarde es uno de los hechos que sigue el mercado."
+     },
+     {
+      "name": "Empresas colombianas",
+      "reason": "La reforma tributaria en el Congreso cambiaría la tarifa de renta a empresas y traería algunos impuestos nuevos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el BanRep sobre las tasas de interés esta tarde, su última decisión del año?",
+      "note": "Revisar el comunicado del BanRep tras la junta."
+     },
+     {
+      "text": "¿Cómo avanzará la reforma tributaria en las plenarias del Congreso?",
+      "note": "Seguir los reportes sobre artículos aprobados en plenaria."
+     },
+     {
+      "text": "¿En cuánto cerrará hoy el dólar?",
+      "note": "Comparar con la tasa representativa del mercado de la Superintendencia Financiera."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál será la tarifa final de renta para las empresas?",
+     "¿El BanRep subirá las tasas o las dejará iguales?",
+     "¿La subida del Brent se sostendrá en el día?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "title": "Fed's Williams says AI-driven demand is raising prices and will likely need somewhat higher interest rates",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+   },
+   "summary": "New York Fed President John Williams told CNBC that spending on artificial intelligence is creating demand that pushes up consumer and business prices. He said this likely means \"somewhat higher\" interest rates, without saying how much more. The Fed voted unanimously a little over a week ago to raise its benchmark rate by a quarter percentage point, the second increase since September. According to CME Group's FedWatch tool, markets see an 85% chance of another increase at the January meeting. The White House disagrees: Kevin Hassett said six-month inflation is 1.9%, while the full-year rate was 3.7% in November.",
+   "actors": [
+    {
+     "name": "Borrowers in the US",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Further Fed rate increases would tend to raise the cost of loans and credit cards."
+    },
+    {
+     "name": "Savers in the US",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher benchmark rates tend to raise what savings accounts and CDs pay."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Williams sees stronger demand needing higher rates, while the White House argues fading supply shocks allow cuts."
+    },
+    {
+     "name": "White House",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It believes supply shocks are waning and the Fed could cut rates, a view that differs from Williams' outlook."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide on rates at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Open Market Committee statement after the January meeting."
+    },
+    {
+     "text": "How will US consumer price inflation move in the coming monthly reports?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next consumer price index releases with the 3.7% full-year rate for November."
+    },
+    {
+     "text": "Will other Fed officials back Williams' view on AI-driven demand?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow public remarks by Fed policymakers, such as Goolsbee."
+    }
+   ],
+   "unknowns": [
+    "How much higher will rates need to go?",
+    "Will AI-related spending keep pushing prices up for years?",
+    "Will the White House pressure on the Fed change its decisions?"
+   ],
+   "tags": [
+    "Fed",
+    "Williams",
+    "inflation",
+    "interest rates",
+    "AI",
+    "Hassett"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its benchmark rate, loan and card rates tend to rise too.",
+      "why_es": "Cuando la Fed sube su tasa de referencia, las tasas de préstamos y tarjetas suelen subir."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher benchmark rates tend to lift what banks pay on CDs and savings.",
+      "why_es": "Tasas de referencia más altas suelen subir lo que pagan los bancos por CD y ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool demand, which slows price increases over time.",
+      "why_es": "Tasas más altas suelen enfriar la demanda, y eso frena el aumento de precios con el tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Williams, de la Fed, dice que la demanda por inteligencia artificial sube los precios y pediría tasas algo más altas",
+    "summary": "John Williams, presidente de la Fed de Nueva York, dijo a CNBC que el gasto en inteligencia artificial crea una demanda que empuja los precios de consumidores y empresas. Según él, esto probablemente exige tasas de interés «algo más altas», sin precisar cuánto más. Hace poco más de una semana la Fed votó por unanimidad subir su tasa de referencia en un cuarto de punto porcentual, el segundo aumento desde septiembre. Según la herramienta FedWatch del CME Group, los mercados ven una probabilidad de 85 % de otra subida en la reunión de enero. La Casa Blanca no está de acuerdo: Kevin Hassett dijo que la inflación de seis meses es 1,9 %, mientras que la anual fue 3,7 % en noviembre.",
+    "actors": [
+     {
+      "name": "Deudores en EE. UU.",
+      "reason": "Nuevas subidas de tasas de la Fed suelen encarecer los préstamos y las tarjetas de crédito."
+     },
+     {
+      "name": "Ahorradores en EE. UU.",
+      "reason": "Tasas de referencia más altas suelen aumentar lo que pagan las cuentas de ahorro y los CDT."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "Williams ve que una demanda más fuerte exige tasas más altas, mientras la Casa Blanca sostiene que el fin de los choques de oferta permite bajarlas."
+     },
+     {
+      "name": "Casa Blanca",
+      "reason": "Cree que los choques de oferta se están debilitando y que la Fed podría bajar las tasas, una visión distinta a la de Williams."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas en su reunión de enero?",
+      "note": "Revisar el comunicado del Comité Federal de Mercado Abierto tras la reunión de enero."
+     },
+     {
+      "text": "¿Cómo se moverá la inflación al consumidor en EE. UU. en los próximos reportes mensuales?",
+      "note": "Comparar los próximos datos del índice de precios al consumidor con el 3,7 % anual de noviembre."
+     },
+     {
+      "text": "¿Otros funcionarios de la Fed respaldarán la visión de Williams sobre la demanda por IA?",
+      "note": "Seguir las declaraciones públicas de miembros de la Fed, como Goolsbee."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto más tendrán que subir las tasas?",
+     "¿El gasto en IA seguirá empujando los precios durante años?",
+     "¿La presión de la Casa Blanca cambiará las decisiones de la Fed?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
    "title": "Ecopetrol plans first fracking well in Colombia in late 2027 and entry into Venezuela",
    "category": "Corporate",
@@ -4832,229 +5111,9 @@
      "¿Se irán disipando en 2027 los efectos del clima sobre los cultivos?"
     ]
    }
-  },
-  {
-   "id": "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-",
-   "title": "Trump urges the Fed to cut interest rates as it is expected to raise them",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-12-08",
-   "evidence": "B",
-   "source": {
-    "name": "CBS MoneyWatch",
-    "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/"
-   },
-   "summary": "President Trump wrote on Dec. 8 that the United States should pay the lowest interest rate of any country in the world. His aide Natalie Harp also emailed members of the Fed's Board of Governors to ask for cuts. The Fed is widely expected to raise its main rate by 0.25 percentage points on Wednesday, to a range of 4% to 4.25%. US inflation has risen from a 2.4% annual pace in January to 3.7% in September, and the Fed's goal is 2%.",
-   "actors": [
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It faces public pressure to cut rates while it is expected to raise them to slow inflation."
-    },
-    {
-     "name": "Trump administration",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "A rate hike would go against the president's demand for lower borrowing costs."
-    },
-    {
-     "name": "US borrowers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "A rate hike tends to make loans and credit more expensive."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the Fed raises its main rate by 0.25 percentage points to a range of 4% to 4.25%",
-     "due": "2026-12-09",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's announcement after its meeting on Wednesday."
-    },
-    {
-     "text": "Whether the Fed signals another rate hike in early 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Read the Fed's statement and economists' comments after the decision."
-    },
-    {
-     "text": "Whether the White House or Trump respond publicly to the decision",
-     "due": "2026-12-10",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Trump's posts and White House statements."
-    }
-   ],
-   "unknowns": [
-    "Did any Fed governor reply to the emails sent by Trump's aide?",
-    "Will the Fed vote be unanimous?",
-    "How much will inflation have to fall before the Fed stops raising rates?"
-   ],
-   "tags": [
-    "Fed",
-    "Trump",
-    "interest rates",
-    "inflation",
-    "US"
-   ],
-   "es": {
-    "title": "Trump pide a la Fed bajar las tasas de interés, pero se espera que las suba este miércoles",
-    "summary": "El presidente Trump escribió el 8 de diciembre que Estados Unidos debería pagar la tasa de interés más baja del mundo. Su asesora Natalie Harp también envió correos a miembros de la Junta de Gobernadores de la Fed para pedir recortes. Se espera de forma generalizada que la Fed suba su tasa principal en 0,25 puntos porcentuales este miércoles, a un rango de 4 % a 4,25 %. La inflación en Estados Unidos pasó de un ritmo anual de 2,4 % en enero a 3,7 % en septiembre, y la meta de la Fed es 2 %.",
-    "actors": [
-     {
-      "name": "Reserva Federal",
-      "reason": "Recibe presión pública para bajar las tasas cuando se espera que las suba para frenar la inflación."
-     },
-     {
-      "name": "Gobierno de Trump",
-      "reason": "Una subida de tasas iría en contra de lo que pide el presidente, que es un crédito más barato."
-     },
-     {
-      "name": "Personas y empresas con deudas en Estados Unidos",
-      "reason": "Una subida de tasas suele encarecer los préstamos y el crédito."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si la Fed sube su tasa principal en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %",
-      "note": "Revisar el anuncio de la Fed después de su reunión del miércoles."
-     },
-     {
-      "text": "Si la Fed anuncia otra subida de tasas a comienzos de 2027",
-      "note": "Leer el comunicado de la Fed y los comentarios de economistas tras la decisión."
-     },
-     {
-      "text": "Si la Casa Blanca o Trump responden públicamente a la decisión",
-      "note": "Revisar las publicaciones de Trump y los comunicados de la Casa Blanca."
-     }
-    ],
-    "unknowns": [
-     "¿Respondió algún gobernador de la Fed a los correos de la asesora de Trump?",
-     "¿La votación de la Fed será unánime?",
-     "¿Cuánto tendrá que bajar la inflación para que la Fed deje de subir las tasas?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem",
-   "title": "Colombia's minimum wage talks resume after November inflation of 6.62%",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-09",
-   "evidence": "B",
-   "source": {
-    "name": "Portafolio",
-    "url": "https://www.portafolio.co/economia/gobierno/en-vivo-gobierno-empresarios-y-sindicatos-buscan-definir-salario-minimo-2027-tras-conocerse-el-dato-de-inflacion-507953"
-   },
-   "summary": "The government, business groups and unions held a new session on 9 December to set the 2027 minimum wage raise. Annual inflation in November 2026 was 6.62%, according to the official figure, and it is one of the references for the talks. The head of the CUT union federation, Nelson Javier Alarcón, said the 38.5% raise figure does not reflect his organization's position. He said the raise 'must be double digits' but did not give an exact percentage. The first legal deadline to reach an agreement is 15 December.",
-   "actors": [
-    {
-     "name": "Minimum wage earners",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The size of the 2027 raise is still open and will set their pay for next year."
-    },
-    {
-     "name": "Employers",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "A larger raise would raise payroll costs, but no business proposal is in the source."
-    },
-    {
-     "name": "CUT union federation",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It asks for a double-digit raise but has not named a figure."
-    },
-    {
-     "name": "Colombian government",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It takes part in the negotiating table and has not given a figure in the source."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Government, employers and unions present their proposed raise percentages",
-     "due": "2026-12-10",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Portafolio and official statements on the 10 December session."
-    },
-    {
-     "text": "Parties reach an agreement before the first legal deadline",
-     "due": "2026-12-15",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check whether an agreed percentage is announced by 15 December."
-    },
-    {
-     "text": "CUT states the exact raise it supports",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Look for statements by Nelson Javier Alarcón."
-    }
-   ],
-   "unknowns": [
-    "What exact raise will each side propose?",
-    "Where does the 38.5% figure come from?",
-    "What happens if no agreement is reached by 15 December?"
-   ],
-   "tags": [
-    "minimum wage",
-    "Colombia",
-    "inflation",
-    "CUT",
-    "labor"
-   ],
-   "es": {
-    "title": "En Colombia se reanuda la negociación del salario mínimo tras inflación de 6,62 % en noviembre",
-    "summary": "El Gobierno, los empresarios y los sindicatos tuvieron una nueva sesión el 9 de diciembre para definir el aumento del salario mínimo de 2027. La inflación anual de noviembre de 2026 fue de 6,62 %, según el dato oficial, y es una de las referencias de la discusión. El presidente de la CUT, Nelson Javier Alarcón, dijo que la cifra de 38,5 % no representa la posición de su central. Afirmó que el aumento «debe ser dos dígitos», pero no dio un porcentaje exacto. El primer plazo legal para llegar a un acuerdo vence el 15 de diciembre.",
-    "actors": [
-     {
-      "name": "Trabajadores que ganan el salario mínimo",
-      "reason": "El tamaño del aumento de 2027 sigue abierto y definirá su pago del próximo año."
-     },
-     {
-      "name": "Empresarios",
-      "reason": "Un aumento mayor subiría el costo de la nómina, pero la fuente no trae propuestas del sector."
-     },
-     {
-      "name": "Central Unitaria de Trabajadores (CUT)",
-      "reason": "Pide un aumento de dos dígitos, pero no ha dado una cifra."
-     },
-     {
-      "name": "Gobierno colombiano",
-      "reason": "Participa en la mesa de concertación y la fuente no trae una cifra suya."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Gobierno, empresarios y sindicatos presentan los porcentajes de aumento que proponen",
-      "note": "Revisar Portafolio y comunicados oficiales de la sesión del 10 de diciembre."
-     },
-     {
-      "text": "Las partes llegan a un acuerdo antes del primer plazo legal",
-      "note": "Verificar si se anuncia un porcentaje acordado hasta el 15 de diciembre."
-     },
-     {
-      "text": "La CUT dice el porcentaje exacto que respalda",
-      "note": "Buscar declaraciones de Nelson Javier Alarcón."
-     }
-    ],
-    "unknowns": [
-     "¿Qué aumento exacto propondrá cada parte?",
-     "¿De dónde sale la cifra de 38,5 %?",
-     "¿Qué pasa si no hay acuerdo el 15 de diciembre?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-18T11:32:43.891154+00:00",
+ "updatedAt": "2026-12-18T16:09:04.799588+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5074,30 +5133,6 @@
   "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab"
  ],
  "insights": {
-  "2026-12-09-colombia-s-minimum-wage-talks-resume-after-novem": {
-   "tease": "Talks on the 2027 minimum wage are moving again. November inflation came in at 6.62%, and it is one of the numbers on the table. The CUT says a 38.5% raise is not its position, yet it wants a double-digit raise. No side has named a firm figure in the source, so the raise is still open.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the sides share proposals on 10 December and the meetings from 11 to 14 December find middle ground, a deal by 15 December becomes more likely. If unions hold to double digits while employers offer much less, talks tend to run past the first legal deadline. The source does not say what happens then."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [],
-   "checked": 18,
-   "es": {
-    "tease": "La negociación del salario mínimo de 2027 sigue en marcha. La inflación de noviembre fue de 6,62 %, y es una de las cifras sobre la mesa. La CUT dice que el 38,5 % no es su posición, pero quiere un aumento de dos dígitos. Ninguna parte ha dado una cifra firme en la fuente, así que el aumento sigue abierto.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si las partes presentan propuestas el 10 de diciembre y las reuniones del 11 al 14 de diciembre encuentran puntos de acuerdo, un pacto antes del 15 de diciembre se vuelve más probable. Si los sindicatos mantienen los dos dígitos y los empresarios ofrecen mucho menos, la discusión tiende a pasar del primer plazo legal. La fuente no dice qué ocurre entonces."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-": {
    "tease": "Banco de Bogotá expects unemployment in the 13 main cities to average 9.4% in 2027. That is 0.6 percentage points above the 8.8% it sees for the end of 2026. The bank points to weak growth and less government hiring. October's 8.9% may also look better than it is, because many people left the labor force.",
    "first": {
