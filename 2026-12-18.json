@@ -1,0 +1,899 @@
+{
+ "generatedAt": "2026-12-18T11:30:17.356462+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "3 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Thu, 17 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-18 11:00:00)",
+  "Portafolio": "10 (first date: 2026-12-17T20:26:42-05:00)",
+  "La República": "60 (first date: Fri, 18 Dec 2026 05:46:21 +0000)",
+  "Bloomberg Línea": "23 (first date: Fri, 18 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "37 (first date: Fri, 18 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "52 (first date: Fri, 18 Dec 2026 11:23:28 +0000)",
+  "El Colombiano (negocios)": "38 (first date: Fri, 18 Dec 2026 01:02:27 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Thu, 10 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Wed, 16 Dec 2026 09:30:24 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "8 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
+  "CNBC Finance": "9 (first date: Thu, 17 Dec 2026 14:30:01 GMT)",
+  "NPR Business": "8 (first date: Thu, 17 Dec 2026 17:09:22 -0500)",
+  "NPR Economy": "3 (first date: Wed, 16 Dec 2026 17:54:29 -0500)",
+  "PBS NewsHour (economy)": "9 (first date: Thu, 17 Dec 2026 17:27:14 -0500)",
+  "CBS MoneyWatch": "22 (first date: Thu, 17 Dec 2026 20:40:44 -0500)",
+  "The Guardian (US business)": "10 (first date: Thu, 17 Dec 2026 19:15:50 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "title": "ANIF says Colombia's 2027 minimum wage rise is above what inflation and productivity justify",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/nuevo-informe-alerta-por-golpe-al-empleo-por-aumento-no-tecnico-del-salario-minimo-en-colombia-para-2027/"
+   },
+   "summary": "According to a report by ANIF, a business research group, the minimum wage rise agreed on December 15 is 3.33 percentage points above the sum of inflation and productivity growth (6.77 %). ANIF says the gap was above 17 points in 2026, so the 2027 deal slows the pace but does not make up for past excess. In the first nine months of 2026, the share of employees earning more than the minimum fell from 37.3 % to 34.7 %. ANIF expects the economy to grow only 1.6 % next year and warns that costlier formal jobs could slow hiring and push more people into informal work.",
+   "actors": [
+    {
+     "name": "Micro and small businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ANIF says they have less financial strength to absorb higher formal labor costs, which could slow hiring."
+    },
+    {
+     "name": "Workers paid the minimum wage",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Their pay rises, but ANIF warns of fewer formal jobs and more informality."
+    },
+    {
+     "name": "Workers in construction, farming, real estate and food services",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ANIF notes more workers in these sectors earn below the minimum, which it links to low-skill, labor-intensive jobs."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Share of employees earning below the minimum wage in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE household survey data on wages and informality."
+    },
+    {
+     "text": "Growth of the Colombian economy in 2027 compared with ANIF's 1.6 % estimate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE GDP releases with ANIF's estimate."
+    },
+    {
+     "text": "Formal job creation among micro and small businesses",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE employment reports by company size and formality."
+    }
+   ],
+   "unknowns": [
+    "How many formal jobs will actually be lost, if any?",
+    "Will inflation come in below or above the level used for the wage deal?",
+    "How large will the fiscal cost be for pensions and payrolls?"
+   ],
+   "tags": [
+    "salario mínimo",
+    "ANIF",
+    "empleo",
+    "informalidad",
+    "Colombia",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos salariales",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, a wage floor above inflation and productivity tends to slow formal hiring, especially in small firms.",
+      "why_es": "Si pasa, un salario mínimo por encima de la inflación y la productividad suele frenar la contratación formal, sobre todo en empresas pequeñas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, higher labor costs tend to be passed on to some prices.",
+      "why_es": "Si pasa, los mayores costos laborales suelen trasladarse a algunos precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "ANIF: el alza del salario mínimo de 2027 en Colombia supera lo que justifican inflación y productividad",
+    "summary": "Según un informe de ANIF, el aumento del salario mínimo pactado el 15 de diciembre queda 3,33 puntos porcentuales por encima de la suma de inflación y productividad (6,77 %). ANIF dice que en 2026 la brecha superó los 17 puntos, así que el acuerdo de 2027 modera el ritmo pero no compensa el exceso pasado. En los primeros nueve meses de 2026, la proporción de asalariados que ganan más del mínimo cayó de 37,3 % a 34,7 %. ANIF espera que la economía crezca solo 1,6 % el próximo año y advierte que un empleo formal más caro podría frenar la contratación y llevar a más gente a la informalidad.",
+    "actors": [
+     {
+      "name": "Micro y pequeñas empresas",
+      "reason": "ANIF dice que tienen menos músculo financiero para asumir mayores costos laborales formales, lo que podría frenar la contratación."
+     },
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "Su pago sube, pero ANIF advierte menos empleo formal y más informalidad."
+     },
+     {
+      "name": "Trabajadores de construcción, agricultura, inmobiliarias y comida",
+      "reason": "ANIF nota que en estos sectores más ocupados ganan menos del mínimo, y los vincula con empleos de baja calificación y mucha mano de obra."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Proporción de asalariados que ganan menos del mínimo en 2027",
+      "note": "Revisar los datos de la encuesta de hogares del DANE sobre salarios e informalidad."
+     },
+     {
+      "text": "Crecimiento de la economía colombiana en 2027 frente al 1,6 % que estima ANIF",
+      "note": "Comparar las cifras de PIB del DANE con la estimación de ANIF."
+     },
+     {
+      "text": "Creación de empleo formal en micro y pequeñas empresas",
+      "note": "Revisar los informes de empleo del DANE por tamaño de empresa y formalidad."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántos empleos formales se perderán realmente, si es que se pierden?",
+     "¿La inflación quedará por debajo o por encima de la usada en el acuerdo salarial?",
+     "¿Qué tan grande será el costo fiscal en pensiones y nómina?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-fed-proposes-updating-more-than-20-dollar-limits",
+   "title": "Fed proposes updating more than 20 dollar limits in bank rules to match the size of the economy",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-17",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+   },
+   "summary": "The Federal Reserve Board asked for public comment on a proposal to update more than 20 fixed-dollar thresholds in its banking rules. These thresholds decide which requirements apply to which banks. The proposal would keep them in proportion to U.S. economic activity and adjust them automatically every five years. Vice Chair for Supervision Michelle W. Bowman said small and regional banks have become subject to requirements designed for larger banks. Comments are due 60 days after the proposal is published in the Federal Register.",
+   "actors": [
+    {
+     "name": "Small and regional banks",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Bowman said they have come under rules designed for larger banks, and updated thresholds would restore the intended scope of those rules."
+    },
+    {
+     "name": "Larger banks",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source does not say how the new thresholds would change requirements for them."
+    },
+    {
+     "name": "Federal Reserve Board",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It would gain an automatic update every five years, but it is still collecting comments and Governor Barr issued a separate statement."
+    }
+   ],
+   "watch": [
+    {
+     "text": "When will the proposal be published in the Federal Register, starting the 60-day comment period?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Register and the Fed press release page."
+    },
+    {
+     "text": "What will the Board decide on a final rule after comments close?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for a Fed announcement of a final rule and the new threshold amounts."
+    }
+   ],
+   "unknowns": [
+    "What new dollar amounts the thresholds would have.",
+    "Which banks would move into or out of stricter requirements.",
+    "What Governor Barr's statement says about the proposal."
+   ],
+   "tags": [
+    "Fed",
+    "bank regulation",
+    "thresholds",
+    "Bowman",
+    "community banks"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "La Fed propone actualizar más de 20 límites en dólares de sus reglas bancarias según el tamaño de la economía",
+    "summary": "La Junta de la Reserva Federal pidió comentarios del público sobre una propuesta para actualizar más de 20 umbrales fijos en dólares de sus reglas bancarias. Esos umbrales definen qué requisitos se aplican a cada banco. La propuesta los mantendría en proporción con la actividad económica de EE. UU. y los ajustaría automáticamente cada cinco años. La vicepresidenta de Supervisión, Michelle W. Bowman, dijo que los bancos pequeños y regionales han quedado sujetos a requisitos pensados para bancos más grandes. Los comentarios vencen 60 días después de que la propuesta se publique en el Registro Federal.",
+    "actors": [
+     {
+      "name": "Bancos pequeños y regionales",
+      "reason": "Bowman dijo que han quedado bajo reglas pensadas para bancos más grandes, y los umbrales actualizados restablecerían el alcance previsto."
+     },
+     {
+      "name": "Bancos más grandes",
+      "reason": "La fuente no dice cómo cambiarían sus requisitos con los nuevos umbrales."
+     },
+     {
+      "name": "Junta de la Reserva Federal",
+      "reason": "Tendría una actualización automática cada cinco años, pero aún recibe comentarios y el gobernador Barr emitió una declaración aparte."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Cuándo se publicará la propuesta en el Registro Federal y comenzará el plazo de 60 días para comentarios?",
+      "note": "Revisar el Registro Federal y la página de comunicados de la Fed."
+     },
+     {
+      "text": "¿Qué decidirá la Junta sobre la regla final después de que cierren los comentarios?",
+      "note": "Buscar un anuncio de la Fed con la regla final y los nuevos montos."
+     }
+    ],
+    "unknowns": [
+     "Cuáles serían los nuevos montos de los umbrales.",
+     "Qué bancos pasarían a requisitos más o menos estrictos.",
+     "Qué dice la declaración del gobernador Barr sobre la propuesta."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "title": "BanRep meets today; most analysts expect it to keep its rate at 12.25% as inflation hits 6.62%",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/hoy-ultima-reunion-del-ano-de-la-junta-directiva-del-banco-de-la-republica-como-cerraran-2026-las-tasas-de-interes/202636/"
+   },
+   "summary": "BanRep's board meets today for the last time this year to decide on its policy rate, now 12.25%. According to the Anif survey, 11 of 16 institutions expect no change, four expect a rise of 25 basis points (a quarter of a percentage point) to 12.50% and one expects a rise of 50 basis points to 12.75%. Annual inflation reached 6.62% in November, the highest since July 2024 and above the 4% upper limit of the central bank's range. Bancolombia expects a split vote and a rise to 12.50%.",
+   "actors": [
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If BanRep keeps the rate high or raises it, loans tend to stay expensive."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "High policy rates tend to keep what deposits and CDs pay high."
+    },
+    {
+     "name": "Renters",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Rents are almost a quarter of inflation and have been rising at a pace above last year's closing inflation rate, per the source."
+    },
+    {
+     "name": "BanRep board",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It faces inflation far above its 3% target while economic activity is slowing, per Bancolombia."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide on its policy rate today?",
+     "due": "2026-12-18",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's announcement after the meeting."
+    },
+    {
+     "text": "How will inflation end 2026?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the DANE December figure with analysts' estimates of 6.8% to 7%."
+    },
+    {
+     "text": "What will BanRep decide on its first meeting of 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep statement and the next Anif survey."
+    }
+   ],
+   "unknowns": [
+    "Will the board vote unanimously or split?",
+    "How much will El Niño add to prices?",
+    "How much will the 10.1% minimum wage rise add to inflation?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "inflation",
+    "Anif",
+    "Bancolombia",
+    "El Niño"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When the central bank keeps its rate high, loans tend to stay expensive.",
+      "why_es": "Cuando el Banco de la República mantiene su tasa alta, los créditos suelen seguir caros."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "A high policy rate tends to keep deposit rates high.",
+      "why_es": "Una tasa de política alta suele mantener altas las tasas de los depósitos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Rents, energy and food are pushing prices up, and higher rates tend to cool them only slowly.",
+      "why_es": "Arriendos, energía y alimentos empujan los precios, y tasas más altas suelen enfriarlos solo despacio."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Banco de la República decide hoy su tasa; la mayoría espera que siga en 12,25 % con inflación de 6,62 %",
+    "summary": "La junta del Banco de la República se reúne hoy por última vez este año para decidir su tasa de interés, que hoy está en 12,25 %. Según la encuesta de Anif, 11 de 16 entidades esperan que no cambie, cuatro prevén una subida de 25 puntos básicos (un cuarto de punto porcentual) a 12,50 % y una espera 50 puntos básicos más, hasta 12,75 %. La inflación anual llegó a 6,62 % en noviembre, la más alta desde julio de 2024 y por encima del límite de 4 % del rango del Banco. Bancolombia espera una votación dividida y un alza a 12,50 %.",
+    "actors": [
+     {
+      "name": "Hogares con créditos",
+      "reason": "Si el Banco mantiene la tasa alta o la sube, los créditos suelen seguir caros."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas de política altas suelen mantener altos los pagos de depósitos y CDT."
+     },
+     {
+      "name": "Arrendatarios",
+      "reason": "Los arriendos pesan casi una cuarta parte de la inflación y han subido a un ritmo superior al cierre de la inflación del año pasado, según la fuente."
+     },
+     {
+      "name": "Junta del Banco de la República",
+      "reason": "Enfrenta una inflación muy por encima de su meta de 3 % y una actividad económica que se frena, según Bancolombia."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá hoy el Banco de la República sobre su tasa?",
+      "note": "Revisar el comunicado del Banco tras la reunión."
+     },
+     {
+      "text": "¿Cómo cerrará la inflación de 2026?",
+      "note": "Comparar el dato de diciembre del DANE con las estimaciones de 6,8 % a 7 %."
+     },
+     {
+      "text": "¿Qué decidirá el Banco en su primera reunión de 2027?",
+      "note": "Revisar el comunicado del Banco y la próxima encuesta de Anif."
+     }
+    ],
+    "unknowns": [
+     "¿La junta votará de forma unánime o dividida?",
+     "¿Cuánto sumará El Niño a los precios?",
+     "¿Cuánto aportará a la inflación el aumento de 10,1 % del salario mínimo?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-bank-of-japan-raises-its-key-rate-to-1-5-highest",
+   "title": "Bank of Japan raises its key rate to 1.5%, highest in 31 years, as core inflation hits 2.6%",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   },
+   "summary": "The Bank of Japan raised its policy rate by 0.25 percentage points to 1.5%, the highest in 31 years. The vote was 7 to 2. Core inflation, which leaves out fresh food, rose to 2.6% in November, the highest in a year, and energy prices were up 7.7% from a year earlier. After the decision the yen was at 161.06 per dollar and the Nikkei 225 stock index was up 1.17%. The bank named the Middle East, demand tied to artificial intelligence and exchange rate shifts as risks to its inflation outlook.",
+   "actors": [
+    {
+     "name": "Japanese households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Energy prices rose 7.7% and fuel and utilities bills rose 8.9%, which squeezes household budgets."
+    },
+    {
+     "name": "Bank of Japan",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It raised rates to fight inflation, but a weak yen near 161 per dollar keeps pushing prices up."
+    },
+    {
+     "name": "Japanese stock market (Nikkei 225)",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The index rose 1.17% after the widely expected decision."
+    },
+    {
+     "name": "Japanese government bond holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The 10-year yield rose 4.7 basis points (0.047 points) to 2.707%, so existing bonds lose some value."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Bank of Japan decide at its next meetings in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Bank of Japan announcements; one economist expects two more hikes in the first half of 2027."
+    },
+    {
+     "text": "Will Tokyo step in to support the yen around 161 per dollar?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Watch the yen's exchange rate and any Japanese government statements."
+    },
+    {
+     "text": "How will Japan's inflation figures move in coming months?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next monthly core inflation readings with the 2.6% in November."
+    }
+   ],
+   "unknowns": [
+    "Will the yen weaken further despite the higher rate?",
+    "How far above its 2% target will Japanese inflation go?",
+    "Will oil and energy prices stay high?"
+   ],
+   "tags": [
+    "Japan",
+    "Bank of Japan",
+    "interest rates",
+    "inflation",
+    "yen"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "El Banco de Japón sube su tasa a 1,5 %, la más alta en 31 años, con inflación subyacente de 2,6 %",
+    "summary": "El Banco de Japón subió su tasa de política 0,25 puntos porcentuales, a 1,5 %, la más alta en 31 años. La votación fue 7 a 2. La inflación subyacente, que excluye alimentos frescos, subió a 2,6 % en noviembre, la más alta en un año, y la energía costaba 7,7 % más que un año antes. Tras la decisión, el yen estaba en 161,06 por dólar y el índice Nikkei 225 subía 1,17 %. El banco mencionó Medio Oriente, la demanda ligada a la inteligencia artificial y los cambios del tipo de cambio como riesgos para su proyección de inflación.",
+    "actors": [
+     {
+      "name": "Hogares japoneses",
+      "reason": "La energía subió 7,7 % y las cuentas de combustible y servicios públicos subieron 8,9 %, lo que aprieta el presupuesto."
+     },
+     {
+      "name": "Banco de Japón",
+      "reason": "Subió la tasa para frenar la inflación, pero un yen débil cerca de 161 por dólar sigue empujando los precios."
+     },
+     {
+      "name": "Bolsa de Japón (Nikkei 225)",
+      "reason": "El índice subió 1,17 % tras la decisión, que ya se esperaba."
+     },
+     {
+      "name": "Tenedores de bonos del gobierno japonés",
+      "reason": "El rendimiento a 10 años subió 4,7 puntos básicos (0,047 puntos) a 2,707 %, así que los bonos ya emitidos pierden algo de valor."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el Banco de Japón en sus próximas reuniones de 2027?",
+      "note": "Revisar los anuncios del Banco de Japón; un economista espera dos alzas más en el primer semestre de 2027."
+     },
+     {
+      "text": "¿Intervendrá Tokio para apoyar el yen cerca de 161 por dólar?",
+      "note": "Seguir la cotización del yen y los comunicados del gobierno japonés."
+     },
+     {
+      "text": "¿Cómo se moverá la inflación de Japón en los próximos meses?",
+      "note": "Comparar las próximas cifras mensuales de inflación subyacente con el 2,6 % de noviembre."
+     }
+    ],
+    "unknowns": [
+     "¿Seguirá debilitándose el yen pese a la tasa más alta?",
+     "¿Qué tanto superará la inflación japonesa su meta de 2 %?",
+     "¿Se mantendrán altos los precios del petróleo y la energía?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "title": "Ecopetrol plans first fracking well in Colombia in late 2027 and entry into Venezuela",
+   "category": "Corporate",
+   "region": "Colombia",
+   "eventDate": "2026-12-16",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/ecopetrol-estrategia-petroleo-fracking-2027-venezuela-AM44954554"
+   },
+   "summary": "Ecopetrol presented a 2027-2030 strategy called 'El Renacer' that puts oil and gas back at the center of the business. It plans yearly investment of US$9,000 million to US$13,000 million and aims to produce 900,000 to 1 million barrels of oil equivalent per day in 2030. The company plans to drill its first fracking exploration well in Colombia in the fourth quarter of 2027, and to enter Venezuela and Argentina. The Venezuela operation depends on a license from the US Office of Foreign Assets Control (Ofac).",
+   "actors": [
+    {
+     "name": "Ecopetrol",
+     "ticker": "EC",
+     "impact": "mixed",
+     "reason": "The plan aims to grow reserves and output, but depends on permits, licenses, partners and a legal framework for fracking."
+    },
+    {
+     "name": "Colombian natural gas buyers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Ecopetrol aims to cover about 70% of Colombia's gas supply in 2030 through its own output and imports."
+    },
+    {
+     "name": "Communities near fracking zones",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The plan names the Valle Medio del Magdalena and Catatumbo and says each stage will include early dialogue with communities."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether Ecopetrol obtains the Ofac license needed to operate in Venezuela",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Ecopetrol announcements and US Treasury licensing news."
+    },
+    {
+     "text": "Progress on rules, permits and rights over areas for fracking",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check statements from the Agencia Nacional de Hidrocarburos and the government."
+    },
+    {
+     "text": "First fracking exploration well planned for the fourth quarter of 2027",
+     "due": "2027-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Ecopetrol reports on drilling start."
+    }
+   ],
+   "unknowns": [
+    "Will Colombia approve the regulatory framework fracking needs?",
+    "Will Ofac grant the Venezuela license?",
+    "Which partners will share the investment and risk?"
+   ],
+   "tags": [
+    "Ecopetrol",
+    "fracking",
+    "Venezuela",
+    "oil",
+    "natural gas",
+    "strategy"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Ecopetrol planea su primer pozo de fracking en Colombia a finales de 2027 y entrar a Venezuela",
+    "summary": "Ecopetrol presentó su estrategia 2027-2030, llamada 'El Renacer', que vuelve a poner el petróleo y el gas en el centro del negocio. Prevé invertir entre US$9.000 millones y US$13.000 millones al año y producir entre 900.000 y un millón de barriles de petróleo equivalente por día en 2030. Planea perforar su primer pozo exploratorio de fracking en Colombia en el cuarto trimestre de 2027 y entrar a Venezuela y Argentina. La operación en Venezuela depende de una licencia de la Oficina de Control de Activos Extranjeros de Estados Unidos (Ofac).",
+    "actors": [
+     {
+      "name": "Ecopetrol",
+      "reason": "El plan busca aumentar reservas y producción, pero depende de permisos, licencias, aliados y un marco legal para el fracking."
+     },
+     {
+      "name": "Compradores de gas natural en Colombia",
+      "reason": "Ecopetrol quiere cubrir cerca del 70 % del abastecimiento de gas del país en 2030, con producción propia e importaciones."
+     },
+     {
+      "name": "Comunidades cerca de las zonas de fracking",
+      "reason": "El plan menciona el Valle Medio del Magdalena y Catatumbo, y dice que cada etapa tendrá diálogo temprano con las comunidades."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si Ecopetrol obtiene la licencia de la Ofac para operar en Venezuela",
+      "note": "Revisar comunicados de Ecopetrol y noticias del Tesoro de Estados Unidos."
+     },
+     {
+      "text": "Avance de las reglas, permisos y derechos sobre áreas para el fracking",
+      "note": "Revisar pronunciamientos de la Agencia Nacional de Hidrocarburos y el Gobierno."
+     },
+     {
+      "text": "Primer pozo exploratorio de fracking previsto para el cuarto trimestre de 2027",
+      "note": "Revisar los reportes de Ecopetrol sobre el inicio de la perforación."
+     }
+    ],
+    "unknowns": [
+     "¿Aprobará Colombia el marco regulatorio que necesita el fracking?",
+     "¿Dará la Ofac la licencia para Venezuela?",
+     "¿Qué aliados compartirán la inversión y el riesgo?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 351,
+  "after_filter": 101,
+  "sample": [
+   "Nuevo informe alerta por golpe al empleo por aumento “no técnico” del salario mínimo en Co",
+   "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thre",
+   "Hoy, última reunión del año de la Junta Directiva del Banco de la República. ¿Cómo cerrará",
+   "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "Giro total en Ecopetrol: vuelve a priorizar el petróleo, alista <i>fracking </i>en 2027 y ",
+   "Producer Price Index: November 2026 (BLS data)",
+   "El precio que podría pagar el agro colombiano por el acuerdo de De la Espriella con Trump",
+   "Fired Apple employees set up worker-owned ‘Genius Bar’ service"
+  ],
+  "dropped": {
+   "seen": 18,
+   "skip": 7,
+   "no_topic": 200,
+   "duplicate": 2
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve Board invites comment on proposal to update more than "
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board issues enforcement action with former employee o"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board announces termination of enforcement action with"
+   ]
+  ]
+ },
+ "this_run": [
+  "Valora Analitik | Nuevo informe alerta por golpe al empleo por aumento “no técnico” del salario mínimo en Co",
+  "Federal Reserve | Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thre",
+  "Semana (economía) | Hoy, última reunión del año de la Junta Directiva del Banco de la República. ¿Cómo cerrará",
+  "CNBC Economy | Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+  "El Colombiano (negocios) | Giro total en Ecopetrol: vuelve a priorizar el petróleo, alista <i>fracking </i>en 2027 y "
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Pensionados que apoyaron alza del 10,1 % en salario mínimo 2027 para que saliera por acuerdo, presentaron pliego de peticiones",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/pensionados-que-apoyaron-alza-del-101-en-salario-minimo-2027-para-que-saliera-por-acuerdo-presentaron-pliego-de-peticiones/202655/",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Salario mínimo en Colombia subirá 10,1% en 2027: De la Espriella anuncia acuerdo con empresarios y trabajadores",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "title": "ANIF says Colombia's 2027 minimum wage rise is above what inflation and productivity justify",
+   "url": "https://www.valoraanalitik.com/nuevo-informe-alerta-por-golpe-al-empleo-por-aumento-no-tecnico-del-salario-minimo-en-colombia-para-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The summary never states the actual 2027 minimum wage rise. A reader has to add 6.77 % and 3.33 points to get about 10.1 %. Stating it explicitly would be clearer, but the source does not give the figure directly either.",
+     "The move label 'Jobs and raises' going down could seem to contradict the higher minimum wage. Something like 'Formal jobs and pay above the minimum' would match ANIF's wage-compression point better.",
+     "ANIF reports construction and agriculture as one sector (3.3 pp). The actor name lists them separately as 'construction, farming', which is acceptable.",
+     "The 'How fast prices rise' move is textbook reasoning about labor-cost pass-through. ANIF does not make this claim in the source."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-18T11:32:42.220099+00:00"
+  },
+  {
+   "id": "2026-12-17-fed-proposes-updating-more-than-20-dollar-limits",
+   "title": "Fed proposes updating more than 20 dollar limits in bank rules to match the size of the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "Actor 'Federal Reserve Board' is rated 'mixed' without support in the source. The source does not describe any positive or negative effect on the Board. Citing Governor Barr's separate statement as a downside implies disagreement, but the source gives none of that statement's content, and the draft itself lists that content as an unknown. Rate the impact 'undetermined' or remove this actor."
+    ],
+    "minor": [
+     "Small and regional banks 'favorable': the reason says thresholds would 'restore the intended scope', but the source says 'originally intended stringency'. Use the source's wording or keep the support tied to Bowman's quote.",
+     "'Federal Register' / 'Registro Federal' is not explained. Consider a short gloss such as 'the U.S. government's official journal' to help readers with no finance training."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "title": "BanRep meets today; most analysts expect it to keep its rate at 12.25% as inflation hits 6.62%",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/hoy-ultima-reunion-del-ano-de-la-junta-directiva-del-banco-de-la-republica-como-cerraran-2026-las-tasas-de-interes/202636/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The title gives inflation of 6.62% without saying it is the annual figure for November (EN 'as inflation hits 6.62%' / ES 'con inflación de 6,62 %'). The summary clarifies this, but the title could say 'annual inflation hit 6.62% in November' for full clarity.",
+     "The English text uses 'CDs' in the Savers actor and 'CDT' in the meaning move; using one term consistently would be cleaner for Colombian readers."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Renters actor (EN and ES): the draft says rents 'keep rising faster than last year' / 'suben más rápido que el año pasado'. The source says rents have been rising at a pace above last year's closing inflation rate ('a un ritmo superior al cierre de la inflación del año pasado'). It compares rent growth with last year's inflation, not with last year's rent increases, so the draft's claim is not supported."
+     ],
+     "minor": [
+      "The title's '6.62%' does not say it is November's annual rate. The summary clarifies this, but the title could add 'annual, November'.",
+      "The title uses the abbreviation 'BanRep' without explaining it. The Spanish title spells out 'Banco de la República'; the English title could say 'Colombia's central bank (BanRep)'."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0,50",
+     "0.25",
+     "0.50"
+    ]
+   },
+   "publishedAt": "2026-12-18T11:32:42.233665+00:00"
+  },
+  {
+   "id": "2026-12-18-bank-of-japan-raises-its-key-rate-to-1-5-highest",
+   "title": "Bank of Japan raises its key rate to 1.5%, highest in 31 years, as core inflation hits 2.6%",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25",
+    "0.25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "The story is mainly about Japan: the Bank of Japan's rate decision, Japanese inflation, the Nikkei, the yen and Japanese government bonds. The source shows no concrete effect on prices, rates, oil or stocks in the US or Colombia. Its only dollar reference is the yen's own exchange rate (161.06 per dollar), which describes the yen, not a move in the dollar or in US or Colombian markets.",
+     "The region is labeled 'US / Global', but the source covers no US event or US market effect. This label hides the fact that the story is about Japan.",
+     "The eventDate of 2026-12-18 does not match the publication date in the publisher's feed (2026-12-17). The source text itself never states the date of the decision, so the eventDate should be 2026-12-17."
+    ],
+    "minor": [
+     "The summary defines core inflation as excluding fresh food. That matches Japan's standard definition, but the source only spells out the 'core-core' measure (excluding fresh food and energy), not core inflation itself.",
+     "The bondholder actor's statement that existing bonds 'lose some value' is a textbook inference (bond prices fall when yields rise), not something the source states. It is correct, so it does not need changing."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "title": "Ecopetrol plans first fracking well in Colombia in late 2027 and entry into Venezuela",
+   "url": "https://www.elcolombiano.com/negocios/ecopetrol-estrategia-petroleo-fracking-2027-venezuela-AM44954554",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The 'favorable' impact for Colombian natural gas buyers is inferred from Ecopetrol's stated goal of covering about 70% of supply in 2030. The source frames this as an energy-security aim that depends on technical, economic and regulatory conditions, so 'undetermined' or a softer reason would be more cautious.",
+     "'Barrels of oil equivalent per day' could use a brief plain-language gloss for readers without finance or energy training.",
+     "The source says production will reach about a million barrels a day 'hasta' (up to) US$13,000 million of yearly investment; the summary gives the full 9,000–13,000 million range, which matches the body text. No change needed, just noting the headline uses 'hasta'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-18T11:32:42.245209+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-18T11:32:43.486068+00:00",
+  "stories": 40,
+  "with_analysis": 16,
+  "missing": [
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
+   "2026-12-08-trump-urges-the-fed-to-cut-interest-rates-as-it-"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 6,
+   "review": 6
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 33019,
+    "out": 11145
+   },
+   "review": {
+    "in": 29298,
+    "out": 6806
+   }
+  },
+  "money": {
+   "run_usd": 0.4308,
+   "today_usd": 0.4308,
+   "allow_today_usd": 1.2499,
+   "run_limit_usd": 0.625,
+   "month_usd": 5.4318,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}

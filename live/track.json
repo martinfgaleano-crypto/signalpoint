@@ -2,18 +2,6 @@
  "open": [
   {
    "event": "trm_down",
-   "asset": "colo",
-   "h": 5,
-   "dir": "up",
-   "share": 64,
-   "base": 52,
-   "n": 101,
-   "level": "suggestive",
-   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
-   "date": "2026-12-10"
-  },
-  {
-   "event": "trm_down",
    "asset": "sp500",
    "h": 20,
    "dir": "up",
@@ -163,13 +151,28 @@
    "closedOn": "2026-12-14",
    "realized": 0.96,
    "held": false
+  },
+  {
+   "event": "trm_down",
+   "asset": "colo",
+   "h": 5,
+   "dir": "up",
+   "share": 64,
+   "base": 52,
+   "n": 101,
+   "level": "suggestive",
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "date": "2026-12-10",
+   "closedOn": "2026-12-17",
+   "realized": 2.4,
+   "held": true
   }
  ],
  "summary": {
-  "open": 6,
-  "closed": 6,
-  "held": 3,
+  "open": 5,
+  "closed": 7,
+  "held": 4,
   "expected": 64,
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-18"
  }
 }
