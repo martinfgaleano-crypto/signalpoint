@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-19T11:30:20.548328+00:00",
+ "generatedAt": "2026-12-19T15:56:33.804554+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "3 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
   "US Energy Information Administration": "2 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-19 04:58:00)",
-  "Portafolio": "10 (first date: 2026-12-18T20:58:23-05:00)",
-  "La República": "60 (first date: Sat, 19 Dec 2026 05:45:42 +0000)",
-  "Bloomberg Línea": "25 (first date: Sat, 19 Dec 2026 11:00:00 +0000)",
-  "Bloomberg Línea (economía)": "26 (first date: Sat, 19 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "44 (first date: Sat, 19 Dec 2026 11:00:00 +0000)",
-  "El Colombiano (negocios)": "39 (first date: Sat, 19 Dec 2026 03:21:35 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-19 15:30:00)",
+  "Portafolio": "10 (first date: 2026-12-19T10:07:15-05:00)",
+  "La República": "60 (first date: Sat, 19 Dec 2026 14:35:16 +0000)",
+  "Bloomberg Línea": "22 (first date: Sat, 19 Dec 2026 13:18:26 +0000)",
+  "Bloomberg Línea (economía)": "23 (first date: Sat, 19 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "42 (first date: Sat, 19 Dec 2026 14:45:06 +0000)",
+  "El Colombiano (negocios)": "37 (first date: Sat, 19 Dec 2026 13:54:58 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "3 (first date: Fri, 18 Dec 2026 16:12:39 -0500)",
-  "US Census Bureau (economic indicators)": "3 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "US Securities and Exchange Commission": "2 (first date: Fri, 18 Dec 2026 16:12:39 -0500)",
+  "US Census Bureau (economic indicators)": "1 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "5 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
   "CNBC Finance": "11 (first date: Sat, 19 Dec 2026 04:28:46 GMT)",
-  "NPR Business": "7 (first date: Fri, 18 Dec 2026 10:52:14 -0500)",
+  "NPR Business": "9 (first date: Sat, 19 Dec 2026 07:37:30 -0500)",
   "NPR Economy": "2 (first date: Fri, 18 Dec 2026 07:00:00 -0500)",
-  "PBS NewsHour (economy)": "7 (first date: Fri, 18 Dec 2026 19:07:39 -0500)",
-  "CBS MoneyWatch": "23 (first date: Fri, 18 Dec 2026 20:42:28 -0500)",
+  "PBS NewsHour (economy)": "6 (first date: Fri, 18 Dec 2026 19:07:39 -0500)",
+  "CBS MoneyWatch": "19 (first date: Fri, 18 Dec 2026 20:42:28 -0500)",
   "The Guardian (US business)": "11 (first date: Fri, 18 Dec 2026 11:00:05 GMT)"
  },
  "briefs": [
@@ -288,27 +288,170 @@
      "¿Llegará el dato básico del PCE de noviembre a 3,4 %?"
     ]
    }
+  },
+  {
+   "id": "2026-12-18-banrep-raised-its-rate-to-12-50-and-cited-the-mi",
+   "title": "BanRep raised its rate to 12.50% and cited the minimum wage hike, food prices and inflation expectations",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/que-tanto-influyo-el-aumento-del-salario-minimo-en-la-decision-del-banco-de-la-republica-de-subir-las-tasas-508649"
+   },
+   "summary": "BanRep's board raised its policy interest rate by 0.25 percentage points, from 12.25% to 12.50%, at its last meeting of the year. Four directors voted to raise, two to hold and one to cut by 0.50 points. The board said the minimum wage increase was below the 2026 one but still above expected inflation and productivity growth, which could push prices up next year. It also pointed to annual inflation rising from 6.3% in October to 6.6% in November, with food inflation at 8.3%. Banco de Occidente's Camilo Arboleda said the market expected the rate to stay at 12.25%.",
+   "actors": [
+    {
+     "name": "Borrowers in Colombia",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher policy rate tends to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher rates tend to raise what deposits and CDTs pay."
+    },
+    {
+     "name": "Small and medium businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They face higher labor costs from the wage increase and costlier credit."
+    },
+    {
+     "name": "Colombian economy",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Growth was 0.5% in the third quarter, and higher rates aim to curb prices but can slow activity further."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its next meeting on the policy rate?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's announcement and the board minutes after the next meeting."
+    },
+    {
+     "text": "How will annual inflation move in the next DANE reports?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's monthly CPI against the 6.6% of November."
+    },
+    {
+     "text": "Will analysts' 2027 inflation expectations change from 5.3%?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the next BanRep analyst survey."
+    }
+   ],
+   "unknowns": [
+    "How much the wage increase will actually raise prices in 2027.",
+    "How long the rate will stay at 12.50%.",
+    "How much the fiscal adjustment bill will help lower inflation."
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "minimum wage",
+    "inflation",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans.",
+      "why_es": "Cuando el Banco de la República sube su tasa, los bancos suelen cobrar más por los créditos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay on deposits.",
+      "why_es": "Una tasa más alta del Banco de la República suele subir lo que los bancos pagan por los depósitos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Costlier credit tends to cool spending and slow price increases.",
+      "why_es": "El crédito más caro suele enfriar el gasto y frenar el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Banco de la República subió su tasa a 12,50 % y citó el alza del salario mínimo, los alimentos y las expectativas",
+    "summary": "La Junta del Banco de la República subió su tasa de interés de política en 0,25 puntos porcentuales, de 12,25 % a 12,50 %, en su última reunión del año. Cuatro directores votaron por subirla, dos por mantenerla y uno por bajarla 0,50 puntos. La Junta dijo que el aumento del salario mínimo fue menor que el de 2026, pero aun así quedó por encima de la inflación esperada y de la productividad, lo que podría presionar los precios el próximo año. También señaló que la inflación anual pasó de 6,3 % en octubre a 6,6 % en noviembre, con la de alimentos en 8,3 %. Camilo Arboleda, de Banco de Occidente, dijo que el mercado esperaba que la tasa siguiera en 12,25 %.",
+    "actors": [
+     {
+      "name": "Deudores en Colombia",
+      "reason": "Una tasa de política más alta suele encarecer los préstamos y las tarjetas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas más altas suelen subir lo que pagan los depósitos y los CDT."
+     },
+     {
+      "name": "Mipymes",
+      "reason": "Enfrentan mayores costos laborales por el alza salarial y crédito más caro."
+     },
+     {
+      "name": "Economía colombiana",
+      "reason": "El crecimiento fue de 0,5 % en el tercer trimestre, y tasas más altas buscan frenar los precios pero pueden enfriar más la actividad."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el Banco de la República sobre su tasa en la próxima reunión?",
+      "note": "Revisar el comunicado y las minutas de la Junta tras la próxima reunión."
+     },
+     {
+      "text": "¿Cómo se moverá la inflación anual en los próximos reportes del DANE?",
+      "note": "Comparar el IPC mensual del DANE con el 6,6 % de noviembre."
+     },
+     {
+      "text": "¿Cambiarán las expectativas de inflación de los analistas para 2027, hoy en 5,3 %?",
+      "note": "Revisar la próxima encuesta de analistas del Banco de la República."
+     }
+    ],
+    "unknowns": [
+     "Cuánto subirá realmente los precios en 2027 el aumento del salario mínimo.",
+     "Cuánto tiempo se quedará la tasa en 12,50 %.",
+     "Cuánto ayudará el ajuste fiscal a bajar la inflación."
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 335,
-  "after_filter": 91,
+  "from_feeds": 319,
+  "after_filter": 87,
   "sample": [
-   "Decisión del Banco de la República podría presionar a la baja el dólar en Colombia, según ",
-   "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "En octubre, el costo del dinero volvió a niveles de 2024 luego de alza de tasas del Emisor",
-   "Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuar",
-   "El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus tra",
+   "¿Qué tanto influyó el aumento del salario mínimo en la decisión del Banco de la República ",
+   "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "Ley de Rescate: empresas con utilidades de $2.000 millones pagarían hasta 40% de impuesto ",
+   "Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés e",
+   "Emisor peruano baja previsión de PIB de 2026 a 3% por impacto del Niño",
    "Producer Price Index: November 2026 (BLS data)",
-   "Federal Reserve Board issues enforcement action with former employee of Heritage State Ban",
-   "Ley de rescate fiscal, la reforma que busca desactivar una grave crisis. ¿Qué viene ahora?"
+   "En octubre, el costo del dinero volvió a niveles de 2024 luego de alza de tasas del Emisor",
+   "Federal Reserve Board issues enforcement action with former employee of Heritage State Ban"
   ],
   "dropped": {
    "seen": 22,
-   "skip": 3,
-   "no_topic": 194,
-   "duplicate": 6
+   "skip": 4,
+   "no_topic": 187,
+   "duplicate": 5
   },
   "raw_sample": [
    [
@@ -344,23 +487,23 @@
   ]
  },
  "this_run": [
-  "Bloomberg Línea (economía) | Decisión del Banco de la República podría presionar a la baja el dólar en Colombia, según ",
-  "CNBC Finance | Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-  "La República | En octubre, el costo del dinero volvió a niveles de 2024 luego de alza de tasas del Emisor",
-  "Portafolio | Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuar",
-  "Valora Analitik | El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus tra"
+  "Portafolio | ¿Qué tanto influyó el aumento del salario mínimo en la decisión del Banco de la República ",
+  "CNBC Finance | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+  "El Colombiano (negocios) | Ley de Rescate: empresas con utilidades de $2.000 millones pagarían hasta 40% de impuesto ",
+  "Valora Analitik | Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés e",
+  "La República | Emisor peruano baja previsión de PIB de 2026 a 3% por impacto del Niño"
  ],
  "duplicates_skipped": [
   {
-   "title": "En su última reunión del año, Banco de la República subió las tasas hasta 12,50%",
-   "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
-   "duplicate_of": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50%",
+   "title": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50%",
+   "url": "https://www.elcolombiano.com/negocios/abrir-cdt-diciembre-cambios-aumento-tasa-interes-banco-de-la-republica-12-50-ahorros-deudas-EH45067322",
+   "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
    "why": "same distinctive figure"
   },
   {
-   "title": "Atención | Banco de la República sorprende al mercado con aumento de tasas de interés a 12,50 %",
-   "url": "https://www.valoraanalitik.com/banco-de-la-republica-define-tasas-de-interes-ultima-reunion-del-2026/",
-   "duplicate_of": "https://www.elcolombiano.com/negocios/abrir-cdt-diciembre-cambios-aumento-tasa-interes-banco-de-la-republica-12-50-ahorros-deudas-EH45067322",
+   "title": "En su última reunión del año, Banco de la República subió las tasas hasta 12,50%",
+   "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
+   "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
    "why": "same distinctive figure (12.50)"
   },
   {
@@ -372,13 +515,7 @@
   {
    "title": "Banco central colombiano subió tasas en 25 puntos básicos hasta el 12,50%",
    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-central-colombiano-subio-tasas-en-25-puntos-basicos-hasta-el-1250/",
-   "duplicate_of": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50%",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "La economía creció 0,59% anual en octubre, el tercer dato más bajo en lo corrido de 2026",
-   "url": "https://www.larepublica.co/economia/la-economia-tuvo-un-crecimiento-de-0-59-para-octubre-4549826",
-   "duplicate_of": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
+   "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
    "why": "same distinctive figure"
   },
   {
@@ -448,23 +585,42 @@
     "numbers_missing": []
    },
    "publishedAt": "2026-12-19T11:31:39.389492+00:00"
+  },
+  {
+   "id": "2026-12-18-banrep-raised-its-rate-to-12-50-and-cited-the-mi",
+   "title": "BanRep raised its rate to 12.50% and cited the minimum wage hike, food prices and inflation expectations",
+   "url": "https://www.portafolio.co/economia/finanzas/que-tanto-influyo-el-aumento-del-salario-minimo-en-la-decision-del-banco-de-la-republica-de-subir-las-tasas-508649",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25",
+    "0.25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "eventDate 2026-12-18 is not supported by the source. The article does not give the date of the board meeting, and the publisher's publication date is 2026-12-19. Use 2026-12-19, or a meeting date the source confirms."
+    ],
+    "minor": [
+     "The Spanish title shortens 'inflation expectations' to 'las expectativas'. It should say 'las expectativas de inflación' to match the English.",
+     "The English summary and title use 'BanRep' without first spelling out 'Banco de la República (Colombia's central bank)'.",
+     "'CDTs' in the savers actor is not explained (certificados de depósito a término, fixed-term deposits).",
+     "The English unknown says 'fiscal adjustment bill' while the Spanish says 'el ajuste fiscal' (not 'proyecto de ajuste fiscal'). This is a small wording difference.",
+     "The SME actor's 'higher labor costs' leans partly on a related-article headline. The article body supports it only generally, saying that wages rising faster than productivity raise firms' costs."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
-    "date": "2026-12-19",
-    "kind": "weekly",
-    "reason": "Weekly summary; the week it describes is over.",
-    "reason_es": "Resumen semanal: la semana que describe ya terminó."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-19T11:31:40.112126+00:00",
+  "checkedAt": "2026-12-19T15:57:12.416538+00:00",
   "stories": 40,
   "with_analysis": 13,
   "missing": [
@@ -502,8 +658,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 3,
-   "review": 3
+   "draft": 2,
+   "review": 1
   },
   "limits": {
    "draft": 30,
@@ -514,24 +670,25 @@
   "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 15605,
-    "out": 6223
+    "in": 15243,
+    "out": 4316
    },
    "review": {
-    "in": 13243,
-    "out": 3886
+    "in": 6479,
+    "out": 1169
    }
   },
   "money": {
-   "run_usd": 0.2241,
-   "today_usd": 0.2241,
+   "run_usd": 0.1229,
+   "today_usd": 0.347,
    "allow_today_usd": 0.65,
-   "run_limit_usd": 0.325,
-   "month_usd": 5.925,
+   "run_limit_usd": 0.437,
+   "month_usd": 6.0479,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.22 of US$0.32 this run)"
+   "fix stopped: call or money budget reached (draft 2/30, review 1/30, US$0.35 of US$0.44 this run)",
+   "drafting stopped: call or money budget reached (draft 2/30, review 1/30, US$0.35 of US$0.44 this run)"
   ]
  }
 }
