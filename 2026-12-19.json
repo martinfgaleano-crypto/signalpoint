@@ -1,0 +1,537 @@
+{
+ "generatedAt": "2026-12-19T11:30:20.548328+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "3 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-19 04:58:00)",
+  "Portafolio": "10 (first date: 2026-12-18T20:58:23-05:00)",
+  "La República": "60 (first date: Sat, 19 Dec 2026 05:45:42 +0000)",
+  "Bloomberg Línea": "25 (first date: Sat, 19 Dec 2026 11:00:00 +0000)",
+  "Bloomberg Línea (economía)": "26 (first date: Sat, 19 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "44 (first date: Sat, 19 Dec 2026 11:00:00 +0000)",
+  "El Colombiano (negocios)": "39 (first date: Sat, 19 Dec 2026 03:21:35 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "3 (first date: Fri, 18 Dec 2026 16:12:39 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "5 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
+  "CNBC Finance": "11 (first date: Sat, 19 Dec 2026 04:28:46 GMT)",
+  "NPR Business": "7 (first date: Fri, 18 Dec 2026 10:52:14 -0500)",
+  "NPR Economy": "2 (first date: Fri, 18 Dec 2026 07:00:00 -0500)",
+  "PBS NewsHour (economy)": "7 (first date: Fri, 18 Dec 2026 19:07:39 -0500)",
+  "CBS MoneyWatch": "23 (first date: Fri, 18 Dec 2026 20:42:28 -0500)",
+  "The Guardian (US business)": "11 (first date: Fri, 18 Dec 2026 11:00:05 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "title": "Colombia's central bank raised its rate to 12.50%, and analysts say the dollar may ease",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/decision-del-banco-de-la-republica-podria-presionar-a-la-baja-el-dolar-en-colombia-segun-analistas/"
+   },
+   "summary": "BanRep raised its interest rate by 25 basis points (a quarter of a percentage point) to 12.50%. Analysts quoted by Bloomberg Línea say this may push the dollar down in Colombia, though structural pressures would limit the drop. The dollar closed Friday at 3,429 pesos, down 0.78% on the day. In BanRep's latest survey, analysts had expected rates to stay put and end the year at 12.25%. Annual inflation reached 6.6% in November.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Analysts say the higher rate gap with other countries keeps attracting investors who borrow in cheap currencies to earn more in pesos, which supports the peso."
+    },
+    {
+     "name": "Households and firms with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher BanRep rate tends to make credit more expensive."
+    },
+    {
+     "name": "Importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the cost in pesos of what they buy abroad."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A cheaper dollar means fewer pesos for each dollar they receive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where will the dollar trade in Colombia at the end of 2026?",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the year-end close with analysts' range of 3,400 to 3,600 pesos."
+    },
+    {
+     "text": "What will BanRep decide at its next meetings, and will inflation keep rising?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's decisions and DANE's monthly inflation figures."
+    }
+   ],
+   "unknowns": [
+    "Is this a one-off move or the start of more rate increases?",
+    "How long will the dollar inflows from government borrowing last?"
+   ],
+   "tags": [
+    "BanRep",
+    "dollar",
+    "interest rates",
+    "peso",
+    "inflation"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans.",
+      "why_es": "Cuando el banco central sube su tasa, los bancos suelen cobrar más por los créditos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay on savings.",
+      "why_es": "Una tasa más alta del banco central suele subir lo que pagan los bancos por el ahorro."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "A higher rate tends to draw dollars into Colombia, which lowers the dollar's price in pesos.",
+      "why_es": "Una tasa más alta suele atraer dólares al país, lo que baja el precio del dólar en pesos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Banco de la República subió su tasa a 12,50 % y analistas ven un dólar a la baja",
+    "summary": "BanRep subió su tasa de interés en 25 puntos básicos (un cuarto de punto porcentual) hasta 12,50 %. Analistas citados por Bloomberg Línea dicen que esto podría empujar el dólar a la baja en Colombia, aunque factores estructurales limitarían la caída. El dólar cerró el viernes en $3.429, con una baja de 0,78 % en el día. En la última encuesta de BanRep, los analistas esperaban que la tasa se quedara quieta y cerrara el año en 12,25 %. La inflación anual llegó a 6,6 % en noviembre.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Según los analistas, la mayor diferencia de tasas con otros países sigue atrayendo a inversionistas que se endeudan en monedas baratas para ganar más en pesos, y eso respalda al peso."
+     },
+     {
+      "name": "Hogares y empresas con créditos",
+      "reason": "Una tasa más alta de BanRep suele encarecer los créditos."
+     },
+     {
+      "name": "Importadores y quienes pagan en dólares",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo que compran en el exterior."
+     },
+     {
+      "name": "Exportadores y quienes reciben dólares",
+      "reason": "Un dólar más barato les deja menos pesos por cada dólar que reciben."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿En qué nivel cerrará el dólar en Colombia a finales de 2026?",
+      "note": "Comparar el cierre del año con el rango de $3.400 a $3.600 que dan los analistas."
+     },
+     {
+      "text": "¿Qué decidirá BanRep en sus próximas reuniones y seguirá subiendo la inflación?",
+      "note": "Revisar las decisiones de BanRep y la inflación mensual del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Es un movimiento aislado o el inicio de más alzas de tasas?",
+     "¿Cuánto durarán las entradas de dólares por el endeudamiento del Gobierno?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "title": "Fed's Goolsbee says AI-driven demand is becoming a 'dangerous' source of inflation",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+   },
+   "summary": "Chicago Fed President Austan Goolsbee said in a CNBC interview that price pressure from AI data center building is turning into overheated, demand-driven inflation. He said that kind tends to last longer than price jumps from energy and tariffs, which are starting to fade. Eight days earlier, the Fed raised its benchmark rate a quarter percentage point to a range of 4% to 4.25%. Goolsbee would not say whether he favors another hike, and said the whole problem is on the inflation side.",
+   "actors": [
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Goolsbee says inflation has run above the Fed's 2% target for nearly six years, and he sees AI-driven demand making it harder to bring down."
+    },
+    {
+     "name": "Fed policymakers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Goolsbee says the problem is on the inflation side, not jobs, but he declined to commit to hikes, holding or cuts."
+    },
+    {
+     "name": "Consumer electronics buyers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Goolsbee says he will watch prices of items such as consumer electronics to judge AI's impact, but the source does not say those prices are rising."
+    }
+   ],
+   "watch": [
+    {
+     "text": "November reading of the PCE price index, the Fed's preferred inflation gauge, due from the Commerce Department next week",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Commerce Department release; economists expect the core reading could rise to 3.4%."
+    },
+    {
+     "text": "What will the Fed decide at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement after the meeting; the source says markets widely expect another hike."
+    },
+    {
+     "text": "Prices of consumer electronics and other goods outside AI-focused sectors",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check CPI and PCE category data for signs of spillover."
+    }
+   ],
+   "unknowns": [
+    "Will Goolsbee support another rate hike in January?",
+    "How much of current inflation comes from AI demand compared with other causes?",
+    "Will the November core PCE reading reach 3.4%?"
+   ],
+   "tags": [
+    "Fed",
+    "Goolsbee",
+    "AI",
+    "inflation",
+    "interest rates",
+    "PCE"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If inflation stays high, the Fed tends to keep rates up or raise them, and loans and cards cost more.",
+      "why_es": "Si la inflación sigue alta, la Fed suele mantener o subir sus tasas, y los préstamos y tarjetas cuestan más."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to push up what banks pay on savings and CDs.",
+      "why_es": "Tasas más altas de la Fed suelen subir lo que los bancos pagan por el ahorro."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Demand-driven inflation tends to be more persistent, so prices may keep rising faster for longer.",
+      "why_es": "La inflación por demanda suele ser más persistente, así que los precios pueden seguir subiendo rápido por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Goolsbee, de la Fed, dice que la demanda por la inteligencia artificial es una fuente «peligrosa» de inflación",
+    "summary": "Austan Goolsbee, presidente de la Fed de Chicago, dijo en una entrevista con CNBC que la presión de precios por la construcción de centros de datos para inteligencia artificial se está volviendo inflación de demanda sobrecalentada. Según él, ese tipo suele durar más que las alzas por energía y aranceles, que empiezan a ceder. Ocho días antes, la Fed subió su tasa de referencia un cuarto de punto porcentual, a un rango de 4 % a 4,25 %. Goolsbee no quiso decir si apoya otra alza y afirmó que todo el problema está en la inflación.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Goolsbee dice que la inflación lleva casi seis años por encima de la meta de 2 % de la Fed y que la demanda por IA hace más difícil bajarla."
+     },
+     {
+      "name": "Autoridades de la Fed",
+      "reason": "Goolsbee dice que el problema está en la inflación y no en el empleo, pero no quiso comprometerse con alzas, pausas ni recortes."
+     },
+     {
+      "name": "Compradores de electrónicos",
+      "reason": "Goolsbee dice que vigilará los precios de productos como la electrónica de consumo para medir el efecto de la IA, pero la fuente no dice que esos precios estén subiendo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dato de noviembre del índice de precios PCE, la medida de inflación preferida de la Fed, que publica el Departamento de Comercio la próxima semana",
+      "note": "Revisar la publicación del Departamento de Comercio; los economistas esperan que el dato básico suba a 3,4 %."
+     },
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de enero?",
+      "note": "Revisar el comunicado de la Fed tras la reunión; la fuente dice que el mercado espera ampliamente otra alza."
+     },
+     {
+      "text": "Precios de la electrónica de consumo y de otros bienes fuera de los sectores de IA",
+      "note": "Revisar las categorías de datos del IPC y del PCE para ver si la presión se contagia."
+     }
+    ],
+    "unknowns": [
+     "¿Apoyará Goolsbee otra alza de tasas en enero?",
+     "¿Cuánto de la inflación actual viene de la demanda por IA y cuánto de otras causas?",
+     "¿Llegará el dato básico del PCE de noviembre a 3,4 %?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 335,
+  "after_filter": 91,
+  "sample": [
+   "Decisión del Banco de la República podría presionar a la baja el dólar en Colombia, según ",
+   "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "En octubre, el costo del dinero volvió a niveles de 2024 luego de alza de tasas del Emisor",
+   "Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuar",
+   "El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus tra",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Federal Reserve Board issues enforcement action with former employee of Heritage State Ban",
+   "Ley de rescate fiscal, la reforma que busca desactivar una grave crisis. ¿Qué viene ahora?"
+  ],
+  "dropped": {
+   "seen": 22,
+   "skip": 3,
+   "no_topic": 194,
+   "duplicate": 6
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve Board invites comment on proposal to update more than "
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board issues enforcement action with former employee o"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board announces termination of enforcement action with"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea (economía) | Decisión del Banco de la República podría presionar a la baja el dólar en Colombia, según ",
+  "CNBC Finance | Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+  "La República | En octubre, el costo del dinero volvió a niveles de 2024 luego de alza de tasas del Emisor",
+  "Portafolio | Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuar",
+  "Valora Analitik | El costo oculto del salario mínimo: lo que deberán pagar las pequeñas empresas por sus tra"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "En su última reunión del año, Banco de la República subió las tasas hasta 12,50%",
+   "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
+   "duplicate_of": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50%",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Atención | Banco de la República sorprende al mercado con aumento de tasas de interés a 12,50 %",
+   "url": "https://www.valoraanalitik.com/banco-de-la-republica-define-tasas-de-interes-ultima-reunion-del-2026/",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/abrir-cdt-diciembre-cambios-aumento-tasa-interes-banco-de-la-republica-12-50-ahorros-deudas-EH45067322",
+   "why": "same distinctive figure (12.50)"
+  },
+  {
+   "title": "Dólar abrió este viernes a la baja: se cotiza en $3.469,75, $16,68 por debajo de la TRM",
+   "url": "https://www.elcolombiano.com/negocios/dolar-hoy-abrio-viernes-18-diciembre-a-la-baja-trm-3469-ED45023575",
+   "duplicate_of": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Banco central colombiano subió tasas en 25 puntos básicos hasta el 12,50%",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-central-colombiano-subio-tasas-en-25-puntos-basicos-hasta-el-1250/",
+   "duplicate_of": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50%",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "La economía creció 0,59% anual en octubre, el tercer dato más bajo en lo corrido de 2026",
+   "url": "https://www.larepublica.co/economia/la-economia-tuvo-un-crecimiento-de-0-59-para-octubre-4549826",
+   "duplicate_of": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "La economía colombiana pierde fuerza: apenas creció 0,59 % en octubre y sigue la desaceleración",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/la-economia-colombiana-pierde-fuerza-apenas-crecio-059-en-octubre-y-sigue-la-desaceleracion/202622/",
+   "duplicate_of": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "title": "Colombia's central bank raised its rate to 12.50%, and analysts say the dollar may ease",
+   "url": "https://www.bloomberglinea.com/economia/decision-del-banco-de-la-republica-podria-presionar-a-la-baja-el-dolar-en-colombia-segun-analistas/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "Watch note: the 3,400–3,600 peso year-end range comes from one analyst (Gregorio Gandini), not 'analysts' in general. Cristancho only said the dollar could stay near 3,400. Better: 'analyst Gregorio Gandini's range' / 'el rango que da el analista Gregorio Gandini'.",
+     "Actor 'Households and firms with loans': the source does not discuss credit costs. The impact rests on a standard textbook tendency rather than on the source; acceptable, but the source does not back it directly.",
+     "The source does not state the date of the rate decision. eventDate 2026-12-18 matches the Friday close cited in the source, and publication was 2026-12-19. Either date is acceptable.",
+     "Small tone difference between titles: EN 'analysts say the dollar may ease' vs ES 'analistas ven un dólar a la baja'. The ES version sounds slightly more certain than 'podría'.",
+     "The English summary uses 'BanRep' without introducing it as Colombia's central bank (Banco de la República). The title gives enough context, but a short gloss would help."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-19T11:31:39.376660+00:00"
+  },
+  {
+   "id": "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "title": "Fed's Goolsbee says AI-driven demand is becoming a 'dangerous' source of inflation",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The 'What a CD pays' move uses the Colombian term 'CDT' in Spanish, but Fed rates act directly on US deposit rates, not Colombian CDTs. A Colombian reader could take it as a direct effect on their own CDT.",
+     "The Spanish 'why' for the deposit move says 'el ahorro' and drops the mention of CDs that is in the English version.",
+     "The 'mixed' impact for 'Fed policymakers' is a loose fit. The reason explains their stance rather than an effect on them."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "Actor 'Consumer electronics buyers' is marked 'adverse' without support. The source only says Goolsbee will watch consumer electronics prices to judge AI's impact. It does not say those prices are rising or hurting buyers, so the stated reason does not back the impact. Remove this actor or mark the impact as unknown or uncertain."
+     ],
+     "minor": [
+      "Spanish summary: 'los alzas' should be 'las alzas'.",
+      "The 'What a CD pays' move uses 'CDT' in Spanish, which is a Colombian product, while the why text describes US banks. The why_es also drops the mention of CDs ('el ahorro' only). Consider aligning the two versions.",
+      "'Overheated, demand-driven inflation' in the summary could use a brief plain-language gloss, e.g. 'too much spending pushing prices up'.",
+      "The watch note on PCE uses 'core reading' without explaining it. The source describes it as a better indicator of longer-term inflation pressures."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-19T11:31:39.389492+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+    "date": "2026-12-19",
+    "kind": "weekly",
+    "reason": "Weekly summary; the week it describes is over.",
+    "reason_es": "Resumen semanal: la semana que describe ya terminó."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-19T11:31:40.112126+00:00",
+  "stories": 40,
+  "with_analysis": 13,
+  "missing": [
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 3,
+   "review": 3
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 15605,
+    "out": 6223
+   },
+   "review": {
+    "in": 13243,
+    "out": 3886
+   }
+  },
+  "money": {
+   "run_usd": 0.2241,
+   "today_usd": 0.2241,
+   "allow_today_usd": 0.65,
+   "run_limit_usd": 0.325,
+   "month_usd": 5.925,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 3/30, review 3/30, US$0.22 of US$0.32 this run)"
+  ]
+ }
+}

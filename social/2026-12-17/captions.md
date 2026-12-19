@@ -84,3 +84,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-17-col
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming-es.png
+
+Goolsbee, de la Fed, dice que la demanda por la inteligencia artificial es una fuente «peligrosa» de inflación
+
+Austan Goolsbee, presidente de la Fed de Chicago, dijo en una entrevista con CNBC que la presión de precios por la construcción de centros de datos para inteligencia artificial se está volviendo inflación de demanda sobrecalentada.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga un CD (bueno para ti)
+↑ Qué tan rápido suben los precios (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming-en.png
+
+Fed's Goolsbee says AI-driven demand is becoming a 'dangerous' source of inflation
+
+Chicago Fed President Austan Goolsbee said in a CNBC interview that price pressure from AI data center building is turning into overheated, demand-driven inflation.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CD pays (good for you)
+↑ How fast prices rise (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming/?de=ig
+
+Not investment advice. #markets #investing #economy
+

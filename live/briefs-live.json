@@ -1,6 +1,270 @@
 {
  "briefs": [
   {
+   "id": "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "title": "Fed's Goolsbee says AI-driven demand is becoming a 'dangerous' source of inflation",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-17",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+   },
+   "summary": "Chicago Fed President Austan Goolsbee said in a CNBC interview that price pressure from AI data center building is turning into overheated, demand-driven inflation. He said that kind tends to last longer than price jumps from energy and tariffs, which are starting to fade. Eight days earlier, the Fed raised its benchmark rate a quarter percentage point to a range of 4% to 4.25%. Goolsbee would not say whether he favors another hike, and said the whole problem is on the inflation side.",
+   "actors": [
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Goolsbee says inflation has run above the Fed's 2% target for nearly six years, and he sees AI-driven demand making it harder to bring down."
+    },
+    {
+     "name": "Fed policymakers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Goolsbee says the problem is on the inflation side, not jobs, but he declined to commit to hikes, holding or cuts."
+    },
+    {
+     "name": "Consumer electronics buyers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Goolsbee says he will watch prices of items such as consumer electronics to judge AI's impact, but the source does not say those prices are rising."
+    }
+   ],
+   "watch": [
+    {
+     "text": "November reading of the PCE price index, the Fed's preferred inflation gauge, due from the Commerce Department next week",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Commerce Department release; economists expect the core reading could rise to 3.4%."
+    },
+    {
+     "text": "What will the Fed decide at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement after the meeting; the source says markets widely expect another hike."
+    },
+    {
+     "text": "Prices of consumer electronics and other goods outside AI-focused sectors",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check CPI and PCE category data for signs of spillover."
+    }
+   ],
+   "unknowns": [
+    "Will Goolsbee support another rate hike in January?",
+    "How much of current inflation comes from AI demand compared with other causes?",
+    "Will the November core PCE reading reach 3.4%?"
+   ],
+   "tags": [
+    "Fed",
+    "Goolsbee",
+    "AI",
+    "inflation",
+    "interest rates",
+    "PCE"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If inflation stays high, the Fed tends to keep rates up or raise them, and loans and cards cost more.",
+      "why_es": "Si la inflación sigue alta, la Fed suele mantener o subir sus tasas, y los préstamos y tarjetas cuestan más."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to push up what banks pay on savings and CDs.",
+      "why_es": "Tasas más altas de la Fed suelen subir lo que los bancos pagan por el ahorro."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Demand-driven inflation tends to be more persistent, so prices may keep rising faster for longer.",
+      "why_es": "La inflación por demanda suele ser más persistente, así que los precios pueden seguir subiendo rápido por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Goolsbee, de la Fed, dice que la demanda por la inteligencia artificial es una fuente «peligrosa» de inflación",
+    "summary": "Austan Goolsbee, presidente de la Fed de Chicago, dijo en una entrevista con CNBC que la presión de precios por la construcción de centros de datos para inteligencia artificial se está volviendo inflación de demanda sobrecalentada. Según él, ese tipo suele durar más que las alzas por energía y aranceles, que empiezan a ceder. Ocho días antes, la Fed subió su tasa de referencia un cuarto de punto porcentual, a un rango de 4 % a 4,25 %. Goolsbee no quiso decir si apoya otra alza y afirmó que todo el problema está en la inflación.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Goolsbee dice que la inflación lleva casi seis años por encima de la meta de 2 % de la Fed y que la demanda por IA hace más difícil bajarla."
+     },
+     {
+      "name": "Autoridades de la Fed",
+      "reason": "Goolsbee dice que el problema está en la inflación y no en el empleo, pero no quiso comprometerse con alzas, pausas ni recortes."
+     },
+     {
+      "name": "Compradores de electrónicos",
+      "reason": "Goolsbee dice que vigilará los precios de productos como la electrónica de consumo para medir el efecto de la IA, pero la fuente no dice que esos precios estén subiendo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dato de noviembre del índice de precios PCE, la medida de inflación preferida de la Fed, que publica el Departamento de Comercio la próxima semana",
+      "note": "Revisar la publicación del Departamento de Comercio; los economistas esperan que el dato básico suba a 3,4 %."
+     },
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de enero?",
+      "note": "Revisar el comunicado de la Fed tras la reunión; la fuente dice que el mercado espera ampliamente otra alza."
+     },
+     {
+      "text": "Precios de la electrónica de consumo y de otros bienes fuera de los sectores de IA",
+      "note": "Revisar las categorías de datos del IPC y del PCE para ver si la presión se contagia."
+     }
+    ],
+    "unknowns": [
+     "¿Apoyará Goolsbee otra alza de tasas en enero?",
+     "¿Cuánto de la inflación actual viene de la demanda por IA y cuánto de otras causas?",
+     "¿Llegará el dato básico del PCE de noviembre a 3,4 %?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "title": "Colombia's central bank raised its rate to 12.50%, and analysts say the dollar may ease",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-18",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/decision-del-banco-de-la-republica-podria-presionar-a-la-baja-el-dolar-en-colombia-segun-analistas/"
+   },
+   "summary": "BanRep raised its interest rate by 25 basis points (a quarter of a percentage point) to 12.50%. Analysts quoted by Bloomberg Línea say this may push the dollar down in Colombia, though structural pressures would limit the drop. The dollar closed Friday at 3,429 pesos, down 0.78% on the day. In BanRep's latest survey, analysts had expected rates to stay put and end the year at 12.25%. Annual inflation reached 6.6% in November.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Analysts say the higher rate gap with other countries keeps attracting investors who borrow in cheap currencies to earn more in pesos, which supports the peso."
+    },
+    {
+     "name": "Households and firms with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher BanRep rate tends to make credit more expensive."
+    },
+    {
+     "name": "Importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the cost in pesos of what they buy abroad."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A cheaper dollar means fewer pesos for each dollar they receive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where will the dollar trade in Colombia at the end of 2026?",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the year-end close with analysts' range of 3,400 to 3,600 pesos."
+    },
+    {
+     "text": "What will BanRep decide at its next meetings, and will inflation keep rising?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's decisions and DANE's monthly inflation figures."
+    }
+   ],
+   "unknowns": [
+    "Is this a one-off move or the start of more rate increases?",
+    "How long will the dollar inflows from government borrowing last?"
+   ],
+   "tags": [
+    "BanRep",
+    "dollar",
+    "interest rates",
+    "peso",
+    "inflation"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans.",
+      "why_es": "Cuando el banco central sube su tasa, los bancos suelen cobrar más por los créditos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay on savings.",
+      "why_es": "Una tasa más alta del banco central suele subir lo que pagan los bancos por el ahorro."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "A higher rate tends to draw dollars into Colombia, which lowers the dollar's price in pesos.",
+      "why_es": "Una tasa más alta suele atraer dólares al país, lo que baja el precio del dólar en pesos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Banco de la República subió su tasa a 12,50 % y analistas ven un dólar a la baja",
+    "summary": "BanRep subió su tasa de interés en 25 puntos básicos (un cuarto de punto porcentual) hasta 12,50 %. Analistas citados por Bloomberg Línea dicen que esto podría empujar el dólar a la baja en Colombia, aunque factores estructurales limitarían la caída. El dólar cerró el viernes en $3.429, con una baja de 0,78 % en el día. En la última encuesta de BanRep, los analistas esperaban que la tasa se quedara quieta y cerrara el año en 12,25 %. La inflación anual llegó a 6,6 % en noviembre.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Según los analistas, la mayor diferencia de tasas con otros países sigue atrayendo a inversionistas que se endeudan en monedas baratas para ganar más en pesos, y eso respalda al peso."
+     },
+     {
+      "name": "Hogares y empresas con créditos",
+      "reason": "Una tasa más alta de BanRep suele encarecer los créditos."
+     },
+     {
+      "name": "Importadores y quienes pagan en dólares",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo que compran en el exterior."
+     },
+     {
+      "name": "Exportadores y quienes reciben dólares",
+      "reason": "Un dólar más barato les deja menos pesos por cada dólar que reciben."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿En qué nivel cerrará el dólar en Colombia a finales de 2026?",
+      "note": "Comparar el cierre del año con el rango de $3.400 a $3.600 que dan los analistas."
+     },
+     {
+      "text": "¿Qué decidirá BanRep en sus próximas reuniones y seguirá subiendo la inflación?",
+      "note": "Revisar las decisiones de BanRep y la inflación mensual del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Es un movimiento aislado o el inicio de más alzas de tasas?",
+     "¿Cuánto durarán las entradas de dólares por el endeudamiento del Gobierno?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
    "title": "Colombian dollar opens up 11 pesos at 3,469 pesos before BanRep rate decision",
    "category": "Macro data",
@@ -2569,110 +2833,6 @@
    }
   },
   {
-   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
-   "title": "The dollar fell 16 pesos this week in Colombia, to 3,507 pesos on Dec. 12",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-12",
-   "evidence": "B",
-   "source": {
-    "name": "Portafolio",
-    "url": "https://www.portafolio.co/economia/finanzas/el-precio-del-dolar-en-colombia-bajo-16-durante-la-semana-y-se-ubico-por-arriba-de-los-3-508172"
-   },
-   "summary": "The official exchange rate (TRM) fell from 3,523.12 pesos per dollar on Dec. 7 to 3,507.07 pesos on Dec. 12, a drop of 16.05 pesos, or 0.455%. The day before, Dec. 11, it was 3,530.93 pesos, so it fell 23.86 pesos in one day. On Dec. 11 the dollar traded between 3,489.10 and 3,539.90 pesos in the interbank market. Over the past 12 months the exchange rate has changed by -7.3%, and so far this year by -6.0%.",
-   "actors": [
-    {
-     "name": "Importers and households buying imported goods",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "A cheaper dollar lowers the peso cost of imported goods and of dollar debts."
-    },
-    {
-     "name": "Exporters and families receiving remittances",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "A cheaper dollar means fewer pesos for each dollar earned or received."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Official exchange rate (TRM) in the coming weeks versus 3,507.07 pesos",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the daily TRM published by the Superintendencia Financiera."
-    },
-    {
-     "text": "Whether the dollar stays below the 3,523 pesos of Dec. 7",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare weekly closes in Portafolio or Banco de la República data."
-    }
-   ],
-   "unknowns": [
-    "What drove the weekly drop in the dollar?",
-    "Will the fall continue into year end?",
-    "Why does the source report a monthly change of 6.9% while the yearly change is negative?"
-   ],
-   "tags": [
-    "dollar",
-    "TRM",
-    "peso",
-    "exchange rate",
-    "Colombia"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": -1,
-      "good": 0,
-      "why_en": "A lower dollar tends to help those who buy or owe in dollars and hurt those who earn in dollars.",
-      "why_es": "Un dólar más bajo suele favorecer a quien compra o debe en dólares y perjudicar a quien gana en dólares."
-     },
-     {
-      "en": "Prices of imported goods",
-      "es": "Precios de productos importados",
-      "dir": -1,
-      "good": 1,
-      "why_en": "A cheaper dollar tends to make imports cost fewer pesos.",
-      "why_es": "Un dólar más barato suele hacer que las importaciones cuesten menos pesos."
-     }
-    ]
-   },
-   "es": {
-    "title": "El dólar bajó 16 pesos en la semana en Colombia y cerró en 3.507 pesos el 12 de diciembre",
-    "summary": "La tasa de cambio oficial (TRM) pasó de 3.523,12 pesos por dólar el 7 de diciembre a 3.507,07 pesos el 12 de diciembre. Bajó 16,05 pesos, un 0,455 %. El día anterior, el 11 de diciembre, estaba en 3.530,93 pesos, así que cayó 23,86 pesos en un día. El 11 de diciembre el dólar se movió entre 3.489,10 y 3.539,90 pesos en el mercado interbancario. En 12 meses la tasa de cambio ha variado -7,3 % y en lo corrido del año -6,0 %.",
-    "actors": [
-     {
-      "name": "Importadores y hogares que compran productos importados",
-      "reason": "Un dólar más barato reduce el costo en pesos de lo importado y de las deudas en dólares."
-     },
-     {
-      "name": "Exportadores y familias que reciben remesas",
-      "reason": "Un dólar más barato significa menos pesos por cada dólar ganado o recibido."
-     }
-    ],
-    "watch": [
-     {
-      "text": "La TRM en las próximas semanas frente a 3.507,07 pesos",
-      "note": "Revisar la TRM diaria publicada por la Superintendencia Financiera."
-     },
-     {
-      "text": "Si el dólar se mantiene por debajo de los 3.523 pesos del 7 de diciembre",
-      "note": "Comparar los cierres semanales en Portafolio o datos del Banco de la República."
-     }
-    ],
-    "unknowns": [
-     "¿Qué causó la baja semanal del dólar?",
-     "¿Seguirá la caída hacia el cierre del año?",
-     "¿Por qué la fuente reporta una variación mensual de 6,9 % si la anual es negativa?"
-    ]
-   }
-  },
-  {
    "id": "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab",
    "title": "Wall Street fell sharply as investors worried about stubborn inflation and higher interest rates",
    "category": "Other",
@@ -4995,125 +5155,9 @@
      "¿Será suficiente el aumento para frenar la inflación?"
     ]
    }
-  },
-  {
-   "id": "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-",
-   "title": "Banco de Bogotá expects unemployment in Colombia's 13 main cities to average 9.4% in 2027",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-07",
-   "evidence": "B",
-   "source": {
-    "name": "Semana",
-    "url": "https://www.semana.com/economia/macroeconomia/articulo/desempleo-en-colombia-subiria-en-2027-por-el-bajo-crecimiento-y-el-ajuste-fiscal/202643/"
-   },
-   "summary": "Banco de Bogotá's economics team projects that unemployment in the 13 main cities will average 9.4% in 2027. That is 0.6 percentage points above the 8.8% it estimates for the end of 2026. The bank blames weak economic growth and less government hiring because of the fiscal adjustment. In October the national rate, adjusted for seasonal effects, rose from 8.7% to 8.9%. The bank says 362,000 jobs were lost that month, and only 11% of the people who stopped working started looking for a job. If the number of people looking for work had stayed as in September, the rate would have been 10%, according to the bank.",
-   "actors": [
-    {
-     "name": "Agricultural workers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Farm employment fell by 484,000 people compared with a year earlier, six straight months of annual declines, and the bank links it to El Niño."
-    },
-    {
-     "name": "Hotels and restaurants",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The bank says these businesses have 110,000 fewer employed people than a year ago, with fewer foreign tourists and less household spending on restaurants."
-    },
-    {
-     "name": "Government contractors and public employees",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The bank says spending cuts under the fiscal adjustment could mean fewer public hires in 2027."
-    },
-    {
-     "name": "Social services, industry and commerce",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "These sectors added 155,000, 76,000 and 62,000 employed people, which offset part of the losses elsewhere."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Next DANE unemployment figure, to see whether the rate keeps rising after 8.9% in October",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the new monthly DANE release with the 8.9% seasonally adjusted rate for October."
-    },
-    {
-     "text": "Whether farm employment keeps falling beyond six straight months of annual declines",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the DANE sector employment tables for agriculture in the next releases."
-    },
-    {
-     "text": "Whether the 2027 public spending adjustment reduces government hiring",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow the fiscal adjustment debate and government hiring announcements."
-    }
-   ],
-   "unknowns": [
-    "How much of the October drop in employed people reflects people who became self-employed and how much reflects people who gave up looking?",
-    "How large will the cut in government hiring be in 2027?",
-    "Will the weather effects on crops fade during 2027?"
-   ],
-   "tags": [
-    "unemployment",
-    "Colombia",
-    "2027",
-    "fiscal adjustment",
-    "Banco de Bogotá",
-    "jobs"
-   ],
-   "es": {
-    "title": "El Banco de Bogotá prevé que el desempleo en las 13 ciudades principales sea de 9,4 % en 2027",
-    "summary": "El equipo de Investigaciones Económicas del Banco de Bogotá proyecta que el desempleo en las 13 ciudades principales promediará 9,4 % en 2027. Eso es 0,6 puntos porcentuales más que el 8,8 % que estima para el cierre de 2026. El banco lo atribuye al bajo crecimiento de la economía y a que el Estado contrataría menos por el ajuste fiscal. En octubre la tasa nacional, ajustada por factores estacionales, subió de 8,7 % a 8,9 %. Según el banco, ese mes se perdieron 362.000 empleos y solo el 11 % de quienes dejaron de trabajar empezó a buscar empleo. Si la cantidad de personas que buscan trabajo se hubiera mantenido como en septiembre, la tasa habría sido de 10 %.",
-    "actors": [
-     {
-      "name": "Trabajadores del agro",
-      "reason": "El empleo agrícola cayó en 484.000 personas frente a un año antes, seis meses seguidos de caídas anuales, y el banco lo relaciona con El Niño."
-     },
-     {
-      "name": "Hoteles y restaurantes",
-      "reason": "El banco dice que estos negocios tienen 110.000 ocupados menos que hace un año, por la menor llegada de turistas extranjeros y el menor gasto de los hogares en restaurantes."
-     },
-     {
-      "name": "Contratistas y empleados del Estado",
-      "reason": "El banco señala que el recorte del gasto por el ajuste fiscal podría traducirse en menos contratación pública en 2027."
-     },
-     {
-      "name": "Servicios sociales, industria y comercio",
-      "reason": "Estos sectores sumaron 155.000, 76.000 y 62.000 ocupados, lo que compensó parte de las caídas en otras ramas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "La próxima cifra de desempleo del DANE, para ver si la tasa sigue subiendo después del 8,9 % de octubre",
-      "note": "Comparar la nueva publicación mensual del DANE con la tasa de 8,9 % de octubre, ajustada por factores estacionales."
-     },
-     {
-      "text": "Si el empleo agrícola sigue cayendo después de seis meses seguidos de caídas anuales",
-      "note": "Revisar las tablas de empleo por sector del DANE en las próximas publicaciones."
-     },
-     {
-      "text": "Si el ajuste del gasto público en 2027 reduce la contratación del Estado",
-      "note": "Seguir la discusión del ajuste fiscal y los anuncios de contratación del Gobierno."
-     }
-    ],
-    "unknowns": [
-     "¿Qué parte de la caída de ocupados en octubre corresponde a personas que se volvieron independientes y cuál a personas que dejaron de buscar empleo?",
-     "¿Qué tan grande será el recorte en la contratación del Estado en 2027?",
-     "¿Se irán disipando en 2027 los efectos del clima sobre los cultivos?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-18T16:09:04.799588+00:00",
+ "updatedAt": "2026-12-19T11:31:41.394150+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5130,33 +5174,10 @@
   "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
   "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+  "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
   "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab"
  ],
  "insights": {
-  "2026-12-07-banco-de-bogot-expects-unemployment-in-colombia-": {
-   "tease": "Banco de Bogotá expects unemployment in the 13 main cities to average 9.4% in 2027. That is 0.6 percentage points above the 8.8% it sees for the end of 2026. The bank points to weak growth and less government hiring. October's 8.9% may also look better than it is, because many people left the labor force.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If growth stays weak and the fiscal adjustment cuts public hiring, unemployment tends to drift toward that 9.4% average. If more people who stopped working start looking again, the measured rate tends to jump. The bank says October would have hit 10% at September's level of job search. If social services, industry and commerce keep adding jobs, they tend to offset part of the damage."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [],
-   "checked": 40,
-   "es": {
-    "tease": "El Banco de Bogotá prevé que el desempleo en las 13 ciudades principales promedie 9,4 % en 2027. Son 0,6 puntos porcentuales más que el 8,8 % que estima para el cierre de 2026. El banco señala el bajo crecimiento y la menor contratación del Estado. El 8,9 % de octubre también puede verse mejor de lo que es, porque mucha gente salió de la fuerza laboral.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el crecimiento sigue débil y el ajuste fiscal recorta la contratación pública, el desempleo tiende a acercarse a ese promedio de 9,4 %. Si más personas que dejaron de trabajar vuelven a buscar empleo, la tasa medida tiende a saltar. El banco dice que en octubre habría llegado a 10 % con la búsqueda de septiembre. Si servicios sociales, industria y comercio siguen sumando empleos, tienden a compensar parte del daño."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s": {
    "tease": "BBVA Research thinks El Niño will keep pushing prices up in Colombia. It sees annual inflation at 7.0% at the end of 2026 and a peak near 7.35% in April 2027. Food, energy and contracts tied to past inflation drive it. The 3% target looks far away, and shoppers tend to notice first at the store.",
    "first": {
@@ -5473,37 +5494,6 @@
     ]
    }
   },
-  "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t": {
-   "tease": "The official dollar rate, the TRM, ended the week at 3,507.07 pesos. On Dec. 7 it was 3,523.12. That is 16.05 pesos less, or 0.455%. Most of the move came in one day, from 3,530.93 on Dec. 11, a drop of 23.86 pesos. Over 12 months the dollar is down 7.3%, so it buys fewer pesos than a year ago.",
-   "first": {
-    "h": "Scenarios",
-    "p": "The study looks at daily drops of 1.5% or more, and this one was smaller, so the match is loose. In those 127 past cases, the dollar was higher 20 trading days later in 53 of 126 (42%). The past is mixed. Colombian stocks in dollars were up 5 trading days later in 65 of 101 cases (64%), a tendency that may be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "trm_down",
-     "n": 127,
-     "en": "The dollar drops 1.5% or more against the peso in a day",
-     "es": "El dólar cae 1,5% o más en un día frente al peso"
-    }
-   ],
-   "checked": 20,
-   "es": {
-    "tease": "La tasa de cambio oficial, la TRM, cerró la semana en 3.507,07 pesos. El 7 de diciembre estaba en 3.523,12. Son 16,05 pesos menos, un 0,455 %. Casi todo el movimiento llegó en un día, desde 3.530,93 el 11 de diciembre, una caída de 23,86 pesos. En 12 meses el dólar baja 7,3 %, así que hoy compra menos pesos que hace un año.",
-    "first": {
-     "h": "Escenarios",
-     "p": "El estudio mira caídas diarias de 1,5 % o más, y esta fue menor, así que la comparación es floja. En esos 127 casos pasados, el dólar estaba más alto 20 días hábiles después en 53 de 126 (42 %). El pasado es mixto. Las acciones colombianas en dólares subieron 5 días hábiles después en 65 de 101 casos (64 %), una tendencia que puede ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c": {
    "tease": "Business groups and unions are far apart. Employers ask for 6.77%, built from 6.62% inflation to November plus 0.15% productivity. Unions ask for 16%, citing a 'living wage'. The columnist expects no deal, so the Government would set the raise by decree. This is one writer's opinion, and the final number is still open.",
    "first": {
@@ -5534,7 +5524,7 @@
   "closed": 7,
   "held": 4,
   "expected": 64,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5692,6 +5682,13 @@
    "kind": "quote",
    "reason": "Market price of a single day; it no longer describes the current price.",
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+   "date": "2026-12-19",
+   "kind": "weekly",
+   "reason": "Weekly summary; the week it describes is over.",
+   "reason_es": "Resumen semanal: la semana que describe ya terminó."
   }
  ],
  "insight_failed": {

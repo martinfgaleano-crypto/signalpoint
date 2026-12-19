@@ -114,3 +114,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-18-fed
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50-es.png
+
+El Banco de la República subió su tasa a 12,50 % y analistas ven un dólar a la baja
+
+BanRep subió su tasa de interés en 25 puntos básicos (un cuarto de punto porcentual) hasta 12,50 %.
+
+Qué significa para ti:
+↑ Tasas de créditos y tarjetas (malo para ti)
+↑ Lo que paga un CDT (bueno para ti)
+↓ El dólar en pesos (depende de tu caso)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50-en.png
+
+Colombia's central bank raised its rate to 12.50%, and analysts say the dollar may ease
+
+BanRep raised its interest rate by 25 basis points (a quarter of a percentage point) to 12.50%.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CDT pays (good for you)
+↓ The dollar in pesos (depends on your case)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50/?de=ig
+
+Not investment advice. #markets #investing #economy
+
