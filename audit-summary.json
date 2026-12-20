@@ -1015,16 +1015,16 @@
     ],
     "removed": []
    },
-   "drafted": 2,
+   "drafted": 3,
    "rejected_by_gate": 1,
-   "held_by_review": 2,
+   "held_by_review": 3,
    "published": 0,
    "held_by_publish_limit": 0,
    "fixed_then_published": 0,
    "last_run": {
     "calls": {
-     "draft": 4,
-     "review": 2
+     "draft": 1,
+     "review": 1
     },
     "limits": {
      "draft": 30,
@@ -1032,28 +1032,27 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 1,
+    "fixes": 0,
     "tokens": {
      "draft": {
-      "in": 25525,
-      "out": 7840
+      "in": 6576,
+      "out": 1612
      },
      "review": {
-      "in": 11244,
-      "out": 3437
+      "in": 6080,
+      "out": 1166
      }
     },
     "money": {
-     "run_usd": 0.2432,
-     "today_usd": 0.2432,
+     "run_usd": 0.0769,
+     "today_usd": 0.3201,
      "allow_today_usd": 0.6644,
-     "run_limit_usd": 0.3322,
-     "month_usd": 6.2911,
+     "run_limit_usd": 0.4538,
+     "month_usd": 6.368,
      "month_cap_usd": 20.0
     },
     "hit": [
-     "fix stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)",
-     "drafting stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)"
+     "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.32 of US$0.45 this run)"
     ]
    },
    "short_of_min": 5

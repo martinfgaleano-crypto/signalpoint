@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-20T11:30:26.314754+00:00",
+ "generatedAt": "2026-12-20T15:36:47.373159+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "3 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
-  "US Energy Information Administration": "2 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-19 22:01:00)",
-  "Portafolio": "10 (first date: 2026-12-19T17:06:36-05:00)",
-  "La República": "60 (first date: Sun, 20 Dec 2026 05:03:48 +0000)",
-  "Bloomberg Línea": "17 (first date: Sun, 20 Dec 2026 07:00:00 +0000)",
+  "US Energy Information Administration": "1 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-20 14:00:00)",
+  "Portafolio": "10 (first date: 2026-12-20T10:16:01-05:00)",
+  "La República": "60 (first date: Sun, 20 Dec 2026 15:32:48 +0000)",
+  "Bloomberg Línea": "13 (first date: Sun, 20 Dec 2026 07:00:00 +0000)",
   "Bloomberg Línea (economía)": "15 (first date: Sat, 19 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "26 (first date: Sun, 20 Dec 2026 11:19:57 +0000)",
-  "El Colombiano (negocios)": "33 (first date: Sun, 20 Dec 2026 01:33:55 GMT)",
+  "Semana (economía)": "24 (first date: Sun, 20 Dec 2026 11:30:31 +0000)",
+  "El Colombiano (negocios)": "27 (first date: Tue, 15 Dec 2026 20:05:12 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "1 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "2 (first date: Fri, 18 Dec 2026 16:12:39 -0500)",
-  "US Census Bureau (economic indicators)": "1 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
-  "CNBC Economy": "2 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
-  "CNBC Finance": "7 (first date: Sat, 19 Dec 2026 04:28:46 GMT)",
-  "NPR Business": "8 (first date: Sun, 20 Dec 2026 05:00:00 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "1 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
+  "CNBC Finance": "5 (first date: Sat, 19 Dec 2026 04:28:46 GMT)",
+  "NPR Business": "9 (first date: Sun, 20 Dec 2026 07:02:55 -0500)",
   "NPR Economy": "2 (first date: Sat, 19 Dec 2026 17:19:17 -0500)",
-  "PBS NewsHour (economy)": "4 (first date: Sat, 19 Dec 2026 15:08:13 -0500)",
-  "CBS MoneyWatch": "17 (first date: Sat, 19 Dec 2026 11:17:00 -0500)",
-  "The Guardian (US business)": "9 (first date: Fri, 18 Dec 2026 11:00:05 GMT)"
+  "PBS NewsHour (economy)": "3 (first date: Sat, 19 Dec 2026 15:08:13 -0500)",
+  "CBS MoneyWatch": "14 (first date: Sat, 19 Dec 2026 11:17:00 -0500)",
+  "The Guardian (US business)": "8 (first date: Sun, 20 Dec 2026 14:00:07 GMT)"
  },
  "briefs": [
   {
@@ -293,6 +293,112 @@
      "¿Qué efectos laborales tendrá la ley de rescate fiscal?"
     ]
    }
+  },
+  {
+   "id": "2026-12-20-uribe-says-a-wealth-tax-on-top-of-higher-wage-co",
+   "title": "Uribe says a wealth tax on top of higher wage costs would hurt investment and jobs in Colombia",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-20",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/empleo/aumento-del-salario-minimo-e-impuesto-al-patrimonio-uribe-advierte-sobre-los-riesgos-para-la-inversion-y-el-empleo-508670"
+   },
+   "summary": "Former president Álvaro Uribe said in two posts on X that employers already face higher labor and tax costs, and that adding a wealth tax would be too much. He said the minimum wage with the transport subsidy rose 36.86% in two years. He also said the previous government raised the Sunday and holiday surcharge from 75% to 100% and added 2 hours of night surcharge. Uribe argued that without investor confidence, quality jobs and social spending are not possible. The wealth tax is under discussion in the tax reform.",
+   "actors": [
+    {
+     "name": "Colombian employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Uribe says a wealth tax would add to higher minimum wage, surcharges, the temporary income tax surcharge and payroll contributions."
+    },
+    {
+     "name": "Investors in Colombia",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Uribe says capital goes where conditions are better, so a wealth tax could weigh on investment, though this is his view."
+    },
+    {
+     "name": "Workers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Uribe says jobs depend on investment, but the source gives no data on the effect on hiring."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the final tax reform keeps the wealth tax",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the final text approved by Congress."
+    },
+    {
+     "text": "How Uribe's party votes on the rescue law and the tax reform",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check congressional vote reports."
+    }
+   ],
+   "unknowns": [
+    "Will the wealth tax stay in the final reform?",
+    "How much would the wealth tax collect and who would pay it?",
+    "Would higher costs actually reduce hiring?"
+   ],
+   "tags": [
+    "Uribe",
+    "wealth tax",
+    "minimum wage",
+    "tax reform",
+    "employers"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, higher costs for employers tend to slow hiring and raises.",
+      "why_es": "Si pasa, mayores costos para los empleadores suelen frenar la contratación y los aumentos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Uribe dice que un impuesto al patrimonio sumado a mayores costos laborales afectaría la inversión y el empleo",
+    "summary": "El expresidente Álvaro Uribe dijo en dos publicaciones en X que los empleadores ya enfrentan mayores cargas laborales y tributarias, y que sumar el impuesto al patrimonio sería demasiado. Afirmó que el salario mínimo con subsidio de transporte creció 36,86 % en dos años. Añadió que el Gobierno anterior subió el recargo dominical y festivo de 75 % a 100 % y agregó 2 horas de recargo nocturno. Uribe sostuvo que sin confianza de los inversionistas no hay empleo de calidad ni financiación de lo social. El impuesto al patrimonio se discute en la reforma tributaria.",
+    "actors": [
+     {
+      "name": "Empleadores colombianos",
+      "reason": "Uribe dice que el impuesto al patrimonio se sumaría al salario mínimo, los recargos, la sobretasa de renta y los aportes parafiscales."
+     },
+     {
+      "name": "Inversionistas en Colombia",
+      "reason": "Uribe dice que el capital va donde hay mejores condiciones, así que el impuesto podría pesar sobre la inversión; es su opinión."
+     },
+     {
+      "name": "Trabajadores",
+      "reason": "Uribe dice que el empleo depende de la inversión, pero la fuente no da datos del efecto en la contratación."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la reforma tributaria final mantiene el impuesto al patrimonio",
+      "note": "Revisar el texto final aprobado por el Congreso."
+     },
+     {
+      "text": "Cómo vota el partido de Uribe la Ley de Rescate y la reforma tributaria",
+      "note": "Revisar los reportes de las votaciones en el Congreso."
+     }
+    ],
+    "unknowns": [
+     "¿Se mantendrá el impuesto al patrimonio en la reforma final?",
+     "¿Cuánto recaudaría el impuesto al patrimonio y quién lo pagaría?",
+     "¿Los mayores costos reducirían de verdad la contratación?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -305,23 +411,23 @@
   }
  ],
  "candidates": {
-  "from_feeds": 272,
-  "after_filter": 75,
+  "from_feeds": 251,
+  "after_filter": 66,
   "sample": [
-   "Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petr",
-   "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "“El incremento en las cargas laborales golpea únicamente a la formalidad”, la advertencia ",
-   "Banco de la República subió las tasas de interés a 12,5%",
-   "Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés e",
-   "Producer Price Index: November 2026 (BLS data)",
+   "Aumento del salario mínimo e impuesto al patrimonio: Uribe advierte sobre los riesgos para",
    "Federal Reserve Board issues enforcement action with former employee of Heritage State Ban",
-   "Colombia en el top 15 de mercados de Airbnb con 100.000 anuncios"
+   "¿Por la cuota de administración puede subir el precio del arriendo en Colombia más que la ",
+   "Banco de la República subió las tasas de interés a 12,5%",
+   "Dólar más barato: así cerró el precio de la divisa la tercera semana de diciembre",
+   "Producer Price Index: November 2026 (BLS data)",
+   "The store that lost its way: historic Paris emporium BHV facing collapse",
+   "“Los irritantes comerciales, no se limitan a los aranceles”: Consejo de Empresas Americana"
   ],
   "dropped": {
-   "seen": 15,
+   "seen": 14,
    "skip": 2,
-   "no_topic": 162,
-   "duplicate": 4
+   "no_topic": 155,
+   "duplicate": 3
   },
   "raw_sample": [
    [
@@ -357,13 +463,19 @@
   ]
  },
  "this_run": [
-  "Bloomberg Línea | Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petr",
-  "CNBC Finance | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-  "Semana (economía) | “El incremento en las cargas laborales golpea únicamente a la formalidad”, la advertencia ",
+  "Portafolio | Aumento del salario mínimo e impuesto al patrimonio: Uribe advierte sobre los riesgos para",
+  "Federal Reserve | Federal Reserve Board issues enforcement action with former employee of Heritage State Ban",
+  "Valora Analitik | ¿Por la cuota de administración puede subir el precio del arriendo en Colombia más que la ",
   "El Colombiano (negocios) | Banco de la República subió las tasas de interés a 12,5%",
-  "Valora Analitik | Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés e"
+  "Semana (economía) | Dólar más barato: así cerró el precio de la divisa la tercera semana de diciembre"
  ],
  "duplicates_skipped": [
+  {
+   "title": "Petro arremete contra el Banco de la República por decisión de elevar al 12,50% la tasa de interés en Colombia",
+   "url": "https://www.portafolio.co/economia/crecimiento/petro-arremete-contra-el-banco-de-la-republica-por-decision-de-elevar-al-12-5-la-tasa-de-interes-en-colombia-508668",
+   "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "why": "same distinctive figure"
+  },
   {
    "title": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50%",
    "url": "https://www.elcolombiano.com/negocios/abrir-cdt-diciembre-cambios-aumento-tasa-interes-banco-de-la-republica-12-50-ahorros-deudas-EH45067322",
@@ -371,21 +483,9 @@
    "why": "same distinctive figure"
   },
   {
-   "title": "Dólar abrió este viernes a la baja: se cotiza en $3.469,75, $16,68 por debajo de la TRM",
-   "url": "https://www.elcolombiano.com/negocios/dolar-hoy-abrio-viernes-18-diciembre-a-la-baja-trm-3469-ED45023575",
-   "duplicate_of": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
-   "why": "same distinctive figure"
-  },
-  {
    "title": "Banco central colombiano subió tasas en 25 puntos básicos hasta el 12,50%",
    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-central-colombiano-subio-tasas-en-25-puntos-basicos-hasta-el-1250/",
    "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "La economía colombiana pierde fuerza: apenas creció 0,59 % en octubre y sigue la desaceleración",
-   "url": "https://www.semana.com/economia/macroeconomia/articulo/la-economia-colombiana-pierde-fuerza-apenas-crecio-059-en-octubre-y-sigue-la-desaceleracion/202622/",
-   "duplicate_of": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
    "why": "same distinctive figure"
   }
  ],
@@ -445,23 +545,37 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-20-uribe-says-a-wealth-tax-on-top-of-higher-wage-co",
+   "title": "Uribe says a wealth tax on top of higher wage costs would hurt investment and jobs in Colombia",
+   "url": "https://www.portafolio.co/economia/empleo/aumento-del-salario-minimo-e-impuesto-al-patrimonio-uribe-advierte-sobre-los-riesgos-para-la-inversion-y-el-empleo-508670",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "The 'Investors in Colombia' impact is 'mixed', but the source shows no upside for investors. Only Uribe's negative view appears, so 'undetermined' would fit better.",
+     "The second watch item mentions the 'rescue law' (Ley de Rescate) without explaining it. The source mentions it only in a related-article headline, about Centro Democrático's conditions for backing it.",
+     "'Sunday and holiday surcharge' and 'night surcharge' could say briefly that these are extra pay rates for work on those days and hours, for readers with no finance background.",
+     "The Spanish title drops 'in Colombia', which the English title includes. This is a small wording difference.",
+     "The 'Regulation' category could arguably be 'Fiscal/Taxes'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
-    "date": "2026-12-20",
-    "kind": "watch",
-    "reason": "Everything this brief said to watch has already happened.",
-    "reason_es": "Todo lo que esta nota decía vigilar ya ocurrió."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-20T11:31:55.391825+00:00",
+  "checkedAt": "2026-12-20T15:37:13.631126+00:00",
   "stories": 39,
   "with_analysis": 12,
   "missing": [
@@ -499,8 +613,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 4,
-   "review": 2
+   "draft": 1,
+   "review": 1
   },
   "limits": {
    "draft": 30,
@@ -508,28 +622,27 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 1,
+  "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 25525,
-    "out": 7840
+    "in": 6576,
+    "out": 1612
    },
    "review": {
-    "in": 11244,
-    "out": 3437
+    "in": 6080,
+    "out": 1166
    }
   },
   "money": {
-   "run_usd": 0.2432,
-   "today_usd": 0.2432,
+   "run_usd": 0.0769,
+   "today_usd": 0.3201,
    "allow_today_usd": 0.6644,
-   "run_limit_usd": 0.3322,
-   "month_usd": 6.2911,
+   "run_limit_usd": 0.4538,
+   "month_usd": 6.368,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "fix stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)",
-   "drafting stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)"
+   "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.32 of US$0.45 this run)"
   ]
  }
 }
