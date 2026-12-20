@@ -1,0 +1,535 @@
+{
+ "generatedAt": "2026-12-20T11:30:26.314754+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "3 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-19 22:01:00)",
+  "Portafolio": "10 (first date: 2026-12-19T17:06:36-05:00)",
+  "La República": "60 (first date: Sun, 20 Dec 2026 05:03:48 +0000)",
+  "Bloomberg Línea": "17 (first date: Sun, 20 Dec 2026 07:00:00 +0000)",
+  "Bloomberg Línea (economía)": "15 (first date: Sat, 19 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "26 (first date: Sun, 20 Dec 2026 11:19:57 +0000)",
+  "El Colombiano (negocios)": "33 (first date: Sun, 20 Dec 2026 01:33:55 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Fri, 18 Dec 2026 16:12:39 -0500)",
+  "US Census Bureau (economic indicators)": "1 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "2 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
+  "CNBC Finance": "7 (first date: Sat, 19 Dec 2026 04:28:46 GMT)",
+  "NPR Business": "8 (first date: Sun, 20 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "2 (first date: Sat, 19 Dec 2026 17:19:17 -0500)",
+  "PBS NewsHour (economy)": "4 (first date: Sat, 19 Dec 2026 15:08:13 -0500)",
+  "CBS MoneyWatch": "17 (first date: Sat, 19 Dec 2026 11:17:00 -0500)",
+  "The Guardian (US business)": "9 (first date: Fri, 18 Dec 2026 11:00:05 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-20-goldman-sachs-executive-expects-stocks-and-bonds",
+   "title": "Goldman Sachs executive expects stocks and bonds to do well and oil to fall in 2027",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-20",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/"
+   },
+   "summary": "Ashok Varadhan, co-head of Global Banking & Markets at Goldman Sachs, said on a podcast that he expects stocks and bonds to do very well in 2027. He expects bond yields (what bonds pay) to fall, which would push bond prices up, especially for bonds maturing in 10 years or more. He also expects the US dollar to stay strong and oil to return to levels from before the conflict in Iran. He gave as reasons that consumers will cut energy use and suppliers will find new ways to ship crude from the Middle East.",
+   "actors": [
+    {
+     "name": "Long-term US bondholders",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Varadhan expects yields to fall, which would raise the price of bonds with maturities of 10 years or more."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "He sees the recent drop in stock valuations as an opportunity, though he admits doubts about the payoff from artificial intelligence."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "He expects oil prices to fall back to levels from before the Iran conflict as supply returns."
+    },
+    {
+     "name": "Holders of dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "He expects the dollar to stay strong because of a responsible Fed and its role as a safe haven."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where US long-term bond yields end up through 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare 10-year Treasury yields with current levels."
+    },
+    {
+     "text": "Whether oil prices fall back toward pre-conflict levels",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track Brent and WTI crude prices and news on the Iran conflict."
+    },
+    {
+     "text": "Whether the dollar stays strong against other currencies",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow the dollar index and the dollar in Colombian pesos."
+    }
+   ],
+   "unknowns": [
+    "What oil price level counts as the pre-conflict level?",
+    "How large a slowdown does he assume?",
+    "What would a resolution of the Iran conflict look like?"
+   ],
+   "tags": [
+    "Goldman Sachs",
+    "2027 outlook",
+    "bonds",
+    "stocks",
+    "oil",
+    "dollar"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If it happens, falling long-term bond yields tend to pull borrowing rates down.",
+      "why_es": "Si pasa, una baja en los rendimientos de los bonos a largo plazo suele llevar a tasas de crédito más bajas."
+     },
+     {
+      "en": "Gasoline prices",
+      "es": "Precio de la gasolina",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If it happens, cheaper oil tends to lower what drivers pay at the pump.",
+      "why_es": "Si pasa, un petróleo más barato suele bajar lo que pagan los conductores por la gasolina."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If it happens, a stronger dollar tends to cost more pesos, which hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Si pasa, un dólar más fuerte suele costar más pesos, lo que afecta a quien paga en dólares y favorece a quien los recibe."
+     }
+    ]
+   },
+   "es": {
+    "title": "Directivo de Goldman Sachs espera que acciones y bonos rindan bien y el petróleo baje en 2027",
+    "summary": "Ashok Varadhan, codirector de Global Banking & Markets de Goldman Sachs, dijo en un podcast que espera un muy buen desempeño de acciones y bonos en 2027. Espera que los rendimientos de los bonos (lo que pagan) bajen, lo que subiría sus precios, sobre todo en bonos a 10 años o más. También espera que el dólar siga fuerte y que el petróleo vuelva a los niveles previos al conflicto en Irán. Como razones, dio que los consumidores gastarán menos energía y que los proveedores hallarán nuevas rutas para el crudo de Medio Oriente.",
+    "actors": [
+     {
+      "name": "Tenedores de bonos de largo plazo en EE. UU.",
+      "reason": "Varadhan espera que los rendimientos bajen, lo que subiría el precio de los bonos con vencimiento de 10 años o más."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Ve la reciente corrección de valuaciones como una oportunidad, aunque admite dudas sobre el retorno de la inteligencia artificial."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "Espera que el crudo vuelva a los niveles previos al conflicto en Irán cuando regrese la oferta."
+     },
+     {
+      "name": "Quienes tienen dólares",
+      "reason": "Espera un dólar fuerte por una Fed responsable y su papel de refugio."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde terminan los rendimientos de los bonos largos de EE. UU. durante 2027",
+      "note": "Comparar los bonos del Tesoro a 10 años con los niveles actuales."
+     },
+     {
+      "text": "Si el petróleo vuelve hacia los niveles previos al conflicto",
+      "note": "Seguir el Brent, el WTI y las noticias sobre el conflicto en Irán."
+     },
+     {
+      "text": "Si el dólar se mantiene fuerte frente a otras monedas",
+      "note": "Seguir el índice dólar y el dólar en pesos colombianos."
+     }
+    ],
+    "unknowns": [
+     "¿Qué precio del petróleo se considera nivel previo al conflicto?",
+     "¿Qué tan fuerte es la desaceleración que supone?",
+     "¿Cómo sería una resolución del conflicto en Irán?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-20-lawyer-warns-higher-labor-costs-hit-only-formal-",
+   "title": "Lawyer warns higher labor costs hit only formal employers after 10.1% minimum wage rise for 2027",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-20",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/articulo/el-incremento-en-las-cargas-laborales-golpea-unicamente-a-la-formalidad-la-advertencia-tras-el-aumento-del-salario-minimo/202657/"
+   },
+   "summary": "Mauricio Montealegre, a partner at the law firm Pérez-Llorca Colombia, says the 10.1% minimum wage rise for 2027 adds to costs that fall only on formal employers. The minimum wage will be $1.927.746 and the transport allowance $294.254, for a monthly total of $2.222.000. He says an employer pays about 51% on top of that for benefits, vacations, social security and payroll contributions, or about 38% with current exemptions. He also notes that the cost of each ordinary hour is about 4,76% higher than in the first half of 2026 because the maximum week fell from 44 to 42 hours.",
+   "actors": [
+    {
+     "name": "Formal employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Montealegre says wages, the shorter work week and higher night and holiday surcharges raise the cost of keeping formal workers."
+    },
+    {
+     "name": "Workers with formal contracts",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The minimum wage and transport allowance rise 10,1% and 11,1% in total, according to the lawyer."
+    },
+    {
+     "name": "Informal businesses and workers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The lawyer says the added costs do not reach them, but the source gives no data on how they are affected."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Holiday and Sunday work surcharge rises from 90% to 100%",
+     "due": "2027-07-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the start date under Law 2466 of 2025."
+    },
+    {
+     "text": "Whether employers move workers from integral salary to ordinary salary",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for company or labor-ministry reports after the new minimum takes effect."
+    },
+    {
+     "text": "Congress conciliation of the fiscal rescue law and its labor effects",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the final text approved by Congress."
+    }
+   ],
+   "unknowns": [
+    "Will productivity and sales cover the gap between the 10,1% rise and the roughly 7% some had expected?",
+    "Will higher costs lead to price increases or less formal hiring?",
+    "What labor effects will the fiscal rescue law have?"
+   ],
+   "tags": [
+    "minimum wage",
+    "labor costs",
+    "formal employment",
+    "Colombia",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for workers who earn it.",
+      "why_es": "Un mínimo más alto suele subir el pago de quienes lo ganan."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, firms that cannot absorb higher costs tend to pass part of them on to prices.",
+      "why_es": "Si pasa, las empresas que no pueden absorber costos más altos suelen trasladar parte a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Abogado advierte que mayores cargas laborales golpean solo a la formalidad tras alza de 10,1 % del mínimo de 2027",
+    "summary": "Mauricio Montealegre, socio de la firma Pérez-Llorca Colombia, dice que el alza de 10,1 % del salario mínimo para 2027 se suma a costos que solo pagan las empresas formales. El mínimo será de $1.927.746 y el auxilio de transporte de $294.254, para un total mensual de $2.222.000. Según él, el empleador paga cerca de 51 % adicional por prestaciones, vacaciones, seguridad social y parafiscales, o cerca de 38 % con las exenciones vigentes. Además, el costo de cada hora ordinaria sube cerca de 4,76 % frente al primer semestre de 2026 porque la jornada máxima pasó de 44 a 42 horas.",
+    "actors": [
+     {
+      "name": "Empleadores formales",
+      "reason": "Montealegre dice que el salario, la jornada más corta y los mayores recargos nocturnos y festivos encarecen mantener trabajadores formales."
+     },
+     {
+      "name": "Trabajadores con contrato formal",
+      "reason": "Según el abogado, el salario mínimo sube 10,1 % y, con el auxilio de transporte, 11,1 %."
+     },
+     {
+      "name": "Negocios y trabajadores informales",
+      "reason": "El abogado dice que los costos adicionales no los alcanzan, pero la fuente no da datos de cómo les afecta."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El recargo por trabajo dominical y festivo sube de 90 % a 100 %",
+      "note": "Verificar la entrada en vigor según la Ley 2466 de 2025."
+     },
+     {
+      "text": "Si los empleadores pasan trabajadores de salario integral a salario ordinario",
+      "note": "Buscar reportes de empresas o del Ministerio del Trabajo tras la entrada en vigor del nuevo mínimo."
+     },
+     {
+      "text": "La conciliación en el Congreso de la ley de rescate fiscal y sus efectos laborales",
+      "note": "Revisar el texto final aprobado por el Congreso."
+     }
+    ],
+    "unknowns": [
+     "¿La productividad y las ventas cubrirán la diferencia entre el alza de 10,1 % y el 7 % que algunos esperaban?",
+     "¿Los mayores costos llevarán a subir precios o a contratar menos formalmente?",
+     "¿Qué efectos laborales tendrá la ley de rescate fiscal?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "errors": [
+    "invalid meaning"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 272,
+  "after_filter": 75,
+  "sample": [
+   "Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petr",
+   "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "“El incremento en las cargas laborales golpea únicamente a la formalidad”, la advertencia ",
+   "Banco de la República subió las tasas de interés a 12,5%",
+   "Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés e",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Federal Reserve Board issues enforcement action with former employee of Heritage State Ban",
+   "Colombia en el top 15 de mercados de Airbnb con 100.000 anuncios"
+  ],
+  "dropped": {
+   "seen": 15,
+   "skip": 2,
+   "no_topic": 162,
+   "duplicate": 4
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Federal Reserve Board invites comment on proposal to update more than "
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board issues enforcement action with former employee o"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board announces termination of enforcement action with"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea | Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petr",
+  "CNBC Finance | The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+  "Semana (economía) | “El incremento en las cargas laborales golpea únicamente a la formalidad”, la advertencia ",
+  "El Colombiano (negocios) | Banco de la República subió las tasas de interés a 12,5%",
+  "Valora Analitik | Dólar cierra la semana por debajo de los $3.450 previo a la decisión de tasas de interés e"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50%",
+   "url": "https://www.elcolombiano.com/negocios/abrir-cdt-diciembre-cambios-aumento-tasa-interes-banco-de-la-republica-12-50-ahorros-deudas-EH45067322",
+   "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar abrió este viernes a la baja: se cotiza en $3.469,75, $16,68 por debajo de la TRM",
+   "url": "https://www.elcolombiano.com/negocios/dolar-hoy-abrio-viernes-18-diciembre-a-la-baja-trm-3469-ED45023575",
+   "duplicate_of": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Banco central colombiano subió tasas en 25 puntos básicos hasta el 12,50%",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-central-colombiano-subio-tasas-en-25-puntos-basicos-hasta-el-1250/",
+   "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "La economía colombiana pierde fuerza: apenas creció 0,59 % en octubre y sigue la desaceleración",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/la-economia-colombiana-pierde-fuerza-apenas-crecio-059-en-octubre-y-sigue-la-desaceleracion/202622/",
+   "duplicate_of": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-20-goldman-sachs-executive-expects-stocks-and-bonds",
+   "title": "Goldman Sachs executive expects stocks and bonds to do well and oil to fall in 2027",
+   "url": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The meaning move 'The dollar in pesos' has dir +1 and says 'a stronger dollar tends to cost more pesos'. The source only says Varadhan expects the dollar to 'mantenga su fortaleza' (stay strong) in 2027, not strengthen further. It says nothing about the peso. A rising dollar in pesos is therefore not supported. The direction should reflect a dollar that stays strong, or the move should be removed."
+    ],
+    "minor": [
+     "Category 'Macro data' fits loosely: this is one executive's market outlook, not a data release.",
+     "The unknown 'How large a slowdown does he assume?' slightly overstates the source. Varadhan speaks conditionally ('en la medida en que uno considere que puede producirse una desaceleración') and does not clearly assume a slowdown.",
+     "The loan-rate and gasoline moves are generic tendencies. The link from US long-term yields to Colombian borrowing rates, and from oil to Colombian pump prices (which are regulated), is indirect."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "gate": "fail",
+   "errors": [
+    "invalid meaning"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-20-lawyer-warns-higher-labor-costs-hit-only-formal-",
+   "title": "Lawyer warns higher labor costs hit only formal employers after 10.1% minimum wage rise for 2027",
+   "url": "https://www.semana.com/economia/articulo/el-incremento-en-las-cargas-laborales-golpea-unicamente-a-la-formalidad-la-advertencia-tras-el-aumento-del-salario-minimo/202657/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The first 'meaning' move is labeled 'Jobs and raises' / 'Empleo y aumentos' with dir 1 and good 1, which implies employment rises. Standard economics, and the source itself, point the other way: a minimum wage rise above inflation plus productivity tends to put pressure on formal hiring. The source says costs fall 'only on formal employers', and Montealegre warns of a shift from 'how to grow' to 'how to survive'. The draft's own unknowns ask whether there will be 'less formal hiring'. The 'why' text only supports pay rising for minimum-wage earners, not jobs, so the label should be limited to pay for minimum-wage earners."
+    ],
+    "minor": [
+     "The English summary uses '$1.927.746', '$294.254' and '$2.222.000' without saying these are Colombian pesos, so an English reader could take them for US dollars. It also uses Spanish number formatting ('4,76%', '10,1%', '11,1%'). Writing 'COP 1,927,746' and '4.76%' would be clearer.",
+     "The summary says each ordinary hour costs about 4.76% more but leaves out the source's qualifier that this holds the wage constant and comes only from the shorter week. The source adds that the rise is 'much higher' once the new wage is included.",
+     "The English actor reason 'rise 10,1% and 11,1% in total' is ambiguous. The Spanish version is clearer: the minimum wage rises 10.1%, and 11.1% when combined with the transport allowance.",
+     "The Spanish unknown says 'el 7 %' where the English says 'roughly 7%'. The source says 'cercano al 7 %', so the Spanish should say 'cerca del 7 %'.",
+     "The conditional 'If it happens' / 'Si pasa' in the prices move is vague. A phrase such as 'If wages rise faster than productivity' would be clearer.",
+     "The category 'Macro data' could arguably be 'Labor' or 'Policy'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+    "date": "2026-12-20",
+    "kind": "watch",
+    "reason": "Everything this brief said to watch has already happened.",
+    "reason_es": "Todo lo que esta nota decía vigilar ya ocurrió."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-20T11:31:55.391825+00:00",
+  "stories": 39,
+  "with_analysis": 12,
+  "missing": [
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 4,
+   "review": 2
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 25525,
+    "out": 7840
+   },
+   "review": {
+    "in": 11244,
+    "out": 3437
+   }
+  },
+  "money": {
+   "run_usd": 0.2432,
+   "today_usd": 0.2432,
+   "allow_today_usd": 0.6644,
+   "run_limit_usd": 0.3322,
+   "month_usd": 6.2911,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "fix stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)",
+   "drafting stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)"
+  ]
+ }
+}

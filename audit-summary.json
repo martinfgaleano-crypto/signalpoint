@@ -979,6 +979,84 @@
     ]
    },
    "short_of_min": 3
+  },
+  "2026-12-20": {
+   "insight_checks": [],
+   "insight_status": {
+    "with_analysis": 12,
+    "missing": [
+     "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+     "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+     "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+     "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+     "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+     "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+     "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+     "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+     "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+     "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+     "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+     "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+     "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+     "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+     "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+     "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+     "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+     "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+     "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+     "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+     "2026-12-13-colombian-economists-now-expect-smaller-interest",
+     "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+     "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+     "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+     "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+     "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+     "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w"
+    ],
+    "removed": []
+   },
+   "drafted": 2,
+   "rejected_by_gate": 1,
+   "held_by_review": 2,
+   "published": 0,
+   "held_by_publish_limit": 0,
+   "fixed_then_published": 0,
+   "last_run": {
+    "calls": {
+     "draft": 4,
+     "review": 2
+    },
+    "limits": {
+     "draft": 30,
+     "review": 30
+    },
+    "max_publish": 8,
+    "day_max": 12,
+    "fixes": 1,
+    "tokens": {
+     "draft": {
+      "in": 25525,
+      "out": 7840
+     },
+     "review": {
+      "in": 11244,
+      "out": 3437
+     }
+    },
+    "money": {
+     "run_usd": 0.2432,
+     "today_usd": 0.2432,
+     "allow_today_usd": 0.6644,
+     "run_limit_usd": 0.3322,
+     "month_usd": 6.2911,
+     "month_cap_usd": 20.0
+    },
+    "hit": [
+     "fix stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)",
+     "drafting stopped: call or money budget reached (draft 4/30, review 2/30, US$0.24 of US$0.33 this run)"
+    ]
+   },
+   "short_of_min": 5
   }
  }
 }

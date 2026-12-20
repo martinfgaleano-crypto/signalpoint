@@ -3666,103 +3666,6 @@
    }
   },
   {
-   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
-   "title": "The official dollar rate in Colombia fell 4.15 pesos to 3,486.37 pesos on Dec. 10",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-10",
-   "evidence": "B",
-   "source": {
-    "name": "Semana (economía)",
-    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-en-colombia-hoy-10-de-diciembre-asi-amanecio-la-trm-y-estos-son-los-precios-en-casas-de-cambio/202600/"
-   },
-   "summary": "The official dollar rate (TRM, the reference rate certified by the Superintendencia Financiera) is 3,486.37 pesos per dollar for Thursday, Dec. 10, 2026. That is 4.15 pesos, or 0.12%, less than the 3,490.52 pesos that applied on Dec. 8 and 9. Exchange houses set their own prices, so they differ from the TRM and from city to city. In Cartagena they pay 3,750 pesos per dollar, the highest buying price listed, and in Cali they sell at 3,400 pesos, the lowest selling price listed.",
-   "actors": [
-    {
-     "name": "People who sell dollars in cash",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The average buying price runs from 3,200 pesos in Cali to 3,750 pesos in Cartagena, so what they get depends on the city."
-    },
-    {
-     "name": "People who buy dollars in cash",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The average selling price runs from 3,400 pesos in Cali to 3,980 pesos in Cartagena, so the cost depends on where they buy."
-    },
-    {
-     "name": "Exchange houses",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "They set their own prices, and the gap between their buying and selling price ranges from 70 pesos in Bogotá and Pereira to 230 pesos in Cartagena."
-    }
-   ],
-   "watch": [
-    {
-     "text": "The next official dollar rate after 3,486.37 pesos",
-     "due": "2026-12-11",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the TRM published by the Superintendencia Financiera for the following day."
-    },
-    {
-     "text": "Whether the average prices in Bogotá exchange houses (3,390 pesos buying, 3,460 pesos selling) change",
-     "due": "2026-12-11",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare with the next daily price list published by Semana or the exchange houses."
-    }
-   ],
-   "unknowns": [
-    "What moved the dollar down by 4.15 pesos is not explained.",
-    "Is the gap between the TRM and exchange house prices stable across days?",
-    "How long will the Dec. 10 price differences between cities last?"
-   ],
-   "tags": [
-    "dollar",
-    "TRM",
-    "exchange houses",
-    "pesos",
-    "Colombia"
-   ],
-   "meaning": {
-    "moves": []
-   },
-   "es": {
-    "title": "El dólar oficial en Colombia bajó 4,15 pesos y quedó en 3.486,37 pesos este 10 de diciembre",
-    "summary": "La tasa representativa del mercado (TRM, la referencia oficial certificada por la Superintendencia Financiera) es de 3.486,37 pesos por dólar para este jueves 10 de diciembre de 2026. Son 4,15 pesos, o 0,12 %, menos que los 3.490,52 pesos que regían el 8 y el 9 de diciembre. Las casas de cambio fijan sus propios precios, así que cambian frente a la TRM y de una ciudad a otra. En Cartagena pagan 3.750 pesos por dólar, el precio de compra más alto de la lista, y en Cali venden a 3.400 pesos, el precio de venta más bajo.",
-    "actors": [
-     {
-      "name": "Personas que venden dólares en efectivo",
-      "reason": "El precio promedio de compra va de 3.200 pesos en Cali a 3.750 pesos en Cartagena, así que lo que reciben depende de la ciudad."
-     },
-     {
-      "name": "Personas que compran dólares en efectivo",
-      "reason": "El precio promedio de venta va de 3.400 pesos en Cali a 3.980 pesos en Cartagena, así que el costo depende de dónde compren."
-     },
-     {
-      "name": "Casas de cambio",
-      "reason": "Fijan sus propios precios, y la diferencia entre lo que pagan y lo que cobran va de 70 pesos en Bogotá y Pereira a 230 pesos en Cartagena."
-     }
-    ],
-    "watch": [
-     {
-      "text": "La próxima TRM después de 3.486,37 pesos",
-      "note": "Revisar la TRM que publica la Superintendencia Financiera para el día siguiente."
-     },
-     {
-      "text": "Si cambian los precios promedio en las casas de cambio de Bogotá (3.390 pesos de compra, 3.460 pesos de venta)",
-      "note": "Comparar con la próxima lista diaria de precios que publiquen Semana o las casas de cambio."
-     }
-    ],
-    "unknowns": [
-     "La nota no explica qué hizo bajar el dólar 4,15 pesos.",
-     "¿Es estable de un día a otro la diferencia entre la TRM y los precios de las casas de cambio?",
-     "¿Cuánto durarán las diferencias de precio entre ciudades del 10 de diciembre?"
-    ]
-   }
-  },
-  {
    "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
    "title": "The Fed raised its interest rate to 4% to 4.25% and the dollar gained ground",
    "category": "Central banks",
@@ -5157,7 +5060,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-19T15:57:13.110739+00:00",
+ "updatedAt": "2026-12-20T11:31:56.004087+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5174,6 +5077,7 @@
   "2026-12-07-dollar-opens-at-3-490-pesos-33-pesos-below-offic",
   "2026-12-08-colombia-s-annual-inflation-rose-to-6-62-in-nove",
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
+  "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
   "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
   "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab"
  ],
@@ -5439,37 +5343,6 @@
     ]
    }
   },
-  "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p": {
-   "tease": "The official rate, the TRM, is 3,486.37 pesos per dollar on Dec. 10. That is 4.15 pesos, or 0.12%, below the 3,490.52 that applied on Dec. 8 and 9. It is a small move. The source does not say what caused it, so one day tells us little.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the dip is just daily noise, the TRM tends to wander near this level over the next few days. Past big-drop studies fit poorly, since they cover falls of 1.5% or more. Even there, the dollar was higher 20 trading days later in 53 of 126 cases. The past is mixed."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "trm_down",
-     "n": 127,
-     "en": "The dollar drops 1.5% or more against the peso in a day",
-     "es": "El dólar cae 1,5% o más en un día frente al peso"
-    }
-   ],
-   "checked": 17,
-   "es": {
-    "tease": "La TRM, la referencia oficial, quedó en 3.486,37 pesos por dólar este 10 de diciembre. Son 4,15 pesos, o 0,12 %, menos que los 3.490,52 que regían el 8 y el 9 de diciembre. Es un movimiento pequeño. La nota no explica qué lo causó, así que un solo día dice poco.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la baja es solo ruido de un día, la TRM tiende a moverse cerca de este nivel en los próximos días. Los estudios de caídas grandes encajan mal, porque miran bajadas de 1,5% o más. Aun ahí, el dólar estaba más alto 20 días hábiles después en 53 de 126 casos. El pasado es mixto."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab": {
    "tease": "Wall Street had a major selloff on Thursday. Investors worry that inflation is not easing and that higher interest rates could derail the AI boom. The source gives no index levels or percentage moves, so we know the mood but not the size of the drop. If stocks stay down, retirement and investment accounts tend to lose value.",
    "first": {
@@ -5524,7 +5397,7 @@
   "closed": 7,
   "held": 4,
   "expected": 64,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5682,6 +5555,13 @@
    "kind": "quote",
    "reason": "Market price of a single day; it no longer describes the current price.",
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "date": "2026-12-20",
+   "kind": "watch",
+   "reason": "Everything this brief said to watch has already happened.",
+   "reason_es": "Todo lo que esta nota decía vigilar ya ocurrió."
   },
   {
    "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
