@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-21T11:30:24.899577+00:00",
+ "generatedAt": "2026-12-21T18:00:20.401686+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
-  "US Energy Information Administration": "1 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-21 11:11:00)",
-  "Portafolio": "10 (first date: 2026-12-21T05:18:15-05:00)",
-  "La República": "60 (first date: Mon, 21 Dec 2026 05:06:13 +0000)",
-  "Bloomberg Línea": "13 (first date: Mon, 21 Dec 2026 11:00:01 +0000)",
-  "Bloomberg Línea (economía)": "6 (first date: Mon, 21 Dec 2026 09:30:00 +0000)",
-  "Semana (economía)": "10 (first date: Mon, 21 Dec 2026 02:46:16 +0000)",
-  "El Colombiano (negocios)": "15 (first date: Mon, 21 Dec 2026 08:08:03 GMT)",
+  "US Energy Information Administration": "1 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-21 18:00:00)",
+  "Portafolio": "10 (first date: 2026-12-21T12:35:58-05:00)",
+  "La República": "60 (first date: Mon, 21 Dec 2026 17:46:23 +0000)",
+  "Bloomberg Línea": "14 (first date: Mon, 21 Dec 2026 17:01:21 +0000)",
+  "Bloomberg Línea (economía)": "7 (first date: Mon, 21 Dec 2026 11:47:41 +0000)",
+  "Semana (economía)": "14 (first date: Mon, 21 Dec 2026 16:59:02 +0000)",
+  "El Colombiano (negocios)": "19 (first date: Mon, 21 Dec 2026 17:41:00 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "1 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "2 (first date: Fri, 18 Dec 2026 16:12:39 -0500)",
+  "US Bureau of Economic Analysis": "0 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "0 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
-  "CNBC Finance": "4 (first date: Sat, 19 Dec 2026 04:28:46 GMT)",
-  "NPR Business": "8 (first date: Mon, 21 Dec 2026 05:00:00 -0500)",
-  "NPR Economy": "2 (first date: Sat, 19 Dec 2026 17:19:17 -0500)",
+  "CNBC Finance": "4 (first date: Mon, 21 Dec 2026 16:36:03 GMT)",
+  "NPR Business": "6 (first date: Mon, 21 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "1 (first date: Sat, 19 Dec 2026 17:19:17 -0500)",
   "PBS NewsHour (economy)": "2 (first date: Sat, 19 Dec 2026 15:08:13 -0500)",
-  "CBS MoneyWatch": "10 (first date: Sat, 19 Dec 2026 11:17:00 -0500)",
-  "The Guardian (US business)": "2 (first date: Sun, 20 Dec 2026 14:00:07 GMT)"
+  "CBS MoneyWatch": "6 (first date: Sat, 19 Dec 2026 11:17:00 -0500)",
+  "The Guardian (US business)": "4 (first date: Sun, 20 Dec 2026 14:00:07 GMT)"
  },
  "briefs": [
   {
@@ -333,26 +333,290 @@
      "¿Cuánto tiempo seguirá el gasto en inteligencia artificial sumando demanda?"
     ]
    }
+  },
+  {
+   "id": "2026-12-21-some-rents-in-colombia-can-rise-by-more-or-less-",
+   "title": "Some rents in Colombia can rise by more or less than inflation, depending on the type of lease",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/estos-arriendos-en-colombia-pueden-subir-mas-que-el-dato-de-inflacion/"
+   },
+   "summary": "Under Law 820 of 2003, the yearly rent increase on urban housing in Colombia can be at most 100 % of the previous year's CPI (consumer price inflation). Rural homes, such as farms and country houses, are outside that law, so the increase is whatever the contract says. The same applies to homes rented partly or fully for business, offices or clinics. For contracts signed before July 10, 2003, the cap is 90 % of the previous year's CPI, and monthly rent can never exceed 1 % of the property's commercial value, according to Valora Analitik.",
+   "actors": [
+    {
+     "name": "Tenants of rural or commercial-use properties",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their increase is not capped by inflation, so the contract decides how much rent can rise."
+    },
+    {
+     "name": "Landlords of rural or commercial-use properties",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They can agree increases above inflation because the Law 820 cap does not apply."
+    },
+    {
+     "name": "Tenants of urban homes under Law 820",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation is a legal ceiling, and the 1 % of value cap can lower the increase further, but the parties may also agree a smaller rise."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What increase will the CPI figure for 2026 allow for urban rents?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE annual CPI release for 2026."
+    },
+    {
+     "text": "How many rural and commercial leases will agree increases above inflation?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for reports from real estate agencies or surveys on rent adjustments."
+    }
+   ],
+   "unknowns": [
+    "How many leases fall under the exceptions?",
+    "What CPI figure will apply to 2027 increases?",
+    "How often do parties agree to freeze rent?"
+   ],
+   "tags": [
+    "arriendos",
+    "Ley 820",
+    "IPC",
+    "vivienda",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Rent for rural or business-use properties",
+      "es": "El arriendo de predios rurales o de uso comercial",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Without a legal cap, rent increases tend to follow what the landlord and tenant agree, which can exceed inflation.",
+      "why_es": "Sin tope legal, el aumento del arriendo suele depender de lo que pacten las partes, y puede superar la inflación."
+     },
+     {
+      "en": "Rent for urban homes",
+      "es": "El arriendo de vivienda urbana",
+      "dir": 0,
+      "good": 1,
+      "why_en": "A legal ceiling tied to inflation tends to keep yearly increases from going beyond it.",
+      "why_es": "Un tope legal atado a la inflación suele evitar que el aumento anual lo supere."
+     }
+    ]
+   },
+   "es": {
+    "title": "Algunos arriendos en Colombia pueden subir más o menos que la inflación, según el tipo de contrato",
+    "summary": "Según la Ley 820 de 2003, el aumento anual del arriendo de vivienda urbana en Colombia puede ser, como máximo, el 100 % del IPC (la inflación) del año anterior. Las viviendas rurales, como fincas y casas campestres, quedan fuera de esa ley, así que el aumento es el que diga el contrato. Lo mismo pasa con viviendas arrendadas total o parcialmente para negocios, oficinas o consultorios. En contratos firmados antes del 10 de julio de 2003 el tope es el 90 % del IPC, y el canon mensual nunca puede pasar del 1 % del valor comercial del inmueble, según Valora Analitik.",
+    "actors": [
+     {
+      "name": "Arrendatarios de predios rurales o de uso comercial",
+      "reason": "Su aumento no tiene tope por inflación, así que el contrato define cuánto puede subir el arriendo."
+     },
+     {
+      "name": "Arrendadores de predios rurales o de uso comercial",
+      "reason": "Pueden pactar aumentos por encima de la inflación porque el tope de la Ley 820 no les aplica."
+     },
+     {
+      "name": "Arrendatarios de vivienda urbana bajo la Ley 820",
+      "reason": "La inflación es un techo legal y el límite del 1 % del valor puede bajar más el aumento, pero las partes también pueden pactar una subida menor."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué aumento permitirá el IPC de 2026 en los arriendos urbanos?",
+      "note": "Revisar la publicación del IPC anual de 2026 del DANE."
+     },
+     {
+      "text": "¿Cuántos contratos rurales y comerciales pactarán aumentos por encima de la inflación?",
+      "note": "Buscar reportes de inmobiliarias o encuestas sobre ajustes de arriendo."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántos contratos están en las excepciones?",
+     "¿Qué IPC se aplicará a los aumentos de 2027?",
+     "¿Con qué frecuencia las partes acuerdan congelar el arriendo?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "title": "Colombia's Congress passes fiscal rescue law without the wealth tax; it now awaits the president's signature",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526"
+   },
+   "summary": "Early on December 21, Congress approved the final text of the Economic Rescue Law. The House voted 111 to 42 and the Senate 55 to 36. The text dropped the wealth tax the House had revived, which would have raised about 1.2 trillion pesos, according to estimates reported during the debate. The government had sought 76.1 trillion pesos and the Senate version could raise 52.7 trillion pesos. The law keeps higher taxes on cigarettes, a rise in VAT on liquor and short-term rental platforms, and powers for the president to merge or close state entities.",
+   "actors": [
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It won the vote and the spending-cut powers, but the approved text raises less than the 76.1 trillion pesos it sought."
+    },
+    {
+     "name": "Liquor, cigarette and vaping consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The law raises taxes on liquor, cigarettes and vaping liquid starting in 2027."
+    },
+    {
+     "name": "Short-term rental platforms such as Airbnb",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "VAT on these platforms rises from 5% to 19% from July 1, 2027."
+    },
+    {
+     "name": "Holders of large wealth",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The wealth tax on assets above 4,000 million pesos was removed in the final text."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will President De la Espriella sign the law?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official record for the presidential signature."
+    },
+    {
+     "text": "Which state entities will the government merge or close under its six-month powers?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review decrees issued after the law takes effect."
+    },
+    {
+     "text": "Start of the higher VAT on liquor and the cigarette tax",
+     "due": "2027-05-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check that the dates in the final law match: May 1 for liquor VAT, July 1 for cigarettes and rentals."
+    }
+   ],
+   "unknowns": [
+    "How much money will the final law raise compared with the 76.1 trillion pesos the government sought?",
+    "Will anyone challenge the law in court?",
+    "How will the higher income tax rate affect different earners?"
+   ],
+   "tags": [
+    "fiscal law",
+    "taxes",
+    "Congress",
+    "wealth tax",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of liquor and cigarettes",
+      "es": "Precios de licores y cigarrillos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher taxes on these products tend to be passed on to the price at the store.",
+      "why_es": "Impuestos más altos sobre estos productos suelen trasladarse al precio en la tienda."
+     },
+     {
+      "en": "Cost of renting through apps like Airbnb",
+      "es": "Costo de alquilar por apps como Airbnb",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher VAT on rental platforms tends to raise what guests pay.",
+      "why_es": "Un IVA más alto en plataformas de alquiler suele subir lo que pagan los huéspedes."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Congreso de Colombia aprobó la ley de rescate fiscal sin el impuesto a la riqueza; falta la sanción del presidente",
+    "summary": "En la madrugada del 21 de diciembre, el Congreso aprobó el texto final de la Ley de Rescate Económico. La Cámara votó 111 a 42 y el Senado 55 a 36. Se cayó el impuesto a la riqueza que la Cámara había revivido, que habría dado cerca de $1,2 billones, según cálculos conocidos en el trámite. El Gobierno buscaba recaudar $76,1 billones y el Senado aprobó medidas por $52,7 billones. La ley mantiene el alza del impuesto a los cigarrillos, el IVA a licores y plataformas de alquiler corto, y las facultades del presidente para fusionar o cerrar entidades.",
+    "actors": [
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Ganó la votación y las facultades de recorte, pero el texto aprobado recauda menos que los $76,1 billones que buscaba."
+     },
+     {
+      "name": "Consumidores de licores, cigarrillos y vapeadores",
+      "reason": "La ley sube los impuestos a licores, cigarrillos y líquido de vapeo desde 2027."
+     },
+     {
+      "name": "Plataformas de alquiler corto como Airbnb",
+      "reason": "El IVA de estas plataformas sube de 5 % a 19 % desde el 1 de julio de 2027."
+     },
+     {
+      "name": "Dueños de grandes patrimonios",
+      "reason": "El impuesto a patrimonios superiores a $4.000 millones salió del texto final."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Firmará el presidente De la Espriella la ley?",
+      "note": "Revisar el registro oficial de la sanción presidencial."
+     },
+     {
+      "text": "¿Qué entidades del Estado fusionará o cerrará el Gobierno con sus facultades de seis meses?",
+      "note": "Revisar los decretos que se expidan tras entrar en vigencia la ley."
+     },
+     {
+      "text": "Inicio del IVA más alto a licores y del impuesto a cigarrillos",
+      "note": "Verificar que las fechas de la ley final coincidan: 1 de mayo para licores y 1 de julio para cigarrillos y alquileres."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto recaudará la ley final frente a los $76,1 billones que buscaba el Gobierno?",
+     "¿Habrá demandas contra la ley?",
+     "¿Cómo afectará la tarifa más alta de renta a distintos ingresos?"
+    ]
+   }
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "title": "Consecuencias del aumento del salario mínimo en Colombia: por qué empuja la informalidad y presiona las pensiones",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/consecuencias-del-aumento-del-salario-minimo-en-colombia-por-que-empuja-la-informalidad-y-presiona-las-pensiones/",
+   "errors": [
+    "invalid translation"
+   ]
+  },
+  {
+   "title": "El oro se mantiene estable mientras el dólar se debilita por los datos de inflación en EE.UU.",
+   "url": "https://www.larepublica.co/finanzas/el-oro-se-mantiene-estable-mientras-el-dolar-se-debilita-por-los-datos-de-inflacion-en-ee-uu-4551230",
+   "errors": [
+    "checkpoint 1: unexpected checkpoint field"
+   ]
+  }
+ ],
  "candidates": {
-  "from_feeds": 199,
-  "after_filter": 49,
+  "from_feeds": 203,
+  "after_filter": 65,
   "sample": [
-   "Con la Ley de Rescate, empresas pagarán más impuesto de renta si el PIB no crece",
-   "Los dos sectores que van a fortalecer la economía de Colombia en 2027: ¿Generarán empleo?",
-   "¿Seguirá subiendo la tasa de la Fed en los primeros meses de 2027? Esto pronostica el merc",
-   "Producer Price Index: November 2026 (BLS data)",
-   "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-   "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "Consecuencias del aumento del salario mínimo en Colombia: por qué empuja la informalidad y",
+   "Estos arriendos en Colombia pueden subir más que el dato de inflación",
+   "El oro se mantiene estable mientras el dólar se debilita por los datos de inflación en EE.",
    "Congreso aprobó la Ley de Rescate Fiscal en plena madrugada: así quedó el paquete de impue",
-   "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous adv"
+   "Producer Price Index: November 2026 (BLS data)",
+   "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous adv",
+   "Se acaba la exclusión del IVA para pedidos de hasta 200 dólares en Temu y Shein: así aplic"
   ],
   "dropped": {
-   "seen": 8,
-   "skip": 8,
-   "no_topic": 125,
+   "seen": 10,
+   "skip": 6,
+   "no_topic": 112,
    "duplicate": 3
   },
   "raw_sample": [
@@ -374,42 +638,43 @@
    [
     "A",
     0,
-    "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from"
-   ],
-   [
-    "B",
-    0,
-    "Atención | Quedó lista y aprobada la reforma tributaria del gobierno D"
+    "EU natural gas storage levels are the lowest since 2012"
    ],
    [
     "B",
     2,
-    "Los dos sectores que van a fortalecer la economía de Colombia en 2027:"
+    "Subsidio al desempleo en Colombia: el cambio que trae la Ley de Rescat"
+   ],
+   [
+    "B",
+    0,
+    "Éxito y Carulla fortalecen su oferta en Navidad para ser aliados en la"
    ]
   ]
  },
  "this_run": [
-  "La República | Con la Ley de Rescate, empresas pagarán más impuesto de renta si el PIB no crece",
-  "Valora Analitik | Los dos sectores que van a fortalecer la economía de Colombia en 2027: ¿Generarán empleo?",
-  "Bloomberg Línea | ¿Seguirá subiendo la tasa de la Fed en los primeros meses de 2027? Esto pronostica el merc"
+  "Bloomberg Línea (economía) | Consecuencias del aumento del salario mínimo en Colombia: por qué empuja la informalidad y",
+  "Valora Analitik | Estos arriendos en Colombia pueden subir más que el dato de inflación",
+  "La República | El oro se mantiene estable mientras el dólar se debilita por los datos de inflación en EE.",
+  "El Colombiano (negocios) | Congreso aprobó la Ley de Rescate Fiscal en plena madrugada: así quedó el paquete de impue"
  ],
  "duplicates_skipped": [
   {
-   "title": "Ley de Rescate: empresas con utilidades de $2.000 millones pagarían hasta 40% de impuesto de renta",
-   "url": "https://www.elcolombiano.com/negocios/ley-rescate-impuesto-renta-empresas-utilidades-2000-millones-hasta-40-por-ciento-HD45022243",
-   "duplicate_of": "Durante los últimos 20 años el déficit comercial de Colombia ha crecido más de 2.000%",
+   "title": "Precio del dólar sigue bajando: la divisa estadounidense cayó por debajo de los $3.400",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-a-la-baja-la-moneda-empieza-mas-barata-la-jornada-del-lunes-21-de-diciembre-de-2026/202644/",
+   "duplicate_of": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-21-de-diciembre-4551289",
+   "why": "same distinctive figure (3.400)"
+  },
+  {
+   "title": "Economía colombiana crecería menos de lo esperado: proyección cae a 1,8% en 2026 y 1,5% en 2027",
+   "url": "https://www.portafolio.co/economia/economia-colombiana-creceria-menos-de-lo-esperado-proyeccion-cae-a-1-8-en-2026-y-1-5-en-508736",
+   "duplicate_of": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
    "why": "same distinctive figure"
   },
   {
    "title": "Banco central colombiano subió tasas en 25 puntos básicos hasta el 12,50%",
    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-central-colombiano-subio-tasas-en-25-puntos-basicos-hasta-el-1250/",
    "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Gobierno cerró 2026 con emisiones de TES por $82,1 billones y prepara nuevas subastas para enero de 2027",
-   "url": "https://www.portafolio.co/economia/gobierno-cerro-2026-con-emisiones-de-tes-por-82-1-billones-y-prepara-nuevas-subastas-para-enero-de-508691",
-   "duplicate_of": "Ministerio de Hacienda terminó subastas de TES de largo plazo de 2026 con emisiones por $82,1 billones",
    "why": "same distinctive figure"
   }
  ],
@@ -526,26 +791,100 @@
     },
     "numbers_missing": []
    }
+  },
+  {
+   "title": "Consecuencias del aumento del salario mínimo en Colombia: por qué empuja la informalidad y presiona las pensiones",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/consecuencias-del-aumento-del-salario-minimo-en-colombia-por-que-empuja-la-informalidad-y-presiona-las-pensiones/",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-21-some-rents-in-colombia-can-rise-by-more-or-less-",
+   "title": "Some rents in Colombia can rise by more or less than inflation, depending on the type of lease",
+   "url": "https://www.valoraanalitik.com/estos-arriendos-en-colombia-pueden-subir-mas-que-el-dato-de-inflacion/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The meaning move for 'Rent for urban homes' is set to dir 0 (no change). The source says urban rent can rise each year by up to 100 % of the previous year's CPI, so it still tends to go up; the cap only limits the rise. Pairing dir 0 with good 1 is also inconsistent, because a line that does not move cannot be good or bad for households. The direction should show a capped upward tendency, and the 'good' sign should be set to match."
+    ],
+    "minor": [
+     "The summary attaches the 1 % of commercial value cap in the same sentence as the 90 % cap for pre-July 10, 2003 contracts. A reader could think the 1 % limit applies only to those older contracts. The source places it in Article 18 of Law 820, which applies generally.",
+     "The summary could note that pre-2003 contracts remain governed by Law 56 of 1985, as the source states.",
+     "The summary could mention that the parties may also keep the rent the same, not only agree a lower increase. This is already covered in the actor reason and unknowns."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "El oro se mantiene estable mientras el dólar se debilita por los datos de inflación en EE.UU.",
+   "url": "https://www.larepublica.co/finanzas/el-oro-se-mantiene-estable-mientras-el-dolar-se-debilita-por-los-datos-de-inflacion-en-ee-uu-4551230",
+   "gate": "fail",
+   "errors": [
+    "checkpoint 1: unexpected checkpoint field"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "title": "Colombia's Congress passes fiscal rescue law without the wealth tax; it now awaits the president's signature",
+   "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The government actor's reason says the approved text 'raises less than the 76.1 trillion pesos it sought.' The source never gives a total for the final conciliated text, only the Senate (52.7) and House (51.8) versions. Both are well below 76.1, so the claim is reasonable, but it sits awkwardly next to the unknown asking how much the final law will raise. Consider rewording to 'both chamber versions raised less than…'.",
+     "The source gives two thresholds for the dropped wealth tax: assets above $4,000 million and above $3,771 million. The draft uses only the first.",
+     "The unknown about 'the higher income tax rate' refers to a measure the summary never mentions: the top marginal rate rising to 39% for annual incomes above about $1,623 million. A brief mention in the summary would give readers context.",
+     "The summary leaves out the removal of the 4x1,000 tax on transfers between accounts of the same owner at different banks, which matters to ordinary households.",
+     "The title alternates between 'fiscal rescue law' and 'Economic Rescue Law'. The source uses both names, but one consistent name would read more clearly."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "The English summary garbles the wealth-tax figure as \"about 1.2 billion pesos million (1,2 trillion pesos in Colombian notation)\". The source's \"$1,2 billones\" means 1.2 trillion pesos in English. \"1.2 billion pesos million\" is not a real amount and would confuse a reader with no finance training.",
+      "Because of that garbled figure, the English and Spanish summaries disagree on the size of the dropped wealth tax. The Spanish correctly says \"$1,2 billones\"."
+     ],
+     "minor": [
+      "The government actor's reason says the approved text \"raises less than the 76.1 trillion pesos it sought\". The source gives only the Senate (52.7 trillion) and House (51.8 trillion) estimates, not a final total, and the draft's own unknowns list says the final amount is unknown. Consider wording it as \"the versions approved by each chamber raise less\".",
+      "The English summary uses \"VAT\" without explaining it. Consider \"VAT (sales tax)\".",
+      "The summary says \"Early on December 21\" without the year; adding 2026 would help, although eventDate provides it.",
+      "The source gives the wealth-tax threshold both as $4,000 million and as $3,771 million; the draft uses only the first.",
+      "The summary leaves out notable measures from the source: removal of the 4x1,000 tax on transfers between accounts of the same holder, and a top marginal income tax rate of 39%."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-21T18:02:14.511343+00:00"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
-    "date": "2026-12-21",
-    "kind": "quote",
-    "reason": "Market price of a single day; it no longer describes the current price.",
-    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-21T11:32:37.182155+00:00",
-  "stories": 39,
+  "checkedAt": "2026-12-21T18:02:15.199708+00:00",
+  "stories": 40,
   "with_analysis": 12,
   "missing": [
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
    "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
    "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
    "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
@@ -580,8 +919,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 6
+   "draft": 5,
+   "review": 3
   },
   "limits": {
    "draft": 30,
@@ -589,23 +928,23 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 3,
+  "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 34103,
-    "out": 10267
+    "in": 29238,
+    "out": 10044
    },
    "review": {
-    "in": 25393,
-    "out": 6864
+    "in": 16295,
+    "out": 4668
    }
   },
   "money": {
-   "run_usd": 0.4097,
-   "today_usd": 0.4097,
+   "run_usd": 0.3175,
+   "today_usd": 0.7272,
    "allow_today_usd": 1.3632,
-   "run_limit_usd": 0.6816,
-   "month_usd": 6.7777,
+   "run_limit_usd": 1.3632,
+   "month_usd": 7.0952,
    "month_cap_usd": 20.0
   },
   "hit": []

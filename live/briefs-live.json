@@ -1,6 +1,141 @@
 {
  "briefs": [
   {
+   "id": "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "title": "Colombia's Congress passes fiscal rescue law without the wealth tax; it now awaits the president's signature",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526"
+   },
+   "summary": "Early on December 21, Congress approved the final text of the Economic Rescue Law. The House voted 111 to 42 and the Senate 55 to 36. The text dropped the wealth tax the House had revived, which would have raised about 1.2 trillion pesos, according to estimates reported during the debate. The government had sought 76.1 trillion pesos and the Senate version could raise 52.7 trillion pesos. The law keeps higher taxes on cigarettes, a rise in VAT on liquor and short-term rental platforms, and powers for the president to merge or close state entities.",
+   "actors": [
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It won the vote and the spending-cut powers, but the approved text raises less than the 76.1 trillion pesos it sought."
+    },
+    {
+     "name": "Liquor, cigarette and vaping consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The law raises taxes on liquor, cigarettes and vaping liquid starting in 2027."
+    },
+    {
+     "name": "Short-term rental platforms such as Airbnb",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "VAT on these platforms rises from 5% to 19% from July 1, 2027."
+    },
+    {
+     "name": "Holders of large wealth",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The wealth tax on assets above 4,000 million pesos was removed in the final text."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will President De la Espriella sign the law?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official record for the presidential signature."
+    },
+    {
+     "text": "Which state entities will the government merge or close under its six-month powers?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review decrees issued after the law takes effect."
+    },
+    {
+     "text": "Start of the higher VAT on liquor and the cigarette tax",
+     "due": "2027-05-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check that the dates in the final law match: May 1 for liquor VAT, July 1 for cigarettes and rentals."
+    }
+   ],
+   "unknowns": [
+    "How much money will the final law raise compared with the 76.1 trillion pesos the government sought?",
+    "Will anyone challenge the law in court?",
+    "How will the higher income tax rate affect different earners?"
+   ],
+   "tags": [
+    "fiscal law",
+    "taxes",
+    "Congress",
+    "wealth tax",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of liquor and cigarettes",
+      "es": "Precios de licores y cigarrillos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher taxes on these products tend to be passed on to the price at the store.",
+      "why_es": "Impuestos más altos sobre estos productos suelen trasladarse al precio en la tienda."
+     },
+     {
+      "en": "Cost of renting through apps like Airbnb",
+      "es": "Costo de alquilar por apps como Airbnb",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher VAT on rental platforms tends to raise what guests pay.",
+      "why_es": "Un IVA más alto en plataformas de alquiler suele subir lo que pagan los huéspedes."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Congreso de Colombia aprobó la ley de rescate fiscal sin el impuesto a la riqueza; falta la sanción del presidente",
+    "summary": "En la madrugada del 21 de diciembre, el Congreso aprobó el texto final de la Ley de Rescate Económico. La Cámara votó 111 a 42 y el Senado 55 a 36. Se cayó el impuesto a la riqueza que la Cámara había revivido, que habría dado cerca de $1,2 billones, según cálculos conocidos en el trámite. El Gobierno buscaba recaudar $76,1 billones y el Senado aprobó medidas por $52,7 billones. La ley mantiene el alza del impuesto a los cigarrillos, el IVA a licores y plataformas de alquiler corto, y las facultades del presidente para fusionar o cerrar entidades.",
+    "actors": [
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Ganó la votación y las facultades de recorte, pero el texto aprobado recauda menos que los $76,1 billones que buscaba."
+     },
+     {
+      "name": "Consumidores de licores, cigarrillos y vapeadores",
+      "reason": "La ley sube los impuestos a licores, cigarrillos y líquido de vapeo desde 2027."
+     },
+     {
+      "name": "Plataformas de alquiler corto como Airbnb",
+      "reason": "El IVA de estas plataformas sube de 5 % a 19 % desde el 1 de julio de 2027."
+     },
+     {
+      "name": "Dueños de grandes patrimonios",
+      "reason": "El impuesto a patrimonios superiores a $4.000 millones salió del texto final."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Firmará el presidente De la Espriella la ley?",
+      "note": "Revisar el registro oficial de la sanción presidencial."
+     },
+     {
+      "text": "¿Qué entidades del Estado fusionará o cerrará el Gobierno con sus facultades de seis meses?",
+      "note": "Revisar los decretos que se expidan tras entrar en vigencia la ley."
+     },
+     {
+      "text": "Inicio del IVA más alto a licores y del impuesto a cigarrillos",
+      "note": "Verificar que las fechas de la ley final coincidan: 1 de mayo para licores y 1 de julio para cigarrillos y alquileres."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto recaudará la ley final frente a los $76,1 billones que buscaba el Gobierno?",
+     "¿Habrá demandas contra la ley?",
+     "¿Cómo afectará la tarifa más alta de renta a distintos ingresos?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
    "title": "BBVA Research expects Colombia's fixed investment to grow 7.2% in 2027, led by construction",
    "category": "Macro data",
@@ -5032,7 +5167,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-21T11:32:37.798648+00:00",
+ "updatedAt": "2026-12-21T18:02:15.730178+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",

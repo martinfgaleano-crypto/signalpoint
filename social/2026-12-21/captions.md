@@ -24,3 +24,31 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-21-bbv
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit-es.png
+
+El Congreso de Colombia aprobó la ley de rescate fiscal sin el impuesto a la riqueza; falta la sanción del presidente
+
+En la madrugada del 21 de diciembre, el Congreso aprobó el texto final de la Ley de Rescate Económico.
+
+Qué significa para ti:
+↑ Precios de licores y cigarrillos (malo para ti)
+↑ Costo de alquilar por apps como Airbnb (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit-en.png
+
+Colombia's Congress passes fiscal rescue law without the wealth tax; it now awaits the president's signature
+
+Early on December 21, Congress approved the final text of the Economic Rescue Law.
+
+What it means for you:
+↑ Prices of liquor and cigarettes (bad for you)
+↑ Cost of renting through apps like Airbnb (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit/?de=ig
+
+Not investment advice. #markets #investing #economy
+

@@ -1062,6 +1062,7 @@
    "insight_status": {
     "with_analysis": 12,
     "missing": [
+     "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
      "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
      "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
      "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
@@ -1092,16 +1093,16 @@
     ],
     "removed": []
    },
-   "drafted": 3,
-   "rejected_by_gate": 0,
-   "held_by_review": 2,
-   "published": 1,
+   "drafted": 5,
+   "rejected_by_gate": 2,
+   "held_by_review": 3,
+   "published": 2,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 1,
+   "fixed_then_published": 2,
    "last_run": {
     "calls": {
-     "draft": 6,
-     "review": 6
+     "draft": 5,
+     "review": 3
     },
     "limits": {
      "draft": 30,
@@ -1109,28 +1110,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 3,
+    "fixes": 1,
     "tokens": {
      "draft": {
-      "in": 34103,
-      "out": 10267
+      "in": 29238,
+      "out": 10044
      },
      "review": {
-      "in": 25393,
-      "out": 6864
+      "in": 16295,
+      "out": 4668
      }
     },
     "money": {
-     "run_usd": 0.4097,
-     "today_usd": 0.4097,
+     "run_usd": 0.3175,
+     "today_usd": 0.7272,
      "allow_today_usd": 1.3632,
-     "run_limit_usd": 0.6816,
-     "month_usd": 6.7777,
+     "run_limit_usd": 1.3632,
+     "month_usd": 7.0952,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 4
+   "short_of_min": 3
   }
  }
 }
