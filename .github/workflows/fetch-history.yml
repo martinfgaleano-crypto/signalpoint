@@ -15,11 +15,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/fetch_history.py out
+      - name: A file that failed to download keeps the last good copy from the data branch (one failed source never stops the whole board)
+        run: |
+          if git fetch -q --depth=1 origin data; then
+            git ls-tree FETCH_HEAD | awk '$2=="blob"{print $4}' | while read -r f; do
+              if [ ! -s "out/$f" ]; then git show "FETCH_HEAD:$f" > "out/$f" && echo "::warning::$f did not download tonight; using the last good copy"; fi
+            done
+          else
+            echo 'data branch not readable; no fallback copies tonight'
+          fi
       - name: Recompute event studies, similar days and live board prices
         run: |
           cd out
           python3 ../tools/parse_fomc.py fomc
-          python3 ../tools/event_study.py > study.log 2>&1 || (cat study.log; exit 1)
+          # The event studies are slow-moving history; if they fail, tonight's prices are still published (Dec 19: a missing Brent file stopped all market data for days).
+          python3 ../tools/event_study.py > study.log 2>&1 || { cat study.log; echo '::warning::event studies failed tonight; prices still published'; }
           python3 ../tools/build_live.py .
           python3 ../tools/build_stocks.py . || echo 'stocks step failed; board data still published'
       - name: Build the calendar feeds readers subscribe to (calendario-co.ics, calendario-us.ics, calendario.ics)
