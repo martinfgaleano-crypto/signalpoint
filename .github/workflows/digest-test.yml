@@ -2,24 +2,59 @@
 # It calls the digest function with ?mode=test, which sends one email to the DIGEST_TEST_TO secret in Supabase
 # and never touches the subscriber list. The repository variable DIGEST_TEST_COUNTRY (co or us) picks the version;
 # unset, it is the email of an account with no country. Without the DIGEST_SECRET GitHub secret it does nothing.
+#
+# On time (21 Dec 2026): GitHub started the 7:00 run between 12:00 and 15:30 Bogotá (16-18 Dec). The Supabase clock
+# (backend/sql/2026-12-21_digest_clock.sql) now starts it at 6:55 Bogotá; the GitHub schedule stays as a backup.
+# Automatic runs send at most once a day and never after noon Bogotá. A manual run always sends.
 name: Morning summary test (founder only)
 on:
   schedule:
-    - cron: "0 12 * * 1-5"   # 7:00 in Bogotá, Monday to Friday. Stops by itself once DIGEST_LIVE = 1 (the founder then gets the readers' email, if subscribed).
+    - cron: "5 11 * * 1-5"    # 6:05 Bogotá, backup in case the Supabase clock fails
+    - cron: "0 12 * * 1-5"    # 7:00 Bogotá, backup
   workflow_dispatch:
+    inputs:
+      tick:
+        description: "Automatic call from the Supabase clock: counts as a scheduled run"
+        type: boolean
+        default: false
 permissions: {}
 jobs:
   send-test:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      AUTO: ${{ (github.event_name == 'schedule' || inputs.tick) && '1' || '' }}
     steps:
+      - name: Once a day, mornings only (automatic runs)
+        id: day
+        run: |
+          echo "date=$(TZ=America/Bogota date +%F)" >> "$GITHUB_OUTPUT"
+          hour=$(TZ=America/Bogota date +%-H)
+          if [ -n "$AUTO" ] && [ "${{ vars.DIGEST_LIVE }}" = "1" ]; then echo "Readers' summary is live: no separate test email."; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -n "$AUTO" ] && { [ "$hour" -lt 5 ] || [ "$hour" -ge 12 ]; }; then echo "Automatic run at ${hour}:00 Bogotá: too late for a morning email, nothing sent."; echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Already sent today?
+        id: sent
+        if: env.AUTO == '1' && steps.day.outputs.skip != '1'
+        uses: actions/cache/restore@v4
+        with:
+          path: sent.txt
+          key: digest-test-sent-${{ steps.day.outputs.date }}
+          lookup-only: true
       - name: Call the digest function in test mode
+        id: send
+        if: steps.day.outputs.skip != '1' && steps.sent.outputs.cache-hit != 'true'
         env:
           DIGEST_SECRET: ${{ secrets.DIGEST_SECRET }}
         run: |
-          if [ "${{ vars.DIGEST_LIVE }}" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "Readers' summary is live: no separate test email."; exit 0; fi
           if [ -z "$DIGEST_SECRET" ]; then echo "DIGEST_SECRET is not set in GitHub secrets: nothing sent."; exit 0; fi
           code=$(curl -s -o out.json -w '%{http_code}' -X POST -H "x-digest-secret: $DIGEST_SECRET" \
             "https://nfygddhczgwdurwuzjya.supabase.co/functions/v1/digest?mode=test&country=${{ vars.DIGEST_TEST_COUNTRY }}")
           cat out.json; echo
           test "$code" = "200"
+          echo "${{ steps.day.outputs.date }}" > sent.txt; echo "done=1" >> "$GITHUB_OUTPUT"
+      - name: Remember it was sent today
+        if: env.AUTO == '1' && steps.send.outputs.done == '1'
+        uses: actions/cache/save@v4
+        with:
+          path: sent.txt
+          key: digest-test-sent-${{ steps.day.outputs.date }}

@@ -1,17 +1,26 @@
-# The morning summary for readers (Dec 14, 2026). Every weekday at 7:00 in Bogotá it calls the digest function.
+# The morning summary for readers (Dec 14, 2026). Every weekday morning it calls the digest function.
 # It sends to readers ONLY when the repository variable DIGEST_LIVE is "1" (the founder sets it: Settings > Secrets and
 # variables > Actions > Variables). Without it, it does a dry run that only counts who would get it, and sends nothing.
-# The function emails only readers who turned the summary on and accepted the privacy policy. Logs show counts and
-# status codes only, never addresses.
+# The function emails only readers who turned the summary on and accepted the privacy policy, and each reader at most
+# once a day (digest_subs.last_sent). Logs show counts and status codes only, never addresses.
+#
+# On time (21 Dec 2026): GitHub started scheduled runs hours late. The Supabase clock
+# (backend/sql/2026-12-21_digest_clock.sql) starts this at 6:55 Bogotá; the GitHub schedule stays as a backup.
+# Automatic runs never send after noon Bogotá.
 name: Morning summary (readers)
 on:
   schedule:
-    - cron: "0 12 * * 1-5"   # 7:00 in Bogotá, Monday to Friday
+    - cron: "5 11 * * 1-5"    # 6:05 Bogotá, backup in case the Supabase clock fails
+    - cron: "0 12 * * 1-5"    # 7:00 Bogotá, backup
   workflow_dispatch:
     inputs:
       mode:
         description: "dry = only count (default); live = send now (still needs DIGEST_LIVE = 1)"
         default: dry
+      tick:
+        description: "Automatic call from the Supabase clock: counts as a scheduled run"
+        type: boolean
+        default: false
 permissions: {}
 jobs:
   digest:
@@ -22,9 +31,12 @@ jobs:
         env:
           DIGEST_SECRET: ${{ secrets.DIGEST_SECRET }}
           LIVE: ${{ vars.DIGEST_LIVE }}
-          ASKED: ${{ github.event.inputs.mode }}
+          ASKED: ${{ inputs.tick && 'live' || github.event.inputs.mode }}
+          AUTO: ${{ (github.event_name == 'schedule' || inputs.tick) && '1' || '' }}
         run: |
           if [ -z "$DIGEST_SECRET" ]; then echo "DIGEST_SECRET is not set in GitHub secrets: nothing sent."; exit 0; fi
+          hour=$(TZ=America/Bogota date +%-H)
+          if [ -n "$AUTO" ] && { [ "$hour" -lt 5 ] || [ "$hour" -ge 12 ]; }; then echo "Automatic run at ${hour}:00 Bogotá: too late for a morning email, nothing sent."; exit 0; fi
           q="?mode=dry"
           if [ "$LIVE" = "1" ] && [ "${ASKED:-live}" = "live" ]; then q=""; fi
           echo "Mode: ${q:-live}"
