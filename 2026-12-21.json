@@ -1,0 +1,613 @@
+{
+ "generatedAt": "2026-12-21T11:30:24.899577+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Thu, 17 Dec 2026 20:30:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Fri, 18 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-21 11:11:00)",
+  "Portafolio": "10 (first date: 2026-12-21T05:18:15-05:00)",
+  "La República": "60 (first date: Mon, 21 Dec 2026 05:06:13 +0000)",
+  "Bloomberg Línea": "13 (first date: Mon, 21 Dec 2026 11:00:01 +0000)",
+  "Bloomberg Línea (economía)": "6 (first date: Mon, 21 Dec 2026 09:30:00 +0000)",
+  "Semana (economía)": "10 (first date: Mon, 21 Dec 2026 02:46:16 +0000)",
+  "El Colombiano (negocios)": "15 (first date: Mon, 21 Dec 2026 08:08:03 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "1 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "2 (first date: Fri, 18 Dec 2026 16:12:39 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "0 (first date: Fri, 18 Dec 2026 03:58:03 GMT)",
+  "CNBC Finance": "4 (first date: Sat, 19 Dec 2026 04:28:46 GMT)",
+  "NPR Business": "8 (first date: Mon, 21 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "2 (first date: Sat, 19 Dec 2026 17:19:17 -0500)",
+  "PBS NewsHour (economy)": "2 (first date: Sat, 19 Dec 2026 15:08:13 -0500)",
+  "CBS MoneyWatch": "10 (first date: Sat, 19 Dec 2026 11:17:00 -0500)",
+  "The Guardian (US business)": "2 (first date: Sun, 20 Dec 2026 14:00:07 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-21-colombia-s-congress-approves-a-corporate-income-",
+   "title": "Colombia's Congress approves a corporate income tax surcharge of up to 5 points that falls as GDP growth rises",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/economia/las-empresas-pagaran-mas-impuesto-de-renta-si-el-pib-nacional-no-crece-con-la-ley-de-ajuste-fiscal-rescate-4551058"
+   },
+   "summary": "Last week Congress approved changes to the Fiscal Adjustment Law, according to La República. Large companies, those with taxable income of about 2,000 million pesos a year or more, would pay a surcharge on top of the 35% general income tax rate, so the top rate would be 40%. The surcharge depends on real GDP growth in the previous year: 5 percentage points if growth is up to 3.5%, 3 points if up to 4%, 2 points if above 4% and up to 4.5%, and none above 4.5%. Former tax agency (Dian) director Lisandro Junco said the measure charges more when the economy does worse.",
+   "actors": [
+    {
+     "name": "Large Colombian companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They would pay up to 5 extra points of income tax when GDP growth is low."
+    },
+    {
+     "name": "Multinational groups",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The bill keeps a 15% minimum tax for groups with consolidated revenue of 750 million euros, but the source does not say how the surcharge affects them."
+    },
+    {
+     "name": "Former Dian director Lisandro Junco",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "He said the measure is not a real relief because it charges more tax when the economy does worse."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the final law keeps the GDP-based surcharge scale as approved",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the text signed into law and the Official Gazette."
+    },
+    {
+     "text": "What real GDP growth DANE reports for the year, which sets the surcharge",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's annual GDP figure with the 3.5%, 4% and 4.5% thresholds."
+    }
+   ],
+   "unknowns": [
+    "When the new surcharge would start to apply",
+    "How much extra revenue the government expects to collect",
+    "Whether the measure will be challenged in court"
+   ],
+   "tags": [
+    "income tax",
+    "surcharge",
+    "GDP",
+    "Fiscal Adjustment Law",
+    "Congress",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, higher taxes on large firms tend to leave them less money for hiring and raises.",
+      "why_es": "Si pasa, más impuestos a las grandes empresas suelen dejarles menos plata para contratar y subir salarios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Congreso aprueba en Colombia una sobretasa de renta de hasta 5 puntos para empresas, que baja si crece más el PIB",
+    "summary": "La semana pasada el Congreso aprobó cambios a la Ley de Ajuste Fiscal, según La República. Las grandes empresas, con renta líquida gravable de cerca de $2.000 millones al año o más, pagarían una sobretasa sobre la tarifa general de 35 %, así que el tope sería 40 %. La sobretasa depende del crecimiento real del PIB del año anterior: 5 puntos si crece hasta 3,5 %, 3 puntos si hasta 4 %, 2 puntos si pasa de 4 % y llega a 4,5 %, y ninguna si supera 4,5 %. El exdirector de la Dian Lisandro Junco dijo que la medida cobra más impuestos cuando la economía va peor.",
+    "actors": [
+     {
+      "name": "Grandes empresas colombianas",
+      "reason": "Pagarían hasta 5 puntos más de impuesto de renta cuando el PIB crece poco."
+     },
+     {
+      "name": "Grupos multinacionales",
+      "reason": "El proyecto mantiene una tasa mínima de 15 % para grupos con ingresos consolidados de 750 millones de euros, pero la fuente no dice cómo les afecta la sobretasa."
+     },
+     {
+      "name": "Exdirector de la Dian Lisandro Junco",
+      "reason": "Dijo que la medida no es un alivio real porque cobra más impuestos cuando la economía va peor."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la ley final mantiene la escala de sobretasa según el PIB tal como se aprobó",
+      "note": "Revisar el texto sancionado y el Diario Oficial."
+     },
+     {
+      "text": "Qué crecimiento real del PIB reporta el DANE para el año, que define la sobretasa",
+      "note": "Comparar la cifra anual del DANE con los umbrales de 3,5 %, 4 % y 4,5 %."
+     }
+    ],
+    "unknowns": [
+     "Desde cuándo se aplicaría la nueva sobretasa",
+     "Cuánto recaudo adicional espera el Gobierno",
+     "Si la medida será demandada ante los tribunales"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "title": "BBVA Research expects Colombia's fixed investment to grow 7.2% in 2027, led by construction",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/los-dos-sectores-que-van-a-fortalecer-la-economia-de-colombia-en-2027-generaran-empleo/"
+   },
+   "summary": "According to the Situación Colombia report by BBVA Research, fixed investment (spending on buildings, roads and equipment) would grow 7.2% in 2027 and 6.9% in 2028. Construction investment would go from growing 4.0% in 2026 to 8.9% in 2027, helped by a slow recovery in housing and by infrastructure projects. Rebuilding after the August 2026 earthquake is one driver. The Government estimated its cost at about 54 trillion Colombian pesos, equal to 2.7% of GDP. BBVA Research says much of this spending would happen in the second half of 2027 and through 2028.",
+   "actors": [
+    {
+     "name": "Construction sector",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "BBVA Research expects construction investment to grow 8.9% in 2027, driven by housing, roads and rebuilding."
+    },
+    {
+     "name": "Households and workers in affected regions",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Rebuilding could bring jobs, but the report says the challenge is turning projects into real investment that creates employment."
+    },
+    {
+     "name": "Colombian Government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It estimated the earthquake rebuilding cost at about 54 trillion Colombian pesos, equal to 2.7% of GDP, but the source does not say how this affects its finances."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the investment in housing, roads and water systems start in the second half of 2027 as BBVA Research expects?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE construction and GDP data for 2027 and government project announcements."
+    },
+    {
+     "text": "How much will construction investment grow in 2026 compared with the 4.0% in the report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with DANE's national accounts when 2026 figures come out."
+    }
+   ],
+   "unknowns": [
+    "How many formal jobs will the projects create?",
+    "How fast will the rebuilding money actually be spent?",
+    "How will the earthquake rebuilding be financed?"
+   ],
+   "tags": [
+    "Colombia",
+    "investment",
+    "construction",
+    "BBVA Research",
+    "GDP 2027",
+    "earthquake"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, more construction and infrastructure work tends to create jobs and lift pay in those trades.",
+      "why_es": "Si pasa, más obras de construcción e infraestructura suelen crear empleos y subir pagos en esos oficios."
+     }
+    ]
+   },
+   "es": {
+    "title": "BBVA Research prevé que la inversión fija en Colombia crezca 7,2 % en 2027, liderada por la construcción",
+    "summary": "Según el informe Situación Colombia de BBVA Research, la inversión fija (gasto en edificios, vías y equipos) crecería 7,2 % en 2027 y 6,9 % en 2028. La inversión en construcción pasaría de crecer 4,0 % en 2026 a 8,9 % en 2027, por la recuperación gradual de la vivienda y los proyectos de infraestructura. La reconstrucción tras el terremoto de agosto de 2026 es un motor. El Gobierno estimó su costo en cerca de $54 billones, el 2,7 % del PIB. BBVA Research dice que buena parte de ese gasto se haría en el segundo semestre de 2027 y durante 2028.",
+    "actors": [
+     {
+      "name": "Sector de la construcción",
+      "reason": "BBVA Research espera que la inversión en construcción crezca 8,9 % en 2027, impulsada por vivienda, vías y reconstrucción."
+     },
+     {
+      "name": "Hogares y trabajadores de las regiones afectadas",
+      "reason": "La reconstrucción podría traer empleo, pero el informe dice que el reto es volver los proyectos inversiones reales que generen trabajo."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Estimó el costo de la reconstrucción tras el terremoto en cerca de $54 billones, el 2,7 % del PIB, pero la fuente no dice cómo afecta sus finanzas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Arrancará la inversión en vivienda, vías y acueductos en el segundo semestre de 2027, como espera BBVA Research?",
+      "note": "Revisar las cifras de construcción y PIB del DANE en 2027 y los anuncios de proyectos del Gobierno."
+     },
+     {
+      "text": "¿Cuánto crecerá la inversión en construcción en 2026 frente al 4,0 % del informe?",
+      "note": "Comparar con las cuentas nacionales del DANE cuando salgan los datos de 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántos empleos formales crearán los proyectos?",
+     "¿Qué tan rápido se gastará realmente el dinero de la reconstrucción?",
+     "¿Cómo se financiará la reconstrucción tras el terremoto?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-investors-see-an-88-chance-the-fed-raises-rates-",
+   "title": "Investors see an 88% chance the Fed raises rates again on January 27",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/seguira-subiendo-la-tasa-de-la-fed-en-los-primeros-meses-de-2027-esto-pronostica-el-mercado/"
+   },
+   "summary": "Interest rate futures, which are contracts that bet on where rates will be, show an 88% chance that the Fed raises its rate by 0.25 percentage points at its January 27, 2027 meeting. That would put the rate range at 4.25% to 4.5%. For the March 17 meeting, the chance of another increase is 61%, which would take the range to 4.5% to 4.75%. John Williams, president of the New York Fed, said on Friday that rates will probably have to rise further because growing demand keeps feeding inflation.",
+   "actors": [
+    {
+     "name": "Households and companies with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If the Fed raises its rate, borrowing tends to get more expensive."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation has not returned to its 2% goal, and Williams says more increases are probably needed."
+    },
+    {
+     "name": "Big technology companies",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Williams said their heavy spending on artificial intelligence adds to demand and inflation, and he expects that spending to continue next year."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its January meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement after the meeting."
+    },
+    {
+     "text": "What will the Fed decide at its March meeting?",
+     "due": "2027-03-17",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the decision with the 61% chance of an increase shown by futures."
+    }
+   ],
+   "unknowns": [
+    "Will inflation slow enough for the Fed to stop raising rates?",
+    "How long will the AI spending keep adding to demand?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "futures",
+    "Williams"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Inversionistas ven 88 % de probabilidad de que la Fed vuelva a subir tasas el 27 de enero",
+    "summary": "Los futuros de tasas de interés, que son contratos que apuestan a dónde estarán las tasas, muestran 88 % de probabilidad de que la Fed suba su tasa 0,25 puntos porcentuales en su reunión del 27 de enero de 2027. Eso dejaría el rango en 4,25 % a 4,5 %. Para la reunión del 17 de marzo, la probabilidad de otra subida es 61 %, lo que llevaría el rango a 4,5 % a 4,75 %. John Williams, presidente de la Fed de Nueva York, dijo el viernes que probablemente las tasas deban subir más porque la demanda creciente sigue alimentando la inflación.",
+    "actors": [
+     {
+      "name": "Hogares y empresas con deudas",
+      "reason": "Si la Fed sube su tasa, endeudarse suele salir más caro."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La inflación no ha vuelto a su meta de 2 % y Williams dice que probablemente se necesitan más alzas."
+     },
+     {
+      "name": "Grandes empresas de tecnología",
+      "reason": "Williams dijo que su alto gasto en inteligencia artificial suma demanda e inflación, y espera que ese gasto continúe el próximo año."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de enero?",
+      "note": "Revisar el comunicado de la Fed tras la reunión."
+     },
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de marzo?",
+      "note": "Comparar la decisión con el 61 % de probabilidad de alza que muestran los futuros."
+     }
+    ],
+    "unknowns": [
+     "¿La inflación bajará lo suficiente para que la Fed deje de subir tasas?",
+     "¿Cuánto tiempo seguirá el gasto en inteligencia artificial sumando demanda?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 199,
+  "after_filter": 49,
+  "sample": [
+   "Con la Ley de Rescate, empresas pagarán más impuesto de renta si el PIB no crece",
+   "Los dos sectores que van a fortalecer la economía de Colombia en 2027: ¿Generarán empleo?",
+   "¿Seguirá subiendo la tasa de la Fed en los primeros meses de 2027? Esto pronostica el merc",
+   "Producer Price Index: November 2026 (BLS data)",
+   "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+   "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "Congreso aprobó la Ley de Rescate Fiscal en plena madrugada: así quedó el paquete de impue",
+   "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous adv"
+  ],
+  "dropped": {
+   "seen": 8,
+   "skip": 8,
+   "no_topic": 125,
+   "duplicate": 3
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from"
+   ],
+   [
+    "B",
+    0,
+    "Atención | Quedó lista y aprobada la reforma tributaria del gobierno D"
+   ],
+   [
+    "B",
+    2,
+    "Los dos sectores que van a fortalecer la economía de Colombia en 2027:"
+   ]
+  ]
+ },
+ "this_run": [
+  "La República | Con la Ley de Rescate, empresas pagarán más impuesto de renta si el PIB no crece",
+  "Valora Analitik | Los dos sectores que van a fortalecer la economía de Colombia en 2027: ¿Generarán empleo?",
+  "Bloomberg Línea | ¿Seguirá subiendo la tasa de la Fed en los primeros meses de 2027? Esto pronostica el merc"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Ley de Rescate: empresas con utilidades de $2.000 millones pagarían hasta 40% de impuesto de renta",
+   "url": "https://www.elcolombiano.com/negocios/ley-rescate-impuesto-renta-empresas-utilidades-2000-millones-hasta-40-por-ciento-HD45022243",
+   "duplicate_of": "Durante los últimos 20 años el déficit comercial de Colombia ha crecido más de 2.000%",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Banco central colombiano subió tasas en 25 puntos básicos hasta el 12,50%",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/banco-central-colombiano-subio-tasas-en-25-puntos-basicos-hasta-el-1250/",
+   "duplicate_of": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Gobierno cerró 2026 con emisiones de TES por $82,1 billones y prepara nuevas subastas para enero de 2027",
+   "url": "https://www.portafolio.co/economia/gobierno-cerro-2026-con-emisiones-de-tes-por-82-1-billones-y-prepara-nuevas-subastas-para-enero-de-508691",
+   "duplicate_of": "Ministerio de Hacienda terminó subastas de TES de largo plazo de 2026 con emisiones por $82,1 billones",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-21-colombia-s-congress-approves-a-corporate-income-",
+   "title": "Colombia's Congress approves a corporate income tax surcharge of up to 5 points that falls as GDP growth rises",
+   "url": "https://www.larepublica.co/economia/las-empresas-pagaran-mas-impuesto-de-renta-si-el-pib-nacional-no-crece-con-la-ley-de-ajuste-fiscal-rescate-4551058",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Actor 'Former Dian director Lisandro Junco' is given impact 'mixed', but the source does not show the measure affecting him. He is only a commentator quoted criticizing it. Assigning him an impact is unsupported; he should not be listed as an impacted actor, or his impact should be neutral or undetermined."
+    ],
+    "minor": [
+     "The title says 'up to 5 points' without saying 'percentage points'. The summary clarifies this, but the title alone is slightly vague for a lay reader.",
+     "The source treats this as a bill (proyecto de ley) approved by Congress, not yet a signed law. The draft's conditional wording ('would pay') and the watch item handle this, but the title's 'approves' could add that it still awaits signing.",
+     "The summary leaves out other approved changes in the same article: the Sena and ICBF exemption ceiling dropping from 10 to 2 minimum wages, and higher employer health contributions. These are relevant to the 'jobs and raises' angle."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "eventDate 2026-12-18 is not supported by the source. The article was published on 2026-12-21 and says only that Congress approved the changes 'la semana pasada' (last week), with no exact date. eventDate should be the publication date, 2026-12-21.",
+      "Actor 'Multinational groups' is marked 'mixed' with the reason 'so their rate does not change'. The source says only that the bill keeps a 15% minimum tax for groups with consolidated revenue of 750 million euros (about $2.7 billones). It does not say their effective rate is unchanged or that the surcharge does not apply to them. Both the 'mixed' impact and the reason are unsupported.",
+      "Actor 'Colombian government' is marked 'favorable' with the reason that weak-growth years are 'when the fiscal gap is hardest to close'. The source says nothing about expected revenue or the fiscal gap, so this impact and its reason are unsupported (same in the Spanish version: 'cuando es más difícil cerrar el hueco fiscal')."
+     ],
+     "minor": [
+      "The source also calls the bill the 'Ley de Rescate' (Rescue Law). Mentioning this alias could help readers match the brief to other coverage.",
+      "The brief leaves out the other employer changes in the same bill (lower exemption cap for Sena/Icbf payroll contributions, higher health contributions). These are relevant to the 'Jobs and raises' move.",
+      "'Up to 5 points' in the title could say 'percentage points' for readers new to finance."
+     ]
+    },
+    "numbers_missing": []
+   }
+  },
+  {
+   "id": "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "title": "BBVA Research expects Colombia's fixed investment to grow 7.2% in 2027, led by construction",
+   "url": "https://www.valoraanalitik.com/los-dos-sectores-que-van-a-fortalecer-la-economia-de-colombia-en-2027-generaran-empleo/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The households actor says 'the report says the challenge is turning projects into real investment'. In the source, this is a quote from Juana Téllez, BBVA Research's chief economist for Colombia, not the report itself. Attributing it to her would be more precise.",
+     "Watch item 1 asks whether investment will 'start' in the second half of 2027. The source says a large part 'would be carried out' then and through 2028, so 'be carried out' would fit the source better than 'start'.",
+     "Category 'Macro data' works, but the piece is a private forecast rather than official data, so a forecast or outlook category could fit better."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The English summary and the Government actor reason say '$54 billones' without translating or explaining the unit. An English reader may not know that 'billones' means trillions, or that the amount is in Colombian pesos. It should read 'about 54 trillion Colombian pesos'.",
+      "The Colombian Government is marked 'adverse' without support in the source. The source only says the Government estimated the rebuilding cost at about $54 billones (2.7% of GDP). It does not describe any negative or fiscal effect on the Government."
+     ],
+     "minor": [
+      "Watch item 1 asks whether the investment will 'start' in the second half of 2027. The source says a large part would be carried out ('se ejecutaría') in the second half of 2027 and through 2028, not that it would start then."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-21T11:32:36.204588+00:00"
+  },
+  {
+   "id": "2026-12-21-investors-see-an-88-chance-the-fed-raises-rates-",
+   "title": "Investors see an 88% chance the Fed raises rates again on January 27",
+   "url": "https://www.bloomberglinea.com/mercados/seguira-subiendo-la-tasa-de-la-fed-en-los-primeros-meses-de-2027-esto-pronostica-el-mercado/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "The 'Big technology companies' actor is marked 'mixed' impact, but the source never says how higher rates or the Fed outlook affect these companies. It only says Williams sees their AI spending adding to demand and inflation and expects it to continue next year. The reason describes their role in inflation, not an impact on them, so the impact is unsupported.",
+     "The 'Federal Reserve' actor is marked 'mixed' impact with no support. The source describes the Fed's stance and its inflation gap but no positive or negative effect on the Fed itself. The reason explains the Fed's view, not an impact."
+    ],
+    "minor": [
+     "The title says 'January 27' without the year (2027). The summary gives the full date, but adding the year to the title would avoid ambiguity, since the brief is published in December 2026.",
+     "'Said on Friday' could be anchored to a date (Friday, December 18, 2026) and the venue (CNBC) for clarity.",
+     "The source also notes a 52% probability of no change at the April meeting. This could be mentioned for completeness, though leaving it out is not an error."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The 'meaning' move 'What a CD pays' / 'Lo que paga un CDT' is not consistent across languages. The English refers to a US certificate of deposit. The Spanish names the Colombian CDT, whose rate follows Banco de la República, not the Fed. Saying a Fed hike makes banks pay more on CDTs is not textbook monetary transmission, and the source shows no effect on Colombian deposit rates.",
+      "The 'Loan and card rates' move does not say which country's rates are meant. A Colombian reader would likely assume local rates, which the Fed does not set directly. The source gives no evidence of an effect on Colombian loan or card rates."
+     ],
+     "minor": [
+      "The title says 'January 27' without the year (2027). The summary supplies it, but the title alone could confuse.",
+      "Actor impacts 'mixed' for the Federal Reserve and for big technology companies describe each actor's role rather than how the news affects it. The source gives no information on how rate hikes affect big tech.",
+      "Region 'US / Global' could simply be 'US'."
+     ]
+    },
+    "numbers_missing": []
+   }
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+    "date": "2026-12-21",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-21T11:32:37.182155+00:00",
+  "stories": 39,
+  "with_analysis": 12,
+  "missing": [
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
+   "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 6,
+   "review": 6
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 3,
+  "tokens": {
+   "draft": {
+    "in": 34103,
+    "out": 10267
+   },
+   "review": {
+    "in": 25393,
+    "out": 6864
+   }
+  },
+  "money": {
+   "run_usd": 0.4097,
+   "today_usd": 0.4097,
+   "allow_today_usd": 1.3632,
+   "run_limit_usd": 0.6816,
+   "month_usd": 6.7777,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}

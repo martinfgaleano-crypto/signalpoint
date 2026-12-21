@@ -1,6 +1,113 @@
 {
  "briefs": [
   {
+   "id": "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "title": "BBVA Research expects Colombia's fixed investment to grow 7.2% in 2027, led by construction",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/los-dos-sectores-que-van-a-fortalecer-la-economia-de-colombia-en-2027-generaran-empleo/"
+   },
+   "summary": "According to the Situación Colombia report by BBVA Research, fixed investment (spending on buildings, roads and equipment) would grow 7.2% in 2027 and 6.9% in 2028. Construction investment would go from growing 4.0% in 2026 to 8.9% in 2027, helped by a slow recovery in housing and by infrastructure projects. Rebuilding after the August 2026 earthquake is one driver. The Government estimated its cost at about 54 trillion Colombian pesos, equal to 2.7% of GDP. BBVA Research says much of this spending would happen in the second half of 2027 and through 2028.",
+   "actors": [
+    {
+     "name": "Construction sector",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "BBVA Research expects construction investment to grow 8.9% in 2027, driven by housing, roads and rebuilding."
+    },
+    {
+     "name": "Households and workers in affected regions",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Rebuilding could bring jobs, but the report says the challenge is turning projects into real investment that creates employment."
+    },
+    {
+     "name": "Colombian Government",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It estimated the earthquake rebuilding cost at about 54 trillion Colombian pesos, equal to 2.7% of GDP, but the source does not say how this affects its finances."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the investment in housing, roads and water systems start in the second half of 2027 as BBVA Research expects?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE construction and GDP data for 2027 and government project announcements."
+    },
+    {
+     "text": "How much will construction investment grow in 2026 compared with the 4.0% in the report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with DANE's national accounts when 2026 figures come out."
+    }
+   ],
+   "unknowns": [
+    "How many formal jobs will the projects create?",
+    "How fast will the rebuilding money actually be spent?",
+    "How will the earthquake rebuilding be financed?"
+   ],
+   "tags": [
+    "Colombia",
+    "investment",
+    "construction",
+    "BBVA Research",
+    "GDP 2027",
+    "earthquake"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, more construction and infrastructure work tends to create jobs and lift pay in those trades.",
+      "why_es": "Si pasa, más obras de construcción e infraestructura suelen crear empleos y subir pagos en esos oficios."
+     }
+    ]
+   },
+   "es": {
+    "title": "BBVA Research prevé que la inversión fija en Colombia crezca 7,2 % en 2027, liderada por la construcción",
+    "summary": "Según el informe Situación Colombia de BBVA Research, la inversión fija (gasto en edificios, vías y equipos) crecería 7,2 % en 2027 y 6,9 % en 2028. La inversión en construcción pasaría de crecer 4,0 % en 2026 a 8,9 % en 2027, por la recuperación gradual de la vivienda y los proyectos de infraestructura. La reconstrucción tras el terremoto de agosto de 2026 es un motor. El Gobierno estimó su costo en cerca de $54 billones, el 2,7 % del PIB. BBVA Research dice que buena parte de ese gasto se haría en el segundo semestre de 2027 y durante 2028.",
+    "actors": [
+     {
+      "name": "Sector de la construcción",
+      "reason": "BBVA Research espera que la inversión en construcción crezca 8,9 % en 2027, impulsada por vivienda, vías y reconstrucción."
+     },
+     {
+      "name": "Hogares y trabajadores de las regiones afectadas",
+      "reason": "La reconstrucción podría traer empleo, pero el informe dice que el reto es volver los proyectos inversiones reales que generen trabajo."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Estimó el costo de la reconstrucción tras el terremoto en cerca de $54 billones, el 2,7 % del PIB, pero la fuente no dice cómo afecta sus finanzas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Arrancará la inversión en vivienda, vías y acueductos en el segundo semestre de 2027, como espera BBVA Research?",
+      "note": "Revisar las cifras de construcción y PIB del DANE en 2027 y los anuncios de proyectos del Gobierno."
+     },
+     {
+      "text": "¿Cuánto crecerá la inversión en construcción en 2026 frente al 4,0 % del informe?",
+      "note": "Comparar con las cuentas nacionales del DANE cuando salgan los datos de 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántos empleos formales crearán los proyectos?",
+     "¿Qué tan rápido se gastará realmente el dinero de la reconstrucción?",
+     "¿Cómo se financiará la reconstrucción tras el terremoto?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
    "title": "Fed's Goolsbee says AI-driven demand is becoming a 'dangerous' source of inflation",
    "category": "Central banks",
@@ -261,141 +368,6 @@
     "unknowns": [
      "¿Es un movimiento aislado o el inicio de más alzas de tasas?",
      "¿Cuánto durarán las entradas de dólares por el endeudamiento del Gobierno?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
-   "title": "Colombian dollar opens up 11 pesos at 3,469 pesos before BanRep rate decision",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-18",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/dolar-en-colombia-arranca-al-alza-pendiente-de-tributaria-y-decision-de-tasas-del-banrep/"
-   },
-   "summary": "The dollar opened in Colombia at 3,469 pesos, 11 pesos more than the previous close. The day's low so far is 3,460 pesos and the average price is 3,464 pesos, 5 pesos above the official market rate reported by the Superintendencia Financiera. Valora Analitik says the tax reform debate in Congress and the Banco de la República decision on interest rates this afternoon weigh on the exchange rate. Local analysts weigh two scenarios: a new rate rise of 25 basis points (a quarter of a percentage point) or no change. Brent oil trades near US$87, almost 3% more than the day before.",
-   "actors": [
-    {
-     "name": "Colombian importers and people who pay in dollars",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "A higher dollar raises the cost in pesos of imported goods and dollar payments."
-    },
-    {
-     "name": "Exporters and people paid in dollars",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Each dollar they receive converts into more pesos."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Its rate decision this afternoon is one of the events the market is watching."
-    },
-    {
-     "name": "Colombian companies",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The tax reform in Congress would change the income tax rate on companies and add some new taxes."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will BanRep decide on interest rates this afternoon, its last decision of the year?",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the BanRep statement after the board meeting."
-    },
-    {
-     "text": "How will the tax reform move through the plenary sessions of Congress?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow reports on articles approved in the plenary sessions."
-    },
-    {
-     "text": "Where will the dollar close today?",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare with the official market rate from the Superintendencia Financiera."
-    }
-   ],
-   "unknowns": [
-    "What will the final tax rate on companies be?",
-    "Will BanRep raise rates or leave them unchanged?",
-    "Will the Brent rise last through the day?"
-   ],
-   "tags": [
-    "dollar",
-    "BanRep",
-    "tax reform",
-    "Brent",
-    "Colombia"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": 1,
-      "good": 0,
-      "why_en": "It rose at the open, which hurts whoever pays in dollars and helps whoever receives them.",
-      "why_es": "Subió en la apertura, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, a BanRep rate rise tends to make loans and cards more expensive.",
-      "why_es": "Si pasa, una subida de tasas del BanRep suele encarecer los créditos y las tarjetas."
-     }
-    ]
-   },
-   "es": {
-    "title": "El dólar en Colombia abre 11 pesos más alto, en 3.469 pesos, antes de la decisión del BanRep",
-    "summary": "El dólar abrió en Colombia en 3.469 pesos, 11 pesos más que el cierre anterior. El mínimo del día hasta ahora es 3.460 pesos y el precio promedio es 3.464 pesos, 5 pesos por encima de la tasa representativa del mercado que informa la Superintendencia Financiera. Según Valora Analitik, la discusión de la reforma tributaria en el Congreso y la decisión de tasas del Banco de la República esta tarde pesan sobre la tasa de cambio. Los analistas locales ven dos escenarios: un nuevo aumento de 25 puntos básicos (un cuarto de punto porcentual) o que las tasas no cambien. El Brent se cotiza cerca de US$87, casi 3 % más que el día anterior.",
-    "actors": [
-     {
-      "name": "Importadores colombianos y quienes pagan en dólares",
-      "reason": "Un dólar más alto encarece en pesos los bienes importados y los pagos en dólares."
-     },
-     {
-      "name": "Exportadores y quienes reciben dólares",
-      "reason": "Cada dólar que reciben se convierte en más pesos."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "Su decisión de tasas de esta tarde es uno de los hechos que sigue el mercado."
-     },
-     {
-      "name": "Empresas colombianas",
-      "reason": "La reforma tributaria en el Congreso cambiaría la tarifa de renta a empresas y traería algunos impuestos nuevos."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué decidirá el BanRep sobre las tasas de interés esta tarde, su última decisión del año?",
-      "note": "Revisar el comunicado del BanRep tras la junta."
-     },
-     {
-      "text": "¿Cómo avanzará la reforma tributaria en las plenarias del Congreso?",
-      "note": "Seguir los reportes sobre artículos aprobados en plenaria."
-     },
-     {
-      "text": "¿En cuánto cerrará hoy el dólar?",
-      "note": "Comparar con la tasa representativa del mercado de la Superintendencia Financiera."
-     }
-    ],
-    "unknowns": [
-     "¿Cuál será la tarifa final de renta para las empresas?",
-     "¿El BanRep subirá las tasas o las dejará iguales?",
-     "¿La subida del Brent se sostendrá en el día?"
     ]
    }
   },
@@ -5060,7 +5032,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-20T15:37:14.362443+00:00",
+ "updatedAt": "2026-12-21T11:32:37.798648+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5079,7 +5051,8 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
   "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
   "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
-  "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab"
+  "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
+  "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso"
  ],
  "insights": {
   "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s": {
@@ -5397,7 +5370,7 @@
   "closed": 7,
   "held": 4,
   "expected": 64,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5569,6 +5542,13 @@
    "kind": "weekly",
    "reason": "Weekly summary; the week it describes is over.",
    "reason_es": "Resumen semanal: la semana que describe ya terminó."
+  },
+  {
+   "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+   "date": "2026-12-21",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
   }
  ],
  "insight_failed": {
