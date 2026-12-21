@@ -31,6 +31,10 @@ for sid in ["DFEDTARU", "DFEDTARL", "DFEDTAR", "SP500", "NASDAQCOM", "DJIA", "DC
         save(f"fred_{sid}.csv", FRED + sid)
         if log[f"fred_{sid}.csv"]["ok"]: break
     time.sleep(3)
+# Euro: the European Central Bank's daily reference rate, the source the site names on the euro card (FRED's DEXUSEU is the
+# Federal Reserve's weekly H.10, published once a week). Brent: the EIA's own daily table, the source FRED copies.
+save("ecb_eurusd.csv", "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&lastNObservations=40")
+save("eia_brent.html", "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=D")
 # US Treasury daily par yield curve, the official source behind FRED's DGS series: fills the days FRED has not delivered.
 _y = time.gmtime().tm_year
 for _yr in (_y - 1, _y):
