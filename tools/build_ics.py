@@ -56,6 +56,11 @@ S19T = [
          t=("Colombia's economic growth (GDP)", "Crecimiento de la economía de Colombia (PIB)"),
          w=("It says whether the economy grew, which has to do with jobs and business. Rates, the dollar and Colombian stocks tend to react.",
             "Dice si la economía creció, y eso tiene que ver con el empleo y los negocios. Las tasas, el dólar y la bolsa colombiana suelen reaccionar.")),
+    dict(id="cojobs", cc="co", one=1, auth=re.compile(r"dane\.gov\.co"),
+         re=s19rx(["DANE (?:publishes|releases|reports) " + S19M + "(?:unemployment|labor market) (?:figures?|data|report)\\b", S19CO + "(?:unemployment|labor market) " + S19OUT]),
+         t=("Colombia unemployment", "Desempleo en Colombia"),
+         w=("It says how many people are looking for work and cannot find it. It moves wage talks and what the Banco de la República weighs.",
+            "Dice cuánta gente busca trabajo y no lo encuentra. Pesa en los salarios y en lo que mira el Banco de la República.")),
     dict(id="jobs", cc="us", one=1, auth=re.compile(r"bls\.gov"),
          re=s19rx([S19US + "(?:jobs|employment|nonfarm payrolls) report\\b", "BLS (?:publishes|releases) (?:the )?" + S19M + "(?:jobs|employment) report\\b"]),
          ex=re.compile("^US " + S19MON + " jobs report, forecast at [\\d,]+ new jobs with unemployment at [\\d.]+%$"),
@@ -68,6 +73,11 @@ S19T = [
          t=("The US central bank (the Fed) decides interest rates", "El banco central de EE. UU. (la Fed) decide las tasas de interés"),
          w=("It sets the rate that moves what credit cards and variable-rate loans charge in the US. Stocks and the dollar often react within minutes.",
             "Fija la tasa que mueve lo que cobran las tarjetas de crédito y los préstamos de tasa variable en EE. UU. Las acciones y el dólar suelen reaccionar en minutos.")),
+    dict(id="usgdp", cc="us", one=1, auth=re.compile(r"bea\.gov"),
+         re=s19rx(["BEA(?:'s| publishes| releases) " + S19M + "GDP(?: release| report| estimate)?", S19US + "GDP " + S19OUT]),
+         t=("US economic growth (GDP)", "Crecimiento de la economía de EE. UU. (PIB)"),
+         w=("It says whether the US economy grew. Jobs, rates and stocks tend to react, and so does the dollar in Colombia.",
+            "Dice si la economía de EE. UU. creció. El empleo, las tasas y las acciones suelen reaccionar, y también el dólar en Colombia.")),
     dict(id="pce", cc="us", one=1, auth=re.compile(r"bea\.gov"),
          re=s19rx(["BEA(?:'s| publishes| releases) " + S19M + "Personal Income and Outlays(?: release| report)?", S19US + "PCE (?:inflation |price index )?" + S19OUT]),
          t=("US inflation, the PCE measure", "Inflación de EE. UU., medida PCE"),
@@ -140,7 +150,8 @@ def approx(c):
 
 
 def rank(c, t):
-    """3 = the story reads the authority's own page; 2 = it cites the authority's calendar; 1 = press; 0 = placeholder date."""
+    """4 = the agency's own calendar, read by the robot; 3 = the story reads the authority's own page; 2 = it cites the authority's calendar; 1 = press; 0 = placeholder date."""
+    if c["b"].get("official"): return 4   # read by the robot straight from the agency's own calendar (tools/fetch_calendar.py)
     if approx(c): return 0
     if t and t.get("auth") and t["auth"].search((c["b"].get("source") or {}).get("url") or ""): return 3
     return 2 if re.search(r"calendar schedules|report page lists", c["note_en"] or "") else 1
@@ -297,6 +308,20 @@ def load_briefs(live_path, site_path):
     return [b for b in briefs if b.get("id") not in ret]
 
 
+def official_briefs(path):
+    """Dates the robot read from the agencies' own calendars (calendar-official.json), shaped like story follow-ups."""
+    if not path or not os.path.exists(path): return []
+    try: evs = json.load(open(path, encoding="utf-8")).get("events") or []
+    except Exception: return []
+    out = []
+    for e in evs:
+        if not (isinstance(e, dict) and valid_day(e.get("due")) and isinstance(e.get("en"), str)): continue
+        out.append({"id": e.get("id") or "official", "official": True, "region": "Colombia" if e.get("cc") == "co" else "US",
+                    "source": e.get("source") or {}, "watch": [{"text": e["en"], "due": e["due"], "status": "open", "note": "official calendar"}],
+                    "es": {"watch": [{"text": e.get("es") or e["en"]}]}})
+    return out
+
+
 def build(out_dir, briefs, today, now=None):
     stamp = (now or datetime.now(timezone.utc)).strftime("%Y%m%dT%H%M%SZ")
     evs = events(briefs, today)
@@ -416,12 +441,13 @@ def main():
     ap.add_argument("out", nargs="?", default="out")
     ap.add_argument("--briefs", help="briefs-live.json from the drafts branch")
     ap.add_argument("--site", help="index.html, for the briefs embedded in the page")
+    ap.add_argument("--official", help="calendar-official.json from tools/fetch_calendar.py")
     ap.add_argument("--today", help="YYYY-MM-DD (default: today in Bogotá)")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
     if a.selftest: return selftest()
     today = date.fromisoformat(a.today) if a.today else (datetime.now(timezone.utc) - timedelta(hours=5)).date()
-    briefs = load_briefs(a.briefs, a.site)
+    briefs = load_briefs(a.briefs, a.site) + official_briefs(a.official)
     if not briefs: raise SystemExit("build_ics: no briefs found; calendars not written")
     counts, evs = build(a.out, briefs, today)
     print(f"build_ics: {len(briefs)} briefs, today {today}: " + ", ".join(f"{k} {v} events" for k, v in counts.items()))
