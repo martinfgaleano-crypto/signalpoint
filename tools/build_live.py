@@ -53,13 +53,30 @@ def yahoo(sym):
 SRC["colcap"] = (yahoo("ICOLCAP.CL"), 0, 0.12, {"name": "iShares MSCI COLCAP ETF (ICOLCAP) on the Bolsa de Valores de Colombia, via Yahoo Finance", "url": "https://finance.yahoo.com/quote/ICOLCAP.CL/"})
 OVERRIDE = {"colcap": {"name": "Colombian stocks (MSCI Colcap ETF)", "prefix": "$", "decimals": 0, "note": "Price of one unit of the iShares MSCI COLCAP ETF, in pesos. It follows the MSCI Colcap index; it is not the index level.",
                         "es": {"name": "Acciones colombianas (ETF del MSCI Colcap)", "note": "Precio de una unidad del ETF iShares MSCI COLCAP, en pesos. Sigue al índice MSCI Colcap; no es el nivel del índice."}}}
-# Panel v10 (15 dic 2026): FRED posts the S&P 500 a day late, so Home said "to Dec 14" while the stock cards said Dec 15.
-# Yahoo's final close of the same index fills only the days FRED has not posted yet (never a session still open).
-_sp, _gs = SRC["sp500"][0], yahoo("GSPC")
-if _sp and _gs:
-    _extra = [(d, v) for d, v in _gs if d > _sp[-1][0]]
-    if _extra and abs(_extra[0][1] / _sp[-1][1] - 1) < 0.12:
-        SRC["sp500"] = (_sp + _extra,) + SRC["sp500"][1:3] + ({"name": "S&P Dow Jones Indices, via FRED (series SP500); the latest close via Yahoo Finance until FRED posts it", "url": "https://fred.stlouisfed.org/series/SP500"},)
+def treasury(col):
+    """US Treasury daily par yield curve (the source FRED's DGS series copy), one column, oldest first."""
+    rows = {}
+    for p in sorted(f for f in os.listdir(D) if f.startswith("treasury_yields_") and f.endswith(".csv")):
+        try:
+            for r in csv.DictReader(open(os.path.join(D, p))):
+                m, d_, y = r["Date"].split("/")
+                if r.get(col) not in (None, "", "N/A"): rows[f"{y}-{m}-{d_}"] = float(r[col])
+        except Exception:
+            pass
+    return sorted(rows.items())
+def fill(k, extra, label, same_level):
+    """Panel v10 (15 dic 2026) and Dec 19: FRED posts late or refuses downloads. The same figure from its original source
+    fills only the days FRED has not posted, and only if the first new day is close to FRED's last one."""
+    ser = SRC[k][0]
+    if not ser or not extra: return
+    add = [(d, v) for d, v in extra if d > ser[-1][0]]
+    if add and same_level(add[0][1], ser[-1][1]):
+        SRC[k] = (ser + add,) + SRC[k][1:3] + ({"name": SRC[k][3]["name"] + label, "url": SRC[k][3]["url"]},)
+_pct = lambda lim: (lambda a, b: b and abs(a / b - 1) < lim)
+fill("sp500", yahoo("GSPC"), "; the latest close via Yahoo Finance until FRED posts it", _pct(0.12))
+fill("dow", yahoo("DJI"), "; the latest close via Yahoo Finance until FRED posts it", _pct(0.12))
+for _k, _col in (("us2y", "2 Yr"), ("us10y", "10 Yr"), ("us30y", "30 Yr")):
+    fill(_k, treasury(_col), "; the latest days from the US Treasury daily yield curve until FRED posts them", lambda a, b: abs(a - b) < 0.6)
 today = date.today(); out = {"asOf": today.isoformat(), "markets": {}, "skipped": {}}
 for k, (ser, dec, maxjump, src) in SRC.items():
     ser = ser[-N:]
