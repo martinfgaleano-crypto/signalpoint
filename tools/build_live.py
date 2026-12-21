@@ -72,9 +72,38 @@ def fill(k, extra, label, same_level):
     add = [(d, v) for d, v in extra if d > ser[-1][0]]
     if add and same_level(add[0][1], ser[-1][1]):
         SRC[k] = (ser + add,) + SRC[k][1:3] + ({"name": SRC[k][3]["name"] + label, "url": SRC[k][3]["url"]},)
+def ecb_eurusd():
+    p = os.path.join(D, "ecb_eurusd.csv")
+    if not os.path.exists(p): return []
+    try:
+        return sorted((r["TIME_PERIOD"], float(r["OBS_VALUE"])) for r in csv.DictReader(open(p)) if r.get("OBS_VALUE") not in (None, "", "NaN"))
+    except Exception:
+        return []
+def eia_brent():
+    """EIA's daily Brent spot table: one row per week ("2026 Dec-14 to Dec-18"), five weekday cells."""
+    import re
+    p = os.path.join(D, "eia_brent.html")
+    if not os.path.exists(p): return []
+    mon = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
+    out = []
+    try:
+        for label, rest in re.findall(r"<td class='B6'>(.*?)</td>(.*?)</tr>", open(p, encoding="latin-1").read(), re.S):
+            m = re.search(r"(\d{4})\s+([A-Z][a-z]{2})-\s*(\d+)", label.replace("&nbsp;", " "))
+            if not m or m.group(2) not in mon: continue
+            start = date(int(m.group(1)), mon[m.group(2)], int(m.group(3)))
+            for i, cell in enumerate(re.findall(r"<td class='B3'>(.*?)</td>", rest)[:5]):
+                v = cell.strip().replace(",", "")
+                if v: out.append(((start + timedelta(days=i)).isoformat(), float(v)))
+    except Exception:
+        return []
+    return sorted(out)
+_ecb = ecb_eurusd()
+if len(_ecb) >= 5:
+    SRC["eurusd"] = (_ecb, 4, 0.05, {"name": "European Central Bank, euro reference rate (2:15 p.m. Frankfurt), daily", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"})
 _pct = lambda lim: (lambda a, b: b and abs(a / b - 1) < lim)
 fill("sp500", yahoo("GSPC"), "; the latest close via Yahoo Finance until FRED posts it", _pct(0.12))
 fill("dow", yahoo("DJI"), "; the latest close via Yahoo Finance until FRED posts it", _pct(0.12))
+fill("brent", eia_brent(), "; the latest days from the EIA's own daily table until FRED posts them", _pct(0.25))
 for _k, _col in (("us2y", "2 Yr"), ("us10y", "10 Yr"), ("us30y", "30 Yr")):
     fill(_k, treasury(_col), "; the latest days from the US Treasury daily yield curve until FRED posts them", lambda a, b: abs(a - b) < 0.6)
 today = date.today(); out = {"asOf": today.isoformat(), "markets": {}, "skipped": {}}
