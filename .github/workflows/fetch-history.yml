@@ -6,7 +6,7 @@ on:
     - cron: '7 4 * * 2-6'     # second try (23:07 Bogotá): GitHub sometimes starts the first one hours late, even mid-session
   push:
     branches: [main]
-    paths: ['tools/fetch_history.py', 'tools/event_study.py', 'tools/parse_fomc.py', 'tools/build_live.py', 'tools/build_stocks.py', 'tools/build_ics.py', '.github/workflows/fetch-history.yml']
+    paths: ['tools/fetch_history.py', 'tools/event_study.py', 'tools/parse_fomc.py', 'tools/build_live.py', 'tools/build_stocks.py', 'tools/build_ics.py', 'tools/fetch_calendar.py', '.github/workflows/fetch-history.yml']
 permissions:
   contents: write
 jobs:
@@ -37,9 +37,14 @@ jobs:
         continue-on-error: true   # a calendar problem never blocks the market data
         run: |
           python3 tools/build_ics.py --selftest
+          python3 tools/fetch_calendar.py --selftest
+          # Official release dates straight from the agencies (Fed, BEA, DANE; BLS and BanRep when they let the robot in).
+          # A source that fails tonight keeps its future dates from last night's file.
+          if git fetch -q --depth=1 origin data && git show FETCH_HEAD:calendar-official.json > "$RUNNER_TEMP/cal-prev.json" 2>/dev/null; then :; else rm -f "$RUNNER_TEMP/cal-prev.json"; fi
+          python3 tools/fetch_calendar.py out --prev "$RUNNER_TEMP/cal-prev.json" || echo '::warning::official calendars not read tonight'
           # Read-only: the robot's live briefs from the drafts branch. Nothing is written there.
           if git fetch -q --depth=1 origin drafts && git show FETCH_HEAD:live/briefs-live.json > "$RUNNER_TEMP/briefs-live.json"; then
-            python3 tools/build_ics.py out --briefs "$RUNNER_TEMP/briefs-live.json" --site index.html
+            python3 tools/build_ics.py out --briefs "$RUNNER_TEMP/briefs-live.json" --site index.html --official out/calendar-official.json
           else
             echo 'drafts branch not readable; calendar feeds not rebuilt tonight'
           fi
