@@ -2070,6 +2070,11 @@ html body .hm-val1 .hm-v{border:0;border-radius:inherit;background:#fff;padding:
  html body .hm-today>.hm-next,html body .hm-today>.hm-dian{grid-column:1/-1}
  html body .hm-today>.hm-mp,html body .hm-today>.hm-calc{align-self:stretch}
 }
+.hm-streak{display:flex;align-items:flex-start;gap:7px;margin:10px 0 12px;padding:8px 12px;border-radius:14px;background:rgba(255,255,255,.14);color:inherit;font-size:13.5px;line-height:1.35}
+.hm-streak b{font-weight:800;white-space:nowrap}
+.hm-streak span:last-child{opacity:.9}
+.hm-streak .mn-fire{flex:none;margin-top:2px}
+.hm-streak:not(.on){opacity:.92}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -3351,6 +3356,11 @@ function mnQ(dyn){var c=s15Country(),pool=(dyn?[dyn]:[]).concat(QB.filter(functi
   return [q[0],q[1].map(function(_,j){return q[1][(j+r)%3]}),(q[2]-r+3)%3,q[3]]}
 function mnToday(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function mnStreak(){try{var r=JSON.parse(localStorage.getItem("sp-racha")||"null");if(!r)return {n:0,last:""};var y=new Date(Date.now()-864e5),ys=y.getFullYear()+"-"+String(y.getMonth()+1).padStart(2,"0")+"-"+String(y.getDate()).padStart(2,"0");return r.last===mnToday()||r.last===ys?r:{n:0,last:r.last}}catch(e){return {n:0,last:""}}}
+/* Martin, 21 dic 2026: the streak counts any day the reader learns something here: reads a story, watches the Stories,
+   finishes the minute or gets a lesson right. Same counter as before ("sp-racha"); the minute's own "done today" is kept apart. */
+function spRead(why){var r=mnDone();try{var w=JSON.parse(localStorage.getItem("sp-racha-why")||"null");if(!w||w.d!==mnToday())w={d:mnToday(),k:[]};if(w.k.indexOf(why)<0)w.k.push(why);localStorage.setItem("sp-racha-why",JSON.stringify(w))}catch(e){}return r}
+function spWhy(){try{var w=JSON.parse(localStorage.getItem("sp-racha-why")||"null");return w&&w.d===mnToday()?w.k:[]}catch(e){return []}}
+function mnSeen(){try{return localStorage.getItem("sp-mn-done")===mnToday()}catch(e){return false}}
 function mnDone(){var r=mnStreak(),t=mnToday();if(r.last!==t){r={n:r.n+1,last:t};try{localStorage.setItem("sp-racha",JSON.stringify(r))}catch(e){}}return r}
 function mnSteps(){var c=s15Country(),f=pcFrom(),h=S.markets[PC[c].hero],st=[];
   st.push({t:"intro"});
@@ -3360,7 +3370,7 @@ function mnSteps(){var c=s15Country(),f=pcFrom(),h=S.markets[PC[c].hero],st=[];
   if(rm)st.push({t:"rate",name:pcT(PC_NAME[rk]),val:rm.valueText,asOf:s19Day(rm.asOf),raw:rm.asOf,next:pcNext(rk),nw:statNewer(rk),why:pcT(PC_POCKET[rk]),id:rk});
   var nw=all().filter(function(b){return !b.private&&s15In(b,c)})[0];if(nw)st.push({t:"news",b:nw});
   st.push({t:"done"});return st}
-function mnOpen(i,mode,one){MN.mode=mode||"mn";MN.one=one==null?null:one;if(MN.mode==="hs")try{localStorage.setItem("sp-hs-seen",mnToday())}catch(e){}MN.open=true;MN.i=i||0;MN.ans=null;document.body.classList.add("mn-on");mnRender();if(typeof track==="function")track("view","minuto")}
+function mnOpen(i,mode,one){MN.mode=mode||"mn";MN.one=one==null?null:one;if(MN.mode==="hs"){spRead("news");try{localStorage.setItem("sp-hs-seen",mnToday())}catch(e){}}MN.open=true;MN.i=i||0;MN.ans=null;document.body.classList.add("mn-on");mnRender();if(typeof track==="function")track("view","minuto")}
 function mnClose(){MN.open=false;document.body.classList.remove("mn-on");var el=$("mn");if(el)el.innerHTML="";render()}
 function mnBar(n){return '<div class="mn-bars">'+Array.apply(null,Array(n)).map(function(_,j){return '<i class="'+(j<MN.i?"done":j===MN.i?"on":"")+'"></i>'}).join("")+"</div>"}
 function mnQuiz(s,cls){var q=s.q,a=MN.ans;return '<p class="mn-k">'+T("Question of the day","Pregunta del día")+'</p><h3 class="mn-q">'+esc(pcT(q[0]))+'</h3><div class="mn-opts">'+q[1].map(function(o,j){var st=a===null?"":j===q[2]?" ok":j===a?" bad":" dim";return '<button class="mn-opt'+st+'" data-mna="'+j+'"'+(a!==null?" disabled":"")+">"+esc(pcT(o))+"</button>"}).join("")+"</div>"+(a!==null?'<div class="mn-fb '+(a===q[2]?"ok":"bad")+'"><b>'+(a===q[2]?T("Correct!","¡Correcto!"):T("Not quite.","Casi."))+"</b> "+esc(pcT(q[3]))+"</div>":"")}
@@ -3370,7 +3380,7 @@ function mnBody(s){var r=mnStreak();
   if(s.t==="rate")return '<p class="mn-k">'+esc(s.name)+'</p><div class="mn-big">'+esc(s.val)+'</div><p class="mn-p">'+(s.id==="fed"||s.id==="banrep"?esc(rateWhen(s.id,s.raw)):T("Figure as of ","Dato al ")+esc(s.asOf))+(s.next?" · "+T("next: ","próximo: ")+"<b>"+esc(s19Day(s.next))+"</b>":"")+'</p>'+(s.nw?'<p class="mn-p stat-new">'+esc(statNewTxt(s.nw))+"</p>":"")+'<p class="mn-p">'+esc(s.why)+"</p>";
   if(s.t==="quiz")return mnQuiz(s);
   if(s.t==="news")return '<p class="mn-k">'+spDayLabel(s.b.eventDate)+" · "+esc(s19Day(s.b.eventDate))+'</p><h3 class="mn-q">'+esc(s.b.title)+"</h3>"+(mnMini(s.b)||'<p class="mn-p">'+esc(pcLine(s.b))+"</p>")+'<p class="mn-src">'+esc((s.b.source||{}).name||"")+'</p><button class="mn-link" data-mnread="'+esc(s.b.id)+'">'+T("Read it","Leerla")+" →</button>";
-  if(s.t==="done"){var d=mnDone();var nx=aEvents().filter(function(e){return e.topic&&e.topic.cc===s15Country()&&e.due&&!e.approx&&dayDiff(e.due)>=0})[0];
+  if(s.t==="done"){var d=spRead("minute");try{localStorage.setItem("sp-mn-done",mnToday())}catch(e){};var nx=aEvents().filter(function(e){return e.topic&&e.topic.cc===s15Country()&&e.due&&!e.approx&&dayDiff(e.due)>=0})[0];
     return '<div class="mn-flame mn-pop" aria-hidden="true"></div><h2 class="mn-h mn-pop">'+(d.n===1?T("Day 1! Your streak started","¡Día 1! Empezó tu racha"):d.n+" "+T("days in a row","días seguidos"))+'</h2><p class="mn-p">'+(d.n===1?T("Come back tomorrow for day 2.","Vuelve mañana por el día 2."):T("Done for today. Come back tomorrow to keep your streak.","Listo por hoy. Vuelve mañana para no perder la racha."))+"</p>"+(nx?'<p class="mn-p">'+T("Coming up: ","Lo que viene: ")+"<b>"+esc(nx.title)+"</b> · "+esc(s19Day(nx.due))+"</p>":"")}
   return ""}
 function mnRender(){var el=$("mn");if(!el){el=document.createElement("div");el.id="mn";document.body.appendChild(el)}if(!MN.open){el.innerHTML="";return}
@@ -3383,7 +3393,7 @@ function mnRender(){var el=$("mn");if(!el){el=document.createElement("div");el.i
   var f=el.querySelector(".mn-cta,.mn-reply,.mn-opt");if(f&&f.focus)try{f.focus({preventScroll:true})}catch(e){}}
 document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-igs],[data-hsopen],[data-mnopen],[data-mnx],[data-mnn],[data-mnp],[data-mna],[data-mngo],[data-mnread]");if(!t)return;e.stopPropagation();
   if(t.dataset.hsopen!=null)return mnOpen(0,"hs");if(t.dataset.igs!=null){try{var ig=JSON.parse(localStorage.getItem("sp-hs-ids")||"{}");if(ig.d!==mnToday())ig={d:mnToday()};ig[t.dataset.igid]=1;localStorage.setItem("sp-hs-ids",JSON.stringify(ig))}catch(e){}return mnOpen(0,"hs",+t.dataset.igs)}if(t.dataset.mnopen!=null)return mnOpen(+t.dataset.mnopen||0);
-  if(t.dataset.mnx){if(MN.mode!=="hs"&&MN.i>=mnSteps().length-1)mnDone();return mnClose()}
+  if(t.dataset.mnx){if(MN.mode!=="hs"&&MN.i>=mnSteps().length-1){spRead("minute");try{localStorage.setItem("sp-mn-done",mnToday())}catch(e){}}return mnClose()}
   if(t.dataset.mna!=null){if(MN.ans===null){MN.ans=+t.dataset.mna;MN.lastAns=MN.ans}return mnRender()}
   if(t.dataset.mnp){MN.i=Math.max(0,MN.i-1);MN.ans=null;return mnRender()}
   if(t.dataset.mnn){var n=mnCur().length;if(MN.mode==="hs"&&MN.i>=n-1)return mnClose();MN.i=Math.min(n-1,MN.i+1);MN.ans=null;return mnRender()}
@@ -3408,7 +3418,11 @@ function hsTip(){if(MN.one!=null)return '<p class="hs-tip">'+T("Tap or swipe dow
 var HS_COL={"Central banks":"#2F5BFF","Macro data":"#C98A00","Earnings":"#137A52","M&A":"#8B3DF0","Corporate":"#0B7A76","Regulation":"#5B4BDB","Commodities":"#D9661A","Geopolitics":"#D93636"};
 function hsCol(b){return (b&&HS_COL[b.category])||"#3F5B8C"}
 function hsCat(b){return b&&b.category?T(b.category,(typeof UI_ES!=="undefined"&&UI_ES[b.category])||b.category):""}
-function pcStories(){var seen=mnStreak().last===mnToday(),hseen=false,k=mnStreak().n;try{hseen=localStorage.getItem("sp-hs-seen")===mnToday()}catch(e){}
+/* The streak, on Home: what counts and whether today already counts. Only a counter and one line; no celebrations (Martin, 8 dic). */
+function hmStreak(){var r=mnStreak(),w=spWhy(),L={news:T("you read the news","leíste noticias"),lesson:T("you did a lesson","hiciste una lección"),minute:T("you did your minute","hiciste tu minuto")};
+  var done=w.length>0,txt=done?T("Today counts: ","Hoy ya cuenta: ")+w.map(function(k){return L[k]}).join(", ")+".":T("Read a story, do your minute or a lesson to "+(r.n?"keep it going.":"start it."),"Lee una noticia, haz tu minuto o una lección para "+(r.n?"seguirla.":"empezarla."));
+  return '<p class="hm-streak'+(done?" on":"")+'"><span class="mn-fire sm" aria-hidden="true"></span><b>'+(r.n?r.n+" "+(r.n===1?T("day in a row","día seguido"):T("days in a row","días seguidos")):T("Your streak","Tu racha"))+"</b><span>"+esc(txt)+"</span></p>"}
+function pcStories(){var seen=mnSeen(),hseen=false,k=mnStreak().n;try{hseen=localStorage.getItem("sp-hs-seen")===mnToday()}catch(e){}
   var hl=hsSteps().filter(function(x){return x.t==="hs"}),b=hl[0]&&hl[0].b,n=hl.length;
   var mn='<button class="pc-bub pb-m'+(seen?" seen":"")+'" data-mnopen="0" aria-label="'+T("Your minute","Tu minuto")+(seen?" · "+T("done today","hecho hoy"):"")+'"><span class="pb-ring"><span class="pb-in"><span class="mn-fire" aria-hidden="true"></span></span>'+(k?'<span class="pb-streak" title="'+T("Streak","Racha")+'">'+k+"</span>":"")+'</span><span class="pb-lab">'+T("Your minute","Tu minuto")+'</span><span class="pb-sub">'+(seen?T("Done","Hecho")+" ✓":T("1 min","1 min"))+"</span></button>";
   var hs='<button class="pc-bub pb-h'+(hseen?" seen":"")+'" data-hsopen="1" style="--hc:'+hsCol(b)+'" aria-label="'+T("Stories","Historias")+(n?" · "+n:"")+'"><span class="pb-ring"><span class="pb-in">'+IC("news")+"</span>"+(n?'<span class="pb-cnt">'+n+"</span>":"")+'</span><span class="pb-lab">'+T("Stories","Historias")+'</span><span class="pb-sub">'+(hseen?T("Seen","Vistas"):T("Today's news","Noticias de hoy"))+"</span></button>";
@@ -3444,11 +3458,11 @@ var IG_ICO=[[/Dollar|Dólar/,"cash"],[/Inflation|Inflación/,"receipt"],[/Rates|
 function igIco(l){for(var i=0;i<IG_ICO.length;i++)if(IG_ICO[i][0].test(l))return IG_ICO[i][1];return"news"}
 function igCol(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return IG_PAL[h%IG_PAL.length]}
 function igFig(b){return"";var tt=String(S.lang==="es"&&b.es&&b.es.title||b.title),m=tt.match(/\d[\d.,]*\s?%|\d{1,3}(?:[.,]\d{3})+/);if(!m)return"";var v=m[0].replace(/\s/g,"");if(v.indexOf("%")<0&&igLab(b)!==T("Dollar","Dólar"))return"";return v.length<=6?v:""}
-function hmBubs(){var st=mnStreak(),seen=st.last===mnToday(),ids={};try{ids=JSON.parse(localStorage.getItem("sp-hs-ids")||"{}");if(ids.d!==mnToday())ids={}}catch(e){ids={}}
+function hmBubs(){var st=mnStreak(),seen=mnSeen(),ids={};try{ids=JSON.parse(localStorage.getItem("sp-hs-ids")||"{}");if(ids.d!==mnToday())ids={}}catch(e){ids={}}
   var hl=hsSteps().filter(function(x){return x.t==="hs"});hmBubs._k={};
   var q='<button class="ig-b'+(seen?" seen":"")+'" data-mnopen="0" aria-label="'+T("Today in 1 minute","Hoy en 1 minuto")+(seen?" · "+T("seen today","visto hoy"):"")+'"><span class="ig-r" style="--hc:#2F5BFF"><span class="ig-i">'+IC("play")+'</span></span><span class="ig-l">'+T("Recap","Resumen")+"</span></button>";
   return '<p class="ig-lbl">'+T("Stories · tap one to see today in a minute","Historias · toca una para ver el día en un minuto")+'</p><div class="ig-row" role="list" aria-label="'+T("Today in one minute","Hoy en un minuto")+'">'+q+hl.map(function(s,i){var b=s.b,sn=!!ids[b.id],key=igLab(b)+"|"+igFig(b);if(hmBubs._k[key])return"";hmBubs._k[key]=1;return '<button class="ig-b'+(sn?" seen":"")+'" data-igs="'+i+'" data-igid="'+esc(b.id)+'" aria-label="'+esc(hsCat(b)||T("Story","Historia"))+": "+esc(b.title)+'"><span class="ig-r" style="--hc:'+igCol(igLab(b))+'"><span class="ig-i'+(igFig(b)?" fig":"")+'">'+(igFig(b)?esc(igFig(b)):IC(igIco(igLab(b))))+'</span></span><span class="ig-l">'+esc(igLab(b))+"</span></button>"}).join("")+"</div>"}
-function hmActs(){var st=mnStreak(),k=st.n,seen=st.last===mnToday(),hseen=false;try{hseen=localStorage.getItem("sp-hs-seen")===mnToday()}catch(e){}
+function hmActs(){var st=mnStreak(),k=st.n,seen=mnSeen(),hseen=false;try{hseen=localStorage.getItem("sp-hs-seen")===mnToday()}catch(e){}
   var hl=hsSteps().filter(function(x){return x.t==="hs"}),b=hl[0]&&hl[0].b,n=hl.length;
   var mn='<button class="hm-act" data-mnopen="0"><span class="pc-bub pb-m'+(seen?" seen":"")+'" aria-hidden="true"><span class="pb-ring"><span class="pb-in"><span class="mn-fire"></span></span>'+(k?'<span class="pb-streak">'+k+"</span>":"")+'</span></span><span class="hm-at"><b>'+(SP_BOLD?T("Question","Pregunta"):T("Your minute","Tu minuto"))+"</b><small>"+(seen?(SP_BOLD?T("Done ✓","Hecha ✓"):T("Done ✓","Hecho ✓")):(SP_BOLD?T("of the day · 1 min","del día · 1 min"):T("1 question","1 pregunta")))+"</small></span></button>";
   var hs=n?'<button class="hm-act" data-hsopen="1"><span class="pc-bub pb-h'+(hseen?" seen":"")+'" style="--hc:'+hsCol(b)+'" aria-hidden="true"><span class="pb-ring"><span class="pb-in">'+IC("news")+'</span></span></span><span class="hm-at"><b>'+(SP_BOLD?T("Today","Hoy"):T("Stories","Historias"))+"</b><small>"+(hseen?(SP_BOLD?T("Seen ✓","Visto ✓"):T("Seen ✓","Vistas ✓")):(SP_BOLD?(n===1?T("1 key story · 1 min","1 noticia clave · 1 min"):T(n+" key stories · 1 min",n+" claves · 1 min")):(n===1?T("1 story","1 noticia"):T(n+" stories",n+" noticias"))))+"</small></span></button>":"";
@@ -3466,7 +3480,7 @@ function mpHome(){if(!S.personalReady||typeof profList!=="function")return "";va
 function vHome(){
   var c=s15Country(),hid=PC[c].hero,h=S.markets[hid],f=pcFrom(),news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=s15Top(news,c)[0]||news[0],ev=hmNext(c),k=mnStreak().n;
   var today=new Date().toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{weekday:"long",day:"numeric",month:"long"});
-  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("Today's economy, in plain words.","La economía de hoy, en palabras simples.")+"</h1><p class=\"hm-what\">"+T("What happened, who it affects and what comes next, with the source one tap away.","Qué pasó, a quién afecta y qué viene, con la fuente a un clic.")+"</p>"+pcPickHtml()+(SP_BOLD?"":hmActs())+"</div>";
+  var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("Today's economy, in plain words.","La economía de hoy, en palabras simples.")+"</h1>"+hmStreak()+"<p class=\"hm-what\">"+T("What happened, who it affects and what comes next, with the source one tap away.","Qué pasó, a quién afecta y qué viene, con la fuente a un clic.")+"</p>"+pcPickHtml()+(SP_BOLD?"":hmActs())+"</div>";
   var idea="";
   var nx=null;if(h&&hid==="usdcop"&&h.series&&h.series.length>3&&dayDiff(mLast(h)[0])>0){nx=mLast(h);h=Object.assign({},h,{series:h.series.filter(function(p){return dayDiff(p[0])<=0})})}/* Panel v11: the main figure is the TRM in force today; tomorrow's, already published, goes beside it */
   if(h&&h.series&&h.series.length>1&&f){h.id=hid;var i=pcIdx(h,f),cl=mClause(h,i),up=cl.dir==="up",last=mLast(h)[0],days=Math.round((Date.parse(last)-Date.parse(f))/864e5);
@@ -5366,8 +5380,8 @@ document.addEventListener("click",function(e){
   if(t.dataset.mpedit){var wasEd=S.mpEdit;S.mpEdit=!S.mpEdit;render();if(wasEd){var mh=$("mp-sum-h");if(mh)mh.scrollIntoView({block:"start"})}return}
   if(t.dataset.mpsub){var ms=t.dataset.mpsub.split("|"),mo=mpSubGet();if(mo[ms[0]]===ms[1])delete mo[ms[0]];else mo[ms[0]]=ms[1];try{localStorage.setItem("sp_mpsub",JSON.stringify(mo))}catch(e){}return render()}
   if(t.dataset.fyjump){var r=$("fy-r");if(r)r.scrollIntoView({behavior:"smooth",block:"start"});return}
-  if(t.dataset.id){S.sel=t.dataset.id;S.selectionTouched=true;if(S.view==="briefing"){S.anim="paper";render();if(!window.matchMedia("(min-width:881px)").matches)window.scrollTo(0,0);return}return go("briefing")}
-  if(t.dataset.open){S.sel=t.dataset.open;S.selectionTouched=true;S.cat="All";S.q="";S.mine=false;return go("briefing")}
+  if(t.dataset.id){S.sel=t.dataset.id;S.selectionTouched=true;spRead("news");if(S.view==="briefing"){S.anim="paper";render();if(!window.matchMedia("(min-width:881px)").matches)window.scrollTo(0,0);return}return go("briefing")}
+  if(t.dataset.open){spRead("news");S.sel=t.dataset.open;S.selectionTouched=true;S.cat="All";S.q="";S.mine=false;return go("briefing")}
   if(t.dataset.cat){S.cat=t.dataset.cat;S.sel=null;S.selectionTouched=false;return render()}
   if(t.id==="mine"){S.mine=!S.mine;S.sel=null;S.selectionTouched=false;return render()}
   if(t.dataset.rdstep){var ids=S.shownIds||[],k=ids.indexOf(S.sel)+(+t.dataset.rdstep);if(k>=0&&k<ids.length){S.sel=ids[k];S.selectionTouched=true;S.anim="paper";render();var pw=document.querySelector(".paperwrap");if(pw)pw.scrollTop=0;window.scrollTo(0,0)}return}
@@ -5408,7 +5422,7 @@ document.addEventListener("click",function(e){
   if(t.dataset.lck){(S.lck=S.lck||{})[t.dataset.lck]=+t.dataset.lcki;return render()}
   if(t.dataset.lca){var lp=t.dataset.lca.split("|"),lz=lChk(lp[0],+lp[1]);if(lz){(S.lca=S.lca||{})[lp[0]+"|"+lp[1]]=+lp[2];beep(+lp[2]===lz.a?"ok":"no")}return render()}
   if(t.dataset.lw){S.lw[t.dataset.lw]=+t.dataset.lwv;return render()}
-  if(t.dataset.lqa){var qv=+t.dataset.lqv;S.lq[t.dataset.lqa]=qv;if(quizFor(t.dataset.lqa))beep(qv===quizFor(t.dataset.lqa).a?(S.learned[t.dataset.lqa]?"ok":"win"):"no");if(quizFor(t.dataset.lqa)&&qv===quizFor(t.dataset.lqa).a){if(!S.learned[t.dataset.lqa])award(10);S.learned[t.dataset.lqa]=true;persist()}return render()}
+  if(t.dataset.lqa){var qv=+t.dataset.lqv;S.lq[t.dataset.lqa]=qv;if(quizFor(t.dataset.lqa))beep(qv===quizFor(t.dataset.lqa).a?(S.learned[t.dataset.lqa]?"ok":"win"):"no");if(quizFor(t.dataset.lqa)&&qv===quizFor(t.dataset.lqa).a){if(!S.learned[t.dataset.lqa])award(10);S.learned[t.dataset.lqa]=true;spRead("lesson");persist()}return render()}
   if(t.dataset.lqr){delete S.lq[t.dataset.lqr];return render()}
   if(t.dataset.learned){if(S.learned[t.dataset.learned])delete S.learned[t.dataset.learned];else S.learned[t.dataset.learned]=true;persist();return render()}
   if(t.dataset.market){S.msel=t.dataset.market;S.pcPick=!!t.closest(".pc");if(S.pcPick)((S.s16=S.s16||{}).all=false);else (S.s16=S.s16||{}).all=true;S.mq="";S.listNote="";if(S.view!=="markets"){go("markets")}else{S.anim="paper";render()}var md=$("mdetail");if(md&&md.scrollIntoView)md.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
