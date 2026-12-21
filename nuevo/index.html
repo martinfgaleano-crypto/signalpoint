@@ -2075,6 +2075,11 @@ html body .hm-val1 .hm-v{border:0;border-radius:inherit;background:#fff;padding:
 .hm-streak span:last-child{opacity:.9}
 .hm-streak .mn-fire{flex:none;margin-top:2px}
 .hm-streak:not(.on){opacity:.92}
+.fy-why{display:block;margin-top:6px;font-size:13px;line-height:1.4;color:var(--muted,#4B5563)}
+.fy-why b{color:var(--ink,#0F172A);font-weight:700}
+.fy-read{display:inline-block;margin-top:6px;padding:1px 8px;border-radius:999px;background:#EEF0F4;color:#4B5563;font-size:11.5px;font-weight:700}
+.fy-basis{margin:4px 0 0;font-size:14px}
+.fy-tune .nw-ops{margin-top:10px}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2801,12 +2806,35 @@ function nwSwitch(){if(!SP_BOLD)return"";return '<div class="nw-sw" role="tablis
 /* "For me": the reader marks their situation and sees only the news that touches it. Nothing is listed until something is marked. */
 function nwMine(){
   if(!S.personalReady)return '<p class="note" role="status">'+T("Loading your saved settings…","Cargando lo que guardaste…")+"</p>";
-  var l=profList(),on=l.filter(profOn),hits=nwHits(on),n=S.fyAll?hits.length:5;
-  return '<section class="nw-me"><h2>'+T("News for me","Noticias para mí")+"</h2><p>"+T("Mark what applies to you and we show only the news that touches it. Free, and you can change it any time.","Marca lo que aplica a ti y te mostramos solo las noticias que te afectan. Gratis, y lo cambias cuando quieras.")+'</p>'+(SP_BOLD&&!nwOn().length?'<p class="nw-ex">'+T("Example: mark “Savings” and you will see news about interest rates.","Ejemplo: marca «Ahorro en CDT» y verás las noticias de tasas de interés.")+"</p>":"")+(function(){var b=function(p){var a=profOn(p);return '<button class="fy-o" data-prof="'+p.k+'" aria-pressed="'+a+'"><span class="fy-ic" aria-hidden="true">'+p.ic+'</span><span>'+esc(T(p.en,p.es))+'</span><span class="fy-ck" aria-hidden="true">'+(a?"✓":"")+"</span></button>"},few=SP_BOLD&&!on.length&&l.length>4;
-      return '<div class="nw-ops">'+(few?l.slice(0,3):l).map(b).join("")+"</div>"+(few?'<details class="nw-more"><summary>'+T("More options ("+(l.length-3)+")","Ver más opciones ("+(l.length-3)+")")+'</summary><div class="nw-ops">'+l.slice(3).map(b).join("")+"</div></details>":"")})()+"</section>"+
-    (on.length?'<h2 class="s15-h">'+(hits.length===1?T("1 story affects you","1 noticia te afecta"):T(hits.length+" stories affect you",hits.length+" noticias te afectan"))+"</h2>"+(hits.length?'<div class="s15-list">'+hits.slice(0,n).map(s15Row).join("")+"</div>"+(hits.length>n?'<button class="s15-all" data-fyall="1">'+T("See all "+hits.length,"Ver las "+hits.length)+"</button>":""):'<div class="empty">'+T("No recent story affects what you marked.","Ninguna noticia reciente afecta lo que marcaste.")+"</div>"):'<div class="empty nw-empty">'+T("Mark at least one option to see your news.","Marca al menos una opción para ver tus noticias.")+"</div>")+
+  var l=profList(),on=l.filter(profOn),list=fyList(),n=S.fyAll?list.length:6,cats=fyCats(),c=s15Country();
+  var basis=[T(c==="co"?"Colombia":"the US",c==="co"?"Colombia":"EE. UU.")].concat(cats.map(function(k){return fyCatName(k).toLowerCase()})).concat(on.length?[on.length===1?T("1 thing you marked","1 cosa que marcaste"):T(on.length+" things you marked",on.length+" cosas que marcaste")]:[]);
+  var ops=(function(){var b=function(p){var a=profOn(p);return '<button class="fy-o" data-prof="'+p.k+'" aria-pressed="'+a+'"><span class="fy-ic" aria-hidden="true">'+p.ic+'</span><span>'+esc(T(p.en,p.es))+'</span><span class="fy-ck" aria-hidden="true">'+(a?"✓":"")+"</span></button>"};return '<div class="nw-ops">'+l.map(b).join("")+"</div>"})();
+  return '<section class="nw-me fy-top"><h2>'+T("For you","Para ti")+'</h2><p class="fy-basis">'+T("Picked for you from: ","Elegidas para ti según: ")+"<b>"+esc(basis.join(" · "))+"</b></p></section>"+
+    (list.length?'<div class="s15-list">'+list.slice(0,n).map(fyRow).join("")+"</div>"+(list.length>n?'<button class="s15-all" data-fyall="1">'+T("See all "+list.length,"Ver las "+list.length)+"</button>":""):'<div class="empty">'+T("No recent story for you yet.","Todavía no hay noticias recientes para ti.")+"</div>")+
+    '<details class="s16-fold nw-more fy-tune"'+(on.length?"":" open")+"><summary><b>"+T("Make it yours","Hazlo tuyo")+"</b><span>"+T("Mark what applies to you and those stories go first, with the reason.","Marca lo que aplica a ti y esas noticias suben primero, con el porqué.")+"</span></summary>"+ops+"</details>"+
     '<details class="s16-fold nw-more" data-fynum="1"'+(S.fyNum?" open":"")+"><summary><b>"+T("More options","Más opciones")+"</b><span>"+T("What it means in your money, your own words, examples.","Cuánto significa en tu plata, tus propias palabras, ejemplos.")+'</span></summary><div class="s16-in">'+numbersCard()+fyMore()+"</div></details>";
 }
+/* Martin, 21 dic 2026: "For you" works from the first visit. It ranks recent stories by your country, what you read here
+   and what you marked, and says in one line why each one touches you. Reads are kept in this browser only (sp-read). */
+function fyRead(id){var b=byId(id);if(!b)return;try{var r=JSON.parse(localStorage.getItem("sp-read")||"[]").filter(function(x){return x&&x.id!==id});r.unshift({id:id,c:b.category||"",d:mnToday()});localStorage.setItem("sp-read",JSON.stringify(r.slice(0,80)))}catch(e){}}
+function fyReads(){try{var r=JSON.parse(localStorage.getItem("sp-read")||"[]");return Array.isArray(r)?r:[]}catch(e){return []}}
+function fyCats(){var n={};fyReads().forEach(function(x){if(x.c)n[x.c]=(n[x.c]||0)+1});return Object.keys(n).filter(function(k){return n[k]>=2}).sort(function(a,b){return n[b]-n[a]}).slice(0,2)}
+function fyCatName(c){return T(c,(typeof UI_ES!=="undefined"&&UI_ES[c])||c)}
+function fyList(){var c=s15Country(),on=nwOn(),hit=nwHits(on).map(function(b){return b.id}),cats=fyCats(),read={};fyReads().forEach(function(x){read[x.id]=1});
+  return all().filter(function(b){var d=dayDiff(String(b.eventDate||"").slice(0,10));return !b.private&&d<=1&&d>=-14&&(s15In(b,c)||hit.indexOf(b.id)>=0)}).map(function(b){
+    var d=-dayDiff(String(b.eventDate||"").slice(0,10)),why=[],sc=0,mv=mnMoves(b).rows[0];
+    if(hit.indexOf(b.id)>=0)sc+=4;
+    if(s15In(b,c))sc+=2;
+    if(cats.indexOf(b.category)>=0){sc+=1.5;why.push(T("you often read ","sueles leer ")+esc(fyCatName(b.category).toLowerCase()))}
+    if(mv)sc+=1;
+    sc-=d*0.35;if(read[b.id])sc-=6;
+    return {b:b,sc:sc,why:why,mv:mv,read:!!read[b.id]}}).sort(function(a,b){return b.sc-a.sc||String(b.b.eventDate).localeCompare(String(a.b.eventDate))})}
+function fyRow(x){var h=s15Row(x.b),i=h.lastIndexOf("</button>");
+  /* A story with no "It affects" tag gets its first "what it means for you" row, so every story says how it touches the reader. */
+  if(h.indexOf("s15-tag")<0&&x.mv)h=h.slice(0,i)+'<span class="s15-tag">'+T("It affects: ","Te afecta: ")+esc(String(x.mv[1]).charAt(0).toLowerCase()+String(x.mv[1]).slice(1))+" · "+esc(String(mnWord(x.mv[0])).toLowerCase())+"</span>"+h.slice(i),i=h.lastIndexOf("</button>");
+  var line=(x.why.length?'<span class="fy-why"><b>'+T("For you because ","Para ti porque ")+"</b>"+x.why.slice(0,2).join(" · ")+"</span>":"")+(x.read?'<span class="fy-read">'+T("Read","Leída")+"</span>":"");
+  return h.slice(0,i)+line+h.slice(i)}
+
 function vBriefing(){
   var cats=["All"],list=all(),c=s15Country(),home=c==="co"?"Colombia":T("the US","EE. UU."),X=S.s15x||{};
   if(list.some(function(b){return b.region==="Colombia"}))cats.push("Colombia");
@@ -5380,8 +5408,8 @@ document.addEventListener("click",function(e){
   if(t.dataset.mpedit){var wasEd=S.mpEdit;S.mpEdit=!S.mpEdit;render();if(wasEd){var mh=$("mp-sum-h");if(mh)mh.scrollIntoView({block:"start"})}return}
   if(t.dataset.mpsub){var ms=t.dataset.mpsub.split("|"),mo=mpSubGet();if(mo[ms[0]]===ms[1])delete mo[ms[0]];else mo[ms[0]]=ms[1];try{localStorage.setItem("sp_mpsub",JSON.stringify(mo))}catch(e){}return render()}
   if(t.dataset.fyjump){var r=$("fy-r");if(r)r.scrollIntoView({behavior:"smooth",block:"start"});return}
-  if(t.dataset.id){S.sel=t.dataset.id;S.selectionTouched=true;spRead("news");if(S.view==="briefing"){S.anim="paper";render();if(!window.matchMedia("(min-width:881px)").matches)window.scrollTo(0,0);return}return go("briefing")}
-  if(t.dataset.open){spRead("news");S.sel=t.dataset.open;S.selectionTouched=true;S.cat="All";S.q="";S.mine=false;return go("briefing")}
+  if(t.dataset.id){S.sel=t.dataset.id;S.selectionTouched=true;spRead("news");fyRead(t.dataset.id);if(S.view==="briefing"){S.anim="paper";render();if(!window.matchMedia("(min-width:881px)").matches)window.scrollTo(0,0);return}return go("briefing")}
+  if(t.dataset.open){spRead("news");fyRead(t.dataset.open);S.sel=t.dataset.open;S.selectionTouched=true;S.cat="All";S.q="";S.mine=false;return go("briefing")}
   if(t.dataset.cat){S.cat=t.dataset.cat;S.sel=null;S.selectionTouched=false;return render()}
   if(t.id==="mine"){S.mine=!S.mine;S.sel=null;S.selectionTouched=false;return render()}
   if(t.dataset.rdstep){var ids=S.shownIds||[],k=ids.indexOf(S.sel)+(+t.dataset.rdstep);if(k>=0&&k<ids.length){S.sel=ids[k];S.selectionTouched=true;S.anim="paper";render();var pw=document.querySelector(".paperwrap");if(pw)pw.scrollTop=0;window.scrollTo(0,0)}return}
