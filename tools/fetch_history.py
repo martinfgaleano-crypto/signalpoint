@@ -23,8 +23,18 @@ save("tibc.json", "https://www.datos.gov.co/resource/pare-7x5i.json?" + urllib.p
 for _df in ("DF_UVR", "DF_IBR"):
     save(f"banrep_{_df.lower()}.csv", f"https://totoro.banrep.gov.co/sdmx/rest/data/BANREP.CIE,{_df}?format=csvfile&lastNObservations=30")
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
+# Since Dec 19, 2026 FRED answers 403 to part of a fast burst of requests (4 of 16 went through on Dec 21).
+# Ask one series at a time with a pause, and try a refused one again later, calmly.
 for sid in ["DFEDTARU", "DFEDTARL", "DFEDTAR", "SP500", "NASDAQCOM", "DJIA", "DCOILBRENTEU", "DEXUSEU", "DEXUSAL", "DGS10", "DGS2", "DGS30", "DTB3", "CBBTCUSD", "CPIAUCSL"]:
-    save(f"fred_{sid}.csv", FRED + sid)
+    for wait in (0, 20, 60):
+        time.sleep(wait)
+        save(f"fred_{sid}.csv", FRED + sid)
+        if log[f"fred_{sid}.csv"]["ok"]: break
+    time.sleep(3)
+# US Treasury daily par yield curve, the official source behind FRED's DGS series: fills the days FRED has not delivered.
+_y = time.gmtime().tm_year
+for _yr in (_y - 1, _y):
+    save(f"treasury_yields_{_yr}.csv", f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{_yr}/all?type=daily_treasury_yield_curve&field_tdr_date_value={_yr}&page&_format=csv")
 # TRM (Superfinanciera via datos.gov.co, Socrata)
 save("trm.csv", "https://www.datos.gov.co/resource/32sa-8pi3.csv?$limit=20000&$order=vigenciadesde")
 if not log["trm.csv"]["ok"]:
@@ -35,7 +45,7 @@ save("banrep_node50426.html", "https://www.banrep.gov.co/es/node/50426")
 save("uba_tasas.html", "https://uba.banrep.gov.co/htmlcommons/SeriesHistoricas/tasas-interes.html")
 # Yahoo daily history (long range)
 now = int(time.time())
-for sym in ["^GSPC", "COP=X", "COLO", "EC", "CIB", "BZ=F", "^TNX", "ICOLCAP.CL"]:
+for sym in ["^GSPC", "^DJI", "COP=X", "COLO", "EC", "CIB", "BZ=F", "^TNX", "ICOLCAP.CL"]:
     q = urllib.parse.quote(sym)
     save(f"yahoo_{sym.replace('^','').replace('=','_')}.json", f"https://query2.finance.yahoo.com/v8/finance/chart/{q}?period1=946684800&period2={now}&interval=1d")
     time.sleep(1)
