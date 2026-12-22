@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-22T11:30:20.288459+00:00",
+ "generatedAt": "2026-12-22T17:27:56.763036+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "1 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
   "US Energy Information Administration": "1 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-22 11:00:00)",
-  "Portafolio": "10 (first date: 2026-12-22T05:00:00-05:00)",
-  "La República": "60 (first date: Tue, 22 Dec 2026 05:45:39 +0000)",
-  "Bloomberg Línea": "10 (first date: Mon, 21 Dec 2026 09:45:00 +0000)",
-  "Bloomberg Línea (economía)": "8 (first date: Tue, 22 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "13 (first date: Mon, 21 Dec 2026 21:30:45 +0000)",
-  "El Colombiano (negocios)": "26 (first date: Tue, 22 Dec 2026 02:00:44 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-22 17:20:00)",
+  "Portafolio": "10 (first date: 2026-12-22T12:07:42-05:00)",
+  "La República": "60 (first date: Tue, 22 Dec 2026 16:38:06 +0000)",
+  "Bloomberg Línea": "13 (first date: Tue, 22 Dec 2026 17:07:11 +0000)",
+  "Bloomberg Línea (economía)": "9 (first date: Tue, 22 Dec 2026 14:36:50 +0000)",
+  "Semana (economía)": "16 (first date: Tue, 22 Dec 2026 16:44:52 +0000)",
+  "El Colombiano (negocios)": "32 (first date: Tue, 22 Dec 2026 16:34:27 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "1 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "1 (first date: Tue, 22 Dec 2026 02:48:32 GMT)",
   "CNBC Finance": "4 (first date: Tue, 22 Dec 2026 05:53:00 GMT)",
-  "NPR Business": "9 (first date: Tue, 22 Dec 2026 06:00:00 -0500)",
+  "NPR Business": "7 (first date: Tue, 22 Dec 2026 06:00:00 -0500)",
   "NPR Economy": "2 (first date: Tue, 22 Dec 2026 06:00:00 -0500)",
-  "PBS NewsHour (economy)": "3 (first date: Mon, 21 Dec 2026 18:58:07 -0500)",
-  "CBS MoneyWatch": "5 (first date: Mon, 21 Dec 2026 19:42:27 -0500)",
-  "The Guardian (US business)": "6 (first date: Sun, 20 Dec 2026 14:00:07 GMT)"
+  "PBS NewsHour (economy)": "4 (first date: Tue, 22 Dec 2026 11:38:06 -0500)",
+  "CBS MoneyWatch": "7 (first date: Tue, 22 Dec 2026 10:10:40 -0500)",
+  "The Guardian (US business)": "5 (first date: Sun, 20 Dec 2026 14:00:07 GMT)"
  },
  "briefs": [
   {
@@ -681,6 +681,383 @@
      "¿Qué cambios podría tener todavía el texto final?"
     ]
    }
+  },
+  {
+   "id": "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "title": "Ebury forecasts the dollar at 3,700 pesos in Colombia by end of 2027, up from 3,469 now",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-22",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-en-2027-como-la-ia-y-el-petroleo-pueden-dividir-a-las-monedas/"
+   },
+   "summary": "Ebury, a British fintech owned by Santander, expects the dollar to reach 3,500 Colombian pesos in the first quarter of 2027 and 3,700 pesos in December. The dollar traded at 3,469.44 pesos in the article's market data. Ebury's analysts say Colombia is the Latin American country most exposed to lower oil prices, because it depends on oil for exports and government revenue. They also say the government's agenda in Congress has advanced by diluting needed fiscal adjustments, and they see a possible credit line from the International Monetary Fund.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Ebury says lower oil prices would hit Colombia hardest, and it forecasts a weaker peso through 2027."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Ebury says it relies on oil for fiscal income and has diluted the fiscal adjustments needed."
+    },
+    {
+     "name": "Importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A dollar near 3,700 pesos would make imported goods and dollar debts cost more in pesos."
+    },
+    {
+     "name": "Exporters and families receiving dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A higher dollar gives them more pesos for each dollar they receive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar trades against the peso at the end of the first quarter of 2027, compared with Ebury's 3,500 pesos",
+     "due": "2027-03-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official market exchange rate (TRM) with the forecast."
+    },
+    {
+     "text": "Whether Colombia reaches a contingent credit agreement with the International Monetary Fund",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check government and IMF announcements."
+    },
+    {
+     "text": "What the Fed decides at its January meeting, since Ebury expects a rate rise",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's decision statement."
+    }
+   ],
+   "unknowns": [
+    "How much oil prices will actually fall in 2027.",
+    "Whether the Fed raises rates as Ebury expects.",
+    "How the Colombian government will handle its fiscal adjustments."
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "Ebury",
+    "oil",
+    "2027 forecast",
+    "peso"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If the forecast holds, a weaker peso tends to hurt whoever pays in dollars and help whoever receives them.",
+      "why_es": "Si el pronóstico se cumple, un peso más débil suele perjudicar a quien paga en dólares y favorecer a quien los recibe."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a pricier dollar tends to raise the cost of imported goods.",
+      "why_es": "Si pasa, un dólar más caro suele encarecer los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ebury prevé el dólar en 3.700 pesos a fines de 2027 en Colombia, frente a 3.469 hoy",
+    "summary": "Ebury, una fintech británica del Grupo Santander, espera que el dólar llegue a 3.500 pesos colombianos en el primer trimestre de 2027 y a 3.700 pesos en diciembre. En los datos del artículo, el dólar se cotizaba a 3.469,44 pesos. Los analistas de Ebury dicen que Colombia es el país latinoamericano más expuesto a una baja del petróleo, porque depende del crudo para sus exportaciones e ingresos fiscales. También dicen que la agenda del Gobierno en el Congreso avanzó diluyendo los ajustes fiscales necesarios, y ven posible un crédito contingente con el Fondo Monetario Internacional.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Ebury dice que Colombia sería la más afectada por un petróleo más barato y prevé un peso más débil en 2027."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Según Ebury, depende del petróleo para sus ingresos fiscales y ha diluido los ajustes fiscales necesarios."
+     },
+     {
+      "name": "Importadores y quienes pagan en dólares",
+      "reason": "Un dólar cerca de 3.700 pesos encarecería en pesos los productos importados y las deudas en dólares."
+     },
+     {
+      "name": "Exportadores y familias que reciben dólares",
+      "reason": "Un dólar más alto les da más pesos por cada dólar que reciben."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde cotiza el dólar al cierre del primer trimestre de 2027, frente a los 3.500 pesos de Ebury",
+      "note": "Comparar la TRM oficial con el pronóstico."
+     },
+     {
+      "text": "Si Colombia logra un acuerdo de crédito contingente con el Fondo Monetario Internacional",
+      "note": "Revisar anuncios del Gobierno y del FMI."
+     },
+     {
+      "text": "Qué decide la Fed en su reunión de enero, pues Ebury espera una subida de tasas",
+      "note": "Revisar el comunicado de la Fed."
+     }
+    ],
+    "unknowns": [
+     "Cuánto bajará realmente el petróleo en 2027.",
+     "Si la Fed sube las tasas como espera Ebury.",
+     "Cómo manejará el Gobierno colombiano sus ajustes fiscales."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-banco-de-la-rep-blica-will-mint-500-000-commemor",
+   "title": "Banco de la República will mint 500,000 commemorative 20,000-peso coins honoring women's suffrage",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-22",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/banco-de-la-republica-emitira-nueva-moneda-de-20-000-en-homenaje-al-voto-femenino-4552342"
+   },
+   "summary": "Banco de la República ordered the minting of 500,000 commemorative coins with a face value of 20,000 pesos, according to La República. The coin honors the women known as Las Sufragistas and refers to 1957, when Colombian women first voted in a national election. It is made of 75% copper and 25% nickel, has ten sides, a diameter of 35 millimeters and an average weight of 21.75 grams. The resolution takes effect once it is published.",
+   "actors": [
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It issues the coin under a decision of its board, which sets the 500,000 units to be minted."
+    },
+    {
+     "name": "Coin collectors",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A limited run of 500,000 commemorative pieces with a latent-image security feature gives them a new item to acquire."
+    },
+    {
+     "name": "Households",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source does not say how the coin will be distributed or whether it will circulate for everyday payments."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the resolution that puts the coin issue into effect",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Banco de la República's announcements and the official resolution."
+    },
+    {
+     "text": "How and where the public can buy the coin",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Banco de la República's sales channels once the coin is minted."
+    }
+   ],
+   "unknowns": [
+    "When will the coin be available to the public?",
+    "Will it be sold at its face value of 20,000 pesos or at another price?",
+    "Will it circulate as regular money?"
+   ],
+   "tags": [
+    "Banco de la República",
+    "coin",
+    "20,000 pesos",
+    "suffrage",
+    "commemorative"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Banco de la República acuñará 500.000 monedas conmemorativas de $20.000 por el voto femenino",
+    "summary": "Banco de la República ordenó acuñar 500.000 monedas conmemorativas de 20.000 pesos, según La República. La moneda rinde homenaje a Las Sufragistas y hace referencia a 1957, cuando las colombianas votaron por primera vez en unas elecciones nacionales. Es de 75 % de cobre y 25 % de níquel, tiene diez lados, 35 milímetros de diámetro y pesa 21,75 gramos en promedio. La resolución entra en vigencia cuando se publique.",
+    "actors": [
+     {
+      "name": "Banco de la República",
+      "reason": "Emite la moneda por decisión de su Junta Directiva, que fijó las 500.000 unidades por acuñar."
+     },
+     {
+      "name": "Coleccionistas de monedas",
+      "reason": "Una emisión limitada de 500.000 piezas con un elemento de seguridad de imagen latente les da un nuevo objeto para adquirir."
+     },
+     {
+      "name": "Hogares",
+      "reason": "La fuente no dice cómo se distribuirá la moneda ni si servirá para pagos cotidianos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de la resolución que pone en vigencia la emisión de la moneda",
+      "note": "Revisar los anuncios de Banco de la República y la resolución oficial."
+     },
+     {
+      "text": "Cómo y dónde podrá comprar el público la moneda",
+      "note": "Revisar los canales de venta de Banco de la República cuando se acuñe."
+     }
+    ],
+    "unknowns": [
+     "¿Cuándo estará disponible la moneda para el público?",
+     "¿Se venderá por su valor de 20.000 pesos o a otro precio?",
+     "¿Circulará como dinero corriente?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "title": "Credicorp Capital expects Colombia's economy to grow 1.5% in 2027, down from 1.8% in 2026",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/credicorp-capital-proyecta-desaceleracion-del-pib-colombiano-en-2027-en-medio-del-ajuste-fiscal-y-choques-climaticos/"
+   },
+   "summary": "Credicorp Capital, in its latest quarterly macroeconomic report, cut its 2026 growth forecast for Colombia's GDP to 1.8% from 2.6%. It expects 1.5% growth in 2027. The firm expects inflation to close 2026 near 7%, peak at 7.5% to 7.8% in March or April 2027 because of El Niño, and end 2027 at 5.4%. It expects BanRep to start cutting rates in June 2027 and to leave its policy rate at 10.50% in December 2027. It forecasts the dollar at 3,550 pesos at the end of 2026 and about 3,600 pesos in December 2027.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The report says higher inflation, high interest rates and lower remittances in pesos weaken household consumption."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation stays above its 3% target for a seventh straight year, but Credicorp expects room to start cutting rates in June 2027."
+    },
+    {
+     "name": "Colombian central government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Credicorp expects the deficit at 7.5% of GDP in 2026 and gross debt rising to 69.3% of GDP in 2027."
+    },
+    {
+     "name": "Construction and large projects",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Credicorp points to post-earthquake reconstruction and fiscal reform incentives as support for investment, which it sees rising 6.3% in 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Does BanRep start cutting its policy rate in June 2027, as Credicorp expects?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's board decisions in 2027."
+    },
+    {
+     "text": "Does inflation peak in March or April 2027 at 7.5% to 7.8%?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare monthly DANE CPI data with Credicorp's range."
+    },
+    {
+     "text": "Is there electricity rationing in the first quarter of 2027 because of El Niño?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow government and energy sector announcements."
+    }
+   ],
+   "unknowns": [
+    "How reliable are forecasts that depend on El Niño and on how fast reconstruction goes?",
+    "Will Congress approve the cuts needed to slow the rise in debt?",
+    "How far will the dollar move if government financing needs reach the high end of the range?"
+   ],
+   "tags": [
+    "Colombia",
+    "GDP",
+    "Credicorp Capital",
+    "inflation",
+    "BanRep",
+    "fiscal deficit"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If BanRep keeps its rate high until mid-2027, loan rates tend to stay high.",
+      "why_es": "Si el Banco de la República mantiene su tasa alta hasta mediados de 2027, las tasas de los créditos suelen seguir altas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Food and energy pressure from El Niño tends to speed up price increases early in 2027.",
+      "why_es": "La presión de El Niño sobre alimentos y energía suele acelerar el alza de precios a comienzos de 2027."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Slower growth tends to leave fewer new jobs, and the forecast has unemployment edging up.",
+      "why_es": "Un crecimiento más lento suele dejar menos empleos nuevos, y el pronóstico ubica el desempleo un poco más alto."
+     }
+    ]
+   },
+   "es": {
+    "title": "Credicorp Capital prevé que la economía de Colombia crezca 1,5 % en 2027, frente a 1,8 % en 2026",
+    "summary": "Credicorp Capital, en su más reciente reporte trimestral macroeconómico, bajó su pronóstico de crecimiento del PIB de Colombia en 2026 a 1,8 %, desde 2,6 %. Para 2027 espera un crecimiento de 1,5 %. La firma prevé que la inflación cierre 2026 cerca de 7 %, llegue a un pico de 7,5 % a 7,8 % en marzo o abril de 2027 por El Niño y termine 2027 en 5,4 %. Espera que el Banco de la República empiece a recortar tasas en junio de 2027 y deje la tasa Repo en 10,50 % en diciembre de 2027. Proyecta el dólar en $3.550 al cierre de 2026 y cerca de $3.600 en diciembre de 2027.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "El reporte dice que la mayor inflación, las tasas de interés altas y las menores remesas en pesos debilitan el consumo de los hogares."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "La inflación seguirá por encima de su meta de 3 % por séptimo año seguido, pero Credicorp ve espacio para empezar a recortar tasas en junio de 2027."
+     },
+     {
+      "name": "Gobierno nacional central",
+      "reason": "Credicorp espera un déficit de 7,5 % del PIB en 2026 y una deuda bruta que sube a 69,3 % del PIB en 2027."
+     },
+     {
+      "name": "Construcción y megaproyectos",
+      "reason": "Credicorp señala que la reconstrucción tras el terremoto y los incentivos de la reforma fiscal apoyan la inversión, que según sus cálculos crecería 6,3 % en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Empieza el Banco de la República a recortar su tasa en junio de 2027, como espera Credicorp?",
+      "note": "Revisar las decisiones de la junta del Banco de la República en 2027."
+     },
+     {
+      "text": "¿Llega la inflación a su pico en marzo o abril de 2027, entre 7,5 % y 7,8 %?",
+      "note": "Comparar los datos mensuales del IPC del DANE con el rango de Credicorp."
+     },
+     {
+      "text": "¿Hay racionamiento eléctrico en el primer trimestre de 2027 por El Niño?",
+      "note": "Seguir los anuncios del Gobierno y del sector energético."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan confiables son pronósticos que dependen de El Niño y del ritmo de la reconstrucción?",
+     "¿Aprobará el Congreso los recortes necesarios para frenar el aumento de la deuda?",
+     "¿Cuánto se movería el dólar si las necesidades de financiamiento del Gobierno llegan al extremo alto del rango?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -693,23 +1070,23 @@
   }
  ],
  "candidates": {
-  "from_feeds": 213,
-  "after_filter": 62,
+  "from_feeds": 226,
+  "after_filter": 66,
   "sample": [
-   "Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
-   "Tasas de interés en Colombia tendrían que volver a subir durante todo el 2027 si se cumple",
-   "Brutal job market hits Black women hardest as long-term unemployment soars",
-   "Se acaba la exclusión del IVA para pedidos de hasta 200 dólares en Temu y Shein: así aplic",
-   "Federal Reserve Board announces that its additional capital requirement for the largest an",
-   "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "Ley de rescate fiscal: estos son los principales impuestos que tendrán los colombianos a p",
-   "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder"
+   "Dólar en América Latina en 2027: cómo la IA y el petróleo pueden dividir a las monedas",
+   "Banco de la República emitirá nueva moneda de $20.000 en homenaje al voto femenino",
+   "Credicorp Capital proyecta desaceleración del PIB colombiano en 2027 en medio del ajuste f",
+   "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Christmas tree indicator points to cautious consumer spending",
+   "Dólar en Colombia arranca al alza a la espera de efectos de la reforma tributaria y decisi",
+   "SpaceX shares donated by company, Musk land in Trump Accounts"
   ],
   "dropped": {
-   "seen": 9,
-   "skip": 6,
-   "no_topic": 126,
-   "duplicate": 2
+   "seen": 14,
+   "skip": 2,
+   "no_topic": 129,
+   "duplicate": 3
   },
   "raw_sample": [
    [
@@ -739,31 +1116,33 @@
    ],
    [
     "B",
-    2,
-    "Tasas de interés en Colombia tendrían que volver a subir durante todo "
+    1,
+    "Tecnológica Lovelytics, con raíces colomboargentinas, es adquirida por"
    ]
   ]
  },
  "this_run": [
-  "La República | Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
-  "Valora Analitik | Tasas de interés en Colombia tendrían que volver a subir durante todo el 2027 si se cumple",
-  "PBS NewsHour (economy) | Brutal job market hits Black women hardest as long-term unemployment soars",
-  "Semana (economía) | Se acaba la exclusión del IVA para pedidos de hasta 200 dólares en Temu y Shein: así aplic",
-  "Federal Reserve | Federal Reserve Board announces that its additional capital requirement for the largest an",
-  "The Guardian (US business) | EU and UK agree to suspend tariffs on each other’s EV exports",
-  "Portafolio | Ley de rescate fiscal: estos son los principales impuestos que tendrán los colombianos a p"
+  "Bloomberg Línea | Dólar en América Latina en 2027: cómo la IA y el petróleo pueden dividir a las monedas",
+  "La República | Banco de la República emitirá nueva moneda de $20.000 en homenaje al voto femenino",
+  "Valora Analitik | Credicorp Capital proyecta desaceleración del PIB colombiano en 2027 en medio del ajuste f"
  ],
  "duplicates_skipped": [
   {
-   "title": "Salario mínimo para 2027 tendrá un incremento de 10,1% frente al valor vigente de 2026",
-   "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/salario-minimo-para-2027-tendra-un-incremento-de-10-1-frente-al-valor-vigente-de-2026-4551902",
+   "title": "Desde esta fecha se empiezan a pagar salarios y mesadas de pensionados en Colombia con nuevo aumento del 10,1 %",
+   "url": "https://www.valoraanalitik.com/desde-esta-fecha-se-empiezan-a-pagar-salarios-y-mesadas-de-pensionados-en-colombia-con-nuevo-aumento-del-101/",
    "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
    "why": "same distinctive figure"
   },
   {
-   "title": "El 2026 cierra con alza de 10,1% en el salario, tasa al 12,5% del Banco de la República y tributaria aprobada",
-   "url": "https://www.portafolio.co/economia/gobierno/el-2026-cierra-con-alza-de-10-1-en-el-salario-tasa-al-12-5-del-banco-de-la-republica-y-tributaria-aprobada-508765",
-   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "title": "Economía de Antioquia crecería cerca de 2,5 % en 2026, estima la Cámara de Comercio de Medellín; revela perspectivas 2027",
+   "url": "https://www.valoraanalitik.com/economia-de-antioquia-creceria-cerca-de-25-en-2026-estima-la-camara-de-comercio-de-medellin-revela-perspectivas-2027/",
+   "duplicate_of": "Economía de Antioquia habría crecido 2,5% en 2026 y apunta a superar el 3% en 2027",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Gobierno anuncia piloto para sembrar 20.000 hectáreas de arroz en La Mojana y condonará deudas",
+   "url": "https://www.valoraanalitik.com/gobierno-anuncia-piloto-para-sembrar-20-000-hectareas-de-arroz-en-la-mojana-y-condonara-deudas/",
+   "duplicate_of": "Banco de la República emitirá nueva moneda de $20.000 en homenaje al voto femenino",
    "why": "same distinctive figure"
   }
  ],
@@ -944,6 +1323,71 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "title": "Ebury forecasts the dollar at 3,700 pesos in Colombia by end of 2027, up from 3,469 now",
+   "url": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-en-2027-como-la-ia-y-el-petroleo-pueden-dividir-a-las-monedas/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The summary says Colombia is 'the Latin American country most exposed to lower oil prices'. The source limits this to crude exporters ('Entre los exportadores de crudo... Colombia es el país más expuesto a la baja'). 'Among Latin American oil exporters' would be more precise.",
+     "The category 'Macro data' fits loosely for a bank's currency forecast; a markets or currency category would fit better.",
+     "The Spanish watch note says 'la TRM oficial' without explaining TRM, while the English version spells it out as 'official market exchange rate'.",
+     "The importer and exporter actors are not named in the source. Their reasons are standard, conditional consequences of the forecast dollar rise, so they are acceptable, but they are inferred rather than sourced."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-22T17:29:08.992491+00:00"
+  },
+  {
+   "id": "2026-12-22-banco-de-la-rep-blica-will-mint-500-000-commemor",
+   "title": "Banco de la República will mint 500,000 commemorative 20,000-peso coins honoring women's suffrage",
+   "url": "https://www.larepublica.co/finanzas/banco-de-la-republica-emitira-nueva-moneda-de-20-000-en-homenaje-al-voto-femenino-4552342",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "Actor 'Banco de la República' is rated impact 'mixed', but the source gives no positive or negative effect on the bank. The reason only restates that its board ordered the minting, so the 'mixed' rating has no support.",
+     "Actor 'Coin collectors' is rated 'favorable', but the source never mentions collectors, a sale to collectors or any benefit to them. Calling it a 'limited run' is the draft's own description, not something the source says."
+    ],
+    "minor": [
+     "The bank's role could simply be described as issuer without an impact rating, or rated 'undetermined', to match the 'Households' actor."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "title": "Credicorp Capital expects Colombia's economy to grow 1.5% in 2027, down from 1.8% in 2026",
+   "url": "https://www.valoraanalitik.com/credicorp-capital-proyecta-desaceleracion-del-pib-colombiano-en-2027-en-medio-del-ajuste-fiscal-y-choques-climaticos/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English summary uses 'BanRep' without saying it is Colombia's central bank (Banco de la República). Consider 'Colombia's central bank (BanRep)'.",
+     "The Spanish summary says 'tasa Repo' without explaining it. Consider 'su tasa de interés de referencia (tasa Repo)'.",
+     "The unknown 'Will Congress approve the cuts needed to slow the rise in debt?' is slightly off. The source says Congress already approved cuts for 2028-2030 but that they are insufficient. Better wording: 'Will further cuts beyond those already approved be adopted?'",
+     "The unknown about the dollar mentions 'the high end of the range' without saying what the range is. The source gives US$15,000 to US$20,000 million of external financing needs, and says these needs act as a ceiling on the dollar's rise."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-22T17:29:09.003821+00:00"
   }
  ],
  "lifecycle": {
@@ -952,10 +1396,12 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-22T11:34:06.158191+00:00",
+  "checkedAt": "2026-12-22T17:29:10.136602+00:00",
   "stories": 40,
-  "with_analysis": 12,
+  "with_analysis": 11,
   "missing": [
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
    "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
    "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
    "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
@@ -982,8 +1428,7 @@
    "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
    "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
    "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
-   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
-   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter"
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a"
   ],
   "removed": [],
   "supabase_checked": true
@@ -991,8 +1436,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 10,
-   "review": 8
+   "draft": 3,
+   "review": 3
   },
   "limits": {
    "draft": 30,
@@ -1000,27 +1445,25 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 3,
+  "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 55383,
-    "out": 17500
+    "in": 16553,
+    "out": 5841
    },
    "review": {
-    "in": 33303,
-    "out": 10771
+    "in": 16177,
+    "out": 3220
    }
   },
   "money": {
-   "run_usd": 0.6344,
-   "today_usd": 0.6344,
+   "run_usd": 0.2206,
+   "today_usd": 0.855,
    "allow_today_usd": 1.4339,
-   "run_limit_usd": 0.7169,
-   "month_usd": 7.7296,
+   "run_limit_usd": 1.4339,
+   "month_usd": 7.9502,
    "month_cap_usd": 20.0
   },
-  "hit": [
-   "fix stopped: call or money budget reached (draft 10/30, review 8/30, US$0.63 of US$0.72 this run)"
-  ]
+  "hit": []
  }
 }

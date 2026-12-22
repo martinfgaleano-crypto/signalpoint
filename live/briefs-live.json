@@ -1,6 +1,286 @@
 {
  "briefs": [
   {
+   "id": "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "title": "Credicorp Capital expects Colombia's economy to grow 1.5% in 2027, down from 1.8% in 2026",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/credicorp-capital-proyecta-desaceleracion-del-pib-colombiano-en-2027-en-medio-del-ajuste-fiscal-y-choques-climaticos/"
+   },
+   "summary": "Credicorp Capital, in its latest quarterly macroeconomic report, cut its 2026 growth forecast for Colombia's GDP to 1.8% from 2.6%. It expects 1.5% growth in 2027. The firm expects inflation to close 2026 near 7%, peak at 7.5% to 7.8% in March or April 2027 because of El Niño, and end 2027 at 5.4%. It expects BanRep to start cutting rates in June 2027 and to leave its policy rate at 10.50% in December 2027. It forecasts the dollar at 3,550 pesos at the end of 2026 and about 3,600 pesos in December 2027.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The report says higher inflation, high interest rates and lower remittances in pesos weaken household consumption."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation stays above its 3% target for a seventh straight year, but Credicorp expects room to start cutting rates in June 2027."
+    },
+    {
+     "name": "Colombian central government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Credicorp expects the deficit at 7.5% of GDP in 2026 and gross debt rising to 69.3% of GDP in 2027."
+    },
+    {
+     "name": "Construction and large projects",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Credicorp points to post-earthquake reconstruction and fiscal reform incentives as support for investment, which it sees rising 6.3% in 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Does BanRep start cutting its policy rate in June 2027, as Credicorp expects?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's board decisions in 2027."
+    },
+    {
+     "text": "Does inflation peak in March or April 2027 at 7.5% to 7.8%?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare monthly DANE CPI data with Credicorp's range."
+    },
+    {
+     "text": "Is there electricity rationing in the first quarter of 2027 because of El Niño?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow government and energy sector announcements."
+    }
+   ],
+   "unknowns": [
+    "How reliable are forecasts that depend on El Niño and on how fast reconstruction goes?",
+    "Will Congress approve the cuts needed to slow the rise in debt?",
+    "How far will the dollar move if government financing needs reach the high end of the range?"
+   ],
+   "tags": [
+    "Colombia",
+    "GDP",
+    "Credicorp Capital",
+    "inflation",
+    "BanRep",
+    "fiscal deficit"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If BanRep keeps its rate high until mid-2027, loan rates tend to stay high.",
+      "why_es": "Si el Banco de la República mantiene su tasa alta hasta mediados de 2027, las tasas de los créditos suelen seguir altas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Food and energy pressure from El Niño tends to speed up price increases early in 2027.",
+      "why_es": "La presión de El Niño sobre alimentos y energía suele acelerar el alza de precios a comienzos de 2027."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Slower growth tends to leave fewer new jobs, and the forecast has unemployment edging up.",
+      "why_es": "Un crecimiento más lento suele dejar menos empleos nuevos, y el pronóstico ubica el desempleo un poco más alto."
+     }
+    ]
+   },
+   "es": {
+    "title": "Credicorp Capital prevé que la economía de Colombia crezca 1,5 % en 2027, frente a 1,8 % en 2026",
+    "summary": "Credicorp Capital, en su más reciente reporte trimestral macroeconómico, bajó su pronóstico de crecimiento del PIB de Colombia en 2026 a 1,8 %, desde 2,6 %. Para 2027 espera un crecimiento de 1,5 %. La firma prevé que la inflación cierre 2026 cerca de 7 %, llegue a un pico de 7,5 % a 7,8 % en marzo o abril de 2027 por El Niño y termine 2027 en 5,4 %. Espera que el Banco de la República empiece a recortar tasas en junio de 2027 y deje la tasa Repo en 10,50 % en diciembre de 2027. Proyecta el dólar en $3.550 al cierre de 2026 y cerca de $3.600 en diciembre de 2027.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "El reporte dice que la mayor inflación, las tasas de interés altas y las menores remesas en pesos debilitan el consumo de los hogares."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "La inflación seguirá por encima de su meta de 3 % por séptimo año seguido, pero Credicorp ve espacio para empezar a recortar tasas en junio de 2027."
+     },
+     {
+      "name": "Gobierno nacional central",
+      "reason": "Credicorp espera un déficit de 7,5 % del PIB en 2026 y una deuda bruta que sube a 69,3 % del PIB en 2027."
+     },
+     {
+      "name": "Construcción y megaproyectos",
+      "reason": "Credicorp señala que la reconstrucción tras el terremoto y los incentivos de la reforma fiscal apoyan la inversión, que según sus cálculos crecería 6,3 % en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Empieza el Banco de la República a recortar su tasa en junio de 2027, como espera Credicorp?",
+      "note": "Revisar las decisiones de la junta del Banco de la República en 2027."
+     },
+     {
+      "text": "¿Llega la inflación a su pico en marzo o abril de 2027, entre 7,5 % y 7,8 %?",
+      "note": "Comparar los datos mensuales del IPC del DANE con el rango de Credicorp."
+     },
+     {
+      "text": "¿Hay racionamiento eléctrico en el primer trimestre de 2027 por El Niño?",
+      "note": "Seguir los anuncios del Gobierno y del sector energético."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan confiables son pronósticos que dependen de El Niño y del ritmo de la reconstrucción?",
+     "¿Aprobará el Congreso los recortes necesarios para frenar el aumento de la deuda?",
+     "¿Cuánto se movería el dólar si las necesidades de financiamiento del Gobierno llegan al extremo alto del rango?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "title": "Ebury forecasts the dollar at 3,700 pesos in Colombia by end of 2027, up from 3,469 now",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-22",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-en-2027-como-la-ia-y-el-petroleo-pueden-dividir-a-las-monedas/"
+   },
+   "summary": "Ebury, a British fintech owned by Santander, expects the dollar to reach 3,500 Colombian pesos in the first quarter of 2027 and 3,700 pesos in December. The dollar traded at 3,469.44 pesos in the article's market data. Ebury's analysts say Colombia is the Latin American country most exposed to lower oil prices, because it depends on oil for exports and government revenue. They also say the government's agenda in Congress has advanced by diluting needed fiscal adjustments, and they see a possible credit line from the International Monetary Fund.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Ebury says lower oil prices would hit Colombia hardest, and it forecasts a weaker peso through 2027."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Ebury says it relies on oil for fiscal income and has diluted the fiscal adjustments needed."
+    },
+    {
+     "name": "Importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A dollar near 3,700 pesos would make imported goods and dollar debts cost more in pesos."
+    },
+    {
+     "name": "Exporters and families receiving dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A higher dollar gives them more pesos for each dollar they receive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar trades against the peso at the end of the first quarter of 2027, compared with Ebury's 3,500 pesos",
+     "due": "2027-03-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the official market exchange rate (TRM) with the forecast."
+    },
+    {
+     "text": "Whether Colombia reaches a contingent credit agreement with the International Monetary Fund",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check government and IMF announcements."
+    },
+    {
+     "text": "What the Fed decides at its January meeting, since Ebury expects a rate rise",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's decision statement."
+    }
+   ],
+   "unknowns": [
+    "How much oil prices will actually fall in 2027.",
+    "Whether the Fed raises rates as Ebury expects.",
+    "How the Colombian government will handle its fiscal adjustments."
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "Ebury",
+    "oil",
+    "2027 forecast",
+    "peso"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "If the forecast holds, a weaker peso tends to hurt whoever pays in dollars and help whoever receives them.",
+      "why_es": "Si el pronóstico se cumple, un peso más débil suele perjudicar a quien paga en dólares y favorecer a quien los recibe."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a pricier dollar tends to raise the cost of imported goods.",
+      "why_es": "Si pasa, un dólar más caro suele encarecer los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "Ebury prevé el dólar en 3.700 pesos a fines de 2027 en Colombia, frente a 3.469 hoy",
+    "summary": "Ebury, una fintech británica del Grupo Santander, espera que el dólar llegue a 3.500 pesos colombianos en el primer trimestre de 2027 y a 3.700 pesos en diciembre. En los datos del artículo, el dólar se cotizaba a 3.469,44 pesos. Los analistas de Ebury dicen que Colombia es el país latinoamericano más expuesto a una baja del petróleo, porque depende del crudo para sus exportaciones e ingresos fiscales. También dicen que la agenda del Gobierno en el Congreso avanzó diluyendo los ajustes fiscales necesarios, y ven posible un crédito contingente con el Fondo Monetario Internacional.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Ebury dice que Colombia sería la más afectada por un petróleo más barato y prevé un peso más débil en 2027."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Según Ebury, depende del petróleo para sus ingresos fiscales y ha diluido los ajustes fiscales necesarios."
+     },
+     {
+      "name": "Importadores y quienes pagan en dólares",
+      "reason": "Un dólar cerca de 3.700 pesos encarecería en pesos los productos importados y las deudas en dólares."
+     },
+     {
+      "name": "Exportadores y familias que reciben dólares",
+      "reason": "Un dólar más alto les da más pesos por cada dólar que reciben."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde cotiza el dólar al cierre del primer trimestre de 2027, frente a los 3.500 pesos de Ebury",
+      "note": "Comparar la TRM oficial con el pronóstico."
+     },
+     {
+      "text": "Si Colombia logra un acuerdo de crédito contingente con el Fondo Monetario Internacional",
+      "note": "Revisar anuncios del Gobierno y del FMI."
+     },
+     {
+      "text": "Qué decide la Fed en su reunión de enero, pues Ebury espera una subida de tasas",
+      "note": "Revisar el comunicado de la Fed."
+     }
+    ],
+    "unknowns": [
+     "Cuánto bajará realmente el petróleo en 2027.",
+     "Si la Fed sube las tasas como espera Ebury.",
+     "Cómo manejará el Gobierno colombiano sus ajustes fiscales."
+    ]
+   }
+  },
+  {
    "id": "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
    "title": "Colombia's Congress ends VAT exemption on foreign orders under US$200, including Temu and Shein",
    "category": "Regulation",
@@ -4896,274 +5176,9 @@
      "Qué decidirá la Fed en sus próximas reuniones."
     ]
    }
-  },
-  {
-   "id": "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter",
-   "title": "CBS News says the Fed is expected to raise interest rates to slow inflation",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-12-09",
-   "evidence": "B",
-   "source": {
-    "name": "CBS MoneyWatch",
-    "url": "https://www.cbsnews.com/video/fed-weighs-interest-rate-hike-amid-political-pressures/"
-   },
-   "summary": "CBS News says the Federal Reserve is expected to raise interest rates to try to get inflation under control. The report is a short video segment, with Kelly O'Grady explaining the move. The text does not give the size of the increase, the date of the decision or any inflation figures. The headline also mentions political pressures, but the text does not say what they are.",
-   "actors": [
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It would be raising rates to bring inflation down, and the source does not say how much or when."
-    },
-    {
-     "name": "US households with loans or credit card debt",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Higher Fed rates tend to make borrowing more expensive."
-    },
-    {
-     "name": "US savers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Higher Fed rates tend to raise what savings accounts and similar products pay."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the Fed announces a rate increase and how large it is",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Federal Reserve's official statement after its next policy meeting."
-    },
-    {
-     "text": "Whether US inflation slows after any rate increase",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next monthly CPI releases from the Bureau of Labor Statistics."
-    }
-   ],
-   "unknowns": [
-    "How large the expected rate increase is and when the Fed will decide",
-    "What the political pressures mentioned in the headline are",
-    "How much inflation is above the Fed's goal"
-   ],
-   "tags": [
-    "Fed",
-    "interest rates",
-    "inflation",
-    "US"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, a higher Fed rate tends to make loans and credit cards more expensive.",
-      "why_es": "Si pasa, una tasa más alta de la Fed suele encarecer los préstamos y las tarjetas de crédito."
-     },
-     {
-      "en": "What savings accounts pay",
-      "es": "Lo que pagan las cuentas de ahorro",
-      "dir": 1,
-      "good": 1,
-      "why_en": "If it happens, banks tend to pay more on savings when the Fed rate rises.",
-      "why_es": "Si pasa, los bancos suelen pagar más por los ahorros cuando sube la tasa de la Fed."
-     },
-     {
-      "en": "Prices at the store",
-      "es": "Precios en las tiendas",
-      "dir": -1,
-      "good": 1,
-      "why_en": "If it happens, higher rates tend to cool spending and slow the rise in prices.",
-      "why_es": "Si pasa, tasas más altas suelen enfriar el gasto y frenar el aumento de los precios."
-     }
-    ]
-   },
-   "es": {
-    "title": "Se espera que la Fed suba las tasas de interés para frenar la inflación, según CBS News",
-    "summary": "CBS News dice que se espera que la Reserva Federal suba las tasas de interés para tratar de controlar la inflación. El reporte es un segmento corto en video, en el que Kelly O'Grady explica la medida. El texto no da el tamaño del aumento, la fecha de la decisión ni cifras de inflación. El titular también habla de presiones políticas, pero el texto no dice cuáles son.",
-    "actors": [
-     {
-      "name": "Reserva Federal",
-      "reason": "Estaría subiendo las tasas para bajar la inflación, y la fuente no dice cuánto ni cuándo."
-     },
-     {
-      "name": "Hogares de EE. UU. con préstamos o deudas de tarjeta",
-      "reason": "Tasas más altas de la Fed suelen encarecer el crédito."
-     },
-     {
-      "name": "Ahorradores de EE. UU.",
-      "reason": "Tasas más altas de la Fed suelen subir lo que pagan las cuentas de ahorro y productos similares."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si la Fed anuncia un aumento de tasas y de qué tamaño",
-      "note": "Revisar el comunicado oficial de la Reserva Federal después de su próxima reunión de política monetaria."
-     },
-     {
-      "text": "Si la inflación en EE. UU. baja después de un eventual aumento de tasas",
-      "note": "Comparar las próximas publicaciones mensuales del IPC de la Oficina de Estadísticas Laborales."
-     }
-    ],
-    "unknowns": [
-     "De qué tamaño sería el aumento esperado y cuándo decidirá la Fed",
-     "Cuáles son las presiones políticas que menciona el titular",
-     "Cuánto está la inflación por encima de la meta de la Fed"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s",
-   "title": "BBVA Research expects El Niño to push Colombia's inflation to about 7.35% by April 2027",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-09",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/inflacion-en-colombia-estaria-lejos-de-su-pico-fenomeno-de-el-nino-empujara-con-fuerza/"
-   },
-   "summary": "BBVA Research says El Niño, expected to be strong to very strong until the second quarter of 2027, will keep pushing up prices in Colombia. It forecasts annual inflation of 7.0% at the end of 2026 and a peak near 7.35% in April 2027, driven by food, energy and contracts that adjust with past inflation. After the weather shock fades, it sees inflation at 5.4% at the end of 2027 and 4.1% in 2028, against the 3% target. It expects the central bank (BanRep) to hold its rate at 12.25% until September 2027.",
-   "actors": [
-    {
-     "name": "Colombian households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Higher prices for food, electricity and gas, plus less harvest and water, tend to erode household income, according to BBVA Research."
-    },
-    {
-     "name": "Banco de la República (BanRep)",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "BBVA Research says inflation is too high for BanRep to cut its rate before September 2027."
-    },
-    {
-     "name": "Agriculture and agro-industry",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The report points to smaller harvests and less supply, water and energy during El Niño."
-    },
-    {
-     "name": "Colombian government bond (TES) holders and mortgage borrowers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "BBVA Research says TES rates could fall from the second half of 2027 if fiscal credibility improves, which would ease mortgage and long-term credit."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Monthly annual inflation readings from DANE in the coming months, to compare with the forecast path toward 7.0% at the end of 2026",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check DANE's monthly CPI releases against BBVA Research's figures."
-    },
-    {
-     "text": "BanRep decisions on its policy rate, now at 12.25% in the source",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep's board meeting statements for holds, cuts or hikes."
-    },
-    {
-     "text": "Strength and duration of El Niño through the second quarter of 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check weather agency bulletins and food price reports."
-    }
-   ],
-   "unknowns": [
-    "How much of the forecast peak comes from food, from energy and from contract indexation?",
-    "Will BanRep hold, cut or raise its rate before September 2027?",
-    "Will fiscal credibility improve enough for government bond rates to fall in the second half of 2027?"
-   ],
-   "tags": [
-    "Colombia",
-    "inflation",
-    "El Niño",
-    "BBVA Research",
-    "BanRep",
-    "interest rates"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Prices at the store (food, electricity, gas)",
-      "es": "Precios en la tienda (alimentos, luz, gas)",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If the forecast holds, El Niño tends to cut harvests and water, which tends to push food and energy prices up.",
-      "why_es": "Si el pronóstico se cumple, El Niño suele reducir cosechas y agua, lo que suele subir los precios de alimentos y energía."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": 0,
-      "why_en": "If BanRep keeps its rate high because inflation is high, loan rates tend to stay high too.",
-      "why_es": "Si BanRep mantiene su tasa alta por la inflación, las tasas de los créditos suelen seguir altas."
-     },
-     {
-      "en": "Household spending power",
-      "es": "Poder de compra del hogar",
-      "dir": -1,
-      "good": -1,
-      "why_en": "When prices rise faster than income, households tend to be able to buy less.",
-      "why_es": "Cuando los precios suben más rápido que los ingresos, los hogares suelen poder comprar menos."
-     }
-    ]
-   },
-   "es": {
-    "title": "BBVA Research prevé que El Niño lleve la inflación en Colombia a cerca de 7,35 % en abril de 2027",
-    "summary": "BBVA Research dice que El Niño, que sería entre fuerte y muy fuerte hasta el segundo trimestre de 2027, seguirá empujando los precios en Colombia. Pronostica una inflación anual de 7,0 % a fin de 2026 y un máximo cercano a 7,35 % en abril de 2027, por alimentos, energía y contratos que se ajustan con la inflación pasada. Cuando pase el choque del clima, la vería en 5,4 % a fin de 2027 y en 4,1 % en 2028, frente a la meta de 3 %. Espera que el Banco de la República (BanRep) mantenga su tasa en 12,25 % hasta septiembre de 2027.",
-    "actors": [
-     {
-      "name": "Hogares colombianos",
-      "reason": "Según BBVA Research, precios más altos de alimentos, luz y gas, junto con menos cosechas y agua, suelen reducir el ingreso de los hogares."
-     },
-     {
-      "name": "Banco de la República (BanRep)",
-      "reason": "BBVA Research dice que la inflación está muy alta para que BanRep recorte su tasa antes de septiembre de 2027."
-     },
-     {
-      "name": "Agricultura y agroindustria",
-      "reason": "El informe señala cosechas más pequeñas y menos abastecimiento, agua y energía durante El Niño."
-     },
-     {
-      "name": "Tenedores de TES y personas con crédito hipotecario",
-      "reason": "BBVA Research dice que las tasas de los TES podrían bajar desde el segundo semestre de 2027 si mejora la credibilidad fiscal, lo que facilitaría el crédito hipotecario y de largo plazo."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Las cifras mensuales de inflación anual del DANE en los próximos meses, para compararlas con el camino previsto hacia 7,0 % a fin de 2026",
-      "note": "Comparar los reportes mensuales del IPC del DANE con las cifras de BBVA Research."
-     },
-     {
-      "text": "Las decisiones de BanRep sobre su tasa, que en la fuente está en 12,25 %",
-      "note": "Revisar los comunicados de la junta de BanRep para ver si mantiene, recorta o sube."
-     },
-     {
-      "text": "La fuerza y la duración de El Niño hasta el segundo trimestre de 2027",
-      "note": "Revisar los boletines de las agencias del clima y los reportes de precios de alimentos."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto del máximo previsto viene de alimentos, de energía y de contratos que se ajustan con la inflación?",
-     "¿BanRep mantendrá, recortará o subirá su tasa antes de septiembre de 2027?",
-     "¿Mejorará la credibilidad fiscal lo suficiente para que bajen las tasas de los TES en el segundo semestre de 2027?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-22T11:34:06.987831+00:00",
+ "updatedAt": "2026-12-22T17:29:10.648468+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5186,30 +5201,6 @@
   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso"
  ],
  "insights": {
-  "2026-12-09-bbva-research-expects-el-ni-o-to-push-colombia-s": {
-   "tease": "BBVA Research thinks El Niño will keep pushing prices up in Colombia. It sees annual inflation at 7.0% at the end of 2026 and a peak near 7.35% in April 2027. Food, energy and contracts tied to past inflation drive it. The 3% target looks far away, and shoppers tend to notice first at the store.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If El Niño stays strong through the second quarter of 2027, inflation tends to follow the path BBVA sketches, with a peak near 7.35%. If the weather shock fades, the forecast has inflation easing to 5.4% at the end of 2027 and 4.1% in 2028. If prices run hotter than expected, BanRep tends to wait longer before cutting."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [],
-   "checked": 19,
-   "es": {
-    "tease": "BBVA Research cree que El Niño seguirá empujando los precios en Colombia. Ve la inflación anual en 7,0 % a fin de 2026 y un máximo cerca de 7,35 % en abril de 2027. Lo mueven los alimentos, la energía y los contratos atados a la inflación pasada. La meta de 3 % se ve lejos, y la gente suele notarlo primero en la tienda.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si El Niño sigue fuerte hasta el segundo trimestre de 2027, la inflación tiende a seguir el camino de BBVA, con un máximo cerca de 7,35 %. Si el choque del clima se disipa, el pronóstico la baja a 5,4 % a fin de 2027 y a 4,1 % en 2028. Si los precios suben más rápido de lo previsto, BanRep tiende a esperar más para recortar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-09-the-dollar-opened-at-3-502-pesos-12-pesos-above-": {
    "tease": "The dollar opened at 3,502 pesos, 12 above the official rate of 3,490. Early on it touched 3,508 and 3,490, so the day looked jumpy. Abroad, the dollar index slipped 0.18% to 70.905. That means the local price and the global dollar were pulling in different directions at the open.",
    "first": {

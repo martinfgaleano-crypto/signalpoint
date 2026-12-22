@@ -1136,8 +1136,10 @@
   "2026-12-22": {
    "insight_checks": [],
    "insight_status": {
-    "with_analysis": 12,
+    "with_analysis": 11,
     "missing": [
+     "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+     "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
      "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
      "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
      "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
@@ -1164,21 +1166,20 @@
      "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
      "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
      "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
-     "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
-     "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter"
+     "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a"
     ],
     "removed": []
    },
-   "drafted": 6,
+   "drafted": 9,
    "rejected_by_gate": 1,
-   "held_by_review": 5,
-   "published": 1,
+   "held_by_review": 6,
+   "published": 3,
    "held_by_publish_limit": 0,
    "fixed_then_published": 1,
    "last_run": {
     "calls": {
-     "draft": 10,
-     "review": 8
+     "draft": 3,
+     "review": 3
     },
     "limits": {
      "draft": 30,
@@ -1186,30 +1187,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 3,
+    "fixes": 0,
     "tokens": {
      "draft": {
-      "in": 55383,
-      "out": 17500
+      "in": 16553,
+      "out": 5841
      },
      "review": {
-      "in": 33303,
-      "out": 10771
+      "in": 16177,
+      "out": 3220
      }
     },
     "money": {
-     "run_usd": 0.6344,
-     "today_usd": 0.6344,
+     "run_usd": 0.2206,
+     "today_usd": 0.855,
      "allow_today_usd": 1.4339,
-     "run_limit_usd": 0.7169,
-     "month_usd": 7.7296,
+     "run_limit_usd": 1.4339,
+     "month_usd": 7.9502,
      "month_cap_usd": 20.0
     },
-    "hit": [
-     "fix stopped: call or money budget reached (draft 10/30, review 8/30, US$0.63 of US$0.72 this run)"
-    ]
+    "hit": []
    },
-   "short_of_min": 4
+   "short_of_min": 2
   }
  }
 }

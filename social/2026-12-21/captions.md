@@ -78,3 +78,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-21-col
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-21-credicorp-capital-expects-colombia-s-economy-to--es.png
+
+Credicorp Capital prevé que la economía de Colombia crezca 1,5 % en 2027, frente a 1,8 % en 2026
+
+Credicorp Capital, en su más reciente reporte trimestral macroeconómico, bajó su pronóstico de crecimiento del PIB de Colombia en 2026 a 1,8 %, desde 2,6 %.
+
+Qué significa para ti:
+= Tasas de créditos y tarjetas (sigue igual, no te ayuda)
+↑ Qué tan rápido suben los precios (malo para ti)
+↓ Empleo y salarios (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-21-credicorp-capital-expects-colombia-s-economy-to-/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-21-credicorp-capital-expects-colombia-s-economy-to--en.png
+
+Credicorp Capital expects Colombia's economy to grow 1.5% in 2027, down from 1.8% in 2026
+
+Credicorp Capital, in its latest quarterly macroeconomic report, cut its 2026 growth forecast for Colombia's GDP to 1.8% from 2.6%.
+
+What it means for you:
+= Loan and card rates (stays the same, no help to you)
+↑ How fast prices rise (bad for you)
+↓ Jobs and raises (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-21-credicorp-capital-expects-colombia-s-economy-to-/?de=ig
+
+Not investment advice. #markets #investing #economy
+
