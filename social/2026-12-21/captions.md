@@ -52,3 +52,29 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-21-col
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig-es.png
+
+El Congreso de Colombia elimina la exclusión del IVA en pedidos del exterior de menos de US$200, como Temu y Shein
+
+El Congreso aprobó la Ley de Rescate Económico, impulsada por el Gobierno del presidente Abelardo De La Espriella, según Semana.
+
+Qué significa para ti:
+↑ Precios de compras en línea al exterior (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig-en.png
+
+Colombia's Congress ends VAT exemption on foreign orders under US$200, including Temu and Shein
+
+Colombia's Congress approved the Economic Rescue Law, backed by President Abelardo De La Espriella's government, according to Semana.
+
+What it means for you:
+↑ Prices of online orders from abroad (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig/?de=ig
+
+Not investment advice. #markets #investing #economy
+

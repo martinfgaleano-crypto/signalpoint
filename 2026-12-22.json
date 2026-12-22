@@ -1,0 +1,1026 @@
+{
+ "generatedAt": "2026-12-22T11:30:20.288459+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "1 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-22 11:00:00)",
+  "Portafolio": "10 (first date: 2026-12-22T05:00:00-05:00)",
+  "La República": "60 (first date: Tue, 22 Dec 2026 05:45:39 +0000)",
+  "Bloomberg Línea": "10 (first date: Mon, 21 Dec 2026 09:45:00 +0000)",
+  "Bloomberg Línea (economía)": "8 (first date: Tue, 22 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "13 (first date: Mon, 21 Dec 2026 21:30:45 +0000)",
+  "El Colombiano (negocios)": "26 (first date: Tue, 22 Dec 2026 02:00:44 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "1 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "1 (first date: Tue, 22 Dec 2026 02:48:32 GMT)",
+  "CNBC Finance": "4 (first date: Tue, 22 Dec 2026 05:53:00 GMT)",
+  "NPR Business": "9 (first date: Tue, 22 Dec 2026 06:00:00 -0500)",
+  "NPR Economy": "2 (first date: Tue, 22 Dec 2026 06:00:00 -0500)",
+  "PBS NewsHour (economy)": "3 (first date: Mon, 21 Dec 2026 18:58:07 -0500)",
+  "CBS MoneyWatch": "5 (first date: Mon, 21 Dec 2026 19:42:27 -0500)",
+  "The Guardian (US business)": "6 (first date: Sun, 20 Dec 2026 14:00:07 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-22-colombia-s-interest-rates-could-rise-again-in-20",
+   "title": "Colombia's interest rates could rise again in 2027 if inflation risks materialize, analysts say",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-22",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-tendrian-que-volver-a-subir-durante-todo-el-2027-si-se-cumplen-estos-riesgos/"
+   },
+   "summary": "Local analysts mostly expect interest rates in Colombia to start falling in 2027, according to Valora Analitik. But the 10.1 % minimum wage increase for next year, which is above the formula of inflation plus labor productivity, could add pressure on prices. A longer El Niño with droughts could also keep food prices up. In that case BanRep would have to keep rates high, and a deeper cut would only be possible in 2028. The current forecast is for rates to fall to 11 % by December of this year, with inflation below 7 %.",
+   "actors": [
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If BanRep keeps rates high to fight inflation, loans and credit cards stay expensive."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It must weigh the wage increase, food prices and fiscal adjustment when deciding on rates."
+    },
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The 10.1 % increase raises their income, though analysts see it as a source of price pressure."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide on rates at its next meetings in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's official monetary policy decisions."
+    },
+    {
+     "text": "How will food prices behave as El Niño develops?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check monthly CPI food data from DANE."
+    },
+    {
+     "text": "How much fiscal adjustment will the Government achieve?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Finance Ministry announcements and budget figures."
+    }
+   ],
+   "unknowns": [
+    "How much will the minimum wage increase actually add to inflation?",
+    "How long and how intense will El Niño be?",
+    "Will the Government reach the fiscal adjustment analysts expect?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "minimum wage",
+    "El Niño",
+    "inflation",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If it happens, with higher inflation risks, BanRep tends to keep rates high, so loans stay expensive.",
+      "why_es": "Si pasa, con más riesgos de inflación, el Banco de la República suele mantener las tasas altas y los créditos siguen caros."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "If it happens, high central bank rates tend to keep what savings certificates pay high.",
+      "why_es": "Si pasa, tasas altas del banco central suelen mantener alto lo que pagan los CDT."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a big wage increase and costlier food tend to push prices up faster.",
+      "why_es": "Si pasa, un aumento grande del salario y alimentos más caros suelen acelerar el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Las tasas de interés en Colombia podrían volver a subir en 2027 si se cumplen riesgos de inflación, dicen analistas",
+    "summary": "Los analistas locales esperan en su mayoría que las tasas de interés en Colombia empiecen a bajar en 2027, según Valora Analitik. Pero el aumento del salario mínimo de 10,1 % para el próximo año, por encima de la fórmula de inflación más productividad, podría presionar los precios. Un El Niño más largo, con sequías, también podría mantener caros los alimentos. En ese caso el Banco de la República tendría que mantener las tasas altas y un recorte más profundo solo sería posible en 2028. La proyección actual es que las tasas bajen a 11 % al llegar a diciembre de este año, con inflación por debajo de 7 %.",
+    "actors": [
+     {
+      "name": "Hogares con deudas",
+      "reason": "Si el Banco de la República mantiene las tasas altas para frenar la inflación, los préstamos y las tarjetas siguen caros."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Debe sopesar el aumento salarial, los precios de los alimentos y el ajuste fiscal al decidir las tasas."
+     },
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "El aumento de 10,1 % sube sus ingresos, aunque los analistas lo ven como fuente de presión sobre los precios."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el Banco de la República sobre las tasas en sus próximas reuniones de 2027?",
+      "note": "Revisar las decisiones oficiales de política monetaria del Banco."
+     },
+     {
+      "text": "¿Cómo se comportarán los precios de los alimentos con El Niño?",
+      "note": "Revisar el IPC mensual de alimentos del DANE."
+     },
+     {
+      "text": "¿Cuánto ajuste fiscal logrará el Gobierno?",
+      "note": "Revisar los anuncios y cifras del Ministerio de Hacienda."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto sumará realmente el aumento del salario mínimo a la inflación?",
+     "¿Cuánto durará y qué tan fuerte será El Niño?",
+     "¿Logrará el Gobierno el ajuste fiscal que esperan los analistas?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-37-6-of-unemployed-black-women-in-the-us-have-be",
+   "title": "37.6% of unemployed Black women in the US have been out of work 27 weeks or more, the highest among women",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars"
+   },
+   "summary": "Black women have the highest long-term unemployment rate of all women in the US, at 37.6% of unemployed Black women, according to Bureau of Labor Statistics data cited by the Associated Press. Long-term means looking for work for 27 weeks, about six months, or more. For all groups the rate rose from 25.2% last November to 29.1% last month. In November the US economy lost 6,000 payroll jobs, and the National Women's Law Center says 259,000 women have left the workforce since January.",
+   "actors": [
+    {
+     "name": "Black women job seekers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They have spent an average of 28.1 weeks looking for work, longer than white, Hispanic and Asian women."
+    },
+    {
+     "name": "Recent college graduates",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Their unemployment fell from 5.8% to 5.2%, but more work in jobs that do not require a degree (42.5%)."
+    },
+    {
+     "name": "Government workers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The government sector lost 12,000 jobs last month, and women accounted for all of the losses."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will long-term unemployment be in the next jobs report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Bureau of Labor Statistics release for the share of unemployed out of work 27 weeks or more."
+    },
+    {
+     "text": "What will labor force participation of Black women be in the next report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with 61.9% in October, per Bureau of Labor Statistics data."
+    }
+   ],
+   "unknowns": [
+    "Will the November payroll decline continue?",
+    "How much of the rise in long-term unemployment comes from federal funding cuts?"
+   ],
+   "tags": [
+    "unemployment",
+    "jobs",
+    "Black women",
+    "Bureau of Labor Statistics",
+    "US labor market"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos salariales",
+      "dir": -1,
+      "good": -1,
+      "why_en": "When hiring slows and people stay jobless longer, jobs tend to be harder to find and raises smaller.",
+      "why_es": "Cuando la contratación se frena y la gente pasa más tiempo sin empleo, suele ser más difícil encontrar trabajo y los aumentos son menores."
+     }
+    ]
+   },
+   "es": {
+    "title": "37,6 % de las mujeres negras desempleadas en EE. UU. lleva 27 semanas o más sin trabajo, la tasa más alta entre mujeres",
+    "summary": "Las mujeres negras tienen la tasa de desempleo de larga duración más alta entre las mujeres en EE. UU., con 37,6 % de las desempleadas, según datos de la Oficina de Estadísticas Laborales citados por Associated Press. Larga duración significa buscar trabajo 27 semanas, cerca de seis meses, o más. Para todos los grupos la tasa subió de 25,2 % en noviembre del año pasado a 29,1 % el mes pasado. En noviembre la economía perdió 6.000 empleos en nómina, y el Centro Nacional de Leyes de la Mujer dice que 259.000 mujeres han salido de la fuerza laboral desde enero.",
+    "actors": [
+     {
+      "name": "Mujeres negras que buscan empleo",
+      "reason": "Llevan en promedio 28,1 semanas buscando trabajo, más que las mujeres blancas, hispanas y asiáticas."
+     },
+     {
+      "name": "Recién graduados universitarios",
+      "reason": "Su desempleo bajó de 5,8 % a 5,2 %, pero más de ellos trabajan en empleos que no exigen título (42,5 %)."
+     },
+     {
+      "name": "Trabajadores del gobierno",
+      "reason": "El sector público perdió 12.000 empleos el mes pasado, y todas las pérdidas fueron de mujeres."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Cuál será el desempleo de larga duración en el próximo informe de empleo?",
+      "note": "Revisar el informe de la Oficina de Estadísticas Laborales sobre el porcentaje de desempleados sin trabajo 27 semanas o más."
+     },
+     {
+      "text": "¿Cuál será la participación laboral de las mujeres negras en el próximo informe?",
+      "note": "Comparar con 61,9 % en octubre, según la Oficina de Estadísticas Laborales."
+     }
+    ],
+    "unknowns": [
+     "¿Seguirá la caída del empleo en nómina de noviembre?",
+     "¿Cuánto del aumento del desempleo de larga duración se debe a los recortes de fondos federales?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "title": "Colombia's Congress ends VAT exemption on foreign orders under US$200, including Temu and Shein",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/se-acaba-la-exencion-para-pedidos-de-menos-de-200-dolares-en-temu-y-shein-asi-aplicara-el-nuevo-iva-de-la-ley-de-rescate/202602/"
+   },
+   "summary": "Colombia's Congress approved the Economic Rescue Law, backed by President Abelardo De La Espriella's government, according to Semana. It removes the exemption from the 19 % VAT (sales tax) for international purchases under US$200 that arrive by postal traffic and urgent shipments. The change starts on January 1, 2027. VAT can be withheld by the foreign platform at checkout or paid by the buyer at import, under a procedure the tax agency DIAN will set.",
+   "actors": [
+    {
+     "name": "Colombian online shoppers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Orders under US$200 from sites like Temu and Shein will carry the 19 % VAT from 2027."
+    },
+    {
+     "name": "Temu and Shein",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Foreign platforms must register with DIAN and withhold VAT, or buyers must pay it before delivery, which raises the final price."
+    },
+    {
+     "name": "DIAN",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must set the procedure for paying VAT and publish the list of authorized platforms."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DIAN resolution setting how VAT is withheld and paid on these orders",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DIAN's website and the Official Gazette for the resolution."
+    },
+    {
+     "text": "Government decision on removing the 0 % tariff for shipments up to US$200 from countries without a trade agreement",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "The source gives three months from the law taking effect, and the date it takes effect is not stated; check for a decree."
+    },
+    {
+     "text": "Start of the VAT charge on these orders",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check platform prices and DIAN notices in January 2027."
+    }
+   ],
+   "unknowns": [
+    "How much will prices of these orders rise for buyers?",
+    "When will DIAN issue the rules for platforms?",
+    "Will the government drop the 0 % tariff on shipments from countries without a trade agreement?"
+   ],
+   "tags": [
+    "VAT",
+    "Temu",
+    "Shein",
+    "Economic Rescue Law",
+    "DIAN",
+    "e-commerce"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of online orders from abroad",
+      "es": "Precios de compras en línea al exterior",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If a 19 % tax is added, the final price of these orders tends to go up.",
+      "why_es": "Al sumarse un impuesto del 19 %, el precio final de estos pedidos suele subir."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Congreso de Colombia elimina la exclusión del IVA en pedidos del exterior de menos de US$200, como Temu y Shein",
+    "summary": "El Congreso aprobó la Ley de Rescate Económico, impulsada por el Gobierno del presidente Abelardo De La Espriella, según Semana. La ley elimina la exclusión del IVA del 19 % para compras internacionales de menos de US$200 que llegan por tráfico postal y envíos urgentes. El cambio empieza el 1 de enero de 2027. El IVA lo puede retener la plataforma extranjera al pagar o lo paga el comprador al importar, con el procedimiento que defina la Dian.",
+    "actors": [
+     {
+      "name": "Compradores colombianos en línea",
+      "reason": "Los pedidos de menos de US$200 en sitios como Temu y Shein pagarán 19 % de IVA desde 2027."
+     },
+     {
+      "name": "Temu y Shein",
+      "reason": "Las plataformas extranjeras deben inscribirse en la Dian y retener el IVA, o el comprador lo paga antes de la entrega, lo que sube el precio final."
+     },
+     {
+      "name": "Dian",
+      "reason": "Debe definir el procedimiento para pagar el IVA y publicar la lista de plataformas autorizadas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Resolución de la Dian sobre cómo se retiene y se paga el IVA en estos pedidos",
+      "note": "Revisar la página de la Dian y el Diario Oficial."
+     },
+     {
+      "text": "Decisión del Gobierno sobre quitar el arancel del 0 % a envíos de hasta US$200 de países sin tratado comercial",
+      "note": "La fuente da tres meses desde que la ley entre en vigencia, y no indica cuándo será; buscar un decreto."
+     },
+     {
+      "text": "Inicio del cobro del IVA en estos pedidos",
+      "note": "Revisar precios de las plataformas y avisos de la Dian en enero de 2027."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto subirá el precio de estos pedidos para los compradores?",
+     "¿Cuándo expedirá la Dian las reglas para las plataformas?",
+     "¿Quitará el Gobierno el arancel del 0 % a envíos de países sin tratado comercial?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-fed-keeps-extra-capital-requirement-for-largest-",
+   "title": "Fed keeps extra capital requirement for largest banks at 2026 levels through 2027",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-21",
+   "evidence": "A",
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+   },
+   "summary": "The Federal Reserve Board said on Monday that the extra capital the largest and most complex banks must hold will stay at 2026 levels through December 31, 2027. Changes to this requirement were finalized earlier this month, but they take effect on January 1, 2028. The Fed says this prevents unnecessary volatility in capital requirements.",
+   "actors": [
+    {
+     "name": "Largest and most complex US banks",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Their extra capital requirement stays at 2026 levels until the revised rule starts on January 1, 2028, which gives them a stable requirement in the meantime."
+    },
+    {
+     "name": "Federal Reserve Board",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "It says the step prevents unnecessary volatility in capital requirements during the gap before the new rule."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Revised capital requirement takes effect for the largest banks",
+     "due": "2028-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's final rule and its effective date of January 1, 2028."
+    },
+    {
+     "text": "Details in the two attachments to the Fed release",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the PDF attachments on the Fed press release page."
+    }
+   ],
+   "unknowns": [
+    "How large is the change the final rule makes to the requirement?",
+    "Which banks are covered by the requirement?",
+    "How much capital the banks hold today compared with the requirement?"
+   ],
+   "tags": [
+    "Fed",
+    "bank capital",
+    "regulation",
+    "large banks"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "La Fed mantiene hasta 2027 el requisito extra de capital de los mayores bancos en niveles de 2026",
+    "summary": "La Junta de la Reserva Federal dijo el lunes que el capital adicional que deben tener los bancos más grandes y complejos seguirá en los niveles de 2026 hasta el 31 de diciembre de 2027. Los cambios a este requisito se aprobaron a comienzos de este mes, pero empiezan a regir el 1 de enero de 2028. La Fed dice que así evita una volatilidad innecesaria en los requisitos de capital.",
+    "actors": [
+     {
+      "name": "Mayores bancos de Estados Unidos",
+      "reason": "Su requisito de capital adicional sigue en niveles de 2026 hasta que la norma revisada empiece el 1 de enero de 2028, lo que les da estabilidad mientras tanto."
+     },
+     {
+      "name": "Junta de la Reserva Federal",
+      "reason": "Dice que la medida evita una volatilidad innecesaria en los requisitos de capital durante el periodo previo a la nueva norma."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Entrada en vigor del requisito revisado para los mayores bancos",
+      "note": "Revisar la norma final de la Fed y su fecha de vigencia, el 1 de enero de 2028."
+     },
+     {
+      "text": "Detalles en los dos anexos del comunicado de la Fed",
+      "note": "Leer los PDF adjuntos en la página del comunicado."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan grande es el cambio que la norma final hace al requisito?",
+     "¿Qué bancos cubre el requisito?",
+     "¿Cuánto capital tienen hoy los bancos frente al requisito?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-eu-and-uk-delay-10-tariff-on-each-other-s-electr",
+   "title": "EU and UK delay 10% tariff on each other's electric vehicles until the end of 2028",
+   "category": "Regulation",
+   "region": "US / Global",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+   },
+   "summary": "The European Commission said on Monday it will delay until 31 December 2028 a 10% tariff on electric vehicles traded between the EU and the UK. The tariff was due to start on 1 January under the 2020 Brexit trade agreement. The UK car industry group SMMT said the tariff could have cost British carmakers €1.8bn. The European carmakers' association ACEA said it could have cost EU and British brands up to €3bn over two years.",
+   "actors": [
+    {
+     "name": "European and UK carmakers (Volkswagen, Renault, British brands)",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They avoid a 10% tariff on electric vehicles sold across the EU-UK border, which industry groups said could have cost them billions of euros."
+    },
+    {
+     "name": "Chinese carmakers such as BYD",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "European rivals keep a cost advantage in each other's markets, but the source says Chinese brands keep cutting prices and gaining ground in Europe."
+    },
+    {
+     "name": "European battery producers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "ACEA said the delay is essential for the young battery industry, which is still too small to replace Chinese suppliers."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether EU member states finalize a deal to include the UK in the 'Made in Europe' Industrial Accelerator Act",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check EU Council and Commission announcements and press coverage."
+    },
+    {
+     "text": "Whether carmakers manage the paperwork in the seven working days before 1 January",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check statements from SMMT and ACEA after the new year."
+    }
+   ],
+   "unknowns": [
+    "Will the tariff be delayed again after 2028?",
+    "How many EVs actually fail the 45% local-content rule?",
+    "Will the UK be fully included in the 'Made in Europe' rules?"
+   ],
+   "tags": [
+    "EV",
+    "tariffs",
+    "Brexit",
+    "EU",
+    "UK",
+    "carmakers"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "La UE y el Reino Unido aplazan hasta fines de 2028 el arancel de 10 % a sus vehículos eléctricos",
+    "summary": "La Comisión Europea dijo el lunes que aplazará hasta el 31 de diciembre de 2028 un arancel de 10 % a los vehículos eléctricos que se comercian entre la UE y el Reino Unido. El arancel debía empezar el 1 de enero según el acuerdo comercial del Brexit de 2020. El gremio británico SMMT dijo que habría podido costarle 1,8 mil millones de euros a los fabricantes británicos. La asociación europea ACEA dijo que podía costar hasta 3 mil millones de euros a marcas de la UE y británicas en dos años.",
+    "actors": [
+     {
+      "name": "Fabricantes europeos y británicos (Volkswagen, Renault, marcas británicas)",
+      "reason": "Evitan un arancel de 10 % sobre los eléctricos que venden al otro lado de la frontera, que según los gremios les habría costado miles de millones de euros."
+     },
+     {
+      "name": "Fabricantes chinos como BYD",
+      "reason": "Los rivales europeos conservan una ventaja de costos en los mercados del otro, pero la fuente dice que las marcas chinas siguen bajando precios y ganando terreno en Europa."
+     },
+     {
+      "name": "Productores europeos de baterías",
+      "reason": "ACEA dijo que el aplazamiento es esencial para la naciente industria de baterías, que aún es muy pequeña para reemplazar a los proveedores chinos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si los países de la UE cierran el acuerdo para incluir al Reino Unido en la ley «Made in Europe»",
+      "note": "Revisar anuncios del Consejo y la Comisión Europea y la prensa."
+     },
+     {
+      "text": "Si los fabricantes logran tener los trámites listos en los siete días hábiles antes del 1 de enero",
+      "note": "Revisar declaraciones de SMMT y ACEA después de año nuevo."
+     }
+    ],
+    "unknowns": [
+     "¿Se volverá a aplazar el arancel después de 2028?",
+     "¿Cuántos eléctricos no cumplen la regla de 45 % de contenido local?",
+     "¿Quedará el Reino Unido totalmente incluido en las reglas «Made in Europe»?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-19-",
+   "title": "Colombia's Congress passes fiscal rescue law: 19% VAT on Shein and Temu orders under US$200 from 2027",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-estos-son-los-principales-impuestos-que-tendran-los-colombianos-a-partir-de-508772"
+   },
+   "summary": "Portafolio reports that Congress approved the Fiscal and Tax Rescue Law, which still awaits the president's signature. It removes the VAT exemption for online purchases from abroad under US$200, so platforms such as Shein and Temu will charge the general 19% rate. Some cellphones and tablets priced up to 22 tax value units, about $1,22 million, will also pay 19%. Cloud, hosting and software services get a 5% rate.",
+   "actors": [
+    {
+     "name": "Shoppers on Shein and Temu",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Orders under US$200 will carry 19% VAT, charged by the platform at checkout."
+    },
+    {
+     "name": "Buyers of low-cost phones and tablets",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Devices that were excluded from VAT will pay 19%, which raises their sale price."
+    },
+    {
+     "name": "Cloud, hosting and software providers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They get a 5% rate, lower than the general 19%, but a rate now applies to the services."
+    },
+    {
+     "name": "Electric and hybrid car buyers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The law removes income tax benefits for light private electric and hybrid vehicles."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the president sign the law and in what final form?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Official Gazette and government announcements."
+    },
+    {
+     "text": "How will platforms apply the 19% VAT at checkout from 2027?",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review platform notices and DIAN rules."
+    }
+   ],
+   "unknowns": [
+    "When exactly will the president sign the law?",
+    "How much extra revenue is the law expected to raise?",
+    "What changes might the final text still have?"
+   ],
+   "tags": [
+    "tax reform",
+    "VAT",
+    "Shein",
+    "Temu",
+    "Colombia",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Removing VAT exclusions tends to raise the final price of phones, tablets and online orders.",
+      "why_es": "Quitar exclusiones de IVA suele subir el precio final de celulares, tabletas y compras en línea."
+     }
+    ]
+   },
+   "es": {
+    "title": "Congreso aprueba ley de rescate fiscal: IVA de 19 % a compras en Shein y Temu menores de US$200 desde 2027",
+    "summary": "Portafolio informa que el Congreso aprobó la Ley de Rescate Fiscal y Tributaria, que aún espera la sanción presidencial. La ley elimina la exención de IVA para compras en línea del exterior menores de US$200, así que plataformas como Shein y Temu cobrarán la tarifa general de 19 %. Algunos celulares y tabletas de hasta 22 unidades de valor tributario, unos $1,22 millones, también pagarán 19 %. Los servicios de nube, alojamiento y software tendrán una tarifa de 5 %.",
+    "actors": [
+     {
+      "name": "Compradores en Shein y Temu",
+      "reason": "Los pedidos menores de US$200 tendrán IVA de 19 %, que la plataforma cobra al pagar."
+     },
+     {
+      "name": "Compradores de celulares y tabletas baratos",
+      "reason": "Los equipos que estaban excluidos de IVA pagarán 19 %, lo que sube su precio de venta."
+     },
+     {
+      "name": "Proveedores de nube, alojamiento y software",
+      "reason": "Tienen una tarifa de 5 %, menor que la general de 19 %, pero ahora sí se les aplica un IVA."
+     },
+     {
+      "name": "Compradores de carros eléctricos e híbridos",
+      "reason": "La ley elimina los beneficios de renta para vehículos eléctricos e híbridos livianos de uso particular."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Sancionará el presidente la ley y con qué texto final?",
+      "note": "Revisar el Diario Oficial y los anuncios del Gobierno."
+     },
+     {
+      "text": "¿Cómo aplicarán las plataformas el IVA de 19 % al pagar desde 2027?",
+      "note": "Revisar avisos de las plataformas y reglas de la DIAN."
+     }
+    ],
+    "unknowns": [
+     "¿Cuándo sancionará exactamente la ley el presidente?",
+     "¿Cuánto recaudo adicional se espera de la ley?",
+     "¿Qué cambios podría tener todavía el texto final?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
+   "url": "https://www.larepublica.co/economia/con-el-nuevo-salario-minimo-la-vivienda-vis-sera-hasta-26-5-millones-mas-cara-4551799",
+   "errors": [
+    "title exceeds 110 characters"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 213,
+  "after_filter": 62,
+  "sample": [
+   "Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
+   "Tasas de interés en Colombia tendrían que volver a subir durante todo el 2027 si se cumple",
+   "Brutal job market hits Black women hardest as long-term unemployment soars",
+   "Se acaba la exclusión del IVA para pedidos de hasta 200 dólares en Temu y Shein: así aplic",
+   "Federal Reserve Board announces that its additional capital requirement for the largest an",
+   "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "Ley de rescate fiscal: estos son los principales impuestos que tendrán los colombianos a p",
+   "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder"
+  ],
+  "dropped": {
+   "seen": 9,
+   "skip": 6,
+   "no_topic": 126,
+   "duplicate": 2
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board announces that its additional capital requiremen"
+   ],
+   [
+    "A",
+    0,
+    "EU natural gas storage levels are the lowest since 2012"
+   ],
+   [
+    "B",
+    2,
+    "Tasas de interés en Colombia tendrían que volver a subir durante todo "
+   ]
+  ]
+ },
+ "this_run": [
+  "La República | Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
+  "Valora Analitik | Tasas de interés en Colombia tendrían que volver a subir durante todo el 2027 si se cumple",
+  "PBS NewsHour (economy) | Brutal job market hits Black women hardest as long-term unemployment soars",
+  "Semana (economía) | Se acaba la exclusión del IVA para pedidos de hasta 200 dólares en Temu y Shein: así aplic",
+  "Federal Reserve | Federal Reserve Board announces that its additional capital requirement for the largest an",
+  "The Guardian (US business) | EU and UK agree to suspend tariffs on each other’s EV exports",
+  "Portafolio | Ley de rescate fiscal: estos son los principales impuestos que tendrán los colombianos a p"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Salario mínimo para 2027 tendrá un incremento de 10,1% frente al valor vigente de 2026",
+   "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/salario-minimo-para-2027-tendra-un-incremento-de-10-1-frente-al-valor-vigente-de-2026-4551902",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "El 2026 cierra con alza de 10,1% en el salario, tasa al 12,5% del Banco de la República y tributaria aprobada",
+   "url": "https://www.portafolio.co/economia/gobierno/el-2026-cierra-con-alza-de-10-1-en-el-salario-tasa-al-12-5-del-banco-de-la-republica-y-tributaria-aprobada-508765",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "title": "Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
+   "url": "https://www.larepublica.co/economia/con-el-nuevo-salario-minimo-la-vivienda-vis-sera-hasta-26-5-millones-mas-cara-4551799",
+   "gate": "fail",
+   "errors": [
+    "title exceeds 110 characters"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-22-colombia-s-interest-rates-could-rise-again-in-20",
+   "title": "Colombia's interest rates could rise again in 2027 if inflation risks materialize, analysts say",
+   "url": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-tendrian-que-volver-a-subir-durante-todo-el-2027-si-se-cumplen-estos-riesgos/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The summary says rates are forecast to fall to 11 % 'by December of this year' (ES: 'al llegar a diciembre de este año'). The publication date is 2026-12-22, so 'this year' reads as December 2026, which is days away. The source context (rate cuts expected in 2027, inflation compared with December 2025) suggests the target is December 2027. The draft copies the source's ambiguity, so the figure has no clear date and is confusing.",
+     "The 11 % figure is given as 'interest rates' without saying it is the Banco de la República's benchmark (policy) rate. A reader without finance training cannot tell which rate is meant, and could confuse it with loan or CDT rates.",
+     "The English summary and actors use the abbreviation 'BanRep' without ever explaining that it is Colombia's central bank (Banco de la República). This is unexplained jargon for a non-specialist reader."
+    ],
+    "minor": [
+     "The title says rates 'could rise again'. The summary and the 'meaning' moves describe BanRep keeping rates high (dir 0), which matches the source body. The title follows the source headline, but the mismatch between title and summary may slightly mislead.",
+     "'Analysts say' in the title attributes the source headline's claim to analysts. The body attributes the risk scenarios to 'otros análisis locales' and 'recientes informes', which is close enough but loose.",
+     "The 'favorable' impact for minimum wage earners and the 'adverse' impact for households with loans are reasonable inferences, but the source does not state them. Real income gains for wage earners could also be eroded by the inflation the draft describes.",
+     "'Fiscal adjustment' appears in the actors and watch items without a plain-language explanation."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "The summary says the current forecast is for rates to fall to 11 % 'by December 2027'. The source says 'al llegar a diciembre de este año' (by December of this year), and elsewhere in the same text 'este año' clearly means 2026 ('a finales de este año y comienzos del próximo'). The year 2027 is not supported by the source and probably misdates the forecast. The Spanish version repeats the same error ('diciembre de 2027')."
+     ],
+     "minor": [
+      "The English summary uses 'BanRep' without first explaining that it is Colombia's central bank (Banco de la República), as the Spanish version does.",
+      "The title says rates 'could rise again', following the source headline, but the source body and the draft summary only describe BanRep keeping rates high and delaying cuts. The title could align better with the summary.",
+      "The 'favorable' impact for minimum wage earners is a reasonable inference, but the source does not discuss effects on workers' incomes.",
+      "'CDT' in the meaning section could be briefly explained as a fixed-term savings deposit."
+     ]
+    },
+    "numbers_missing": []
+   }
+  },
+  {
+   "id": "2026-12-21-37-6-of-unemployed-black-women-in-the-us-have-be",
+   "title": "37.6% of unemployed Black women in the US have been out of work 27 weeks or more, the highest among women",
+   "url": "https://www.pbs.org/newshour/economy/brutal-job-market-hits-black-women-hardest-as-long-term-unemployment-soars",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "English summary says the rate rose 'from 25.2% last November to 29.1% last month'. Use explicit dates (November 2025 to November 2026), as the Spanish version partly does ('noviembre del año pasado'), so readers don't take 'last November' and 'last month' as the same month.",
+     "Recent-graduate figures leave out their dates and the age range. Per the New York Fed, unemployment fell from 5.8% (September of the prior year) to 5.2%, and the share in jobs not requiring a degree rose to 42.5% in September from 41.9%, for grads aged 22 to 27.",
+     "The 61.9% labor force participation figure in the watch note applies to Black women aged 20 and over. Adding that would make the comparison precise.",
+     "Spanish summary says 'la economía perdió 6.000 empleos' without 'de EE. UU.', while the English says 'the US economy'. Context makes it clear."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "title": "Colombia's Congress ends VAT exemption on foreign orders under US$200, including Temu and Shein",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/se-acaba-la-exencion-para-pedidos-de-menos-de-200-dolares-en-temu-y-shein-asi-aplicara-el-nuevo-iva-de-la-ley-de-rescate/202602/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The source headline says orders 'de hasta 200 dólares' (up to US$200), but the body says 'menos de US$200' and 'no superaran los US$200'. The draft's 'under US$200' follows the body. Consider 'up to US$200' to match the legal wording of not exceeding US$200.",
+     "The source calls it an 'exclusión' from VAT. The English 'exemption' is a fair plain-language rendering, but in Colombian tax terms the two differ.",
+     "The summary could add that platforms only have to withhold VAT 12 months after DIAN issues its resolution, though they may do so voluntarily earlier. Until then VAT is charged at import. This helps readers see that from January 2027 buyers will most likely pay at import.",
+     "The Temu/Shein actor reason says platforms must register 'with DIAN'. The source specifies the RUT (Registro Único Tributario, Colombia's taxpayer registry), which DIAN runs. This is acceptable but could be more precise."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The watch item on the 0 % tariff has a due date of 2027-04-01 that the source does not support. The source says the government may remove the tariff 'within three months after the law enters into force' but never gives the law's entry-into-force date. January 1, 2027 is only the start date of the VAT measure. The law itself may take effect on promulgation, which would be earlier. Leave 'due' empty, or note that the date depends on when the law takes effect.",
+      "The DIAN actor's impact ('mixed') and its reason ('It gains revenue and control') are not supported by the source. The source says nothing about DIAN gaining revenue, since VAT revenue goes to the state, not the agency. The only DIAN role it describes is setting the procedure and publishing the list of authorized platforms."
+     ],
+     "minor": [
+      "The summary and the Temu/Shein actor say platforms 'must' register and withhold VAT, but leave out a key point from the source. That obligation only applies 12 months after DIAN issues its regulatory resolution, and platforms may withhold voluntarily before then. Until then, VAT is collected at import. Adding this would avoid suggesting that platforms withhold from January 2027.",
+      "The source uses 'exclusión' (a distinct concept in Colombian tax law), while the English version says 'exemption'. This is acceptable for a general reader but slightly imprecise.",
+      "'Postal traffic and urgent shipments' is a literal customs term that could be glossed, e.g. 'small parcels sent by mail or courier'.",
+      "The Temu/Shein actor could say 'register in the RUT (DIAN's tax registry)' to match the source more closely."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-22T11:34:05.354024+00:00"
+  },
+  {
+   "id": "2026-12-21-fed-keeps-extra-capital-requirement-for-largest-",
+   "title": "Fed keeps extra capital requirement for largest banks at 2026 levels through 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "The Federal Reserve Board is given impact 'favorable', but the source does not show the Fed itself gaining anything. The release only says the action 'will prevent unnecessary volatility in capital requirements', a stated purpose, not a benefit to the Fed. The Fed is the regulator acting here, not an affected party.",
+     "The largest banks are given impact 'mixed', but the reason gives only an upside (a stable requirement) and no downside. The source does not say whether keeping 2026 levels is higher or lower than the revised rule, and the draft lists that as an unknown itself. The impact should be supported by the source or described as unclear or neutral."
+    ],
+    "minor": [
+     "The title and summary use 'extra capital requirement' without a short plain-language note on what bank capital requirements are, such as money banks must keep to absorb losses. This would help a reader with no finance training.",
+     "The Spanish actor name 'Mayores bancos de Estados Unidos' drops 'and most complex' ('y complejos'). The Spanish summary keeps it."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-21-eu-and-uk-delay-10-tariff-on-each-other-s-electr",
+   "title": "EU and UK delay 10% tariff on each other's electric vehicles until the end of 2028",
+   "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "Out of scope: the story is about EU–UK trade. The source shows no concrete effect on prices, rates, the dollar, oil or stocks in the US or Colombia. The region label 'US / Global' does not fix this.",
+     "Misattribution in the battery-producers actor (EN and ES): the claim that the battery industry 'is still too small to replace Chinese suppliers' is The Guardian's own statement, not ACEA's. ACEA (Sigrid de Vries) only said the suspension was 'essential for the wellbeing' of the nascent battery industry.",
+     "Summary (EN and ES) calls it a 10% tariff on all EVs traded between the EU and the UK. The source says the tariff applies only to EVs that are not at least 45% made in the EU or UK (rules of origin). Leaving out this condition overstates the measure."
+    ],
+    "minor": [
+     "The source says this is the second delay (the first was a three-year suspension in 2024). Adding this would give useful context.",
+     "The 'Chinese carmakers' actor reason infers that European rivals 'keep a cost advantage'. This is reasonable but only implied by the source."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-19-",
+   "title": "Colombia's Congress passes fiscal rescue law: 19% VAT on Shein and Temu orders under US$200 from 2027",
+   "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-estos-son-los-principales-impuestos-que-tendran-los-colombianos-a-partir-de-508772",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 4,
+    "issues": [
+     "Actor 'Cloud, hosting and software providers' (EN and ES): the reason 'but a rate now applies to the services' / 'pero ahora sí se les aplica un IVA' implies these services were untaxed before. The source only says the law adds them to article 468-3 with a 5% rate. It never says how they were taxed before, so the claim that they are newly taxed, and the 'mixed' impact built on it, are unsupported. Based on the source, the 5% rate is lower than the general 19%.",
+     "English summary: 'about $1,22 million' is confusing. The title uses US$, so a reader cannot tell this is Colombian pesos, and the comma decimal is wrong in English. It also drops that the equivalence is for 2027. It should read something like 'about 1.22 million Colombian pesos in 2027'.",
+     "Summary (EN and ES): 'tax value units' / 'unidades de valor tributario' is jargon. It should say these are an official yearly unit used to set tax thresholds."
+    ],
+    "minor": [
+     "Watch item 'due: 2027-01-01': the source says the changes apply 'from 2027' and gives 1 January 2027 only for health contributions. It gives no exact start date for platform VAT collection, so the due date is an approximation."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-22T11:34:06.158191+00:00",
+  "stories": 40,
+  "with_analysis": 12,
+  "missing": [
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
+   "2026-12-09-cbs-news-says-the-fed-is-expected-to-raise-inter"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 10,
+   "review": 8
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 3,
+  "tokens": {
+   "draft": {
+    "in": 55383,
+    "out": 17500
+   },
+   "review": {
+    "in": 33303,
+    "out": 10771
+   }
+  },
+  "money": {
+   "run_usd": 0.6344,
+   "today_usd": 0.6344,
+   "allow_today_usd": 1.4339,
+   "run_limit_usd": 0.7169,
+   "month_usd": 7.7296,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "fix stopped: call or money budget reached (draft 10/30, review 8/30, US$0.63 of US$0.72 this run)"
+  ]
+ }
+}

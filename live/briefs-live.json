@@ -1,6 +1,124 @@
 {
  "briefs": [
   {
+   "id": "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "title": "Colombia's Congress ends VAT exemption on foreign orders under US$200, including Temu and Shein",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-21",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/se-acaba-la-exencion-para-pedidos-de-menos-de-200-dolares-en-temu-y-shein-asi-aplicara-el-nuevo-iva-de-la-ley-de-rescate/202602/"
+   },
+   "summary": "Colombia's Congress approved the Economic Rescue Law, backed by President Abelardo De La Espriella's government, according to Semana. It removes the exemption from the 19 % VAT (sales tax) for international purchases under US$200 that arrive by postal traffic and urgent shipments. The change starts on January 1, 2027. VAT can be withheld by the foreign platform at checkout or paid by the buyer at import, under a procedure the tax agency DIAN will set.",
+   "actors": [
+    {
+     "name": "Colombian online shoppers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Orders under US$200 from sites like Temu and Shein will carry the 19 % VAT from 2027."
+    },
+    {
+     "name": "Temu and Shein",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Foreign platforms must register with DIAN and withhold VAT, or buyers must pay it before delivery, which raises the final price."
+    },
+    {
+     "name": "DIAN",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must set the procedure for paying VAT and publish the list of authorized platforms."
+    }
+   ],
+   "watch": [
+    {
+     "text": "DIAN resolution setting how VAT is withheld and paid on these orders",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DIAN's website and the Official Gazette for the resolution."
+    },
+    {
+     "text": "Government decision on removing the 0 % tariff for shipments up to US$200 from countries without a trade agreement",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "The source gives three months from the law taking effect, and the date it takes effect is not stated; check for a decree."
+    },
+    {
+     "text": "Start of the VAT charge on these orders",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check platform prices and DIAN notices in January 2027."
+    }
+   ],
+   "unknowns": [
+    "How much will prices of these orders rise for buyers?",
+    "When will DIAN issue the rules for platforms?",
+    "Will the government drop the 0 % tariff on shipments from countries without a trade agreement?"
+   ],
+   "tags": [
+    "VAT",
+    "Temu",
+    "Shein",
+    "Economic Rescue Law",
+    "DIAN",
+    "e-commerce"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of online orders from abroad",
+      "es": "Precios de compras en línea al exterior",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If a 19 % tax is added, the final price of these orders tends to go up.",
+      "why_es": "Al sumarse un impuesto del 19 %, el precio final de estos pedidos suele subir."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Congreso de Colombia elimina la exclusión del IVA en pedidos del exterior de menos de US$200, como Temu y Shein",
+    "summary": "El Congreso aprobó la Ley de Rescate Económico, impulsada por el Gobierno del presidente Abelardo De La Espriella, según Semana. La ley elimina la exclusión del IVA del 19 % para compras internacionales de menos de US$200 que llegan por tráfico postal y envíos urgentes. El cambio empieza el 1 de enero de 2027. El IVA lo puede retener la plataforma extranjera al pagar o lo paga el comprador al importar, con el procedimiento que defina la Dian.",
+    "actors": [
+     {
+      "name": "Compradores colombianos en línea",
+      "reason": "Los pedidos de menos de US$200 en sitios como Temu y Shein pagarán 19 % de IVA desde 2027."
+     },
+     {
+      "name": "Temu y Shein",
+      "reason": "Las plataformas extranjeras deben inscribirse en la Dian y retener el IVA, o el comprador lo paga antes de la entrega, lo que sube el precio final."
+     },
+     {
+      "name": "Dian",
+      "reason": "Debe definir el procedimiento para pagar el IVA y publicar la lista de plataformas autorizadas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Resolución de la Dian sobre cómo se retiene y se paga el IVA en estos pedidos",
+      "note": "Revisar la página de la Dian y el Diario Oficial."
+     },
+     {
+      "text": "Decisión del Gobierno sobre quitar el arancel del 0 % a envíos de hasta US$200 de países sin tratado comercial",
+      "note": "La fuente da tres meses desde que la ley entre en vigencia, y no indica cuándo será; buscar un decreto."
+     },
+     {
+      "text": "Inicio del cobro del IVA en estos pedidos",
+      "note": "Revisar precios de las plataformas y avisos de la Dian en enero de 2027."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto subirá el precio de estos pedidos para los compradores?",
+     "¿Cuándo expedirá la Dian las reglas para las plataformas?",
+     "¿Quitará el Gobierno el arancel del 0 % a envíos de países sin tratado comercial?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
    "title": "Colombia's Congress passes fiscal rescue law without the wealth tax; it now awaits the president's signature",
    "category": "Regulation",
@@ -5043,131 +5161,9 @@
      "¿Mejorará la credibilidad fiscal lo suficiente para que bajen las tasas de los TES en el segundo semestre de 2027?"
     ]
    }
-  },
-  {
-   "id": "2026-12-09-the-fed-is-expected-to-raise-interest-rates-on-w",
-   "title": "The Fed is expected to raise interest rates on Wednesday to fight inflation",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-12-09",
-   "evidence": "B",
-   "source": {
-    "name": "NPR",
-    "url": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates"
-   },
-   "summary": "NPR reports that the Federal Reserve is expected to raise interest rates on Wednesday. The goal is to fight inflation, which is the rise in everyday prices. NPR says the move could make borrowing for a car more expensive. It could also make it costlier to carry a balance on a credit card. The report gives no figure for the size of the increase.",
-   "actors": [
-    {
-     "name": "People who borrow for a car",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "When the Fed raises its rate, car loans tend to cost more, as NPR notes."
-    },
-    {
-     "name": "Credit card holders with a balance",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Interest on unpaid card balances tends to rise after a Fed increase."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It is acting to bring inflation down, and the report does not say how well that will work."
-    }
-   ],
-   "watch": [
-    {
-     "text": "The Fed's announcement of its rate decision on Wednesday",
-     "due": "2026-12-09",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's official statement and whether the rate went up as expected."
-    },
-    {
-     "text": "Changes in car loan and credit card rates offered by lenders",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare advertised rates from banks and lenders before and after the decision."
-    }
-   ],
-   "unknowns": [
-    "How much will the Fed raise rates?",
-    "How soon will lenders pass the increase on to car loans and credit cards?",
-    "Will the increase be enough to slow inflation?"
-   ],
-   "tags": [
-    "Fed",
-    "interest rates",
-    "inflation",
-    "credit cards",
-    "car loans"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When the Fed raises its rate, banks tend to charge more on car loans and credit card balances.",
-      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por los créditos de carro y los saldos de tarjeta."
-     },
-     {
-      "en": "Prices at the store",
-      "es": "Precios en la tienda",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Higher rates tend to cool spending, which tends to slow the rise in prices over time.",
-      "why_es": "Tasas más altas suelen enfriar el gasto, y eso suele frenar el aumento de los precios con el tiempo."
-     },
-     {
-      "en": "What a savings account pays",
-      "es": "Lo que paga una cuenta de ahorros",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Banks tend to raise the interest they pay savers when the Fed's rate goes up.",
-      "why_es": "Los bancos suelen subir el interés que pagan a los ahorradores cuando sube la tasa de la Fed."
-     }
-    ]
-   },
-   "es": {
-    "title": "Se espera que la Fed suba las tasas de interés este miércoles para frenar la inflación",
-    "summary": "NPR informa que se espera que la Reserva Federal suba las tasas de interés el miércoles. El objetivo es frenar la inflación, es decir, el aumento de los precios del día a día. NPR dice que la medida podría encarecer los préstamos para comprar carro. También podría salir más caro mantener un saldo en la tarjeta de crédito. El reporte no da una cifra del tamaño del aumento.",
-    "actors": [
-     {
-      "name": "Personas que se endeudan para comprar carro",
-      "reason": "Cuando la Fed sube su tasa, los créditos de carro suelen costar más, como señala NPR."
-     },
-     {
-      "name": "Titulares de tarjetas de crédito con saldo",
-      "reason": "Los intereses sobre saldos sin pagar suelen subir después de un aumento de la Fed."
-     },
-     {
-      "name": "Reserva Federal (Fed)",
-      "reason": "Actúa para bajar la inflación, y el reporte no dice qué tan bien funcionará."
-     }
-    ],
-    "watch": [
-     {
-      "text": "El anuncio de la decisión de tasas de la Fed el miércoles",
-      "note": "Revisar el comunicado oficial de la Fed y si la tasa subió como se esperaba."
-     },
-     {
-      "text": "Cambios en las tasas de créditos de carro y tarjetas que ofrecen los prestamistas",
-      "note": "Comparar las tasas publicadas por bancos y prestamistas antes y después de la decisión."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto subirá la Fed las tasas?",
-     "¿Qué tan pronto trasladarán los prestamistas el aumento a los créditos de carro y las tarjetas?",
-     "¿Será suficiente el aumento para frenar la inflación?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-21T18:02:15.730178+00:00",
+ "updatedAt": "2026-12-22T11:34:06.987831+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5501,11 +5497,11 @@
   }
  },
  "track": {
-  "open": 5,
-  "closed": 7,
-  "held": 4,
+  "open": 4,
+  "closed": 8,
+  "held": 5,
   "expected": 64,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5583,6 +5579,17 @@
     "realized": 2.4,
     "held": true,
     "closedOn": "2026-12-17"
+   },
+   {
+    "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+    "event": "trm_down",
+    "asset": "colo",
+    "h": 5,
+    "dir": "up",
+    "share": 64,
+    "realized": 0.14,
+    "held": true,
+    "closedOn": "2026-12-18"
    }
   ]
  },

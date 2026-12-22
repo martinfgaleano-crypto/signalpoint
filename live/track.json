@@ -26,18 +26,6 @@
   },
   {
    "event": "trm_down",
-   "asset": "colo",
-   "h": 5,
-   "dir": "up",
-   "share": 64,
-   "base": 52,
-   "n": 101,
-   "level": "suggestive",
-   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
-   "date": "2026-12-12"
-  },
-  {
-   "event": "trm_down",
    "asset": "sp500",
    "h": 20,
    "dir": "up",
@@ -166,13 +154,28 @@
    "closedOn": "2026-12-17",
    "realized": 2.4,
    "held": true
+  },
+  {
+   "event": "trm_down",
+   "asset": "colo",
+   "h": 5,
+   "dir": "up",
+   "share": 64,
+   "base": 52,
+   "n": 101,
+   "level": "suggestive",
+   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+   "date": "2026-12-12",
+   "closedOn": "2026-12-18",
+   "realized": 0.14,
+   "held": true
   }
  ],
  "summary": {
-  "open": 5,
-  "closed": 7,
-  "held": 4,
+  "open": 4,
+  "closed": 8,
+  "held": 5,
   "expected": 64,
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
  }
 }
