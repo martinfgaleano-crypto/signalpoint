@@ -1,0 +1,872 @@
+{
+ "generatedAt": "2026-12-23T11:30:20.986831+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "1 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-23 11:20:00)",
+  "Portafolio": "10 (first date: 2026-12-22T21:59:47-05:00)",
+  "La República": "60 (first date: Wed, 23 Dec 2026 07:49:54 +0000)",
+  "Bloomberg Línea": "16 (first date: Wed, 23 Dec 2026 11:02:35 +0000)",
+  "Bloomberg Línea (economía)": "13 (first date: Wed, 23 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "18 (first date: Tue, 22 Dec 2026 20:29:53 +0000)",
+  "El Colombiano (negocios)": "36 (first date: Wed, 23 Dec 2026 02:04:33 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "1 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "2 (first date: Wed, 23 Dec 2026 05:07:39 GMT)",
+  "CNBC Finance": "4 (first date: Tue, 22 Dec 2026 05:53:00 GMT)",
+  "NPR Business": "6 (first date: Tue, 22 Dec 2026 17:05:39 -0500)",
+  "NPR Economy": "1 (first date: Tue, 22 Dec 2026 06:00:00 -0500)",
+  "PBS NewsHour (economy)": "4 (first date: Tue, 22 Dec 2026 13:24:35 -0500)",
+  "CBS MoneyWatch": "9 (first date: Wed, 23 Dec 2026 06:00:10 -0500)",
+  "The Guardian (US business)": "7 (first date: Tue, 22 Dec 2026 12:00:04 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "title": "Credicorp Capital: Colombia's debt would reach 72% of GDP in 2030 despite the rescue law",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-frenaria-la-deuda-de-colombia-llegaria-a-72-del-pib-en-2030-y-el-credito-seguiria-caro-en-2027/"
+   },
+   "summary": "Credicorp Capital estimates that Colombia's net government debt would rise from 60.7% of GDP in 2026 to about 72% in 2030, above the 71% limit set by the fiscal rule. Its chief economist, Daniel Velandia, says the Economic Rescue Law approved by Congress on December 21 is unlikely to close the gap. BanRep raised its interest rate to 12.5% on December 18 in a split decision, and Bancolombia says the average rate paid by households and businesses is 20.6%. Credicorp expects household spending growth to slow from 2.4% in 2026 to 1.8% in 2027.",
+   "actors": [
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Credicorp says debt would keep rising past the fiscal rule limit, so more cuts or measures may be needed."
+    },
+    {
+     "name": "Households and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Loan rates averaged 20.6% according to Bancolombia, and Credicorp expects weaker spending in 2027."
+    },
+    {
+     "name": "Investors in Colombian assets",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Velandia says markets received the reform well, but debt would still keep rising."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Credicorp expects the first rate cut in June 2027, but says rates could stay higher."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether President De la Espriella signs the Rescue Law",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements and press reports on the law's approval."
+    },
+    {
+     "text": "What BanRep will decide at its next meetings on the interest rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare BanRep decisions with the forecasts of Credicorp, BBVA Research and Bancolombia."
+    },
+    {
+     "text": "Whether inflation peaks between 7.5% and 7.8% in March or April",
+     "due": "2027-04-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE monthly inflation reports."
+    }
+   ],
+   "unknowns": [
+    "How large the state spending cuts under the powers given by Congress will be.",
+    "Whether an agreement with the International Monetary Fund will be reached.",
+    "Whether further fiscal measures will be needed after 2027."
+   ],
+   "tags": [
+    "Colombia",
+    "public debt",
+    "fiscal rule",
+    "interest rates",
+    "Credicorp",
+    "consumption"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When the central bank keeps its rate high, loans tend to stay expensive.",
+      "why_es": "Cuando el Banco de la República mantiene su tasa alta, los créditos suelen seguir caros."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Weaker spending and public sector cuts tend to reduce hiring.",
+      "why_es": "Un menor consumo y los recortes en el sector público suelen reducir la contratación."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "High central bank rates tend to keep what savings certificates pay high.",
+      "why_es": "Las tasas altas del banco central suelen mantener alto lo que pagan los CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "Credicorp: la deuda de Colombia llegaría a 72 % del PIB en 2030 pese a la Ley de Rescate",
+    "summary": "Credicorp Capital estima que la deuda neta del Gobierno de Colombia pasaría de 60,7 % del PIB en 2026 a cerca de 72 % en 2030, por encima del límite de 71 % de la regla fiscal. Su economista jefe, Daniel Velandia, dice que la Ley de Rescate Económico, aprobada por el Congreso el 21 de diciembre, difícilmente cerrará la brecha. El Banco de la República subió su tasa a 12,5 % el 18 de diciembre, en una decisión dividida, y según Bancolombia la tasa promedio que pagan hogares y empresas es 20,6 %. Credicorp espera que el crecimiento del consumo de los hogares baje de 2,4 % en 2026 a 1,8 % en 2027.",
+    "actors": [
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Credicorp dice que la deuda seguiría subiendo por encima del límite de la regla fiscal, así que podrían hacer falta más medidas."
+     },
+     {
+      "name": "Hogares y deudores",
+      "reason": "Según Bancolombia la tasa de los préstamos promedia 20,6 %, y Credicorp espera menor consumo en 2027."
+     },
+     {
+      "name": "Inversionistas en activos colombianos",
+      "reason": "Velandia dice que los mercados recibieron bien la reforma, pero la deuda seguiría subiendo."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Credicorp espera el primer recorte en junio de 2027, pero advierte que la tasa podría quedar más alta."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el presidente De la Espriella sanciona la Ley de Rescate",
+      "note": "Revisar anuncios oficiales y reportes de prensa sobre la sanción."
+     },
+     {
+      "text": "Qué decidirá el Banco de la República sobre su tasa en las próximas reuniones",
+      "note": "Comparar sus decisiones con las proyecciones de Credicorp, BBVA Research y Bancolombia."
+     },
+     {
+      "text": "Si la inflación llega a su pico, entre 7,5 % y 7,8 %, en marzo o abril",
+      "note": "Revisar los informes mensuales de inflación del DANE."
+     }
+    ],
+    "unknowns": [
+     "De cuánto serán los recortes de gasto del Estado con las facultades dadas por el Congreso.",
+     "Si habrá un acuerdo con el Fondo Monetario Internacional.",
+     "Si harán falta más medidas fiscales después de 2027."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "title": "The dollar closed at 3,473.33 pesos on Dec. 22; Moody's forecast was the closest",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-22",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/moody-s-fue-la-entidad-que-mas-se-acerco-al-precio-actual-del-dolar-para-final-de-ano-4552819"
+   },
+   "summary": "The dollar ended Dec. 22 at 3,473.33 pesos after a rebound, 67.5 pesos above that day's official rate (TRM) of 3,405.82 pesos. La República compared that close with 17 year-end forecasts in the Citi analyst survey from November. Moody's was closest at 3,450 pesos, 23.33 pesos below the close. Banco Agrario and Colfondos forecast 3,500 pesos, and Corficolombiana was farthest at 3,251 pesos. Corficolombiana's analyst linked the rise to global risks around artificial intelligence and to Fed interest rates.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A dollar near 3,473 pesos makes imports and payments abroad cost more in pesos."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Banks and firms whose forecasts were low, such as Corficolombiana and Davivienda Group",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Their November forecasts of 3,251 and 3,276 pesos ended far below the actual close, but the source reports no consequence for them."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where will the dollar close on the last trading days of 2026?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily official rate (TRM) and closing price reported for late December."
+    },
+    {
+     "text": "Will the Economic Rescue Law lead the dollar lower, as Banco de Occidente's economist suggested?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the dollar's price in the following sessions with the 3,473.33 pesos close."
+    }
+   ],
+   "unknowns": [
+    "Will the rebound hold or fade in the last days of the year?",
+    "How much did global factors versus local fiscal uncertainty drive the rise?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "forecasts",
+    "Moody's",
+    "Citi survey",
+    "peso"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "The dollar rose in this session, which hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "El dólar subió en esta sesión, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A more expensive dollar tends to raise the peso cost of imported goods.",
+      "why_es": "Un dólar más caro suele subir el costo en pesos de los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar cerró en 3.473,33 pesos el 22 de diciembre; el pronóstico de Moody's fue el más cercano",
+    "summary": "El dólar terminó el 22 de diciembre en 3.473,33 pesos tras un rebote, 67,5 pesos por encima de la TRM de ese día, de 3.405,82 pesos. La República comparó ese cierre con 17 pronósticos de fin de año de la encuesta de analistas de Citi de noviembre. Moody's fue la más cercana con 3.450 pesos, 23,33 pesos por debajo del cierre. Banco Agrario y Colfondos pronosticaron 3.500 pesos, y Corficolombiana fue la más lejana con 3.251 pesos. El analista de Corficolombiana atribuyó el alza a riesgos globales por la inteligencia artificial y a las tasas de la Fed.",
+    "actors": [
+     {
+      "name": "Importadores y personas que pagan en dólares en Colombia",
+      "reason": "Un dólar cerca de 3.473 pesos encarece las importaciones y los pagos en el exterior."
+     },
+     {
+      "name": "Exportadores y personas que reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Bancos y firmas con pronósticos bajos, como Corficolombiana y Davivienda Group",
+      "reason": "Sus pronósticos de noviembre, de 3.251 y 3.276 pesos, quedaron muy por debajo del cierre real, pero la fuente no reporta consecuencias para ellas."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Dónde cerrará el dólar en los últimos días de negociación de 2026?",
+      "note": "Revisar la TRM diaria y el precio de cierre reportados a fines de diciembre."
+     },
+     {
+      "text": "¿Llevará la Ley de Rescate Económico a un dólar más bajo, como sugirió el economista del Banco de Occidente?",
+      "note": "Comparar el precio del dólar en las siguientes sesiones con el cierre de 3.473,33 pesos."
+     }
+    ],
+    "unknowns": [
+     "¿Se sostendrá el rebote o se desinflará en los últimos días del año?",
+     "¿Cuánto pesaron los factores globales frente a la incertidumbre fiscal local en el alza?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "title": "Colombian analysts expect 2027 growth of 1.6% to 2.5% and inflation still above target",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-22",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/proyecciones-2027-analistas-preven-un-crecimiento-inferior-al-2-5-reduccion-de-tasas-de-interes-y-de-inflacion-508827"
+   },
+   "summary": "Portafolio reports that Colombian research centers expect the economy to grow between 1.6% and 2.5% in 2027. In Fedesarrollo's November financial opinion survey, analysts expect GDP growth of 2.2% and inflation of 5.43% in November 2027, above the BanRep target range of 2% to 4%. Bancolombia and ANIF expect inflation to end 2027 at 5.5%, and Bancolombia sees a peak of 7.5% in May. Analysts expect BanRep to start cutting its interest rate in the second half of the year.",
+   "actors": [
+    {
+     "name": "Households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation is expected to stay above the 2% to 4% target and consumption is expected to slow, which limits purchasing power."
+    },
+    {
+     "name": "Businesses and investment",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Banco de Occidente sees more business investment, while others expect fiscal adjustment and high rates to limit recovery."
+    },
+    {
+     "name": "Central government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "ANIF expects the fiscal adjustment to cut public spending growth from 8.1% in 2026 to 1.7% in 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombian inflation in the first months of 2027, with Bancolombia seeing a peak of 7.5% in May",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check monthly DANE inflation data."
+    },
+    {
+     "text": "When BanRep starts lowering its interest rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep policy meeting decisions in 2027."
+    },
+    {
+     "text": "Strength and length of El Niño and its effect on food and energy prices",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE food and energy price components."
+    }
+   ],
+   "unknowns": [
+    "How fast inflation falls in the second half of 2027.",
+    "How deep the public spending cut will be under the new government.",
+    "When BanRep's first rate cut will come."
+   ],
+   "tags": [
+    "Colombia",
+    "2027 forecasts",
+    "GDP",
+    "inflation",
+    "BanRep",
+    "Fedesarrollo"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If it happens, slower inflation tends to ease the pressure on household budgets.",
+      "why_es": "Si pasa, una inflación más baja suele aliviar la presión sobre el presupuesto del hogar."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If it happens, BanRep rate cuts tend to bring borrowing costs down.",
+      "why_es": "Si pasa, los recortes de tasa del BanRep suelen bajar el costo de los créditos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, lower central bank rates tend to reduce what a CDT pays.",
+      "why_es": "Si pasa, tasas más bajas del banco central suelen reducir lo que paga un CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "Analistas esperan que Colombia crezca entre 1,6 % y 2,5 % en 2027, con inflación aún sobre la meta",
+    "summary": "Portafolio reporta que centros de estudios colombianos esperan un crecimiento de la economía entre 1,6 % y 2,5 % en 2027. En la encuesta de opinión financiera de Fedesarrollo de noviembre, los analistas esperan un PIB de 2,2 % y una inflación de 5,43 % en noviembre de 2027, por encima del rango meta del BanRep de 2 % a 4 %. Bancolombia y Anif prevén que la inflación cierre 2027 en 5,5 %, y Bancolombia ve un máximo de 7,5 % en mayo. Los analistas esperan que el BanRep empiece a bajar su tasa en el segundo semestre.",
+    "actors": [
+     {
+      "name": "Hogares",
+      "reason": "Se espera que la inflación siga sobre la meta de 2 % a 4 % y que el consumo se frene, lo que limita el poder de compra."
+     },
+     {
+      "name": "Empresas e inversión",
+      "reason": "El Banco de Occidente ve más inversión empresarial, mientras otros esperan que el ajuste fiscal y las tasas altas frenen la recuperación."
+     },
+     {
+      "name": "Gobierno central",
+      "reason": "Anif espera que el ajuste fiscal reduzca el crecimiento del gasto público de 8,1 % en 2026 a 1,7 % en 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La inflación en Colombia en los primeros meses de 2027, con un máximo de 7,5 % en mayo según Bancolombia",
+      "note": "Revisar los datos mensuales de inflación del DANE."
+     },
+     {
+      "text": "Cuándo empieza el BanRep a bajar su tasa de interés",
+      "note": "Revisar las decisiones de las reuniones de política del BanRep en 2027."
+     },
+     {
+      "text": "La fuerza y la duración de El Niño y su efecto en los precios de alimentos y energía",
+      "note": "Revisar los componentes de alimentos y energía del IPC del DANE."
+     }
+    ],
+    "unknowns": [
+     "Qué tan rápido bajará la inflación en el segundo semestre de 2027.",
+     "Qué tan profundo será el recorte del gasto público con el nuevo Gobierno.",
+     "Cuándo será el primer recorte de tasa del BanRep."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "title": "BanRep co-director Villamizar worries Colombia is getting used to missing the 3% inflation target",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-22",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/codirector-villamizar-me-preocupa-que-nos-acostumbremos-a-incumplir-la-meta-de-inflacion/"
+   },
+   "summary": "BanRep co-director Mauricio Villamizar told Bloomberg Línea that he worries inflation expectations may settle away from the 3 % target. Annual inflation reached 6.62 % in November, and analysts' forecasts for the end of 2027 rose from 5.2 % to 5.3 % between October and December. After the board raised the policy rate to 12.50 % in December, he said the level is restrictive enough to bring inflation to 3 % in 2028 if no new shocks appear. He said high rates may last longer if the tax reform falls short. He will watch indexation, meaning prices that get built into contracts: a supply shock that lasts a few weeks can end up in contracts that last a whole year. He will also watch El Niño.",
+   "actors": [
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Villamizar said policy may need to stay restrictive longer, which keeps loan rates high."
+    },
+    {
+     "name": "Companies signing multi-year contracts",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "He said they need a credible inflation reference, and returning to the target could cost activity and jobs if the 3 % stops serving as one."
+    },
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The 10.1 % raise helps formal workers, but he estimated about 40 basis points, or 0.4 percentage points, of added inflation pressure in 2027."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its credibility depends on bringing inflation back to the 3 % target."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether food and energy price rises spread to other prices in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE monthly inflation reports."
+    },
+    {
+     "text": "How severe El Niño is and its effect on electricity costs",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow electricity price news and DANE data."
+    },
+    {
+     "text": "What will BanRep decide on its next rate meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep decision statement."
+    }
+   ],
+   "unknowns": [
+    "How long will rates stay at 12.50 %?",
+    "Will the tax reform raise enough to stabilize debt?",
+    "Will analysts' inflation forecasts keep rising?"
+   ],
+   "tags": [
+    "BanRep",
+    "inflation",
+    "Villamizar",
+    "interest rates",
+    "minimum wage",
+    "El Niño"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When a central bank keeps its rate high to fight inflation, loan rates tend to stay high.",
+      "why_es": "Cuando el banco central mantiene su tasa alta para frenar la inflación, las tasas de los préstamos suelen seguir altas."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "A high policy rate tends to keep what savings certificates pay high.",
+      "why_es": "Una tasa de referencia alta suele mantener alto lo que pagan los CDT."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, expectations settling above the target tend to keep price rises faster.",
+      "why_es": "Si pasa, que las expectativas se queden por encima de la meta suele mantener más rápido el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Villamizar, codirector del Banco de la República, teme que Colombia se acostumbre a incumplir la meta de inflación de 3 %",
+    "summary": "El codirector del Banco de la República, Mauricio Villamizar, dijo a Bloomberg Línea que le preocupa que las expectativas de inflación se estabilicen lejos de la meta de 3 %. La inflación anual llegó a 6,62 % en noviembre, y entre octubre y diciembre los analistas subieron su proyección para el cierre de 2027 de 5,2 % a 5,3 %. Tras el alza de la tasa a 12,50 % en diciembre, dijo que ese nivel basta para llevar la inflación a 3 % en 2028 si no hay nuevos choques. Advirtió que las tasas altas podrían durar más si la reforma tributaria se queda corta. Vigilará la indexación, es decir, que los precios queden incorporados en los contratos: un choque de oferta que dura unas semanas puede quedar en contratos que duran todo un año. También vigilará El Niño.",
+    "actors": [
+     {
+      "name": "Hogares con créditos",
+      "reason": "Villamizar dijo que la política podría seguir restrictiva por más tiempo, lo que mantiene altas las tasas de los créditos."
+     },
+     {
+      "name": "Empresas con contratos a varios años",
+      "reason": "Según él, necesitan una referencia creíble de inflación, y volver a la meta podría costar actividad y empleo si el 3 % deja de servir."
+     },
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "El alza de 10,1 % los beneficia si tienen empleo formal, pero estimó unos 40 puntos básicos, es decir 0,4 puntos porcentuales, de presión inflacionaria en 2027."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su credibilidad depende de llevar la inflación de vuelta a la meta de 3 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las alzas de alimentos y energía se extienden a otros precios a comienzos de 2027",
+      "note": "Revisar los reportes mensuales de inflación del DANE."
+     },
+     {
+      "text": "Qué tan fuerte es El Niño y su efecto en el costo de la electricidad",
+      "note": "Seguir noticias de precios de energía y datos del DANE."
+     },
+     {
+      "text": "Qué decidirá el Banco de la República en su próxima reunión de tasas",
+      "note": "Revisar el comunicado de decisión del Banco."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto tiempo seguirá la tasa en 12,50 %?",
+     "¿Recaudará la reforma tributaria lo suficiente para estabilizar la deuda?",
+     "¿Seguirán subiendo las proyecciones de inflación de los analistas?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 242,
+  "after_filter": 80,
+  "sample": [
+   "Ley de Rescate no frenaría la deuda de Colombia: llegaría a 72% del PIB en 2030 y el crédi",
+   "Moody’s fue la entidad que más se acercó al precio actual del dólar para final de año",
+   "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de",
+   "Codirector Villamizar: “Me preocupa que nos acostumbremos a incumplir la meta de inflación",
+   "Japan’s megabanks are betting billions on India’s credit boom",
+   "Producer Price Index: November 2026 (BLS data)",
+   "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "Gold poised for worst year since 2013 and first annual fall in four years"
+  ],
+  "dropped": {
+   "seen": 13,
+   "skip": 8,
+   "no_topic": 124,
+   "duplicate": 5
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board announces that its additional capital requiremen"
+   ],
+   [
+    "A",
+    0,
+    "EU natural gas storage levels are the lowest since 2012"
+   ],
+   [
+    "B",
+    2,
+    "Premercado | Petróleo se desploma más del 3 % tras afirmar Trump que n"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea (economía) | Ley de Rescate no frenaría la deuda de Colombia: llegaría a 72% del PIB en 2030 y el crédi",
+  "La República | Moody’s fue la entidad que más se acercó al precio actual del dólar para final de año",
+  "Portafolio | Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de",
+  "Valora Analitik | Codirector Villamizar: “Me preocupa que nos acostumbremos a incumplir la meta de inflación"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Gestoras de activos que manejan montos iguales o superiores al PIB de una potencia mundial",
+   "url": "https://www.larepublica.co/especiales/mis-documentos-2026/gestoras-de-activos-que-manejan-montos-iguales-o-superiores-al-pib-de-una-potencia-mundial-4553038",
+   "duplicate_of": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-frenaria-la-deuda-de-colombia-llegaria-a-72-del-pib-en-2030-y-el-credito-seguiria-caro-en-2027/",
+   "why": "same indicator and period (gdp same day)"
+  },
+  {
+   "title": "Desde esta fecha se empiezan a pagar salarios y mesadas de pensionados en Colombia con nuevo aumento del 10,1 %",
+   "url": "https://www.valoraanalitik.com/desde-esta-fecha-se-empiezan-a-pagar-salarios-y-mesadas-de-pensionados-en-colombia-con-nuevo-aumento-del-101/",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Economía de Antioquia habría crecido 2,5% en 2026 y apunta a superar el 3% en 2027",
+   "url": "https://www.elcolombiano.com/negocios/cuanto-crecio-economia-antioquia-2026-proyeccion-crecimiento-2027-NF45159026",
+   "duplicate_of": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Economía de Antioquia crecería cerca de 2,5 % en 2026, estima la Cámara de Comercio de Medellín; revela perspectivas 2027",
+   "url": "https://www.valoraanalitik.com/economia-de-antioquia-creceria-cerca-de-25-en-2026-estima-la-camara-de-comercio-de-medellin-revela-perspectivas-2027/",
+   "duplicate_of": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Gobierno anuncia piloto para sembrar 20.000 hectáreas de arroz en La Mojana y condonará deudas",
+   "url": "https://www.valoraanalitik.com/gobierno-anuncia-piloto-para-sembrar-20-000-hectareas-de-arroz-en-la-mojana-y-condonara-deudas/",
+   "duplicate_of": "Banco de la República emitirá nueva moneda de $20.000 en homenaje al voto femenino",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "title": "Credicorp Capital: Colombia's debt would reach 72% of GDP in 2030 despite the rescue law",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-frenaria-la-deuda-de-colombia-llegaria-a-72-del-pib-en-2030-y-el-credito-seguiria-caro-en-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English summary uses the abbreviation 'BanRep' without saying it is Colombia's central bank (Banco de la República). The Spanish version uses the full name, so consider 'Colombia's central bank (BanRep)'.",
+     "The English reason for the government says 'more cuts or measures', while the Spanish says only 'más medidas'. The source speaks of 'medidas adicionales', so the Spanish wording is closer to the source.",
+     "The inflation watch item has a due date of 2027-04-30. DANE publishes April inflation in early May, so an April peak could not be confirmed by that date. A date in mid-May 2027 would fit better.",
+     "The source attributes the outlook of a possibly higher rate ('podría ser más alta') to Credicorp's 10.5% year-end 2027 forecast. The BanRep actor reason is accurate but could name that figure for clarity."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 5,
+     "issues": [],
+     "minor": [
+      "The watch item on the inflation peak has due 2027-04-30, but DANE publishes April inflation in early May, so a later due date would let the item be checked.",
+      "'Fiscal rule' is not explained. The 71% limit gives enough context, but a few words such as 'the legal cap on government debt' would help a reader with no finance training.",
+      "The English government actor reason says 'more cuts or measures' while the Spanish says only 'más medidas'. This is a small wording difference."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "publishedAt": "2026-12-23T11:33:04.588530+00:00"
+  },
+  {
+   "id": "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "title": "The dollar closed at 3,473.33 pesos on Dec. 22; Moody's forecast was the closest",
+   "url": "https://www.larepublica.co/finanzas/moody-s-fue-la-entidad-que-mas-se-acerco-al-precio-actual-del-dolar-para-final-de-ano-4552819",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "'Fed' is not explained in either summary; a short gloss such as 'the US Federal Reserve (Fed), the US central bank' would help readers with no finance training.",
+     "The category 'Macro data' fits loosely; this is a daily market close and a forecast ranking, so a markets or currency category would fit better.",
+     "The eventDate of 2026-12-22 (the close) is valid, but the publication date is 2026-12-23."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "Actor 'Banks and firms whose forecasts were low, such as Corficolombiana and Davivienda Group' is marked 'adverse', but the source shows no effect on these firms. It only ranks how accurate their November forecasts were. A missed forecast is not an impact on the firm supported by the source (no losses, reputational or financial consequences are mentioned)."
+     ],
+     "minor": [
+      "Category 'Macro data' could arguably be 'Markets/Currency' since the story is a forecast-accuracy ranking for the exchange rate.",
+      "The title 'Moody's forecast was the closest' does not say 'closest to what' (year-end dollar forecasts in Citi's November survey). The summary clarifies it."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-23T11:33:04.601661+00:00"
+  },
+  {
+   "id": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "title": "Colombian analysts expect 2027 growth of 1.6% to 2.5% and inflation still above target",
+   "url": "https://www.portafolio.co/economia/proyecciones-2027-analistas-preven-un-crecimiento-inferior-al-2-5-reduccion-de-tasas-de-interes-y-de-inflacion-508827",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "'BanRep' is never spelled out as Colombia's central bank (Banco de la República). Most young Colombians know it, but a short gloss would help.",
+     "The summary credits the 1.6%-2.5% range to 'research centers', but the source's forecasters also include banks (Bancolombia, Banco de Occidente, Corficolombiana). 'Analysts' or 'research centers and banks' would be more precise.",
+     "The English watch note says 'DANE food and energy price components' while the Spanish says 'componentes ... del IPC del DANE'. They mean the same thing, but the English could name the CPI to match.",
+     "The 'adverse' tag for the central government reflects ANIF's forecast cut in spending growth. It could be framed more neutrally as a forced fiscal adjustment."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-23T11:33:04.612781+00:00"
+  },
+  {
+   "id": "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "title": "BanRep co-director Villamizar worries Colombia is getting used to missing the 3% inflation target",
+   "url": "https://www.valoraanalitik.com/codirector-villamizar-me-preocupa-que-nos-acostumbremos-a-incumplir-la-meta-de-inflacion/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The summary uses 'policy rate', 'restrictive' and 'supply shock' without a plain-language gloss. A short explanation, such as 'the central bank's benchmark interest rate' or 'a sudden jump in costs, like a bad harvest', would help readers new to finance.",
+     "The 'How fast prices rise' move uses dir 1 (up), but the source points to inflation staying above target rather than speeding up. dir 0 or an explicit 'stays high' wording would fit the text more closely.",
+     "The source says the 10.1% minimum wage rise is 11.1% once the transport allowance is included. Adding this would give fuller context.",
+     "The source also cites the partial reversal of the peso's appreciation as a lost help against inflation. This could be mentioned briefly for Colombian readers."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "The summary uses 'price indexation' (ES: 'indexación de precios') without explaining it. A reader with no finance training will not know it means automatically adjusting prices, contracts or wages to past inflation. The source's own explanation could be added: a supply shock that lasts a few weeks can get built into contracts that last a whole year."
+     ],
+     "minor": [
+      "Watch item 3 (EN) reads 'decide on its next rate meeting'; 'decide at its next rate meeting' would be clearer.",
+      "The 0.4 percentage point minimum-wage effect is described in the source as 'ilustrativo' (an illustrative estimate). The actor reason could note this.",
+      "The summary could explain 'restrictive' (rates high enough to slow spending and inflation) for lay readers."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "publishedAt": "2026-12-23T11:33:04.624007+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-23T11:33:05.677552+00:00",
+  "stories": 40,
+  "with_analysis": 7,
+  "missing": [
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli",
+   "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
+   "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 7,
+   "review": 7
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 3,
+  "tokens": {
+   "draft": {
+    "in": 46461,
+    "out": 14888
+   },
+   "review": {
+    "in": 39592,
+    "out": 7487
+   }
+  },
+  "money": {
+   "run_usd": 0.5499,
+   "today_usd": 0.5499,
+   "allow_today_usd": 1.5062,
+   "run_limit_usd": 0.7531,
+   "month_usd": 8.5001,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}
