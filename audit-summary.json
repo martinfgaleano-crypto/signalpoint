@@ -1213,8 +1213,11 @@
   "2026-12-23": {
    "insight_checks": [],
    "insight_status": {
-    "with_analysis": 7,
+    "with_analysis": 4,
     "missing": [
+     "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+     "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+     "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
      "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
      "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
      "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
@@ -1251,15 +1254,15 @@
     ],
     "removed": []
    },
-   "drafted": 4,
-   "rejected_by_gate": 0,
-   "held_by_review": 0,
-   "published": 4,
+   "drafted": 9,
+   "rejected_by_gate": 1,
+   "held_by_review": 2,
+   "published": 7,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 3,
+   "fixed_then_published": 4,
    "last_run": {
     "calls": {
-     "draft": 7,
+     "draft": 8,
      "review": 7
     },
     "limits": {
@@ -1268,28 +1271,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 3,
+    "fixes": 2,
     "tokens": {
      "draft": {
-      "in": 46461,
-      "out": 14888
+      "in": 42387,
+      "out": 14241
      },
      "review": {
-      "in": 39592,
-      "out": 7487
+      "in": 30521,
+      "out": 8368
      }
     },
     "money": {
-     "run_usd": 0.5499,
-     "today_usd": 0.5499,
+     "run_usd": 0.5166,
+     "today_usd": 1.0665,
      "allow_today_usd": 1.5062,
-     "run_limit_usd": 0.7531,
-     "month_usd": 8.5001,
+     "run_limit_usd": 1.5062,
+     "month_usd": 9.0167,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 1
+   "short_of_min": 0
   }
  }
 }

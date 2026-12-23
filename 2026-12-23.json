@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-23T11:30:20.986831+00:00",
+ "generatedAt": "2026-12-23T17:08:08.820673+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "1 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
   "US Energy Information Administration": "1 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-23 11:20:00)",
-  "Portafolio": "10 (first date: 2026-12-22T21:59:47-05:00)",
-  "La República": "60 (first date: Wed, 23 Dec 2026 07:49:54 +0000)",
-  "Bloomberg Línea": "16 (first date: Wed, 23 Dec 2026 11:02:35 +0000)",
-  "Bloomberg Línea (economía)": "13 (first date: Wed, 23 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "18 (first date: Tue, 22 Dec 2026 20:29:53 +0000)",
-  "El Colombiano (negocios)": "36 (first date: Wed, 23 Dec 2026 02:04:33 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-23 16:30:00)",
+  "Portafolio": "10 (first date: 2026-12-23T11:27:02-05:00)",
+  "La República": "60 (first date: Wed, 23 Dec 2026 16:49:34 +0000)",
+  "Bloomberg Línea": "21 (first date: Wed, 23 Dec 2026 16:36:17 +0000)",
+  "Bloomberg Línea (economía)": "15 (first date: Wed, 23 Dec 2026 16:21:44 +0000)",
+  "Semana (economía)": "18 (first date: Wed, 23 Dec 2026 16:41:21 +0000)",
+  "El Colombiano (negocios)": "33 (first date: Wed, 23 Dec 2026 15:40:10 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "0 (first date: Fri, 18 Dec 2026 08:30:00 EST)",
+  "US Bureau of Economic Analysis": "2 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "1 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
-  "US Census Bureau (economic indicators)": "0 (first date: Thu, 17 Dec 2026 08:30:00 -0500)",
-  "CNBC Economy": "2 (first date: Wed, 23 Dec 2026 05:07:39 GMT)",
-  "CNBC Finance": "4 (first date: Tue, 22 Dec 2026 05:53:00 GMT)",
-  "NPR Business": "6 (first date: Tue, 22 Dec 2026 17:05:39 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "3 (first date: Wed, 23 Dec 2026 15:16:06 GMT)",
+  "CNBC Finance": "6 (first date: Tue, 22 Dec 2026 05:53:00 GMT)",
+  "NPR Business": "5 (first date: Tue, 22 Dec 2026 17:05:39 -0500)",
   "NPR Economy": "1 (first date: Tue, 22 Dec 2026 06:00:00 -0500)",
-  "PBS NewsHour (economy)": "4 (first date: Tue, 22 Dec 2026 13:24:35 -0500)",
-  "CBS MoneyWatch": "9 (first date: Wed, 23 Dec 2026 06:00:10 -0500)",
-  "The Guardian (US business)": "7 (first date: Tue, 22 Dec 2026 12:00:04 GMT)"
+  "PBS NewsHour (economy)": "5 (first date: Wed, 23 Dec 2026 10:38:28 -0500)",
+  "CBS MoneyWatch": "11 (first date: Wed, 23 Dec 2026 12:07:38 -0500)",
+  "The Guardian (US business)": "11 (first date: Wed, 23 Dec 2026 12:30:32 GMT)"
  },
  "briefs": [
   {
@@ -559,26 +559,642 @@
      "¿Seguirán subiendo las proyecciones de inflación de los analistas?"
     ]
    }
+  },
+  {
+   "id": "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "title": "Brent oil fell 3.6% to US$90.51 a barrel after Trump said no immediate plans to strike Iran",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+   },
+   "summary": "The price of Brent crude, the international oil benchmark, fell 3.6% on Wednesday morning to US$90.51 a barrel. That ended five days of rises that had taken it from US$83.10 a week earlier. President Donald Trump said there is «no immediate plan» for US military action against Iran. Goldman Sachs forecasts Brent will average US$88 a barrel next year, and Morgan Stanley expects it to fall each quarter from US$95 to US$75. Lloyd's List counted at least 32 attacks on ships in December.",
+   "actors": [
+    {
+     "name": "Oil importers and fuel buyers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A lower crude price tends to lower the cost of fuel and of transporting goods."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A lower price cuts the revenue they get for each barrel sold."
+    },
+    {
+     "name": "Shipping in the strait of Hormuz",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Attacks on vessels continue, including two ships hit by projectiles on 20 and 21 December."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether attacks on ships in the Gulf continue",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check reports from Lloyd's List and United Kingdom Maritime Trade Operations."
+    },
+    {
+     "text": "Where Brent crude trades against the US$90.51 level",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily Brent quotes."
+    }
+   ],
+   "unknowns": [
+    "Will the US keep its position of no immediate action against Iran?",
+    "Will attacks on ships in the Gulf increase or stop?",
+    "Will the forecast declines in 2027 happen?"
+   ],
+   "tags": [
+    "oil",
+    "Brent",
+    "Iran",
+    "Hormuz",
+    "Trump",
+    "Goldman Sachs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Gasoline prices",
+      "es": "El precio de la gasolina",
+      "dir": -1,
+      "good": 1,
+      "why_en": "When crude gets cheaper, fuel tends to get cheaper too.",
+      "why_es": "Cuando el crudo baja, el combustible suele bajar también."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Cheaper fuel tends to reduce transport costs that feed into store prices.",
+      "why_es": "Un combustible más barato suele reducir costos de transporte que llegan a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El petróleo Brent bajó 3,6 % a US$90,51 el barril tras decir Trump que no hay planes inmediatos de atacar Irán",
+    "summary": "El precio del Brent, la referencia internacional del petróleo, bajó 3,6 % el miércoles en la mañana, a US$90,51 el barril. Así terminaron cinco días de alzas que lo habían subido desde US$83,10 una semana antes. El presidente Donald Trump dijo que no hay «ningún plan inmediato» de acción militar de EE. UU. contra Irán. Goldman Sachs prevé que el Brent promedie US$88 el barril el próximo año, y Morgan Stanley espera que baje cada trimestre de US$95 a US$75. Lloyd's List contó al menos 32 ataques a barcos en diciembre.",
+    "actors": [
+     {
+      "name": "Importadores de petróleo y compradores de combustible",
+      "reason": "Un crudo más barato suele abaratar el combustible y el transporte de mercancías."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "Un precio menor reduce lo que reciben por cada barril vendido."
+     },
+     {
+      "name": "Transporte marítimo en el estrecho de Ormuz",
+      "reason": "Siguen los ataques a barcos, entre ellos dos buques alcanzados por proyectiles el 20 y el 21 de diciembre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si continúan los ataques a barcos en el Golfo",
+      "note": "Revisar los reportes de Lloyd's List y de United Kingdom Maritime Trade Operations."
+     },
+     {
+      "text": "Dónde cotiza el Brent frente a los US$90,51",
+      "note": "Revisar las cotizaciones diarias del Brent."
+     }
+    ],
+    "unknowns": [
+     "¿Mantendrá EE. UU. su postura de no actuar de inmediato contra Irán?",
+     "¿Aumentarán o cesarán los ataques a barcos en el Golfo?",
+     "¿Se cumplirán las bajas previstas para 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-colombia-s-minimum-wage-will-rise-10-1-for-2027-",
+   "title": "Colombia's minimum wage will rise 10.1% for 2027, to 2,222,000 pesos a month with transport aid",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/salario-minimo-en-colombia-asi-queda-en-dolares-con-nuevo-aumento/"
+   },
+   "summary": "Colombia's minimum wage will rise 10.1% for next year, after an agreement between workers and business owners mediated by the De la Espriella government. The parties said the increase aims to make up for purchasing power lost to inflation. With the transport aid, pay will be 2,222,000 pesos a month, and without it 1,927,746 pesos. Valora Analitik converted these amounts to dollars using the official exchange rate (the Tasa Representativa del Mercado) of the Friday before publication, but the figures it gives for the dollar amounts are unclear in the text. The new pay applies from January 2027.",
+   "actors": [
+    {
+     "name": "Minimum wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The 10.1% raise is meant to recover purchasing power lost to inflation."
+    },
+    {
+     "name": "Small businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They will have to pay higher labor costs for each worker earning the minimum."
+    },
+    {
+     "name": "Workers earning more than two minimum wages",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They do not receive the transport aid, so the source gives no clear effect on them."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Does the higher minimum wage show up in worker pay from January 2027?",
+     "due": "2027-01-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check pay slips and the official decree for the new wage."
+    },
+    {
+     "text": "How do small businesses adjust to the higher labor cost during 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE employment data and business surveys."
+    }
+   ],
+   "unknowns": [
+    "Will the raise lead to higher prices or fewer formal jobs?",
+    "What will the dollar value of the wage be at the exchange rate of early 2027?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "2027",
+    "inflation",
+    "labor costs",
+    "transport aid"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for people who earn the minimum.",
+      "why_es": "Un salario mínimo más alto suele subir el ingreso de quienes ganan el mínimo."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on to some prices, which can push inflation up.",
+      "why_es": "Unos costos laborales más altos suelen trasladarse a algunos precios, lo que puede empujar la inflación."
+     }
+    ]
+   },
+   "es": {
+    "title": "El salario mínimo en Colombia subirá 10,1 % en 2027 y será de $2.222.000 con auxilio de transporte",
+    "summary": "El salario mínimo en Colombia subirá 10,1 % el próximo año, tras un acuerdo entre trabajadores y empresarios con mediación del gobierno De la Espriella. Las partes dijeron que el aumento busca compensar el poder adquisitivo perdido por la inflación. Con auxilio de transporte, el pago será de $2.222.000 al mes, y sin él, de $1.927.746. Valora Analitik convirtió esos montos a dólares con la tasa de cambio oficial (Tasa Representativa del Mercado, TRM) del viernes anterior a la publicación, pero las cifras en dólares del texto no son claras. El nuevo pago aplica desde enero de 2027.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el mínimo",
+      "reason": "El aumento de 10,1 % busca recuperar el poder adquisitivo perdido por la inflación."
+     },
+     {
+      "name": "Pequeñas empresas",
+      "reason": "Tendrán que pagar un costo laboral mayor por cada trabajador que gane el mínimo."
+     },
+     {
+      "name": "Trabajadores que ganan más de dos salarios mínimos",
+      "reason": "No reciben el auxilio de transporte, así que la fuente no muestra un efecto claro para ellos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Se refleja el salario mínimo más alto en el pago de los trabajadores desde enero de 2027?",
+      "note": "Revisar las colillas de pago y el decreto oficial con el nuevo salario."
+     },
+     {
+      "text": "¿Cómo ajustan las pequeñas empresas su operación al mayor costo laboral durante 2027?",
+      "note": "Revisar datos de empleo del DANE y encuestas a empresarios."
+     }
+    ],
+    "unknowns": [
+     "¿El aumento llevará a precios más altos o a menos empleos formales?",
+     "¿Cuánto valdrá el salario en dólares con la tasa de cambio de comienzos de 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "title": "US prices rose 3.8% in November from a year earlier, above the Fed's 2% goal",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target"
+   },
+   "summary": "According to the Commerce Department, prices were up 3.8% in November from a year earlier, down from 3.9% in October. The Fed's target is 2%. Prices rose 0.1% from October as gasoline fell sharply. Core prices, which leave out food and energy, rose 0.2% in the month and 3.4% in the year, the biggest yearly rise since November 2023. Earlier this month the Fed raised its main interest rate for the second time this year and signaled more increases next year.",
+   "actors": [
+    {
+     "name": "US households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Fed raises its key rate to fight inflation, which over time can make car, home and credit card loans more expensive."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation eased slightly to 3.8% but is still far above the 2% target, and core prices are rising at the fastest yearly pace since November 2023."
+    },
+    {
+     "name": "US economy and job market",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The economy grew at a 4.3% pace from July through September, and unemployment was 4% in November."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide on interest rates at its next meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement after its next meeting; the source gives no date."
+    },
+    {
+     "text": "Will the yearly inflation rate fall below 3.8% in the next report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Commerce Department inflation release with the 3.8% figure."
+    },
+    {
+     "text": "Will energy prices keep falling as oil tankers move through the Strait of Hormuz?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow gasoline and energy price reports in the coming weeks."
+    }
+   ],
+   "unknowns": [
+    "When will the Fed raise rates again?",
+    "How much will falling energy prices lower inflation in the coming months?",
+    "Will core prices keep rising near 3.4% a year?"
+   ],
+   "tags": [
+    "Fed",
+    "inflation",
+    "interest rates",
+    "US economy",
+    "gasoline"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed keeps raising its key rate, borrowing costs for cars, homes and cards tend to rise over time.",
+      "why_es": "Cuando la Fed sigue subiendo su tasa, los préstamos para carro, vivienda y tarjetas suelen encarecerse con el tiempo."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CD",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lead banks to pay more on savings and CDs.",
+      "why_es": "Con tasas más altas de la Fed, los bancos suelen pagar más por ahorros y CD."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios en EE. UU. subieron 3,8 % en noviembre frente a un año antes, sobre la meta de 2 % de la Fed",
+    "summary": "Según el Departamento de Comercio, los precios subieron 3,8 % en noviembre frente a un año antes, menos que el 3,9 % de octubre. La meta de la Fed es 2 %. Frente a octubre, los precios subieron 0,1 % porque la gasolina bajó con fuerza. Los precios básicos, que excluyen alimentos y energía, subieron 0,2 % en el mes y 3,4 % en el año, el mayor alza anual desde noviembre de 2023. A comienzos de este mes la Fed subió su tasa principal por segunda vez este año y anunció más alzas para el próximo.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU. con deudas",
+      "reason": "La Fed sube su tasa para frenar la inflación, y con el tiempo eso puede encarecer los préstamos para carro, vivienda y tarjetas."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La inflación bajó un poco a 3,8 %, pero sigue muy por encima de la meta de 2 %, y los precios básicos suben al ritmo anual más alto desde noviembre de 2023."
+     },
+     {
+      "name": "Economía y empleo de EE. UU.",
+      "reason": "La economía creció a un ritmo de 4,3 % entre julio y septiembre y el desempleo fue 4 % en noviembre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá la Fed sobre las tasas de interés en su próxima reunión.",
+      "note": "Revisar el anuncio de la Fed tras su próxima reunión; la fuente no da fecha."
+     },
+     {
+      "text": "Si la inflación anual bajará de 3,8 % en el próximo informe.",
+      "note": "Comparar el próximo informe de inflación del Departamento de Comercio con la cifra de 3,8 %."
+     },
+     {
+      "text": "Si los precios de la energía seguirán bajando mientras los petroleros cruzan el estrecho de Ormuz.",
+      "note": "Seguir los reportes de precios de gasolina y energía en las próximas semanas."
+     }
+    ],
+    "unknowns": [
+     "¿Cuándo volverá a subir tasas la Fed?",
+     "¿Cuánto bajará la inflación por la caída de los precios de la energía?",
+     "¿Seguirán los precios básicos subiendo cerca de 3,4 % anual?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-gold-holds-near-us-3-600-an-ounce-as-investors-w",
+   "title": "Gold holds near US$3,600 an ounce as investors wait for US inflation data",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/el-oro-se-mantiene-estable-mientras-los-operadores-esperan-datos-clave-sobre-la-inflacion-4553282"
+   },
+   "summary": "Gold held steady near US$3,600 an ounce after falling for three sessions. Spot gold was at US$3,603.03 at 9:22 a.m. in London, according to Bloomberg via La República. US inflation data for November, the measure the Fed prefers, is due Wednesday. A better-than-expected reading would be a hurdle for gold, which pays no interest. Gold is on track for its worst year since 2013, and 10-year US Treasury bonds pay more than 5%.",
+   "actors": [
+    {
+     "name": "Gold holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Gold pays no interest, so higher rates and rising bond returns make it less attractive; it is heading for its worst year since 2013."
+    },
+    {
+     "name": "Gold-backed funds",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They had net inflows of about nine tons in December, though the price has fallen over the same period."
+    },
+    {
+     "name": "US Treasury bond investors",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The 10-year bond return stayed above 5%, which competes with gold."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the US inflation reading for November show?",
+     "due": "2026-12-23",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official US release and how gold moves afterward."
+    },
+    {
+     "text": "What will the Fed do on interest rates, given the inflation data?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow Fed statements and market expectations of rate changes."
+    },
+    {
+     "text": "Will gold-backed funds keep seeing inflows?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check fund flow reports for the rest of December."
+    }
+   ],
+   "unknowns": [
+    "How far above expectations would the inflation figure need to be to move gold?",
+    "Will the Fed actually raise rates?",
+    "How long will the Middle East shipping attacks keep oil and prices high?"
+   ],
+   "tags": [
+    "gold",
+    "inflation",
+    "Fed",
+    "interest rates",
+    "oil"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a Fed rate rise tends to make loans and cards more expensive.",
+      "why_es": "Si pasa, una subida de tasas de la Fed suele encarecer los préstamos y las tarjetas."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, higher rates tend to raise what savings accounts and CDs pay.",
+      "why_es": "Si pasa, tasas más altas suelen subir lo que pagan las cuentas de ahorro y los CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "El oro se mantiene cerca de US$3.600 la onza a la espera de datos de inflación de EE. UU.",
+    "summary": "El oro se mantuvo estable cerca de US$3.600 la onza tras caer tres sesiones seguidas. El oro al contado cotizaba a US$3.603,03 a las 9:22 a. m. en Londres, según Bloomberg citado por La República. El miércoles se publica la inflación de noviembre en Estados Unidos, la medida que prefiere la Fed. Un dato mejor de lo esperado sería un obstáculo para el oro, que no paga intereses. El metal va hacia su peor año desde 2013, y los bonos del Tesoro a 10 años pagan más de 5 %.",
+    "actors": [
+     {
+      "name": "Quienes tienen oro",
+      "reason": "El oro no paga intereses, así que tasas más altas y bonos que rinden más lo hacen menos atractivo; va hacia su peor año desde 2013."
+     },
+     {
+      "name": "Fondos respaldados por oro",
+      "reason": "Tuvieron entradas netas de unas nueve toneladas en diciembre, aunque el precio ha caído en ese periodo."
+     },
+     {
+      "name": "Inversionistas en bonos del Tesoro de EE. UU.",
+      "reason": "El rendimiento del bono a 10 años se mantuvo por encima de 5 %, lo que compite con el oro."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué mostrará el dato de inflación de noviembre en Estados Unidos?",
+      "note": "Revisar la publicación oficial y cómo se mueve el oro después."
+     },
+     {
+      "text": "¿Qué hará la Fed con las tasas de interés tras los datos de inflación?",
+      "note": "Seguir los comunicados de la Fed y las expectativas del mercado."
+     },
+     {
+      "text": "¿Seguirán entrando recursos a los fondos respaldados por oro?",
+      "note": "Revisar los reportes de flujos de los fondos en lo que resta de diciembre."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto tendría que superar la inflación lo esperado para mover el oro?",
+     "¿Subirá la Fed realmente las tasas?",
+     "¿Cuánto tiempo mantendrán los ataques al transporte marítimo en Oriente Medio altos el petróleo y los precios?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "title": "A Colombian employer will pay about 3,388,207 pesos a month for each minimum-wage worker in 2027",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano (Colprensa, Diario La República)",
+    "url": "https://www.elcolombiano.com/negocios/cuanto-cuesta-contratar-trabajador-con-salario-minimo-en-colombia-2027-FJ45194980"
+   },
+   "summary": "From January 2027 the monthly minimum wage in Colombia will be 1,927,746 pesos, plus a transport allowance of 294,254 pesos, so a worker who gets both receives 2,222,000 pesos. According to the calculation reported by Colprensa and Diario La República, the employer pays about 3,388,207 pesos a month once social security, payroll contributions and benefits are added. That is about 40,658,486 pesos a year. Some companies can be exempt from certain contributions under article 114-1 of the Tax Statute, so the cost can be lower.",
+   "actors": [
+    {
+     "name": "Colombian employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each minimum-wage worker costs about 3,388,207 pesos a month, well above what the worker receives."
+    },
+    {
+     "name": "Minimum-wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They will receive 2,222,000 pesos a month with the transport allowance."
+    },
+    {
+     "name": "Companies eligible for exemptions",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They may skip some health, ICBF and SENA contributions, which lowers their cost."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the minimum wage take effect on January 1, 2027 at the reported amounts?",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official decree and the figures it sets."
+    },
+    {
+     "text": "How will companies respond to the higher labor cost in hiring?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE employment data in the coming months."
+    }
+   ],
+   "unknowns": [
+    "How many companies qualify for the exemptions?",
+    "Will higher labor costs change hiring or pricing?",
+    "How does the cost vary by sector and risk classification?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "labor costs",
+    "2027",
+    "employers"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay of minimum-wage workers",
+      "es": "El pago de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for people who keep earning it.",
+      "why_es": "Un mínimo más alto suele subir el pago de quienes siguen ganándolo."
+     },
+     {
+      "en": "Hiring by companies",
+      "es": "La contratación en las empresas",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to make some companies hire fewer people.",
+      "why_es": "Unos costos laborales más altos suelen hacer que algunas empresas contraten menos."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on to prices by some businesses.",
+      "why_es": "Unos costos laborales más altos suelen trasladarse a los precios en algunos negocios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Un empleador en Colombia pagará cerca de 3.388.207 pesos al mes por cada trabajador con salario mínimo en 2027",
+    "summary": "Desde enero de 2027 el salario mínimo mensual en Colombia será de 1.927.746 pesos, más un auxilio de transporte de 294.254 pesos. Quien recibe ambos obtiene 2.222.000 pesos. Según el cálculo de Colprensa y Diario La República, al sumar seguridad social, parafiscales y prestaciones, la empresa paga cerca de 3.388.207 pesos al mes. Son unos 40.658.486 pesos al año. Algunas empresas pueden tener exoneraciones según el artículo 114-1 del Estatuto Tributario, y su costo sería menor.",
+    "actors": [
+     {
+      "name": "Empleadores en Colombia",
+      "reason": "Cada trabajador con mínimo cuesta cerca de 3.388.207 pesos al mes, mucho más de lo que recibe él."
+     },
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "Recibirán 2.222.000 pesos al mes con el auxilio de transporte."
+     },
+     {
+      "name": "Empresas con derecho a exoneraciones",
+      "reason": "Pueden no pagar algunos aportes de salud, ICBF y Sena, lo que baja su costo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Entrará en vigor el salario mínimo el 1 de enero de 2027 con los valores reportados?",
+      "note": "Revisar el decreto oficial y las cifras que fija."
+     },
+     {
+      "text": "¿Cómo responderán las empresas al mayor costo laboral al contratar?",
+      "note": "Revisar las cifras de empleo del DANE en los próximos meses."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántas empresas cumplen las condiciones para las exoneraciones?",
+     "¿Cambiará el mayor costo laboral la contratación o los precios?",
+     "¿Cómo varía el costo según el sector y la clasificación de riesgo?"
+    ]
+   }
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "title": "A menor crecimiento, más impuestos: el aparente contrasentido de la tributaria de De la Espriella",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/a-menor-crecimiento-mas-impuestos-el-aparente-contrasentido-de-la-tributaria-de-de-la-espriella/",
+   "errors": [
+    "invalid meaning"
+   ]
+  }
+ ],
  "candidates": {
-  "from_feeds": 242,
-  "after_filter": 80,
+  "from_feeds": 259,
+  "after_filter": 87,
   "sample": [
-   "Ley de Rescate no frenaría la deuda de Colombia: llegaría a 72% del PIB en 2030 y el crédi",
-   "Moody’s fue la entidad que más se acercó al precio actual del dólar para final de año",
-   "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de",
-   "Codirector Villamizar: “Me preocupa que nos acostumbremos a incumplir la meta de inflación",
-   "Japan’s megabanks are betting billions on India’s credit boom",
-   "Producer Price Index: November 2026 (BLS data)",
-   "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-   "Gold poised for worst year since 2013 and first annual fall in four years"
+   "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "Salario mínimo en Colombia: así queda en dólares con nuevo aumento",
+   "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central ba",
+   "El oro se mantiene estable mientras los operadores esperan datos de inflación",
+   "Contratar a un trabajador con el salario mínimo costará más de $40 millones al año",
+   "A menor crecimiento, más impuestos: el aparente contrasentido de la tributaria de De la Es",
+   "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué ",
+   "Core inflation accelerated to a three-year high, Fed’s preferred measure shows"
   ],
   "dropped": {
-   "seen": 13,
-   "skip": 8,
-   "no_topic": 124,
+   "seen": 15,
+   "skip": 7,
+   "no_topic": 133,
    "duplicate": 5
   },
   "raw_sample": [
@@ -609,22 +1225,24 @@
    ],
    [
     "B",
-    2,
-    "Premercado | Petróleo se desploma más del 3 % tras afirmar Trump que n"
+    0,
+    "Reforma tributaria pondría en riesgo nuevos empleos para profesionales"
    ]
   ]
  },
  "this_run": [
-  "Bloomberg Línea (economía) | Ley de Rescate no frenaría la deuda de Colombia: llegaría a 72% del PIB en 2030 y el crédi",
-  "La República | Moody’s fue la entidad que más se acercó al precio actual del dólar para final de año",
-  "Portafolio | Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de",
-  "Valora Analitik | Codirector Villamizar: “Me preocupa que nos acostumbremos a incumplir la meta de inflación"
+  "The Guardian (US business) | Oil price falls after Trump says no immediate plans for strikes on Iran",
+  "Valora Analitik | Salario mínimo en Colombia: así queda en dólares con nuevo aumento",
+  "PBS NewsHour (economy) | Fed's favored inflation measure shows prices climbed 3.8% last month, above the central ba",
+  "La República | El oro se mantiene estable mientras los operadores esperan datos de inflación",
+  "El Colombiano (negocios) | Contratar a un trabajador con el salario mínimo costará más de $40 millones al año",
+  "Bloomberg Línea (economía) | A menor crecimiento, más impuestos: el aparente contrasentido de la tributaria de De la Es"
  ],
  "duplicates_skipped": [
   {
-   "title": "Gestoras de activos que manejan montos iguales o superiores al PIB de una potencia mundial",
-   "url": "https://www.larepublica.co/especiales/mis-documentos-2026/gestoras-de-activos-que-manejan-montos-iguales-o-superiores-al-pib-de-una-potencia-mundial-4553038",
-   "duplicate_of": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-frenaria-la-deuda-de-colombia-llegaria-a-72-del-pib-en-2030-y-el-credito-seguiria-caro-en-2027/",
+   "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "duplicate_of": "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
    "why": "same indicator and period (gdp same day)"
   },
   {
@@ -636,13 +1254,13 @@
   {
    "title": "Economía de Antioquia habría crecido 2,5% en 2026 y apunta a superar el 3% en 2027",
    "url": "https://www.elcolombiano.com/negocios/cuanto-crecio-economia-antioquia-2026-proyeccion-crecimiento-2027-NF45159026",
-   "duplicate_of": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
+   "duplicate_of": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
    "why": "same distinctive figure"
   },
   {
    "title": "Economía de Antioquia crecería cerca de 2,5 % en 2026, estima la Cámara de Comercio de Medellín; revela perspectivas 2027",
    "url": "https://www.valoraanalitik.com/economia-de-antioquia-creceria-cerca-de-25-en-2026-estima-la-camara-de-comercio-de-medellin-revela-perspectivas-2027/",
-   "duplicate_of": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
+   "duplicate_of": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
    "why": "same distinctive figure"
   },
   {
@@ -787,6 +1405,158 @@
     ]
    },
    "publishedAt": "2026-12-23T11:33:04.624007+00:00"
+  },
+  {
+   "id": "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "title": "Brent oil fell 3.6% to US$90.51 a barrel after Trump said no immediate plans to strike Iran",
+   "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The summary says 'next year' for the Goldman Sachs forecast. Writing '2027' would be clearer and would match the unknowns.",
+     "For a Colombian reader, it could help to note that Colombia exports oil, so producers such as Ecopetrol fall under the 'adverse' group. The actor entry is still correct as written.",
+     "The summary leaves out Goldman Sachs' forecast of US$78 a barrel by December 2027. This is acceptable but would add context."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-23T17:11:06.843990+00:00"
+  },
+  {
+   "id": "2026-12-23-colombia-s-minimum-wage-will-rise-10-1-for-2027-",
+   "title": "Colombia's minimum wage will rise 10.1% for 2027, to 2,222,000 pesos a month with transport aid",
+   "url": "https://www.valoraanalitik.com/salario-minimo-en-colombia-asi-queda-en-dolares-con-nuevo-aumento/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The summary says the source's dollar figures are 'unclear' ('no son claras'), but the source states them plainly: about US$642.30 with transport aid and US$558 without, at the Tasa Representativa del Mercado (official exchange rate) of the previous Friday. This misdescribes the source and leaves out useful figures with their units.",
+     "The title says the wage will 'rise 10.1% ... to 2,222,000 pesos a month with transport aid'. A reader will think the 2,222,000 total rose 10.1%. The source says the 10.1% applies to the base wage (1,927,746 pesos) and the increase is higher for those who get transport aid. The ES title has the same problem.",
+     "The meaning move 'Jobs and raises' / 'Empleo y aumentos' is marked dir 1, good 1. Standard textbook economics says a higher minimum wage has an ambiguous or negative effect on employment. The draft itself lists 'fewer formal jobs' as an unknown, and the 'why' only covers pay. The label should cover pay only, or the jobs effect should not be shown as up and good."
+    ],
+    "minor": [
+     "The source also says Colombia has the third-highest minimum wage among Latin American countries that have already set theirs, behind Costa Rica and Panama, and fourth without transport aid, behind Uruguay. The draft could mention this.",
+     "The 'Small businesses' actor rests on the source's mention of higher costs for small firms, which comes from a linked headline. It is also a direct consequence of the raise, so it is acceptable."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "The Spanish summary uses the acronym 'TRM' ('Con la TRM del viernes pasado') without explaining it. A reader with no finance training may not know it means the official exchange rate. The English version says 'official exchange rate', so the Spanish should spell it out too, e.g. 'la tasa de cambio oficial (TRM)'.",
+      "The dollar figures (US$642.30 and US$558) are dated only as 'last Friday' / 'viernes pasado', which has no fixed meaning outside the publication context. State the actual date of the exchange rate used (the Friday before 2026-12-23, i.e. 2026-12-18) or say 'the Friday before publication'."
+     ],
+     "minor": [
+      "The 'transport aid' / 'auxilio de transporte' is not briefly explained in the summary. It is a monthly benefit for workers earning up to two minimum wages, unless the employer provides transport. One short clause would help readers unfamiliar with it.",
+      "The title's phrasing 'minimum wage ... to 2,222,000 pesos with transport aid' could be read as the wage itself being 2,222,000. The base wage is 1,927,746, and that figure appears only in the summary."
+     ]
+    },
+    "numbers_missing": [
+     "558",
+     "642,30",
+     "642.30"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "title": "US prices rose 3.8% in November from a year earlier, above the Fed's 2% goal",
+   "url": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "Region 'US / Global' could be just 'US'. The story is about US data; the Iran and Strait of Hormuz context only explains US energy prices.",
+     "'CD' / 'CD' in the meaning section is US jargon. A Colombian reader may know it as a CDT (certificado de depósito a término), so spelling it out would help.",
+     "The title and summary don't name the measure (PCE, the Fed's favored inflation gauge). This is acceptable but could add useful context."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-23T17:11:06.853598+00:00"
+  },
+  {
+   "id": "2026-12-23-gold-holds-near-us-3-600-an-ounce-as-investors-w",
+   "title": "Gold holds near US$3,600 an ounce as investors wait for US inflation data",
+   "url": "https://www.larepublica.co/finanzas/el-oro-se-mantiene-estable-mientras-los-operadores-esperan-datos-clave-sobre-la-inflacion-4553282",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Summary (EN 'A better-than-expected reading would be a hurdle for gold'; ES 'Un dato mejor de lo esperado sería un obstáculo para el oro') would confuse a reader with no finance training. To most readers, 'better' inflation means lower inflation, and lower inflation would tend to help gold, not hurt it. The intended meaning is a hotter or higher-than-expected inflation reading, which supports Fed rate rises. It should say 'higher-than-expected inflation' / 'una inflación más alta de lo esperado'.",
+     "Actor 'US Treasury bond investors' is marked 'favorable' without support in the source. The source only says the 10-year yield held steady above 5% and competes with gold. It does not say bond investors benefit. Rising or high yields also mean lower prices for bonds already held, so the favorable impact is asserted without support."
+    ],
+    "minor": [
+     "Unknown 'How long will the Middle East shipping attacks keep oil and prices high?' fits the source poorly. The source says oil fell back after five days of gains driven by the shipping attacks, and it ties high inflation to energy crises from the US-Iran war. Rewording would align it better.",
+     "The summary could name the inflation measure (the November personal consumption expenditures price index, PCE) for clarity.",
+     "The meaning section could note the dollar-in-pesos link, since the source mentions a dollar-strength index near a 20-month high. This is optional."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "title": "A Colombian employer will pay about 3,388,207 pesos a month for each minimum-wage worker in 2027",
+   "url": "https://www.elcolombiano.com/negocios/cuanto-cuesta-contratar-trabajador-con-salario-minimo-en-colombia-2027-FJ45194980",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The actor reason for exempt companies uses the acronyms ICBF and SENA without explaining them (Colombian Family Welfare Institute, National Learning Service). This is acceptable because they are not in the title or summary.",
+     "The 'mixed' impact for companies eligible for exemptions could arguably be 'favorable' relative to other employers, since the reason only describes a lower cost. Still, they also face the higher minimum-wage cost, so 'mixed' is defensible.",
+     "The reference to 'article 114-1 of the Tax Statute' in the summary is a legal citation a lay reader may not recognize, but the sentence explains its effect (lower cost)."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The English and Spanish unknowns disagree. The third English unknown asks 'How is the 78 pesos difference in the allowance and wage split by sector?', which makes no sense and has no support in the source: no 78-peso difference appears there. The Spanish version asks how cost varies by sector and risk classification, which is a different question.",
+      "The meaning move 'Jobs and raises' (dir 1, good 1) mixes employment with pay. Standard economics says a higher minimum wage raises pay for those who keep their jobs but can reduce hiring or employment. Showing 'jobs' as going up contradicts the textbook tendency, and the draft's own watch and unknowns raise hiring as an open risk."
+     ],
+     "minor": [
+      "The 'mixed' impact for companies eligible for exemptions fits poorly with its reason, which describes only a cost reduction. Within a story about higher labor costs, 'less adverse' would be clearer.",
+      "The source's annual figure (40,658,486) differs by 2 pesos from 12 × 3,388,207 (40,658,484). The draft correctly repeats the source figure and calls it 'about'."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-23T17:11:06.860854+00:00"
+  },
+  {
+   "title": "A menor crecimiento, más impuestos: el aparente contrasentido de la tributaria de De la Espriella",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/a-menor-crecimiento-mas-impuestos-el-aparente-contrasentido-de-la-tributaria-de-de-la-espriella/",
+   "gate": "fail",
+   "errors": [
+    "invalid meaning"
+   ],
+   "decision": "reject"
   }
  ],
  "lifecycle": {
@@ -795,10 +1565,13 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-23T11:33:05.677552+00:00",
+  "checkedAt": "2026-12-23T17:11:07.946693+00:00",
   "stories": 40,
-  "with_analysis": 7,
+  "with_analysis": 4,
   "missing": [
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
    "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
    "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
    "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
@@ -839,7 +1612,7 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 7,
+   "draft": 8,
    "review": 7
   },
   "limits": {
@@ -848,23 +1621,23 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 3,
+  "fixes": 2,
   "tokens": {
    "draft": {
-    "in": 46461,
-    "out": 14888
+    "in": 42387,
+    "out": 14241
    },
    "review": {
-    "in": 39592,
-    "out": 7487
+    "in": 30521,
+    "out": 8368
    }
   },
   "money": {
-   "run_usd": 0.5499,
-   "today_usd": 0.5499,
+   "run_usd": 0.5166,
+   "today_usd": 1.0665,
    "allow_today_usd": 1.5062,
-   "run_limit_usd": 0.7531,
-   "month_usd": 8.5001,
+   "run_limit_usd": 1.5062,
+   "month_usd": 9.0167,
    "month_cap_usd": 20.0
   },
   "hit": []
