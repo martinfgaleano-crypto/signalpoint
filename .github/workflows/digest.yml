@@ -42,5 +42,7 @@ jobs:
           echo "Mode: ${q:-live}"
           code=$(curl -s -o out.json -w '%{http_code}' -X POST -H "x-digest-secret: $DIGEST_SECRET" \
             "https://nfygddhczgwdurwuzjya.supabase.co/functions/v1/digest$q")
-          python3 -c "import json;d=json.load(open('out.json'));print({k:d[k] for k in ('dry','would_send','on_without_consent','sender_ready','sent') if k in d})"
+          python3 -c "import json;d=json.load(open('out.json'));print({k:d[k] for k in ('dry','would_send','on_without_consent','sender_ready','sent','failed','skipped','left') if k in d})"
           test "$code" = "200"
+          # Red when an email failed or somebody was left out (Resend's free plan: 100 a day), so it is noticed the same morning.
+          python3 -c "import json,sys;d=json.load(open('out.json'));sys.exit(1 if d.get('failed') or d.get('left') else 0)"
