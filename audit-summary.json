@@ -1297,8 +1297,12 @@
   "2026-12-24": {
    "insight_checks": [],
    "insight_status": {
-    "with_analysis": 2,
+    "with_analysis": 1,
     "missing": [
+     "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+     "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
+     "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+     "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
      "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
      "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
      "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
@@ -1333,23 +1337,20 @@
      "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
      "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
      "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
-     "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
-     "2026-12-13-colombian-economists-now-expect-smaller-interest",
-     "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
-     "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli"
+     "2026-12-14-white-house-holds-closed-door-hearing-on-removin"
     ],
     "removed": []
    },
-   "drafted": 6,
+   "drafted": 10,
    "rejected_by_gate": 0,
    "held_by_review": 1,
-   "published": 4,
+   "published": 8,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 3,
+   "fixed_then_published": 4,
    "last_run": {
     "calls": {
-     "draft": 9,
-     "review": 9
+     "draft": 5,
+     "review": 5
     },
     "limits": {
      "draft": 30,
@@ -1357,28 +1358,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 3,
+    "fixes": 1,
     "tokens": {
      "draft": {
-      "in": 51080,
-      "out": 17763
+      "in": 29425,
+      "out": 9406
      },
      "review": {
-      "in": 43379,
-      "out": 11138
+      "in": 26431,
+      "out": 6560
      }
     },
     "money": {
-     "run_usd": 0.6761,
-     "today_usd": 0.6761,
+     "run_usd": 0.3898,
+     "today_usd": 1.0659,
      "allow_today_usd": 1.569,
-     "run_limit_usd": 0.7845,
-     "month_usd": 9.6928,
+     "run_limit_usd": 1.569,
+     "month_usd": 10.0826,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 1
+   "short_of_min": 0
   }
  }
 }

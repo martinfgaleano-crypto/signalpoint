@@ -26,3 +26,91 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-fna
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec--es.png
+
+El dólar en Colombia abrió en $3.392,50 el 24 de diciembre tras caer cerca de $71 en la semana
+
+El dólar abrió en $3.392,50 el 24 de diciembre, 0,78 % menos que el cierre previo de $3.419, y luego volvió a acercarse a $3.400, según JP Tactical.
+
+Qué significa para ti:
+↓ El dólar en pesos (depende de tu caso)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec--en.png
+
+Colombian dollar opens at 3,392.50 pesos on Dec. 24 after falling about 71 pesos in a week
+
+The dollar opened at 3,392.50 pesos on December 24, down 0.78% from the previous close of 3,419 pesos, then moved back toward 3,400 pesos, according to JP Tactical.
+
+What it means for you:
+↓ The dollar in pesos (depends on your case)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell--es.png
+
+El oro subió a cerca de US$3.650 la onza mientras cayó el petróleo y se espera alza de tasas de la Fed
+
+El oro subió a cerca de US$3.650 la onza en una jornada con pocas operaciones a fin de año, según Bloomberg citado por La República.
+
+Qué significa para ti:
+↓ Ingresos de Ecopetrol y del Estado (malo para ti)
+↑ El dólar en pesos (depende de tu caso)
+↓ Costos de combustible y transporte afuera (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell--en.png
+
+Gold rose to near US$3,650 an ounce as oil fell and traders eyed a Fed rate hike
+
+Gold rose to near US$3,650 an ounce in thin year-end trading, according to Bloomberg via La República.
+
+What it means for you:
+↓ Ecopetrol's and the State's income (bad for you)
+↑ The dollar in pesos (depends on your case)
+↓ Fuel and transport costs abroad (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20-es.png
+
+Junta del Banco de la República ve que la inflación bajará más lento en 2027 por alza del salario mínimo de 11,1 %
+
+Los directores del Banco de la República que votaron por subir la tasa 25 puntos básicos (un cuarto de punto porcentual) dijeron que la inflación bajará «sustancialmente más lento» de lo esperado.
+
+Qué significa para ti:
+↑ Lo que pagas en el mercado (malo para ti)
+↑ Tasas de créditos y tarjetas (malo para ti)
+↑ Lo que paga un CDT (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20-en.png
+
+BanRep board sees slower fall in inflation in 2027 after minimum wage rise of 11.1%
+
+Directors of Banco de la República who backed a 25 basis point rate rise (a quarter of a percentage point) said inflation will fall "substantially more slowly" than expected.
+
+What it means for you:
+↑ Prices you pay (bad for you)
+↑ Loan and card rates (bad for you)
+↑ What a CDT pays (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20/?de=ig
+
+Not investment advice. #markets #investing #economy
+

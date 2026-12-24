@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-24T11:30:20.293315+00:00",
+ "generatedAt": "2026-12-24T17:07:45.152974+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "1 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
-  "US Energy Information Administration": "1 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-24 01:57:31)",
-  "Portafolio": "10 (first date: 2026-12-23T19:29:16-05:00)",
-  "La República": "60 (first date: Thu, 24 Dec 2026 05:04:47 +0000)",
-  "Bloomberg Línea": "20 (first date: Thu, 24 Dec 2026 08:00:00 +0000)",
-  "Bloomberg Línea (economía)": "17 (first date: Thu, 24 Dec 2026 11:00:00 +0000)",
-  "Semana (economía)": "16 (first date: Wed, 23 Dec 2026 21:37:35 +0000)",
-  "El Colombiano (negocios)": "36 (first date: Wed, 23 Dec 2026 20:37:05 GMT)",
+  "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-24 16:34:12)",
+  "Portafolio": "10 (first date: 2026-12-24T12:00:47-05:00)",
+  "La República": "60 (first date: Thu, 24 Dec 2026 16:47:12 +0000)",
+  "Bloomberg Línea": "18 (first date: Thu, 24 Dec 2026 17:00:00 +0000)",
+  "Bloomberg Línea (economía)": "16 (first date: Thu, 24 Dec 2026 13:43:22 +0000)",
+  "Semana (economía)": "16 (first date: Thu, 24 Dec 2026 16:47:44 +0000)",
+  "El Colombiano (negocios)": "29 (first date: Thu, 24 Dec 2026 15:28:15 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "2 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
-  "US Securities and Exchange Commission": "1 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "2 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "4 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
-  "CNBC Finance": "6 (first date: Tue, 22 Dec 2026 05:53:00 GMT)",
+  "CNBC Finance": "7 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
   "NPR Business": "8 (first date: Thu, 24 Dec 2026 03:43:50 -0500)",
   "NPR Economy": "4 (first date: Thu, 24 Dec 2026 04:46:52 -0500)",
   "PBS NewsHour (economy)": "8 (first date: Wed, 23 Dec 2026 18:30:32 -0500)",
-  "CBS MoneyWatch": "14 (first date: Thu, 24 Dec 2026 05:00:09 -0500)",
+  "CBS MoneyWatch": "16 (first date: Thu, 24 Dec 2026 11:44:02 -0500)",
   "The Guardian (US business)": "8 (first date: Wed, 23 Dec 2026 12:30:32 GMT)"
  },
  "briefs": [
@@ -787,26 +787,544 @@
      "¿Cuánto tiempo seguirán altas las tarifas de luz y gas por El Niño?"
     ]
    }
+  },
+  {
+   "id": "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "title": "BanRep board sees slower fall in inflation in 2027 after minimum wage rise of 11.1%",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/banco-de-la-republica-el-emisor-proyecta-un-2027-complejo-en-varios-frentes-509000"
+   },
+   "summary": "Directors of Banco de la República who backed a 25 basis point rate rise (a quarter of a percentage point) said inflation will fall \"substantially more slowly\" than expected. They pointed to the 11.1% minimum wage rise, the El Niño weather pattern and a peso that lost more than 10% in two months. Annual inflation went from 6.3% in October to 6.6% in November, and the December analyst survey expects 5.3% for 2027. Third quarter growth was 0.5% a year, and some board members warned that higher rates could hurt jobs.",
+   "actors": [
+    {
+     "name": "Households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Food, electricity and gas prices are rising faster, and high rates keep loans expensive."
+    },
+    {
+     "name": "Banco de la República board",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Some directors want higher rates to fight inflation, while others fear weaker growth and jobs."
+    },
+    {
+     "name": "Farmers and food buyers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The board expects El Niño to push up food and utility prices in the first quarter of 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How inflation moves in coming monthly DANE reports",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE figures with 6.6% in November."
+    },
+    {
+     "text": "What the board decides on rates at its next meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep statement and vote count."
+    },
+    {
+     "text": "Whether food and utility prices rise in the first quarter of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE food and regulated price data."
+    }
+   ],
+   "unknowns": [
+    "How much the minimum wage rise will add to inflation",
+    "When the next rate decision will be",
+    "How strong El Niño will be on prices"
+   ],
+   "tags": [
+    "Banco de la República",
+    "inflation",
+    "interest rates",
+    "minimum wage",
+    "El Niño",
+    "peso"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When inflation stays high, the central bank tends to keep rates high, so loans stay expensive.",
+      "why_es": "Cuando la inflación sigue alta, el Banco tiende a mantener las tasas altas y los créditos siguen caros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher food and utility costs tend to keep price increases strong.",
+      "why_es": "Mayores costos de alimentos y servicios suelen mantener fuerte el alza de precios."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "High central bank rates tend to keep CDT returns high.",
+      "why_es": "Tasas altas del Banco suelen mantener alta la rentabilidad de los CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "Junta del Banco de la República ve que la inflación bajará más lento en 2027 por alza del salario mínimo de 11,1 %",
+    "summary": "Los directores del Banco de la República que votaron por subir la tasa 25 puntos básicos (un cuarto de punto porcentual) dijeron que la inflación bajará «sustancialmente más lento» de lo esperado. Señalaron el aumento del salario mínimo de 11,1 %, el fenómeno de El Niño y un peso que se depreció más de 10 % en dos meses. La inflación anual pasó de 6,3 % en octubre a 6,6 % en noviembre, y la encuesta de analistas de diciembre espera 5,3 % para 2027. El crecimiento del tercer trimestre fue 0,5 % anual, y algunos directores advirtieron que tasas más altas podrían afectar el empleo.",
+    "actors": [
+     {
+      "name": "Hogares",
+      "reason": "Los precios de alimentos, luz y gas suben más rápido y las tasas altas mantienen caros los créditos."
+     },
+     {
+      "name": "Junta del Banco de la República",
+      "reason": "Unos directores quieren tasas más altas contra la inflación y otros temen menos crecimiento y empleo."
+     },
+     {
+      "name": "Agricultores y compradores de alimentos",
+      "reason": "La Junta espera que El Niño empuje los precios de alimentos y servicios en el primer trimestre de 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo se mueve la inflación en los próximos reportes mensuales del DANE",
+      "note": "Comparar con 6,6 % de noviembre."
+     },
+     {
+      "text": "Qué decidirá la Junta sobre las tasas en su próxima reunión",
+      "note": "Revisar el comunicado del Banco y los votos."
+     },
+     {
+      "text": "Si los precios de alimentos y servicios suben en el primer trimestre de 2027",
+      "note": "Revisar datos del DANE sobre alimentos y regulados."
+     }
+    ],
+    "unknowns": [
+     "Cuánto sumará el alza del salario mínimo a la inflación",
+     "Cuándo será la próxima decisión de tasas",
+     "Qué tan fuerte será El Niño sobre los precios"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "title": "Gold rose to near US$3,650 an ounce as oil fell and traders eyed a Fed rate hike",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/el-oro-sube-mientras-los-operadores-sopesan-la-caida-del-petroleo-y-las-tasas-de-la-fed-4553928"
+   },
+   "summary": "Gold rose to near US$3,650 an ounce in thin year-end trading, according to Bloomberg via La República. Brent crude kept the sharp fall it had on Wednesday, as the US held off on new attacks on Iran. A US personal spending report showed core prices (which leave out food and energy) up more than 3% from a year earlier, which strengthens expectations of higher interest rates. Traders see an 85% chance of a Fed rate hike in January, and gold is on track for its worst year since 2013.",
+   "actors": [
+    {
+     "name": "Gold investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Gold rose on the day, but high Treasury yields and a strong dollar make the recovery uncertain, according to an OCBC strategist."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Core inflation above 3% supports expectations of another rate hike in January."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent kept its sharp fall as the US held off on new attacks on Iran."
+    },
+    {
+     "name": "US households and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Expected rate hikes would make borrowing more expensive."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide on rates at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement after its January meeting."
+    },
+    {
+     "text": "Where will gold close the year compared with US$3,650 an ounce?",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the year-end gold price."
+    },
+    {
+     "text": "Will Brent crude keep falling if the US holds off on new attacks on Iran?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare daily Brent prices."
+    }
+   ],
+   "unknowns": [
+    "Will the Fed actually raise rates in January?",
+    "Will gold recover once trading volume returns after the holidays?",
+    "How long will the pause in US attacks on Iran last?"
+   ],
+   "tags": [
+    "gold",
+    "Fed",
+    "oil",
+    "Brent",
+    "inflation",
+    "interest rates"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the Fed raises rates, loan and card rates tend to go up.",
+      "why_es": "Si la Fed sube sus tasas, las tasas de préstamos y tarjetas suelen subir."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "When the Fed raises rates, savings products like CDs tend to pay more.",
+      "why_es": "Cuando la Fed sube sus tasas, los ahorros como los CDT suelen pagar más."
+     },
+     {
+      "en": "Gas prices",
+      "es": "Precio de la gasolina",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Cheaper crude oil tends to lower what drivers pay for gasoline.",
+      "why_es": "El petróleo más barato suele bajar lo que pagan los conductores por la gasolina."
+     }
+    ]
+   },
+   "es": {
+    "title": "El oro subió a cerca de US$3.650 la onza mientras cayó el petróleo y se espera alza de tasas de la Fed",
+    "summary": "El oro subió a cerca de US$3.650 la onza en una jornada con pocas operaciones a fin de año, según Bloomberg citado por La República. El petróleo brent mantuvo la fuerte caída del miércoles, porque Estados Unidos no lanzó nuevos ataques contra Irán. Un informe de gasto personal en Estados Unidos mostró que los precios de fondo (sin alimentos ni energía) subieron más de 3 % frente a hace un año, lo que refuerza la expectativa de alzas de tasas. Los operadores ven una probabilidad de 85 % de una subida de tasas de la Fed en enero, y el oro va hacia su peor año desde 2013.",
+    "actors": [
+     {
+      "name": "Inversionistas en oro",
+      "reason": "El oro subió en el día, pero los altos rendimientos de los bonos del Tesoro y el dólar fuerte hacen incierta la recuperación, según un estratega de OCBC."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La inflación de fondo por encima de 3 % respalda la expectativa de otra subida de tasas en enero."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "El brent mantuvo su fuerte caída porque Estados Unidos no lanzó nuevos ataques contra Irán."
+     },
+     {
+      "name": "Hogares y deudores en Estados Unidos",
+      "reason": "Las alzas de tasas esperadas encarecerían el crédito."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas en su reunión de enero?",
+      "note": "Revisar el anuncio de la Fed tras su reunión de enero."
+     },
+     {
+      "text": "¿En qué nivel cerrará el oro el año frente a US$3.650 la onza?",
+      "note": "Revisar el precio del oro al cierre del año."
+     },
+     {
+      "text": "¿Seguirá cayendo el brent si Estados Unidos no lanza nuevos ataques contra Irán?",
+      "note": "Comparar los precios diarios del brent."
+     }
+    ],
+    "unknowns": [
+     "¿Subirá la Fed las tasas en enero?",
+     "¿Se recuperará el oro cuando vuelva el volumen de operaciones tras las fiestas?",
+     "¿Cuánto durará la pausa en los ataques de Estados Unidos contra Irán?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
+   "title": "Colombian dollar opens at 3,392.50 pesos on Dec. 24 after falling about 71 pesos in a week",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-intenta-recuperarse-tras-varias-jornadas-de-caidas-asi-se-mueve-este-24-de-diciembre/"
+   },
+   "summary": "The dollar opened at 3,392.50 pesos on December 24, down 0.78% from the previous close of 3,419 pesos, then moved back toward 3,400 pesos, according to JP Tactical. The official exchange rate (TRM) fell 71.50 pesos in a week, from 3,530.93 to 3,459.43 pesos, a drop of 2.02%. Daniel Londoño Tapia of Global66 said the main factors were progress on the fiscal bill in Congress, the Banco de la República rate rise from 12.25% to 12.50%, and a US trade deal announcement. He sees the exchange rate moving between 3,380 and 3,500 pesos as his base case.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Fiscal progress, a higher BanRep rate and the US trade deal helped the peso gain against the dollar, according to Global66."
+    },
+    {
+     "name": "Colombian exporters (flowers, apparel)",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The US deal would leave about 81% of exports without extra tariff, but a cheaper dollar means fewer pesos per dollar earned."
+    },
+    {
+     "name": "Importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the cost in pesos of foreign goods and payments."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar trades against the peso in the coming days relative to the 3,380 to 3,500 pesos range",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the daily close with the TRM published by the Superfinanciera."
+    },
+    {
+     "text": "Whether the US trade deal covering Colombian exports gets signed",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for official announcements from the Colombian and US governments."
+    },
+    {
+     "text": "Oil price moves after Iran's attacks on tankers",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily Brent price, which was near US$90 per barrel."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar stop falling or keep sliding?",
+    "When will the US trade deal be signed?",
+    "How much of the rate decision's effect on the exchange rate is still to come?"
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "TRM",
+    "BanRep",
+    "oil",
+    "trade deal"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "A lower dollar tends to help whoever pays in dollars and hurt whoever receives them, such as remittance recipients.",
+      "why_es": "Un dólar más bajo suele favorecer a quien paga en dólares y perjudicar a quien los recibe, como quienes reciben remesas."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to lower the cost of imports in pesos.",
+      "why_es": "Un dólar más barato suele bajar el costo de lo importado en pesos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia abrió en $3.392,50 el 24 de diciembre tras caer cerca de $71 en la semana",
+    "summary": "El dólar abrió en $3.392,50 el 24 de diciembre, 0,78 % menos que el cierre previo de $3.419, y luego volvió a acercarse a $3.400, según JP Tactical. La TRM bajó $71,50 en la semana, de $3.530,93 a $3.459,43, es decir 2,02 %. Daniel Londoño Tapia, de Global66, dijo que pesaron el avance de la ley fiscal en el Congreso, el alza de la tasa del Banco de la República de 12,25 % a 12,50 % y el anuncio del acuerdo comercial con Estados Unidos. Su escenario base es un dólar entre $3.380 y $3.500.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "El avance fiscal, la tasa más alta del BanRep y el acuerdo con Estados Unidos ayudaron al peso frente al dólar, según Global66."
+     },
+     {
+      "name": "Exportadores colombianos (flores, confecciones)",
+      "reason": "El acuerdo dejaría cerca del 81 % de las exportaciones sin arancel adicional, pero un dólar más barato deja menos pesos por cada dólar recibido."
+     },
+     {
+      "name": "Importadores y quienes pagan en dólares",
+      "reason": "Un dólar más barato reduce en pesos el costo de lo que viene del exterior."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde cotiza el dólar en los próximos días frente al rango de $3.380 a $3.500",
+      "note": "Comparar el cierre diario con la TRM publicada por la Superfinanciera."
+     },
+     {
+      "text": "Si se firma el acuerdo comercial con Estados Unidos que cobija exportaciones colombianas",
+      "note": "Buscar anuncios oficiales de los gobiernos de Colombia y Estados Unidos."
+     },
+     {
+      "text": "Cómo se mueve el petróleo tras los ataques de Irán a buques",
+      "note": "Revisar el precio diario del Brent, que estaba cerca de US$90 por barril."
+     }
+    ],
+    "unknowns": [
+     "¿El dólar dejará de caer o seguirá bajando?",
+     "¿Cuándo se firmará el acuerdo comercial con Estados Unidos?",
+     "¿Cuánto del efecto de la decisión de tasas sobre el dólar falta por verse?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "title": "Colombia sets 2027 minimum wage at 1,927,746 pesos a month, up 10.1%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/gobierno-oficializa-decreto-aumento-salario-minimo-auxilio-transporte-JG45250854"
+   },
+   "summary": "The Government published decrees 1985 and 1986 of 2026, which set the 2027 monthly minimum wage at 1,927,746 pesos, a 10.1% increase, starting January 1. The transport allowance is 294,254 pesos, so a worker who gets both earns 2,222,000 pesos a month. The decrees formalize an agreement between workers, employers and the Government in the standing wage negotiation commission, according to the Labor Ministry. Unions first asked for 16% and employers offered 6.77%.",
+   "actors": [
+    {
+     "name": "Minimum-wage workers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their monthly pay rises 10.1%, and with the transport allowance reaches 2,222,000 pesos."
+    },
+    {
+     "name": "Employers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Payroll costs rise 10.1% for each minimum-wage worker, above the 6.77% they first proposed."
+    },
+    {
+     "name": "Labor Ministry",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It says the decrees reflect an agreement reached in the negotiation commission, the first since 2022."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Minimum wage and transport allowance take effect",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check that payrolls and payslips in January 2027 use the 1,927,746 peso wage and 294,254 peso allowance."
+    },
+    {
+     "text": "How employers adjust hiring and prices after the increase",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE jobs and inflation releases in early 2027."
+    }
+   ],
+   "unknowns": [
+    "How much the increase will add to inflation in 2027.",
+    "Whether small firms will hire fewer formal workers.",
+    "How the 10.1% compares with expected inflation."
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "transport allowance",
+    "labor",
+    "decree"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay for minimum-wage jobs",
+      "es": "El pago de quienes ganan el mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for people who earn it and for those whose pay is tied to it.",
+      "why_es": "Un mínimo más alto suele subir el pago de quienes lo ganan y de quienes tienen sueldos atados a él."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When firms' labor costs rise, they tend to pass part of it on to customers.",
+      "why_es": "Cuando suben los costos laborales, las empresas suelen trasladar parte a los clientes."
+     }
+    ]
+   },
+   "es": {
+    "title": "Colombia fija el salario mínimo de 2027 en $1.927.746 al mes, 10,1 % más",
+    "summary": "El Gobierno publicó los decretos 1985 y 1986 de 2026, que fijan el salario mínimo mensual de 2027 en $1.927.746, un aumento de 10,1 %, desde el 1 de enero. El auxilio de transporte queda en $294.254, así que quien recibe ambos tendrá $2.222.000 al mes. Según el Ministerio del Trabajo, los decretos formalizan un acuerdo entre trabajadores, empresarios y Gobierno en la comisión de concertación. Las centrales obreras pidieron primero 16 % y los empresarios ofrecieron 6,77 %.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo",
+      "reason": "Su pago mensual sube 10,1 % y con el auxilio de transporte llega a $2.222.000."
+     },
+     {
+      "name": "Empresarios",
+      "reason": "Los costos de nómina suben 10,1 % por cada trabajador de mínimo, más del 6,77 % que proponían."
+     },
+     {
+      "name": "Ministerio del Trabajo",
+      "reason": "Dice que los decretos recogen un acuerdo de la mesa de concertación, el primero desde 2022."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Entran en vigor el salario mínimo y el auxilio de transporte",
+      "note": "Verificar que las nóminas de enero de 2027 usen $1.927.746 de salario y $294.254 de auxilio."
+     },
+     {
+      "text": "Cómo ajustan las empresas el empleo y los precios tras el aumento",
+      "note": "Revisar las cifras de empleo e inflación del DANE a comienzos de 2027."
+     }
+    ],
+    "unknowns": [
+     "Cuánto sumará el aumento a la inflación de 2027.",
+     "Si las empresas pequeñas contratarán menos personal formal.",
+     "Cómo se compara el 10,1 % con la inflación esperada."
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 271,
-  "after_filter": 88,
+  "from_feeds": 262,
+  "after_filter": 79,
   "sample": [
-   "FNA, AV Villas y BBVA figuran entre las tasas más bajas en créditos hipotecarios",
-   "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "Precio del dólar estaría por debajo de $3.400 para fin de año: estas son las razones",
-   "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-   "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-   "Esta habría sido la inflación en Colombia total durante el 2026: Dato es clave para aument",
+   "Banco de la República: El Emisor proyecta un 2027 complejo en varios frentes",
+   "El oro sube mientras los operadores sopesan la caída del petróleo y las tasas de la FED",
+   "Dólar en Colombia intenta recuperarse tras varias jornadas de caídas: así se mueve este 24",
+   "Gobierno De la Espriella oficializó el aumento del salario mínimo y el auxilio de transpor",
    "U.S. and China agree to extend their trade truce for 6 months",
-   "Producer Price Index: November 2026 (BLS data)"
+   "Producer Price Index: November 2026 (BLS data)",
+   "Investors feel holiday cheer, but how long will the good times last?",
+   "Gold poised for worst year since 2013 and first annual fall in four years"
   ],
   "dropped": {
-   "seen": 18,
-   "skip": 10,
-   "no_topic": 140,
+   "seen": 20,
+   "skip": 9,
+   "no_topic": 142,
    "duplicate": 3
   },
   "raw_sample": [
@@ -831,42 +1349,40 @@
     "Federal Reserve Board announces that its additional capital requiremen"
    ],
    [
-    "A",
+    "B",
     0,
-    "EU natural gas storage levels are the lowest since 2012"
+    "Gobierno De la Espriella cambia reglas para reconstruir edificios y vi"
    ],
    [
     "B",
-    4,
-    "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %,"
+    3,
+    "Dólar en Colombia intenta recuperarse tras varias jornadas de caídas: "
    ]
   ]
  },
  "this_run": [
-  "La República | FNA, AV Villas y BBVA figuran entre las tasas más bajas en créditos hipotecarios",
-  "CNBC Economy | Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-  "El Colombiano (negocios) | Precio del dólar estaría por debajo de $3.400 para fin de año: estas son las razones",
-  "NPR Economy | Despite higher inflation than expected, experts say economy is growing at healthy clip",
-  "The Guardian (US business) | Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-  "Valora Analitik | Esta habría sido la inflación en Colombia total durante el 2026: Dato es clave para aument"
+  "Portafolio | Banco de la República: El Emisor proyecta un 2027 complejo en varios frentes",
+  "La República | El oro sube mientras los operadores sopesan la caída del petróleo y las tasas de la FED",
+  "Valora Analitik | Dólar en Colombia intenta recuperarse tras varias jornadas de caídas: así se mueve este 24",
+  "El Colombiano (negocios) | Gobierno De la Espriella oficializó el aumento del salario mínimo y el auxilio de transpor"
  ],
  "duplicates_skipped": [
   {
-   "title": "Inflación medida por el PCE de EE.UU. subió 3,8% anual en noviembre y superó expectativas",
-   "url": "https://www.larepublica.co/globoeconomia/inflacion-medida-por-el-pce-de-estados-unidos-subio-3-8-anual-en-noviembre-4553363",
-   "duplicate_of": "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "title": "El Gobierno oficializó mediante decreto el aumento de 10,1% del salario mínimo para 2027",
+   "url": "https://www.larepublica.co/economia/gobierno-oficializo-mediante-decreto-el-aumento-de-10-1-del-salario-minimo-4553929",
+   "duplicate_of": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar hoy en Colombia: fuerte desplome lo ubica por debajo de los $3.400, así avanza la cotización de la divisa",
+   "url": "https://www.portafolio.co/economia/finanzas/dolar-hoy-en-colombia-fuerte-desplome-lo-ubica-por-debajo-de-los-3-400-asi-avanza-la-cotizacion-de-la-divisa-508994",
+   "duplicate_of": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
    "why": "same distinctive figure"
   },
   {
    "title": "Dólar en Colombia se aleja de los $3.500 y cierra en $3.419",
    "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-aleja-de-los-3-500-y-cierra-en-3-419/",
-   "duplicate_of": "Así quedó el dólar en casas de cambio y billeteras tras tocar máximo de $3.500",
-   "why": "same distinctive figure"
-  },
-  {
-   "title": "Economía de Antioquia habría crecido 2,5% en 2026 y apunta a superar el 3% en 2027",
-   "url": "https://www.elcolombiano.com/negocios/cuanto-crecio-economia-antioquia-2026-proyeccion-crecimiento-2027-NF45159026",
-   "duplicate_of": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "duplicate_of": "Así está el dólar en casas de cambio y billeteras en vísperas de Navidad tras tocar $3.500",
    "why": "same distinctive figure"
   }
  ],
@@ -1046,6 +1562,108 @@
     "numbers_missing": []
    },
    "publishedAt": "2026-12-24T11:33:59.999845+00:00"
+  },
+  {
+   "id": "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "title": "BanRep board sees slower fall in inflation in 2027 after minimum wage rise of 11.1%",
+   "url": "https://www.portafolio.co/economia/banco-de-la-republica-el-emisor-proyecta-un-2027-complejo-en-varios-frentes-509000",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The 'Farmers and food buyers' actor combines two groups that El Niño affects differently. The source does support harm to farm output: climate conditions hit agricultural production in Q3. Splitting or rewording the actor would be clearer.",
+     "'Third quarter growth was 0.5% a year' could say 'compared with the same quarter a year earlier' and name the year (2026) for lay readers.",
+     "DANE (Colombia's national statistics agency) is not explained in the watch items. Colombian readers will mostly know it, but a short gloss would help.",
+     "The summary could mention that the 11.1% minimum wage rise includes the transport subsidy, as the source specifies."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-24T17:09:54.244869+00:00"
+  },
+  {
+   "id": "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "title": "Gold rose to near US$3,650 an ounce as oil fell and traders eyed a Fed rate hike",
+   "url": "https://www.larepublica.co/finanzas/el-oro-sube-mientras-los-operadores-sopesan-la-caida-del-petroleo-y-las-tasas-de-la-fed-4553928",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The 'What a CD pays' / 'Lo que paga un CDT' move names a Colombian product. A Fed hike reaches Colombian CDT rates only indirectly, through the peso and Banco de la República. The reason could say this, or refer to US savings products.",
+     "The 'Gas prices' move is a valid textbook tendency. In Colombia, though, pump prices are regulated through the fuel price stabilization fund (FEPC), so the effect on Colombian drivers is slower and indirect. The brief does not say which market it means.",
+     "The Spanish title says 'se espera alza de tasas de la Fed' (a rate hike is expected). The English says 'traders eyed a Fed rate hike'. The Spanish is slightly stronger, but both match the source's 85% probability.",
+     "The Federal Reserve actor's reason says 'another rate hike'. The source's 'nuevas subidas' supports this, but the brief never mentions the earlier hikes."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-24T17:09:54.259584+00:00"
+  },
+  {
+   "id": "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
+   "title": "Colombian dollar opens at 3,392.50 pesos on Dec. 24 after falling about 71 pesos in a week",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-intenta-recuperarse-tras-varias-jornadas-de-caidas-asi-se-mueve-este-24-de-diciembre/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "English title says 'Colombian dollar', which could suggest a separate currency; 'The dollar in Colombia' would be clearer.",
+     "The title links the 3,392.50 opening price with the roughly 71-peso weekly drop. That drop is in the TRM (official rate), while the spot rate fell about 60.70 pesos (3,489.70 to 3,429); the summary makes this clear.",
+     "Spanish summary uses 'TRM' without explaining it, while the English version explains it as the official exchange rate.",
+     "Category could arguably be 'Markets/FX' rather than 'Macro data'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-24T17:09:54.271709+00:00"
+  },
+  {
+   "id": "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "title": "Colombia sets 2027 minimum wage at 1,927,746 pesos a month, up 10.1%",
+   "url": "https://www.elcolombiano.com/negocios/gobierno-oficializa-decreto-aumento-salario-minimo-auxilio-transporte-JG45250854",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "Employers actor: 'Payroll costs rise 10.1% for each minimum-wage worker' is slightly loose. The wage rises 10.1%, but the source's related headline says the transport allowance rises 18.13%, so the total cost per worker who receives both rises somewhat more. Wording like 'the minimum wage they pay rises 10.1%' would be more precise.",
+     "eventDate 2026-12-23 matches the date on decrees 1985 and 1986. The article itself was published 2026-12-24, so either date is defensible.",
+     "'Transport allowance' could get a short explanation for readers outside Colombia, e.g. a mandatory monthly payment added to low wages to cover commuting."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Meaning move 'Jobs and raises' / 'Empleo y salarios' (dir 1, good 1) suggests that employment rises with the minimum wage. Standard textbook economics holds that a higher minimum wage raises pay for covered workers but can reduce hiring, especially formal hiring. The draft's own unknowns ('Whether small firms will hire fewer formal workers') concede this. The 'why' text only supports higher pay, so the move should be limited to pay or wages and not claim that jobs go up."
+     ],
+     "minor": [
+      "Labor Ministry actor reason attributes 'the first since 2022' to the ministry ('It says…'). In the source, that point is the article's own statement, not the ministry's.",
+      "Employers actor says payroll costs rise 10.1% per minimum-wage worker. Only the wage rises 10.1%; the transport allowance also rises (from 18.13% per the linked headline), so the total cost per worker rises somewhat more. 'Wage cost' would be more precise.",
+      "Summary attributes 'the decrees formalize an agreement' to the Labor Ministry. The source states this directly and has the minister say the decrees 'recogen esa decisión'. The attribution is acceptable but loose."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-24T17:09:54.283993+00:00"
   }
  ],
  "lifecycle": {
@@ -1054,10 +1672,14 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-24T11:34:00.906116+00:00",
+  "checkedAt": "2026-12-24T17:09:55.061880+00:00",
   "stories": 40,
-  "with_analysis": 2,
+  "with_analysis": 1,
   "missing": [
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
    "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
    "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
    "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
@@ -1092,10 +1714,7 @@
    "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
    "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
    "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
-   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
-   "2026-12-13-colombian-economists-now-expect-smaller-interest",
-   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
-   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli"
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin"
   ],
   "removed": [],
   "supabase_checked": true
@@ -1103,8 +1722,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 9,
-   "review": 9
+   "draft": 5,
+   "review": 5
   },
   "limits": {
    "draft": 30,
@@ -1112,23 +1731,23 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 3,
+  "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 51080,
-    "out": 17763
+    "in": 29425,
+    "out": 9406
    },
    "review": {
-    "in": 43379,
-    "out": 11138
+    "in": 26431,
+    "out": 6560
    }
   },
   "money": {
-   "run_usd": 0.6761,
-   "today_usd": 0.6761,
+   "run_usd": 0.3898,
+   "today_usd": 1.0659,
    "allow_today_usd": 1.569,
-   "run_limit_usd": 0.7845,
-   "month_usd": 9.6928,
+   "run_limit_usd": 1.569,
+   "month_usd": 10.0826,
    "month_cap_usd": 20.0
   },
   "hit": []

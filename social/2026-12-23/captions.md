@@ -208,3 +208,31 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-23-us-
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes-es.png
+
+Colombia fija el salario mínimo de 2027 en $1.927.746 al mes, 10,1 % más
+
+El Gobierno publicó los decretos 1985 y 1986 de 2026, que fijan el salario mínimo mensual de 2027 en $1.927.746, un aumento de 10,1 %, desde el 1 de enero.
+
+Qué significa para ti:
+↑ El pago de quienes ganan el mínimo (bueno para ti)
+↑ Qué tan rápido suben los precios (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes-en.png
+
+Colombia sets 2027 minimum wage at 1,927,746 pesos a month, up 10.1%
+
+The Government published decrees 1985 and 1986 of 2026, which set the 2027 monthly minimum wage at 1,927,746 pesos, a 10.1% increase, starting January 1.
+
+What it means for you:
+↑ Pay for minimum-wage jobs (good for you)
+↑ How fast prices rise (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes/?de=ig
+
+Not investment advice. #markets #investing #economy
+
