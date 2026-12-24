@@ -1,0 +1,1136 @@
+{
+ "generatedAt": "2026-12-24T11:30:20.293315+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "1 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-24 01:57:31)",
+  "Portafolio": "10 (first date: 2026-12-23T19:29:16-05:00)",
+  "La República": "60 (first date: Thu, 24 Dec 2026 05:04:47 +0000)",
+  "Bloomberg Línea": "20 (first date: Thu, 24 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "17 (first date: Thu, 24 Dec 2026 11:00:00 +0000)",
+  "Semana (economía)": "16 (first date: Wed, 23 Dec 2026 21:37:35 +0000)",
+  "El Colombiano (negocios)": "36 (first date: Wed, 23 Dec 2026 20:37:05 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "2 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "1 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "4 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
+  "CNBC Finance": "6 (first date: Tue, 22 Dec 2026 05:53:00 GMT)",
+  "NPR Business": "8 (first date: Thu, 24 Dec 2026 03:43:50 -0500)",
+  "NPR Economy": "4 (first date: Thu, 24 Dec 2026 04:46:52 -0500)",
+  "PBS NewsHour (economy)": "8 (first date: Wed, 23 Dec 2026 18:30:32 -0500)",
+  "CBS MoneyWatch": "14 (first date: Thu, 24 Dec 2026 05:00:09 -0500)",
+  "The Guardian (US business)": "8 (first date: Wed, 23 Dec 2026 12:30:32 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "title": "FNA, AV Villas and BBVA have the lowest non-VIS mortgage rates in Colombia, from 12.36% for 15 to 20 years",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/fna-av-villas-y-bbva-los-bancos-con-las-tasas-mas-bajas-para-creditos-hipotecarios-4553535"
+   },
+   "summary": "According to La República, using Superintendencia Financiera data from December 11, 2026, the Fondo Nacional del Ahorro (FNA) has the lowest average rate for non-VIS home loans of more than 15 and up to 20 years, at 12.36%. AV Villas follows at 14.95% and BBVA at 15.05%. For loans of more than 7 and up to 15 years, FNA also leads at 11.72%, and Banco Unión has the highest at 18%. The figures are weighted averages, so an individual loan can differ. The paper adds that rates may rise after BanRep raised its policy rate by 25 basis points (a quarter of a percentage point) to 12.50% last week.",
+   "actors": [
+    {
+     "name": "Home buyers with non-VIS loans",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Rates differ by up to 6.28 points between banks for 7 to 15 years, so comparing lenders matters, and rates may rise after BanRep's increase."
+    },
+    {
+     "name": "Fondo Nacional del Ahorro",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "It has the lowest average rates in both terms: 12.36% and 11.72%."
+    },
+    {
+     "name": "Banco Unión",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "It has the highest average rate for 7 to 15 years, at 18%, which makes it the costliest option in that range."
+    },
+    {
+     "name": "Banco de Bogotá, Bancolombia and Banco de Occidente",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They are among the highest rates for 15 to 20 years, between 15.68% and 15.75%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether mortgage rates rise after BanRep's increase to 12.50%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Superintendencia Financiera weekly rate data with the December 11 figures."
+    },
+    {
+     "text": "Whether FNA keeps the lowest rates in both terms",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next published weighted average rates by bank."
+    }
+   ],
+   "unknowns": [
+    "How much will banks raise mortgage rates after BanRep's decision?",
+    "What rate would an individual borrower get with their credit history?",
+    "Does FNA's lower rate apply to all buyers?"
+   ],
+   "tags": [
+    "mortgages",
+    "interest rates",
+    "FNA",
+    "BanRep",
+    "Colombia",
+    "housing"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "After the central bank raised its rate, bank loan rates tend to rise.",
+      "why_es": "Tras el alza de tasa del Banco de la República, las tasas de los créditos suelen subir."
+     },
+     {
+      "en": "Mortgage payments",
+      "es": "La cuota de la vivienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If rates rise, the monthly payment on a new mortgage tends to be higher.",
+      "why_es": "Si las tasas suben, la cuota mensual de un crédito de vivienda nuevo suele ser más alta."
+     }
+    ]
+   },
+   "es": {
+    "title": "FNA, AV Villas y BBVA tienen las tasas más bajas de crédito de vivienda no VIS, desde 12,36 % a 15-20 años",
+    "summary": "Según La República, con datos de la Superintendencia Financiera del 11 de diciembre de 2026, el Fondo Nacional del Ahorro (FNA) tiene la tasa promedio más baja para créditos no VIS de más de 15 y hasta 20 años, con 12,36 %. Le siguen AV Villas con 14,95 % y BBVA con 15,05 %. En créditos de más de 7 y hasta 15 años, el FNA también lidera con 11,72 % y el Banco Unión tiene la más alta, con 18 %. Cada cifra es un promedio ponderado, así que un crédito individual puede variar. El diario agrega que las tasas podrían subir tras el alza de 25 puntos básicos (un cuarto de punto porcentual) del Banco de la República, que dejó su tasa en 12,50 % la semana pasada.",
+    "actors": [
+     {
+      "name": "Compradores de vivienda con créditos no VIS",
+      "reason": "Las tasas difieren hasta 6,28 puntos entre bancos a 7-15 años, así que comparar importa, y pueden subir tras el alza del BanRep."
+     },
+     {
+      "name": "Fondo Nacional del Ahorro",
+      "reason": "Tiene las tasas promedio más bajas en ambos plazos: 12,36 % y 11,72 %."
+     },
+     {
+      "name": "Banco Unión",
+      "reason": "Tiene la tasa promedio más alta a 7-15 años, con 18 %, la opción más cara en ese rango."
+     },
+     {
+      "name": "Banco de Bogotá, Bancolombia y Banco de Occidente",
+      "reason": "Están entre las tasas más altas a 15-20 años, entre 15,68 % y 15,75 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las tasas hipotecarias suben tras el alza del BanRep a 12,50 %",
+      "note": "Comparar los próximos datos semanales de tasas de la Superintendencia Financiera con las cifras del 11 de diciembre."
+     },
+     {
+      "text": "Si el FNA mantiene las tasas más bajas en ambos plazos",
+      "note": "Revisar los próximos promedios ponderados por banco."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto subirán los bancos las tasas hipotecarias tras la decisión del BanRep?",
+     "¿Qué tasa recibiría un cliente según su historial crediticio?",
+     "¿La tasa más baja del FNA aplica a todos los compradores?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "title": "US core inflation rose to 3.4% in November, a three-year high, the Fed's preferred gauge shows",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   },
+   "summary": "The personal consumption expenditures price index, the Fed's preferred inflation gauge, rose at a 3.8% annual rate in November, according to the Commerce Department. Economists polled by Dow Jones had expected 3.7%. Core inflation, which leaves out food and energy, reached 3.4%, a three-year high, against an expected 3.3%. After the report, US stock futures fell and the 10-year Treasury note yield rose above 5.02%. The Fed raised its benchmark rate by a quarter percentage point earlier this month.",
+   "actors": [
+    {
+     "name": "US households and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation above forecasts raises the chance of more Fed rate hikes, which would keep loans and cards expensive."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Stock futures fell after the release, as investors fear more rate hikes would slow the economy."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Hot inflation adds pressure to keep raising rates, while Chair Kevin Warsh has said he does not think inflation is deteriorating."
+    },
+    {
+     "name": "Treasury bond holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Yields rose, with the 10-year note above 5.02%, which means bond prices fell."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its next meeting on interest rates?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next rate decision and statement."
+    },
+    {
+     "text": "Will core inflation keep rising in the December report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Commerce Department release with the 3.4% reading."
+    },
+    {
+     "text": "Where will the 10-year Treasury yield settle after the release?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track the daily yield against the 5.02% level."
+    }
+   ],
+   "unknowns": [
+    "How many more rate hikes will the Fed make in 2027?",
+    "Is inflation near its peak or still rising?",
+    "How much will higher rates slow economic growth?"
+   ],
+   "tags": [
+    "PCE",
+    "inflation",
+    "Fed",
+    "Treasury yields",
+    "US economy"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Hotter inflation tends to lead the Fed to keep raising rates, which tends to make borrowing more expensive.",
+      "why_es": "Una inflación más alta suele llevar a la Fed a seguir subiendo tasas, lo que suele encarecer los créditos."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to push up what banks pay savers on CDs.",
+      "why_es": "Tasas más altas de la Fed suelen subir lo que los bancos pagan a quienes ahorran."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Inflation came in above forecasts, so prices are rising faster than expected.",
+      "why_es": "La inflación superó lo esperado, así que los precios suben más rápido de lo previsto."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación básica en EE. UU. subió a 3,4 % en noviembre, un máximo en tres años, según la medida que prefiere la Fed",
+    "summary": "El índice de precios del gasto de consumo personal, la medida de inflación que prefiere la Fed, subió 3,8 % anual en noviembre, según el Departamento de Comercio. Los economistas consultados por Dow Jones esperaban 3,7 %. La inflación básica, que no incluye alimentos ni energía, llegó a 3,4 %, un máximo en tres años, frente a 3,3 % esperado. Tras el informe, los futuros de las acciones cayeron y el rendimiento del bono del Tesoro a 10 años superó 5,02 %. La Fed subió su tasa de referencia un cuarto de punto porcentual a comienzos de este mes.",
+    "actors": [
+     {
+      "name": "Hogares y deudores en EE. UU.",
+      "reason": "Una inflación mayor a la esperada aumenta la posibilidad de más alzas de la Fed, lo que mantendría caros los créditos y las tarjetas."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Los futuros de las acciones cayeron tras el dato, pues se teme que más alzas de tasas frenen la economía."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La inflación alta presiona para seguir subiendo tasas, aunque el presidente Kevin Warsh dice que no cree que la inflación esté empeorando."
+     },
+     {
+      "name": "Tenedores de bonos del Tesoro",
+      "reason": "El rendimiento subió y el bono a 10 años superó 5,02 %, lo que significa que los precios de los bonos bajaron."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá la Fed sobre las tasas de interés en su próxima reunión.",
+      "note": "Revisar la próxima decisión y el comunicado de la Fed."
+     },
+     {
+      "text": "Si la inflación básica seguirá subiendo en el informe de diciembre.",
+      "note": "Comparar la próxima publicación del Departamento de Comercio con el 3,4 % actual."
+     },
+     {
+      "text": "Dónde se ubicará el rendimiento del bono del Tesoro a 10 años tras el dato.",
+      "note": "Seguir el dato diario frente al nivel de 5,02 %."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántas alzas más hará la Fed en 2027?",
+     "¿La inflación está cerca de su techo o sigue subiendo?",
+     "¿Cuánto frenarán las tasas más altas el crecimiento económico?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "title": "Analysts say the dollar could end 2026 near 3,400 pesos after BanRep raised its rate to 12.50%",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/precio-dolar-colombia-2026-baja-tasas-banco-republica-CB45224035"
+   },
+   "summary": "BanRep raised its benchmark interest rate from 12.25% to 12.50%, a move most analysts did not expect. Analysts quoted by El Colombiano say the higher rate makes investing in pesos more attractive and could push the dollar down, toward about 3,400 pesos by year end. They also warn that fiscal risk and a strong dollar worldwide could limit the fall. Annual inflation was 6.62% in November, and a Bloomberg compilation of analyst estimates puts the dollar near 3,500 pesos at the end of 2027.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A wider rate gap with the US makes pesos more attractive to investors, which tends to strengthen the currency."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Its foreign borrowing adds dollars and supports the peso now, but weaker public accounts are a risk for the currency later, according to Greyhound Trading."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar trades in the last days of 2026 compared with 3,400 pesos",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official exchange rate (TRM) published by the Superfinanciera."
+    },
+    {
+     "text": "What BanRep decides on its next meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the BanRep decision statement when it is published."
+    },
+    {
+     "text": "Whether the dollar stays within the 3,400 to 3,600 pesos range one analyst expects",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the daily exchange rate with that range."
+    }
+   ],
+   "unknowns": [
+    "How long BanRep will keep rates high before cutting",
+    "How much the government's fiscal situation will weigh on the peso",
+    "Whether the dollar will keep gaining strength worldwide"
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "BanRep",
+    "interest rates",
+    "inflation",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans and cards.",
+      "why_es": "Cuando el Banco de la República sube su tasa, los bancos suelen cobrar más por créditos y tarjetas."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay on savings.",
+      "why_es": "Una tasa más alta del Banco de la República suele subir lo que los bancos pagan por el ahorro."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "Higher peso rates tend to draw investors and push the dollar down, which helps whoever pays in dollars and hurts whoever receives them.",
+      "why_es": "Tasas más altas en pesos suelen atraer inversionistas y bajar el dólar, lo que ayuda a quien paga en dólares y perjudica a quien los recibe."
+     }
+    ]
+   },
+   "es": {
+    "title": "Analistas ven el dólar cerca de $3.400 a fin de 2026 tras la subida de tasas del Banco de la República a 12,50 %",
+    "summary": "El Banco de la República subió su tasa de referencia de 12,25 % a 12,50 %, algo que la mayoría de los analistas no esperaba. Según analistas citados por El Colombiano, la tasa más alta vuelve más atractivo invertir en pesos y podría bajar el dólar hacia unos $3.400 a fin de año. También advierten que el riesgo fiscal y la fortaleza del dólar en el mundo podrían limitar la caída. La inflación anual fue 6,62 % en noviembre, y un consenso de analistas recopilado por Bloomberg ubica el dólar cerca de $3.500 al cierre de 2027.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Un mayor diferencial de tasas con Estados Unidos hace más atractivos los pesos para los inversionistas, lo que suele fortalecer la moneda."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Su endeudamiento externo aporta dólares y apoya el peso hoy, pero el deterioro de las cuentas públicas es un riesgo para la moneda más adelante, según Greyhound Trading."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde cotiza el dólar en los últimos días de 2026 frente a $3.400",
+      "note": "Revisar la TRM oficial publicada por la Superfinanciera."
+     },
+     {
+      "text": "Qué decidirá el Banco de la República en su próxima reunión",
+      "note": "Leer el comunicado de la decisión cuando se publique."
+     },
+     {
+      "text": "Si el dólar se queda en el rango de $3.400 a $3.600 que espera un analista",
+      "note": "Comparar la tasa de cambio diaria con ese rango."
+     }
+    ],
+    "unknowns": [
+     "Cuánto tiempo mantendrá el Banco de la República las tasas altas antes de bajarlas",
+     "Cuánto pesará la situación fiscal del Gobierno sobre el peso",
+     "Si el dólar seguirá ganando fuerza en el mundo"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "title": "US prices rose 3.8% in November from a year earlier, more than expected",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip"
+   },
+   "summary": "NPR reports that the Commerce Department's inflation measure, the one the Fed follows most closely, shows prices in November were 3.8% higher than a year earlier. That is more than forecasters expected, even though gasoline and diesel prices fell. Core inflation, which leaves out food and energy, was the highest in three years. A second Commerce Department report shows the economy grew at a healthy pace in July, August and September, and Americans saved a little over 4% of their disposable income in November.",
+   "actors": [
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Prices keep rising, incomes are not quite keeping pace with spending, and the savings rate is lower than at the start of last year."
+    },
+    {
+     "name": "The Fed",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Economist Ben Ayers of Nationwide expects it to raise interest rates again in January because inflation is stubborn, while growth stays solid."
+    },
+    {
+     "name": "US stock market",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "All the major indexes closed higher on the day of the report, according to NPR."
+    },
+    {
+     "name": "Businesses",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Many say they face higher costs and pass them on to customers, while investment and exports helped growth."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement after the meeting; Ayers expects another rate increase, after two since September."
+    },
+    {
+     "text": "How fast will consumer spending grow in the last months of the year?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Commerce Department spending reports with Ayers' expectation of slower growth."
+    },
+    {
+     "text": "Will fuel costs from earlier months keep feeding into grocery prices?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly inflation reports for food and core prices."
+    }
+   ],
+   "unknowns": [
+    "How much higher were November prices than forecasters expected?",
+    "How many more Fed rate increases will be needed?",
+    "How long will households keep spending by using credit cards and savings?"
+   ],
+   "tags": [
+    "inflation",
+    "Fed",
+    "consumer spending",
+    "GDP",
+    "US economy"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the Fed raises rates again, borrowing tends to get more expensive.",
+      "why_es": "Si la Fed sube de nuevo sus tasas, endeudarse suele salir más caro."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher business costs tend to be passed on to shoppers.",
+      "why_es": "Cuando suben los costos de las empresas, suelen trasladarse a los compradores."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay on CDs.",
+      "why_es": "Tasas más altas de la Fed suelen subir lo que los bancos pagan por los certificados de depósito."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los precios en EE. UU. subieron 3,8 % en noviembre frente a un año antes, más de lo esperado",
+    "summary": "Según NPR, la medida de inflación del Departamento de Comercio, la que más sigue la Fed, muestra que los precios de noviembre fueron 3,8 % más altos que un año antes. Es más de lo que esperaban los analistas, aunque la gasolina y el diésel bajaron. La inflación básica, que excluye alimentos y energía, fue la más alta en tres años. Otro informe del Departamento de Comercio indica que la economía creció a buen ritmo entre julio y septiembre, y que los estadounidenses ahorraron poco más de 4 % de su ingreso disponible en noviembre.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Los precios siguen subiendo, los ingresos no alcanzan del todo para el gasto y el ahorro es menor que al inicio del año pasado."
+     },
+     {
+      "name": "La Fed",
+      "reason": "El economista Ben Ayers, de Nationwide, espera que suba las tasas de nuevo en enero por la inflación persistente, mientras el crecimiento sigue sólido."
+     },
+     {
+      "name": "Bolsa de EE. UU.",
+      "reason": "Todos los índices principales cerraron al alza el día del informe, según NPR."
+     },
+     {
+      "name": "Empresas",
+      "reason": "Muchas dicen que enfrentan costos más altos y los trasladan a los clientes, mientras la inversión y las exportaciones ayudaron al crecimiento."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de enero?",
+      "note": "Revisar el comunicado de la Fed tras la reunión; Ayers espera otra subida de tasas, después de dos desde septiembre."
+     },
+     {
+      "text": "¿Qué tan rápido crecerá el gasto de los consumidores en los últimos meses del año?",
+      "note": "Comparar los próximos informes de gasto del Departamento de Comercio con la expectativa de Ayers de un crecimiento más lento."
+     },
+     {
+      "text": "¿Seguirán los costos de combustible de meses anteriores llegando a los precios de los alimentos?",
+      "note": "Revisar los próximos informes mensuales de inflación en alimentos y en inflación básica."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto más altos fueron los precios de noviembre frente a lo que esperaban los analistas?",
+     "¿Cuántas subidas más de tasas hará falta que haga la Fed?",
+     "¿Hasta cuándo seguirán gastando los hogares con tarjetas de crédito y ahorros?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-us-population-grew-0-15-to-342-million-as-more-m",
+   "title": "US population grew 0.15% to 342 million as more migrants left than arrived",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs"
+   },
+   "summary": "The census reported last week that the US population reached 342 million in July, only 0.15% more than a year earlier. That is the smallest increase on record, down from 0.5% in 2025 and 1% in 2024. For the first time since the 1930s, more migrants left than arrived. The White House called it a win. Columnist Eduardo Porter argues that the evidence suggests US-born workers will not benefit and that fewer workers is reducing hiring overall.",
+   "actors": [
+    {
+     "name": "US farms and construction firms",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Porter argues that fewer immigrant workers makes hiring harder and slows building and farm work."
+    },
+    {
+     "name": "US-born workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The White House says wages are rising, while Porter says the evidence shows no gain in jobs for them."
+    },
+    {
+     "name": "Trump administration",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The slowdown in population growth matches its goal of cutting immigration, and it claimed credit."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will monthly US jobs reports show slower hiring as the pool of workers shrinks?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the monthly jobs reports from the Bureau of Labor Statistics."
+    },
+    {
+     "text": "What will happen to US rents and wages as immigration stays low?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare rent and wage data in coming releases with the White House claims."
+    }
+   ],
+   "unknowns": [
+    "Will the population start to shrink, as the author expects?",
+    "Will wages for US-born workers rise as the White House says?",
+    "How much of weaker hiring comes from fewer workers rather than weaker demand?"
+   ],
+   "tags": [
+    "immigration",
+    "census",
+    "US jobs",
+    "population",
+    "wages"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, fewer workers tends to mean slower business growth and less hiring overall.",
+      "why_es": "Si pasa, que haya menos trabajadores suele traducirse en menos crecimiento de las empresas y menos contratación."
+     }
+    ]
+   },
+   "es": {
+    "title": "La población de EE. UU. creció 0,15 % a 342 millones porque salieron más migrantes de los que llegaron",
+    "summary": "El censo informó la semana pasada que la población de EE. UU. llegó a 342 millones en julio, apenas 0,15 % más que un año antes. Es el menor aumento registrado, frente a 0,5 % en 2025 y 1 % en 2024. Por primera vez desde la década de 1930 salieron más migrantes de los que llegaron. La Casa Blanca lo calificó de triunfo. El columnista Eduardo Porter sostiene que la evidencia indica que los trabajadores nacidos en EE. UU. no se beneficiarán y que tener menos trabajadores reduce la contratación en general.",
+    "actors": [
+     {
+      "name": "Granjas y constructoras de EE. UU.",
+      "reason": "Porter sostiene que menos trabajadores inmigrantes dificulta contratar y frena la construcción y el trabajo agrícola."
+     },
+     {
+      "name": "Trabajadores nacidos en EE. UU.",
+      "reason": "La Casa Blanca dice que los salarios suben, mientras Porter afirma que la evidencia no muestra más empleos para ellos."
+     },
+     {
+      "name": "Gobierno de Trump",
+      "reason": "El freno al crecimiento de la población coincide con su meta de reducir la inmigración y se atribuyó el mérito."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Los informes mensuales de empleo de EE. UU. mostrarán menor contratación a medida que se reduce el grupo de trabajadores?",
+      "note": "Revisar los informes mensuales de empleo de la Oficina de Estadísticas Laborales."
+     },
+     {
+      "text": "¿Qué pasará con los arriendos y los salarios en EE. UU. si la inmigración sigue baja?",
+      "note": "Comparar los datos de arriendos y salarios de próximas publicaciones con lo que dice la Casa Blanca."
+     }
+    ],
+    "unknowns": [
+     "¿La población empezará a caer, como espera el autor?",
+     "¿Subirán los salarios de los trabajadores nacidos en EE. UU., como dice la Casa Blanca?",
+     "¿Cuánto de la menor contratación se debe a menos trabajadores y no a menor demanda?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "title": "Corficolombiana projects Colombia's 2026 inflation at 6.88%, higher than 2025",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/esta-habria-sido-la-inflacion-en-colombia-total-durante-el-2026-dato-es-clave-para-aumento-de-arriendos-y-pensiones/"
+   },
+   "summary": "Corficolombiana's research team projects that prices rose 0.51% in December and that inflation for 2026 closed at 6.88%. That would be higher than in 2025 but below the 7% analysts expected early in the year. According to the report, services, regulated prices (such as electricity and gas, pushed up by El Niño) and food drove the rise. The report expects goods prices to change by -0.10% in the month, because a stronger peso makes imports cheaper. DANE will publish the official figure in the coming weeks.",
+   "actors": [
+    {
+     "name": "Renters and landlords",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The report says rents are among the biggest upward pressures, and the annual figure is used for rent and pension increases."
+    },
+    {
+     "name": "Households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher electricity and gas rates and pricier services and eating out cut purchasing power."
+    },
+    {
+     "name": "Importers and car buyers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The report expects the stronger peso to lower imported goods prices, especially vehicles."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What official 2026 inflation figure will DANE report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's published annual CPI with the 6.88% projection."
+    },
+    {
+     "text": "How much will rents and pensions rise for 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check increases against the official annual inflation figure once published."
+    }
+   ],
+   "unknowns": [
+    "What exact date will DANE publish the figure?",
+    "Will the official figure match the 6.88% projection?",
+    "How long will El Niño keep electricity and gas rates high?"
+   ],
+   "tags": [
+    "inflation",
+    "DANE",
+    "Corficolombiana",
+    "rents",
+    "El Niño"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the projection holds, prices tend to rise faster than in 2025, since services and regulated prices outweigh falling goods prices.",
+      "why_es": "Si la proyección se cumple, los precios suelen subir más rápido que en 2025, porque servicios y regulados pesan más que la baja de los bienes."
+     },
+     {
+      "en": "Rent increases",
+      "es": "El aumento de los arriendos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Rent increases are often tied to the annual inflation figure, so higher inflation tends to mean bigger increases.",
+      "why_es": "Los arriendos suelen ajustarse con la inflación anual, así que una inflación mayor suele traer aumentos más altos."
+     },
+     {
+      "en": "Electricity and gas bills",
+      "es": "Las facturas de luz y gas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "El Niño tends to push up energy rates.",
+      "why_es": "El fenómeno de El Niño suele subir las tarifas de energía."
+     }
+    ]
+   },
+   "es": {
+    "title": "Corficolombiana proyecta que la inflación de Colombia en 2026 fue de 6,88 %, más alta que en 2025",
+    "summary": "El equipo de investigaciones de Corficolombiana proyecta que los precios subieron 0,51 % en diciembre y que la inflación de 2026 cerró en 6,88 %. Sería más alta que en 2025, pero menor al 7 % que esperaban los analistas a comienzos del año. Según el informe, subieron los servicios, los precios regulados (como luz y gas, empujados por El Niño) y los alimentos. El informe espera que los bienes varíen -0,10 % en el mes, porque un peso más fuerte abarata lo importado. El DANE publicará la cifra oficial en las próximas semanas.",
+    "actors": [
+     {
+      "name": "Arrendatarios y arrendadores",
+      "reason": "El informe dice que los arriendos están entre las mayores presiones al alza, y la inflación anual se usa para ajustar arriendos y pensiones."
+     },
+     {
+      "name": "Hogares",
+      "reason": "Tarifas más altas de luz y gas, y servicios y comidas fuera de casa más caros, restan poder de compra."
+     },
+     {
+      "name": "Importadores y compradores de carros",
+      "reason": "El informe espera que el peso más fuerte abarate los bienes importados, sobre todo los vehículos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué cifra oficial de inflación de 2026 reportará el DANE?",
+      "note": "Comparar el IPC anual publicado por el DANE con la proyección de 6,88 %."
+     },
+     {
+      "text": "¿Cuánto subirán los arriendos y las pensiones en 2027?",
+      "note": "Revisar los aumentos frente a la inflación anual oficial cuando se publique."
+     }
+    ],
+    "unknowns": [
+     "¿En qué fecha exacta publicará el DANE la cifra?",
+     "¿La cifra oficial coincidirá con la proyección de 6,88 %?",
+     "¿Cuánto tiempo seguirán altas las tarifas de luz y gas por El Niño?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 271,
+  "after_filter": 88,
+  "sample": [
+   "FNA, AV Villas y BBVA figuran entre las tasas más bajas en créditos hipotecarios",
+   "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "Precio del dólar estaría por debajo de $3.400 para fin de año: estas son las razones",
+   "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+   "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+   "Esta habría sido la inflación en Colombia total durante el 2026: Dato es clave para aument",
+   "U.S. and China agree to extend their trade truce for 6 months",
+   "Producer Price Index: November 2026 (BLS data)"
+  ],
+  "dropped": {
+   "seen": 18,
+   "skip": 10,
+   "no_topic": 140,
+   "duplicate": 3
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Federal Reserve Board announces that its additional capital requiremen"
+   ],
+   [
+    "A",
+    0,
+    "EU natural gas storage levels are the lowest since 2012"
+   ],
+   [
+    "B",
+    4,
+    "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %,"
+   ]
+  ]
+ },
+ "this_run": [
+  "La República | FNA, AV Villas y BBVA figuran entre las tasas más bajas en créditos hipotecarios",
+  "CNBC Economy | Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+  "El Colombiano (negocios) | Precio del dólar estaría por debajo de $3.400 para fin de año: estas son las razones",
+  "NPR Economy | Despite higher inflation than expected, experts say economy is growing at healthy clip",
+  "The Guardian (US business) | Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+  "Valora Analitik | Esta habría sido la inflación en Colombia total durante el 2026: Dato es clave para aument"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Inflación medida por el PCE de EE.UU. subió 3,8% anual en noviembre y superó expectativas",
+   "url": "https://www.larepublica.co/globoeconomia/inflacion-medida-por-el-pce-de-estados-unidos-subio-3-8-anual-en-noviembre-4553363",
+   "duplicate_of": "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia se aleja de los $3.500 y cierra en $3.419",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-se-aleja-de-los-3-500-y-cierra-en-3-419/",
+   "duplicate_of": "Así quedó el dólar en casas de cambio y billeteras tras tocar máximo de $3.500",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Economía de Antioquia habría crecido 2,5% en 2026 y apunta a superar el 3% en 2027",
+   "url": "https://www.elcolombiano.com/negocios/cuanto-crecio-economia-antioquia-2026-proyeccion-crecimiento-2027-NF45159026",
+   "duplicate_of": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "title": "FNA, AV Villas and BBVA have the lowest non-VIS mortgage rates in Colombia, from 12.36% for 15 to 20 years",
+   "url": "https://www.larepublica.co/finanzas/fna-av-villas-y-bbva-los-bancos-con-las-tasas-mas-bajas-para-creditos-hipotecarios-4553535",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "'Non-VIS' (vivienda no VIS, housing that is not government-subsidized social housing) is not explained in the title or summary. Most Colombian readers know the term, but a short gloss would help.",
+     "The rates do not say whether they are annual effective rates. The source does not specify this either.",
+     "The 'adverse' impact for Banco Unión and for Banco de Bogotá/Bancolombia/Occidente, and the 'favorable' impact for FNA, are read from the borrower's point of view. The source only ranks the rates and does not say how this affects the lenders. Consider rewording the reasons so they are clearly about borrowers.",
+     "The category 'Macro data' could arguably be 'Banking' or 'Personal finance'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 4,
+     "issues": [],
+     "minor": [
+      "Category 'Macro data' is a loose fit. This is bank-by-bank mortgage rate comparison data; a banking or credit category may fit better.",
+      "The 'adverse' impact for Banco Unión, Banco de Bogotá, Bancolombia and Banco de Occidente is read from the borrower's side. The source only reports their rates as the highest, not any effect on the banks' business. Wording could make clear these are the costlier options for buyers.",
+      "The title uses 'non-VIS' without explaining it (VIS = vivienda de interés social, Colombian social-interest housing). It is common in Colombia, but a short gloss in the summary would help.",
+      "The title's 12.36% has no date reference. The summary supplies December 11, 2026, so this is not misleading."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "publishedAt": "2026-12-24T11:33:59.961309+00:00"
+  },
+  {
+   "id": "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "title": "US core inflation rose to 3.4% in November, a three-year high, the Fed's preferred gauge shows",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The English move label 'What a CD pays' does not say 'in the US', while the Spanish 'Lo que paga un CDT en EE. UU.' does. Align them, for example 'What a US CD pays'.",
+     "The summary uses 'stock futures' and '10-year Treasury note yield' without a short explanation. A plain gloss would help non-finance readers, for example 'bets on where stocks will open' and 'the interest rate the US government pays to borrow for 10 years'.",
+     "The summary could mention that October's figure was revised up to 3.9%, which shows annual PCE inflation eased slightly in November. The omission is not wrong."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-24T11:33:59.975384+00:00"
+  },
+  {
+   "id": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "title": "Analysts say the dollar could end 2026 near 3,400 pesos after BanRep raised its rate to 12.50%",
+   "url": "https://www.elcolombiano.com/negocios/precio-dolar-colombia-2026-baja-tasas-banco-republica-CB45224035",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English title and summary use the abbreviation 'BanRep' without saying it is Colombia's central bank (Banco de la República). The Spanish version spells it out, so consider 'Colombia's central bank (BanRep)' on first mention.",
+     "'Fiscal risk' in the summary could be briefly explained for non-finance readers, e.g. 'risk from the government's weak public finances'.",
+     "The third watch item has no due date. The 3,400–3,600 range from analyst Gregorio Gandini is his estimate for the close of 2026, so 'due' could be set to 2026-12-31 and the text could say 'at the end of 2026'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "The actor 'Households and firms with loans' is marked 'adverse' because a higher rate makes credit more expensive. The source never discusses loans, credit costs or borrowers, so this impact has no support in the source."
+     ],
+     "minor": [
+      "The English title and summary use 'BanRep' without spelling it out as Banco de la República, Colombia's central bank. The Spanish version uses the full name.",
+      "The watch item on the 3,400–3,600 pesos range has no due date. The analyst (Gregorio Gandini) gave that range for the close of 2026, so the due date could be 2026-12-31.",
+      "The source headline says the dollar 'would be below $3,400' at year end, while the body says 'near $3,400'. The draft's 'near' follows the body and is acceptable."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-24T11:33:59.987422+00:00"
+  },
+  {
+   "id": "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "title": "US prices rose 3.8% in November from a year earlier, more than expected",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The summary credits the November savings rate to the 'second Commerce Department report' (GDP). The source does not say which of the two reports gave the savings figure, and it more likely comes from the spending and income report that includes the inflation measure. Safer: 'Commerce Department data also show...'",
+     "The unknown 'How many more Fed rate increases will be needed?' (ES: '¿Cuántas subidas más...?') assumes at least one more hike. Neutral wording such as 'Will the Fed need to raise rates further, and by how much?' would be better.",
+     "'Disposable income' in the summary could be glossed briefly for non-finance readers (e.g. 'income after taxes').",
+     "The English meaning label 'What a CD pays' uses an unexplained abbreviation, and the Spanish label adds 'en EE. UU.'. Consider 'What a bank certificate of deposit (CD) pays in the US' for clarity and parity.",
+     "The Fed actor's 'mixed' impact is loosely framed; the reason describes Ayers' expectation rather than an impact on the Fed. Acceptable but could be clearer."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-23-us-population-grew-0-15-to-342-million-as-more-m",
+   "title": "US population grew 0.15% to 342 million as more migrants left than arrived",
+   "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The 'meaning' move 'Jobs and raises' (es: 'Empleo y aumentos de sueldo') is marked dir -1, so it says raises fall. Standard textbook economics says a smaller labor supply tends to push wages up for the workers who remain, even as total employment falls. The source does not say wages fall either: it reports farm wages have risen slightly. The why_en/why_es text only explains hiring, not raises. Limit the move to jobs/hiring, or treat wages separately.",
+     "The actor reason for 'US farms and construction firms' says fewer immigrant workers 'slows building and farm work' (es: 'frena la construcción y el trabajo agrícola'). The source supports slower building. For farms it says only that farmers found it harder to hire, paid somewhat higher wages and turned to H-2A visas. It does not say farm work slowed."
+    ],
+    "minor": [
+     "The title gives 'grew 0.15%' without a time frame or date. Adding 'in the year to July 2026' (es: 'en el año hasta julio de 2026') would make the figure clearer.",
+     "Grammar in the English summary: 'fewer workers is reducing hiring' reads awkwardly; 'having fewer workers is reducing hiring' would be clearer.",
+     "Category 'Macro data' is acceptable, but the piece is an opinion analysis column built on census data; consider noting that it is analysis."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "title": "Corficolombiana projects Colombia's 2026 inflation at 6.88%, higher than 2025",
+   "url": "https://www.valoraanalitik.com/esta-habria-sido-la-inflacion-en-colombia-total-durante-el-2026-dato-es-clave-para-aumento-de-arriendos-y-pensiones/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The watch note uses 'annual CPI' / 'IPC anual' without spelling it out (consumer price index); the main text says 'inflation', so it is not confusing.",
+     "El Niño is not explained, though the brief does state its effect on electricity and gas rates."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "The source gives the -0.10% monthly change in goods prices only as a projection ('se espera una variación mensual de -0,10 %'). The Spanish summary states it as a fact in a standalone sentence ('Los bienes bajaron 0,10 % en el mes'), with nothing tying it to the report. The English places it under 'The report says' but still uses the past tense 'fell'. This presents a forecast as fact, and the two versions differ in how they frame it.",
+      "The 'meaning' move 'How fast prices rise' has dir -1 and good 1, telling readers price growth is slowing. The source's main finding is the opposite: the CPI 're-accelerated' at year-end, and 2026 inflation would end higher than 2025. Only the goods component is falling. A reader would take this as inflation easing overall, which contradicts the story. The move should reflect overall acceleration (dir 1, good -1) or be relabeled clearly as the goods-only component."
+     ],
+     "minor": [
+      "DANE could be briefly explained the first time it appears (Colombia's national statistics agency) for readers without background.",
+      "The draft could say that the services (7.29%) and regulated (8.28%) annual rates are also projections, if those figures are added later."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-24T11:33:59.999845+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-24T11:34:00.906116+00:00",
+  "stories": 40,
+  "with_analysis": 2,
+  "missing": [
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
+   "2026-12-13-colombian-economists-now-expect-smaller-interest",
+   "2026-12-09-economist-furman-says-a-fed-rate-hike-would-slow",
+   "2026-12-10-us-prices-rose-3-7-in-november-from-a-year-earli"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 9,
+   "review": 9
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 3,
+  "tokens": {
+   "draft": {
+    "in": 51080,
+    "out": 17763
+   },
+   "review": {
+    "in": 43379,
+    "out": 11138
+   }
+  },
+  "money": {
+   "run_usd": 0.6761,
+   "today_usd": 0.6761,
+   "allow_today_usd": 1.569,
+   "run_limit_usd": 0.7845,
+   "month_usd": 9.6928,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}

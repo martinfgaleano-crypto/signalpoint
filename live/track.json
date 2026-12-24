@@ -14,36 +14,12 @@
   },
   {
    "event": "trm_down",
-   "asset": "brent",
-   "h": 5,
-   "dir": "down",
-   "share": 45,
-   "base": 54,
-   "n": 120,
-   "level": "suggestive",
-   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
-   "date": "2026-12-10"
-  },
-  {
-   "event": "trm_down",
    "asset": "sp500",
    "h": 20,
    "dir": "up",
    "share": 73,
    "base": 63,
    "n": 125,
-   "level": "suggestive",
-   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
-   "date": "2026-12-12"
-  },
-  {
-   "event": "trm_down",
-   "asset": "brent",
-   "h": 5,
-   "dir": "down",
-   "share": 45,
-   "base": 54,
-   "n": 120,
    "level": "suggestive",
    "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
    "date": "2026-12-12"
@@ -169,13 +145,43 @@
    "closedOn": "2026-12-18",
    "realized": 0.14,
    "held": true
+  },
+  {
+   "event": "trm_down",
+   "asset": "brent",
+   "h": 5,
+   "dir": "down",
+   "share": 45,
+   "base": 54,
+   "n": 120,
+   "level": "suggestive",
+   "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+   "date": "2026-12-10",
+   "closedOn": "2026-12-17",
+   "realized": 1.94,
+   "held": false
+  },
+  {
+   "event": "trm_down",
+   "asset": "brent",
+   "h": 5,
+   "dir": "down",
+   "share": 45,
+   "base": 54,
+   "n": 120,
+   "level": "suggestive",
+   "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+   "date": "2026-12-12",
+   "closedOn": "2026-12-18",
+   "realized": 7.14,
+   "held": false
   }
  ],
  "summary": {
-  "open": 4,
-  "closed": 8,
+  "open": 2,
+  "closed": 10,
   "held": 5,
-  "expected": 64,
-  "updatedAt": "2026-12-23"
+  "expected": 62,
+  "updatedAt": "2026-12-24"
  }
 }

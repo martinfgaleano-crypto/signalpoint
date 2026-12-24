@@ -1,6 +1,520 @@
 {
  "briefs": [
   {
+   "id": "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "title": "Corficolombiana projects Colombia's 2026 inflation at 6.88%, higher than 2025",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/esta-habria-sido-la-inflacion-en-colombia-total-durante-el-2026-dato-es-clave-para-aumento-de-arriendos-y-pensiones/"
+   },
+   "summary": "Corficolombiana's research team projects that prices rose 0.51% in December and that inflation for 2026 closed at 6.88%. That would be higher than in 2025 but below the 7% analysts expected early in the year. According to the report, services, regulated prices (such as electricity and gas, pushed up by El Niño) and food drove the rise. The report expects goods prices to change by -0.10% in the month, because a stronger peso makes imports cheaper. DANE will publish the official figure in the coming weeks.",
+   "actors": [
+    {
+     "name": "Renters and landlords",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The report says rents are among the biggest upward pressures, and the annual figure is used for rent and pension increases."
+    },
+    {
+     "name": "Households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher electricity and gas rates and pricier services and eating out cut purchasing power."
+    },
+    {
+     "name": "Importers and car buyers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The report expects the stronger peso to lower imported goods prices, especially vehicles."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What official 2026 inflation figure will DANE report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's published annual CPI with the 6.88% projection."
+    },
+    {
+     "text": "How much will rents and pensions rise for 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check increases against the official annual inflation figure once published."
+    }
+   ],
+   "unknowns": [
+    "What exact date will DANE publish the figure?",
+    "Will the official figure match the 6.88% projection?",
+    "How long will El Niño keep electricity and gas rates high?"
+   ],
+   "tags": [
+    "inflation",
+    "DANE",
+    "Corficolombiana",
+    "rents",
+    "El Niño"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the projection holds, prices tend to rise faster than in 2025, since services and regulated prices outweigh falling goods prices.",
+      "why_es": "Si la proyección se cumple, los precios suelen subir más rápido que en 2025, porque servicios y regulados pesan más que la baja de los bienes."
+     },
+     {
+      "en": "Rent increases",
+      "es": "El aumento de los arriendos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Rent increases are often tied to the annual inflation figure, so higher inflation tends to mean bigger increases.",
+      "why_es": "Los arriendos suelen ajustarse con la inflación anual, así que una inflación mayor suele traer aumentos más altos."
+     },
+     {
+      "en": "Electricity and gas bills",
+      "es": "Las facturas de luz y gas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "El Niño tends to push up energy rates.",
+      "why_es": "El fenómeno de El Niño suele subir las tarifas de energía."
+     }
+    ]
+   },
+   "es": {
+    "title": "Corficolombiana proyecta que la inflación de Colombia en 2026 fue de 6,88 %, más alta que en 2025",
+    "summary": "El equipo de investigaciones de Corficolombiana proyecta que los precios subieron 0,51 % en diciembre y que la inflación de 2026 cerró en 6,88 %. Sería más alta que en 2025, pero menor al 7 % que esperaban los analistas a comienzos del año. Según el informe, subieron los servicios, los precios regulados (como luz y gas, empujados por El Niño) y los alimentos. El informe espera que los bienes varíen -0,10 % en el mes, porque un peso más fuerte abarata lo importado. El DANE publicará la cifra oficial en las próximas semanas.",
+    "actors": [
+     {
+      "name": "Arrendatarios y arrendadores",
+      "reason": "El informe dice que los arriendos están entre las mayores presiones al alza, y la inflación anual se usa para ajustar arriendos y pensiones."
+     },
+     {
+      "name": "Hogares",
+      "reason": "Tarifas más altas de luz y gas, y servicios y comidas fuera de casa más caros, restan poder de compra."
+     },
+     {
+      "name": "Importadores y compradores de carros",
+      "reason": "El informe espera que el peso más fuerte abarate los bienes importados, sobre todo los vehículos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué cifra oficial de inflación de 2026 reportará el DANE?",
+      "note": "Comparar el IPC anual publicado por el DANE con la proyección de 6,88 %."
+     },
+     {
+      "text": "¿Cuánto subirán los arriendos y las pensiones en 2027?",
+      "note": "Revisar los aumentos frente a la inflación anual oficial cuando se publique."
+     }
+    ],
+    "unknowns": [
+     "¿En qué fecha exacta publicará el DANE la cifra?",
+     "¿La cifra oficial coincidirá con la proyección de 6,88 %?",
+     "¿Cuánto tiempo seguirán altas las tarifas de luz y gas por El Niño?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "title": "Analysts say the dollar could end 2026 near 3,400 pesos after BanRep raised its rate to 12.50%",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/precio-dolar-colombia-2026-baja-tasas-banco-republica-CB45224035"
+   },
+   "summary": "BanRep raised its benchmark interest rate from 12.25% to 12.50%, a move most analysts did not expect. Analysts quoted by El Colombiano say the higher rate makes investing in pesos more attractive and could push the dollar down, toward about 3,400 pesos by year end. They also warn that fiscal risk and a strong dollar worldwide could limit the fall. Annual inflation was 6.62% in November, and a Bloomberg compilation of analyst estimates puts the dollar near 3,500 pesos at the end of 2027.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A wider rate gap with the US makes pesos more attractive to investors, which tends to strengthen the currency."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Its foreign borrowing adds dollars and supports the peso now, but weaker public accounts are a risk for the currency later, according to Greyhound Trading."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar trades in the last days of 2026 compared with 3,400 pesos",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official exchange rate (TRM) published by the Superfinanciera."
+    },
+    {
+     "text": "What BanRep decides on its next meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Read the BanRep decision statement when it is published."
+    },
+    {
+     "text": "Whether the dollar stays within the 3,400 to 3,600 pesos range one analyst expects",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the daily exchange rate with that range."
+    }
+   ],
+   "unknowns": [
+    "How long BanRep will keep rates high before cutting",
+    "How much the government's fiscal situation will weigh on the peso",
+    "Whether the dollar will keep gaining strength worldwide"
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "BanRep",
+    "interest rates",
+    "inflation",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans and cards.",
+      "why_es": "Cuando el Banco de la República sube su tasa, los bancos suelen cobrar más por créditos y tarjetas."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay on savings.",
+      "why_es": "Una tasa más alta del Banco de la República suele subir lo que los bancos pagan por el ahorro."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "Higher peso rates tend to draw investors and push the dollar down, which helps whoever pays in dollars and hurts whoever receives them.",
+      "why_es": "Tasas más altas en pesos suelen atraer inversionistas y bajar el dólar, lo que ayuda a quien paga en dólares y perjudica a quien los recibe."
+     }
+    ]
+   },
+   "es": {
+    "title": "Analistas ven el dólar cerca de $3.400 a fin de 2026 tras la subida de tasas del Banco de la República a 12,50 %",
+    "summary": "El Banco de la República subió su tasa de referencia de 12,25 % a 12,50 %, algo que la mayoría de los analistas no esperaba. Según analistas citados por El Colombiano, la tasa más alta vuelve más atractivo invertir en pesos y podría bajar el dólar hacia unos $3.400 a fin de año. También advierten que el riesgo fiscal y la fortaleza del dólar en el mundo podrían limitar la caída. La inflación anual fue 6,62 % en noviembre, y un consenso de analistas recopilado por Bloomberg ubica el dólar cerca de $3.500 al cierre de 2027.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Un mayor diferencial de tasas con Estados Unidos hace más atractivos los pesos para los inversionistas, lo que suele fortalecer la moneda."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Su endeudamiento externo aporta dólares y apoya el peso hoy, pero el deterioro de las cuentas públicas es un riesgo para la moneda más adelante, según Greyhound Trading."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde cotiza el dólar en los últimos días de 2026 frente a $3.400",
+      "note": "Revisar la TRM oficial publicada por la Superfinanciera."
+     },
+     {
+      "text": "Qué decidirá el Banco de la República en su próxima reunión",
+      "note": "Leer el comunicado de la decisión cuando se publique."
+     },
+     {
+      "text": "Si el dólar se queda en el rango de $3.400 a $3.600 que espera un analista",
+      "note": "Comparar la tasa de cambio diaria con ese rango."
+     }
+    ],
+    "unknowns": [
+     "Cuánto tiempo mantendrá el Banco de la República las tasas altas antes de bajarlas",
+     "Cuánto pesará la situación fiscal del Gobierno sobre el peso",
+     "Si el dólar seguirá ganando fuerza en el mundo"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "title": "US core inflation rose to 3.4% in November, a three-year high, the Fed's preferred gauge shows",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-23",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   },
+   "summary": "The personal consumption expenditures price index, the Fed's preferred inflation gauge, rose at a 3.8% annual rate in November, according to the Commerce Department. Economists polled by Dow Jones had expected 3.7%. Core inflation, which leaves out food and energy, reached 3.4%, a three-year high, against an expected 3.3%. After the report, US stock futures fell and the 10-year Treasury note yield rose above 5.02%. The Fed raised its benchmark rate by a quarter percentage point earlier this month.",
+   "actors": [
+    {
+     "name": "US households and borrowers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Inflation above forecasts raises the chance of more Fed rate hikes, which would keep loans and cards expensive."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Stock futures fell after the release, as investors fear more rate hikes would slow the economy."
+    },
+    {
+     "name": "Federal Reserve",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Hot inflation adds pressure to keep raising rates, while Chair Kevin Warsh has said he does not think inflation is deteriorating."
+    },
+    {
+     "name": "Treasury bond holders",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Yields rose, with the 10-year note above 5.02%, which means bond prices fell."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its next meeting on interest rates?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next rate decision and statement."
+    },
+    {
+     "text": "Will core inflation keep rising in the December report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Commerce Department release with the 3.4% reading."
+    },
+    {
+     "text": "Where will the 10-year Treasury yield settle after the release?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Track the daily yield against the 5.02% level."
+    }
+   ],
+   "unknowns": [
+    "How many more rate hikes will the Fed make in 2027?",
+    "Is inflation near its peak or still rising?",
+    "How much will higher rates slow economic growth?"
+   ],
+   "tags": [
+    "PCE",
+    "inflation",
+    "Fed",
+    "Treasury yields",
+    "US economy"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Hotter inflation tends to lead the Fed to keep raising rates, which tends to make borrowing more expensive.",
+      "why_es": "Una inflación más alta suele llevar a la Fed a seguir subiendo tasas, lo que suele encarecer los créditos."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to push up what banks pay savers on CDs.",
+      "why_es": "Tasas más altas de la Fed suelen subir lo que los bancos pagan a quienes ahorran."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Inflation came in above forecasts, so prices are rising faster than expected.",
+      "why_es": "La inflación superó lo esperado, así que los precios suben más rápido de lo previsto."
+     }
+    ]
+   },
+   "es": {
+    "title": "La inflación básica en EE. UU. subió a 3,4 % en noviembre, un máximo en tres años, según la medida que prefiere la Fed",
+    "summary": "El índice de precios del gasto de consumo personal, la medida de inflación que prefiere la Fed, subió 3,8 % anual en noviembre, según el Departamento de Comercio. Los economistas consultados por Dow Jones esperaban 3,7 %. La inflación básica, que no incluye alimentos ni energía, llegó a 3,4 %, un máximo en tres años, frente a 3,3 % esperado. Tras el informe, los futuros de las acciones cayeron y el rendimiento del bono del Tesoro a 10 años superó 5,02 %. La Fed subió su tasa de referencia un cuarto de punto porcentual a comienzos de este mes.",
+    "actors": [
+     {
+      "name": "Hogares y deudores en EE. UU.",
+      "reason": "Una inflación mayor a la esperada aumenta la posibilidad de más alzas de la Fed, lo que mantendría caros los créditos y las tarjetas."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Los futuros de las acciones cayeron tras el dato, pues se teme que más alzas de tasas frenen la economía."
+     },
+     {
+      "name": "Reserva Federal",
+      "reason": "La inflación alta presiona para seguir subiendo tasas, aunque el presidente Kevin Warsh dice que no cree que la inflación esté empeorando."
+     },
+     {
+      "name": "Tenedores de bonos del Tesoro",
+      "reason": "El rendimiento subió y el bono a 10 años superó 5,02 %, lo que significa que los precios de los bonos bajaron."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá la Fed sobre las tasas de interés en su próxima reunión.",
+      "note": "Revisar la próxima decisión y el comunicado de la Fed."
+     },
+     {
+      "text": "Si la inflación básica seguirá subiendo en el informe de diciembre.",
+      "note": "Comparar la próxima publicación del Departamento de Comercio con el 3,4 % actual."
+     },
+     {
+      "text": "Dónde se ubicará el rendimiento del bono del Tesoro a 10 años tras el dato.",
+      "note": "Seguir el dato diario frente al nivel de 5,02 %."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántas alzas más hará la Fed en 2027?",
+     "¿La inflación está cerca de su techo o sigue subiendo?",
+     "¿Cuánto frenarán las tasas más altas el crecimiento económico?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "title": "FNA, AV Villas and BBVA have the lowest non-VIS mortgage rates in Colombia, from 12.36% for 15 to 20 years",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/fna-av-villas-y-bbva-los-bancos-con-las-tasas-mas-bajas-para-creditos-hipotecarios-4553535"
+   },
+   "summary": "According to La República, using Superintendencia Financiera data from December 11, 2026, the Fondo Nacional del Ahorro (FNA) has the lowest average rate for non-VIS home loans of more than 15 and up to 20 years, at 12.36%. AV Villas follows at 14.95% and BBVA at 15.05%. For loans of more than 7 and up to 15 years, FNA also leads at 11.72%, and Banco Unión has the highest at 18%. The figures are weighted averages, so an individual loan can differ. The paper adds that rates may rise after BanRep raised its policy rate by 25 basis points (a quarter of a percentage point) to 12.50% last week.",
+   "actors": [
+    {
+     "name": "Home buyers with non-VIS loans",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Rates differ by up to 6.28 points between banks for 7 to 15 years, so comparing lenders matters, and rates may rise after BanRep's increase."
+    },
+    {
+     "name": "Fondo Nacional del Ahorro",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "It has the lowest average rates in both terms: 12.36% and 11.72%."
+    },
+    {
+     "name": "Banco Unión",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "It has the highest average rate for 7 to 15 years, at 18%, which makes it the costliest option in that range."
+    },
+    {
+     "name": "Banco de Bogotá, Bancolombia and Banco de Occidente",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They are among the highest rates for 15 to 20 years, between 15.68% and 15.75%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether mortgage rates rise after BanRep's increase to 12.50%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the next Superintendencia Financiera weekly rate data with the December 11 figures."
+    },
+    {
+     "text": "Whether FNA keeps the lowest rates in both terms",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next published weighted average rates by bank."
+    }
+   ],
+   "unknowns": [
+    "How much will banks raise mortgage rates after BanRep's decision?",
+    "What rate would an individual borrower get with their credit history?",
+    "Does FNA's lower rate apply to all buyers?"
+   ],
+   "tags": [
+    "mortgages",
+    "interest rates",
+    "FNA",
+    "BanRep",
+    "Colombia",
+    "housing"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "After the central bank raised its rate, bank loan rates tend to rise.",
+      "why_es": "Tras el alza de tasa del Banco de la República, las tasas de los créditos suelen subir."
+     },
+     {
+      "en": "Mortgage payments",
+      "es": "La cuota de la vivienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If rates rise, the monthly payment on a new mortgage tends to be higher.",
+      "why_es": "Si las tasas suben, la cuota mensual de un crédito de vivienda nuevo suele ser más alta."
+     }
+    ]
+   },
+   "es": {
+    "title": "FNA, AV Villas y BBVA tienen las tasas más bajas de crédito de vivienda no VIS, desde 12,36 % a 15-20 años",
+    "summary": "Según La República, con datos de la Superintendencia Financiera del 11 de diciembre de 2026, el Fondo Nacional del Ahorro (FNA) tiene la tasa promedio más baja para créditos no VIS de más de 15 y hasta 20 años, con 12,36 %. Le siguen AV Villas con 14,95 % y BBVA con 15,05 %. En créditos de más de 7 y hasta 15 años, el FNA también lidera con 11,72 % y el Banco Unión tiene la más alta, con 18 %. Cada cifra es un promedio ponderado, así que un crédito individual puede variar. El diario agrega que las tasas podrían subir tras el alza de 25 puntos básicos (un cuarto de punto porcentual) del Banco de la República, que dejó su tasa en 12,50 % la semana pasada.",
+    "actors": [
+     {
+      "name": "Compradores de vivienda con créditos no VIS",
+      "reason": "Las tasas difieren hasta 6,28 puntos entre bancos a 7-15 años, así que comparar importa, y pueden subir tras el alza del BanRep."
+     },
+     {
+      "name": "Fondo Nacional del Ahorro",
+      "reason": "Tiene las tasas promedio más bajas en ambos plazos: 12,36 % y 11,72 %."
+     },
+     {
+      "name": "Banco Unión",
+      "reason": "Tiene la tasa promedio más alta a 7-15 años, con 18 %, la opción más cara en ese rango."
+     },
+     {
+      "name": "Banco de Bogotá, Bancolombia y Banco de Occidente",
+      "reason": "Están entre las tasas más altas a 15-20 años, entre 15,68 % y 15,75 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las tasas hipotecarias suben tras el alza del BanRep a 12,50 %",
+      "note": "Comparar los próximos datos semanales de tasas de la Superintendencia Financiera con las cifras del 11 de diciembre."
+     },
+     {
+      "text": "Si el FNA mantiene las tasas más bajas en ambos plazos",
+      "note": "Revisar los próximos promedios ponderados por banco."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto subirán los bancos las tasas hipotecarias tras la decisión del BanRep?",
+     "¿Qué tasa recibiría un cliente según su historial crediticio?",
+     "¿La tasa más baja del FNA aplica a todos los compradores?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
    "title": "A Colombian employer will pay about 3,388,207 pesos a month for each minimum-wage worker in 2027",
    "category": "Macro data",
@@ -4642,567 +5156,9 @@
      "Cuántas alzas más de tasas hará realmente la Fed el próximo año."
     ]
    }
-  },
-  {
-   "id": "2026-12-11-oil-prices-fell-almost-5-to-us-85-62-a-barrel-on",
-   "title": "Oil prices fell almost 5% to US$85.62 a barrel on hopes the Iran war will ease",
-   "category": "Commodities",
-   "region": "US / Global",
-   "eventDate": "2026-12-11",
-   "evidence": "B",
-   "source": {
-    "name": "The Guardian",
-    "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
-   },
-   "summary": "Brent crude, the global oil benchmark, fell almost 5% on Friday to US$85.62 a barrel, its lowest since 27 August. It is still above the US$72.48 it cost just before the conflict began in late February. The drop followed a narrow 213-208 US House vote on a war powers resolution and the swearing-in of Gadi Eisenkot as Israel's prime minister, and analysts say he may step back from calls to renew strikes on Iran. Stock markets also fell on fears the Fed will keep raising interest rates, after it raised them on Wednesday for the second time this year.",
-   "actors": [
-    {
-     "name": "Oil and gas companies",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Wood Mackenzie estimated the industry would get a US$1 trillion cash boost this year from high prices, so a falling price cuts into that."
-    },
-    {
-     "name": "Companies and households that buy fuel",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Cheaper oil lowers energy costs, and one analyst said a deal could help ease energy flows through the strait of Hormuz."
-    },
-    {
-     "name": "Chipmakers and AI-linked stocks",
-     "ticker": "TSM",
-     "impact": "adverse",
-     "reason": "Worries over AI overspending hit shares: Taiwan's TSMC fell 4.7%, Samsung Electronics 5.6% and SK Hynix 8.1%."
-    },
-    {
-     "name": "US stock investors",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Lower oil eases the war worry, but fears of more Fed rate increases pushed Nasdaq 100 futures down 1% and S&P 500 futures down 0.5%."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether Brent stays below US$100 a barrel and keeps near the US$85.62 reached on Friday",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check daily Brent closing prices in the coming weeks."
-    },
-    {
-     "text": "Whether Israel's new government under Eisenkot holds off on renewing strikes on Iran",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow official statements and news reports on Israeli and US military actions."
-    },
-    {
-     "text": "Whether oil flows through the strait of Hormuz return to normal",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the International Energy Agency monthly reports and shipping data."
-    }
-   ],
-   "unknowns": [
-    "Will the war powers resolution, a symbolic vote, actually change US policy toward Iran?",
-    "Will Eisenkot's government really back away from renewing strikes on Iran?",
-    "How much more will the Fed raise rates next year, as it signalled?"
-   ],
-   "tags": [
-    "oil",
-    "Brent",
-    "Iran",
-    "Fed",
-    "Hormuz",
-    "stock markets"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Gasoline and diesel prices",
-      "es": "Precio de la gasolina y el diésel",
-      "dir": -1,
-      "good": 1,
-      "why_en": "When crude oil gets cheaper, fuel at the pump tends to get cheaper too, with some delay.",
-      "why_es": "Cuando el petróleo baja, el combustible en las estaciones suele bajar también, con algo de retraso."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Cheaper energy tends to ease the cost of transport and goods, which slows the rise in prices.",
-      "why_es": "Una energía más barata suele aliviar el costo del transporte y de los productos, y eso frena el alza de los precios."
-     }
-    ]
-   },
-   "es": {
-    "title": "El petróleo bajó casi 5 % a US$85,62 el barril por esperanzas de que ceda la guerra con Irán",
-    "summary": "El Brent, el petróleo de referencia mundial, bajó casi 5 % el viernes a US$85,62 el barril, su nivel más bajo desde el 27 de agosto. Sigue por encima de los US$72,48 que costaba justo antes de que empezara el conflicto, a finales de febrero. La caída llegó tras una votación estrecha de 213 a 208 en la Cámara de Representantes de EE. UU. sobre una resolución de poderes de guerra y la posesión de Gadi Eisenkot como primer ministro de Israel. Los analistas dicen que podría alejarse de los llamados a renovar los ataques contra Irán. Las bolsas también cayeron por el temor a que la Fed siga subiendo tasas, después de que las subiera el miércoles por segunda vez este año.",
-    "actors": [
-     {
-      "name": "Petroleras y empresas de gas",
-      "reason": "Wood Mackenzie calculó que el sector recibiría este año un impulso de caja de US$1 billón por los precios altos, así que una caída del crudo recorta ese ingreso."
-     },
-     {
-      "name": "Empresas y hogares que compran combustible",
-      "reason": "Un petróleo más barato reduce los costos de energía, y un analista dijo que un acuerdo podría aliviar el flujo de energía por el estrecho de Ormuz."
-     },
-     {
-      "name": "Fabricantes de chips y acciones ligadas a la IA",
-      "reason": "La preocupación por el gasto excesivo en IA golpeó a las acciones: la taiwanesa TSMC cayó 4,7 %, Samsung Electronics 5,6 % y SK Hynix 8,1 %."
-     },
-     {
-      "name": "Inversionistas en acciones de EE. UU.",
-      "reason": "El petróleo barato calma el temor por la guerra, pero el miedo a más alzas de la Fed llevó los futuros del Nasdaq 100 a bajar 1 % y los del S&P 500 a bajar 0,5 %."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si el Brent se mantiene por debajo de US$100 el barril y cerca de los US$85,62 del viernes",
-      "note": "Revisar el cierre diario del Brent en las próximas semanas."
-     },
-     {
-      "text": "Si el nuevo gobierno de Israel con Eisenkot evita renovar los ataques contra Irán",
-      "note": "Seguir los comunicados oficiales y las noticias sobre acciones militares de Israel y EE. UU."
-     },
-     {
-      "text": "Si el flujo de petróleo por el estrecho de Ormuz vuelve a la normalidad",
-      "note": "Revisar los informes mensuales de la Agencia Internacional de Energía y los datos de transporte marítimo."
-     }
-    ],
-    "unknowns": [
-     "¿La resolución de poderes de guerra, que es un voto simbólico, cambiará de verdad la política de EE. UU. hacia Irán?",
-     "¿El gobierno de Eisenkot realmente se alejará de renovar los ataques contra Irán?",
-     "¿Cuánto más subirá tasas la Fed el año próximo, como anunció?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-us-consumer-prices-were-3-7-higher-than-a-year-a",
-   "title": "US consumer prices were 3.7% higher than a year ago in November, and the Fed raised rates",
-   "category": "Macro data",
-   "region": "US",
-   "eventDate": "2026-12-10",
-   "evidence": "B",
-   "source": {
-    "name": "NPR Economy",
-    "url": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report"
-   },
-   "summary": "The Labor Department said consumer prices in November were 3.7% higher than a year earlier. That is the same yearly pace as in September, and NPR says inflation is higher than at the start of the year. Gasoline prices fell sharply between October and November, which offset rising grocery and rent costs. A day earlier, Fed policymakers voted unanimously to raise their benchmark rate by a quarter of a percentage point, and they signaled two or three more quarter-point increases could come in the coming year.",
-   "actors": [
-    {
-     "name": "Households with loans or credit card debt",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "The Fed's rate increase makes borrowing more expensive, according to NPR."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "It raised its rate to slow demand and bring inflation down, while President Trump pushes it to cut rates."
-    },
-    {
-     "name": "Companies that ship goods by truck or train",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "AAA says diesel is about US$1.60 per gallon higher than when the war with Iran began, which raises the price of goods moved across the country."
-    },
-    {
-     "name": "Drivers and heating oil users",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Gasoline fell sharply from October to November, and diesel and heating oil are starting to come down, helped by a warm start to winter."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the Fed delivers the further quarter-point rate increases it signaled for the coming year",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Fed policy statements after each rate-setting meeting."
-    },
-    {
-     "text": "Whether yearly consumer price inflation moves away from 3.7% in the next Labor Department report",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next monthly consumer price report with the November figure."
-    },
-    {
-     "text": "Whether gasoline and diesel prices keep falling toward their levels before the war with Iran",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Track AAA and GasBuddy fuel price data."
-    }
-   ],
-   "unknowns": [
-    "How many more rate increases the Fed will actually approve, and when.",
-    "Whether lower fuel prices will last or be offset by rising food and rent costs.",
-    "Whether pressure from the White House will change any Fed decision."
-   ],
-   "tags": [
-    "inflation",
-    "Fed",
-    "interest rates",
-    "gasoline",
-    "diesel",
-    "US"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and credit cards.",
-      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas de crédito."
-     },
-     {
-      "en": "What a savings account pays",
-      "es": "Lo que paga una cuenta de ahorros",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Higher central bank rates tend to lift what banks pay savers.",
-      "why_es": "Tasas más altas del banco central suelen subir lo que los bancos pagan a quienes ahorran."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Higher rates tend to cool spending, which usually slows the rise in prices over time.",
-      "why_es": "Tasas más altas suelen enfriar el gasto, y eso suele frenar el alza de los precios con el tiempo."
-     }
-    ]
-   },
-   "es": {
-    "title": "Los precios al consumidor en EE. UU. subieron 3,7 % en un año a noviembre y la Fed subió su tasa",
-    "summary": "El Departamento del Trabajo dijo que los precios al consumidor en noviembre estaban 3,7 % por encima de los de un año antes. Es el mismo ritmo anual de septiembre, y NPR señala que la inflación es mayor que a comienzos del año. La gasolina bajó con fuerza entre octubre y noviembre, lo que compensó el alza de los alimentos y los arriendos. Un día antes, los miembros de la Fed votaron por unanimidad subir su tasa de referencia en un cuarto de punto porcentual, y señalaron que podrían venir dos o tres alzas más de ese tamaño en el próximo año.",
-    "actors": [
-     {
-      "name": "Hogares con préstamos o deudas de tarjeta",
-      "reason": "Según NPR, el alza de tasas de la Fed encarece el crédito."
-     },
-     {
-      "name": "Reserva Federal",
-      "reason": "Subió su tasa para frenar la demanda y bajar la inflación, mientras el presidente Trump la presiona para que la recorte."
-     },
-     {
-      "name": "Empresas que mueven mercancía en camión o tren",
-      "reason": "AAA dice que el diésel cuesta cerca de US$1,60 más por galón que cuando empezó la guerra con Irán, lo que encarece los productos que se transportan por el país."
-     },
-     {
-      "name": "Conductores y usuarios de aceite para calefacción",
-      "reason": "La gasolina bajó con fuerza de octubre a noviembre, y el diésel y el aceite de calefacción empiezan a bajar, ayudados por un inicio de invierno cálido."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si la Fed aplica las nuevas alzas de un cuarto de punto que anunció para el próximo año",
-      "note": "Revisar los comunicados de la Fed después de cada reunión de tasas."
-     },
-     {
-      "text": "Si la inflación anual se aleja de 3,7 % en el próximo reporte del Departamento del Trabajo",
-      "note": "Comparar el próximo informe mensual de precios con la cifra de noviembre."
-     },
-     {
-      "text": "Si la gasolina y el diésel siguen bajando hacia los niveles previos a la guerra con Irán",
-      "note": "Seguir los datos de precios de combustibles de AAA y GasBuddy."
-     }
-    ],
-    "unknowns": [
-     "Cuántas alzas más aprobará la Fed en realidad y cuándo.",
-     "Si la baja de los combustibles se mantendrá o la borrará el alza de alimentos y arriendos.",
-     "Si la presión desde la Casa Blanca cambiará alguna decisión de la Fed."
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027",
-   "title": "BTG Pactual expects Colombia to grow 1.5% in 2027 as debt interest widens the deficit",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-10",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/intereses-colombia-deficit-fiscal-2027-btg/"
-   },
-   "summary": "BTG Pactual forecasts that Colombia's economy will grow 1.5% in 2027 and 2.9% in 2028. It expects government spending to fall 7.5% in 2027. It projects the total fiscal deficit at 7.8% of GDP in 2026, 8.6% in 2027 and 9.4% in 2028, because interest on the debt keeps rising. It also expects inflation to peak near 7.5% in March 2027 and the central bank's rate to stay at 12.25% until June 2027, with cuts starting in July.",
-   "actors": [
-    {
-     "name": "Colombian central government",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "BTG expects the total deficit to widen even as the deficit before interest payments shrinks, because interest costs on the debt grow."
-    },
-    {
-     "name": "Households with loans and credit cards",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "BTG expects the policy rate to stay at 12.25% until June 2027 and to remain restrictive even after cuts begin, so credit would stay costly."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "BTG expects it to hold its rate while inflation peaks, then cut from July 2027 as inflation eases."
-    },
-    {
-     "name": "Private investment projects",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "BTG expects lower rates and lower inflation to support a recovery in 2028, with fixed investment growing 3.7%."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether annual inflation reaches the near 7.5% peak BTG expects in March 2027",
-     "due": "2027-04-30",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the DANE inflation (CPI) report for March 2027 with BTG's forecast."
-    },
-    {
-     "text": "Whether BanRep holds its rate at 12.25% until June 2027 and starts cutting in July",
-     "due": "2027-07-31",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep board decisions and statements through July 2027."
-    },
-    {
-     "text": "Whether the Financing Law or an agreement with the International Monetary Fund is approved",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow official announcements from the government and the IMF."
-    }
-   ],
-   "unknowns": [
-    "How large a role the Financing Law and a possible IMF agreement would play in the deficit path?",
-    "How much of the inflation forecast depends on an El Niño weather event actually happening?",
-    "Do other forecasters see the same 1.5% growth for 2027?"
-   ],
-   "tags": [
-    "BTG Pactual",
-    "fiscal deficit",
-    "GDP",
-    "inflation",
-    "BanRep",
-    "2027"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": -1,
-      "why_en": "If it happens, the central bank holding its rate high tends to keep loan and card rates high for longer.",
-      "why_es": "Si pasa, que el Banco de la República mantenga su tasa alta suele mantener caros los créditos y las tarjetas por más tiempo."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, a higher inflation peak tends to mean faster price increases for rent, services and food for a few months.",
-      "why_es": "Si pasa, un pico de inflación más alto suele significar alzas más rápidas en arriendos, servicios y alimentos durante unos meses."
-     },
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, a wider current account deficit tends to weaken the peso, which makes imported goods and travel costlier.",
-      "why_es": "Si pasa, un mayor déficit de cuenta corriente suele debilitar el peso, lo que encarece los productos importados y los viajes."
-     },
-     {
-      "en": "Jobs and raises",
-      "es": "Empleo y aumentos de sueldo",
-      "dir": -1,
-      "good": -1,
-      "why_en": "If it happens, slower growth and less government spending tend to mean fewer new jobs and smaller raises.",
-      "why_es": "Si pasa, un crecimiento más lento y menos gasto del Gobierno suelen traducirse en menos empleos nuevos y aumentos más pequeños."
-     }
-    ]
-   },
-   "es": {
-    "title": "BTG Pactual prevé que Colombia crezca 1,5 % en 2027 y que los intereses de la deuda amplíen el déficit",
-    "summary": "BTG Pactual proyecta que la economía de Colombia crezca 1,5 % en 2027 y 2,9 % en 2028. Espera que el gasto del Gobierno caiga 7,5 % en 2027. Calcula el déficit fiscal total en 7,8 % del PIB en 2026, 8,6 % en 2027 y 9,4 % en 2028, porque los intereses de la deuda siguen subiendo. También espera que la inflación llegue a un pico cercano a 7,5 % en marzo de 2027 y que la tasa del Banco de la República siga en 12,25 % hasta junio de 2027, con recortes desde julio.",
-    "actors": [
-     {
-      "name": "Gobierno Nacional Central",
-      "reason": "BTG espera que el déficit total se amplíe aunque el déficit antes de intereses baje, porque el costo de los intereses de la deuda crece."
-     },
-     {
-      "name": "Hogares con créditos y tarjetas",
-      "reason": "BTG espera que la tasa de política siga en 12,25 % hasta junio de 2027 y que siga siendo restrictiva incluso después de los recortes, así que el crédito seguiría caro."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "BTG espera que mantenga su tasa mientras la inflación llega al pico y que la recorte desde julio de 2027 cuando la inflación ceda."
-     },
-     {
-      "name": "Proyectos de inversión privada",
-      "reason": "BTG espera que menores tasas y menor inflación apoyen una recuperación en 2028, con la inversión fija creciendo 3,7 %."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si la inflación anual llega al pico cercano a 7,5 % que BTG espera en marzo de 2027",
-      "note": "Comparar el reporte de inflación (IPC) del DANE de marzo de 2027 con la proyección de BTG."
-     },
-     {
-      "text": "Si el Banco de la República mantiene su tasa en 12,25 % hasta junio de 2027 y empieza a recortar en julio",
-      "note": "Revisar las decisiones y comunicados de la junta del Banco hasta julio de 2027."
-     },
-     {
-      "text": "Si se aprueban la Ley de Financiamiento o un acuerdo con el Fondo Monetario Internacional",
-      "note": "Seguir los anuncios oficiales del Gobierno y del FMI."
-     }
-    ],
-    "unknowns": [
-     "¿Qué tanto pesarían la Ley de Financiamiento y un posible acuerdo con el FMI en la trayectoria del déficit?",
-     "¿Cuánto de la proyección de inflación depende de que llegue un fenómeno de El Niño?",
-     "¿Otros analistas ven el mismo crecimiento de 1,5 % para 2027?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an",
-   "title": "The Fed raised its interest rate to 4% to 4.25% and the dollar gained ground",
-   "category": "Central banks",
-   "region": "US / Global",
-   "eventDate": "2026-12-10",
-   "evidence": "B",
-   "source": {
-    "name": "Bloomberg Línea",
-    "url": "https://www.bloomberglinea.com/mercados/el-dolar-gana-fuerza-con-las-alzas-de-tasas-de-la-fed-pero-su-rumbo-puede-cambiar-en-2027/"
-   },
-   "summary": "The Fed raised its benchmark rate by 0.25 percentage points to a range of 4% to 4.25%, with a unanimous vote. It signaled two more increases in 2027, and eight of its officials projected three more. The Bloomberg Dollar Spot Index, which measures the dollar against a basket of currencies, rose 0.25% to 1,255.64 points on Thursday. Deutsche Bank expects the dollar in Colombia to go from 3,450 pesos at the end of 2026 to 3,900 pesos in 2027, while ING says the dollar tends to weaken once short-term US rates start to fall, which it places in the second quarter of 2027 at the earliest.",
-   "actors": [
-    {
-     "name": "US dollar",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "ING says high real interest rates in the US (rates after inflation) should keep supporting the dollar in the coming months."
-    },
-    {
-     "name": "Latin American currencies",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Bloomberg Línea says more US rate increases make life harder for these currencies and cut the appeal of carry trades (borrowing where rates are low to invest where they are high)."
-    },
-    {
-     "name": "Colombian peso",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Deutsche Bank projects the dollar in Colombia rising from 3,450 pesos to 3,900 pesos in 2027."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Gap between 2-year and 10-year US Treasury bond rates, now 15 basis points (0.15 points) from turning negative",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Treasury rates published daily; strategists watch this gap as a sign of when the dollar could weaken."
-    },
-    {
-     "text": "Dollar in Colombia against Deutsche Bank's projection of 3,450 pesos at the end of 2026",
-     "due": "2026-12-31",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the official closing exchange rate for the year with 3,450 pesos."
-    },
-    {
-     "text": "Next US inflation readings against the Fed's 2% goal, after annual inflation of 3.7% in November",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the monthly US consumer price report; Goldman Sachs says more increases are possible if inflation does not improve."
-    }
-   ],
-   "unknowns": [
-    "Will the Fed deliver the two or three further increases it projected for 2027?",
-    "When will short-term US rates start to fall and the dollar weaken?",
-    "Will an agreement with Iran or lower energy prices speed up a dollar decline, as Ebury suggests?"
-   ],
-   "tags": [
-    "Fed",
-    "dollar",
-    "interest rates",
-    "US inflation",
-    "Latin America",
-    "2027 outlook"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When US rates rise, investors tend to buy more dollars, which tends to push the dollar up against the peso.",
-      "why_es": "Cuando suben las tasas en Estados Unidos, los inversionistas suelen comprar más dólares, y eso suele empujar el dólar al alza frente al peso."
-     },
-     {
-      "en": "Prices of imported goods",
-      "es": "Precios de productos importados",
-      "dir": 1,
-      "good": -1,
-      "why_en": "A more expensive dollar tends to raise what importers pay, and that tends to reach store prices.",
-      "why_es": "Un dólar más caro suele subir lo que pagan los importadores, y eso suele llegar a los precios en las tiendas."
-     }
-    ]
-   },
-   "es": {
-    "title": "La Fed subió su tasa de interés a un rango de 4 % a 4,25 % y el dólar ganó terreno",
-    "summary": "La Fed subió su tasa de referencia en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %, por votación unánime. Anticipó otros dos aumentos en 2027, y ocho de sus funcionarios proyectaron tres más. El Bloomberg Dollar Spot Index, que mide el dólar frente a una canasta de monedas, subió 0,25 % el jueves, hasta 1.255,64 puntos. Deutsche Bank espera que el dólar en Colombia pase de 3.450 pesos a finales de 2026 a 3.900 pesos en 2027. ING dice que el dólar suele debilitarse cuando empiezan a bajar las tasas de corto plazo en Estados Unidos, algo que ve en el segundo trimestre de 2027 como pronto.",
-    "actors": [
-     {
-      "name": "Dólar estadounidense",
-      "reason": "ING dice que las tasas reales altas en Estados Unidos (las tasas descontada la inflación) deberían seguir apoyando al dólar en los próximos meses."
-     },
-     {
-      "name": "Monedas de América Latina",
-      "reason": "Bloomberg Línea señala que más alzas en Estados Unidos complican a estas monedas y le quitan atractivo al carry trade (endeudarse donde las tasas son bajas para invertir donde son altas)."
-     },
-     {
-      "name": "Peso colombiano",
-      "reason": "Deutsche Bank proyecta que el dólar en Colombia pase de 3.450 pesos a 3.900 pesos en 2027."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Diferencia entre las tasas de los bonos del Tesoro de Estados Unidos a 2 y a 10 años, hoy a 15 puntos básicos (0,15 puntos) de volverse negativa",
-      "note": "Revisar las tasas del Tesoro que se publican a diario; los estrategas siguen esta diferencia como señal de cuándo podría debilitarse el dólar."
-     },
-     {
-      "text": "Dólar en Colombia frente a la proyección de Deutsche Bank de 3.450 pesos a finales de 2026",
-      "note": "Comparar la tasa de cambio oficial de cierre del año con 3.450 pesos."
-     },
-     {
-      "text": "Próximas cifras de inflación en Estados Unidos frente a la meta de 2 % de la Fed, tras una inflación anual de 3,7 % en noviembre",
-      "note": "Revisar el reporte mensual de precios al consumidor de Estados Unidos; Goldman Sachs dice que habría más alzas si la inflación no mejora."
-     }
-    ],
-    "unknowns": [
-     "¿Hará la Fed los dos o tres aumentos adicionales que proyectó para 2027?",
-     "¿Cuándo empezarán a bajar las tasas de corto plazo en Estados Unidos y a debilitarse el dólar?",
-     "¿Un acuerdo con Irán o precios de energía más bajos acelerarían la caída del dólar, como plantea Ebury?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-23T17:11:08.518547+00:00",
+ "updatedAt": "2026-12-24T11:34:01.439148+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5225,61 +5181,6 @@
   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso"
  ],
  "insights": {
-  "2026-12-10-the-fed-raised-its-interest-rate-to-4-to-4-25-an": {
-   "tease": "The Fed raised its rate by 0.25 percentage points to a range of 4% to 4.25%, with a unanimous vote. It signaled two more increases in 2027. Annual US inflation was 3.7% in November, well above the 2% goal. Higher US rates tend to support the dollar. The Bloomberg Dollar Spot Index rose 0.25% to 1,255.64 points.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If US inflation stays high, Goldman Sachs says more hikes are possible, and the dollar tends to stay firm. If short-term US rates start to fall, which ING places in the second quarter of 2027 at the earliest, the dollar tends to weaken. Past hikes are a mixed guide: 20 trading days later the S&P 500 was up in 23 of 41 cases, which could be chance."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [
-    {
-     "event": "fed_hike",
-     "n": 41,
-     "en": "The Fed raises rates",
-     "es": "La Fed sube su tasa"
-    }
-   ],
-   "checked": 17,
-   "es": {
-    "tease": "La Fed subió su tasa en 0,25 puntos porcentuales, a un rango de 4 % a 4,25 %, por votación unánime. Anticipó otros dos aumentos en 2027. La inflación anual en Estados Unidos fue de 3,7 % en noviembre, muy por encima de la meta de 2 %. Tasas más altas suelen apoyar al dólar. El Bloomberg Dollar Spot Index subió 0,25 %, hasta 1.255,64 puntos.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la inflación en Estados Unidos sigue alta, Goldman Sachs dice que habría más alzas, y el dólar tiende a mantenerse firme. Si las tasas de corto plazo empiezan a bajar, algo que ING ve en el segundo trimestre de 2027 como pronto, el dólar tiende a debilitarse. El pasado da una guía mixta: 20 días de bolsa después de las alzas, el S&P 500 subió en 23 de 41 casos, y eso podría ser azar."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
-  "2026-12-10-btg-pactual-expects-colombia-to-grow-1-5-in-2027": {
-   "tease": "BTG sees 2027 as a year of adjustment and low growth. It expects the economy to grow 1.5% while government spending falls 7.5%. The total deficit still widens to 8.6% of GDP in 2027, because interest on the debt keeps rising even as the deficit before interest shrinks. Credit would stay costly for much of the year.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If inflation peaks near 7.5% in March 2027 and then eases, the central bank tends to hold its rate at 12.25% until June and cut from July. If prices prove stubborn, cuts tend to come later. If the Financing Law or an IMF deal passes, it could buy time, but Jalil says it would not stabilize the debt alone."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [],
-   "checked": 32,
-   "es": {
-    "tease": "BTG ve 2027 como un año de ajuste y poco crecimiento. Espera que la economía crezca 1,5 % mientras el gasto del Gobierno cae 7,5 %. El déficit total igual se amplía a 8,6 % del PIB en 2027, porque los intereses de la deuda siguen subiendo aunque el déficit antes de intereses baje. El crédito seguiría caro buena parte del año.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si la inflación llega a un pico cerca de 7,5 % en marzo de 2027 y luego cede, el Banco de la República suele mantener su tasa en 12,25 % hasta junio y recortar desde julio. Si los precios se resisten a bajar, los recortes tienden a llegar más tarde. Si se aprueba la Ley de Financiamiento o un acuerdo con el FMI, podría ganarse tiempo, pero Jalil dice que no bastaría para estabilizar la deuda."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  },
   "2026-12-10-wall-street-fell-sharply-as-investors-worried-ab": {
    "tease": "Wall Street had a major selloff on Thursday. Investors worry that inflation is not easing and that higher interest rates could derail the AI boom. The source gives no index levels or percentage moves, so we know the mood but not the size of the drop. If stocks stay down, retirement and investment accounts tend to lose value.",
    "first": {
@@ -5330,34 +5231,12 @@
   }
  },
  "track": {
-  "open": 4,
-  "closed": 8,
+  "open": 2,
+  "closed": 10,
   "held": 5,
-  "expected": 64,
-  "updatedAt": "2026-12-23",
+  "expected": 62,
+  "updatedAt": "2026-12-24",
   "recent": [
-   {
-    "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
-    "event": "colo_jump",
-    "asset": "usdcop",
-    "h": 5,
-    "dir": "down",
-    "share": 34,
-    "realized": 0.98,
-    "held": false,
-    "closedOn": "2026-12-01"
-   },
-   {
-    "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
-    "event": "colo_jump",
-    "asset": "colo",
-    "h": 5,
-    "dir": "up",
-    "share": 64,
-    "realized": 5.68,
-    "held": true,
-    "closedOn": "2026-12-01"
-   },
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
     "event": "colo_jump",
@@ -5422,6 +5301,28 @@
     "share": 64,
     "realized": 0.14,
     "held": true,
+    "closedOn": "2026-12-18"
+   },
+   {
+    "id": "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
+    "event": "trm_down",
+    "asset": "brent",
+    "h": 5,
+    "dir": "down",
+    "share": 45,
+    "realized": 1.94,
+    "held": false,
+    "closedOn": "2026-12-17"
+   },
+   {
+    "id": "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+    "event": "trm_down",
+    "asset": "brent",
+    "h": 5,
+    "dir": "down",
+    "share": 45,
+    "realized": 7.14,
+    "held": false,
     "closedOn": "2026-12-18"
    }
   ]
