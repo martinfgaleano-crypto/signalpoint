@@ -4061,15 +4061,17 @@ function dgHome(){
   if(S.user&&S.digest!==false)return "";
   var head='<div class="dgh-t"><h2 id="dgh-h">'+T("Your morning in one minute, by email","Tu mañana en un minuto, en tu correo")+"</h2><p>"+T("The figure of the day, what it changes for you and one story with its source. Weekdays at about 7:00 (Bogotá).","La cifra del día, qué cambia para ti y una noticia con su fuente. De lunes a viernes, hacia las 7:00 (Bogotá).")+"</p></div>";
   if(S.dgSent)return '<section class="dgh" aria-labelledby="dgh-h">'+head+'<p class="dgh-ok" role="status">✓ '+T("One step left: open the link we sent to ","Falta un paso: abre el enlace que enviamos a ")+"<b>"+esc(S.dgSent)+"</b>"+T(". It may be in spam.",". Puede estar en spam.")+"</p></section>";
-  var c=S.dgc===undefined?dgcGuess():S.dgc||"";
+  var c=S.dghC!==undefined?S.dghC:(S.dgc||dgcGuess());   /* no country known: the reader picks one, so nobody in Colombia misses the dollar by default */
   return '<section class="dgh" aria-labelledby="dgh-h">'+head+'<form id="dgh-form">'+
     '<div class="dgh-r">'+(S.user?"":'<label class="sr" for="dgh-email">'+T("Your email","Tu correo")+'</label><input class="search" id="dgh-email" type="email" required maxlength="200" autocomplete="email" placeholder="'+T("Your email","Tu correo")+'" value="'+esc(S.dgMail||"")+'">')+
-    '<label class="sr" for="dgh-c">'+T("News from","Noticias de")+'</label><select id="dgh-c" class="search">'+[["co",T("News from Colombia","Noticias de Colombia")],["us",T("News from the US","Noticias de EE. UU.")],["",T("Another country","Otro país")]].map(function(o){return '<option value="'+o[0]+'"'+(c===o[0]?" selected":"")+">"+o[1]+"</option>"}).join("")+"</select></div>"+consentBox("dgh-ok")+
+    '<label class="sr" for="dgh-c">'+T("News from","Noticias de")+'</label><select id="dgh-c" class="search" required><option value="">'+T("News from which country?","¿Noticias de qué país?")+"</option>"+[["co",T("News from Colombia","Noticias de Colombia")],["us",T("News from the US","Noticias de EE. UU.")],["x",T("Another country","Otro país")]].map(function(o){return '<option value="'+o[0]+'"'+(c===o[0]?" selected":"")+">"+o[1]+"</option>"}).join("")+"</select></div>"+consentBox("dgh-ok")+
     '<button class="btn" type="submit"'+(S.authBusy?" disabled":"")+">"+(S.authBusy?T("Sending…","Enviando…"):T("Get it by email","Recibirlo"))+"</button>"+
     (S.dgErr?'<p class="note problem" role="alert">'+esc(S.dgErr)+"</p>":"")+'<p class="note">'+(S.user?T("It goes to ","Llega a ")+esc(S.user.email)+". ":T("We send you a link to confirm it is your email. ","Te mandamos un enlace para confirmar que es tu correo. "))+T("You can stop it with one tap in every email.","Lo paras con un toque desde cualquier correo.")+"</p></form></section>";
 }
 async function dgSubmit(){
-  var em=$("dgh-email"),mail=em?em.value.trim():"";S.dgMail=mail;S.dgc=$("dgh-c").value;S.dgErr="";
+  var em=$("dgh-email"),mail=em?em.value.trim():"";S.dgMail=mail;S.dghC=$("dgh-c").value;S.dgErr="";
+  if(!S.dghC){S.dgErr=T("Pick a country first.","Primero elige un país.");return render()}
+  S.dgc=S.dghC==="x"?"":S.dghC;
   if(!consentOk("dgh-ok")){S.dgErr=T("Please accept the privacy policy first.","Primero acepta la política de privacidad.");return render()}
   if(S.user)return digestSave(true);
   try{localStorage.setItem(DGKEY,JSON.stringify({c:S.dgc,v:SP_POLICY.v,m:dgHash(mail)}))}catch(e){}
