@@ -43,7 +43,7 @@ Deno.serve(async (req) => {
   const briefs: Brief[] = (lb.briefs ?? []).filter((b: Brief) => !(lb.retracted ?? []).includes(b.id));
   const markets: Record<string, Market> = lm.markets ?? lm;
   const today = new Date().toISOString().slice(0, 10);
-  const opts = { stats: lm.stats ?? {}, today: bogotaToday() };
+  const opts = { stats: lm.stats ?? {}, today: bogotaToday(), published: lb.published ?? {} };
   const key = Deno.env.get("RESEND_API_KEY"), from = Deno.env.get("DIGEST_FROM");
   // Test mode (step 1 of the plan to get readers to pay): ?mode=test sends ONE email to the founder's own address,
   // set only as the secret DIGEST_TEST_TO. It never reads or writes the subscriber list, so it cannot reach a reader.
