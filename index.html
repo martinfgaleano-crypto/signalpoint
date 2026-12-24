@@ -997,6 +997,7 @@ body.ck-open{overflow:hidden}
 .mh-sub .search{flex:1 1 200px;min-width:0;background:rgba(255,255,255,.1);color:#fff;color-scheme:dark;border:1px solid rgba(255,255,255,.22);font-size:16px}.mh-sub .search::placeholder{color:#98989D}
 .mh-sub .btn{flex:0 0 auto;background:#2F5BFF;color:#fff;border:0;box-shadow:0 4px 0 #1C3BB8}
 .mh-sub .note{color:#98989D;font-size:12.5px;margin:8px 0 0}.mh-sub .note a{color:#fff}.mh-sub .problem{color:#FF8A80}.mh-sub .wait-ok{color:#3DDC6E}
+.dgh{padding:18px 22px;background:#F1F5FF;border-top:1px solid #DDE6FF;border-bottom:1px solid #DDE6FF;grid-column:1/-1}.dgh h2{margin:0;font-size:1.12rem;line-height:1.3;color:#0f172a}.dgh-t p{margin:4px 0 12px;font-size:14px;line-height:1.45;color:#3F4757}.dgh-r{display:flex;flex-wrap:wrap;gap:8px}.dgh-r .search{flex:1 1 190px;min-width:0;width:auto;min-height:44px;margin:0;font-size:16px}.dgh .btn{min-height:44px;margin:10px 0 0}.dgh .note{margin:6px 0 0;font-size:12.5px}.dgh-ok{margin:0;color:#0B5F2B;font-size:15px;line-height:1.45}@media(max-width:560px){.dgh-r .search{flex:1 1 100%}.dgh .btn{width:100%}}
 .wait-form{display:flex;flex-direction:column;gap:10px}.wait-form .search{width:100%}.wait-ok{font-weight:700;color:#0E7A37;margin:0}
 .hx-lead{font-size:.92rem;margin:0 0 10px}.hx-wrap{overflow-x:auto}
 .hx-t{width:100%;border-collapse:collapse;font-size:.82rem;min-width:420px}.hx-t th,.hx-t td{text-align:left;padding:8px 6px;border-top:1px solid #EEF0F5;vertical-align:top}
@@ -3531,7 +3532,7 @@ function vHome(){
   if(k)vis.learn='<span class="hm-ic hm-fire" aria-hidden="true"><span class="mn-fire"></span><b>'+k+"</b></span>";
   var list='<div class="hm-list">'+rows.map(function(x){var ic=x[0]==="checkpoints"&&vis.checkpoints||x[0]==="learn"&&vis.learn||hmIc(x[0]);return '<button class="hm-row" data-view="'+x[0]+'">'+ic+'<span class="hm-at"><b>'+x[1]+"</b><small>"+x[2]+"</small></span>"+(x[0]==="markets"&&vis.markets?vis.markets:'<span class="hm-go" aria-hidden="true">→</span>')+"</button>"}).join("")+"</div>";
   return '<section class="hm" aria-labelledby="hm-h">'+(SP_BOLD?hmBubs():"")+band+
-    (SP_BOLD?'<div class="hm-today">'+hmTicks(c,hid)+idea+story+mpHome()+(c!=="us"||S.lang==="es"||PROFS.some(function(p){return (p.k==="remit"||p.k==="payusd"||p.k==="earnusd")&&profOn(p)})?hmCalc(c):"")+fxLine()+(S.stocks?stkToday(c,1):"")+hmValue("next")+"</div>"+(mpHome().indexOf("hm-mp0")>=0?"":hmValue("grid")):hmValue()+'<div class="hm-today">'+hmTicks(c,hid)+idea+story+(c!=="us"||S.lang==="es"||PROFS.some(function(p){return (p.k==="remit"||p.k==="payusd"||p.k==="earnusd")&&profOn(p)})?hmCalc(c):"")+fxLine()+"</div>")+(SP_BOLD?"":mineBar)+
+    (SP_BOLD?'<div class="hm-today">'+hmTicks(c,hid)+idea+story+dgHome()+mpHome()+(c!=="us"||S.lang==="es"||PROFS.some(function(p){return (p.k==="remit"||p.k==="payusd"||p.k==="earnusd")&&profOn(p)})?hmCalc(c):"")+fxLine()+(S.stocks?stkToday(c,1):"")+hmValue("next")+"</div>"+(mpHome().indexOf("hm-mp0")>=0?"":hmValue("grid")):hmValue()+'<div class="hm-today">'+hmTicks(c,hid)+idea+story+(c!=="us"||S.lang==="es"||PROFS.some(function(p){return (p.k==="remit"||p.k==="payusd"||p.k==="earnusd")&&profOn(p)})?hmCalc(c):"")+fxLine()+"</div>")+(SP_BOLD?"":mineBar)+
     (SP_BOLD?"":'<p class="pc-sec">'+T("Today in each section","Hoy en cada sección")+"</p>"+list)+
     '<p class="hm-trust">'+T("Every figure has its source and date. Written by AI, with corrections in plain sight. We never tell you what to buy or sell.","Cada cifra con su fuente y su fecha. Escrito por IA, con las correcciones a la vista. Nunca te decimos qué comprar o vender.")+' <button class="linkish" data-view="method">'+T("Who makes SignalPoint","Quién hace SignalPoint")+'</button> · <button class="linkish" data-view="plans">'+T("Pro waitlist","Lista de espera de Pro")+"</button></p>"+"</section>";/* Panel 14 dic: "See if it touches you" moved up, right after the story of the day. */
 }
@@ -3904,12 +3905,12 @@ function vPlans(){
       [T("All "+nt+" lessons","Las "+nt+" lecciones"),T(nc+" courses and the market basics. "+nfb+" of them are free.",nc+" cursos y lo básico del mercado. "+nfb+" son gratis."),"part"],
       [T("Your real portfolio, explained","Tu portafolio real, explicado"),T("What moved what you own and the related news. It does not connect to your bank.","Qué movió lo que tienes y qué noticias se relacionan. No se conecta con tu banco."),PF_PILOT_OPEN?"open":"made"],
       [T("Full stock cards and comparisons","Fichas completas y comparación de acciones"),T("A year of closes, the company's news and its dates.","Un año de cierres, las noticias de la empresa y sus fechas."),STK_PILOT_OPEN?"open":"made"],
-      [T("Your DIAN dates","Tus fechas de la DIAN"),T("By the last digit of your NIT.","Según el último dígito de tu NIT.")+lk("herramientas/fechas-dian.html","See your dates","Ver tus fechas"),"open"]];
+      [T("Your DIAN dates","Tus fechas de la DIAN"),T("By the last digit of your NIT.","Según el último dígito de tu NIT.")+lk("herramientas/fechas-dian.html","See your dates","Ver tus fechas"),"open"],
+      [T("Your morning in one minute, by email","Tu mañana en un minuto, en tu correo"),T("Weekdays: the figure of the day, what it changes for you and one story. Sign up on Home.","De lunes a viernes: la cifra del día, qué cambia para ti y una noticia. Te inscribes en Inicio."),"open"]];
     if(!wkOld)now.push([T("The week explained","La semana explicada"),T("What moved the markets and what comes next. Latest: "+wk+".","Qué movió los mercados y qué viene. La última: "+wk+"."),"part"]);
     if(ASK_ON)now.push([T("Questions about a story","Preguntas sobre una noticia"),T("Answered from the story and its source, never a tip.","Respondidas con la noticia y su fuente, nunca un consejo."),"made"]);
     var later=[
       [T("Dollar alert","Aviso del dólar"),T("An email when the TRM crosses the number you choose. You can already save the number.","Un correo cuando la TRM pase el número que eliges. Ya puedes guardar el número.")],
-      [T("A morning summary by email","Un resumen cada mañana por correo"),T("Your markets and the news behind them. Being tested.","Tus mercados y las noticias detrás. Está en prueba.")],
       [T("Rates, with your payment","Tasas, con tu cuota"),T("When the BanRep or the Fed decides, how much your card or mortgage payment would change.","Cuando el BanRep o la Fed decidan, cuánto cambiaría tu cuota de tarjeta o hipoteca.")],
       [T("More dates that affect you","Más fechas que te afectan"),T("The minimum-wage decree and the BanRep decisions, with a reminder.","El decreto del salario mínimo y las decisiones del BanRep, con aviso.")],
       [T("If you invested 300k a month","Si invirtieras 300 mil al mes"),T("A monthly email with the calculator's result, with real past prices. A calculation, not advice.","Un correo al mes con el resultado de la calculadora, con precios reales del pasado. Es una cuenta, no un consejo.")+lk("herramientas/invertir-cada-mes.html","Try the calculator","Prueba la calculadora")]];
@@ -3940,7 +3941,7 @@ function plCmp(nl,nf){var Y='<span class="pl-y">✓</span> ',N='<span class="pl-
     [T("Full analysis (scenarios, who feels it first)","Análisis completo (escenarios, quién lo siente primero)"),T("The first part","La primera parte"),T("The first part","La primera parte"),Y+T("Complete, in the stories that have it","Completo, en las noticias que lo tienen")],
     [T("Lessons","Lecciones"),nf+T(" of "," de ")+nl,nf+T(" of "," de ")+nl,Y+T("All ","Las ")+nl],
     [T("Markets, calendar, My money, glossary and calculators","Mercados, calendario, Mi plata, glosario y calculadoras"),Y+T("Yes","Sí"),Y+T("Yes","Sí"),Y+T("Yes","Sí")],
-    [T("Email alerts (dollar, morning summary)","Avisos por correo (dólar, resumen de la mañana)"),N+T("Not sent yet","Todavía no se envían"),N+T("No","No"),T("When they are ready","Cuando estén listos")]];
+    [T("Email alerts (dollar, morning summary)","Avisos por correo (dólar, resumen de la mañana)"),T("Morning summary: yes. Dollar: not yet","Resumen de la mañana: sí. Dólar: todavía no"),N+T("No","No"),T("When they are ready","Cuando estén listos")]];
   return '<section class="paper pl-cmp"><h3>'+T("What changes the day Pro opens","Qué cambia el día que abra Pro")+'</h3><div class="pl-cmp-w"><table><thead><tr><th></th><th>'+T("Today (pilot)","Hoy (piloto)")+"</th><th>"+T("Free, once Pro opens","Gratis, cuando abra Pro")+"</th><th>Pro</th></tr></thead><tbody>"+rows.map(function(r){return "<tr><th scope=\"row\">"+r[0]+"</th><td data-l=\""+esc(T("Today","Hoy"))+"\"><span>"+r[1]+"</span></td><td data-l=\""+esc(T("Free, after","Gratis, después"))+"\"><span>"+r[2]+"</span></td><td data-l=\"Pro\"><span>"+r[3]+"</span></td></tr>"}).join("")+'</tbody></table></div><p class="note">'+T("Nothing is charged today. Before Pro opens we will say it here, with the date.","Hoy no se cobra nada. Antes de que abra Pro lo diremos aquí, con la fecha.")+"</p></section>"}
 /* ---------- Tools: one block, two tabs ---------- */
 function toolsBlock(){
@@ -4028,27 +4029,54 @@ async function authLoad(){
   freeMoreLoad();
   if(!authReady()||!authToken())return;
   try{
-    var u=await authFetch("/auth/v1/user");if(!u.ok)throw 0;var uj=await u.json();S.user={id:String(uj.id||""),email:String(uj.email||"")};
+    var u=await authFetch("/auth/v1/user");if(!u.ok)throw 0;var uj=await u.json();S.user={id:String(uj.id||""),email:String(uj.email||"")};S.umeta=uj.user_metadata||{};
     var pr=await authFetch("/rest/v1/profiles?select=plan");var pj=pr.ok?await pr.json():[];S.plan=(pj[0]&&pj[0].plan)==="pro"?"pro":"free";
     if(S.plan==="pro"){var c=await authFetch("/rest/v1/premium_content?select=id,body");if(c.ok){var rows=await c.json(),raw={lessons:{},insights:{},week:null};rows.forEach(function(r){var k=String(r.id);if(k.indexOf("lesson:")===0)raw.lessons[k.slice(7)]=r.body;else if(k.indexOf("insight:")===0)raw.insights[k.slice(8)]=r.body;else if(k.indexOf("week:")===0)raw.week=r.body});S.prem=mergedPremium(raw)}}
   }catch(e){S.user=null;S.plan=null}
   render();
   if(S.user)pfPull();
 }
-async function authSignIn(email){
-  S.authNote="";
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){S.authNote="Enter a valid email address.";return render()}
+async function authSignIn(email,extra){
+  S.authNote="";var sent=false;
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){S.authNote=T("Enter a valid email address.","Escribe un correo válido.");render();return false}
   S.authBusy=true;render();
-  try{var r=await authFetch("/auth/v1/otp?redirect_to="+encodeURIComponent(location.origin+location.pathname),{method:"POST",body:{email:email,create_user:true,data:{consent_version:SP_POLICY.v,consent_at:new Date().toISOString()}}});S.authNote=r.ok?"Check your inbox: we sent a sign-in link to "+email+".":"The sign-in link could not be sent. Try again in a minute."}
+  try{var r=await authFetch("/auth/v1/otp?redirect_to="+encodeURIComponent(location.origin+location.pathname),{method:"POST",body:{email:email,create_user:true,data:Object.assign({consent_version:SP_POLICY.v,consent_at:new Date().toISOString()},extra||{})}});sent=r.ok;S.authNote=r.ok?"Check your inbox: we sent a sign-in link to "+email+".":"The sign-in link could not be sent. Try again in a minute."}
   catch(e){S.authNote="The sign-in link could not be sent. Check your connection and try again."}
-  S.authBusy=false;render();
+  S.authBusy=false;render();return sent;
 }
 function authSignOut(){try{localStorage.removeItem(SKEY)}catch(e){}S.user=null;S.plan=null;S.prem=window.SP_PREMIUM?mergedPremium(window.SP_PREMIUM):null;render()}
 /* Morning summary by email: the signed-in reader turns it on; the Supabase function "digest" sends it. */
-function digestLoad(){if(!S.user||S.digest!==undefined)return;S.digest=null;authFetch("/rest/v1/digest_subs?select=*").then(function(r){return r.ok?r.json():[]}).then(function(j){S.digest=!!(j[0]&&j[0].enabled);S.dgc=j[0]&&j[0].country||(j[0]?"":dgcGuess());if(S.view==="account")render()}).catch(function(){S.digest=false})}
+function digestLoad(){if(!S.user||S.digest!==undefined)return;S.digest=null;authFetch("/rest/v1/digest_subs?select=*").then(function(r){return r.ok?r.json():[]}).then(function(j){S.digest=!!(j[0]&&j[0].enabled);S.dgc=j[0]&&j[0].country||(j[0]?"":dgcGuess());var w=dgWant(j[0]);if(w){S.dgc=w.c==="co"||w.c==="us"?w.c:"";try{localStorage.removeItem(DGKEY)}catch(x){}if(!S.digest)return digestSave(true)}if(S.view==="account"||S.view==="home")render()}).catch(function(){S.digest=false})}
 /* Country of the email (Martin, 16 Dec 2026): the Colombian dollar, BanRep and Colombian story of the day go only to an account set to Colombia.
    Before it is saved, only a country the reader picked on the site is suggested; a guess from the time zone is not. */
 function dgcGuess(){try{var v=localStorage.getItem("signalpoint.news.country");return v==="co"||v==="us"?v:""}catch(e){return""}}
+/* Sign-up on Home (Martin, 24 Dec 2026). The reader leaves an email and accepts the policy; the link we send confirms the address and
+   the summary turns on when it is opened. The wish is kept in this browser and, for a new account, in its metadata, because the link
+   may open in another browser. Metadata counts only while there is no saved choice, so it never turns on what a reader turned off. */
+var DGKEY="signalpoint.digest.want";
+function dgWant(row){var w=null;try{w=JSON.parse(localStorage.getItem(DGKEY)||"null")}catch(e){}if(w&&S.user&&w.m!==dgHash(S.user.email))w=null;if(!w&&!row&&S.umeta&&S.umeta.want_digest)w={c:S.umeta.digest_country||"",v:S.umeta.consent_version};return w&&w.v===SP_POLICY.v?w:null}
+function dgHash(s){s=String(s).trim().toLowerCase();for(var i=0,h=7;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h}
+function dgHome(){
+  if(!authReady())return "";if(S.user)digestLoad();
+  if(S.user&&S.digest!==false)return "";
+  var head='<div class="dgh-t"><h2 id="dgh-h">'+T("Your morning in one minute, by email","Tu mañana en un minuto, en tu correo")+"</h2><p>"+T("The figure of the day, what it changes for you and one story with its source. Weekdays at about 7:00 (Bogotá).","La cifra del día, qué cambia para ti y una noticia con su fuente. De lunes a viernes, hacia las 7:00 (Bogotá).")+"</p></div>";
+  if(S.dgSent)return '<section class="dgh" aria-labelledby="dgh-h">'+head+'<p class="dgh-ok" role="status">✓ '+T("One step left: open the link we sent to ","Falta un paso: abre el enlace que enviamos a ")+"<b>"+esc(S.dgSent)+"</b>"+T(". It may be in spam.",". Puede estar en spam.")+"</p></section>";
+  var c=S.dgc===undefined?dgcGuess():S.dgc||"";
+  return '<section class="dgh" aria-labelledby="dgh-h">'+head+'<form id="dgh-form">'+
+    '<div class="dgh-r">'+(S.user?"":'<label class="sr" for="dgh-email">'+T("Your email","Tu correo")+'</label><input class="search" id="dgh-email" type="email" required maxlength="200" autocomplete="email" placeholder="'+T("Your email","Tu correo")+'" value="'+esc(S.dgMail||"")+'">')+
+    '<label class="sr" for="dgh-c">'+T("News from","Noticias de")+'</label><select id="dgh-c" class="search">'+[["co",T("News from Colombia","Noticias de Colombia")],["us",T("News from the US","Noticias de EE. UU.")],["",T("Another country","Otro país")]].map(function(o){return '<option value="'+o[0]+'"'+(c===o[0]?" selected":"")+">"+o[1]+"</option>"}).join("")+"</select></div>"+consentBox("dgh-ok")+
+    '<button class="btn" type="submit"'+(S.authBusy?" disabled":"")+">"+(S.authBusy?T("Sending…","Enviando…"):T("Get it by email","Recibirlo"))+"</button>"+
+    (S.dgErr?'<p class="note problem" role="alert">'+esc(S.dgErr)+"</p>":"")+'<p class="note">'+(S.user?T("It goes to ","Llega a ")+esc(S.user.email)+". ":T("We send you a link to confirm it is your email. ","Te mandamos un enlace para confirmar que es tu correo. "))+T("You can stop it with one tap in every email.","Lo paras con un toque desde cualquier correo.")+"</p></form></section>";
+}
+async function dgSubmit(){
+  var em=$("dgh-email"),mail=em?em.value.trim():"";S.dgMail=mail;S.dgc=$("dgh-c").value;S.dgErr="";
+  if(!consentOk("dgh-ok")){S.dgErr=T("Please accept the privacy policy first.","Primero acepta la política de privacidad.");return render()}
+  if(S.user)return digestSave(true);
+  try{localStorage.setItem(DGKEY,JSON.stringify({c:S.dgc,v:SP_POLICY.v,m:dgHash(mail)}))}catch(e){}
+  var ok=await authSignIn(mail,{want_digest:true,digest_country:S.dgc});
+  if(ok){S.dgSent=mail;track("digest_signup")}else{try{localStorage.removeItem(DGKEY)}catch(e){}S.dgErr=T("The link could not be sent. Check the address and try again in a few minutes.","No se pudo enviar el enlace. Revisa el correo e intenta de nuevo en unos minutos.")}
+  S.authNote="";render();
+}
 function digestBlock(){digestLoad();var on=!!S.digest;
   return '<section class="digest"><h2>'+T("Morning summary by email","Resumen de la mañana por correo")+'</h2><p class="note">'+T("Each weekday morning: the last close of the markets you follow and the news behind them, in one minute. You can turn it off any time.","Cada mañana entre semana: el último cierre de los mercados que sigues y las noticias detrás, en un minuto. Puedes apagarlo cuando quieras.")+'</p><label class="dg-sw"><input type="checkbox" id="dg-on"'+(on?" checked":"")+(S.digest===null?" disabled":"")+'><span>'+(on?T("On: you will get it at about 7:00 (Bogotá)","Activado: te llega hacia las 7:00 (Bogotá)"):T("Off","Apagado"))+"</span></label>"+
     '<p class="row"><label for="dg-c">'+T("News from","Noticias de")+'</label> <select id="dg-c">'+[["co",T("Colombia","Colombia")],["us",T("the United States","Estados Unidos")],["",T("another country","otro país")]].map(function(o){return '<option value="'+o[0]+'"'+((S.dgc||"")===o[0]?" selected":"")+">"+o[1]+"</option>"}).join("")+'</select></p><p class="note">'+T("The official dollar in pesos, Banco de la República and Colombian news come only if you pick Colombia. Otherwise you get the Fed and US and world news.","El dólar oficial en pesos, el Banco de la República y las noticias de Colombia llegan solo si eliges Colombia. Si no, te llega la Fed y noticias de EE. UU. y del mundo.")+"</p>"+(on?"":consentBox("dg-ok"))+"</section>";
@@ -5533,6 +5561,7 @@ document.addEventListener("submit",function(e){
     return;
   }
   if(e.target.dataset&&e.target.dataset.certform){var ci=e.target.querySelector("input");try{localStorage.setItem(CERTKEY,(ci?ci.value:"").trim().slice(0,60))}catch(x){}return render()}
+  if(e.target.id==="dgh-form")return dgSubmit();
   if(e.target.id==="signin-form"){var em=$("si-email");if(!consentOk("si-ok")){S.authNote=T("Please accept the privacy policy.","Acepta la pol\u00edtica de privacidad para seguir.");return render()}return authSignIn(em?em.value.trim():"")}
   if(e.target.dataset&&e.target.dataset.ask){var aq=e.target.querySelector("input");return askSend(e.target.dataset.ask,aq?aq.value.trim():"")}
   if(e.target.id==="item-form"){

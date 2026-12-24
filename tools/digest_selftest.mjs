@@ -1,5 +1,6 @@
 // Checks the readers' sending loop without Supabase, Resend or any real address: node tools/digest_selftest.mjs
 import assert from "node:assert/strict";
+import { email, previousSend, freshOnly } from "../supabase/functions/digest/mail.js";
 import { sendAll } from "../supabase/functions/digest/send.js";
 const world = (n, o = {}) => {
   const db = Array.from({ length: n }, (_, i) => ({ user_id: "u" + i, last_sent: "2026-01-01" })), log = [];
@@ -18,4 +19,14 @@ w = world(3, { throws: "u0" }); assert.deepEqual(await sendAll(w.subs, w.io, opt
 w = world(5, { status: { u1: 429 } }); assert.deepEqual(await sendAll(w.subs, w.io, opt), { sent: 1, failed: 1, skipped: 0, left: 3 });
 w = world(120); assert.deepEqual(await sendAll(w.subs, w.io, opt), { sent: 90, failed: 0, skipped: 0, left: 30 });
 w = world(2, { io: { ready: false } }); assert.equal((await sendAll(w.subs, w.io, opt)).left, 2); assert.equal(w.log.length, 0);
+// The same story never leads two mornings in a row.
+assert.equal(previousSend("2026-12-28"), "2026-12-25T11:55:00.000Z"); assert.equal(previousSend("2026-12-23"), "2026-12-22T11:55:00.000Z");
+const S1 = { id: "w", title: "Williams speaks", summary: "He spoke.", region: "US", eventDate: "2026-12-18", source: { name: "x" }, es: { title: "Habla Williams", summary: "Habló." } };
+const S2 = { ...S1, id: "n", title: "New one", eventDate: "2026-12-22", es: { title: "La nueva", summary: "Nueva." } };
+const pub = { w: "2026-12-18T11:33:00Z", n: "2026-12-22T17:10:00Z" };
+const mk = (day, list) => email("es", [], list, {}, "#", { today: day, published: pub });
+assert.match(mk("2026-12-18", [S1]).html, /Habla Williams/);
+assert.ok(!mk("2026-12-22", [S1]).html.includes("Habla Williams")); assert.match(mk("2026-12-22", [S1]).html, /No hay una noticia nueva/);
+assert.match(mk("2026-12-23", [S2, S1]).subject, /La nueva/); assert.ok(!mk("2026-12-24", [S2, S1]).html.includes("La nueva"));
+assert.equal(freshOnly([S1, S2], null, "2026-12-22").length, 1);
 console.log("digest selftest: ok");
