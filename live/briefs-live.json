@@ -1,6 +1,128 @@
 {
  "briefs": [
   {
+   "id": "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "title": "Analysts expect Colombia's inflation to end 2026 at 6.86%, above their November forecast",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/inflacion-en-colombia-cerraria-2026-en-686-por-encima-de-lo-proyectado-en-noviembre/"
+   },
+   "summary": "According to the Fedesarrollo and bvc financial opinion survey, analysts now expect annual inflation of 6.86% in December, up from 6.78% in the November edition. Inflation was 6.62% in November, above the 6.53% analysts had forecast. The BanRep survey also raised its year-end forecast slightly from 6.79%. Most analysts in the Fedesarrollo survey expect BanRep to keep its rate at 12.50% at least until March 2027, after it raised the rate in December by 25 basis points (a quarter of a percentage point). Growth forecasts for 2026 fell to 2% from 2.3%.",
+   "actors": [
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Analysts expect BanRep's rate to stay at 12.50% at least until March 2027, which keeps borrowing costs high."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation expectations remain outside its 2% to 4% target range, while growth forecasts for 2026 fell to 2%."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "High interest rates help what savings pay, but inflation of about 6.9% erodes purchasing power."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its January 29 meeting?",
+     "due": "2027-01-29",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's announcement; the survey says some analysts do not rule out a rise to 12.75%."
+    },
+    {
+     "text": "What will December inflation be in the DANE report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's figure with the 6.86% expected in the Fedesarrollo survey."
+    }
+   ],
+   "unknowns": [
+    "Will inflation fall toward 5.40% by December 2027 as analysts expect?",
+    "Will BanRep raise rates again in early 2027?",
+    "How much will weaker growth affect jobs?"
+   ],
+   "tags": [
+    "inflation",
+    "BanRep",
+    "Fedesarrollo",
+    "interest rates",
+    "GDP"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When the central bank keeps its rate high, loans tend to stay expensive.",
+      "why_es": "Cuando el banco central mantiene su tasa alta, los créditos suelen seguir caros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher inflation expectations tend to mean prices keep rising quickly and cut purchasing power.",
+      "why_es": "Unas expectativas de inflación más altas suelen implicar precios que siguen subiendo rápido y restan poder de compra."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "A high central-bank rate tends to keep what a CDT pays high.",
+      "why_es": "Una tasa alta del banco central suele mantener alto lo que paga un CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "Analistas esperan que la inflación en Colombia cierre 2026 en 6,86 %, más que en la encuesta de noviembre",
+    "summary": "Según la Encuesta de Opinión Financiera de Fedesarrollo y la bvc, los analistas esperan una inflación anual de 6,86 % en diciembre, frente a 6,78 % en la edición de noviembre. En noviembre la inflación fue 6,62 %, por encima del 6,53 % que esperaban. La encuesta del BanRep también subió su proyección de cierre de año desde 6,79 %. La mayoría de analistas de la encuesta de Fedesarrollo espera que el BanRep mantenga su tasa en 12,50 % al menos hasta marzo de 2027, tras subirla en diciembre 25 puntos básicos (un cuarto de punto porcentual). El pronóstico de crecimiento de 2026 bajó a 2 % desde 2,3 %.",
+    "actors": [
+     {
+      "name": "Hogares con créditos",
+      "reason": "Los analistas esperan que la tasa del BanRep siga en 12,50 % al menos hasta marzo de 2027, lo que mantiene caro endeudarse."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Las expectativas de inflación siguen fuera de su rango meta de 2 % a 4 %, y el pronóstico de crecimiento de 2026 bajó a 2 %."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Las tasas altas ayudan a lo que paga el ahorro, pero una inflación cercana a 6,9 % le quita poder de compra."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el BanRep en su reunión del 29 de enero?",
+      "note": "Revisar el anuncio del BanRep; la encuesta dice que algunos analistas no descartan una subida a 12,75 %."
+     },
+     {
+      "text": "¿Cuál será la inflación de diciembre en el reporte del DANE?",
+      "note": "Comparar la cifra del DANE con el 6,86 % que espera la encuesta de Fedesarrollo."
+     }
+    ],
+    "unknowns": [
+     "¿Bajará la inflación hacia 5,40 % en diciembre de 2027, como esperan los analistas?",
+     "¿Subirá el BanRep otra vez su tasa a comienzos de 2027?",
+     "¿Cuánto afectará el menor crecimiento al empleo?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
    "title": "BanRep raised its key rate from 9.25% to 12.5% in 2026 with five increases",
    "category": "Central banks",
@@ -5042,7 +5164,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-25T11:31:58.274936+00:00",
+ "updatedAt": "2026-12-25T17:10:31.167512+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",

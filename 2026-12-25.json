@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-25T11:30:25.816281+00:00",
+ "generatedAt": "2026-12-25T17:09:10.933805+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
-  "US Bureau of Labor Statistics": "error (api.bls.gov): RuntimeError('BLS API: REQUEST_NOT_PROCESSED Request could not be serviced, as the daily threshold for total number of r",
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-25 01:00:00)",
-  "Portafolio": "10 (first date: 2026-12-24T16:24:56-05:00)",
-  "La República": "60 (first date: Fri, 25 Dec 2026 05:02:57 +0000)",
-  "Bloomberg Línea": "18 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
-  "Bloomberg Línea (economía)": "14 (first date: Fri, 25 Dec 2026 11:00:00 +0000)",
-  "Semana (economía)": "16 (first date: Thu, 24 Dec 2026 18:39:51 +0000)",
-  "El Colombiano (negocios)": "21 (first date: Thu, 24 Dec 2026 19:02:14 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-25 17:00:00)",
+  "Portafolio": "10 (first date: 2026-12-25T09:42:19-05:00)",
+  "La República": "60 (first date: Fri, 25 Dec 2026 16:37:56 +0000)",
+  "Bloomberg Línea": "15 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "13 (first date: Fri, 25 Dec 2026 11:00:00 +0000)",
+  "Semana (economía)": "11 (first date: Thu, 24 Dec 2026 18:39:51 +0000)",
+  "El Colombiano (negocios)": "14 (first date: Fri, 25 Dec 2026 15:31:55 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "2 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "2 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "3 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
-  "CNBC Finance": "4 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
-  "NPR Business": "5 (first date: Thu, 24 Dec 2026 03:43:50 -0500)",
-  "NPR Economy": "3 (first date: Thu, 24 Dec 2026 04:46:52 -0500)",
-  "PBS NewsHour (economy)": "6 (first date: Wed, 23 Dec 2026 18:30:32 -0500)",
-  "CBS MoneyWatch": "16 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
-  "The Guardian (US business)": "7 (first date: Wed, 23 Dec 2026 12:30:32 GMT)"
+  "CNBC Finance": "3 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
+  "NPR Business": "6 (first date: Fri, 25 Dec 2026 07:00:00 -0500)",
+  "NPR Economy": "4 (first date: Fri, 25 Dec 2026 07:00:00 -0500)",
+  "PBS NewsHour (economy)": "5 (first date: Wed, 23 Dec 2026 18:30:32 -0500)",
+  "CBS MoneyWatch": "14 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
+  "The Guardian (US business)": "6 (first date: Wed, 23 Dec 2026 12:30:32 GMT)"
  },
  "briefs": [
   {
@@ -158,6 +158,254 @@
      "Si el próximo aumento del salario mínimo volverá a presionar los precios"
     ]
    }
+  },
+  {
+   "id": "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "title": "Analysts expect Colombia's inflation to end 2026 at 6.86%, above their November forecast",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/inflacion-en-colombia-cerraria-2026-en-686-por-encima-de-lo-proyectado-en-noviembre/"
+   },
+   "summary": "According to the Fedesarrollo and bvc financial opinion survey, analysts now expect annual inflation of 6.86% in December, up from 6.78% in the November edition. Inflation was 6.62% in November, above the 6.53% analysts had forecast. The BanRep survey also raised its year-end forecast slightly from 6.79%. Most analysts in the Fedesarrollo survey expect BanRep to keep its rate at 12.50% at least until March 2027, after it raised the rate in December by 25 basis points (a quarter of a percentage point). Growth forecasts for 2026 fell to 2% from 2.3%.",
+   "actors": [
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Analysts expect BanRep's rate to stay at 12.50% at least until March 2027, which keeps borrowing costs high."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Inflation expectations remain outside its 2% to 4% target range, while growth forecasts for 2026 fell to 2%."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "High interest rates help what savings pay, but inflation of about 6.9% erodes purchasing power."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its January 29 meeting?",
+     "due": "2027-01-29",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's announcement; the survey says some analysts do not rule out a rise to 12.75%."
+    },
+    {
+     "text": "What will December inflation be in the DANE report?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's figure with the 6.86% expected in the Fedesarrollo survey."
+    }
+   ],
+   "unknowns": [
+    "Will inflation fall toward 5.40% by December 2027 as analysts expect?",
+    "Will BanRep raise rates again in early 2027?",
+    "How much will weaker growth affect jobs?"
+   ],
+   "tags": [
+    "inflation",
+    "BanRep",
+    "Fedesarrollo",
+    "interest rates",
+    "GDP"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "When the central bank keeps its rate high, loans tend to stay expensive.",
+      "why_es": "Cuando el banco central mantiene su tasa alta, los créditos suelen seguir caros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher inflation expectations tend to mean prices keep rising quickly and cut purchasing power.",
+      "why_es": "Unas expectativas de inflación más altas suelen implicar precios que siguen subiendo rápido y restan poder de compra."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "A high central-bank rate tends to keep what a CDT pays high.",
+      "why_es": "Una tasa alta del banco central suele mantener alto lo que paga un CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "Analistas esperan que la inflación en Colombia cierre 2026 en 6,86 %, más que en la encuesta de noviembre",
+    "summary": "Según la Encuesta de Opinión Financiera de Fedesarrollo y la bvc, los analistas esperan una inflación anual de 6,86 % en diciembre, frente a 6,78 % en la edición de noviembre. En noviembre la inflación fue 6,62 %, por encima del 6,53 % que esperaban. La encuesta del BanRep también subió su proyección de cierre de año desde 6,79 %. La mayoría de analistas de la encuesta de Fedesarrollo espera que el BanRep mantenga su tasa en 12,50 % al menos hasta marzo de 2027, tras subirla en diciembre 25 puntos básicos (un cuarto de punto porcentual). El pronóstico de crecimiento de 2026 bajó a 2 % desde 2,3 %.",
+    "actors": [
+     {
+      "name": "Hogares con créditos",
+      "reason": "Los analistas esperan que la tasa del BanRep siga en 12,50 % al menos hasta marzo de 2027, lo que mantiene caro endeudarse."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Las expectativas de inflación siguen fuera de su rango meta de 2 % a 4 %, y el pronóstico de crecimiento de 2026 bajó a 2 %."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Las tasas altas ayudan a lo que paga el ahorro, pero una inflación cercana a 6,9 % le quita poder de compra."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el BanRep en su reunión del 29 de enero?",
+      "note": "Revisar el anuncio del BanRep; la encuesta dice que algunos analistas no descartan una subida a 12,75 %."
+     },
+     {
+      "text": "¿Cuál será la inflación de diciembre en el reporte del DANE?",
+      "note": "Comparar la cifra del DANE con el 6,86 % que espera la encuesta de Fedesarrollo."
+     }
+    ],
+    "unknowns": [
+     "¿Bajará la inflación hacia 5,40 % en diciembre de 2027, como esperan los analistas?",
+     "¿Subirá el BanRep otra vez su tasa a comienzos de 2027?",
+     "¿Cuánto afectará el menor crecimiento al empleo?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-25-dislicores-aims-to-grow-5-in-2027-even-as-vat-on",
+   "title": "Dislicores aims to grow 5% in 2027 even as VAT on liquor is set to rise from 5% to 19%",
+   "category": "Corporate",
+   "region": "Colombia",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/empresas/dislicores-apunta-a-crecer-5-en-2027-pese-al-impacto-de-los-nuevos-impuestos-4553911"
+   },
+   "summary": "Dislicores, a liquor and wine distributor based in Antioquia, says that in its most optimistic scenario it will grow 5% next year. In May, the VAT (sales tax) on liquor, wine and aperitifs is expected to rise from 5% to 19% under the Ley de Rescate Económico, whose final text Congress approved this week. By the company's own estimate, the 14 extra percentage points would raise its product prices by 11% on average, and it expects a hard first half. It has not measured how much demand could fall, and says selling the same volume as this year would already be good.",
+   "actors": [
+    {
+     "name": "Dislicores",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The company expects the VAT increase to raise its prices by 11% on average and to hurt sales in the first months."
+    },
+    {
+     "name": "Liquor and wine consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher VAT would raise shelf prices, which could lead people to cut back on purchases."
+    },
+    {
+     "name": "Competitors in wine and sparkling wine",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Dislicores plans to gain ground in segments where other players operate, but the source gives no data on them."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Liquor VAT rising from 5% to 19% in May 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the law's final text and when the new rate starts to apply."
+    },
+    {
+     "text": "How much liquor prices rise after the VAT change",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare shelf prices with the 11% average increase Dislicores estimates."
+    },
+    {
+     "text": "Dislicores' sales volume in 2027 versus 2026",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for company statements or press reports on whether volume held or grew 5%."
+    }
+   ],
+   "unknowns": [
+    "How much demand could fall because of the new taxes.",
+    "Whether other distributors will pass the full VAT increase on to prices.",
+    "Whether the company will reach its 5% growth in the optimistic scenario."
+   ],
+   "tags": [
+    "Dislicores",
+    "VAT",
+    "liquor",
+    "Colombia",
+    "Ley de Rescate Económico",
+    "consumption"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of liquor and wine",
+      "es": "Precios de licores y vinos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, a higher VAT tends to be passed on to shelf prices, so the same bottle costs more.",
+      "why_es": "Si pasa, un IVA más alto suele trasladarse al precio en la tienda, y la misma botella cuesta más."
+     },
+     {
+      "en": "Household spending on celebrations",
+      "es": "Gasto de los hogares en celebraciones",
+      "dir": -1,
+      "good": 0,
+      "why_en": "If it happens, pricier products tend to make households buy less of them.",
+      "why_es": "Si pasa, los productos más caros suelen llevar a los hogares a comprar menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Dislicores busca crecer 5 % en 2027 aunque el IVA de los licores pasaría de 5 % a 19 %",
+    "summary": "Dislicores, distribuidora de licores y vinos de Antioquia, dice que en su escenario más optimista crecerá 5 % el próximo año. En mayo se prevé que el IVA a licores, vinos y aperitivos pase de 5 % a 19 % con la Ley de Rescate Económico, cuya conciliación aprobó el Congreso esta semana. Según las cuentas de la empresa, los 14 puntos porcentuales adicionales subirían sus precios 11 % en promedio, y espera un primer semestre muy golpeado. No ha medido cuánto podría caer la demanda y dice que vender el mismo volumen de este año ya sería bueno.",
+    "actors": [
+     {
+      "name": "Dislicores",
+      "reason": "La empresa espera que el IVA suba sus precios 11 % en promedio y afecte las ventas en los primeros meses."
+     },
+     {
+      "name": "Consumidores de licores y vinos",
+      "reason": "Un IVA más alto subiría los precios en estantería, lo que podría llevar a reducir las compras."
+     },
+     {
+      "name": "Competidores en vinos y espumosos",
+      "reason": "Dislicores planea ganar terreno en segmentos donde hay otros jugadores, pero la fuente no da datos sobre ellos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "El IVA de los licores pasando de 5 % a 19 % en mayo de 2027",
+      "note": "Revisar el texto final de la ley y desde cuándo aplica la nueva tarifa."
+     },
+     {
+      "text": "Cuánto suben los precios de los licores tras el cambio del IVA",
+      "note": "Comparar los precios en tienda con el alza promedio de 11 % que estima Dislicores."
+     },
+     {
+      "text": "El volumen de ventas de Dislicores en 2027 frente a 2026",
+      "note": "Buscar declaraciones de la empresa o prensa sobre si el volumen se mantuvo o creció 5 %."
+     }
+    ],
+    "unknowns": [
+     "Cuánto podría caer la demanda por los nuevos impuestos.",
+     "Si otros distribuidores trasladarán todo el alza del IVA a los precios.",
+     "Si la empresa logrará el crecimiento de 5 % de su escenario optimista."
+    ]
+   }
   }
  ],
  "rejected": [
@@ -183,65 +431,71 @@
     "checkpoint 1: checkpoint kind and status must agree",
     "checkpoint 2: checkpoint kind and status must agree"
    ]
+  },
+  {
+   "title": "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué depende que suba",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/dolar-en-colombia-en-2027-tras-la-ley-de-rescate-cuanto-proyectan-los-analistas-y-de-que-depende-que-suba/",
+   "errors": [
+    "checkpoint 1: unexpected checkpoint field"
+   ]
   }
  ],
  "candidates": {
-  "from_feeds": 237,
-  "after_filter": 60,
+  "from_feeds": 221,
+  "after_filter": 53,
   "sample": [
-   "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
-   "Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
-   "Tasa de interés del Banco de la República pasó de 9,25 % a 12,5 % en 2026: por qué el Emis",
-   "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción po",
-   "Gold poised for worst year since 2013 and first annual fall in four years",
+   "Inflación en Colombia cerraría 2026 en 6,86 %, por encima de lo proyectado en noviembre",
+   "Dislicores apunta a crecer 5% el próximo año pese al impacto de los nuevos impuestos",
+   "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué ",
+   "Producer Price Index: November 2026 (BLS data)",
    "Personal Income and Outlays, November 2026",
    "U.S. and China agree to extend their trade truce for 6 months",
+   "De la Espriella sancionó la Ley de Rescate; empiezan a contar los seis meses de facultades",
    "Japan’s megabanks are betting billions on India’s credit boom"
   ],
   "dropped": {
-   "seen": 17,
+   "seen": 19,
    "skip": 9,
-   "no_topic": 142,
+   "no_topic": 131,
    "duplicate": 0
   },
   "raw_sample": [
    [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
     "B",
     0,
-    "Hasta el 31 de diciembre podrá personalizar una botella de whisky en e"
+    "Cacharrería Mundial busca llegar a 12.000 ferreterías en Colombia para"
    ],
    [
     "B",
     2,
-    "Analistas anticipan tasas de interés congeladas o al alza en la primer"
+    "Inflación en Colombia cerraría 2026 en 6,86 %, por encima de lo proyec"
    ],
    [
     "B",
-    0,
-    "Cerveza Sol y Tajín se unen en Colombia con nuevo kit para impulsar ve"
-   ],
-   [
-    "B",
-    0,
-    "Vuelos de Alegría 2026 llevó regalos y oportunidades a más de 2.300 ni"
-   ],
-   [
-    "B",
-    0,
-    "El Boxing Day pasó de ser un día libre a un negocio millonario para el"
-   ],
-   [
-    "B",
-    0,
-    "Subsidios monetarios y educativos: lo que deben saber los trabajadores"
+    2,
+    "Salario mínimo 2027: cuatro efectos clave que tendría el aumento sobre"
    ]
   ]
  },
  "this_run": [
-  "Bloomberg Línea (economía) | Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
-  "La República | Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
-  "Portafolio | Tasa de interés del Banco de la República pasó de 9,25 % a 12,5 % en 2026: por qué el Emis",
-  "Valora Analitik | Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción po"
+  "Valora Analitik | Inflación en Colombia cerraría 2026 en 6,86 %, por encima de lo proyectado en noviembre",
+  "La República | Dislicores apunta a crecer 5% el próximo año pese al impacto de los nuevos impuestos",
+  "Bloomberg Línea (economía) | Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué "
  ],
  "duplicates_skipped": [],
  "audit": [
@@ -312,33 +566,88 @@
     "checkpoint 2: checkpoint kind and status must agree"
    ],
    "decision": "reject"
+  },
+  {
+   "id": "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "title": "Analysts expect Colombia's inflation to end 2026 at 6.86%, above their November forecast",
+   "url": "https://www.valoraanalitik.com/inflacion-en-colombia-cerraria-2026-en-686-por-encima-de-lo-proyectado-en-noviembre/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The summary says 'most analysts' expect the rate to stay at 12.50%, but the source reports the median expectation. That supports the claim only roughly.",
+     "'bvc' and 'BanRep' are never spelled out (Bolsa de Valores de Colombia; Banco de la República, Colombia's central bank). Spelling them out on first use would help readers with no finance background.",
+     "The watch note says 'the survey' when citing analysts who do not rule out 12.75%. The source attributes this to the BanRep survey, not the Fedesarrollo-bvc survey named just before."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "eventDate is 2026-12-24, but the source gives no date for the survey release. The publisher's feed lists publication as 2026-12-25. The eventDate should be 2026-12-25 unless the source supports another date.",
+      "Evidence grade 'A' is too high for a press source (Valora Analitik). It should be 'B'."
+     ],
+     "minor": [
+      "'bvc' (Bolsa de Valores de Colombia, the Colombian stock exchange) is not explained for readers without finance training.",
+      "The source gives a median, not a 'most analysts' count. 'Most analysts expect BanRep to keep its rate at 12.50%' is a loose paraphrase of that median expectation."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "publishedAt": "2026-12-25T17:10:29.900885+00:00"
+  },
+  {
+   "id": "2026-12-25-dislicores-aims-to-grow-5-in-2027-even-as-vat-on",
+   "title": "Dislicores aims to grow 5% in 2027 even as VAT on liquor is set to rise from 5% to 19%",
+   "url": "https://www.larepublica.co/empresas/dislicores-apunta-a-crecer-5-en-2027-pese-al-impacto-de-los-nuevos-impuestos-4553911",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Watch item 3 ('Dislicores' sales volume in 2027 versus 2026') leaves out a possible outcome. Its note (EN and ES) only checks 'whether volume held or grew 5%' and omits that volume could fall, which the source treats as a real risk. It also conflates volume with the 5% growth target, which the source does not tie to unit volume; the company only calls flat volume 'very good'.",
+     "The 'meaning' move 'Household spending on celebrations' (dir -1) does not match standard economics or its own reason. A higher price lowers the quantity bought, but total spending can rise or fall depending on how sensitive demand is to price. The 'why' text describes buying less (quantity), not lower spending, and the source covers liquor purchases, not all celebration spending."
+    ],
+    "minor": [
+     "'whose final text Congress approved this week' slightly reinterprets 'cuya conciliación fue aprobada'. The source says Congress approved the reconciled version, which is close but not identical."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué depende que suba",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/dolar-en-colombia-en-2027-tras-la-ley-de-rescate-cuanto-proyectan-los-analistas-y-de-que-depende-que-suba/",
+   "gate": "fail",
+   "errors": [
+    "checkpoint 1: unexpected checkpoint field"
+   ],
+   "decision": "reject"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
-    "date": "2026-12-25",
-    "kind": "quote",
-    "reason": "Market price of a single day; it no longer describes the current price.",
-    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
-   },
-   {
-    "id": "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
-    "date": "2026-12-25",
-    "kind": "watch",
-    "reason": "Everything this brief said to watch has already happened.",
-    "reason_es": "Todo lo que esta nota decía vigilar ya ocurrió."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-25T11:31:58.071123+00:00",
-  "stories": 39,
+  "checkedAt": "2026-12-25T17:10:30.814087+00:00",
+  "stories": 40,
   "with_analysis": 1,
   "missing": [
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
    "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
    "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
    "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
@@ -384,8 +693,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 5,
-   "review": 2
+   "draft": 4,
+   "review": 3
   },
   "limits": {
    "draft": 30,
@@ -396,20 +705,20 @@
   "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 32169,
-    "out": 9702
+    "in": 23131,
+    "out": 8086
    },
    "review": {
-    "in": 12637,
-    "out": 2678
+    "in": 14478,
+    "out": 2864
    }
   },
   "money": {
-   "run_usd": 0.2655,
-   "today_usd": 0.2655,
+   "run_usd": 0.2423,
+   "today_usd": 0.5078,
    "allow_today_usd": 1.6529,
-   "run_limit_usd": 0.8265,
-   "month_usd": 10.3481,
+   "run_limit_usd": 1.6529,
+   "month_usd": 10.5904,
    "month_cap_usd": 20.0
   },
   "hit": []
