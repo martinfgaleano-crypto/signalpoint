@@ -114,3 +114,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-ban
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in--es.png
+
+El Banco de la República subió su tasa de 9,25 % a 12,5 % en 2026 con cinco aumentos
+
+El Banco de la República cerró 2026 con su tasa de interés en 12,5 %, después de empezar el año en 9,25 %.
+
+Qué significa para ti:
+↑ Tasas de créditos y tarjetas (malo para ti)
+↑ Lo que paga un CDT (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in--en.png
+
+BanRep raised its key rate from 9.25% to 12.5% in 2026 with five increases
+
+BanRep ended 2026 with its key interest rate at 12.5%, after starting the year at 9.25%.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CDT pays (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-/?de=ig
+
+Not investment advice. #markets #investing #economy
+

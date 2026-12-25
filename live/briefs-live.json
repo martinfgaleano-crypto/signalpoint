@@ -1,6 +1,140 @@
 {
  "briefs": [
   {
+   "id": "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "title": "BanRep raised its key rate from 9.25% to 12.5% in 2026 with five increases",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/tasa-de-interes-del-banco-de-la-republica-paso-de-9-25-a-12-5-en-2026-por-que-el-emisor-la-subio-cinco-veces-509008"
+   },
+   "summary": "BanRep ended 2026 with its key interest rate at 12.5%, after starting the year at 9.25%. The rise came in five increases, and Portafolio puts the total at 325 basis points (hundredths of a percentage point). According to BanRep's own monetary policy report and an analysis by the bank association ANIF, the main causes were a jump in inflation expectations after a 23% minimum wage increase, more expensive oil because of the Middle East conflict, and the risk of a strong El Niño. ANIF expects inflation of 6.7% at the end of 2026 and a key rate of 10.25% at the end of 2027.",
+   "actors": [
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher key rate tends to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher rates tend to raise what deposits and CDTs pay."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It says the increases aimed to keep expectations from pushing prices up and hurting household purchasing power."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its next rate meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next BanRep board announcement."
+    },
+    {
+     "text": "Where will inflation close 2026 compared with ANIF's 6.7% estimate?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the annual figure DANE publishes in January."
+    },
+    {
+     "text": "Do expectations for rate cuts in 2027 keep fading?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the next BanRep expectations survey and ANIF reports."
+    }
+   ],
+   "unknowns": [
+    "When will BanRep start cutting its rate?",
+    "Will El Niño and oil prices keep pushing inflation up?",
+    "Will the next minimum wage increase renew pressure on prices?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "inflation",
+    "minimum wage",
+    "oil",
+    "ANIF"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans.",
+      "why_es": "Cuando el Banco de la República sube su tasa, los bancos suelen cobrar más por los créditos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay on deposits.",
+      "why_es": "Una tasa más alta del Banco suele subir lo que los bancos pagan por los depósitos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Banco de la República subió su tasa de 9,25 % a 12,5 % en 2026 con cinco aumentos",
+    "summary": "El Banco de la República cerró 2026 con su tasa de interés en 12,5 %, después de empezar el año en 9,25 %. El alza llegó en cinco aumentos y Portafolio la calcula en 325 puntos básicos (centésimas de punto porcentual). Según el informe de política monetaria del Banco y un análisis de la Anif, las causas fueron el salto de las expectativas de inflación tras el alza de 23 % del salario mínimo, el petróleo más caro por el conflicto en Oriente Medio y el riesgo de un El Niño fuerte. La Anif proyecta una inflación de 6,7 % al cierre de 2026 y una tasa de 10,25 % a fines de 2027.",
+    "actors": [
+     {
+      "name": "Hogares con créditos",
+      "reason": "Una tasa más alta suele encarecer los créditos y las tarjetas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas más altas suelen subir lo que pagan los depósitos y los CDT."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Dice que los aumentos buscaban evitar que las expectativas empujaran los precios y afectaran el poder de compra de los hogares."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá el Banco de la República en su próxima reunión de tasas",
+      "note": "Revisar el próximo comunicado de la Junta."
+     },
+     {
+      "text": "En cuánto cerrará la inflación de 2026 frente al estimado de 6,7 % de la Anif",
+      "note": "Comparar con la cifra anual que publique el DANE en enero."
+     },
+     {
+      "text": "Si siguen moderándose las expectativas de recortes de tasa para 2027",
+      "note": "Revisar la próxima encuesta de expectativas del Banco y los informes de la Anif."
+     }
+    ],
+    "unknowns": [
+     "Cuándo empezará el Banco a bajar su tasa",
+     "Si El Niño y el petróleo seguirán empujando la inflación",
+     "Si el próximo aumento del salario mínimo volverá a presionar los precios"
+    ]
+   }
+  },
+  {
    "id": "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
    "title": "Colombia sets 2027 minimum wage at 1,927,746 pesos a month, up 10.1%",
    "category": "Macro data",
@@ -111,132 +245,6 @@
      "Cuánto sumará el aumento a la inflación de 2027.",
      "Si las empresas pequeñas contratarán menos personal formal.",
      "Cómo se compara el 10,1 % con la inflación esperada."
-    ]
-   }
-  },
-  {
-   "id": "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
-   "title": "Colombian dollar opens at 3,392.50 pesos on Dec. 24 after falling about 71 pesos in a week",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-24",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/dolar-en-colombia-intenta-recuperarse-tras-varias-jornadas-de-caidas-asi-se-mueve-este-24-de-diciembre/"
-   },
-   "summary": "The dollar opened at 3,392.50 pesos on December 24, down 0.78% from the previous close of 3,419 pesos, then moved back toward 3,400 pesos, according to JP Tactical. The official exchange rate (TRM) fell 71.50 pesos in a week, from 3,530.93 to 3,459.43 pesos, a drop of 2.02%. Daniel Londoño Tapia of Global66 said the main factors were progress on the fiscal bill in Congress, the Banco de la República rate rise from 12.25% to 12.50%, and a US trade deal announcement. He sees the exchange rate moving between 3,380 and 3,500 pesos as his base case.",
-   "actors": [
-    {
-     "name": "Colombian peso",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Fiscal progress, a higher BanRep rate and the US trade deal helped the peso gain against the dollar, according to Global66."
-    },
-    {
-     "name": "Colombian exporters (flowers, apparel)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "The US deal would leave about 81% of exports without extra tariff, but a cheaper dollar means fewer pesos per dollar earned."
-    },
-    {
-     "name": "Importers and people who pay in dollars",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "A cheaper dollar lowers the cost in pesos of foreign goods and payments."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Where the dollar trades against the peso in the coming days relative to the 3,380 to 3,500 pesos range",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the daily close with the TRM published by the Superfinanciera."
-    },
-    {
-     "text": "Whether the US trade deal covering Colombian exports gets signed",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Look for official announcements from the Colombian and US governments."
-    },
-    {
-     "text": "Oil price moves after Iran's attacks on tankers",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the daily Brent price, which was near US$90 per barrel."
-    }
-   ],
-   "unknowns": [
-    "Will the dollar stop falling or keep sliding?",
-    "When will the US trade deal be signed?",
-    "How much of the rate decision's effect on the exchange rate is still to come?"
-   ],
-   "tags": [
-    "dollar",
-    "peso",
-    "TRM",
-    "BanRep",
-    "oil",
-    "trade deal"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": -1,
-      "good": 0,
-      "why_en": "A lower dollar tends to help whoever pays in dollars and hurt whoever receives them, such as remittance recipients.",
-      "why_es": "Un dólar más bajo suele favorecer a quien paga en dólares y perjudicar a quien los recibe, como quienes reciben remesas."
-     },
-     {
-      "en": "Prices of imported goods",
-      "es": "Precios de productos importados",
-      "dir": -1,
-      "good": 1,
-      "why_en": "A cheaper dollar tends to lower the cost of imports in pesos.",
-      "why_es": "Un dólar más barato suele bajar el costo de lo importado en pesos."
-     }
-    ]
-   },
-   "es": {
-    "title": "El dólar en Colombia abrió en $3.392,50 el 24 de diciembre tras caer cerca de $71 en la semana",
-    "summary": "El dólar abrió en $3.392,50 el 24 de diciembre, 0,78 % menos que el cierre previo de $3.419, y luego volvió a acercarse a $3.400, según JP Tactical. La TRM bajó $71,50 en la semana, de $3.530,93 a $3.459,43, es decir 2,02 %. Daniel Londoño Tapia, de Global66, dijo que pesaron el avance de la ley fiscal en el Congreso, el alza de la tasa del Banco de la República de 12,25 % a 12,50 % y el anuncio del acuerdo comercial con Estados Unidos. Su escenario base es un dólar entre $3.380 y $3.500.",
-    "actors": [
-     {
-      "name": "Peso colombiano",
-      "reason": "El avance fiscal, la tasa más alta del BanRep y el acuerdo con Estados Unidos ayudaron al peso frente al dólar, según Global66."
-     },
-     {
-      "name": "Exportadores colombianos (flores, confecciones)",
-      "reason": "El acuerdo dejaría cerca del 81 % de las exportaciones sin arancel adicional, pero un dólar más barato deja menos pesos por cada dólar recibido."
-     },
-     {
-      "name": "Importadores y quienes pagan en dólares",
-      "reason": "Un dólar más barato reduce en pesos el costo de lo que viene del exterior."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Dónde cotiza el dólar en los próximos días frente al rango de $3.380 a $3.500",
-      "note": "Comparar el cierre diario con la TRM publicada por la Superfinanciera."
-     },
-     {
-      "text": "Si se firma el acuerdo comercial con Estados Unidos que cobija exportaciones colombianas",
-      "note": "Buscar anuncios oficiales de los gobiernos de Colombia y Estados Unidos."
-     },
-     {
-      "text": "Cómo se mueve el petróleo tras los ataques de Irán a buques",
-      "note": "Revisar el precio diario del Brent, que estaba cerca de US$90 por barril."
-     }
-    ],
-    "unknowns": [
-     "¿El dólar dejará de caer o seguirá bajando?",
-     "¿Cuándo se firmará el acuerdo comercial con Estados Unidos?",
-     "¿Cuánto del efecto de la decisión de tasas sobre el dólar falta por verse?"
     ]
    }
   },
@@ -4320,132 +4328,6 @@
    }
   },
   {
-   "id": "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
-   "title": "Colombia's official dollar rate is 3,502.50 pesos, 4.57 pesos lower, as Congress and BanRep decide",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-15",
-   "evidence": "B",
-   "source": {
-    "name": "Portafolio",
-    "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-se-mantiene-sobre-los-3-500-y-a-la-espera-de-ley-de-rescate-y-tasa-de-interes-508324"
-   },
-   "summary": "The official dollar rate (TRM) for December 15 is 3,502.50 pesos, 4.57 pesos below the previous day's 3,507.07 pesos. Daniel Londoño Tapia of Global66 expects the dollar to move between 3,440 and 3,580 pesos this week. Congress debates the Rescue Law until December 16, and BanRep's board meets on December 18 to decide on its 12.25% rate. According to Portafolio, some in the market expect a rise to 12.50%, although surveys pointed to no change.",
-   "actors": [
-    {
-     "name": "Colombian peso",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "A timely approval without cuts to expected revenue could lower fiscal risk, while a long process could push the dollar up."
-    },
-    {
-     "name": "Households and firms paying in dollars",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "A dollar near 3,500 pesos raises or lowers import and debt costs depending on where it goes this week."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Its December 18 decision on the 12.25% rate could widen the gap with rates abroad if it raises."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will Congress do with the Rescue Law by December 16?",
-     "due": "2026-12-16",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check congressional reports on whether the bill passes or extraordinary sessions are called."
-    },
-    {
-     "text": "What will BanRep's board decide on its rate on December 18?",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep's announcement after the meeting."
-    },
-    {
-     "text": "Where will the dollar trade against the 3,440 to 3,580 peso range this week?",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare daily official rates published by Portafolio or the Superfinanciera."
-    }
-   ],
-   "unknowns": [
-    "Will the Rescue Law keep the revenue the government expects?",
-    "Will BanRep hold or change its rate?",
-    "How will US data and other central banks' decisions move the dollar?"
-   ],
-   "tags": [
-    "dollar",
-    "TRM",
-    "BanRep",
-    "Rescue Law",
-    "Colombia",
-    "interest rates"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": 1,
-      "good": 0,
-      "why_en": "If it happens, a delayed Rescue Law tends to raise fiscal risk and push the dollar up.",
-      "why_es": "Si pasa, una Ley de Rescate demorada suele aumentar el riesgo fiscal y empujar el dólar al alza."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, a BanRep rate rise tends to make loans and cards more expensive.",
-      "why_es": "Si pasa, un alza de la tasa del Banco de la República suele encarecer créditos y tarjetas."
-     }
-    ]
-   },
-   "es": {
-    "title": "El dólar oficial en Colombia es de $3.502,50, bajó $4,57, con Congreso y BanRep por decidir",
-    "summary": "La tasa oficial del dólar (TRM) para el 15 de diciembre es de $3.502,50, es decir $4,57 menos que los $3.507,07 del día anterior. Daniel Londoño Tapia, de Global66, espera que el dólar se mueva esta semana entre $3.440 y $3.580. El Congreso debate la Ley de Rescate hasta el 16 de diciembre y la junta del Banco de la República se reúne el 18 para decidir sobre su tasa de 12,25 %. Según Portafolio, una parte del mercado prevé un alza a 12,50 %, aunque las encuestas apuntaban a dejarla igual.",
-    "actors": [
-     {
-      "name": "Peso colombiano",
-      "reason": "Una aprobación a tiempo y sin recortes a los ingresos previstos podría bajar el riesgo fiscal, y un trámite largo podría subir el dólar."
-     },
-     {
-      "name": "Hogares y empresas que pagan en dólares",
-      "reason": "Un dólar cerca de $3.500 encarece o abarata importaciones y deudas según hacia dónde se mueva esta semana."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "Su decisión del 18 de diciembre sobre la tasa de 12,25 % podría ampliar la diferencia con las tasas de otros países si la sube."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué hará el Congreso con la Ley de Rescate antes del 16 de diciembre?",
-      "note": "Revisar los reportes del Congreso sobre si se aprueba o se convocan sesiones extraordinarias."
-     },
-     {
-      "text": "¿Qué decidirá la junta del Banco de la República sobre su tasa el 18 de diciembre?",
-      "note": "Revisar el comunicado del Banco tras la reunión."
-     },
-     {
-      "text": "¿Dónde cerrará el dólar frente al rango de $3.440 a $3.580 esta semana?",
-      "note": "Comparar la TRM diaria publicada por Portafolio o la Superfinanciera."
-     }
-    ],
-    "unknowns": [
-     "¿La Ley de Rescate mantendrá el recaudo que espera el Gobierno?",
-     "¿El Banco de la República dejará su tasa igual o la cambiará?",
-     "¿Cómo moverán el dólar los datos de Estados Unidos y las decisiones de otros bancos centrales?"
-    ]
-   }
-  },
-  {
    "id": "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
    "title": "Pensioners in private funds ask Labor Ministry to weigh minimum wage hike's effect on their pensions",
    "category": "Macro data",
@@ -5160,7 +5042,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-24T17:09:55.609686+00:00",
+ "updatedAt": "2026-12-25T11:31:58.274936+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5179,8 +5061,10 @@
   "2026-12-09-the-dollar-closed-at-3-486-pesos-in-colombia-4-p",
   "2026-12-10-the-official-dollar-rate-in-colombia-fell-4-15-p",
   "2026-12-12-the-dollar-fell-16-pesos-this-week-in-colombia-t",
+  "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
   "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
-  "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso"
+  "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
+  "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-"
  ],
  "insights": {
   "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c": {
@@ -5213,7 +5097,7 @@
   "closed": 10,
   "held": 5,
   "expected": 62,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5398,8 +5282,22 @@
    "reason_es": "Resumen semanal: la semana que describe ya terminó."
   },
   {
+   "id": "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+   "date": "2026-12-25",
+   "kind": "watch",
+   "reason": "Everything this brief said to watch has already happened.",
+   "reason_es": "Todo lo que esta nota decía vigilar ya ocurrió."
+  },
+  {
    "id": "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
    "date": "2026-12-21",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
+   "date": "2026-12-25",
    "kind": "quote",
    "reason": "Market price of a single day; it no longer describes the current price.",
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."

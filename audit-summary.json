@@ -1380,6 +1380,92 @@
     "hit": []
    },
    "short_of_min": 0
+  },
+  "2026-12-25": {
+   "insight_checks": [],
+   "insight_status": {
+    "with_analysis": 1,
+    "missing": [
+     "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+     "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+     "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+     "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+     "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+     "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+     "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+     "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+     "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+     "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+     "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+     "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+     "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+     "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+     "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+     "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+     "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+     "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+     "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+     "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+     "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+     "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+     "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+     "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+     "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+     "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+     "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+     "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+     "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+     "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+     "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+     "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+     "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+     "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+     "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+     "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+     "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+     "2026-12-14-white-house-holds-closed-door-hearing-on-removin"
+    ],
+    "removed": []
+   },
+   "drafted": 1,
+   "rejected_by_gate": 3,
+   "held_by_review": 0,
+   "published": 1,
+   "held_by_publish_limit": 0,
+   "fixed_then_published": 1,
+   "last_run": {
+    "calls": {
+     "draft": 5,
+     "review": 2
+    },
+    "limits": {
+     "draft": 30,
+     "review": 30
+    },
+    "max_publish": 8,
+    "day_max": 12,
+    "fixes": 1,
+    "tokens": {
+     "draft": {
+      "in": 32169,
+      "out": 9702
+     },
+     "review": {
+      "in": 12637,
+      "out": 2678
+     }
+    },
+    "money": {
+     "run_usd": 0.2655,
+     "today_usd": 0.2655,
+     "allow_today_usd": 1.6529,
+     "run_limit_usd": 0.8265,
+     "month_usd": 10.3481,
+     "month_cap_usd": 20.0
+    },
+    "hit": []
+   },
+   "short_of_min": 4
   }
  }
 }

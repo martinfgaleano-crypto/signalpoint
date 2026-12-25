@@ -1,0 +1,417 @@
+{
+ "generatedAt": "2026-12-25T11:30:25.816281+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "error (api.bls.gov): RuntimeError('BLS API: REQUEST_NOT_PROCESSED Request could not be serviced, as the daily threshold for total number of r",
+  "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-25 01:00:00)",
+  "Portafolio": "10 (first date: 2026-12-24T16:24:56-05:00)",
+  "La República": "60 (first date: Fri, 25 Dec 2026 05:02:57 +0000)",
+  "Bloomberg Línea": "18 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "14 (first date: Fri, 25 Dec 2026 11:00:00 +0000)",
+  "Semana (economía)": "16 (first date: Thu, 24 Dec 2026 18:39:51 +0000)",
+  "El Colombiano (negocios)": "21 (first date: Thu, 24 Dec 2026 19:02:14 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "2 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "3 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
+  "CNBC Finance": "4 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
+  "NPR Business": "5 (first date: Thu, 24 Dec 2026 03:43:50 -0500)",
+  "NPR Economy": "3 (first date: Thu, 24 Dec 2026 04:46:52 -0500)",
+  "PBS NewsHour (economy)": "6 (first date: Wed, 23 Dec 2026 18:30:32 -0500)",
+  "CBS MoneyWatch": "16 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
+  "The Guardian (US business)": "7 (first date: Wed, 23 Dec 2026 12:30:32 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "title": "BanRep raised its key rate from 9.25% to 12.5% in 2026 with five increases",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/tasa-de-interes-del-banco-de-la-republica-paso-de-9-25-a-12-5-en-2026-por-que-el-emisor-la-subio-cinco-veces-509008"
+   },
+   "summary": "BanRep ended 2026 with its key interest rate at 12.5%, after starting the year at 9.25%. The rise came in five increases, and Portafolio puts the total at 325 basis points (hundredths of a percentage point). According to BanRep's own monetary policy report and an analysis by the bank association ANIF, the main causes were a jump in inflation expectations after a 23% minimum wage increase, more expensive oil because of the Middle East conflict, and the risk of a strong El Niño. ANIF expects inflation of 6.7% at the end of 2026 and a key rate of 10.25% at the end of 2027.",
+   "actors": [
+    {
+     "name": "Households with loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher key rate tends to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher rates tend to raise what deposits and CDTs pay."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It says the increases aimed to keep expectations from pushing prices up and hurting household purchasing power."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its next rate meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next BanRep board announcement."
+    },
+    {
+     "text": "Where will inflation close 2026 compared with ANIF's 6.7% estimate?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the annual figure DANE publishes in January."
+    },
+    {
+     "text": "Do expectations for rate cuts in 2027 keep fading?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review the next BanRep expectations survey and ANIF reports."
+    }
+   ],
+   "unknowns": [
+    "When will BanRep start cutting its rate?",
+    "Will El Niño and oil prices keep pushing inflation up?",
+    "Will the next minimum wage increase renew pressure on prices?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "inflation",
+    "minimum wage",
+    "oil",
+    "ANIF"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans.",
+      "why_es": "Cuando el Banco de la República sube su tasa, los bancos suelen cobrar más por los créditos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher central bank rates tend to lift what banks pay on deposits.",
+      "why_es": "Una tasa más alta del Banco suele subir lo que los bancos pagan por los depósitos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "El Banco de la República subió su tasa de 9,25 % a 12,5 % en 2026 con cinco aumentos",
+    "summary": "El Banco de la República cerró 2026 con su tasa de interés en 12,5 %, después de empezar el año en 9,25 %. El alza llegó en cinco aumentos y Portafolio la calcula en 325 puntos básicos (centésimas de punto porcentual). Según el informe de política monetaria del Banco y un análisis de la Anif, las causas fueron el salto de las expectativas de inflación tras el alza de 23 % del salario mínimo, el petróleo más caro por el conflicto en Oriente Medio y el riesgo de un El Niño fuerte. La Anif proyecta una inflación de 6,7 % al cierre de 2026 y una tasa de 10,25 % a fines de 2027.",
+    "actors": [
+     {
+      "name": "Hogares con créditos",
+      "reason": "Una tasa más alta suele encarecer los créditos y las tarjetas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas más altas suelen subir lo que pagan los depósitos y los CDT."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Dice que los aumentos buscaban evitar que las expectativas empujaran los precios y afectaran el poder de compra de los hogares."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá el Banco de la República en su próxima reunión de tasas",
+      "note": "Revisar el próximo comunicado de la Junta."
+     },
+     {
+      "text": "En cuánto cerrará la inflación de 2026 frente al estimado de 6,7 % de la Anif",
+      "note": "Comparar con la cifra anual que publique el DANE en enero."
+     },
+     {
+      "text": "Si siguen moderándose las expectativas de recortes de tasa para 2027",
+      "note": "Revisar la próxima encuesta de expectativas del Banco y los informes de la Anif."
+     }
+    ],
+    "unknowns": [
+     "Cuándo empezará el Banco a bajar su tasa",
+     "Si El Niño y el petróleo seguirán empujando la inflación",
+     "Si el próximo aumento del salario mínimo volverá a presionar los precios"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
+   "errors": [
+    "event is outside freshness window"
+   ]
+  },
+  {
+   "title": "Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
+   "url": "https://www.larepublica.co/economia/personas-que-ganan-un-salario-minimo-en-el-pais-son-cerca-de-1-1-millones-4554191",
+   "errors": [
+    "unexpected field: meaning_es_note"
+   ]
+  },
+  {
+   "title": "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción por Impuestos en Colombia",
+   "url": "https://www.valoraanalitik.com/grupo-argos-y-el-gobierno-viabilizaron-el-primer-proyecto-de-vivienda-de-reconstruccion-por-impuestos-en-colombia/",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree",
+    "checkpoint 2: checkpoint kind and status must agree"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 237,
+  "after_filter": 60,
+  "sample": [
+   "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
+   "Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
+   "Tasa de interés del Banco de la República pasó de 9,25 % a 12,5 % en 2026: por qué el Emis",
+   "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción po",
+   "Gold poised for worst year since 2013 and first annual fall in four years",
+   "Personal Income and Outlays, November 2026",
+   "U.S. and China agree to extend their trade truce for 6 months",
+   "Japan’s megabanks are betting billions on India’s credit boom"
+  ],
+  "dropped": {
+   "seen": 17,
+   "skip": 9,
+   "no_topic": 142,
+   "duplicate": 0
+  },
+  "raw_sample": [
+   [
+    "B",
+    0,
+    "Hasta el 31 de diciembre podrá personalizar una botella de whisky en e"
+   ],
+   [
+    "B",
+    2,
+    "Analistas anticipan tasas de interés congeladas o al alza en la primer"
+   ],
+   [
+    "B",
+    0,
+    "Cerveza Sol y Tajín se unen en Colombia con nuevo kit para impulsar ve"
+   ],
+   [
+    "B",
+    0,
+    "Vuelos de Alegría 2026 llevó regalos y oportunidades a más de 2.300 ni"
+   ],
+   [
+    "B",
+    0,
+    "El Boxing Day pasó de ser un día libre a un negocio millonario para el"
+   ],
+   [
+    "B",
+    0,
+    "Subsidios monetarios y educativos: lo que deben saber los trabajadores"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea (economía) | Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
+  "La República | Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
+  "Portafolio | Tasa de interés del Banco de la República pasó de 9,25 % a 12,5 % en 2026: por qué el Emis",
+  "Valora Analitik | Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción po"
+ ],
+ "duplicates_skipped": [],
+ "audit": [
+  {
+   "title": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  },
+  {
+   "title": "Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
+   "url": "https://www.larepublica.co/economia/personas-que-ganan-un-salario-minimo-en-el-pais-son-cerca-de-1-1-millones-4554191",
+   "gate": "fail",
+   "errors": [
+    "unexpected field: meaning_es_note"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "title": "BanRep raised its key rate from 9.25% to 12.5% in 2026 with five increases",
+   "url": "https://www.portafolio.co/economia/finanzas/tasa-de-interes-del-banco-de-la-republica-paso-de-9-25-a-12-5-en-2026-por-que-el-emisor-la-subio-cinco-veces-509008",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The summary calls these the 'main causes', but the source says the analyses identify 'algunos factores' (some factors). 'Key factors' would be closer.",
+     "The source describes El Niño as possibly 'muy fuerte' (very strong); the draft says 'strong'. This is a small wording difference.",
+     "The BanRep actor is rated 'mixed', but its reason only restates BanRep's stated goal and does not explain what is mixed for it.",
+     "The source page's indicator ticker shows the BanRep rate at 12.25%, which conflicts with the article's 12.5%. This looks like a stale widget; the article body supports 12.5%."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 5,
+     "issues": [],
+     "minor": [
+      "The English title and summary use 'BanRep' without first saying it is Colombia's central bank (Banco de la República). The Spanish version spells it out; consider doing the same in English.",
+      "ANIF is described as a 'bank association'. The source calls it the Asociación Nacional de Instituciones Financieras and a 'centro de estudios' (think tank), so 'financial institutions association / think tank' would be more precise.",
+      "The summary credits all three causes jointly to BanRep's report and ANIF. In the source, BanRep's April report covers the jump in expectations from labor costs, while the 23% minimum wage figure, oil and El Niño come from ANIF's 3 December analysis. The attribution is acceptable but could be more precise.",
+      "The English summary says 'the main causes' while the Spanish says 'las causas'. This is a small wording difference."
+     ]
+    },
+    "numbers_missing": [
+     "3,25",
+     "3.25"
+    ]
+   },
+   "publishedAt": "2026-12-25T11:31:56.922084+00:00"
+  },
+  {
+   "title": "Grupo Argos y el Gobierno viabilizaron el primer proyecto de vivienda de Reconstrucción por Impuestos en Colombia",
+   "url": "https://www.valoraanalitik.com/grupo-argos-y-el-gobierno-viabilizaron-el-primer-proyecto-de-vivienda-de-reconstruccion-por-impuestos-en-colombia/",
+   "gate": "fail",
+   "errors": [
+    "checkpoint 0: checkpoint kind and status must agree",
+    "checkpoint 1: checkpoint kind and status must agree",
+    "checkpoint 2: checkpoint kind and status must agree"
+   ],
+   "decision": "reject"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
+    "date": "2026-12-25",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   },
+   {
+    "id": "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
+    "date": "2026-12-25",
+    "kind": "watch",
+    "reason": "Everything this brief said to watch has already happened.",
+    "reason_es": "Todo lo que esta nota decía vigilar ya ocurrió."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-25T11:31:58.071123+00:00",
+  "stories": 39,
+  "with_analysis": 1,
+  "missing": [
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin"
+  ],
+  "removed": [],
+  "supabase_checked": true
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 5,
+   "review": 2
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 32169,
+    "out": 9702
+   },
+   "review": {
+    "in": 12637,
+    "out": 2678
+   }
+  },
+  "money": {
+   "run_usd": 0.2655,
+   "today_usd": 0.2655,
+   "allow_today_usd": 1.6529,
+   "run_limit_usd": 0.8265,
+   "month_usd": 10.3481,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}
