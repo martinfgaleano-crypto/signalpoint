@@ -1,0 +1,629 @@
+{
+ "generatedAt": "2026-12-26T11:30:14.919864+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-25 22:00:00)",
+  "Portafolio": "10 (first date: 2026-12-25T15:10:31-05:00)",
+  "La República": "60 (first date: Fri, 25 Dec 2026 22:10:37 +0000)",
+  "Bloomberg Línea": "10 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "10 (first date: Sat, 26 Dec 2026 11:00:00 +0000)",
+  "Semana (economía)": "8 (first date: Fri, 25 Dec 2026 19:05:38 +0000)",
+  "El Colombiano (negocios)": "6 (first date: Fri, 25 Dec 2026 15:31:55 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "2 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "2 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "2 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
+  "CNBC Finance": "3 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
+  "NPR Business": "5 (first date: Fri, 25 Dec 2026 19:01:13 -0500)",
+  "NPR Economy": "4 (first date: Fri, 25 Dec 2026 07:00:00 -0500)",
+  "PBS NewsHour (economy)": "5 (first date: Fri, 25 Dec 2026 15:35:27 -0500)",
+  "CBS MoneyWatch": "12 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
+  "The Guardian (US business)": "9 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "title": "The dollar fell 64 pesos to 3,387 pesos in Colombia on December 24",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-la-divisa-cerro-la-jornada-del-24-de-diciembre-mas-barata/202601/"
+   },
+   "summary": "The dollar closed at an average of 3,386.94 pesos on December 24, 63.96 pesos below the official rate (TRM) of 3,450.90 pesos. It ranged between 3,375.50 and 3,405 pesos, with about 636 trades worth US$586 million. Semana links the move partly to a drop in bitcoin, which has lost about 50 % in 2026. The minutes of the BanRep board showed a split decision on the last rate meeting: a 25 basis point increase (a quarter of a percentage point) got four votes.",
+   "actors": [
+    {
+     "name": "Colombians who pay in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the cost of imports and of dollar debts or payments, according to Semana."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they receive buys fewer pesos when the dollar falls."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the dollar do against the peso in the first trading days of January?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily average dollar price reported by the BVC and the TRM."
+    },
+    {
+     "text": "What will the Fed decide on interest rates in January?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Fed decision with the market expectation of increases in January and March reported by Semana."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar's fall hold after the holidays?",
+    "How much of the drop comes from bitcoin and how much from local factors?",
+    "Will BanRep raise rates again at its next meeting?"
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "TRM",
+    "BanRep",
+    "Fed",
+    "bitcoin"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "The dollar fell on the day, which helps whoever pays in dollars and hurts whoever receives them.",
+      "why_es": "El dólar bajó en el día, lo que ayuda a quien paga en dólares y perjudica a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to lower the cost of imported products.",
+      "why_es": "Un dólar más barato suele abaratar los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar bajó 64 pesos y cerró en 3.387 pesos en Colombia el 24 de diciembre",
+    "summary": "El dólar cerró en un promedio de 3.386,94 pesos el 24 de diciembre, 63,96 pesos por debajo de la TRM (tasa representativa del mercado) de 3.450,90 pesos. Se movió entre 3.375,50 y 3.405 pesos, con cerca de 636 transacciones por US$586 millones. Semana relaciona la baja en parte con la caída del bitcóin, que pierde cerca de 50 % en 2026. Las minutas de la Junta del Banco de la República mostraron una decisión dividida en la última reunión: el alza de 25 puntos básicos (un cuarto de punto porcentual) tuvo cuatro votos.",
+    "actors": [
+     {
+      "name": "Colombianos que pagan en dólares",
+      "reason": "Un dólar más barato reduce el costo de las importaciones y de pagos o deudas en dólares, según Semana."
+     },
+     {
+      "name": "Exportadores y personas que reciben dólares",
+      "reason": "Cada dólar que reciben compra menos pesos cuando el dólar baja."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué hará el dólar frente al peso en los primeros días de enero?",
+      "note": "Revisar el precio promedio diario de la BVC y la TRM."
+     },
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas de interés en enero?",
+      "note": "Comparar la decisión con la expectativa de alzas en enero y marzo que reporta Semana."
+     }
+    ],
+    "unknowns": [
+     "¿Se mantendrá la baja del dólar después de las fiestas?",
+     "¿Cuánto de la caída se debe al bitcóin y cuánto a factores locales?",
+     "¿Subirá de nuevo la tasa el Banco de la República en su próxima reunión?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-argentina-s-oil-output-hit-a-record-981-000-barr",
+   "title": "Argentina's oil output hit a record 981,000 barrels a day in October, driven by Vaca Muerta",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/"
+   },
+   "summary": "Argentina's oil output reached 981,000 barrels a day in October, the highest monthly figure on record, according to the Energy Secretariat. Vaca Muerta supplied 708,646 barrels a day, more than 72% of the national total. Private estimates cited by Bloomberg Línea put crude exports near 500,000 barrels a day in 2027, once the new VMOS pipeline starts. YPF's chief executive said the company plans on a Brent price of US$70 a barrel next year and expects prices to fall while volumes rise.",
+   "actors": [
+    {
+     "name": "YPF",
+     "ticker": "YPF",
+     "impact": "favorable",
+     "reason": "Its chief executive expects higher output and exports to offset lower international prices."
+    },
+    {
+     "name": "Oil importers and global crude buyers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "More Argentine crude for export adds supply, which tends to hold oil prices down."
+    },
+    {
+     "name": "US oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "More supply from another producer can add pressure on international crude prices, which they earn from."
+    },
+    {
+     "name": "Argentina's trade balance",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Energy exports gave a trade surplus of US$12,599 million through November, 82% more than a year earlier."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the VMOS pipeline ship its first cargoes in the first quarter of 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check YPF and Energy Secretariat announcements on first shipments from Punta Colorada."
+    },
+    {
+     "text": "Will Oldelval start its Duplicar Norte pipeline in March?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Oldelval statements on start-up and capacity."
+    },
+    {
+     "text": "What will Argentina's monthly oil output be in December?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare Energy Secretariat data with the one million barrels a day the secretary said was possible."
+    }
+   ],
+   "unknowns": [
+    "How much will Brent prices fall in 2027, and will higher volumes offset it?",
+    "Will the pipelines start on schedule?",
+    "How much of the planned investment will actually be spent?"
+   ],
+   "tags": [
+    "Vaca Muerta",
+    "Argentina",
+    "oil",
+    "YPF",
+    "exports",
+    "Brent"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "La producción de petróleo de Argentina llegó a un récord de 981.000 barriles diarios en octubre, impulsada por Vaca Muerta",
+    "summary": "La producción de petróleo de Argentina llegó a 981.000 barriles diarios en octubre, la cifra mensual más alta de la historia, según la Secretaría de Energía. Vaca Muerta aportó 708.646 barriles diarios, más del 72 % del total nacional. Estimaciones privadas citadas por Bloomberg Línea ubican las exportaciones de crudo cerca de 500.000 barriles diarios en 2027, cuando arranque el oleoducto VMOS. El presidente de YPF dijo que la empresa trabaja con un Brent de US$70 por barril el próximo año y espera que el precio baje mientras suben las cantidades.",
+    "actors": [
+     {
+      "name": "YPF",
+      "reason": "Su presidente espera que mayor producción y exportaciones compensen unos precios internacionales más bajos."
+     },
+     {
+      "name": "Importadores y compradores de crudo en el mundo",
+      "reason": "Más crudo argentino para exportar suma oferta, lo que suele frenar el precio del petróleo."
+     },
+     {
+      "name": "Productores de petróleo de EE. UU.",
+      "reason": "Más oferta de otro productor puede presionar el precio internacional del crudo, del que viven."
+     },
+     {
+      "name": "Balanza comercial de Argentina",
+      "reason": "Las exportaciones de energía dejaron un superávit comercial de US$12.599 millones hasta noviembre, 82 % más que un año antes."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Embarcará el oleoducto VMOS sus primeros cargamentos en el primer trimestre de 2027?",
+      "note": "Revisar anuncios de YPF y la Secretaría de Energía sobre los primeros envíos desde Punta Colorada."
+     },
+     {
+      "text": "¿Pondrá Oldelval en marcha su oleoducto Duplicar Norte en marzo?",
+      "note": "Revisar comunicados de Oldelval sobre inicio y capacidad."
+     },
+     {
+      "text": "¿Cuál será la producción mensual de petróleo de Argentina en diciembre?",
+      "note": "Comparar los datos de la Secretaría de Energía con el millón de barriles diarios que la secretaria dijo posible."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto bajará el Brent en 2027 y alcanzarán los mayores volúmenes para compensarlo?",
+     "¿Arrancarán los oleoductos en las fechas previstas?",
+     "¿Cuánto de la inversión prevista se ejecutará realmente?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-25-analysis-of-2-800-forecasts-ranks-high-borrowing",
+   "title": "Analysis of 2,800 forecasts ranks high borrowing costs as the top global risk for 2027",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/globoeconomia/altos-costos-de-endeudamiento-e-inflacion-encabezan-los-riesgos-economicos-para-2027-4554586"
+   },
+   "summary": "An analysis by VCU Predicts, built from more than 2,800 forecasts and 139 unique sources, identified 20 risks for 2027. High borrowing costs and refinancing pressure ranked first, named by 30.2% of the sources. International conflicts came second with 23.7%, and persistent inflation third with 22.3%. JPMorgan warned that El Niño disruptions at ports, rivers and canals could cut global shipping capacity and raise freight rates in 2027.",
+   "actors": [
+    {
+     "name": "Heavily indebted companies and governments",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The analysis names high borrowing costs and refinancing pressure as the top risk, which makes existing debt harder to roll over."
+    },
+    {
+     "name": "Global shipping and importers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "JPMorgan says El Niño disruptions could reduce shipping capacity and raise freight rates in 2027."
+    },
+    {
+     "name": "Households in food-insecure regions",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The World Food Programme estimates 49 million more people could face acute food insecurity by the end of 2027 because of El Niño."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether freight rates rise in 2027 as JPMorgan warned",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check shipping rate reports and port disruption news during 2027."
+    },
+    {
+     "text": "Whether energy prices stay volatile",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow oil price reports, including Brent."
+    },
+    {
+     "text": "How inflation and interest rates move in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official inflation data and central bank decisions."
+    }
+   ],
+   "unknowns": [
+    "How VCU Predicts weighted each source and forecast",
+    "How likely each of the 20 risks is to happen",
+    "Which risks matter most for the US and Colombia specifically"
+   ],
+   "tags": [
+    "2027 risks",
+    "borrowing costs",
+    "inflation",
+    "El Niño",
+    "energy",
+    "freight"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, persistent high borrowing costs tend to keep loan and card rates elevated.",
+      "why_es": "Si pasa, unos costos de endeudamiento altos y persistentes suelen mantener elevadas las tasas de créditos y tarjetas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, higher freight and energy costs tend to push prices up faster.",
+      "why_es": "Si pasa, unos fletes y una energía más caros suelen hacer que los precios suban más rápido."
+     }
+    ]
+   },
+   "es": {
+    "title": "Análisis de 2.800 pronósticos ubica los altos costos de endeudamiento como el mayor riesgo global para 2027",
+    "summary": "Un análisis de VCU Predicts, hecho con más de 2.800 pronósticos y 139 fuentes únicas, identificó 20 riesgos para 2027. Los altos costos de endeudamiento y la presión para refinanciar quedaron primeros, mencionados por 30,2 % de las fuentes. Los conflictos internacionales fueron segundos con 23,7 %, y la inflación persistente terceros con 22,3 %. JPMorgan advirtió que los problemas del fenómeno de El Niño en puertos, ríos y canales podrían reducir la capacidad del transporte marítimo y subir los fletes en 2027.",
+    "actors": [
+     {
+      "name": "Empresas y gobiernos muy endeudados",
+      "reason": "El análisis señala los altos costos de endeudamiento y la presión de refinanciación como el mayor riesgo, lo que dificulta renovar deudas."
+     },
+     {
+      "name": "Transporte marítimo e importadores",
+      "reason": "JPMorgan dice que las alteraciones por El Niño podrían reducir la capacidad de transporte y subir los fletes en 2027."
+     },
+     {
+      "name": "Hogares en regiones con inseguridad alimentaria",
+      "reason": "El Programa Mundial de Alimentos estima que 49 millones de personas más podrían enfrentar inseguridad alimentaria aguda a finales de 2027 por El Niño."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si los fletes suben en 2027 como advirtió JPMorgan",
+      "note": "Revisar reportes de tarifas de transporte y noticias de interrupciones en puertos durante 2027."
+     },
+     {
+      "text": "Si los precios de la energía siguen volátiles",
+      "note": "Seguir los reportes del precio del petróleo, incluido el Brent."
+     },
+     {
+      "text": "Cómo se mueven la inflación y las tasas de interés a comienzos de 2027",
+      "note": "Revisar datos oficiales de inflación y decisiones de bancos centrales."
+     }
+    ],
+    "unknowns": [
+     "Cómo ponderó VCU Predicts cada fuente y pronóstico",
+     "Qué tan probable es cada uno de los 20 riesgos",
+     "Cuáles riesgos importan más para Estados Unidos y Colombia"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
+   "url": "https://www.valoraanalitik.com/junta-del-banrep-considero-elevar-la-tasa-de-interes-hasta-el-1275-segun-las-minutas/",
+   "errors": [
+    "event is outside freshness window"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 201,
+  "after_filter": 40,
+  "sample": [
+   "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
+   "Precio del dólar hoy: la divisa cerró la jornada del 24 de diciembre más barata",
+   "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproye",
+   "Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Personal Income and Outlays, November 2026",
+   "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+   "Investors feel holiday cheer, but how long will the good times last?"
+  ],
+  "dropped": {
+   "seen": 17,
+   "skip": 10,
+   "no_topic": 128,
+   "duplicate": 0
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    0,
+    "Scania invierte más de $20.000 millones en Colombia con entrega de 12 "
+   ],
+   [
+    "B",
+    0,
+    "Luis Díaz fortalece su proyecto social en La Guajira con una cancha qu"
+   ],
+   [
+    "B",
+    0,
+    "Empresa colombiana de casi 90 años llegó a una de las pasarelas más im"
+   ]
+  ]
+ },
+ "this_run": [
+  "Valora Analitik | Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
+  "Semana (economía) | Precio del dólar hoy: la divisa cerró la jornada del 24 de diciembre más barata",
+  "Bloomberg Línea (economía) | Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproye",
+  "La República | Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027"
+ ],
+ "duplicates_skipped": [],
+ "audit": [
+  {
+   "title": "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
+   "url": "https://www.valoraanalitik.com/junta-del-banrep-considero-elevar-la-tasa-de-interes-hasta-el-1275-segun-las-minutas/",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "title": "The dollar fell 64 pesos to 3,387 pesos in Colombia on December 24",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-la-divisa-cerro-la-jornada-del-24-de-diciembre-mas-barata/202601/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The title says the dollar 'fell 64 pesos', but the source measures the drop against that day's TRM (official rate), not against the previous close. The summary explains this, but the title alone could be read as a day-on-day fall.",
+     "The exporters' 'adverse' impact is not stated by Semana. It follows directly from the reported price drop (each dollar converts to fewer pesos), so it is a reasonable inference rather than an unsupported claim.",
+     "'BVC' (Bolsa de Valores de Colombia) is not spelled out in the watch notes.",
+     "The source also says BanRep's rate has been unchanged since late September, which seems to contradict the reported 25 bp hike. The draft does not repeat this contradiction, but it may be worth noting the source's inconsistency.",
+     "Small wording difference: the English 'people paid in dollars' vs the Spanish 'personas que reciben dólares'. The meaning is equivalent."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Actor 'BanRep' is given a 'mixed' impact, but the source never says how the dollar's fall on December 24 affects the central bank. The reason only restates the board's inflation outlook (6.62 % in November, slow to fall partly due to the peso's loss of over 10 % in two months) and never explains why the impact is mixed. Either remove this actor or support the impact from the source."
+     ],
+     "minor": [
+      "The title says the dollar 'fell 64 pesos', but the 63.96-peso drop is measured against the day's TRM (official rate), not the previous close. Consider 'closed 64 pesos below the official rate (TRM)' so readers don't take it as a day-on-day drop. The summary already clarifies this.",
+      "The source contradicts itself: the minutes say a 25 basis point increase was approved, yet it also says the BanRep rate 'has been unchanged since late September'. The draft follows the minutes, which is reasonable. The unknown 'Will BanRep raise rates again' inherits this ambiguity.",
+      "The English summary uses 'BanRep' without explaining it. Consider 'Banco de la República (BanRep), Colombia's central bank'.",
+      "The BVC (Bolsa de Valores de Colombia, the Colombian stock exchange) is named in the watch notes without being spelled out."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-26T11:32:04.640218+00:00"
+  },
+  {
+   "id": "2026-12-24-argentina-s-oil-output-hit-a-record-981-000-barr",
+   "title": "Argentina's oil output hit a record 981,000 barrels a day in October, driven by Vaca Muerta",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "The story is mainly about Argentina. The source shows no concrete effect on prices, rates, the dollar, oil or stocks in the US or Colombia. It never links Argentine output to Brent or WTI moves, and Marín's expectation of lower prices is not attributed to Argentine supply.",
+     "The actor 'US oil producers' (adverse) is not supported by the source, which never mentions US producers or any effect on them.",
+     "The actor 'Oil importers and global crude buyers' (favorable) is not supported by the source, which never says Argentine exports will hold down world oil prices.",
+     "The 'Argentina's trade balance' actor says energy exports 'gave a trade surplus of US$12,599 million'. The source describes US$12,599 million as the energy trade surplus (superávit comercial energético), not Argentina's overall trade surplus, so the wording misstates what the figure measures."
+    ],
+    "minor": [
+     "The region is labeled 'US / Global', but the story is about Argentina.",
+     "The summary ties the roughly 500,000 barrels-a-day export estimate to the VMOS start-up ('once the new VMOS pipeline starts'). The source presents it as a forecast for the end of 2027 or the 2027 average, not as conditional on VMOS."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-25-analysis-of-2-800-forecasts-ranks-high-borrowing",
+   "title": "Analysis of 2,800 forecasts ranks high borrowing costs as the top global risk for 2027",
+   "url": "https://www.larepublica.co/globoeconomia/altos-costos-de-endeudamiento-e-inflacion-encabezan-los-riesgos-economicos-para-2027-4554586",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "Region 'US / Global' mentions the US, but the source never names the US. The story is a global risk survey, so 'Global' alone would be more accurate.",
+     "The source ranks the 'economic effects of international conflicts' second, not 'international conflicts' themselves. The summary drops 'economic effects' in both languages.",
+     "'Refinancing pressure' is a slightly technical term. A short gloss would help readers, e.g. 'pressure to replace old debt with new, more expensive debt'.",
+     "The brief leaves out the energy-volatility risk (21.6%) and the El Niño climate risk (20.9%). Yet the watch list and the 'meaning' moves lean on energy and freight, so adding these figures to the summary would give that link a clear basis."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-26T11:32:04.640244+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
+   "2026-12-14-white-house-holds-closed-door-hearing-on-removin"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 5,
+   "review": 4
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 26909,
+    "out": 9047
+   },
+   "review": {
+    "in": 19089,
+    "out": 4682
+   }
+  },
+  "money": {
+   "run_usd": 0.3143,
+   "today_usd": 0.3143,
+   "allow_today_usd": 0.941,
+   "run_limit_usd": 0.4705,
+   "month_usd": 10.9047,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}

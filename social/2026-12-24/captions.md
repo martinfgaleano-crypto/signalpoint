@@ -144,3 +144,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-ban
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom-es.png
+
+El dólar bajó 64 pesos y cerró en 3.387 pesos en Colombia el 24 de diciembre
+
+El dólar cerró en un promedio de 3.386,94 pesos el 24 de diciembre, 63,96 pesos por debajo de la TRM (tasa representativa del mercado) de 3.450,90 pesos.
+
+Qué significa para ti:
+↓ Viajes y compras por internet en dólares (bueno para ti)
+↓ Productos importados (bueno para ti)
+↓ Deudas en dólares (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom-en.png
+
+The dollar fell 64 pesos to 3,387 pesos in Colombia on December 24
+
+The dollar closed at an average of 3,386.94 pesos on December 24, 63.96 pesos below the official rate (TRM) of 3,450.90 pesos.
+
+What it means for you:
+↓ Trips and online purchases in dollars (good for you)
+↓ Imported goods (good for you)
+↓ Debts in dollars (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom/?de=ig
+
+Not investment advice. #markets #investing #economy
+

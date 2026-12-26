@@ -1,6 +1,111 @@
 {
  "briefs": [
   {
+   "id": "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "title": "The dollar fell 64 pesos to 3,387 pesos in Colombia on December 24",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-24",
+   "evidence": "B",
+   "source": {
+    "name": "Semana (economía)",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-hoy-la-divisa-cerro-la-jornada-del-24-de-diciembre-mas-barata/202601/"
+   },
+   "summary": "The dollar closed at an average of 3,386.94 pesos on December 24, 63.96 pesos below the official rate (TRM) of 3,450.90 pesos. It ranged between 3,375.50 and 3,405 pesos, with about 636 trades worth US$586 million. Semana links the move partly to a drop in bitcoin, which has lost about 50 % in 2026. The minutes of the BanRep board showed a split decision on the last rate meeting: a 25 basis point increase (a quarter of a percentage point) got four votes.",
+   "actors": [
+    {
+     "name": "Colombians who pay in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the cost of imports and of dollar debts or payments, according to Semana."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they receive buys fewer pesos when the dollar falls."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the dollar do against the peso in the first trading days of January?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily average dollar price reported by the BVC and the TRM."
+    },
+    {
+     "text": "What will the Fed decide on interest rates in January?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Fed decision with the market expectation of increases in January and March reported by Semana."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar's fall hold after the holidays?",
+    "How much of the drop comes from bitcoin and how much from local factors?",
+    "Will BanRep raise rates again at its next meeting?"
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "TRM",
+    "BanRep",
+    "Fed",
+    "bitcoin"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "The dollar fell on the day, which helps whoever pays in dollars and hurts whoever receives them.",
+      "why_es": "El dólar bajó en el día, lo que ayuda a quien paga en dólares y perjudica a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to lower the cost of imported products.",
+      "why_es": "Un dólar más barato suele abaratar los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar bajó 64 pesos y cerró en 3.387 pesos en Colombia el 24 de diciembre",
+    "summary": "El dólar cerró en un promedio de 3.386,94 pesos el 24 de diciembre, 63,96 pesos por debajo de la TRM (tasa representativa del mercado) de 3.450,90 pesos. Se movió entre 3.375,50 y 3.405 pesos, con cerca de 636 transacciones por US$586 millones. Semana relaciona la baja en parte con la caída del bitcóin, que pierde cerca de 50 % en 2026. Las minutas de la Junta del Banco de la República mostraron una decisión dividida en la última reunión: el alza de 25 puntos básicos (un cuarto de punto porcentual) tuvo cuatro votos.",
+    "actors": [
+     {
+      "name": "Colombianos que pagan en dólares",
+      "reason": "Un dólar más barato reduce el costo de las importaciones y de pagos o deudas en dólares, según Semana."
+     },
+     {
+      "name": "Exportadores y personas que reciben dólares",
+      "reason": "Cada dólar que reciben compra menos pesos cuando el dólar baja."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué hará el dólar frente al peso en los primeros días de enero?",
+      "note": "Revisar el precio promedio diario de la BVC y la TRM."
+     },
+     {
+      "text": "¿Qué decidirá la Fed sobre las tasas de interés en enero?",
+      "note": "Comparar la decisión con la expectativa de alzas en enero y marzo que reporta Semana."
+     }
+    ],
+    "unknowns": [
+     "¿Se mantendrá la baja del dólar después de las fiestas?",
+     "¿Cuánto de la caída se debe al bitcóin y cuánto a factores locales?",
+     "¿Subirá de nuevo la tasa el Banco de la República en su próxima reunión?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
    "title": "Analysts expect Colombia's inflation to end 2026 at 6.86%, above their November forecast",
    "category": "Macro data",
@@ -5048,123 +5153,9 @@
      "¿Sigue involucrado el Departamento de Justicia de alguna forma?"
     ]
    }
-  },
-  {
-   "id": "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c",
-   "title": "Businesses ask for a 6.77% minimum wage rise in Colombia, unions ask for 16%, a columnist writes",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-14",
-   "evidence": "B",
-   "source": {
-    "name": "La República",
-    "url": "https://www.larepublica.co/analisis/juan-pablo-lievano-vegalara-2858000/la-eterna-discordia-decembrina-por-el-salario-minimo-4545497"
-   },
-   "summary": "In this opinion column, Juan Pablo Liévano Vegalara, a former head of the Superintendencia de Sociedades, says business groups propose a 6.77% minimum wage rise, based on 6.62% annual inflation to November plus 0.15% productivity. Labor unions propose 16%, citing the idea of a «living wage». He expects no deal, so the Government would have to set the raise by decree. He says that after the 23% rise, workers earning exactly the minimum fell from 2.34 million in 2025 to 1.13 million in 2026, while informality stayed near 55%.",
-   "actors": [
-    {
-     "name": "Employers",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The columnist says a raise far above 6.77% would raise labor costs, slow business growth and push informality up, but the raise has not been set yet."
-    },
-    {
-     "name": "Minimum wage workers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "A bigger raise lifts pay for those with formal jobs, but the columnist says it can cut formal jobs."
-    },
-    {
-     "name": "National Government",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It must set the raise by decree using the criteria in Law 278 of 1996."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Government decree setting the 2027 minimum wage raise",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the decree against the 6.77% and 16% proposals."
-    },
-    {
-     "text": "Council of State ruling on lawsuits against the previous minimum wage decree",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Council of State's published rulings."
-    }
-   ],
-   "unknowns": [
-    "What raise will the Government set?",
-    "When will the Council of State rule?",
-    "Will informality stay near 55% after the next raise?"
-   ],
-   "tags": [
-    "minimum wage",
-    "Colombia",
-    "unions",
-    "inflation",
-    "informality"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Jobs and raises",
-      "es": "Empleos y aumentos",
-      "dir": 1,
-      "good": 0,
-      "why_en": "If it happens, a larger minimum wage raise tends to lift pay for formal workers but can make firms hire fewer people.",
-      "why_es": "Si pasa, un aumento mayor del salario mínimo suele subir el pago de quienes tienen empleo formal, pero puede hacer que las empresas contraten menos."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, a large raise tends to push business costs up, and firms often pass part of them on to prices.",
-      "why_es": "Si pasa, un aumento grande suele subir los costos de las empresas, y estas suelen trasladar parte a los precios."
-     }
-    ]
-   },
-   "es": {
-    "title": "Empresarios piden subir el salario mínimo 6,77 % y las centrales obreras 16 %, escribe un columnista",
-    "summary": "En esta columna de opinión, Juan Pablo Liévano Vegalara, exsuperintendente de Sociedades, dice que los empresarios proponen subir el salario mínimo 6,77 %, con la inflación anual a noviembre de 6,62 % más 0,15 % de productividad. Las centrales obreras piden 16 % con el argumento del «salario vital». Él espera que no haya acuerdo y que el Gobierno fije el aumento por decreto. Dice que tras el alza de 23 %, quienes ganan exactamente el mínimo pasaron de 2,34 millones en 2025 a 1,13 millones en 2026, y la informalidad sigue cerca de 55 %.",
-    "actors": [
-     {
-      "name": "Empresarios",
-      "reason": "El columnista dice que un aumento muy superior a 6,77 % subiría los costos laborales, frenaría el crecimiento de las empresas y aumentaría la informalidad, pero el aumento aún no está definido."
-     },
-     {
-      "name": "Trabajadores que ganan el mínimo",
-      "reason": "Un aumento mayor sube el pago de quienes tienen empleo formal, pero el columnista dice que puede reducir esos empleos."
-     },
-     {
-      "name": "Gobierno nacional",
-      "reason": "Debe fijar el aumento por decreto con los criterios de la Ley 278 de 1996."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Decreto del Gobierno con el aumento del salario mínimo de 2027",
-      "note": "Comparar el decreto con las propuestas de 6,77 % y 16 %."
-     },
-     {
-      "text": "Fallo del Consejo de Estado sobre las demandas contra el decreto anterior",
-      "note": "Revisar las decisiones publicadas por el Consejo de Estado."
-     }
-    ],
-    "unknowns": [
-     "¿Qué aumento fijará el Gobierno?",
-     "¿Cuándo decidirá el Consejo de Estado?",
-     "¿La informalidad seguirá cerca de 55 % tras el próximo aumento?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-25T17:10:31.167512+00:00",
+ "updatedAt": "2026-12-26T11:32:04.799753+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5188,38 +5179,13 @@
   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
   "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-"
  ],
- "insights": {
-  "2026-12-14-businesses-ask-for-a-6-77-minimum-wage-rise-in-c": {
-   "tease": "Business groups and unions are far apart. Employers ask for 6.77%, built from 6.62% inflation to November plus 0.15% productivity. Unions ask for 16%, citing a 'living wage'. The columnist expects no deal, so the Government would set the raise by decree. This is one writer's opinion, and the final number is still open.",
-   "first": {
-    "h": "Scenarios",
-    "p": "If the Government lands close to the business figure, firm costs tend to rise less and price pressure tends to stay lower. If it moves toward 16%, formal pay tends to rise more, but the columnist warns of higher costs, more informality and fewer formal jobs. After the 23% rise, workers paid exactly the minimum fell from 2.34 million to 1.13 million."
-   },
-   "parts": [
-    "Who feels it first",
-    "What would change things"
-   ],
-   "basis": [],
-   "checked": 14,
-   "es": {
-    "tease": "Empresarios y centrales obreras están muy lejos. Los empresarios piden 6,77 %, que sale de 6,62 % de inflación a noviembre más 0,15 % de productividad. Las centrales piden 16 %, con el argumento del «salario vital». El columnista espera que no haya acuerdo y que el Gobierno fije el aumento por decreto. Es la opinión de un autor, y la cifra final sigue abierta.",
-    "first": {
-     "h": "Escenarios",
-     "p": "Si el Gobierno se queda cerca de la cifra de los empresarios, los costos de las firmas suelen subir menos y la presión sobre los precios suele ser menor. Si se acerca a 16 %, el pago formal suele subir más, pero el columnista advierte más costos, más informalidad y menos empleo formal. Tras el alza de 23 %, quienes ganan exactamente el mínimo pasaron de 2,34 millones a 1,13 millones."
-    },
-    "parts": [
-     "Quién lo siente primero",
-     "Qué cambiaría las cosas"
-    ]
-   }
-  }
- },
+ "insights": {},
  "track": {
   "open": 2,
   "closed": 10,
   "held": 5,
   "expected": 62,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
