@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-26T11:30:14.919864+00:00",
+ "generatedAt": "2026-12-26T16:08:03.787802+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-25 22:00:00)",
-  "Portafolio": "10 (first date: 2026-12-25T15:10:31-05:00)",
-  "La República": "60 (first date: Fri, 25 Dec 2026 22:10:37 +0000)",
-  "Bloomberg Línea": "10 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
-  "Bloomberg Línea (economía)": "10 (first date: Sat, 26 Dec 2026 11:00:00 +0000)",
-  "Semana (economía)": "8 (first date: Fri, 25 Dec 2026 19:05:38 +0000)",
-  "El Colombiano (negocios)": "6 (first date: Fri, 25 Dec 2026 15:31:55 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-26 16:00:00)",
+  "Portafolio": "10 (first date: 2026-12-26T10:34:10-05:00)",
+  "La República": "60 (first date: Sat, 26 Dec 2026 15:23:42 +0000)",
+  "Bloomberg Línea": "7 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "9 (first date: Sat, 26 Dec 2026 11:00:00 +0000)",
+  "Semana (economía)": "5 (first date: Fri, 25 Dec 2026 19:05:38 +0000)",
+  "El Colombiano (negocios)": "5 (first date: Fri, 25 Dec 2026 15:31:55 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
-  "US Bureau of Economic Analysis": "2 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
-  "US Census Bureau (economic indicators)": "2 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
-  "CNBC Economy": "2 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
-  "CNBC Finance": "3 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
+  "US Census Bureau (economic indicators)": "0 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "1 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
+  "CNBC Finance": "1 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
   "NPR Business": "5 (first date: Fri, 25 Dec 2026 19:01:13 -0500)",
   "NPR Economy": "4 (first date: Fri, 25 Dec 2026 07:00:00 -0500)",
-  "PBS NewsHour (economy)": "5 (first date: Fri, 25 Dec 2026 15:35:27 -0500)",
-  "CBS MoneyWatch": "12 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
-  "The Guardian (US business)": "9 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+  "PBS NewsHour (economy)": "4 (first date: Fri, 25 Dec 2026 15:35:27 -0500)",
+  "CBS MoneyWatch": "11 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
+  "The Guardian (US business)": "6 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
  },
  "briefs": [
   {
@@ -374,6 +374,131 @@
      "Cuáles riesgos importan más para Estados Unidos y Colombia"
     ]
    }
+  },
+  {
+   "id": "2026-12-26-economist-new-tax-law-could-add-up-to-0-70-point",
+   "title": "Economist: new tax law could add up to 0.70 points to Colombia's 2027 inflation",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-26",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679"
+   },
+   "summary": "Andrés Pardo, a former deputy finance minister, estimates the Economic Rescue Law, signed on December 24, could add 0.65 to 0.70 percentage points to Colombia's 2027 inflation through its direct effect on consumer prices. Fuels would add 30 basis points (0.30 points) and the new levy on electricity 10 basis points, together about 60% of the direct effect. Beer, cigarettes and tech equipment would add six basis points each. With indirect effects, Pardo sees 0.80 to 0.90 points before offsets. Lower public and private spending could ease price pressure, and a Grupo Cibest analysis estimates the law improves the fiscal balance by 42.2 trillion pesos in 2027.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher taxes on fuel, electricity, beer, cigarettes and electronics would raise what they pay, mostly in January, May and July."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Grupo Cibest estimates the law improves the fiscal balance by 42.2 trillion pesos in 2027, equal to 2% of GDP."
+    },
+    {
+     "name": "Beer and cigarette consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Beer gets an extra 40 pesos per degree of alcohol from May 1, and the specific (fixed per-pack) part of the cigarette consumption tax rises 113.7% from July 1."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Monthly CPI readings from DANE for January, May and July 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the monthly inflation figures with the months when the new taxes take effect."
+    },
+    {
+     "text": "Whether companies pass fuel and electricity costs on to other prices",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check transport and food price components in DANE's CPI reports."
+    },
+    {
+     "text": "What will BanRep decide on interest rates at its next meetings?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review BanRep's statements for mentions of the tax law and inflation."
+    }
+   ],
+   "unknowns": [
+    "How large the indirect and second-round effects will be",
+    "How much slower spending will offset the tax effect",
+    "Whether other estimates will match Pardo's"
+   ],
+   "tags": [
+    "inflation",
+    "tax reform",
+    "fuel",
+    "electricity",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, higher indirect taxes tend to be passed on to store and pump prices.",
+      "why_es": "Si pasa, los impuestos indirectos más altos suelen trasladarse a los precios en tiendas y estaciones."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, higher inflation tends to keep the central bank from lowering rates, so loans stay costly.",
+      "why_es": "Si pasa, una inflación más alta suele frenar los recortes de tasas del banco central y el crédito sigue caro."
+     }
+    ]
+   },
+   "es": {
+    "title": "Economista: nueva ley de impuestos podría sumar hasta 0,70 puntos a la inflación de 2027",
+    "summary": "Andrés Pardo, exviceministro de Hacienda, calcula que la Ley de Rescate Económico, sancionada el 24 de diciembre, podría sumar entre 0,65 y 0,70 puntos porcentuales a la inflación de 2027 por su efecto directo en los precios al consumidor. Los combustibles aportarían 30 puntos básicos (0,30 puntos) y la nueva contribución a la energía 10 puntos básicos, cerca de 60 % del efecto directo. Cerveza, cigarrillos y equipos tecnológicos sumarían seis puntos básicos cada uno. Con efectos indirectos, Pardo ve entre 0,80 y 0,90 puntos antes de compensaciones. Un menor gasto público y privado podría moderar la presión, y un análisis de Grupo Cibest estima una mejora fiscal de $42,2 billones en 2027.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Los mayores impuestos a combustibles, energía, cerveza, cigarrillos y electrónicos subirían lo que pagan, sobre todo en enero, mayo y julio."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Grupo Cibest estima que la ley mejora el balance fiscal en $42,2 billones en 2027, equivalente a 2 % del PIB."
+     },
+     {
+      "name": "Consumidores de cerveza y cigarrillos",
+      "reason": "La cerveza tendrá $40 adicionales por grado de alcohol desde el 1 de mayo, y el componente específico (fijo por cajetilla) del impuesto al consumo de cigarrillos sube 113,7 % desde el 1 de julio."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cifras mensuales del IPC del DANE para enero, mayo y julio de 2027",
+      "note": "Comparar la inflación mensual con los meses en que entran los nuevos impuestos."
+     },
+     {
+      "text": "Si las empresas trasladan los costos de combustibles y energía a otros precios",
+      "note": "Revisar transporte y alimentos en los reportes del IPC del DANE."
+     },
+     {
+      "text": "¿Qué decidirá BanRep sobre las tasas de interés en sus próximas reuniones?",
+      "note": "Revisar los comunicados de BanRep por menciones de la ley y la inflación."
+     }
+    ],
+    "unknowns": [
+     "Qué tan grandes serán los efectos indirectos y de segunda vuelta",
+     "Cuánto compensará la desaceleración del gasto",
+     "Si otras estimaciones coincidirán con la de Pardo"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -386,23 +511,23 @@
   }
  ],
  "candidates": {
-  "from_feeds": 201,
-  "after_filter": 40,
+  "from_feeds": 181,
+  "after_filter": 30,
   "sample": [
-   "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
-   "Precio del dólar hoy: la divisa cerró la jornada del 24 de diciembre más barata",
-   "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproye",
-   "Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027",
+   "Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación",
+   "Con reforma tributaria en Colombia, hogares podrían perder un 1 % de su ingreso disponible",
    "Producer Price Index: November 2026 (BLS data)",
-   "Personal Income and Outlays, November 2026",
    "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-   "Investors feel holiday cheer, but how long will the good times last?"
+   "Investors feel holiday cheer, but how long will the good times last?",
+   "Wall Street sube y recupera terreno antes de Navidad con el impulso de las tecnológicas",
+   "U.S. and China agree to extend their trade truce for 6 months",
+   "“Por cada $100 que está exportando Colombia, importamos cerca de $140″: Analdex alerta por"
   ],
   "dropped": {
-   "seen": 17,
-   "skip": 10,
-   "no_topic": 128,
-   "duplicate": 0
+   "seen": 14,
+   "skip": 11,
+   "no_topic": 122,
+   "duplicate": 1
   },
   "raw_sample": [
    [
@@ -423,27 +548,32 @@
    [
     "B",
     0,
-    "Scania invierte más de $20.000 millones en Colombia con entrega de 12 "
+    "Entrevista | Perfumes, maquillaje y venta digital: la estrategia de Av"
    ],
    [
     "B",
     0,
-    "Luis Díaz fortalece su proyecto social en La Guajira con una cancha qu"
+    "Apuestas deportivas en Colombia tendrán IVA por cuenta de la reforma t"
    ],
    [
     "B",
     0,
-    "Empresa colombiana de casi 90 años llegó a una de las pasarelas más im"
+    "Estados Unidos restringe el tráfico aéreo hacia Miami en medio de tens"
    ]
   ]
  },
  "this_run": [
-  "Valora Analitik | Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
-  "Semana (economía) | Precio del dólar hoy: la divisa cerró la jornada del 24 de diciembre más barata",
-  "Bloomberg Línea (economía) | Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproye",
-  "La República | Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027"
+  "La República | Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación",
+  "Valora Analitik | Con reforma tributaria en Colombia, hogares podrían perder un 1 % de su ingreso disponible"
  ],
- "duplicates_skipped": [],
+ "duplicates_skipped": [
+  {
+   "title": "Los nuevos impuestos de la Ley de Rescate podrían elevar la inflación de 2027 entre 0,65 y 0,70 puntos porcentuales",
+   "url": "https://www.portafolio.co/economia/impuestos/los-nuevos-impuestos-de-la-ley-de-rescate-podrian-elevar-la-inflacion-de-2027-entre-0-65-y-0-70-puntos-porcentuales-509027",
+   "duplicate_of": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679",
+   "why": "same distinctive figure (0.70)"
+  }
+ ],
  "audit": [
   {
    "title": "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
@@ -537,6 +667,53 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-26-economist-new-tax-law-could-add-up-to-0-70-point",
+   "title": "Economist: new tax law could add up to 0.70 points to Colombia's 2027 inflation",
+   "url": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,30",
+    "0.30"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The title says '0.70 points' without 'percentage'. The summary says 'percentage points', but the title could use it too.",
+     "The beer surcharge of 40 pesos per degree of alcohol applies to 330 ml presentations, with exceptions for independent breweries. The actor reason leaves out these details.",
+     "'Indirect effects' and 'fiscal balance' are not explained in the summary. A short plain-language gloss would help non-finance readers.",
+     "The summary could mention that the 42.2 trillion pesos equals 2% of GDP. That figure appears only in the actor reason."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Cigarette actor reason (EN and ES): the draft says 'the cigarette tax per pack rises 113.7%', but the source says only the specific component of the consumption tax rises from $4,446 to $9,500 per 20-cigarette pack (+113.7%). That overstates the increase in the total tax. It should say the specific (fixed per-pack) part of the tax rises 113.7%."
+     ],
+     "minor": [
+      "The title says '0.70 points' without 'percentage points'. The summary clarifies this, but 'percentage points' in the title would be clearer for lay readers.",
+      "Beer reason omits that the extra 40 pesos per degree of alcohol applies to 330 ml presentations and excludes independent breweries.",
+      "The loan-rate move has dir 1 (rates rise), but the 'why' text says rates stay high because cuts are delayed. Consider wording consistent with the direction.",
+      "Category 'Macro data' could arguably be 'Fiscal policy/Taxes', since the story is about a tax-law estimate rather than an official data release."
+     ]
+    },
+    "numbers_missing": [
+     "0,06",
+     "0,10",
+     "0,30",
+     "0.06",
+     "0.10",
+     "0.30"
+    ]
+   }
   }
  ],
  "lifecycle": {
@@ -545,7 +722,7 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-26T11:32:04.640244+00:00",
+  "checkedAt": "2026-12-26T16:08:52.605392+00:00",
   "stories": 40,
   "with_analysis": 0,
   "missing": [
@@ -596,8 +773,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 5,
-   "review": 4
+   "draft": 2,
+   "review": 2
   },
   "limits": {
    "draft": 30,
@@ -608,22 +785,24 @@
   "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 26909,
-    "out": 9047
+    "in": 14416,
+    "out": 4309
    },
    "review": {
-    "in": 19089,
-    "out": 4682
+    "in": 12111,
+    "out": 2381
    }
   },
   "money": {
-   "run_usd": 0.3143,
-   "today_usd": 0.3143,
+   "run_usd": 0.168,
+   "today_usd": 0.4823,
    "allow_today_usd": 0.941,
-   "run_limit_usd": 0.4705,
-   "month_usd": 10.9047,
+   "run_limit_usd": 0.6276,
+   "month_usd": 11.0727,
    "month_cap_usd": 20.0
   },
-  "hit": []
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 2/30, review 2/30, US$0.48 of US$0.63 this run)"
+  ]
  }
 }
