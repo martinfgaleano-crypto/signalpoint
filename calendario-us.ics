@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Signal Point//Calendario//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Signal Point · United States
+X-WR-CALNAME:Signal Point · United States
+DESCRIPTION:Key economic dates\, with a reminder the day before and on the 
+ day. Taken from Signal Point's stories. Not real time\, not investment adv
+ ice.
+X-WR-CALDESC:Key economic dates\, with a reminder the day before and on the
+  day. Taken from Signal Point's stories. Not real time\, not investment ad
+ vice.
+URL:https://signalpointnews.com/#checkpoints
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:20270127-8d0ea520e285@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:The US central bank (the Fed) decides interest rates
+DESCRIPTION:It sets the rate that moves what credit cards and variable-rate
+  loans charge in the US. Stocks and the dollar often react within minutes.
+ \n\nWhat to watch that day (to be checked\; not facts yet):\n- The Fed's r
+ ate decision\n\nDate from the official source\, as cited in our story.\nSo
+ urce: Federal Reserve\, FOMC meeting calendar — https://www.federalreser
+ ve.gov/monetarypolicy/fomccalendars.htm\n\nDates can change. This is not a
+ dvice to buy or sell.\nMore on Signal Point: https://signalpointnews.com/#
+ checkpoints
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+CATEGORIES:US
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: The US central bank (the Fed) decides interest rates
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: The US central bank (the Fed) decides interest rates
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-310ae7d246d7@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:US economic growth (GDP)
+DESCRIPTION:It says whether the US economy grew. Jobs\, rates and stocks te
+ nd to react\, and so does the dollar in Colombia.\n\nWhat to watch that da
+ y (to be checked\; not facts yet):\n- BEA's GDP release\n\nDate from the o
+ fficial source\, as cited in our story.\nSource: US Bureau of Economic Ana
+ lysis\, release schedule — https://www.bea.gov/news/schedule\n\nDates ca
+ n change. This is not advice to buy or sell.\nMore on Signal Point: https:
+ //signalpointnews.com/#checkpoints
+URL:https://www.bea.gov/news/schedule
+TRANSP:TRANSPARENT
+CATEGORIES:US
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: US economic growth (GDP)
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: US economic growth (GDP)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-5e2b0fccecb1@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:US inflation\, the PCE measure
+DESCRIPTION:PCE is the price measure the Fed uses for its 2% goal. A figure
+  above what was expected tends to push loan rates up\; below\, the opposit
+ e.\n\nWhat to watch that day (to be checked\; not facts yet):\n- BEA's Per
+ sonal Income and Outlays release\n\nDate from the official source\, as cit
+ ed in our story.\nSource: US Bureau of Economic Analysis\, release schedul
+ e — https://www.bea.gov/news/schedule\n\nDates can change. This is not a
+ dvice to buy or sell.\nMore on Signal Point: https://signalpointnews.com/#
+ checkpoints
+URL:https://www.bea.gov/news/schedule
+TRANSP:TRANSPARENT
+CATEGORIES:US
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: US inflation\, the PCE measure
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today: US inflation\, the PCE measure
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

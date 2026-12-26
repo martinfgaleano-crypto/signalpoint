@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Signal Point//Calendario//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Signal Point · Colombia
+X-WR-CALNAME:Signal Point · Colombia
+DESCRIPTION:Fechas clave de economía con aviso el día antes y el mismo d
+ ía. Salen de las noticias de Signal Point. No es tiempo real ni asesoría
+  de inversión.
+X-WR-CALDESC:Fechas clave de economía con aviso el día antes y el mismo d
+ ía. Salen de las noticias de Signal Point. No es tiempo real ni asesoría
+  de inversión.
+URL:https://signalpointnews.com/#checkpoints
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:20261231-6849d7d8996a@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Desempleo en Colombia
+DESCRIPTION:Dice cuánta gente busca trabajo y no lo encuentra. Pesa en los
+  salarios y en lo que mira el Banco de la República.\n\nQué vigilar ese 
+ día (por comprobar\; todavía no son hechos):\n- El DANE publica el desem
+ pleo (mercado laboral)\n\nFecha de la fuente oficial\, citada en nuestra n
+ oticia.\nFuente: DANE\, calendario de publicaciones — https://www.dane.g
+ ov.co/index.php/calendario\n\nLas fechas pueden cambiar. No es una recomen
+ dación de compra o venta.\nMás en Signal Point: https://signalpointnews.
+ com/#checkpoints
+URL:https://www.dane.gov.co/index.php/calendario
+TRANSP:TRANSPARENT
+CATEGORIES:Colombia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana: Desempleo en Colombia
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy: Desempleo en Colombia
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

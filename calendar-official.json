@@ -1,0 +1,184 @@
+{
+ "asOf": "2026-12-26",
+ "log": {
+  "fed": {
+   "ok": true,
+   "dates": 3
+  },
+  "bea": {
+   "ok": true,
+   "dates": 8
+  },
+  "dane": {
+   "ok": true,
+   "dates": 1
+  },
+  "bls": {
+   "ok": false,
+   "error": "<HTTPError 403: 'Forbidden'>",
+   "kept_from_last_night": 0
+  },
+  "banrep": {
+   "ok": true,
+   "dates": 0
+  }
+ },
+ "events": [
+  {
+   "id": "official-cojobs-2026-12-31",
+   "kind": "cojobs",
+   "cc": "co",
+   "due": "2026-12-31",
+   "en": "Colombia unemployment release",
+   "es": "El DANE publica el desempleo (mercado laboral)",
+   "from": "dane",
+   "source": {
+    "name": "DANE, calendario de publicaciones",
+    "url": "https://www.dane.gov.co/index.php/calendario"
+   }
+  },
+  {
+   "id": "official-fed-2027-01-27",
+   "kind": "fed",
+   "cc": "us",
+   "due": "2027-01-27",
+   "en": "The Fed's rate decision",
+   "es": "La decisión de tasas de la Fed",
+   "from": "fed",
+   "source": {
+    "name": "Federal Reserve, FOMC meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   }
+  },
+  {
+   "id": "official-pce-2027-01-28",
+   "kind": "pce",
+   "cc": "us",
+   "due": "2027-01-28",
+   "en": "BEA's Personal Income and Outlays release",
+   "es": "El BEA publica ingresos y gastos personales (PCE)",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  },
+  {
+   "id": "official-usgdp-2027-01-28",
+   "kind": "usgdp",
+   "cc": "us",
+   "due": "2027-01-28",
+   "en": "BEA's GDP release",
+   "es": "El BEA publica el PIB de EE. UU.",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  },
+  {
+   "id": "official-pce-2027-02-25",
+   "kind": "pce",
+   "cc": "us",
+   "due": "2027-02-25",
+   "en": "BEA's Personal Income and Outlays release",
+   "es": "El BEA publica ingresos y gastos personales (PCE)",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  },
+  {
+   "id": "official-usgdp-2027-02-25",
+   "kind": "usgdp",
+   "cc": "us",
+   "due": "2027-02-25",
+   "en": "BEA's GDP release",
+   "es": "El BEA publica el PIB de EE. UU.",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  },
+  {
+   "id": "official-fed-2027-03-17",
+   "kind": "fed",
+   "cc": "us",
+   "due": "2027-03-17",
+   "en": "The Fed's rate decision",
+   "es": "La decisión de tasas de la Fed",
+   "from": "fed",
+   "source": {
+    "name": "Federal Reserve, FOMC meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   }
+  },
+  {
+   "id": "official-pce-2027-03-31",
+   "kind": "pce",
+   "cc": "us",
+   "due": "2027-03-31",
+   "en": "BEA's Personal Income and Outlays release",
+   "es": "El BEA publica ingresos y gastos personales (PCE)",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  },
+  {
+   "id": "official-usgdp-2027-03-31",
+   "kind": "usgdp",
+   "cc": "us",
+   "due": "2027-03-31",
+   "en": "BEA's GDP release",
+   "es": "El BEA publica el PIB de EE. UU.",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  },
+  {
+   "id": "official-fed-2027-04-28",
+   "kind": "fed",
+   "cc": "us",
+   "due": "2027-04-28",
+   "en": "The Fed's rate decision",
+   "es": "La decisión de tasas de la Fed",
+   "from": "fed",
+   "source": {
+    "name": "Federal Reserve, FOMC meeting calendar",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   }
+  },
+  {
+   "id": "official-pce-2027-04-29",
+   "kind": "pce",
+   "cc": "us",
+   "due": "2027-04-29",
+   "en": "BEA's Personal Income and Outlays release",
+   "es": "El BEA publica ingresos y gastos personales (PCE)",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  },
+  {
+   "id": "official-usgdp-2027-04-29",
+   "kind": "usgdp",
+   "cc": "us",
+   "due": "2027-04-29",
+   "en": "BEA's GDP release",
+   "es": "El BEA publica el PIB de EE. UU.",
+   "from": "bea",
+   "source": {
+    "name": "US Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   }
+  }
+ ]
+}

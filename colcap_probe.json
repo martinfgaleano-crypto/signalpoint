@@ -1,0 +1,37 @@
+{
+ "yahoo_ICOLCAP.CL": {
+  "ok": true,
+  "bytes": 2545,
+  "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"COP\",\"symbol\":\"ICOLCAP.CL\",\"exchangeName\":\"BVC\",\"isCMEFuture\":false,\"fullExchangeName\":\"BVC\",\"instrumentType\":\"ETF\",\"firstTradeDate\":1367501400,\"regularMarketTime\":1798132754,\"hasPrePostMarketData\":false,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTimezoneName\":\"America/New_York\",\"regularMarketPrice\":23320.0,\"regularMarketChangePercent\":0.433,\"fulldayPrice"
+ },
+ "yahoo_COLCAP.CL": {
+  "ok": false,
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "yahoo_^MXCO": {
+  "ok": false,
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "stooq_colcap": {
+  "ok": false,
+  "error": "URLError(TimeoutError('timed out'))"
+ },
+ "bvc_rest": {
+  "ok": false,
+  "error": "<HTTPError 400: 'Bad Request'>"
+ },
+ "bvc_site": {
+  "ok": true,
+  "bytes": 40846,
+  "head": "<!DOCTYPE html><html lang=\"es\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width\"/><meta name=\"next-head-count\" content=\"2\"/><meta name=\"google-site-verification\" content=\"r7Hnyvy5R63Z_KhqjGdn3WDjTs0GjKwQnXiZrJI6Wew\"/><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)["
+ },
+ "investing": {
+  "ok": true,
+  "bytes": 850100,
+  "head": "<!DOCTYPE html><html lang=\"en\" dir=\"ltr\" class=\"html\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"initial-scale=1.0,width=device-width\" data-next-head=\"\"/><script src=\"https://cookie-cdn.cookiepro.com/scripttemplates/otSDKStub.js\" data-domain-script=\"265d5ac2-7d0c-4675-bf4d-421a61fb482e\" async=\"\" amp=\"true\"></script><script src=\"https://cdn.cookielaw.org/opt-out/o"
+ },
+ "wsj": {
+  "ok": false,
+  "error": "<HTTPError 401: 'HTTP Forbidden'>"
+ }
+}

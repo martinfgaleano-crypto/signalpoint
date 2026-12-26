@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Signal Point//Calendario//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Signal Point · Fechas clave
+X-WR-CALNAME:Signal Point · Fechas clave
+DESCRIPTION:Fechas clave de economía con aviso el día antes y el mismo d
+ ía. Salen de las noticias de Signal Point. No es tiempo real ni asesoría
+  de inversión.
+X-WR-CALDESC:Fechas clave de economía con aviso el día antes y el mismo d
+ ía. Salen de las noticias de Signal Point. No es tiempo real ni asesoría
+  de inversión.
+URL:https://signalpointnews.com/#checkpoints
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:20261231-6849d7d8996a@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Desempleo en Colombia
+DESCRIPTION:Dice cuánta gente busca trabajo y no lo encuentra. Pesa en los
+  salarios y en lo que mira el Banco de la República.\n\nQué vigilar ese 
+ día (por comprobar\; todavía no son hechos):\n- El DANE publica el desem
+ pleo (mercado laboral)\n\nFecha de la fuente oficial\, citada en nuestra n
+ oticia.\nFuente: DANE\, calendario de publicaciones — https://www.dane.g
+ ov.co/index.php/calendario\n\nLas fechas pueden cambiar. No es una recomen
+ dación de compra o venta.\nMás en Signal Point: https://signalpointnews.
+ com/#checkpoints
+URL:https://www.dane.gov.co/index.php/calendario
+TRANSP:TRANSPARENT
+CATEGORIES:Colombia
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana: Desempleo en Colombia
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy: Desempleo en Colombia
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-8d0ea520e285@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:El banco central de EE. UU. (la Fed) decide las tasas de interés
+DESCRIPTION:Fija la tasa que mueve lo que cobran las tarjetas de crédito y
+  los préstamos de tasa variable en EE. UU. Las acciones y el dólar suele
+ n reaccionar en minutos.\n\nQué vigilar ese día (por comprobar\; todaví
+ a no son hechos):\n- La decisión de tasas de la Fed\n\nFecha de la fuente
+  oficial\, citada en nuestra noticia.\nFuente: Federal Reserve\, FOMC meet
+ ing calendar — https://www.federalreserve.gov/monetarypolicy/fomccalenda
+ rs.htm\n\nLas fechas pueden cambiar. No es una recomendación de compra o 
+ venta.\nMás en Signal Point: https://signalpointnews.com/#checkpoints
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+CATEGORIES:US
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana: El banco central de EE. UU. (la Fed) decide las tasas 
+ de interés
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy: El banco central de EE. UU. (la Fed) decide las tasas de i
+ nterés
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-310ae7d246d7@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Crecimiento de la economía de EE. UU. (PIB)
+DESCRIPTION:Dice si la economía de EE. UU. creció. El empleo\, las tasas 
+ y las acciones suelen reaccionar\, y también el dólar en Colombia.\n\nQu
+ é vigilar ese día (por comprobar\; todavía no son hechos):\n- El BEA pu
+ blica el PIB de EE. UU.\n\nFecha de la fuente oficial\, citada en nuestra 
+ noticia.\nFuente: US Bureau of Economic Analysis\, release schedule — ht
+ tps://www.bea.gov/news/schedule\n\nLas fechas pueden cambiar. No es una re
+ comendación de compra o venta.\nMás en Signal Point: https://signalpoint
+ news.com/#checkpoints
+URL:https://www.bea.gov/news/schedule
+TRANSP:TRANSPARENT
+CATEGORIES:US
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana: Crecimiento de la economía de EE. UU. (PIB)
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy: Crecimiento de la economía de EE. UU. (PIB)
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-5e2b0fccecb1@signalpoint
+DTSTAMP:20261226T111815Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Inflación de EE. UU.\, medida PCE
+DESCRIPTION:El PCE es la medida de precios que usa la Fed para su meta de 2
+ %. Un dato por encima de lo esperado tiende a subir las tasas de los prés
+ tamos\; por debajo\, lo contrario.\n\nQué vigilar ese día (por comprobar
+ \; todavía no son hechos):\n- El BEA publica ingresos y gastos personales
+  (PCE)\n\nFecha de la fuente oficial\, citada en nuestra noticia.\nFuente:
+  US Bureau of Economic Analysis\, release schedule — https://www.bea.gov
+ /news/schedule\n\nLas fechas pueden cambiar. No es una recomendación de c
+ ompra o venta.\nMás en Signal Point: https://signalpointnews.com/#checkpo
+ ints
+URL:https://www.bea.gov/news/schedule
+TRANSP:TRANSPARENT
+CATEGORIES:US
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mañana: Inflación de EE. UU.\, medida PCE
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy: Inflación de EE. UU.\, medida PCE
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
