@@ -58,3 +58,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-25-ibe
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-25-bbva-research-expects-colombian-inflation-to-pea-es.png
+
+BBVA Research prevé que la inflación en Colombia llegue a cerca de 7,35 % en abril de 2027 y luego baje
+
+Según un análisis de BBVA Research, el IPC anual en Colombia tendría un máximo cercano a 7,35 % en abril de 2027, impulsado sobre todo por alimentos, energía e indexación (ajuste de precios y salarios según la inflación pasada).
+
+Qué significa para ti:
+↑ Qué tan rápido suben los precios (malo para ti)
+= Tasas de créditos y tarjetas (sigue igual, no te ayuda)
+= Lo que paga un CDT (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-25-bbva-research-expects-colombian-inflation-to-pea/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-25-bbva-research-expects-colombian-inflation-to-pea-en.png
+
+BBVA Research expects Colombian inflation to peak near 7.35% in April 2027, then fall
+
+According to a BBVA Research analysis, Colombia's annual CPI (consumer price index) would peak near 7.35% in April 2027, driven mostly by food, energy and indexation (prices and wages adjusted to past inflation).
+
+What it means for you:
+↑ How fast prices rise (bad for you)
+= Loan and card rates (stays the same, no help to you)
+= What a CDT pays (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-25-bbva-research-expects-colombian-inflation-to-pea/?de=ig
+
+Not investment advice. #markets #investing #economy
+

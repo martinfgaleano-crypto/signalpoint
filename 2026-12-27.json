@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-27T11:30:20.573932+00:00",
+ "generatedAt": "2026-12-27T16:51:47.284069+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "40 (first date: 2026-12-27 11:30:00)",
-  "Portafolio": "10 (first date: 2026-12-26T16:11:21-05:00)",
-  "La República": "60 (first date: Sun, 27 Dec 2026 05:02:51 +0000)",
-  "Bloomberg Línea": "3 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
-  "Bloomberg Línea (economía)": "6 (first date: Sun, 27 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "1 (first date: Fri, 25 Dec 2026 19:05:38 +0000)",
-  "El Colombiano (negocios)": "7 (first date: Sat, 26 Dec 2026 22:03:10 GMT)",
+  "Valora Analitik": "34 (first date: 2026-12-27 16:00:00)",
+  "Portafolio": "10 (first date: 2026-12-27T11:25:01-05:00)",
+  "La República": "60 (first date: Sun, 27 Dec 2026 16:37:14 +0000)",
+  "Bloomberg Línea": "2 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "5 (first date: Sun, 27 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "2 (first date: Sun, 27 Dec 2026 15:56:17 +0000)",
+  "El Colombiano (negocios)": "8 (first date: Sun, 27 Dec 2026 14:40:26 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
   "CNBC Economy": "0 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
-  "CNBC Finance": "1 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
+  "CNBC Finance": "0 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
   "NPR Business": "2 (first date: Fri, 25 Dec 2026 19:01:13 -0500)",
-  "NPR Economy": "1 (first date: Fri, 25 Dec 2026 07:00:00 -0500)",
+  "NPR Economy": "2 (first date: Sun, 27 Dec 2026 08:09:44 -0500)",
   "PBS NewsHour (economy)": "3 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
   "CBS MoneyWatch": "6 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
   "The Guardian (US business)": "5 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
@@ -304,25 +304,159 @@
      "¿El precio del petróleo subirá o bajará en 2027?"
     ]
    }
+  },
+  {
+   "id": "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "title": "BBVA Research expects Colombian inflation to peak near 7.35% in April 2027, then fall",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/desde-esta-fecha-la-inflacion-en-colombia-empezaria-a-ceder-con-fuerza-salvo-que-aumente-importante-riesgo/"
+   },
+   "summary": "According to a BBVA Research analysis, Colombia's annual CPI (consumer price index) would peak near 7.35% in April 2027, driven mostly by food, energy and indexation (prices and wages adjusted to past inflation). Once the climate shock fades, BBVA Research expects inflation to fall to 5.4% at the end of 2027 and 4.1% in 2028, moving slowly toward the 3% target. Analysts quoted by the outlet say the decline would start in April or May 2027. The article says El Niño is the biggest risk, and that a minimum wage raise above inflation and productivity would add pressure on prices. Inflation was 6.62% in November.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Food and energy prices pushed by El Niño would keep rising faster until at least April 2027, cutting purchasing power."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Governor Villar says rate cuts depend on real signs that inflation is slowing, so a later peak delays that condition."
+    },
+    {
+     "name": "Borrowers with variable-rate loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If inflation stays high, interest rates would tend to stay high longer."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will monthly inflation data show the start of a decline in April or May 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's monthly CPI releases for those months."
+    },
+    {
+     "text": "How large will the minimum wage increase be compared with inflation and productivity?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official minimum wage decree and compare it with inflation."
+    },
+    {
+     "text": "What will BanRep decide on interest rates at its next meetings?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's board statements."
+    }
+   ],
+   "unknowns": [
+    "How strong and long will El Niño be?",
+    "How much will the minimum wage rise?",
+    "When will BanRep be able to start cutting rates?"
+   ],
+   "tags": [
+    "inflation",
+    "Colombia",
+    "El Niño",
+    "BBVA Research",
+    "BanRep",
+    "minimum wage"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, drought tends to raise food and energy costs, so prices rise faster for a while.",
+      "why_es": "Si pasa, la sequía suele encarecer alimentos y energía, y los precios suben más rápido por un tiempo."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "With inflation high, the central bank tends to keep rates high, so loans stay expensive.",
+      "why_es": "Con inflación alta, el banco central suele mantener las tasas altas y los créditos siguen caros."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "If rates stay high, CDTs tend to keep paying well.",
+      "why_es": "Si las tasas siguen altas, los CDT suelen seguir pagando bien."
+     }
+    ]
+   },
+   "es": {
+    "title": "BBVA Research prevé que la inflación en Colombia llegue a cerca de 7,35 % en abril de 2027 y luego baje",
+    "summary": "Según un análisis de BBVA Research, el IPC anual en Colombia tendría un máximo cercano a 7,35 % en abril de 2027, impulsado sobre todo por alimentos, energía e indexación (ajuste de precios y salarios según la inflación pasada). Cuando pase el choque climático, BBVA Research espera que baje a 5,4 % al cierre de 2027 y a 4,1 % en 2028, acercándose poco a poco a la meta de 3 %. Analistas citados por el medio dicen que la baja empezaría en abril o mayo de 2027. El artículo señala que El Niño es el mayor riesgo y que un aumento del salario mínimo por encima de la inflación y la productividad presionaría más los precios. La inflación fue de 6,62 % en noviembre.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Los precios de alimentos y energía, empujados por El Niño, seguirían subiendo más rápido hasta abril de 2027, y eso les quita poder de compra."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Villar dice que bajar tasas depende de señales reales de desaceleración, y un pico más tardío retrasa esa condición."
+     },
+     {
+      "name": "Deudores con créditos de tasa variable",
+      "reason": "Si la inflación sigue alta, las tasas de interés suelen mantenerse altas por más tiempo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Mostrarán los datos mensuales de inflación el inicio de una baja en abril o mayo de 2027?",
+      "note": "Revisar los boletines mensuales de IPC del DANE de esos meses."
+     },
+     {
+      "text": "¿De cuánto será el aumento del salario mínimo frente a la inflación y la productividad?",
+      "note": "Revisar el decreto oficial del salario mínimo y compararlo con la inflación."
+     },
+     {
+      "text": "¿Qué decidirá el BanRep sobre las tasas en sus próximas reuniones?",
+      "note": "Revisar los comunicados de la junta del BanRep."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan fuerte y largo será El Niño?",
+     "¿Cuánto subirá el salario mínimo?",
+     "¿Cuándo podrá el BanRep empezar a bajar tasas?"
+    ]
+   }
   }
  ],
  "rejected": [],
  "candidates": {
-  "from_feeds": 148,
-  "after_filter": 30,
+  "from_feeds": 142,
+  "after_filter": 27,
   "sample": [
-   "Salario mínimo 2027: cuatro efectos clave que tendría el aumento sobre la economía, según ",
-   "Inteligencia artificial, petróleo, deuda y guerra, riesgos para la economía global en 2027",
+   "Desde esta fecha la inflación en Colombia empezaría a ceder con fuerza, salvo que aumente ",
    "Producer Price Index: November 2026 (BLS data)",
-   "Colombia se ubicó entre los 50 destinos más atractivos del mundo para los nómadas digitale",
+   "Importaciones de acero del sudeste asiático se multiplicaron por 20 en Colombia: ANDI aler",
    "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+   "Ley de Rescate: José Antonio Ocampo advierte que recaudaría como máximo la mitad de lo pre",
    "Investors feel holiday cheer, but how long will the good times last?",
-   "Tigo firma tres créditos por cerca de $470.000 millones para reorganizar su deuda",
+   "Colombia se ubicó entre los 50 destinos más atractivos del mundo para los nómadas digitale",
    "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just un"
   ],
   "dropped": {
-   "seen": 10,
-   "skip": 8,
+   "seen": 9,
+   "skip": 7,
    "no_topic": 97,
    "duplicate": 0
   },
@@ -345,23 +479,22 @@
    [
     "B",
     0,
-    "Estos son los alimentos en Colombia que más subirían de precio el año "
-   ],
-   [
-    "B",
-    1,
-    "Empresa antioqueña anuncia inversión millonaria para 2027: apunta a cr"
+    "Contratación pública en Colombia: 45 % de las licitaciones tuvo un sol"
    ],
    [
     "B",
     0,
-    "Empresas podrían aumentar hasta 25 % su productividad con rediseño de "
+    "Exministro de Agricultura Rodolfo Zea Navarro, nuevo gerente general d"
+   ],
+   [
+    "B",
+    1,
+    "Importaciones de acero del sudeste asiático se multiplicaron por 20 en"
    ]
   ]
  },
  "this_run": [
-  "Valora Analitik | Salario mínimo 2027: cuatro efectos clave que tendría el aumento sobre la economía, según ",
-  "La República | Inteligencia artificial, petróleo, deuda y guerra, riesgos para la economía global en 2027"
+  "Valora Analitik | Desde esta fecha la inflación en Colombia empezaría a ceder con fuerza, salvo que aumente "
  ],
  "duplicates_skipped": [],
  "audit": [
@@ -425,6 +558,28 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "title": "BBVA Research expects Colombian inflation to peak near 7.35% in April 2027, then fall",
+   "url": "https://www.valoraanalitik.com/desde-esta-fecha-la-inflacion-en-colombia-empezaria-a-ceder-con-fuerza-salvo-que-aumente-importante-riesgo/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The 6.62% November figure does not state the year (2026) or that it is the annual rate. Adding 'annual, November 2026' would be clearer.",
+     "The title does not say the 7.35% is annual inflation, while the summary does. Consider 'annual inflation' in the title for consistency.",
+     "The 'Borrowers with variable-rate loans' actor is an inference from Villar's statement, not an explicit mention in the source. It is reasonable but indirect.",
+     "The source also says analysts expect inflation to end 2027 below 5%, which differs from BBVA's 5.4%. The draft omits this, which is not an error, but noting the range would add context."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-27T16:52:13.537270+00:00"
   }
  ],
  "lifecycle": {
@@ -433,10 +588,11 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-27T11:31:44.290125+00:00",
+  "checkedAt": "2026-12-27T16:52:13.537313+00:00",
   "stories": 40,
   "with_analysis": 0,
   "missing": [
+   "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
    "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
    "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
    "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
@@ -475,8 +631,7 @@
    "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
    "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
    "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
-   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
-   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co"
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-"
   ],
   "removed": [],
   "supabase_checked": false
@@ -484,8 +639,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 3,
-   "review": 3
+   "draft": 1,
+   "review": 1
   },
   "limits": {
    "draft": 30,
@@ -493,23 +648,23 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 1,
+  "fixes": 0,
   "tokens": {
    "draft": {
-    "in": 16823,
-    "out": 6547
+    "in": 3800,
+    "out": 2060
    },
    "review": {
-    "in": 14587,
-    "out": 4140
+    "in": 3784,
+    "out": 998
    }
   },
   "money": {
-   "run_usd": 0.2403,
-   "today_usd": 0.2403,
+   "run_usd": 0.0633,
+   "today_usd": 0.3036,
    "allow_today_usd": 0.9919,
-   "run_limit_usd": 0.496,
-   "month_usd": 11.313,
+   "run_limit_usd": 0.6161,
+   "month_usd": 11.3763,
    "month_cap_usd": 20.0
   },
   "hit": []

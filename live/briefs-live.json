@@ -1,6 +1,140 @@
 {
  "briefs": [
   {
+   "id": "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "title": "BBVA Research expects Colombian inflation to peak near 7.35% in April 2027, then fall",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/desde-esta-fecha-la-inflacion-en-colombia-empezaria-a-ceder-con-fuerza-salvo-que-aumente-importante-riesgo/"
+   },
+   "summary": "According to a BBVA Research analysis, Colombia's annual CPI (consumer price index) would peak near 7.35% in April 2027, driven mostly by food, energy and indexation (prices and wages adjusted to past inflation). Once the climate shock fades, BBVA Research expects inflation to fall to 5.4% at the end of 2027 and 4.1% in 2028, moving slowly toward the 3% target. Analysts quoted by the outlet say the decline would start in April or May 2027. The article says El Niño is the biggest risk, and that a minimum wage raise above inflation and productivity would add pressure on prices. Inflation was 6.62% in November.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Food and energy prices pushed by El Niño would keep rising faster until at least April 2027, cutting purchasing power."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Governor Villar says rate cuts depend on real signs that inflation is slowing, so a later peak delays that condition."
+    },
+    {
+     "name": "Borrowers with variable-rate loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If inflation stays high, interest rates would tend to stay high longer."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will monthly inflation data show the start of a decline in April or May 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's monthly CPI releases for those months."
+    },
+    {
+     "text": "How large will the minimum wage increase be compared with inflation and productivity?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the official minimum wage decree and compare it with inflation."
+    },
+    {
+     "text": "What will BanRep decide on interest rates at its next meetings?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's board statements."
+    }
+   ],
+   "unknowns": [
+    "How strong and long will El Niño be?",
+    "How much will the minimum wage rise?",
+    "When will BanRep be able to start cutting rates?"
+   ],
+   "tags": [
+    "inflation",
+    "Colombia",
+    "El Niño",
+    "BBVA Research",
+    "BanRep",
+    "minimum wage"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, drought tends to raise food and energy costs, so prices rise faster for a while.",
+      "why_es": "Si pasa, la sequía suele encarecer alimentos y energía, y los precios suben más rápido por un tiempo."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "With inflation high, the central bank tends to keep rates high, so loans stay expensive.",
+      "why_es": "Con inflación alta, el banco central suele mantener las tasas altas y los créditos siguen caros."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "If rates stay high, CDTs tend to keep paying well.",
+      "why_es": "Si las tasas siguen altas, los CDT suelen seguir pagando bien."
+     }
+    ]
+   },
+   "es": {
+    "title": "BBVA Research prevé que la inflación en Colombia llegue a cerca de 7,35 % en abril de 2027 y luego baje",
+    "summary": "Según un análisis de BBVA Research, el IPC anual en Colombia tendría un máximo cercano a 7,35 % en abril de 2027, impulsado sobre todo por alimentos, energía e indexación (ajuste de precios y salarios según la inflación pasada). Cuando pase el choque climático, BBVA Research espera que baje a 5,4 % al cierre de 2027 y a 4,1 % en 2028, acercándose poco a poco a la meta de 3 %. Analistas citados por el medio dicen que la baja empezaría en abril o mayo de 2027. El artículo señala que El Niño es el mayor riesgo y que un aumento del salario mínimo por encima de la inflación y la productividad presionaría más los precios. La inflación fue de 6,62 % en noviembre.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Los precios de alimentos y energía, empujados por El Niño, seguirían subiendo más rápido hasta abril de 2027, y eso les quita poder de compra."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Villar dice que bajar tasas depende de señales reales de desaceleración, y un pico más tardío retrasa esa condición."
+     },
+     {
+      "name": "Deudores con créditos de tasa variable",
+      "reason": "Si la inflación sigue alta, las tasas de interés suelen mantenerse altas por más tiempo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Mostrarán los datos mensuales de inflación el inicio de una baja en abril o mayo de 2027?",
+      "note": "Revisar los boletines mensuales de IPC del DANE de esos meses."
+     },
+     {
+      "text": "¿De cuánto será el aumento del salario mínimo frente a la inflación y la productividad?",
+      "note": "Revisar el decreto oficial del salario mínimo y compararlo con la inflación."
+     },
+     {
+      "text": "¿Qué decidirá el BanRep sobre las tasas en sus próximas reuniones?",
+      "note": "Revisar los comunicados de la junta del BanRep."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan fuerte y largo será El Niño?",
+     "¿Cuánto subirá el salario mínimo?",
+     "¿Cuándo podrá el BanRep empezar a bajar tasas?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
    "title": "Ibero dean says Colombia's 2027 minimum wage rise would lift buying power about 4% but raise costs",
    "category": "Macro data",
@@ -5047,153 +5181,9 @@
      "Qué decidirá la Fed en su próxima reunión"
     ]
    }
-  },
-  {
-   "id": "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co",
-   "title": "Bancolombia: power rationing in 2027 could cut Colombia's growth by up to 1 point and add to inflation",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-14",
-   "evidence": "B",
-   "source": {
-    "name": "Portafolio",
-    "url": "https://www.portafolio.co/economia/gobierno/el-nino-eventual-apagon-sumaria-42-puntos-basicos-a-la-inflacion-y-restaria-1-punto-al-crecimiento-del-pib-508261"
-   },
-   "summary": "A Bancolombia analysis says that if Colombia had power rationing between February and May 2027 during El Niño, GDP growth in 2027 could be 0.2 to 1.0 percentage points lower. It says inflation could be 5 to 42 hundredths of a percentage point higher, mostly through electricity, gas and food prices. Tax revenue could fall by 0.8 to 3.3 trillion pesos. Bancolombia says this is not a forecast that rationing will happen. It used the 1992-1993 episode, when the system failed to supply 6.8% of demand, as its reference.",
-   "actors": [
-    {
-     "name": "Colombian households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Bancolombia says higher electricity, gas and food prices would hit lower-income homes hardest."
-    },
-    {
-     "name": "Industry, trade and services",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Fewer working hours, halted processes and lost cold-chain inventory would cut output, according to the report."
-    },
-    {
-     "name": "Colombian public finances",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Higher power subsidies and lower tax revenue would add pressure to the 2027 deficit."
-    },
-    {
-     "name": "BanRep",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Higher inflation could delay the start of its interest rate cuts, according to the report."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether the CREG keeps the reliability mechanism that requires minimum thermal generation",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check CREG announcements and reservoir level reports."
-    },
-    {
-     "text": "What the government decides on energy policy to avoid rationing",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Ministry of Mines and Energy announcements."
-    },
-    {
-     "text": "What BanRep will decide at its next meeting on interest rates",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep's statement after the meeting."
-    }
-   ],
-   "unknowns": [
-    "Will rationing happen at all, and for how long?",
-    "Which regions and users would be affected first?",
-    "How much would the government's measures reduce the impact?"
-   ],
-   "tags": [
-    "El Niño",
-    "Bancolombia",
-    "rationing",
-    "inflation",
-    "GDP",
-    "energy"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, rationing tends to raise electricity, gas and food costs, so prices keep rising faster.",
-      "why_es": "Si pasa, el racionamiento suele encarecer la energía, el gas y los alimentos, y los precios siguen subiendo más rápido."
-     },
-     {
-      "en": "Jobs and raises",
-      "es": "Empleo y aumentos salariales",
-      "dir": -1,
-      "good": -1,
-      "why_en": "If it happens, slower growth and fewer production hours tend to weigh on hiring and pay.",
-      "why_es": "Si pasa, un menor crecimiento y menos horas de producción suelen frenar la contratación y los salarios."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": 0,
-      "why_en": "If it happens, higher inflation tends to delay interest rate cuts, so loan rates stay high longer.",
-      "why_es": "Si pasa, una inflación más alta suele retrasar los recortes de tasas, y los créditos siguen caros por más tiempo."
-     }
-    ]
-   },
-   "es": {
-    "title": "Bancolombia: un racionamiento de energía en 2027 podría restar hasta 1 punto al crecimiento y subir la inflación",
-    "summary": "Un análisis de Bancolombia dice que, si Colombia tuviera racionamiento de energía entre febrero y mayo de 2027 por El Niño, el crecimiento del PIB de 2027 sería entre 0,2 y 1,0 puntos porcentuales menor. La inflación podría ser entre 5 y 42 centésimas de punto porcentual más alta, sobre todo por las tarifas de luz y gas y los alimentos. El recaudo de impuestos podría caer entre 0,8 y 3,3 billones de pesos. Bancolombia aclara que no pronostica que haya racionamiento. Tomó como referencia 1992 y 1993, cuando el sistema no pudo atender 6,8 % de la demanda.",
-    "actors": [
-     {
-      "name": "Hogares colombianos",
-      "reason": "Bancolombia dice que las mayores tarifas de luz y gas y los alimentos más caros golpearían más a los hogares de menores ingresos."
-     },
-     {
-      "name": "Industria, comercio y servicios",
-      "reason": "Según el informe, menos horas de trabajo, procesos detenidos y pérdida de inventarios en cadena de frío reducirían la producción."
-     },
-     {
-      "name": "Finanzas públicas de Colombia",
-      "reason": "Mayores subsidios de energía y menos recaudo de impuestos aumentarían la presión sobre el déficit de 2027."
-     },
-     {
-      "name": "BanRep",
-      "reason": "Según el informe, una inflación más alta podría retrasar el inicio de los recortes de tasas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si la CREG mantiene el mecanismo que exige un mínimo de generación térmica",
-      "note": "Revisar los anuncios de la CREG y los reportes del nivel de los embalses."
-     },
-     {
-      "text": "Qué decide el Gobierno en política energética para evitar el racionamiento",
-      "note": "Revisar los anuncios del Ministerio de Minas y Energía."
-     },
-     {
-      "text": "Qué decidirá BanRep sobre las tasas de interés en su próxima reunión",
-      "note": "Revisar el comunicado de BanRep tras la reunión."
-     }
-    ],
-    "unknowns": [
-     "¿Habrá racionamiento y por cuánto tiempo?",
-     "¿Qué regiones y usuarios serían los primeros afectados?",
-     "¿Cuánto reducirían el impacto las medidas del Gobierno?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-27T11:31:44.674293+00:00",
+ "updatedAt": "2026-12-27T16:52:13.688295+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",

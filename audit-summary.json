@@ -1563,6 +1563,7 @@
    "insight_status": {
     "with_analysis": 0,
     "missing": [
+     "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
      "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
      "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
      "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
@@ -1601,21 +1602,20 @@
      "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
      "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
      "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
-     "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
-     "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co"
+     "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-"
     ],
     "removed": []
    },
-   "drafted": 2,
+   "drafted": 3,
    "rejected_by_gate": 0,
    "held_by_review": 1,
-   "published": 1,
+   "published": 2,
    "held_by_publish_limit": 0,
    "fixed_then_published": 1,
    "last_run": {
     "calls": {
-     "draft": 3,
-     "review": 3
+     "draft": 1,
+     "review": 1
     },
     "limits": {
      "draft": 30,
@@ -1623,28 +1623,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 1,
+    "fixes": 0,
     "tokens": {
      "draft": {
-      "in": 16823,
-      "out": 6547
+      "in": 3800,
+      "out": 2060
      },
      "review": {
-      "in": 14587,
-      "out": 4140
+      "in": 3784,
+      "out": 998
      }
     },
     "money": {
-     "run_usd": 0.2403,
-     "today_usd": 0.2403,
+     "run_usd": 0.0633,
+     "today_usd": 0.3036,
      "allow_today_usd": 0.9919,
-     "run_limit_usd": 0.496,
-     "month_usd": 11.313,
+     "run_limit_usd": 0.6161,
+     "month_usd": 11.3763,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 4
+   "short_of_min": 3
   }
  }
 }
