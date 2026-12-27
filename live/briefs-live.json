@@ -1,6 +1,150 @@
 {
  "briefs": [
   {
+   "id": "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "title": "Ibero dean says Colombia's 2027 minimum wage rise would lift buying power about 4% but raise costs",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/salario-minimo-2027-cuatro-efectos-clave-que-tendria-el-aumento-sobre-la-economia-segun-experto/"
+   },
+   "summary": "The business faculty of the Ibero university analyzed the 2027 minimum wage rise, which it describes as an intermediate point between the initial proposals of business groups (6.77%) and unions (16%). Both sides later changed their figures, to 8.86% and 14.4%. Dean Mauricio Sabogal expects inflation of 6.5% to 7% at year end, so minimum wage earners would gain about 4% in buying power. The faculty lists four effects: higher costs for small and medium firms, slower easing of inflation, a low estimated effect on unemployment and informality, and more public spending on pensions tied to the minimum wage. It also notes that with informality near 54%, more than half of those employed will not get the raise.",
+   "actors": [
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Sabogal expects a real gain in buying power of about 4% because the rise is above projected inflation."
+    },
+    {
+     "name": "Small and medium businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Firms that rely on labor near the minimum face higher costs, on top of last year's 23% rise and the shorter 42-hour week."
+    },
+    {
+     "name": "Colombian government budget",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Colpensiones pensions indexed to the minimum wage raise spending, funded by taxes or debt."
+    },
+    {
+     "name": "Informal workers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "With informality near 54%, more than half of those employed would not receive the increase."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will inflation close the year near 7%, as the Ibero dean expects?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the DANE year-end CPI release."
+    },
+    {
+     "text": "Will firms pass higher labor costs on to final prices?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow monthly DANE inflation data for goods and services."
+    },
+    {
+     "text": "How will unemployment and informality move in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE labor market reports."
+    }
+   ],
+   "unknowns": [
+    "What exact percentage was set for the 2027 minimum wage?",
+    "How much extra pension spending will the Budget need?",
+    "How many firms will raise prices?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "inflation",
+    "SMEs",
+    "pensions",
+    "informality"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Buying power of the minimum wage",
+      "es": "El poder de compra del salario mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A raise above inflation tends to let wage earners buy more.",
+      "why_es": "Un aumento por encima de la inflación suele permitir que quienes ganan el mínimo compren más."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed into prices and slow the easing of inflation.",
+      "why_es": "Unos costos laborales más altos suelen trasladarse a los precios y frenar la baja de la inflación."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 0,
+      "good": 0,
+      "why_en": "The expected effect on unemployment is small, but informal workers tend to miss out on the raise.",
+      "why_es": "Se espera poco efecto en el desempleo, pero quienes trabajan en la informalidad suelen quedar por fuera del aumento."
+     }
+    ]
+   },
+   "es": {
+    "title": "Decano de la Ibero: alza del mínimo en 2027 subiría 4 % el poder de compra, pero también los costos",
+    "summary": "La Facultad de Ciencias Empresariales de la Ibero analizó el aumento del salario mínimo para 2027 y lo describe como un punto intermedio entre las propuestas iniciales de los gremios (6,77 %) y las centrales obreras (16 %). Después ambos cambiaron sus cifras, a 8,86 % y 14,4 %. El decano, Mauricio Sabogal, espera una inflación de 6,5 % a 7 % al cierre del año, así que quienes ganan el mínimo ganarían cerca de 4 % en poder de compra. La facultad menciona cuatro efectos: más costos para las pymes, una baja más lenta de la inflación, un efecto bajo estimado en desempleo e informalidad y más gasto público en pensiones ligadas al mínimo. Añade que, con informalidad cercana a 54 %, más de la mitad de los ocupados no recibirá el aumento.",
+    "actors": [
+     {
+      "name": "Personas que ganan el mínimo",
+      "reason": "Sabogal espera una ganancia real de cerca de 4 % en poder de compra porque el alza supera la inflación proyectada."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "Las empresas con mano de obra cercana al mínimo enfrentan más costos, sumados al alza de 23 % del año pasado y a la jornada de 42 horas."
+     },
+     {
+      "name": "Presupuesto del Gobierno",
+      "reason": "Las mesadas de Colpensiones indexadas al mínimo suben el gasto, que se financia con impuestos o deuda."
+     },
+     {
+      "name": "Trabajadores informales",
+      "reason": "Con informalidad cercana a 54 %, más de la mitad de los ocupados no recibiría el aumento."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿La inflación cerrará el año cerca de 7 %, como espera el decano de la Ibero?",
+      "note": "Comparar con el dato de IPC de cierre de año del DANE."
+     },
+     {
+      "text": "¿Las empresas trasladarán los mayores costos laborales a los precios finales?",
+      "note": "Seguir la inflación mensual del DANE en bienes y servicios."
+     },
+     {
+      "text": "¿Cómo se moverán el desempleo y la informalidad en 2027?",
+      "note": "Revisar los reportes del mercado laboral del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál fue el porcentaje exacto fijado para el salario mínimo de 2027?",
+     "¿Cuánto gasto adicional en pensiones tendrá el Presupuesto?",
+     "¿Cuántas empresas subirán precios?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
    "title": "The dollar fell 64 pesos to 3,387 pesos in Colombia on December 24",
    "category": "Macro data",
@@ -5047,115 +5191,9 @@
      "¿Cuánto reducirían el impacto las medidas del Gobierno?"
     ]
    }
-  },
-  {
-   "id": "2026-12-14-white-house-holds-closed-door-hearing-on-removin",
-   "title": "White House holds closed-door hearing on removing Fed governor Lisa Cook",
-   "category": "Central banks",
-   "region": "US / Global",
-   "eventDate": "2026-12-14",
-   "evidence": "B",
-   "source": {
-    "name": "The Guardian",
-    "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
-   },
-   "summary": "White House officials held a closed-door hearing on Monday on whether to move ahead with removing Fed governor Lisa Cook. In June, the US Supreme Court ruled her 2025 firing illegal because she was not given procedural protections. A White House letter said there is no active Justice Department criminal investigation into her, according to reports. Cook did not take part, and her lawyers cited concerns about fairness. Senator Elizabeth Warren called the hearing an attempt to intimidate Cook over her vote.",
-   "actors": [
-    {
-     "name": "Lisa Cook",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "She faces a renewed effort to remove her from the Fed board, despite the Supreme Court ruling."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Pressure on a governor over rate votes raises concerns about the central bank's independence, which economists say supports economic stability."
-    },
-    {
-     "name": "Trump administration",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "It keeps pursuing Cook's removal, but says there is no active criminal investigation and faces opposition in Congress."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Will the White House decide to move forward with Cook's removal after the hearing?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check White House statements and court filings from Cook's lawyers."
-    },
-    {
-     "text": "What will the Fed decide on rates at its next meeting?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's published decision and votes."
-    }
-   ],
-   "unknowns": [
-    "Will the White House try to fire Cook again after the hearing?",
-    "Will courts get involved again if it does?",
-    "Is the Justice Department still involved in any way?"
-   ],
-   "tags": [
-    "Fed",
-    "Lisa Cook",
-    "Trump",
-    "Fed independence",
-    "interest rates"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, political pressure that weakens the Fed's independence tends to raise doubts about inflation, which tends to push borrowing costs up.",
-      "why_es": "Si pasa, la presión política que debilite la independencia de la Fed suele generar dudas sobre la inflación, y eso tiende a encarecer los créditos."
-     }
-    ]
-   },
-   "es": {
-    "title": "La Casa Blanca hace una audiencia a puerta cerrada para sacar a Lisa Cook de la Fed",
-    "summary": "Funcionarios de la Casa Blanca hicieron el lunes una audiencia a puerta cerrada sobre si siguen adelante con la salida de Lisa Cook, gobernadora de la Fed. En junio, la Corte Suprema de EE. UU. dijo que su despido de 2025 fue ilegal porque no se le dieron garantías de procedimiento. Una carta de la Casa Blanca dice que no hay una investigación penal activa del Departamento de Justicia en su contra, según reportes. Cook no participó y sus abogados alegaron dudas sobre la imparcialidad. La senadora Elizabeth Warren dijo que la audiencia busca intimidar a Cook por su voto.",
-    "actors": [
-     {
-      "name": "Lisa Cook",
-      "reason": "Enfrenta un nuevo intento de sacarla de la junta de la Fed, pese al fallo de la Corte Suprema."
-     },
-     {
-      "name": "Reserva Federal (Fed)",
-      "reason": "La presión sobre una gobernadora por sus votos de tasas genera dudas sobre la independencia del banco central, que según economistas ayuda a la estabilidad económica."
-     },
-     {
-      "name": "Gobierno de Trump",
-      "reason": "Sigue buscando sacar a Cook, pero dice que no hay investigación penal activa y enfrenta oposición en el Congreso."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿La Casa Blanca decidirá seguir adelante con la salida de Cook tras la audiencia?",
-      "note": "Revisar comunicados de la Casa Blanca y escritos de los abogados de Cook ante la justicia."
-     },
-     {
-      "text": "¿Qué decidirá la Fed sobre las tasas en su próxima reunión?",
-      "note": "Revisar la decisión y los votos publicados por la Fed."
-     }
-    ],
-    "unknowns": [
-     "¿Intentará la Casa Blanca despedir otra vez a Cook tras la audiencia?",
-     "¿Intervendrán de nuevo los tribunales si lo hace?",
-     "¿Sigue involucrado el Departamento de Justicia de alguna forma?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-26T16:08:52.941853+00:00",
+ "updatedAt": "2026-12-27T11:31:44.674293+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5185,7 +5223,7 @@
   "closed": 10,
   "held": 5,
   "expected": 62,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",

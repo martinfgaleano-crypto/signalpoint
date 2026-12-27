@@ -28,3 +28,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-25-ana
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris-es.png
+
+Decano de la Ibero: alza del mínimo en 2027 subiría 4 % el poder de compra, pero también los costos
+
+La Facultad de Ciencias Empresariales de la Ibero analizó el aumento del salario mínimo para 2027 y lo describe como un punto intermedio entre las propuestas iniciales de los gremios (6,77 %) y las centrales obreras (16 %).
+
+Qué significa para ti:
+↑ El poder de compra del salario mínimo (bueno para ti)
+↑ Qué tan rápido suben los precios (malo para ti)
+= Empleo y salarios (suele quedarse igual)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris-en.png
+
+Ibero dean says Colombia's 2027 minimum wage rise would lift buying power about 4% but raise costs
+
+The business faculty of the Ibero university analyzed the 2027 minimum wage rise, which it describes as an intermediate point between the initial proposals of business groups (6.77%) and unions (16%).
+
+What it means for you:
+↑ Buying power of the minimum wage (good for you)
+↑ How fast prices rise (bad for you)
+= Jobs and raises (tends to hold)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris/?de=ig
+
+Not investment advice. #markets #investing #economy
+

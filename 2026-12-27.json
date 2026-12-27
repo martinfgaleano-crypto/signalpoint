@@ -1,0 +1,517 @@
+{
+ "generatedAt": "2026-12-27T11:30:20.573932+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "40 (first date: 2026-12-27 11:30:00)",
+  "Portafolio": "10 (first date: 2026-12-26T16:11:21-05:00)",
+  "La República": "60 (first date: Sun, 27 Dec 2026 05:02:51 +0000)",
+  "Bloomberg Línea": "3 (first date: Fri, 25 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "6 (first date: Sun, 27 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "1 (first date: Fri, 25 Dec 2026 19:05:38 +0000)",
+  "El Colombiano (negocios)": "7 (first date: Sat, 26 Dec 2026 22:03:10 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "0 (first date: Thu, 24 Dec 2026 06:41:17 GMT)",
+  "CNBC Finance": "1 (first date: Thu, 24 Dec 2026 16:34:28 GMT)",
+  "NPR Business": "2 (first date: Fri, 25 Dec 2026 19:01:13 -0500)",
+  "NPR Economy": "1 (first date: Fri, 25 Dec 2026 07:00:00 -0500)",
+  "PBS NewsHour (economy)": "3 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
+  "CBS MoneyWatch": "6 (first date: Fri, 25 Dec 2026 05:00:12 -0500)",
+  "The Guardian (US business)": "5 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "title": "Ibero dean says Colombia's 2027 minimum wage rise would lift buying power about 4% but raise costs",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-25",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/salario-minimo-2027-cuatro-efectos-clave-que-tendria-el-aumento-sobre-la-economia-segun-experto/"
+   },
+   "summary": "The business faculty of the Ibero university analyzed the 2027 minimum wage rise, which it describes as an intermediate point between the initial proposals of business groups (6.77%) and unions (16%). Both sides later changed their figures, to 8.86% and 14.4%. Dean Mauricio Sabogal expects inflation of 6.5% to 7% at year end, so minimum wage earners would gain about 4% in buying power. The faculty lists four effects: higher costs for small and medium firms, slower easing of inflation, a low estimated effect on unemployment and informality, and more public spending on pensions tied to the minimum wage. It also notes that with informality near 54%, more than half of those employed will not get the raise.",
+   "actors": [
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Sabogal expects a real gain in buying power of about 4% because the rise is above projected inflation."
+    },
+    {
+     "name": "Small and medium businesses",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Firms that rely on labor near the minimum face higher costs, on top of last year's 23% rise and the shorter 42-hour week."
+    },
+    {
+     "name": "Colombian government budget",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Colpensiones pensions indexed to the minimum wage raise spending, funded by taxes or debt."
+    },
+    {
+     "name": "Informal workers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "With informality near 54%, more than half of those employed would not receive the increase."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will inflation close the year near 7%, as the Ibero dean expects?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with the DANE year-end CPI release."
+    },
+    {
+     "text": "Will firms pass higher labor costs on to final prices?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow monthly DANE inflation data for goods and services."
+    },
+    {
+     "text": "How will unemployment and informality move in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE labor market reports."
+    }
+   ],
+   "unknowns": [
+    "What exact percentage was set for the 2027 minimum wage?",
+    "How much extra pension spending will the Budget need?",
+    "How many firms will raise prices?"
+   ],
+   "tags": [
+    "minimum wage",
+    "Colombia",
+    "inflation",
+    "SMEs",
+    "pensions",
+    "informality"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Buying power of the minimum wage",
+      "es": "El poder de compra del salario mínimo",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A raise above inflation tends to let wage earners buy more.",
+      "why_es": "Un aumento por encima de la inflación suele permitir que quienes ganan el mínimo compren más."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed into prices and slow the easing of inflation.",
+      "why_es": "Unos costos laborales más altos suelen trasladarse a los precios y frenar la baja de la inflación."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 0,
+      "good": 0,
+      "why_en": "The expected effect on unemployment is small, but informal workers tend to miss out on the raise.",
+      "why_es": "Se espera poco efecto en el desempleo, pero quienes trabajan en la informalidad suelen quedar por fuera del aumento."
+     }
+    ]
+   },
+   "es": {
+    "title": "Decano de la Ibero: alza del mínimo en 2027 subiría 4 % el poder de compra, pero también los costos",
+    "summary": "La Facultad de Ciencias Empresariales de la Ibero analizó el aumento del salario mínimo para 2027 y lo describe como un punto intermedio entre las propuestas iniciales de los gremios (6,77 %) y las centrales obreras (16 %). Después ambos cambiaron sus cifras, a 8,86 % y 14,4 %. El decano, Mauricio Sabogal, espera una inflación de 6,5 % a 7 % al cierre del año, así que quienes ganan el mínimo ganarían cerca de 4 % en poder de compra. La facultad menciona cuatro efectos: más costos para las pymes, una baja más lenta de la inflación, un efecto bajo estimado en desempleo e informalidad y más gasto público en pensiones ligadas al mínimo. Añade que, con informalidad cercana a 54 %, más de la mitad de los ocupados no recibirá el aumento.",
+    "actors": [
+     {
+      "name": "Personas que ganan el mínimo",
+      "reason": "Sabogal espera una ganancia real de cerca de 4 % en poder de compra porque el alza supera la inflación proyectada."
+     },
+     {
+      "name": "Pequeñas y medianas empresas",
+      "reason": "Las empresas con mano de obra cercana al mínimo enfrentan más costos, sumados al alza de 23 % del año pasado y a la jornada de 42 horas."
+     },
+     {
+      "name": "Presupuesto del Gobierno",
+      "reason": "Las mesadas de Colpensiones indexadas al mínimo suben el gasto, que se financia con impuestos o deuda."
+     },
+     {
+      "name": "Trabajadores informales",
+      "reason": "Con informalidad cercana a 54 %, más de la mitad de los ocupados no recibiría el aumento."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿La inflación cerrará el año cerca de 7 %, como espera el decano de la Ibero?",
+      "note": "Comparar con el dato de IPC de cierre de año del DANE."
+     },
+     {
+      "text": "¿Las empresas trasladarán los mayores costos laborales a los precios finales?",
+      "note": "Seguir la inflación mensual del DANE en bienes y servicios."
+     },
+     {
+      "text": "¿Cómo se moverán el desempleo y la informalidad en 2027?",
+      "note": "Revisar los reportes del mercado laboral del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Cuál fue el porcentaje exacto fijado para el salario mínimo de 2027?",
+     "¿Cuánto gasto adicional en pensiones tendrá el Presupuesto?",
+     "¿Cuántas empresas subirán precios?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-bloomberg-expects-global-growth-to-slow-to-3-1-i",
+   "title": "Bloomberg expects global growth to slow to 3.1% in 2027 and lists eight risks",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-26",
+   "evidence": "B",
+   "source": {
+    "name": "La República (Bloomberg)",
+    "url": "https://www.larepublica.co/globoeconomia/inteligencia-artificial-petroleo-deuda-y-guerra-riesgos-para-la-economia-global-en-2027-4554705"
+   },
+   "summary": "Bloomberg analysts expect the world economy to grow 3.1% in 2027, down from 3.3% this year. They expect inflation to fall from 4.2% at the end of this year to 3.0% at the end of next year. They list eight risks, including a collapse of AI investment, AI-driven cyberattacks, a conflict over Taiwan and a swing in oil from shortage to surplus. In Bloomberg's scenario tool, an AI investment collapse cuts global growth by 1.3 percentage points and a US$1.7 trillion hit to the world economy.",
+   "actors": [
+    {
+     "name": "US technology stocks and AI companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Bloomberg says a collapse in AI investment would cut stock prices, funding and spending, with US growth nearly stalling."
+    },
+    {
+     "name": "Asian chip exporters (Taiwan, South Korea)",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Bloomberg's scenario says a drop in demand for chips and servers would hit them hardest."
+    },
+    {
+     "name": "India",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Bloomberg says an AI collapse could reverse the flow of capital toward US tech firms and back to India."
+    },
+    {
+     "name": "US banks",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A New York Fed simulation found that if one big bank could not make payments, other banks' cash shortfalls grew almost tenfold in five days."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Does the pace of AI investment by large US companies reach the forecast of more than US$1 trillion in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check company spending reports during 2027."
+    },
+    {
+     "text": "Does the US-China channel to report serious AI incidents start operating?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for official announcements from Washington or Beijing."
+    },
+    {
+     "text": "Does the oil price fall or rise as Middle East exports recover?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the price of crude with the 2026 level."
+    }
+   ],
+   "unknowns": [
+    "How likely is each of the eight scenarios?",
+    "How would these risks affect Colombia directly?",
+    "Will the oil price rise or fall in 2027?"
+   ],
+   "tags": [
+    "global economy",
+    "2027",
+    "AI",
+    "oil",
+    "Taiwan",
+    "Bloomberg"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Bloomberg's central forecast has inflation easing, and slower growth tends to ease price rises.",
+      "why_es": "El pronóstico central de Bloomberg tiene una inflación que baja, y un crecimiento más lento suele frenar el alza de precios."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Slower growth tends to mean less hiring and smaller raises.",
+      "why_es": "Un crecimiento más lento suele traer menos contratación y alzas salariales más pequeñas."
+     }
+    ]
+   },
+   "es": {
+    "title": "Bloomberg prevé que el crecimiento mundial baje a 3,1 % en 2027 y enumera ocho riesgos",
+    "summary": "Los analistas de Bloomberg esperan que la economía mundial crezca 3,1 % en 2027, frente a 3,3 % este año. Calculan que la inflación baje de 4,2 % a finales de este año a 3,0 % a finales del próximo. Enumeran ocho riesgos, entre ellos un colapso de la inversión en IA, ciberataques con IA, un conflicto por Taiwán y un giro del petróleo de la escasez al excedente. En su herramienta de escenarios, un colapso de la inversión en IA resta 1,3 puntos porcentuales al crecimiento mundial y causa un golpe de 1,7 billones de dólares.",
+    "actors": [
+     {
+      "name": "Acciones tecnológicas de EE.UU. y empresas de IA",
+      "reason": "Bloomberg dice que un colapso de la inversión en IA bajaría el precio de las acciones, la financiación y el gasto, y el crecimiento de EE.UU. casi se detendría."
+     },
+     {
+      "name": "Exportadores asiáticos de chips (Taiwán, Corea del Sur)",
+      "reason": "El escenario de Bloomberg indica que una caída de la demanda de chips y servidores los golpearía más."
+     },
+     {
+      "name": "India",
+      "reason": "Bloomberg dice que un colapso de la IA podría revertir la fuga de capitales hacia las tecnológicas de EE.UU. y devolverlos a India."
+     },
+     {
+      "name": "Bancos de EE.UU.",
+      "reason": "Una simulación de la Fed de Nueva York halló que, si un gran banco no pudiera hacer pagos, los faltantes de liquidez en otros bancos se multiplicarían casi por diez en cinco días."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿La inversión en IA de las grandes empresas de EE.UU. alcanza los más de 1 billón de dólares previstos para 2027?",
+      "note": "Revisar los reportes de gasto de las empresas durante 2027."
+     },
+     {
+      "text": "¿Empieza a funcionar el canal entre EE.UU. y China para informar incidentes graves de IA?",
+      "note": "Buscar anuncios oficiales de Washington o Pekín."
+     },
+     {
+      "text": "¿El precio del petróleo sube o baja a medida que se recuperan las exportaciones de Oriente Medio?",
+      "note": "Comparar el precio del crudo con el nivel de 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan probable es cada uno de los ocho escenarios?",
+     "¿Cómo afectarían estos riesgos directamente a Colombia?",
+     "¿El precio del petróleo subirá o bajará en 2027?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 148,
+  "after_filter": 30,
+  "sample": [
+   "Salario mínimo 2027: cuatro efectos clave que tendría el aumento sobre la economía, según ",
+   "Inteligencia artificial, petróleo, deuda y guerra, riesgos para la economía global en 2027",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Colombia se ubicó entre los 50 destinos más atractivos del mundo para los nómadas digitale",
+   "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+   "Investors feel holiday cheer, but how long will the good times last?",
+   "Tigo firma tres créditos por cerca de $470.000 millones para reorganizar su deuda",
+   "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just un"
+  ],
+  "dropped": {
+   "seen": 10,
+   "skip": 8,
+   "no_topic": 97,
+   "duplicate": 0
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    0,
+    "Estos son los alimentos en Colombia que más subirían de precio el año "
+   ],
+   [
+    "B",
+    1,
+    "Empresa antioqueña anuncia inversión millonaria para 2027: apunta a cr"
+   ],
+   [
+    "B",
+    0,
+    "Empresas podrían aumentar hasta 25 % su productividad con rediseño de "
+   ]
+  ]
+ },
+ "this_run": [
+  "Valora Analitik | Salario mínimo 2027: cuatro efectos clave que tendría el aumento sobre la economía, según ",
+  "La República | Inteligencia artificial, petróleo, deuda y guerra, riesgos para la economía global en 2027"
+ ],
+ "duplicates_skipped": [],
+ "audit": [
+  {
+   "id": "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "title": "Ibero dean says Colombia's 2027 minimum wage rise would lift buying power about 4% but raise costs",
+   "url": "https://www.valoraanalitik.com/salario-minimo-2027-cuatro-efectos-clave-que-tendria-el-aumento-sobre-la-economia-segun-experto/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "'At year end' and 'last year's 23% rise' could name the years (end of 2026; the 2026 minimum wage rise) so readers do not mistake them for 2027.",
+     "The Spanish title drops 'about' ('subiría 4 %' rather than 'cerca de 4 %'), while the English title and both summaries keep the approximation.",
+     "The source attributes the 6.5%–7% figure to 'inflación proyectada' and the ~7% close to the faculty's analysis. Writing 'Dean Sabogal expects' slightly personalizes this, although he is the faculty's spokesperson.",
+     "'Informality' is a fairly technical term; a short gloss such as 'jobs without a formal contract or social security' would help a reader with no finance training.",
+     "The summary could mention the source's main conclusion: the key challenge is raising productivity so firms can absorb the cost increase without passing it on to prices."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The summary (EN and ES) says the 2027 rise sits between the revised proposals (8.86% from business groups and 14.4% from unions). The source says the adjustment is an intermediate point between the initial proposals (business groups 6.77%, unions 16%). It mentions the revised figures only as a later change and never says the final rise falls between them.",
+      "The summary attributes the 'intermediate point' framing to Sabogal ('Sabogal says…'). The source presents it as the faculty/article's analysis, not as his quote.",
+      "The summary says there is a limited effect on unemployment 'because about 54% of work is informal'. The source does not give that cause. It says estimates suggest a low effect on unemployment and informality, and separately notes that, with about 54% informality, more than half of workers will not receive the raise."
+     ],
+     "minor": [
+      "The ES summary omits 'tras revisarla' for the unions' 14.4%, while the EN version says 'after revision' for both.",
+      "The EN summary uses comma decimals ('8,86 %', '14,4 %'), which is inconsistent with the English style used elsewhere ('6.5%', '54%')."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-27T11:31:44.290084+00:00"
+  },
+  {
+   "id": "2026-12-26-bloomberg-expects-global-growth-to-slow-to-3-1-i",
+   "title": "Bloomberg expects global growth to slow to 3.1% in 2027 and lists eight risks",
+   "url": "https://www.larepublica.co/globoeconomia/inteligencia-artificial-petroleo-deuda-y-guerra-riesgos-para-la-economia-global-en-2027-4554705",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "English summary has a grammar slip: 'cuts global growth by 1.3 percentage points and a US$1.7 trillion hit to the world economy' should read something like 'and causes a US$1.7 trillion hit to the world economy' (the Spanish version is correct).",
+     "The summary says 'this year' and 'next year' for the 3.3%/4.2% figures. Writing '2026' and '2027' would make it clear for readers who see the brief later.",
+     "The summary could state that the 4.2% → 3.0% inflation figures are global inflation.",
+     "The source calls them 'eight scenarios'; the draft says 'eight risks'. The source headline also uses 'riesgos', so this is acceptable.",
+     "Region 'US / Global' is acceptable. The story is global, but the source gives a concrete US effect (US stocks fall, US growth nearly stalls in the AI-collapse scenario). There is no Colombian angle in the source, which the unknowns correctly note."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-27T11:31:44.290125+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
+   "2026-12-14-the-dollar-opened-monday-at-3-510-pesos-3-pesos-",
+   "2026-12-14-bancolombia-power-rationing-in-2027-could-cut-co"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 3,
+   "review": 3
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 16823,
+    "out": 6547
+   },
+   "review": {
+    "in": 14587,
+    "out": 4140
+   }
+  },
+  "money": {
+   "run_usd": 0.2403,
+   "today_usd": 0.2403,
+   "allow_today_usd": 0.9919,
+   "run_limit_usd": 0.496,
+   "month_usd": 11.313,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}
