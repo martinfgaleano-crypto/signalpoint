@@ -1,0 +1,495 @@
+{
+ "generatedAt": "2026-12-28T11:30:18.458515+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "38 (first date: 2026-12-28 11:04:17)",
+  "Portafolio": "10 (first date: 2026-12-27T16:11:51-05:00)",
+  "La República": "60 (first date: Mon, 28 Dec 2026 11:28:42 +0000)",
+  "Bloomberg Línea": "1 (first date: Mon, 28 Dec 2026 08:00:00 +0000)",
+  "Bloomberg Línea (economía)": "5 (first date: Mon, 28 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "3 (first date: Mon, 28 Dec 2026 10:22:25 +0000)",
+  "El Colombiano (negocios)": "12 (first date: Sun, 27 Dec 2026 21:03:06 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "CNBC Economy": "2 (first date: Mon, 28 Dec 2026 03:51:54 GMT)",
+  "CNBC Finance": "1 (first date: Mon, 28 Dec 2026 02:29:02 GMT)",
+  "NPR Business": "2 (first date: Fri, 25 Dec 2026 19:01:13 -0500)",
+  "NPR Economy": "4 (first date: Mon, 28 Dec 2026 04:50:07 -0500)",
+  "PBS NewsHour (economy)": "3 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
+  "CBS MoneyWatch": "1 (first date: Mon, 28 Dec 2026 05:00:01 -0500)",
+  "The Guardian (US business)": "4 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-28-gold-fell-1-1-to-us-3-601-24-an-ounce-as-the-dol",
+   "title": "Gold fell 1.1% to US$3,601.24 an ounce as the dollar rose and investors expect Fed rate hikes",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "La República (Reuters)",
+    "url": "https://www.larepublica.co/finanzas/el-oro-cotiza-bajo-presion-por-alza-del-dolar-y-expectativas-de-subidas-de-tasas-fed-4554933"
+   },
+   "summary": "Spot gold fell 1.1% to US$3,601.24 an ounce at 09:45 GMT on Monday. US gold futures fell 0.9% to US$3,614.60, and the dollar index rose 0.3%. A stronger dollar makes gold costlier for foreign buyers. The Fed raised rates and pointed to more increases in 2027, and traders in CME's FedWatch tool see an 83% chance of a hike in January, according to Reuters. Higher rates hurt gold because it pays no interest. Gold is down more than 35% from its January record of US$5,594.82 and is heading for its biggest yearly drop since 2013.",
+   "actors": [
+    {
+     "name": "Gold holders and investors",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Gold has fallen more than 35% from its January record and is heading for its biggest yearly drop since 2013."
+    },
+    {
+     "name": "Foreign buyers of gold",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A stronger dollar makes metals priced in dollars more expensive for them."
+    },
+    {
+     "name": "Holders of interest-paying assets",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher Fed rates make assets that pay interest more attractive than gold, which pays none."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What the Fed minutes say about future rate hikes",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "The minutes of the Fed meeting are due on Wednesday; check the published text."
+    },
+    {
+     "text": "Whether the 83% chance of a January hike seen in FedWatch rises or falls",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check CME FedWatch probabilities after the minutes."
+    },
+    {
+     "text": "Whether gold recovers toward the US$4,000 zone",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the spot gold price with US$4,000 an ounce."
+    }
+   ],
+   "unknowns": [
+    "Will thin holiday trading make prices swing more?",
+    "How many rate hikes will the Fed make in 2027?"
+   ],
+   "tags": [
+    "gold",
+    "Fed",
+    "dollar",
+    "interest rates",
+    "metals"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises rates, loans tend to get more expensive.",
+      "why_es": "Cuando la Fed sube tasas, los préstamos suelen encarecerse."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what savings products pay.",
+      "why_es": "Con tasas más altas de la Fed, lo que pagan los productos de ahorro suele subir."
+     }
+    ]
+   },
+   "es": {
+    "title": "El oro bajó 1,1 % a US$3.601,24 la onza por un dólar más fuerte y posibles alzas de tasas de la Fed",
+    "summary": "El oro al contado bajó 1,1 % el lunes y quedó en US$3.601,24 la onza a las 09:45 GMT. Los futuros del oro en EE. UU. cayeron 0,9 %, a US$3.614,60, y el índice dólar subió 0,3 %. Un dólar más fuerte encarece el oro para compradores extranjeros. La Fed subió tasas y apuntó a más alzas en 2027. Según Reuters, en la herramienta FedWatch de CME los operadores ven 83 % de probabilidad de una subida en enero. Las tasas altas restan atractivo al oro porque no paga intereses. El metal ha caído más de 35 % desde su máximo de US$5.594,82 en enero y va hacia su mayor caída anual desde 2013.",
+    "actors": [
+     {
+      "name": "Dueños e inversionistas de oro",
+      "reason": "El oro ha caído más de 35 % desde su récord de enero y va hacia su mayor caída anual desde 2013."
+     },
+     {
+      "name": "Compradores extranjeros de oro",
+      "reason": "Un dólar más fuerte encarece los metales cotizados en dólares para ellos."
+     },
+     {
+      "name": "Quienes tienen activos que pagan intereses",
+      "reason": "Con tasas más altas de la Fed, esos activos resultan más atractivos que el oro, que no paga intereses."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué dicen las minutas de la Fed sobre futuras alzas de tasas",
+      "note": "Se publican el miércoles; se revisa el texto."
+     },
+     {
+      "text": "Si la probabilidad de 83 % de alza en enero en FedWatch sube o baja",
+      "note": "Revisar las probabilidades de CME FedWatch tras las minutas."
+     },
+     {
+      "text": "Si el oro se recupera hacia la zona de US$4.000",
+      "note": "Comparar el precio al contado con US$4.000 la onza."
+     }
+    ],
+    "unknowns": [
+     "¿La poca liquidez de las fiestas aumentará las oscilaciones de precios?",
+     "¿Cuántas alzas de tasas hará la Fed en 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "title": "Corficolombiana expects Colombia's inflation to close 2026 at 6.88%, up from the prior year",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/salario-minimo-fenomeno-de-el-nino-y-lo-que-tuvo-la-culpa-de-la-alta-inflacion-en-colombia-del-2026/"
+   },
+   "summary": "According to an analysis by Corficolombiana's economic research team, inflation in Colombia would close 2026 at 6.88%, which is 178 basis points higher than at the end of the previous year (a basis point is one hundredth of a percentage point). The report says services were the main driver, because prices were adjusted to a minimum wage increase that exceeded 2025 inflation plus productivity by 17 percentage points. Droughts and El Niño pushed up food and energy prices, and electricity rates rose 12% so far this year. A 14.5% appreciation of the peso partly offset the rise in goods prices.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher prices for services, food and electricity reduce what a household's income can buy."
+    },
+    {
+     "name": "Importers and buyers of goods",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The 14.5% stronger peso made imported goods cheaper and partly offset the inflation shock, according to the report."
+    },
+    {
+     "name": "Electricity users",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "El Niño reduced water for hydroelectric plants, and electricity rates rose 12% this year."
+    }
+   ],
+   "watch": [
+    {
+     "text": "The official 2026 inflation figure from DANE, due in the first days of January",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's published annual CPI with Corficolombiana's 6.88% estimate."
+    },
+    {
+     "text": "Electricity and gas prices as El Niño and high temperatures continue",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check monthly CPI for utilities from DANE."
+    }
+   ],
+   "unknowns": [
+    "How close will DANE's official figure be to the 6.88% estimate?",
+    "How long will El Niño keep pushing up energy and food prices?",
+    "How will wage indexation affect services prices next year?"
+   ],
+   "tags": [
+    "inflation",
+    "Colombia",
+    "Corficolombiana",
+    "El Niño",
+    "minimum wage",
+    "electricity"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher wage-linked service costs and energy prices tend to speed up price increases.",
+      "why_es": "Los costos de servicios ligados al salario y los precios de la energía suelen acelerar las alzas de precios."
+     },
+     {
+      "en": "Electricity bills",
+      "es": "La factura de la luz",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Less water for hydroelectric plants tends to raise electricity rates.",
+      "why_es": "Menos agua para las hidroeléctricas suele subir las tarifas de electricidad."
+     }
+    ]
+   },
+   "es": {
+    "title": "Corficolombiana prevé que la inflación en Colombia cierre 2026 en 6,88 %, más que el año anterior",
+    "summary": "Según un análisis del equipo de investigaciones económicas de Corficolombiana, la inflación en Colombia cerraría 2026 en 6,88 %, es decir, 178 puntos básicos más que al cierre del año anterior (un punto básico es una centésima de punto porcentual). El informe dice que los servicios fueron el principal factor, porque sus precios se ajustaron a un aumento del salario mínimo que superó en 17 puntos porcentuales la suma de la inflación y la productividad de 2025. Las sequías y El Niño subieron los precios de alimentos y energía, y las tarifas de electricidad aumentaron 12 % en lo corrido del año. La apreciación de 14,5 % del peso compensó en parte el alza de los bienes.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Precios más altos en servicios, alimentos y electricidad reducen lo que alcanza a comprar el ingreso."
+     },
+     {
+      "name": "Importadores y compradores de bienes",
+      "reason": "El peso 14,5 % más fuerte abarató los bienes importados y compensó en parte el choque de inflación, según el informe."
+     },
+     {
+      "name": "Usuarios de electricidad",
+      "reason": "El Niño redujo el agua para las hidroeléctricas y las tarifas subieron 12 % este año."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La cifra oficial de inflación de 2026 del DANE, que sale en los primeros días de enero",
+      "note": "Comparar el IPC anual que publique el DANE con el estimado de 6,88 % de Corficolombiana."
+     },
+     {
+      "text": "Los precios de electricidad y gas mientras sigan El Niño y las altas temperaturas",
+      "note": "Revisar el IPC mensual de servicios públicos del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan cerca estará la cifra oficial del DANE del estimado de 6,88 %?",
+     "¿Cuánto tiempo más presionará El Niño los precios de energía y alimentos?",
+     "¿Cómo afectará la indexación de los salarios a los precios de los servicios el próximo año?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Ajuste fiscal y reforma tributaria: qué cambia en impuestos para empresas y personas en Colombia en 2027",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ajuste-fiscal-y-reforma-tributaria-que-cambia-en-impuestos-para-empresas-y-personas-en-colombia-en-2027/",
+   "errors": [
+    "title exceeds 110 characters",
+    "event is outside freshness window"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 149,
+  "after_filter": 31,
+  "sample": [
+   "El oro cotiza bajo presión por alza del dólar y expectativas de subidas de tasas FED",
+   "Salario mínimo, fenómeno de El Niño y lo que tuvo la culpa de la alta inflación en Colombi",
+   "Ajuste fiscal y reforma tributaria: qué cambia en impuestos para empresas y personas en Co",
+   "A look at the U.S. economy in 2026",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Japan’s megabanks are betting billions on India’s credit boom",
+   "Dólar en América Latina: dónde caería en 2027 y qué monedas preocupan a Wall Street",
+   "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just un"
+  ],
+  "dropped": {
+   "seen": 8,
+   "skip": 4,
+   "no_topic": 102,
+   "duplicate": 0
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    0,
+    "Relevante | Cuba califica el ataque del gobierno Trump como injustific"
+   ],
+   [
+    "B",
+    3,
+    "Salario mínimo, fenómeno de El Niño y lo que tuvo la culpa de la alta "
+   ],
+   [
+    "B",
+    1,
+    "Ahora | Trump entrega detalles del ataque a Cuba de este 28 de diciemb"
+   ]
+  ]
+ },
+ "this_run": [
+  "La República | El oro cotiza bajo presión por alza del dólar y expectativas de subidas de tasas FED",
+  "Valora Analitik | Salario mínimo, fenómeno de El Niño y lo que tuvo la culpa de la alta inflación en Colombi",
+  "Bloomberg Línea (economía) | Ajuste fiscal y reforma tributaria: qué cambia en impuestos para empresas y personas en Co"
+ ],
+ "duplicates_skipped": [],
+ "audit": [
+  {
+   "id": "2026-12-28-gold-fell-1-1-to-us-3-601-24-an-ounce-as-the-dol",
+   "title": "Gold fell 1.1% to US$3,601.24 an ounce as the dollar rose and investors expect Fed rate hikes",
+   "url": "https://www.larepublica.co/finanzas/el-oro-cotiza-bajo-presion-por-alza-del-dolar-y-expectativas-de-subidas-de-tasas-fed-4554933",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The summary uses finance terms without explaining them, which would confuse a reader with no finance training. 'Spot gold' / 'oro al contado' is not explained as the price for immediate delivery. 'Gold futures' / 'futuros del oro' are not explained as contracts for later delivery. 'Dollar index' / 'índice dólar' is not explained as the dollar's value against a basket of major currencies. 'CME's FedWatch tool' is not explained as a market-based gauge of rate-hike odds."
+    ],
+    "minor": [
+     "Category 'Macro data' fits loosely; 'Markets/Commodities' would suit a gold price story better.",
+     "The English title says investors 'expect' Fed rate hikes, while the Spanish title says 'posibles alzas'. The meaning is close but not identical.",
+     "The FedWatch watch item says 'rises or falls' and could add 'or stays near 83%' for completeness.",
+     "The 'meaning' moves describe US rate effects but use the Colombian product 'CDT' in Spanish. The link to Colombian rates is implied, not stated."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "title": "Corficolombiana expects Colombia's inflation to close 2026 at 6.88%, up from the prior year",
+   "url": "https://www.valoraanalitik.com/salario-minimo-fenomeno-de-el-nino-y-lo-que-tuvo-la-culpa-de-la-alta-inflacion-en-colombia-del-2026/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The unknowns use 'wage indexation' / 'indexación' without explaining it. A plainer phrase such as 'prices tied to the minimum wage increase' would help non-finance readers.",
+     "The 'Importers and buyers of goods' actor reason says the peso 'made imported goods cheaper.' The source only says the goods basket partly offset the inflation shock, driven by the 14.5% peso appreciation. This is a reasonable inference but slightly goes beyond the source's wording."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Actor 'BanRep' (impact 'mixed', reason 'complicates its task' / 'complica su tarea') is not supported by the source: the source never mentions BanRep or monetary policy, and the draft itself admits the source describes no decision. Remove this actor or replace it with one the source supports."
+     ],
+     "minor": [
+      "The watch item says DANE's figure is 'due in the first days of January'. The source only says it will be confirmed 'en unos días', so a wording such as 'in early January' or 'in the coming days' would match the source more closely.",
+      "The importers' reason says the stronger peso 'made imported goods cheaper'. The source says the goods basket partly offset the inflation shock because of the 14.5% appreciation, so this is a reasonable paraphrase but slightly more specific than the source.",
+      "The unknown about 'wage indexation' uses a technical term that could be briefly explained, e.g. 'prices adjusted to the minimum wage increase'."
+     ]
+    },
+    "numbers_missing": [
+     "1,78",
+     "1.78"
+    ]
+   },
+   "publishedAt": "2026-12-28T11:31:44.436848+00:00"
+  },
+  {
+   "title": "Ajuste fiscal y reforma tributaria: qué cambia en impuestos para empresas y personas en Colombia en 2027",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ajuste-fiscal-y-reforma-tributaria-que-cambia-en-impuestos-para-empresas-y-personas-en-colombia-en-2027/",
+   "gate": "fail",
+   "errors": [
+    "title exceeds 110 characters",
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-28T11:31:44.436905+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
+   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
+   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 4,
+   "review": 3
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 21052,
+    "out": 7822
+   },
+   "review": {
+    "in": 11855,
+    "out": 3357
+   }
+  },
+  "money": {
+   "run_usd": 0.2349,
+   "today_usd": 0.2349,
+   "allow_today_usd": 2.1559,
+   "run_limit_usd": 1.078,
+   "month_usd": 11.6112,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}
