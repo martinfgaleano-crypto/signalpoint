@@ -1651,6 +1651,8 @@
    "insight_status": {
     "with_analysis": 0,
     "missing": [
+     "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+     "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
      "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
      "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
      "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
@@ -1688,22 +1690,20 @@
      "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
      "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
      "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
-     "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
-     "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
-     "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor"
+     "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r"
     ],
     "removed": []
    },
-   "drafted": 2,
-   "rejected_by_gate": 1,
-   "held_by_review": 1,
-   "published": 1,
+   "drafted": 5,
+   "rejected_by_gate": 2,
+   "held_by_review": 2,
+   "published": 3,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 1,
+   "fixed_then_published": 2,
    "last_run": {
     "calls": {
-     "draft": 4,
-     "review": 3
+     "draft": 6,
+     "review": 4
     },
     "limits": {
      "draft": 30,
@@ -1711,28 +1711,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 1,
+    "fixes": 2,
     "tokens": {
      "draft": {
-      "in": 21052,
-      "out": 7822
+      "in": 33231,
+      "out": 11914
      },
      "review": {
-      "in": 11855,
-      "out": 3357
+      "in": 16998,
+      "out": 5272
      }
     },
     "money": {
-     "run_usd": 0.2349,
-     "today_usd": 0.2349,
+     "run_usd": 0.359,
+     "today_usd": 0.5939,
      "allow_today_usd": 2.1559,
-     "run_limit_usd": 1.078,
-     "month_usd": 11.6112,
+     "run_limit_usd": 2.1559,
+     "month_usd": 11.9702,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 4
+   "short_of_min": 2
   }
  }
 }

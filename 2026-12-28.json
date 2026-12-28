@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-28T11:30:18.458515+00:00",
+ "generatedAt": "2026-12-28T18:00:20.566511+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
   "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "38 (first date: 2026-12-28 11:04:17)",
-  "Portafolio": "10 (first date: 2026-12-27T16:11:51-05:00)",
-  "La República": "60 (first date: Mon, 28 Dec 2026 11:28:42 +0000)",
-  "Bloomberg Línea": "1 (first date: Mon, 28 Dec 2026 08:00:00 +0000)",
-  "Bloomberg Línea (economía)": "5 (first date: Mon, 28 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "3 (first date: Mon, 28 Dec 2026 10:22:25 +0000)",
-  "El Colombiano (negocios)": "12 (first date: Sun, 27 Dec 2026 21:03:06 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-28 17:15:00)",
+  "Portafolio": "10 (first date: 2026-12-28T12:15:11-05:00)",
+  "La República": "60 (first date: Mon, 28 Dec 2026 17:56:50 +0000)",
+  "Bloomberg Línea": "4 (first date: Mon, 28 Dec 2026 15:34:13 +0000)",
+  "Bloomberg Línea (economía)": "6 (first date: Mon, 28 Dec 2026 15:50:36 +0000)",
+  "Semana (economía)": "8 (first date: Mon, 28 Dec 2026 17:50:46 +0000)",
+  "El Colombiano (negocios)": "17 (first date: Mon, 28 Dec 2026 16:03:02 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
-  "US Census Bureau (economic indicators)": "0 (first date: Wed, 23 Dec 2026 10:00:00 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "2 (first date: Mon, 28 Dec 2026 03:51:54 GMT)",
-  "CNBC Finance": "1 (first date: Mon, 28 Dec 2026 02:29:02 GMT)",
-  "NPR Business": "2 (first date: Fri, 25 Dec 2026 19:01:13 -0500)",
-  "NPR Economy": "4 (first date: Mon, 28 Dec 2026 04:50:07 -0500)",
+  "CNBC Finance": "2 (first date: Mon, 28 Dec 2026 17:31:11 GMT)",
+  "NPR Business": "1 (first date: Fri, 25 Dec 2026 19:01:13 -0500)",
+  "NPR Economy": "3 (first date: Mon, 28 Dec 2026 04:50:07 -0500)",
   "PBS NewsHour (economy)": "3 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
-  "CBS MoneyWatch": "1 (first date: Mon, 28 Dec 2026 05:00:01 -0500)",
-  "The Guardian (US business)": "4 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+  "CBS MoneyWatch": "5 (first date: Mon, 28 Dec 2026 11:52:47 -0500)",
+  "The Guardian (US business)": "3 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
  },
  "briefs": [
   {
@@ -262,6 +262,419 @@
      "¿Cómo afectará la indexación de los salarios a los precios de los servicios el próximo año?"
     ]
    }
+  },
+  {
+   "id": "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "title": "S&P 500 hit a record in October, then fell in November; the Fed raised rates twice in 2026",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+   },
+   "summary": "CNBC reviews 2026 on Wall Street. The S&P 500 rose more than 20% from its March lows to a record close of 7,818.93 on Oct. 6, then fell in a November correction before recovering. The Iran war cut shipping through the Strait of Hormuz by nearly 96%, according to a CNBC analysis, and US gasoline rose from $2.98 to $3.98 a gallon by late March. The Fed raised rates in September and December, to a range of 4.00% to 4.25%, because inflation stayed above its 2% target.",
+   "actors": [
+    {
+     "name": "US households and drivers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Gasoline ended the year at $3.35 a gallon, 50 cents above a year earlier, according to AAA, and higher Fed rates make borrowing costlier."
+    },
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "impact": "adverse",
+     "reason": "The stock fell more than 25% in November and was down 24% for the year through Dec. 24."
+    },
+    {
+     "name": "AMD and Micron",
+     "ticker": "AMD",
+     "impact": "favorable",
+     "reason": "Both chipmakers more than doubled in value during the year, according to CNBC."
+    },
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "impact": "adverse",
+     "reason": "Its shares fell more than 38% for the year while it took on heavy debt to build data centers."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether AI-driven productivity gains can support growth without raising inflation",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check US inflation data and Fed statements in 2027."
+    },
+    {
+     "text": "What the Fed decides at its next meetings after two rate increases",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Fed's benchmark rate range with the current 4.00% to 4.25%."
+    },
+    {
+     "text": "Shipping traffic through the Strait of Hormuz and US gasoline prices",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check AAA gasoline prices against the $3.35 a gallon of Dec. 24."
+    }
+   ],
+   "unknowns": [
+    "How long the disruption in the Strait of Hormuz will last",
+    "Whether Nvidia's leadership uncertainty will be resolved",
+    "Whether the AI spending planned by large tech companies will pay off"
+   ],
+   "tags": [
+    "S&P 500",
+    "Fed",
+    "Nvidia",
+    "oil",
+    "Iran war",
+    "bitcoin"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its benchmark rate, bank loans and cards tend to get more expensive.",
+      "why_es": "Cuando la Fed sube su tasa de referencia, los préstamos y las tarjetas suelen encarecerse."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay on savings and CDs.",
+      "why_es": "Una tasa más alta de la Fed suele subir lo que pagan los bancos por el ahorro."
+     },
+     {
+      "en": "Gas prices",
+      "es": "Precio de la gasolina",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Less oil moving through a key shipping route tends to push fuel prices up.",
+      "why_es": "Menos petróleo por una ruta clave de transporte suele subir el precio de los combustibles."
+     }
+    ]
+   },
+   "es": {
+    "title": "El S&P 500 marcó un récord en octubre y cayó en noviembre; la Fed subió tasas dos veces en 2026",
+    "summary": "CNBC repasa el año 2026 en Wall Street. El S&P 500 subió más de 20 % desde sus mínimos de marzo hasta un cierre récord de 7.818,93 el 6 de octubre, y luego cayó en una corrección en noviembre antes de recuperarse. La guerra con Irán redujo casi 96 % el tráfico de barcos por el estrecho de Ormuz, según un análisis de CNBC, y la gasolina en EE. UU. pasó de US$2,98 a US$3,98 por galón a fines de marzo. La Fed subió tasas en septiembre y diciembre, a un rango de 4,00 % a 4,25 %, porque la inflación siguió por encima de su meta de 2 %.",
+    "actors": [
+     {
+      "name": "Hogares y conductores en EE. UU.",
+      "reason": "La gasolina cerró el año en US$3,35 por galón, 50 centavos más que un año antes según AAA, y las tasas más altas de la Fed encarecen los créditos."
+     },
+     {
+      "name": "Nvidia",
+      "reason": "La acción cayó más de 25 % en noviembre y acumulaba una baja de 24 % en el año hasta el 24 de diciembre."
+     },
+     {
+      "name": "AMD y Micron",
+      "reason": "Ambas fabricantes de chips duplicaron con creces su valor en el año, según CNBC."
+     },
+     {
+      "name": "Oracle",
+      "reason": "Sus acciones cayeron más de 38 % en el año mientras se endeudaba mucho para construir centros de datos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las mejoras de productividad por la inteligencia artificial sostienen el crecimiento sin subir la inflación",
+      "note": "Revisar los datos de inflación de EE. UU. y los comunicados de la Fed en 2027."
+     },
+     {
+      "text": "Qué decidirá la Fed en sus próximas reuniones tras dos alzas de tasas",
+      "note": "Comparar el rango de la tasa de la Fed con el actual de 4,00 % a 4,25 %."
+     },
+     {
+      "text": "El tráfico de barcos por el estrecho de Ormuz y el precio de la gasolina en EE. UU.",
+      "note": "Comparar los precios de AAA con los US$3,35 por galón del 24 de diciembre."
+     }
+    ],
+    "unknowns": [
+     "Cuánto durará la interrupción en el estrecho de Ormuz",
+     "Si se resolverá la incertidumbre sobre el liderazgo de Nvidia",
+     "Si el gasto en inteligencia artificial de las grandes tecnológicas dará resultados"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-colombian-dollar-rises-20-pesos-to-3-406-62-peso",
+   "title": "Colombian dollar rises 20 pesos to 3,406.62 pesos as US strikes Cuba and Fed hike bets grow",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-28-de-diciembre-4554974"
+   },
+   "summary": "The dollar traded at 3,406.62 pesos on Monday, 20.02 pesos above the official rate of the day (TRM), which was 3,386.60 pesos. It reached a high of 3,415 pesos and a low of 3,392 pesos. According to Reuters, the dollar also gets support from expectations of a Fed rate hike. CME Group's FedWatch tool shows traders see an 85% chance of a quarter-point increase at the January meeting. Brent oil traded at US$90.87 a barrel and WTI at US$81.10, after a brief jump when President Trump said the US had attacked military sites in Cuba. Analysts quoted by Reuters said the attack is unlikely to affect oil supply, since Cuba is a net importer.",
+   "actors": [
+    {
+     "name": "Colombian importers and households paying in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar raises the peso cost of goods and debts paid in dollars."
+    },
+    {
+     "name": "Colombian exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Brent near US$90.87 helps revenue, but analysts see the Cuba attack adding risk without cutting supply."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its January meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement and the FedWatch probabilities beforehand."
+    },
+    {
+     "text": "Where will the dollar close in pesos in the next sessions?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the daily TRM published for each day with 3,386.60 pesos."
+    },
+    {
+     "text": "How will oil prices move after the Cuba strikes and Middle East attacks?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow Brent and WTI quotes."
+    }
+   ],
+   "unknowns": [
+    "How long will the dollar's rise last?",
+    "Will the Cuba strikes escalate?",
+    "Will the Fed really raise rates in January?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "oil",
+    "Fed",
+    "Cuba",
+    "TRM"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A higher dollar hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Un dólar más alto perjudica a quien paga en dólares y favorece a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the dollar rises, imports tend to cost more in pesos.",
+      "why_es": "Cuando el dólar sube, los productos importados suelen costar más en pesos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia subió $20 a $3.406,62 por ataques de EE. UU. a Cuba y apuestas de alza de la Fed",
+    "summary": "El dólar se cotizó el lunes en $3.406,62, es decir $20,02 por encima de la TRM del día, que fue $3.386,60. Tocó un máximo de $3.415 y un mínimo de $3.392. Según Reuters, la divisa también recibe apoyo de las expectativas de que la Fed suba las tasas. La herramienta FedWatch de CME Group indica que los operadores ven una probabilidad de 85 % de un alza de un cuarto de punto en la reunión de enero. El Brent se negociaba a US$90,87 el barril y el WTI a US$81,10, tras un breve salto luego de que Trump dijo que EE. UU. atacó sitios militares en Cuba. Analistas citados por Reuters dijeron que es poco probable que el ataque afecte el suministro, porque Cuba es importador neto.",
+    "actors": [
+     {
+      "name": "Importadores y hogares colombianos que pagan en dólares",
+      "reason": "Un dólar más alto encarece en pesos los bienes y deudas pagados en dólares."
+     },
+     {
+      "name": "Exportadores y personas que reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "El Brent cerca de US$90,87 ayuda a los ingresos, pero los analistas ven más riesgo por el ataque a Cuba sin recorte de suministro."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su reunión de enero?",
+      "note": "Revisar el anuncio de la Fed y las probabilidades de FedWatch antes."
+     },
+     {
+      "text": "¿Dónde cerrará el dólar en pesos en las próximas sesiones?",
+      "note": "Comparar la TRM diaria con $3.386,60."
+     },
+     {
+      "text": "¿Cómo se moverá el petróleo tras los ataques a Cuba y en el Oriente Medio?",
+      "note": "Seguir las cotizaciones del Brent y el WTI."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto durará el alza del dólar?",
+     "¿Se agravarán los ataques a Cuba?",
+     "¿La Fed sí subirá las tasas en enero?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "title": "BanRep raised its rate to 12.50% and cited the 10.10% minimum wage increase",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/aumento-del-salario-minimo-en-colombia-prolongara-las-tasas-de-interes-altas-del-banrep/"
+   },
+   "summary": "According to the BanRep board statement, part of its surprise rate increase came from a minimum wage rise larger than expected. The board raised its policy rate to 12.50%, an adjustment of 25 basis points (a quarter of a percentage point). The 10.10% increase in the 2027 minimum wage is above expected inflation and productivity growth, and the board says it makes it harder to bring inflation down to the 3% target. The bank also pointed to growth of 0.5% in the third quarter and to tougher international financial conditions.",
+   "actors": [
+    {
+     "name": "Borrowers with loans and cards",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A policy rate that stays high for longer tends to keep loan and card rates high."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "High policy rates tend to keep what deposits and CDTs pay higher."
+    },
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They get a 10.10% raise, but the board warns it could add pressure on inflation in 2027."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must bring inflation toward 3% while growth is slowing."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its next meeting on the policy rate?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next BanRep board statement."
+    },
+    {
+     "text": "Where will inflation be in December 2027, compared with the bank's expectation of below 5%?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's CPI figure with the bank's expectation."
+    },
+    {
+     "text": "How will annual growth in the fourth quarter compare with 0.5% in the third?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE GDP release."
+    }
+   ],
+   "unknowns": [
+    "How long will the policy rate stay at 12.50%?",
+    "How much of the wage increase will pass into prices?",
+    "Will growth rebound as the technical team estimates?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "minimum wage",
+    "inflation",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans and cards.",
+      "why_es": "Cuando el banco central sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher policy rate tends to raise what banks pay on deposits.",
+      "why_es": "Una tasa de política más alta suele subir lo que los bancos pagan por los depósitos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "BanRep subió su tasa a 12,50 % y citó el alza de 10,10 % del salario mínimo",
+    "summary": "Según el comunicado de la Junta del BanRep, parte de su sorpresivo aumento de tasas se debió a un alza del salario mínimo mayor a la esperada. La Junta subió la tasa de política a 12,50 %, un ajuste de 25 puntos básicos (un cuarto de punto porcentual). El aumento de 10,10 % del salario mínimo de 2027 supera la inflación esperada y el avance de la productividad, y la Junta dice que dificulta llevar la inflación a la meta de 3 %. El banco también señaló que el crecimiento fue de 0,5 % en el tercer trimestre y que las condiciones financieras internacionales empeoraron.",
+    "actors": [
+     {
+      "name": "Personas con créditos y tarjetas",
+      "reason": "Una tasa de política que sigue alta por más tiempo suele mantener caras las tasas de créditos y tarjetas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Las tasas de política altas suelen mantener más alto lo que pagan depósitos y CDT."
+     },
+     {
+      "name": "Quienes ganan el salario mínimo",
+      "reason": "Reciben un aumento de 10,10 %, pero la Junta advierte que podría presionar la inflación en 2027."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Debe llevar la inflación hacia 3 % mientras el crecimiento se desacelera."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá BanRep sobre la tasa de política en su próxima reunión?",
+      "note": "Revisar el próximo comunicado de la Junta del BanRep."
+     },
+     {
+      "text": "¿Dónde estará la inflación en diciembre de 2027, frente a la expectativa del banco de menos de 5 %?",
+      "note": "Comparar el dato del IPC del DANE con la expectativa del banco."
+     },
+     {
+      "text": "¿Cómo será el crecimiento anual del cuarto trimestre frente al 0,5 % del tercero?",
+      "note": "Revisar el reporte del PIB del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto tiempo seguirá la tasa de política en 12,50 %?",
+     "¿Qué parte del aumento salarial pasará a los precios?",
+     "¿Repuntará el crecimiento como estima el equipo técnico?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -272,26 +685,33 @@
     "title exceeds 110 characters",
     "event is outside freshness window"
    ]
+  },
+  {
+   "title": "Sin petróleo, sin crédito y bajo presión militar: así es el embargo de EE. UU. que tiene a Cuba contra las cuerdas",
+   "url": "https://www.elcolombiano.com/negocios/embargo-economico-cuba-eeuu-petroleo-sanciones-ataque-HK45298384",
+   "errors": [
+    "title exceeds 110 characters"
+   ]
   }
  ],
  "candidates": {
-  "from_feeds": 149,
-  "after_filter": 31,
+  "from_feeds": 180,
+  "after_filter": 44,
   "sample": [
-   "El oro cotiza bajo presión por alza del dólar y expectativas de subidas de tasas FED",
-   "Salario mínimo, fenómeno de El Niño y lo que tuvo la culpa de la alta inflación en Colombi",
-   "Ajuste fiscal y reforma tributaria: qué cambia en impuestos para empresas y personas en Co",
+   "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "El dólar se cotiza al alza mientras los mercados están atentos a los ataques en Cuba",
+   "Sin petróleo, sin crédito y bajo presión militar: así es el embargo de EE. UU. que tiene a",
+   "Aumento del salario mínimo en Colombia prolongará las tasas de interés altas del BanRep",
    "A look at the U.S. economy in 2026",
    "Producer Price Index: November 2026 (BLS data)",
-   "Japan’s megabanks are betting billions on India’s credit boom",
-   "Dólar en América Latina: dónde caería en 2027 y qué monedas preocupan a Wall Street",
-   "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just un"
+   "Stock market sinks after U.S. airstrikes against Cuba",
+   "Dólar en América Latina: dónde caería en 2027 y qué monedas preocupan a Wall Street"
   ],
   "dropped": {
    "seen": 8,
-   "skip": 4,
-   "no_topic": 102,
-   "duplicate": 0
+   "skip": 6,
+   "no_topic": 119,
+   "duplicate": 1
   },
   "raw_sample": [
    [
@@ -312,26 +732,34 @@
    [
     "B",
     0,
-    "Relevante | Cuba califica el ataque del gobierno Trump como injustific"
+    "Trump dice que destruyó capacidades militares de Cuba y amenaza con má"
    ],
    [
     "B",
-    3,
-    "Salario mínimo, fenómeno de El Niño y lo que tuvo la culpa de la alta "
+    0,
+    "Fabricato aprueba suspender su proceso de reorganización empresarial"
    ],
    [
     "B",
-    1,
-    "Ahora | Trump entrega detalles del ataque a Cuba de este 28 de diciemb"
+    0,
+    "Bogotá habilita una nueva oportunidad para conseguir cupo en colegios "
    ]
   ]
  },
  "this_run": [
-  "La República | El oro cotiza bajo presión por alza del dólar y expectativas de subidas de tasas FED",
-  "Valora Analitik | Salario mínimo, fenómeno de El Niño y lo que tuvo la culpa de la alta inflación en Colombi",
-  "Bloomberg Línea (economía) | Ajuste fiscal y reforma tributaria: qué cambia en impuestos para empresas y personas en Co"
+  "CNBC Finance | From AI bets to oil shocks: Turbulent 2026 in six charts",
+  "La República | El dólar se cotiza al alza mientras los mercados están atentos a los ataques en Cuba",
+  "El Colombiano (negocios) | Sin petróleo, sin crédito y bajo presión militar: así es el embargo de EE. UU. que tiene a",
+  "Valora Analitik | Aumento del salario mínimo en Colombia prolongará las tasas de interés altas del BanRep"
  ],
- "duplicates_skipped": [],
+ "duplicates_skipped": [
+  {
+   "title": "Dólar en Colombia abre al alza y supera la barrera de los $3.400 tras ataque de EE. UU. a Cuba y menor liquidez",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-supera-barrera-3-400-tras-ataque-ee-uu-a-cuba-menor-liquidez/",
+   "duplicate_of": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "why": "same distinctive figure"
+  }
+ ],
  "audit": [
   {
    "id": "2026-12-28-gold-fell-1-1-to-us-3-601-24-an-ounce-as-the-dol",
@@ -403,6 +831,103 @@
     "event is outside freshness window"
    ],
    "decision": "reject"
+  },
+  {
+   "id": "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "title": "S&P 500 hit a record in October, then fell in November; the Fed raised rates twice in 2026",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The households actor says gasoline 'ended the year' ('cerró el año') at $3.35. The source gives that price for Christmas Eve (Dec. 24), as the watch note correctly says; it should say 'by Dec. 24'.",
+     "The summary gives the nearly 96% drop in Strait of Hormuz traffic without its period. The source measures it from the start of the war to Dec. 20.",
+     "The summary uses 'correction' ('corrección') without explaining it. The word 'fell' carries the meaning, but a short gloss would help a reader with no finance training.",
+     "The 'AMD and Micron' actor lists only the AMD ticker; Micron (MU) is missing.",
+     "The Spanish CD move uses 'CDT', a Colombian product, while the English and the reasoning refer to US bank deposits. Its why_es also leaves out the CD mention found in why_en.",
+     "Bitcoin is tagged but not mentioned anywhere in the brief's text."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-28T18:02:37.454664+00:00"
+  },
+  {
+   "id": "2026-12-28-colombian-dollar-rises-20-pesos-to-3-406-62-peso",
+   "title": "Colombian dollar rises 20 pesos to 3,406.62 pesos as US strikes Cuba and Fed hike bets grow",
+   "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-28-de-diciembre-4554974",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The title in both languages says the dollar rose 'as US strikes Cuba' / 'por ataques de EE. UU. a Cuba'. The source never says the peso-dollar rise was caused by the Cuba strikes. It only says markets were watching the strikes, alongside worries about US limits on chip exports to China.",
+     "The title says 'Fed hike bets grow' / 'apuestas de alza de la Fed'. The source does not say these expectations grew. It only says, citing Reuters, that the dollar kept getting support from expectations of tighter Fed policy, with an 85% FedWatch probability. Neither growth nor a causal link to the peso move is supported.",
+     "The oil producers' 'mixed' impact is not supported by the source. The source never discusses an effect on producers' revenue; 'Brent near US$90.87 helps revenue' is the draft's own inference.",
+     "The summary omits the chip-export concern, which the source names as one of the reasons for market worry. This makes the attribution of the move to Cuba and the Fed misleading."
+    ],
+    "minor": [
+     "'Fed', 'Brent' and 'WTI' are not briefly explained (e.g. 'the US central bank (Fed)', 'two benchmark oil prices'); a short gloss would help readers with no finance training.",
+     "The Reuters line about Fed expectations refers to the global dollar; the summary could make clear it is not specifically about the peso."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "Sin petróleo, sin crédito y bajo presión militar: así es el embargo de EE. UU. que tiene a Cuba contra las cuerdas",
+   "url": "https://www.elcolombiano.com/negocios/embargo-economico-cuba-eeuu-petroleo-sanciones-ataque-HK45298384",
+   "gate": "fail",
+   "errors": [
+    "title exceeds 110 characters"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "title": "BanRep raised its rate to 12.50% and cited the 10.10% minimum wage increase",
+   "url": "https://www.valoraanalitik.com/aumento-del-salario-minimo-en-colombia-prolongara-las-tasas-de-interes-altas-del-banrep/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The summary says 'growth of 0.5% in the third quarter' without 'annual' ('crecimiento anual' in the source); the watch item gets this right, so the summary could add it too.",
+     "The summary says 'part of its surprise rate increase'; the source says 'buena parte' (a large part).",
+     "The BanRep actor's reason says growth 'is slowing', but the source says it slowed in Q3 and the technical team expects a rebound in Q4; 'slowed in the third quarter' would be more precise.",
+     "The source supports 12.50% only through a linked related headline, not the article body. This is acceptable, but worth noting."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Watch item 'How much will growth recover in the fourth quarter?' / '¿Cuánto se recuperará el crecimiento en el cuarto trimestre?' assumes a recovery. It leaves out the possibility that growth stays flat or slows further. The source only reports the technical team's estimate of a rebound; it is not a fact.",
+      "Watch item 'Will inflation fall below 5% by December, as the bank expects?' / '¿Bajará la inflación de 5 % en diciembre...?' gives no year. The source links the below-5% expectation to inflation for 2027, so this means December 2027. Because the brief is dated 2026-12-28, a reader would likely take 'December' to mean the current month."
+     ],
+     "minor": [
+      "The source says annual growth slowed to 0.5% in the third quarter. The summary says 'weaker growth of 0.5% in the third quarter' without 'annual', which a reader could take as quarter-on-quarter growth. Adding 'annual' would be clearer.",
+      "The title says '0.25 points'. 'Percentage points', as used in the summary, would be clearer."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "publishedAt": "2026-12-28T18:02:37.465336+00:00"
   }
  ],
  "lifecycle": {
@@ -411,10 +936,12 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-28T11:31:44.436905+00:00",
+  "checkedAt": "2026-12-28T18:02:37.465363+00:00",
   "stories": 40,
   "with_analysis": 0,
   "missing": [
+   "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
    "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
    "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
    "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
@@ -452,9 +979,7 @@
    "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
    "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
    "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
-   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
-   "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
-   "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor"
+   "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r"
   ],
   "removed": [],
   "supabase_checked": false
@@ -462,8 +987,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 4,
-   "review": 3
+   "draft": 6,
+   "review": 4
   },
   "limits": {
    "draft": 30,
@@ -471,23 +996,23 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 1,
+  "fixes": 2,
   "tokens": {
    "draft": {
-    "in": 21052,
-    "out": 7822
+    "in": 33231,
+    "out": 11914
    },
    "review": {
-    "in": 11855,
-    "out": 3357
+    "in": 16998,
+    "out": 5272
    }
   },
   "money": {
-   "run_usd": 0.2349,
-   "today_usd": 0.2349,
+   "run_usd": 0.359,
+   "today_usd": 0.5939,
    "allow_today_usd": 2.1559,
-   "run_limit_usd": 1.078,
-   "month_usd": 11.6112,
+   "run_limit_usd": 2.1559,
+   "month_usd": 11.9702,
    "month_cap_usd": 20.0
   },
   "hit": []

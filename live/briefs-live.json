@@ -1,6 +1,293 @@
 {
  "briefs": [
   {
+   "id": "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "title": "BanRep raised its rate to 12.50% and cited the 10.10% minimum wage increase",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/aumento-del-salario-minimo-en-colombia-prolongara-las-tasas-de-interes-altas-del-banrep/"
+   },
+   "summary": "According to the BanRep board statement, part of its surprise rate increase came from a minimum wage rise larger than expected. The board raised its policy rate to 12.50%, an adjustment of 25 basis points (a quarter of a percentage point). The 10.10% increase in the 2027 minimum wage is above expected inflation and productivity growth, and the board says it makes it harder to bring inflation down to the 3% target. The bank also pointed to growth of 0.5% in the third quarter and to tougher international financial conditions.",
+   "actors": [
+    {
+     "name": "Borrowers with loans and cards",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A policy rate that stays high for longer tends to keep loan and card rates high."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "High policy rates tend to keep what deposits and CDTs pay higher."
+    },
+    {
+     "name": "Minimum wage earners",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They get a 10.10% raise, but the board warns it could add pressure on inflation in 2027."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It must bring inflation toward 3% while growth is slowing."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its next meeting on the policy rate?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next BanRep board statement."
+    },
+    {
+     "text": "Where will inflation be in December 2027, compared with the bank's expectation of below 5%?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's CPI figure with the bank's expectation."
+    },
+    {
+     "text": "How will annual growth in the fourth quarter compare with 0.5% in the third?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE GDP release."
+    }
+   ],
+   "unknowns": [
+    "How long will the policy rate stay at 12.50%?",
+    "How much of the wage increase will pass into prices?",
+    "Will growth rebound as the technical team estimates?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "minimum wage",
+    "inflation",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, banks tend to charge more for loans and cards.",
+      "why_es": "Cuando el banco central sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher policy rate tends to raise what banks pay on deposits.",
+      "why_es": "Una tasa de política más alta suele subir lo que los bancos pagan por los depósitos."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "BanRep subió su tasa a 12,50 % y citó el alza de 10,10 % del salario mínimo",
+    "summary": "Según el comunicado de la Junta del BanRep, parte de su sorpresivo aumento de tasas se debió a un alza del salario mínimo mayor a la esperada. La Junta subió la tasa de política a 12,50 %, un ajuste de 25 puntos básicos (un cuarto de punto porcentual). El aumento de 10,10 % del salario mínimo de 2027 supera la inflación esperada y el avance de la productividad, y la Junta dice que dificulta llevar la inflación a la meta de 3 %. El banco también señaló que el crecimiento fue de 0,5 % en el tercer trimestre y que las condiciones financieras internacionales empeoraron.",
+    "actors": [
+     {
+      "name": "Personas con créditos y tarjetas",
+      "reason": "Una tasa de política que sigue alta por más tiempo suele mantener caras las tasas de créditos y tarjetas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Las tasas de política altas suelen mantener más alto lo que pagan depósitos y CDT."
+     },
+     {
+      "name": "Quienes ganan el salario mínimo",
+      "reason": "Reciben un aumento de 10,10 %, pero la Junta advierte que podría presionar la inflación en 2027."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Debe llevar la inflación hacia 3 % mientras el crecimiento se desacelera."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá BanRep sobre la tasa de política en su próxima reunión?",
+      "note": "Revisar el próximo comunicado de la Junta del BanRep."
+     },
+     {
+      "text": "¿Dónde estará la inflación en diciembre de 2027, frente a la expectativa del banco de menos de 5 %?",
+      "note": "Comparar el dato del IPC del DANE con la expectativa del banco."
+     },
+     {
+      "text": "¿Cómo será el crecimiento anual del cuarto trimestre frente al 0,5 % del tercero?",
+      "note": "Revisar el reporte del PIB del DANE."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto tiempo seguirá la tasa de política en 12,50 %?",
+     "¿Qué parte del aumento salarial pasará a los precios?",
+     "¿Repuntará el crecimiento como estima el equipo técnico?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "title": "S&P 500 hit a record in October, then fell in November; the Fed raised rates twice in 2026",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+   },
+   "summary": "CNBC reviews 2026 on Wall Street. The S&P 500 rose more than 20% from its March lows to a record close of 7,818.93 on Oct. 6, then fell in a November correction before recovering. The Iran war cut shipping through the Strait of Hormuz by nearly 96%, according to a CNBC analysis, and US gasoline rose from $2.98 to $3.98 a gallon by late March. The Fed raised rates in September and December, to a range of 4.00% to 4.25%, because inflation stayed above its 2% target.",
+   "actors": [
+    {
+     "name": "US households and drivers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Gasoline ended the year at $3.35 a gallon, 50 cents above a year earlier, according to AAA, and higher Fed rates make borrowing costlier."
+    },
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "impact": "adverse",
+     "reason": "The stock fell more than 25% in November and was down 24% for the year through Dec. 24."
+    },
+    {
+     "name": "AMD and Micron",
+     "ticker": "AMD",
+     "impact": "favorable",
+     "reason": "Both chipmakers more than doubled in value during the year, according to CNBC."
+    },
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "impact": "adverse",
+     "reason": "Its shares fell more than 38% for the year while it took on heavy debt to build data centers."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether AI-driven productivity gains can support growth without raising inflation",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check US inflation data and Fed statements in 2027."
+    },
+    {
+     "text": "What the Fed decides at its next meetings after two rate increases",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Fed's benchmark rate range with the current 4.00% to 4.25%."
+    },
+    {
+     "text": "Shipping traffic through the Strait of Hormuz and US gasoline prices",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check AAA gasoline prices against the $3.35 a gallon of Dec. 24."
+    }
+   ],
+   "unknowns": [
+    "How long the disruption in the Strait of Hormuz will last",
+    "Whether Nvidia's leadership uncertainty will be resolved",
+    "Whether the AI spending planned by large tech companies will pay off"
+   ],
+   "tags": [
+    "S&P 500",
+    "Fed",
+    "Nvidia",
+    "oil",
+    "Iran war",
+    "bitcoin"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its benchmark rate, bank loans and cards tend to get more expensive.",
+      "why_es": "Cuando la Fed sube su tasa de referencia, los préstamos y las tarjetas suelen encarecerse."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay on savings and CDs.",
+      "why_es": "Una tasa más alta de la Fed suele subir lo que pagan los bancos por el ahorro."
+     },
+     {
+      "en": "Gas prices",
+      "es": "Precio de la gasolina",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Less oil moving through a key shipping route tends to push fuel prices up.",
+      "why_es": "Menos petróleo por una ruta clave de transporte suele subir el precio de los combustibles."
+     }
+    ]
+   },
+   "es": {
+    "title": "El S&P 500 marcó un récord en octubre y cayó en noviembre; la Fed subió tasas dos veces en 2026",
+    "summary": "CNBC repasa el año 2026 en Wall Street. El S&P 500 subió más de 20 % desde sus mínimos de marzo hasta un cierre récord de 7.818,93 el 6 de octubre, y luego cayó en una corrección en noviembre antes de recuperarse. La guerra con Irán redujo casi 96 % el tráfico de barcos por el estrecho de Ormuz, según un análisis de CNBC, y la gasolina en EE. UU. pasó de US$2,98 a US$3,98 por galón a fines de marzo. La Fed subió tasas en septiembre y diciembre, a un rango de 4,00 % a 4,25 %, porque la inflación siguió por encima de su meta de 2 %.",
+    "actors": [
+     {
+      "name": "Hogares y conductores en EE. UU.",
+      "reason": "La gasolina cerró el año en US$3,35 por galón, 50 centavos más que un año antes según AAA, y las tasas más altas de la Fed encarecen los créditos."
+     },
+     {
+      "name": "Nvidia",
+      "reason": "La acción cayó más de 25 % en noviembre y acumulaba una baja de 24 % en el año hasta el 24 de diciembre."
+     },
+     {
+      "name": "AMD y Micron",
+      "reason": "Ambas fabricantes de chips duplicaron con creces su valor en el año, según CNBC."
+     },
+     {
+      "name": "Oracle",
+      "reason": "Sus acciones cayeron más de 38 % en el año mientras se endeudaba mucho para construir centros de datos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si las mejoras de productividad por la inteligencia artificial sostienen el crecimiento sin subir la inflación",
+      "note": "Revisar los datos de inflación de EE. UU. y los comunicados de la Fed en 2027."
+     },
+     {
+      "text": "Qué decidirá la Fed en sus próximas reuniones tras dos alzas de tasas",
+      "note": "Comparar el rango de la tasa de la Fed con el actual de 4,00 % a 4,25 %."
+     },
+     {
+      "text": "El tráfico de barcos por el estrecho de Ormuz y el precio de la gasolina en EE. UU.",
+      "note": "Comparar los precios de AAA con los US$3,35 por galón del 24 de diciembre."
+     }
+    ],
+    "unknowns": [
+     "Cuánto durará la interrupción en el estrecho de Ormuz",
+     "Si se resolverá la incertidumbre sobre el liderazgo de Nvidia",
+     "Si el gasto en inteligencia artificial de las grandes tecnológicas dará resultados"
+    ]
+   }
+  },
+  {
    "id": "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
    "title": "Corficolombiana expects Colombia's inflation to close 2026 at 6.88%, up from the prior year",
    "category": "Macro data",
@@ -4946,245 +5233,9 @@
      "¿Subirá la Fed las tasas tantas veces como proyecta?"
     ]
    }
-  },
-  {
-   "id": "2026-12-14-pensioners-in-private-funds-ask-labor-ministry-t",
-   "title": "Pensioners in private funds ask Labor Ministry to weigh minimum wage hike's effect on their pensions",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-14",
-   "evidence": "B",
-   "source": {
-    "name": "Semana",
-    "url": "https://www.semana.com/economia/macroeconomia/articulo/sin-voz-en-mesa-de-negociacion-del-salario-minimo-2027-pensionados-de-fondos-privados-envian-carta-directa-a-mintrabajo/202607/"
-   },
-   "summary": "Apenpri, an association of pensioners from private pension funds, sent a letter to Labor Minister Natalia López. They have no seat at the three-party table that is negotiating the 2027 minimum wage. Óscar Vásquez of Apenpri says any raise above 7 % would hit them right away, because their pensions only rise with the CPI, Colombia's consumer price index. He also says some pensions have dropped by as much as 30 % to 40 %. They ask that the effect on their pensions be recorded in the commission's minutes or in the decree.",
-   "actors": [
-    {
-     "name": "Pensioners in programmed withdrawal at private funds",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Their pensions rise only with the CPI, so a minimum wage raise above inflation raises their costs faster than their income, according to Apenpri."
-    },
-    {
-     "name": "Labor Ministry",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It mediates the negotiation and has received the request, but the source gives no response."
-    },
-    {
-     "name": "Workers earning the minimum wage",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "A larger raise lifts their pay directly, the source implies."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will the minimum wage decree or commission minutes say about pensioners in programmed withdrawal?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the decree text and the commission minutes once the 2027 raise is set."
-    },
-    {
-     "text": "What raise will be set for the 2027 minimum wage?",
-     "due": "2026-12-15",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Labor Ministry announcement; the source mentions December 15 as the reference date."
-    }
-   ],
-   "unknowns": [
-    "Has the Labor Ministry answered the letter?",
-    "What raise will the minimum wage get for 2027?",
-    "How many pensioners are affected?"
-   ],
-   "tags": [
-    "minimum wage",
-    "pensions",
-    "Apenpri",
-    "Labor Ministry",
-    "Colombia"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Pay of minimum wage earners",
-      "es": "Pago de quienes ganan el mínimo",
-      "dir": 1,
-      "good": 1,
-      "why_en": "A higher minimum wage tends to raise pay for those who keep earning it.",
-      "why_es": "Un salario mínimo más alto suele subir el pago de quienes siguen ganándolo."
-     },
-     {
-      "en": "What CPI-tied pensions buy",
-      "es": "Lo que alcanzan a comprar las pensiones atadas al IPC",
-      "dir": -1,
-      "good": -1,
-      "why_en": "If the minimum wage rises faster than inflation, pensions that only follow the CPI tend to lose ground against costs tied to the minimum wage.",
-      "why_es": "Si el salario mínimo sube más que la inflación, las pensiones que solo siguen el IPC suelen quedar rezagadas frente a costos ligados al mínimo."
-     }
-    ]
-   },
-   "es": {
-    "title": "Pensionados de fondos privados piden a MinTrabajo tener en cuenta el efecto del alza del salario mínimo en sus mesadas",
-    "summary": "Apenpri, asociación de pensionados de fondos privados, envió una carta a la ministra de Trabajo, Natalia López. No tienen voz en la mesa tripartita que negocia el salario mínimo de 2027. Óscar Vásquez, de Apenpri, dice que cualquier aumento por encima de 7 % los afectaría de inmediato, pues sus mesadas solo suben con el IPC, el índice de precios al consumidor. Afirma que algunas mesadas han bajado hasta 30 % o 40 %. Piden que el efecto quede en el acta de la comisión o en el decreto.",
-    "actors": [
-     {
-      "name": "Pensionados en retiro programado de fondos privados",
-      "reason": "Según Apenpri, sus mesadas solo suben con el IPC, así que un aumento del mínimo por encima de la inflación eleva sus costos más rápido que sus ingresos."
-     },
-     {
-      "name": "Ministerio de Trabajo",
-      "reason": "Media en la negociación y recibió la solicitud, pero la fuente no trae respuesta."
-     },
-     {
-      "name": "Trabajadores que ganan el salario mínimo",
-      "reason": "Un aumento mayor sube directamente su pago, según se desprende de la fuente."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué dirán el decreto del salario mínimo o el acta de la comisión sobre los pensionados en retiro programado?",
-      "note": "Revisar el texto del decreto y las actas cuando se fije el aumento de 2027."
-     },
-     {
-      "text": "¿Qué aumento se fijará para el salario mínimo de 2027?",
-      "note": "Revisar el anuncio del Ministerio de Trabajo; la fuente menciona el 15 de diciembre como fecha de referencia."
-     }
-    ],
-    "unknowns": [
-     "¿El Ministerio de Trabajo respondió la carta?",
-     "¿Cuánto subirá el salario mínimo en 2027?",
-     "¿Cuántos pensionados están afectados?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-14-st-louis-fed-president-musalem-expects-a-few-mor",
-   "title": "St. Louis Fed president Musalem expects a few more interest rate increases to bring inflation down",
-   "category": "Central banks",
-   "region": "US / Global",
-   "eventDate": "2026-12-14",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC Finance",
-    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
-   },
-   "summary": "Alberto Musalem, president of the St. Louis Fed, said on CNBC that he expects a few more rate increases through the spring. He did not say how many. Less than a week earlier, the Fed raised its key rate by a quarter of a percentage point, the second increase since September. CPI inflation was 3.7% in November, or 2.9% without food and energy, and Fed officials projected at least two more increases in 2027 and inflation back at 2% only in 2029.",
-   "actors": [
-    {
-     "name": "Borrowers in the US",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "More rate increases tend to make loans and credit cards more expensive."
-    },
-    {
-     "name": "Savers in the US",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Higher rates tend to raise what savings accounts and deposits pay."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "It has missed its 2% inflation target for more than 5½ years and faces criticism from President Trump, who said it is «KILLING THE MARKET»."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will the Fed decide at its next meeting on interest rates?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's next policy statement and the officials' new projections."
-    },
-    {
-     "text": "Will US inflation readings move toward the Fed's 2% target?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next monthly CPI reports with the 3.7% reading for November."
-    }
-   ],
-   "unknowns": [
-    "How many more rate increases Musalem thinks are needed.",
-    "Whether inflation falls as fast as Fed officials project.",
-    "How the economy will respond to higher rates."
-   ],
-   "tags": [
-    "Fed",
-    "Musalem",
-    "interest rates",
-    "inflation",
-    "CPI"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When the Fed raises its key rate, banks tend to charge more on loans and cards.",
-      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
-     },
-     {
-      "en": "What a savings account or CDT pays",
-      "es": "Lo que paga una cuenta de ahorros o un CDT",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Higher central-bank rates tend to lift what banks pay savers.",
-      "why_es": "Tasas más altas del banco central suelen subir lo que los bancos pagan a quienes ahorran."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Higher rates tend to cool spending, which slows price increases.",
-      "why_es": "Tasas más altas suelen enfriar el gasto, lo que frena el alza de precios."
-     }
-    ]
-   },
-   "es": {
-    "title": "Musalem, de la Fed de San Luis, espera unas cuantas alzas más de tasas para bajar la inflación",
-    "summary": "Alberto Musalem, presidente de la Fed de San Luis, dijo en CNBC que espera unas cuantas alzas más de tasas hasta la primavera. No dijo cuántas. Menos de una semana antes, la Fed subió su tasa clave en un cuarto de punto porcentual, la segunda alza desde septiembre. El IPC de noviembre fue 3,7 %, o 2,9 % sin alimentos ni energía. Los funcionarios de la Fed proyectaron al menos dos alzas más en 2027 y una inflación de 2 % solo en 2029.",
-    "actors": [
-     {
-      "name": "Deudores en EE. UU.",
-      "reason": "Más alzas de tasas suelen encarecer los préstamos y las tarjetas de crédito."
-     },
-     {
-      "name": "Ahorradores en EE. UU.",
-      "reason": "Tasas más altas suelen subir lo que pagan las cuentas de ahorro y los depósitos."
-     },
-     {
-      "name": "Reserva Federal",
-      "reason": "Lleva más de 5½ años sin cumplir su meta de inflación de 2 % y recibe críticas del presidente Trump, quien dijo que «está MATANDO EL MERCADO»."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué decidirá la Fed sobre las tasas en su próxima reunión?",
-      "note": "Revisar el próximo comunicado de la Fed y las nuevas proyecciones de sus funcionarios."
-     },
-     {
-      "text": "¿Se acercará la inflación de EE. UU. a la meta de 2 % de la Fed?",
-      "note": "Comparar los próximos informes mensuales del IPC con el 3,7 % de noviembre."
-     }
-    ],
-    "unknowns": [
-     "Cuántas alzas más cree Musalem que hacen falta.",
-     "Si la inflación baja tan rápido como proyectan los funcionarios de la Fed.",
-     "Cómo responderá la economía a tasas más altas."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-28T11:31:44.618860+00:00",
+ "updatedAt": "2026-12-28T18:02:37.997377+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
