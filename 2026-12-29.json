@@ -1,0 +1,683 @@
+{
+ "generatedAt": "2026-12-29T11:30:33.566203+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
+  "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-29 11:00:00)",
+  "Portafolio": "10 (first date: 2026-12-28T18:37:02-05:00)",
+  "La República": "60 (first date: Tue, 29 Dec 2026 11:17:56 +0000)",
+  "Bloomberg Línea": "6 (first date: Tue, 29 Dec 2026 10:00:00 +0000)",
+  "Bloomberg Línea (economía)": "7 (first date: Tue, 29 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "11 (first date: Tue, 29 Dec 2026 10:19:27 +0000)",
+  "El Colombiano (negocios)": "25 (first date: Mon, 28 Dec 2026 23:34:41 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "2 (first date: Mon, 28 Dec 2026 03:51:54 GMT)",
+  "CNBC Finance": "2 (first date: Mon, 28 Dec 2026 17:31:11 GMT)",
+  "NPR Business": "2 (first date: Tue, 29 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "3 (first date: Mon, 28 Dec 2026 04:50:07 -0500)",
+  "PBS NewsHour (economy)": "2 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
+  "CBS MoneyWatch": "5 (first date: Mon, 28 Dec 2026 21:50:05 -0500)",
+  "The Guardian (US business)": "1 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-29-loans-in-colombia-will-stay-costly-in-2027-analy",
+   "title": "Loans in Colombia will stay costly in 2027; analysts expect BanRep rate cuts from mid-year",
+   "category": "Central banks",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-de-interes-en-colombia-2027-cuando-bajarian-y-que-pasara-con-tarjetas-hipotecas-y-cdt/"
+   },
+   "summary": "Banco de la República (BanRep), Colombia's central bank, raised its policy rate to 12.5% on December 18, from 9.25% at the start of 2026. According to BanRep, the average credit card rate reached 25.91% on December 4, and the rate on mortgages for homes above the social-housing (VIS) price cap reached 15.18%. Banks and research firms cited by Bloomberg Línea disagree on when cuts begin: JPMorgan sees them from the second quarter, Credicorp Capital in June, BBVA Research in September, and ANIF and Banco de Occidente in the second half. Bancolombia expects one more rise to 12.75% in the first quarter. These firms put the rate between 10% and 11.5% at the end of 2027.",
+   "actors": [
+    {
+     "name": "Borrowers with credit cards and variable-rate loans",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Rates on new loans rose in 2026 and loans tied to the IBR can get more expensive, so payments stay high until cuts arrive."
+    },
+    {
+     "name": "Savers with CDs (CDTs)",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Some institutions offer CDTs paying more than 13%, better than at the start of 2026."
+    },
+    {
+     "name": "Commercial banks",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They borrow from BanRep at the policy rate and pass changes on to clients, as a Banco de Bogotá analyst explained."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will BanRep decide at its first meeting of 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check BanRep's board decision announcement."
+    },
+    {
+     "text": "Does Bancolombia's expected rise to 12.75% in the first quarter happen?",
+     "due": "2027-03-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare BanRep's policy rate with 12.5% after each meeting."
+    },
+    {
+     "text": "When do average credit card and mortgage rates start to fall?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review BanRep's weekly lending rate data."
+    }
+   ],
+   "unknowns": [
+    "Will inflation allow cuts as soon as mid-2027?",
+    "Which forecast on timing will prove closest?",
+    "How fast will new loan rates fall once cuts begin?"
+   ],
+   "tags": [
+    "BanRep",
+    "interest rates",
+    "credit cards",
+    "mortgages",
+    "CDT"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "Loan rates tend to stay high while the central bank keeps its rate high.",
+      "why_es": "Las tasas de los créditos suelen mantenerse altas mientras el banco central mantenga alta su tasa."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "CDT rates tend to stay high while the central bank rate stays high.",
+      "why_es": "Lo que paga un CDT suele mantenerse alto mientras la tasa del banco central siga alta."
+     }
+    ]
+   },
+   "es": {
+    "title": "Endeudarse en Colombia seguirá siendo caro en 2027; analistas ven recortes del BanRep desde mitad de año",
+    "summary": "El Banco de la República subió su tasa a 12,5 % el 18 de diciembre, desde 9,25 % al empezar 2026. Según el BanRep, la tasa promedio de las tarjetas de crédito llegó a 25,91 % el 4 de diciembre y la de vivienda no VIS a 15,18 %. Según Bloomberg Línea, las entidades no coinciden en cuándo empiezan los recortes: JPMorgan los ve desde el segundo trimestre, Credicorp Capital en junio, BBVA Research en septiembre, y Anif y Banco de Occidente en el segundo semestre. Bancolombia espera una alza más a 12,75 % en el primer trimestre. Estas entidades ubican la tasa entre 10 % y 11,5 % al cierre de 2027.",
+    "actors": [
+     {
+      "name": "Deudores con tarjetas y créditos de tasa variable",
+      "reason": "Las tasas de los créditos nuevos subieron en 2026 y los préstamos atados al IBR pueden encarecerse, así que las cuotas siguen altas hasta que lleguen los recortes."
+     },
+     {
+      "name": "Ahorradores con CDT",
+      "reason": "Algunas entidades ofrecen CDT que pagan más de 13 %, mejor que a comienzos de 2026."
+     },
+     {
+      "name": "Bancos comerciales",
+      "reason": "Piden liquidez al BanRep a la tasa vigente y trasladan los cambios a sus clientes, explicó un analista del Banco de Bogotá."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá el BanRep en su primera reunión de 2027?",
+      "note": "Revisar el comunicado de decisión de la junta del BanRep."
+     },
+     {
+      "text": "¿Se da la alza a 12,75 % que Bancolombia espera para el primer trimestre?",
+      "note": "Comparar la tasa del BanRep con 12,5 % tras cada reunión."
+     },
+     {
+      "text": "¿Cuándo empiezan a bajar las tasas promedio de tarjetas e hipotecas?",
+      "note": "Revisar los datos semanales de tasas de crédito del BanRep."
+     }
+    ],
+    "unknowns": [
+     "¿Permitirá la inflación recortes desde mitad de 2027?",
+     "¿Qué pronóstico de fechas resultará más cercano?",
+     "¿Qué tan rápido bajarán las tasas de los créditos nuevos cuando empiecen los recortes?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "title": "Colombia's new taxes could add 0.65 to 0.70 points to 2027 inflation, says XP economist",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-26",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/impuestos-ley-rescate-impacto-inflacion-2027-PC45308034"
+   },
+   "summary": "Andres Pardo, head of Latin America macro strategy at XP Investments and a former deputy finance minister, estimates the indirect tax changes in the Ley de Rescate Económico would add 0.65 to 0.70 percentage points to 2027 inflation through direct effects on consumer prices. About 60% of that comes from higher taxes on fuels and a new levy on electricity. The rest comes mainly from cigarettes, beer, liquor, cell phones, computers and vehicles. He says indirect effects could add another 0.15 to 0.20 points, while slower public and private spending growth should ease demand pressure. He expects the price jumps to be one-time and to concentrate in January, May and July.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher taxes on fuel, electricity, drinks, phones and vehicles would raise what they pay in 2027, according to Pardo."
+    },
+    {
+     "name": "Companies that use fuel and electricity",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher transport and production costs could be passed on to selling prices."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Grupo Cibest estimates the law improves public finances by 42.2 trillion pesos in 2027, about 2% of GDP."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Monthly CPI readings for January, May and July 2027, when Pardo expects the largest price jumps",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE monthly inflation figures with the 0.65 to 0.70 point estimate."
+    },
+    {
+     "text": "Whether companies pass higher fuel and electricity costs on to other prices",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE CPI for transport and other goods and services during 2027."
+    }
+   ],
+   "unknowns": [
+    "How much of the new taxes will actually reach shelf prices?",
+    "Will slower spending offset the price pressure as Pardo expects?",
+    "How large will the indirect and second-round effects be?"
+   ],
+   "tags": [
+    "Ley de Rescate",
+    "inflation",
+    "taxes",
+    "2027",
+    "fuel",
+    "electricity"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the taxes are passed on, inflation tends to rise in the months they take effect.",
+      "why_es": "Si los impuestos se trasladan, la inflación suele subir en los meses en que entran en vigencia."
+     },
+     {
+      "en": "Fuel and electricity bills",
+      "es": "Gasolina y factura de luz",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher taxes on fuel and electricity tend to raise what households pay for them.",
+      "why_es": "Mayores impuestos a combustibles y electricidad suelen subir lo que pagan los hogares."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If inflation stays higher, the central bank tends to keep rates high for longer.",
+      "why_es": "Si la inflación sigue alta, el banco central suele mantener las tasas altas por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Nuevos impuestos en Colombia podrían sumar 0,65 a 0,70 puntos a la inflación de 2027, según economista de XP",
+    "summary": "Andrés Pardo, jefe de estrategia macro para América Latina de XP Investments y exviceministro de Hacienda, calcula que los cambios en impuestos indirectos de la Ley de Rescate Económico sumarían entre 0,65 y 0,70 puntos porcentuales a la inflación de 2027 por su efecto directo en los precios. Cerca del 60 % viene de los impuestos a los combustibles y de una nueva contribución sobre la electricidad. El resto viene sobre todo de cigarrillos, cerveza, licores, celulares, computadores y vehículos. Los efectos indirectos podrían sumar otros 0,15 a 0,20 puntos, mientras que el menor crecimiento del gasto debería moderar la demanda. Pardo espera alzas de una sola vez, concentradas en enero, mayo y julio.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Mayores impuestos a combustibles, electricidad, bebidas, celulares y vehículos subirían lo que pagan en 2027, según Pardo."
+     },
+     {
+      "name": "Empresas que usan combustible y electricidad",
+      "reason": "Mayores costos de transporte y producción podrían trasladarse a los precios de venta."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Grupo Cibest estima que la ley mejora las finanzas públicas en $42,2 billones en 2027, cerca de 2 % del PIB."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cifras mensuales del IPC de enero, mayo y julio de 2027, cuando Pardo espera los mayores saltos de precios",
+      "note": "Comparar la inflación mensual del DANE con el estimado de 0,65 a 0,70 puntos."
+     },
+     {
+      "text": "Si las empresas trasladan los mayores costos de combustible y electricidad a otros precios",
+      "note": "Revisar el IPC del DANE en transporte y otros bienes y servicios durante 2027."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de los nuevos impuestos llegará realmente a los precios en góndola?",
+     "¿El menor gasto compensará la presión sobre los precios, como espera Pardo?",
+     "¿Qué tan grandes serán los efectos indirectos y de segunda vuelta?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-the-dollar-in-colombia-rose-20-pesos-to-3-419-pe",
+   "title": "The dollar in Colombia rose 20 pesos to 3,419 pesos after the US attack on Cuba",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-28",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-cerro-leve-alza-tras-ataque-ee-uu-cuba-choques-trump-fed/"
+   },
+   "summary": "The dollar closed on December 28, 2026 at 3,419.25 pesos, up 0.60% from 3,399.00 pesos at the previous close. Trading was thin, as is usual in the last week of the year. Valora Analitik says the market was watching the US attack on Cuba and new criticism from President Donald Trump of the Fed, which on December 9 raised its main rate by 25 basis points (a quarter of a percentage point) to a range of 4.00% to 4.25%. Brent oil fell 0.42% to US$87.8 and WTI fell 1.2% to US$79.9.",
+   "actors": [
+    {
+     "name": "Colombian importers and companies with dollar debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar raises what they pay in pesos for imports and debt in dollars."
+    },
+    {
+     "name": "Colombian exporters and families receiving remittances",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A higher dollar gives them more pesos for each dollar they receive."
+    },
+    {
+     "name": "Colombian oil sector",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Lower Brent and WTI prices tend to reduce oil export income."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the dollar stays above the 200-day moving average, the average of its last 200 closes",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the daily close in Colombia with that average in coming sessions."
+    },
+    {
+     "text": "How the US-Cuba conflict develops after Cuba broke diplomatic relations",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow official statements from both governments and market reaction."
+    },
+    {
+     "text": "Whether Trump's criticism of the Fed leads to any change in Fed policy",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed statements and its next rate decision."
+    }
+   ],
+   "unknowns": [
+    "How much of the rise came from the Cuba attack and how much from thin year-end trading?",
+    "Will the conflict with Cuba escalate?",
+    "Will the Fed respond to the president's pressure?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "Cuba",
+    "Fed",
+    "oil",
+    "Trump"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A higher dollar hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Un dólar más alto afecta a quien paga en dólares y favorece a quien los recibe."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia subió 20 pesos a 3.419 pesos tras el ataque de EE. UU. a Cuba",
+    "summary": "El dólar cerró el 28 de diciembre de 2026 en 3.419,25 pesos, 0,60 % más que los 3.399,00 pesos del cierre anterior. Hubo poco movimiento, como es usual en la última semana del año. Según Valora Analitik, el mercado siguió el ataque de EE. UU. a Cuba y las nuevas críticas de Donald Trump a la Fed, que el 9 de diciembre subió su tasa principal 25 puntos básicos (un cuarto de punto porcentual) a un rango de 4,00 % a 4,25 %. El Brent bajó 0,42 % a US$87,8 y el WTI bajó 1,2 % a US$79,9.",
+    "actors": [
+     {
+      "name": "Importadores y empresas colombianas con deuda en dólares",
+      "reason": "Un dólar más alto les sube lo que pagan en pesos por importaciones y deudas en dólares."
+     },
+     {
+      "name": "Exportadores colombianos y familias que reciben remesas",
+      "reason": "Un dólar más alto les da más pesos por cada dólar que reciben."
+     },
+     {
+      "name": "Sector petrolero colombiano",
+      "reason": "Un Brent y un WTI más bajos suelen reducir los ingresos por exportar petróleo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el dólar se mantiene sobre la media móvil de 200 días, el promedio de sus últimos 200 cierres",
+      "note": "Comparar el cierre diario en Colombia con ese promedio en las próximas sesiones."
+     },
+     {
+      "text": "Cómo evoluciona el conflicto entre EE. UU. y Cuba tras la ruptura de relaciones diplomáticas",
+      "note": "Seguir las declaraciones oficiales de ambos gobiernos y la reacción del mercado."
+     },
+     {
+      "text": "Si las críticas de Trump a la Fed llevan a algún cambio en su política",
+      "note": "Revisar los comunicados de la Fed y su próxima decisión de tasas."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del alza se debió al ataque a Cuba y cuánto al poco movimiento de fin de año?",
+     "¿Se agravará el conflicto con Cuba?",
+     "¿Responderá la Fed a la presión del presidente?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Servicios de hogar, salud y transporte, los más expuestos al alza del salario mínimo",
+   "url": "https://www.larepublica.co/economia/salud-transporte-y-servicios-tendrian-alzas-desde-8-con-el-nuevo-salario-minimo-4555402",
+   "errors": [
+    "unexpected field: es_meaning"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 192,
+  "after_filter": 53,
+  "sample": [
+   "Tasas de interés en Colombia 2027: cuándo bajarían y qué pasará con tarjetas, hipotecas y ",
+   "Servicios de hogar, salud y transporte, los más expuestos al alza del salario mínimo",
+   "¿Se viene un 2027 más caro? Nuevos impuestos de la Ley de Rescate subirían la inflación 0,",
+   "Dólar en Colombia cerró con leve alza en $3.419 tras ataque de EE. UU. a Cuba y choques de",
+   "Producer Price Index: November 2026 (BLS data)",
+   "A look at the U.S. economy in 2026",
+   "Japan’s megabanks are betting billions on India’s credit boom",
+   "Stock market sinks after U.S. airstrikes against Cuba"
+  ],
+  "dropped": {
+   "seen": 11,
+   "skip": 3,
+   "no_topic": 122,
+   "duplicate": 3
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "B",
+    0,
+    "Desde julio de 2027 el recibo de la energía en Colombia va a volver a "
+   ],
+   [
+    "B",
+    0,
+    "Madecentro supera $1 billón en ventas y alista su expansión para 2027 "
+   ],
+   [
+    "B",
+    0,
+    "McCain apuesta por nuevas categorías e inversiones para crecer en Colo"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea (economía) | Tasas de interés en Colombia 2027: cuándo bajarían y qué pasará con tarjetas, hipotecas y ",
+  "La República | Servicios de hogar, salud y transporte, los más expuestos al alza del salario mínimo",
+  "El Colombiano (negocios) | ¿Se viene un 2027 más caro? Nuevos impuestos de la Ley de Rescate subirían la inflación 0,",
+  "Valora Analitik | Dólar en Colombia cerró con leve alza en $3.419 tras ataque de EE. UU. a Cuba y choques de"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Economía crecería 1,6% y desempleo subiría a 9,4% en 2027, según cifras de la Anif",
+   "url": "https://www.larepublica.co/economia/economia-creceria-1-6-y-desempleo-subiria-a-9-4-en-2027-segun-cifras-de-la-anif-4555378",
+   "duplicate_of": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia abre al alza y supera la barrera de los $3.400 tras ataque de EE. UU. a Cuba y menor liquidez",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-supera-barrera-3-400-tras-ataque-ee-uu-a-cuba-menor-liquidez/",
+   "duplicate_of": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Supersociedades autoriza fusión de Ecopetrol con Parque Solar Portón del Sol",
+   "url": "https://www.elcolombiano.com/negocios/supersociedades-autoriza-fusion-ecopetrol-parque-solar-porton-del-sol-EA45323106",
+   "duplicate_of": "https://www.valoraanalitik.com/ahora-supersociedades-autoriza-fusion-empresarial-entre-ecopetrol-y-parque-solar-porton-del-sol/",
+   "why": "title 73% the same"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-29-loans-in-colombia-will-stay-costly-in-2027-analy",
+   "title": "Loans in Colombia will stay costly in 2027; analysts expect BanRep rate cuts from mid-year",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-de-interes-en-colombia-2027-cuando-bajarian-y-que-pasara-con-tarjetas-hipotecas-y-cdt/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "Actor 'Commercial banks' is marked impact 'mixed', but the source does not support any impact on banks. The Banco de Bogotá quote only says banks borrow from BanRep at the policy rate and pass changes on to clients. It says nothing about banks being helped, hurt or both, so the impact is asserted without support."
+    ],
+    "minor": [
+     "'IBR' appears in the borrowers' actor reason (EN and ES) without explanation; it could be glossed as Colombia's benchmark interbank rate (Indicador Bancario de Referencia).",
+     "Spanish summary says 'vivienda no VIS' without explaining VIS, while the English version explains it.",
+     "Spanish grammar: 'una alza' should be 'un alza' in the summary and the second watch item."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Unexplained jargon in the English summary: 'non-VIS housing loans' is not explained. A reader with no finance training will not know that VIS means vivienda de interés social, Colombia's price-capped social housing. Suggest 'mortgages for homes above the social-housing (VIS) price cap'.",
+      "The English summary uses 'BanRep' without ever spelling out Banco de la República, Colombia's central bank. The Spanish version names it in full."
+     ],
+     "minor": [
+      "'IBR' in the borrowers' actor reason is not explained (Indicador Bancario de Referencia, a benchmark rate for variable-rate loans).",
+      "Spanish grammar: 'una alza' should be 'un alza' in the summary and in the second watch item.",
+      "Commercial banks' 'mixed' impact is not spelled out. The source only says banks pass rate changes on to clients and does not say how this affects banks. Consider rewording the reason or using a neutral impact."
+     ]
+    },
+    "numbers_missing": []
+   }
+  },
+  {
+   "title": "Servicios de hogar, salud y transporte, los más expuestos al alza del salario mínimo",
+   "url": "https://www.larepublica.co/economia/salud-transporte-y-servicios-tendrian-alzas-desde-8-con-el-nuevo-salario-minimo-4555402",
+   "gate": "fail",
+   "errors": [
+    "unexpected field: es_meaning"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "title": "Colombia's new taxes could add 0.65 to 0.70 points to 2027 inflation, says XP economist",
+   "url": "https://www.elcolombiano.com/negocios/impuestos-ley-rescate-impacto-inflacion-2027-PC45308034",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The title says '0.65 to 0.70 points'. 'Percentage points' would be clearer for lay readers, as the summary already says.",
+     "The source says indirect and second-round effects could add 'at least' another 0.15 to 0.20 points. The draft drops 'at least', which slightly understates the possible impact.",
+     "The Spanish summary says 'menor crecimiento del gasto' and drops the 'público y privado' detail that the English version keeps. This is a small wording difference.",
+     "The eventDate of 2026-12-26 matches Pardo's X post. The article itself was published on 2026-12-28. This is acceptable, but the date choice should be applied consistently.",
+     "The 'Loan and card rates' move uses dir 0 with a central-bank tendency the source never mentions. It is consistent with textbook economics but adds context not in the article."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-29T11:32:55.306331+00:00"
+  },
+  {
+   "id": "2026-12-28-the-dollar-in-colombia-rose-20-pesos-to-3-419-pe",
+   "title": "The dollar in Colombia rose 20 pesos to 3,419 pesos after the US attack on Cuba",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-cerro-leve-alza-tras-ataque-ee-uu-cuba-choques-trump-fed/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 5,
+    "issues": [
+     "The first watch item ('Whether the dollar stays above the 200-day moving average') presents as fact that the dollar is above that average. The source only says the exchange rate 'recuperó la zona de la media móvil de 200 días' (got back to the area of the average) and that the correction pattern of recent weeks is still in place. It does not say the dollar is above the average. The Spanish version ('se mantiene sobre') has the same problem.",
+     "The summary uses 'WTI' without explaining it is a US oil benchmark. A reader with no finance training may not know what it is. The Spanish version has the same problem.",
+     "The summary says 'the Fed' without explaining it is the US central bank (Federal Reserve). This is unexplained jargon for a non-finance reader. The Spanish version ('la Fed') has the same problem."
+    ],
+    "minor": [
+     "Oil prices (US$87.8, US$79.9) could add 'per barrel' for clarity.",
+     "The source gives oil prices as current quotes ('se cotizan'), not closing prices. 'Fell' is acceptable but could say 'was trading down'.",
+     "The category 'Macro data' could arguably be 'Markets/FX'."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 5,
+     "issues": [],
+     "minor": [
+      "Oil prices are given as US$87.8 and US$79.9 without 'per barrel'. Adding it would help non-specialist readers.",
+      "'Trading was thin' is mild market jargon. 'Few trades took place' would be plainer. The Spanish 'poco movimiento' is already plain.",
+      "The category 'Macro data' could arguably be 'Markets', since this is a daily exchange-rate report.",
+      "The source says the peso 'recovered the zone' of the 200-day moving average, which is softer than the watch item's 'stays above'. Acceptable, but slightly stronger wording than the source.",
+      "The oil-sector actor's impact is inferred from the price drop in the source, not stated by the source. The reasoning is standard but the fall is small (0.42%-1.2%)."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   }
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-29T11:32:55.306371+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
+   "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
+   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
+   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 6,
+   "review": 5
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 2,
+  "tokens": {
+   "draft": {
+    "in": 34699,
+    "out": 11919
+   },
+   "review": {
+    "in": 24798,
+    "out": 6084
+   }
+  },
+  "money": {
+   "run_usd": 0.4095,
+   "today_usd": 0.4095,
+   "allow_today_usd": 2.6766,
+   "run_limit_usd": 1.3383,
+   "month_usd": 12.3797,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}

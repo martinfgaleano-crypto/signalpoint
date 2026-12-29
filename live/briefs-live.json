@@ -1,6 +1,129 @@
 {
  "briefs": [
   {
+   "id": "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "title": "Colombia's new taxes could add 0.65 to 0.70 points to 2027 inflation, says XP economist",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-26",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/impuestos-ley-rescate-impacto-inflacion-2027-PC45308034"
+   },
+   "summary": "Andres Pardo, head of Latin America macro strategy at XP Investments and a former deputy finance minister, estimates the indirect tax changes in the Ley de Rescate Económico would add 0.65 to 0.70 percentage points to 2027 inflation through direct effects on consumer prices. About 60% of that comes from higher taxes on fuels and a new levy on electricity. The rest comes mainly from cigarettes, beer, liquor, cell phones, computers and vehicles. He says indirect effects could add another 0.15 to 0.20 points, while slower public and private spending growth should ease demand pressure. He expects the price jumps to be one-time and to concentrate in January, May and July.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher taxes on fuel, electricity, drinks, phones and vehicles would raise what they pay in 2027, according to Pardo."
+    },
+    {
+     "name": "Companies that use fuel and electricity",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher transport and production costs could be passed on to selling prices."
+    },
+    {
+     "name": "Colombian government",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Grupo Cibest estimates the law improves public finances by 42.2 trillion pesos in 2027, about 2% of GDP."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Monthly CPI readings for January, May and July 2027, when Pardo expects the largest price jumps",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE monthly inflation figures with the 0.65 to 0.70 point estimate."
+    },
+    {
+     "text": "Whether companies pass higher fuel and electricity costs on to other prices",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE CPI for transport and other goods and services during 2027."
+    }
+   ],
+   "unknowns": [
+    "How much of the new taxes will actually reach shelf prices?",
+    "Will slower spending offset the price pressure as Pardo expects?",
+    "How large will the indirect and second-round effects be?"
+   ],
+   "tags": [
+    "Ley de Rescate",
+    "inflation",
+    "taxes",
+    "2027",
+    "fuel",
+    "electricity"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If the taxes are passed on, inflation tends to rise in the months they take effect.",
+      "why_es": "Si los impuestos se trasladan, la inflación suele subir en los meses en que entran en vigencia."
+     },
+     {
+      "en": "Fuel and electricity bills",
+      "es": "Gasolina y factura de luz",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher taxes on fuel and electricity tend to raise what households pay for them.",
+      "why_es": "Mayores impuestos a combustibles y electricidad suelen subir lo que pagan los hogares."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If inflation stays higher, the central bank tends to keep rates high for longer.",
+      "why_es": "Si la inflación sigue alta, el banco central suele mantener las tasas altas por más tiempo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Nuevos impuestos en Colombia podrían sumar 0,65 a 0,70 puntos a la inflación de 2027, según economista de XP",
+    "summary": "Andrés Pardo, jefe de estrategia macro para América Latina de XP Investments y exviceministro de Hacienda, calcula que los cambios en impuestos indirectos de la Ley de Rescate Económico sumarían entre 0,65 y 0,70 puntos porcentuales a la inflación de 2027 por su efecto directo en los precios. Cerca del 60 % viene de los impuestos a los combustibles y de una nueva contribución sobre la electricidad. El resto viene sobre todo de cigarrillos, cerveza, licores, celulares, computadores y vehículos. Los efectos indirectos podrían sumar otros 0,15 a 0,20 puntos, mientras que el menor crecimiento del gasto debería moderar la demanda. Pardo espera alzas de una sola vez, concentradas en enero, mayo y julio.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Mayores impuestos a combustibles, electricidad, bebidas, celulares y vehículos subirían lo que pagan en 2027, según Pardo."
+     },
+     {
+      "name": "Empresas que usan combustible y electricidad",
+      "reason": "Mayores costos de transporte y producción podrían trasladarse a los precios de venta."
+     },
+     {
+      "name": "Gobierno colombiano",
+      "reason": "Grupo Cibest estima que la ley mejora las finanzas públicas en $42,2 billones en 2027, cerca de 2 % del PIB."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cifras mensuales del IPC de enero, mayo y julio de 2027, cuando Pardo espera los mayores saltos de precios",
+      "note": "Comparar la inflación mensual del DANE con el estimado de 0,65 a 0,70 puntos."
+     },
+     {
+      "text": "Si las empresas trasladan los mayores costos de combustible y electricidad a otros precios",
+      "note": "Revisar el IPC del DANE en transporte y otros bienes y servicios durante 2027."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de los nuevos impuestos llegará realmente a los precios en góndola?",
+     "¿El menor gasto compensará la presión sobre los precios, como espera Pardo?",
+     "¿Qué tan grandes serán los efectos indirectos y de segunda vuelta?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
    "title": "BanRep raised its rate to 12.50% and cited the 10.10% minimum wage increase",
    "category": "Central banks",
@@ -5081,161 +5204,9 @@
      "Cuánto sumarán los aranceles y la energía a la inflación."
     ]
    }
-  },
-  {
-   "id": "2026-12-16-us-inflation-may-ease-in-2027-as-the-fed-keeps-r",
-   "title": "US inflation may ease in 2027 as the Fed keeps raising rates, economists say",
-   "category": "Macro data",
-   "region": "US",
-   "eventDate": "2026-12-16",
-   "evidence": "B",
-   "source": {
-    "name": "CBS MoneyWatch",
-    "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/"
-   },
-   "summary": "Most economists quoted by CBS News expect US inflation to ease in 2027 as the energy shock from the Iran war fades. The Consumer Price Index rose at an annual rate of 3.7% in November, up from 2.4% in January. EY-Parthenon economist Lydia Boussour says inflation could fall to 2.1% by the end of 2027, but prices will stay high. The Fed forecast on Dec. 9 that it expects two more rate hikes in 2027, and Mark Zandi of Moody's Analytics expects GDP growth to slow to 2.1% from 2.5%.",
-   "actors": [
-    {
-     "name": "Homebuyers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Realtor.com expects mortgage rates to average 6.9% in 2027, above the 2026 average of 6.6%, and Zillow expects higher monthly payments."
-    },
-    {
-     "name": "Savers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Banks could likely raise rates on certificates of deposit and savings accounts if the Fed keeps hiking."
-    },
-    {
-     "name": "Borrowers with credit card debt",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Higher Fed rates make credit card debt and some loans more expensive to carry."
-    },
-    {
-     "name": "US stock investors",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Wall Street forecasts put the S&P 500 at 8,250 at the end of 2027, but AI worries and more rate hikes could keep swings large."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will the Fed decide at its January meeting?",
-     "due": "2027-01-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed announcement; CME FedWatch put an 83% chance on a quarter-point hike."
-    },
-    {
-     "text": "What will the Fed decide at its March meeting?",
-     "due": "2027-03-17",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed announcement; CME FedWatch put a 56% chance on a quarter-point hike."
-    },
-    {
-     "text": "How will annual CPI inflation move from 3.7% in the coming monthly reports?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare each monthly CPI release with the 2.1% end-2027 estimate."
-    }
-   ],
-   "unknowns": [
-    "Will the energy shock from the Iran war fade as economists expect?",
-    "Will AI spending keep supporting growth in 2027?",
-    "Will the Fed raise rates as often as it forecasts?"
-   ],
-   "tags": [
-    "Fed",
-    "inflation",
-    "mortgages",
-    "2027 outlook",
-    "jobs",
-    "S&P 500"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If the Fed keeps raising its rate, borrowing tends to get more expensive.",
-      "why_es": "Si la Fed sigue subiendo su tasa, endeudarse suele costar más."
-     },
-     {
-      "en": "What a CD pays",
-      "es": "Lo que paga un CDT",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Banks tend to raise what they pay savers when the Fed raises rates.",
-      "why_es": "Los bancos suelen subir lo que pagan a los ahorradores cuando la Fed sube tasas."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Higher rates and a fading energy shock tend to slow price increases.",
-      "why_es": "Tasas más altas y un choque de energía que se disipa suelen frenar las alzas de precios."
-     },
-     {
-      "en": "Mortgage payments",
-      "es": "Cuotas de la vivienda",
-      "dir": 0,
-      "good": -1,
-      "why_en": "Mortgage rates that stay high tend to keep monthly payments heavy.",
-      "why_es": "Si las tasas de hipoteca siguen altas, las cuotas mensuales suelen seguir pesadas."
-     }
-    ]
-   },
-   "es": {
-    "title": "La inflación en EE. UU. bajaría en 2027 con más alzas de tasas de la Fed, según economistas",
-    "summary": "La mayoría de los economistas citados por CBS News espera que la inflación en EE. UU. baje en 2027 a medida que se disipe el choque de energía por la guerra con Irán. El índice de precios al consumidor subió a una tasa anual de 3,7 % en noviembre, desde 2,4 % en enero. Lydia Boussour, de EY-Parthenon, dice que la inflación podría bajar a 2,1 % a fines de 2027, pero que los precios seguirán altos. La Fed proyectó el 9 de diciembre dos alzas más de tasas en 2027, y Mark Zandi, de Moody's Analytics, prevé que el PIB crezca 2,1 %, frente a 2,5 %.",
-    "actors": [
-     {
-      "name": "Compradores de vivienda",
-      "reason": "Realtor.com espera que la tasa de hipoteca promedie 6,9 % en 2027, por encima del 6,6 % de 2026, y Zillow prevé cuotas mensuales más altas."
-     },
-     {
-      "name": "Ahorradores",
-      "reason": "Los bancos probablemente subirían lo que pagan por CDT y cuentas de ahorro si la Fed sigue subiendo tasas."
-     },
-     {
-      "name": "Deudores con tarjeta de crédito",
-      "reason": "Tasas más altas de la Fed encarecen la deuda de tarjetas y algunos préstamos."
-     },
-     {
-      "name": "Inversionistas en acciones de EE. UU.",
-      "reason": "Los pronósticos de Wall Street ubican el S&P 500 en 8.250 a fines de 2027, pero las dudas sobre la inteligencia artificial y más alzas de tasas podrían mantener las oscilaciones."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué decidirá la Fed en su reunión de enero?",
-      "note": "Revisar el anuncio de la Fed; CME FedWatch daba 83 % de probabilidad a un alza de un cuarto de punto."
-     },
-     {
-      "text": "¿Qué decidirá la Fed en su reunión de marzo?",
-      "note": "Revisar el anuncio de la Fed; CME FedWatch daba 56 % de probabilidad a un alza de un cuarto de punto."
-     },
-     {
-      "text": "¿Cómo se moverá la inflación anual de 3,7 % en los próximos reportes mensuales?",
-      "note": "Comparar cada reporte mensual del IPC con el estimado de 2,1 % a fines de 2027."
-     }
-    ],
-    "unknowns": [
-     "¿Se disipará el choque de energía por la guerra con Irán, como esperan los economistas?",
-     "¿Seguirá la inversión en inteligencia artificial apoyando el crecimiento en 2027?",
-     "¿Subirá la Fed las tasas tantas veces como proyecta?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-28T18:02:37.997377+00:00",
+ "updatedAt": "2026-12-29T11:32:55.551610+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5265,7 +5236,7 @@
   "closed": 10,
   "held": 5,
   "expected": 62,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
