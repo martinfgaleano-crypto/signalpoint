@@ -1,6 +1,257 @@
 {
  "briefs": [
   {
+   "id": "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "title": "The dollar opened at 3,400.86 pesos in Colombia, 6.05 pesos below the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-a-la-baja-la-divisa-estadounidense-abrio-mas-barata-la-jornada-del-martes/202636/"
+   },
+   "summary": "The dollar opened on Tuesday, December 29, at 3,400.86 pesos. That is 6.05 pesos below the official rate (the TRM, set by the financial regulator Superfinanciera) of 3,406.91 pesos. During the morning it reached a high of 3,406 pesos and a low of 3,400 pesos. Semana says Brent oil rose because of escalating conflict in the Persian Gulf and the continued US naval blockade of the Strait of Hormuz.",
+   "actors": [
+    {
+     "name": "Importers and people with debts in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Semana says a falling dollar can favor those with payments or commitments in dollars."
+    },
+    {
+     "name": "Colombian households and firms buying imported goods",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Semana notes a higher dollar can raise the cost of some imported products, so a lower one eases that pressure."
+    },
+    {
+     "name": "Colombian companies with high profits",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The new Ley de Rescate Económico adds a surcharge on corporate income for firms above 38,000 UVT (a tax unit)."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar closes against the official rate on December 29",
+     "due": "2026-12-29",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the closing price reported by Semana or Superfinanciera with 3,406.91 pesos."
+    },
+    {
+     "text": "Whether oil prices keep rising with the Persian Gulf conflict",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily Brent quotes in financial press."
+    },
+    {
+     "text": "How the new tax measures take effect",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review official announcements on the Ley de Rescate Económico."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar stay below the official rate through the day?",
+    "How much will higher oil prices help Colombia's external accounts?",
+    "How will the new corporate surcharge affect companies?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "TRM",
+    "oil",
+    "peso"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "The dollar opened lower than the official rate, which helps whoever pays in dollars and hurts whoever receives them.",
+      "why_es": "El dólar abrió por debajo de la tasa oficial, lo que ayuda a quien paga en dólares y perjudica a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to lower the cost of imported products.",
+      "why_es": "Un dólar más barato suele abaratar los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió en 3.400,86 pesos en Colombia, 6,05 pesos por debajo de la TRM",
+    "summary": "El dólar abrió este martes 29 de diciembre en 3.400,86 pesos. Eso son 6,05 pesos menos que la TRM (tasa oficial fijada por la Superfinanciera), de 3.406,91 pesos. En la mañana llegó a un máximo de 3.406 pesos y a un mínimo de 3.400 pesos. Según Semana, el petróleo Brent subió por la escalada bélica en el golfo Pérsico y el bloqueo naval estadounidense del estrecho de Ormuz.",
+    "actors": [
+     {
+      "name": "Importadores y personas con deudas en dólares",
+      "reason": "Según Semana, un dólar más bajo puede favorecer a quienes tienen pagos o compromisos en dólares."
+     },
+     {
+      "name": "Hogares y empresas que compran bienes importados",
+      "reason": "Semana indica que un dólar más alto puede encarecer algunos productos importados, así que uno más bajo alivia ese costo."
+     },
+     {
+      "name": "Empresas colombianas con altas utilidades",
+      "reason": "La nueva Ley de Rescate Económico crea una sobretasa de renta para empresas que superen los 38.000 UVT (unidad tributaria)."
+     }
+    ],
+    "watch": [
+     {
+      "text": "En cuánto cierra el dólar frente a la TRM el 29 de diciembre",
+      "note": "Comparar el cierre reportado por Semana o la Superfinanciera con 3.406,91 pesos."
+     },
+     {
+      "text": "Si el petróleo sigue subiendo con el conflicto en el golfo Pérsico",
+      "note": "Revisar las cotizaciones diarias del Brent en la prensa financiera."
+     },
+     {
+      "text": "Cómo entran en vigor las nuevas medidas tributarias",
+      "note": "Revisar los anuncios oficiales sobre la Ley de Rescate Económico."
+     }
+    ],
+    "unknowns": [
+     "¿Se mantendrá el dólar por debajo de la TRM durante el día?",
+     "¿Cuánto ayudará el petróleo más caro a las cuentas externas de Colombia?",
+     "¿Cómo afectará la sobretasa a las empresas?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+   "title": "Corficolombiana expects Colombian inflation to fall to 5.5% by end of 2027, with El Niño a risk for food",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/precio-alimentos-colombia-2027-proyecciones-corficolombiana-inflacion-MB45334769"
+   },
+   "summary": "Corficolombiana, in its report «Perspectivas económicas 2027: Reconstruyendo Colombia» published in December 2026, projects that inflation will end 2027 at 5.5%, down from 6.8% it estimates for December 2026. Food would contribute the most to the slowdown, subtracting 0.46 percentage points from annual inflation. That does not mean food prices will fall. The firm's base case is that El Niño, a weather pattern that can cut harvests, keeps pressure on food prices in the first half of 2027. Its forecast is 0.7 points above the 4.8% projected by BanRep's technical staff.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Food would help slow inflation overall, but prices would stay high and El Niño could push some foods up in the first half of 2027."
+    },
+    {
+     "name": "Farmers and food producers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source does not say how El Niño or the forecast affects their output or income."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Inflation at 5.5% would stay above its target range, and its own staff forecast is lower, at 4.8%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombia's monthly food inflation in the first half of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's CPI releases with the El Niño scenario described by Corficolombiana."
+    },
+    {
+     "text": "Whether annual inflation falls below 6% by August 2027",
+     "due": "2027-08-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's CPI figure for August 2027."
+    },
+    {
+     "text": "The minimum wage increase set for 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the government's decision with the 7% increase assumed by Corficolombiana."
+    }
+   ],
+   "unknowns": [
+    "How strong and long El Niño will be",
+    "How much prices of individual foods will rise",
+    "Whether BanRep's 4.8% or Corficolombiana's 5.5% will be closer"
+   ],
+   "tags": [
+    "inflation",
+    "food",
+    "El Niño",
+    "Corficolombiana",
+    "BanRep",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If the forecast holds, inflation tends to slow as food stops adding to price increases, though prices stay high.",
+      "why_es": "Si el pronóstico se cumple, la inflación suele desacelerarse cuando los alimentos dejan de empujar los precios, aunque estos siguen altos."
+     },
+     {
+      "en": "Food prices at the store",
+      "es": "Precios de la comida en el mercado",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If El Niño cuts harvests, food prices tend to rise in the first half of the year.",
+      "why_es": "Si El Niño reduce las cosechas, los precios de los alimentos suelen subir en el primer semestre."
+     }
+    ]
+   },
+   "es": {
+    "title": "Corficolombiana espera que la inflación en Colombia baje a 5,5 % al cierre de 2027, con El Niño como riesgo para los alimentos",
+    "summary": "Corficolombiana, en su informe «Perspectivas económicas 2027: Reconstruyendo Colombia», publicado en diciembre de 2026, proyecta que la inflación cierre 2027 en 5,5 %, frente al 6,8 % que estima para diciembre de 2026. Los alimentos aportarían más a la desaceleración, con -0,46 puntos porcentuales a la inflación anual. Eso no significa que la comida vaya a bajar de precio. En su escenario base, El Niño, un fenómeno climático que puede reducir las cosechas, mantiene presión sobre los precios de los alimentos en el primer semestre de 2027. Su pronóstico está 0,7 puntos por encima del 4,8 % que proyecta el equipo técnico del BanRep.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Los alimentos ayudarían a frenar la inflación, pero los precios seguirían altos y El Niño podría subir algunos en el primer semestre de 2027."
+     },
+     {
+      "name": "Agricultores y productores de alimentos",
+      "reason": "La fuente no dice cómo afectan El Niño o el pronóstico su producción o sus ingresos."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Una inflación de 5,5 % seguiría por encima de su rango meta, y su propio equipo técnico proyecta menos, 4,8 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La inflación mensual de alimentos en Colombia en el primer semestre de 2027",
+      "note": "Comparar los reportes del IPC del DANE con el escenario de El Niño de Corficolombiana."
+     },
+     {
+      "text": "Si la inflación anual baja de 6 % en agosto de 2027",
+      "note": "Revisar la cifra del IPC de agosto de 2027 del DANE."
+     },
+     {
+      "text": "El aumento del salario mínimo definido para 2027",
+      "note": "Comparar la decisión del Gobierno con el 7 % que supone Corficolombiana."
+     }
+    ],
+    "unknowns": [
+     "Qué tan fuerte y largo será El Niño",
+     "Cuánto subirá el precio de cada alimento",
+     "Si estará más cerca el 4,8 % del BanRep o el 5,5 % de Corficolombiana"
+    ]
+   }
+  },
+  {
    "id": "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
    "title": "Colombia's new taxes could add 0.65 to 0.70 points to 2027 inflation, says XP economist",
    "category": "Macro data",
@@ -4936,277 +5187,9 @@
      "Cuántos contratos de vivienda sobre planos tendrán que revisarse"
     ]
    }
-  },
-  {
-   "id": "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
-   "title": "Colombia's 2027 minimum wage rises 10.1%, but higher salaries and pensions follow other rules",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-15",
-   "evidence": "B",
-   "source": {
-    "name": "El Colombiano",
-    "url": "https://www.elcolombiano.com/negocios/reajuste-salarios-pensiones-colombia-2027-aumento-minimo-AP44877153"
-   },
-   "summary": "The minimum wage in Colombia will rise 10.1% in 2027, from 1,750,905 pesos to 1,927,746 pesos a month. The transport allowance rises 18.13% to 294,254 pesos, so a worker who gets it will receive up to 2,222,000 pesos. According to lawyer Linndsay Ordóñez, no general law forces companies to raise salaries above the minimum by 10.1%. Pensions equal to the minimum rise 10.1%, while larger pensions rise with 2026 inflation (CPI) as certified by DANE.",
-   "actors": [
-    {
-     "name": "Workers paid the minimum wage",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Their basic pay rises 10.1% to 1,927,746 pesos, and the transport allowance rises 18.13%."
-    },
-    {
-     "name": "Workers earning above the minimum",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Their raise depends on contract, collective agreement or company policy, not on the 10.1%."
-    },
-    {
-     "name": "Pensioners with pensions above the minimum",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Their increase follows 2026 inflation, so it may differ from 10.1%."
-    },
-    {
-     "name": "Employers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "They must lift any salary below 1,927,746 pesos up to that floor."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will DANE report for 2026 inflation, which sets the increase for pensions above the minimum?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the DANE annual CPI release in early January 2027."
-    },
-    {
-     "text": "How much will companies raise salaries above the minimum for 2027?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Look for company and union wage agreements reported in early 2027."
-    }
-   ],
-   "unknowns": [
-    "What will 2026 inflation be, and so how much will larger pensions rise?",
-    "How many workers earn below the new minimum and need an adjustment?",
-    "How many companies will pass the 10.1% on to higher salaries?"
-   ],
-   "tags": [
-    "minimum wage",
-    "pensions",
-    "Colombia",
-    "CPI",
-    "wages",
-    "2027"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Pay for minimum-wage workers",
-      "es": "El sueldo de quienes ganan el mínimo",
-      "dir": 1,
-      "good": 1,
-      "why_en": "A higher legal minimum tends to raise the pay of those who earn it.",
-      "why_es": "Un mínimo legal más alto suele subir lo que reciben quienes ganan ese sueldo."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "A big minimum wage rise tends to push business costs and prices up.",
-      "why_es": "Un alza grande del mínimo suele subir los costos de las empresas y, con ellos, los precios."
-     }
-    ]
-   },
-   "es": {
-    "title": "El salario mínimo de Colombia sube 10,1 % en 2027, pero salarios altos y pensiones siguen otras reglas",
-    "summary": "El salario mínimo en Colombia subirá 10,1 % en 2027, de 1.750.905 pesos a 1.927.746 pesos al mes. El auxilio de transporte sube 18,13 % y llega a 294.254 pesos, así que quien lo recibe tendrá hasta 2.222.000 pesos. Según la abogada Linndsay Ordóñez, ninguna ley obliga a las empresas a subir 10,1 % los salarios que superan el mínimo. Las pensiones iguales al mínimo suben 10,1 %, y las más altas suben con la inflación de 2026 (IPC) certificada por el DANE.",
-    "actors": [
-     {
-      "name": "Trabajadores que ganan el mínimo",
-      "reason": "Su salario básico sube 10,1 % a 1.927.746 pesos y el auxilio de transporte sube 18,13 %."
-     },
-     {
-      "name": "Trabajadores que ganan más del mínimo",
-      "reason": "Su aumento depende del contrato, de un acuerdo colectivo o de la política de la empresa, no del 10,1 %."
-     },
-     {
-      "name": "Pensionados con mesadas superiores al mínimo",
-      "reason": "Su aumento sigue la inflación de 2026, así que puede ser distinto de 10,1 %."
-     },
-     {
-      "name": "Empleadores",
-      "reason": "Deben subir cualquier salario por debajo de 1.927.746 pesos hasta ese piso."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Cuál será la inflación de 2026 que reporte el DANE y que define el aumento de las pensiones superiores al mínimo?",
-      "note": "Revisar el dato anual del IPC del DANE a comienzos de enero de 2027."
-     },
-     {
-      "text": "¿Cuánto subirán las empresas los salarios superiores al mínimo en 2027?",
-      "note": "Buscar acuerdos salariales de empresas y sindicatos a comienzos de 2027."
-     }
-    ],
-    "unknowns": [
-     "¿Cuál será la inflación de 2026 y, con ella, cuánto subirán las pensiones más altas?",
-     "¿Cuántos trabajadores ganan menos del nuevo mínimo y necesitan ajuste?",
-     "¿Cuántas empresas trasladarán el 10,1 % a los salarios más altos?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-",
-   "title": "Fed's Williams says more rate hikes will likely be appropriate next year",
-   "category": "Central banks",
-   "region": "US / Global",
-   "eventDate": "2026-12-15",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-   },
-   "summary": "New York Fed President John Williams said more interest rate increases will likely be appropriate next year. He said inflation is much too high and that price pressure from the AI boom has become a lasting driver of inflation. He expects unemployment to fall as low as 3.75% and inflation to return to the Fed's 2% target by 2029. Less than a week earlier, the Fed raised its key rate by a quarter point to a range of 4% to 4.25%, and officials signaled at least two more increases in 2027.",
-   "actors": [
-    {
-     "name": "Borrowers in the US",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Further rate increases would tend to raise the cost of loans and credit cards."
-    },
-    {
-     "name": "Savers in the US",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Higher Fed rates tend to lift what savings accounts and CDs pay."
-    },
-    {
-     "name": "Housing sector",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Williams said residential investment is weak, and higher rates tend to weigh further on home buying."
-    },
-    {
-     "name": "AI-related companies",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Williams said AI is fueling strong spending, but it is also pushing up inflation, which prompts higher rates."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will the Fed decide at its next meeting on Jan. 26-27?",
-     "due": "2027-01-27",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's statement after the meeting."
-    },
-    {
-     "text": "Will inflation readings slow in the coming months?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next CPI releases with earlier months."
-    },
-    {
-     "text": "Will unemployment keep falling toward 3.75%?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check monthly jobs reports from the Labor Department."
-    }
-   ],
-   "unknowns": [
-    "How many more rate increases Williams thinks are needed.",
-    "How long AI-driven price pressure will last.",
-    "How much tariffs and energy prices will add to inflation."
-   ],
-   "tags": [
-    "Fed",
-    "Williams",
-    "interest rates",
-    "inflation",
-    "AI"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
-      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por créditos y tarjetas."
-     },
-     {
-      "en": "What a CD pays",
-      "es": "Lo que paga un CD",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Higher Fed rates tend to lift what banks pay on CDs and savings.",
-      "why_es": "Con tasas más altas de la Fed, los bancos suelen pagar más por CD y ahorros."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Higher rates tend to cool spending, which tends to slow price increases.",
-      "why_es": "Tasas más altas suelen enfriar el gasto, lo que suele frenar el alza de precios."
-     }
-    ]
-   },
-   "es": {
-    "title": "Williams, de la Fed, dice que más alzas de tasas serán probablemente apropiadas el próximo año",
-    "summary": "John Williams, presidente de la Fed de Nueva York, dijo que más alzas de tasas de interés serán probablemente apropiadas el próximo año. Afirmó que la inflación es demasiado alta y que la presión sobre los precios por el auge de la inteligencia artificial se volvió un motor persistente. Espera que el desempleo baje hasta 3,75 % y que la inflación vuelva a la meta de 2 % de la Fed en 2029. Hace menos de una semana la Fed subió su tasa un cuarto de punto, a un rango de 4 % a 4,25 %, y sus funcionarios anticiparon al menos dos alzas más en 2027.",
-    "actors": [
-     {
-      "name": "Deudores en EE. UU.",
-      "reason": "Nuevas alzas de tasas suelen encarecer los créditos y las tarjetas."
-     },
-     {
-      "name": "Ahorradores en EE. UU.",
-      "reason": "Tasas más altas de la Fed suelen mejorar lo que pagan las cuentas de ahorro y los CD."
-     },
-     {
-      "name": "Sector de vivienda",
-      "reason": "Williams dijo que la inversión residencial está débil, y tasas más altas suelen pesar más sobre la compra de vivienda."
-     },
-     {
-      "name": "Empresas ligadas a la inteligencia artificial",
-      "reason": "Williams dijo que la IA impulsa un gasto fuerte, pero también sube la inflación, lo que lleva a tasas más altas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué decidirá la Fed en su próxima reunión del 26 y 27 de enero?",
-      "note": "Revisar el comunicado de la Fed tras la reunión."
-     },
-     {
-      "text": "¿Se moderarán las cifras de inflación en los próximos meses?",
-      "note": "Comparar los próximos datos del IPC con los meses previos."
-     },
-     {
-      "text": "¿Seguirá bajando el desempleo hacia 3,75 %?",
-      "note": "Revisar los informes mensuales de empleo del Departamento de Trabajo."
-     }
-    ],
-    "unknowns": [
-     "Cuántas alzas más de tasas cree Williams que se necesitan.",
-     "Cuánto durará la presión sobre los precios por la inteligencia artificial.",
-     "Cuánto sumarán los aranceles y la energía a la inflación."
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-29T11:32:55.551610+00:00",
+ "updatedAt": "2026-12-29T17:50:39.231119+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",

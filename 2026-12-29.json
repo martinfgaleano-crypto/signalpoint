@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-29T11:30:33.566203+00:00",
+ "generatedAt": "2026-12-29T17:48:39.640336+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "0 (first date: Mon, 21 Dec 2026 21:00:00 GMT)",
-  "US Energy Information Administration": "0 (first date: Mon, 21 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-29 11:00:00)",
-  "Portafolio": "10 (first date: 2026-12-28T18:37:02-05:00)",
-  "La República": "60 (first date: Tue, 29 Dec 2026 11:17:56 +0000)",
-  "Bloomberg Línea": "6 (first date: Tue, 29 Dec 2026 10:00:00 +0000)",
-  "Bloomberg Línea (economía)": "7 (first date: Tue, 29 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "11 (first date: Tue, 29 Dec 2026 10:19:27 +0000)",
-  "El Colombiano (negocios)": "25 (first date: Mon, 28 Dec 2026 23:34:41 GMT)",
+  "US Energy Information Administration": "1 (first date: Tue, 29 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-29 17:40:00)",
+  "Portafolio": "10 (first date: 2026-12-29T12:23:46-05:00)",
+  "La República": "60 (first date: Tue, 29 Dec 2026 17:41:52 +0000)",
+  "Bloomberg Línea": "9 (first date: Tue, 29 Dec 2026 16:33:06 +0000)",
+  "Bloomberg Línea (economía)": "8 (first date: Sun, 24 Aug 2025 10:00:00 +0000)",
+  "Semana (economía)": "15 (first date: Tue, 29 Dec 2026 17:40:13 +0000)",
+  "El Colombiano (negocios)": "33 (first date: Tue, 29 Dec 2026 17:27:07 GMT)",
   "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "2 (first date: Mon, 28 Dec 2026 03:51:54 GMT)",
-  "CNBC Finance": "2 (first date: Mon, 28 Dec 2026 17:31:11 GMT)",
+  "CNBC Finance": "3 (first date: Tue, 29 Dec 2026 14:51:07 GMT)",
   "NPR Business": "2 (first date: Tue, 29 Dec 2026 05:00:00 -0500)",
   "NPR Economy": "3 (first date: Mon, 28 Dec 2026 04:50:07 -0500)",
-  "PBS NewsHour (economy)": "2 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
-  "CBS MoneyWatch": "5 (first date: Mon, 28 Dec 2026 21:50:05 -0500)",
-  "The Guardian (US business)": "1 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+  "PBS NewsHour (economy)": "1 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
+  "CBS MoneyWatch": "8 (first date: Tue, 29 Dec 2026 11:15:51 -0500)",
+  "The Guardian (US business)": "0 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
  },
  "briefs": [
   {
@@ -390,6 +390,483 @@
      "¿Responderá la Fed a la presión del presidente?"
     ]
    }
+  },
+  {
+   "id": "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+   "title": "Corficolombiana expects Colombian inflation to fall to 5.5% by end of 2027, with El Niño a risk for food",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/precio-alimentos-colombia-2027-proyecciones-corficolombiana-inflacion-MB45334769"
+   },
+   "summary": "Corficolombiana, in its report «Perspectivas económicas 2027: Reconstruyendo Colombia» published in December 2026, projects that inflation will end 2027 at 5.5%, down from 6.8% it estimates for December 2026. Food would contribute the most to the slowdown, subtracting 0.46 percentage points from annual inflation. That does not mean food prices will fall. The firm's base case is that El Niño, a weather pattern that can cut harvests, keeps pressure on food prices in the first half of 2027. Its forecast is 0.7 points above the 4.8% projected by BanRep's technical staff.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Food would help slow inflation overall, but prices would stay high and El Niño could push some foods up in the first half of 2027."
+    },
+    {
+     "name": "Farmers and food producers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "The source does not say how El Niño or the forecast affects their output or income."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Inflation at 5.5% would stay above its target range, and its own staff forecast is lower, at 4.8%."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombia's monthly food inflation in the first half of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE's CPI releases with the El Niño scenario described by Corficolombiana."
+    },
+    {
+     "text": "Whether annual inflation falls below 6% by August 2027",
+     "due": "2027-08-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check DANE's CPI figure for August 2027."
+    },
+    {
+     "text": "The minimum wage increase set for 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the government's decision with the 7% increase assumed by Corficolombiana."
+    }
+   ],
+   "unknowns": [
+    "How strong and long El Niño will be",
+    "How much prices of individual foods will rise",
+    "Whether BanRep's 4.8% or Corficolombiana's 5.5% will be closer"
+   ],
+   "tags": [
+    "inflation",
+    "food",
+    "El Niño",
+    "Corficolombiana",
+    "BanRep",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If the forecast holds, inflation tends to slow as food stops adding to price increases, though prices stay high.",
+      "why_es": "Si el pronóstico se cumple, la inflación suele desacelerarse cuando los alimentos dejan de empujar los precios, aunque estos siguen altos."
+     },
+     {
+      "en": "Food prices at the store",
+      "es": "Precios de la comida en el mercado",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If El Niño cuts harvests, food prices tend to rise in the first half of the year.",
+      "why_es": "Si El Niño reduce las cosechas, los precios de los alimentos suelen subir en el primer semestre."
+     }
+    ]
+   },
+   "es": {
+    "title": "Corficolombiana espera que la inflación en Colombia baje a 5,5 % al cierre de 2027, con El Niño como riesgo para los alimentos",
+    "summary": "Corficolombiana, en su informe «Perspectivas económicas 2027: Reconstruyendo Colombia», publicado en diciembre de 2026, proyecta que la inflación cierre 2027 en 5,5 %, frente al 6,8 % que estima para diciembre de 2026. Los alimentos aportarían más a la desaceleración, con -0,46 puntos porcentuales a la inflación anual. Eso no significa que la comida vaya a bajar de precio. En su escenario base, El Niño, un fenómeno climático que puede reducir las cosechas, mantiene presión sobre los precios de los alimentos en el primer semestre de 2027. Su pronóstico está 0,7 puntos por encima del 4,8 % que proyecta el equipo técnico del BanRep.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Los alimentos ayudarían a frenar la inflación, pero los precios seguirían altos y El Niño podría subir algunos en el primer semestre de 2027."
+     },
+     {
+      "name": "Agricultores y productores de alimentos",
+      "reason": "La fuente no dice cómo afectan El Niño o el pronóstico su producción o sus ingresos."
+     },
+     {
+      "name": "BanRep",
+      "reason": "Una inflación de 5,5 % seguiría por encima de su rango meta, y su propio equipo técnico proyecta menos, 4,8 %."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La inflación mensual de alimentos en Colombia en el primer semestre de 2027",
+      "note": "Comparar los reportes del IPC del DANE con el escenario de El Niño de Corficolombiana."
+     },
+     {
+      "text": "Si la inflación anual baja de 6 % en agosto de 2027",
+      "note": "Revisar la cifra del IPC de agosto de 2027 del DANE."
+     },
+     {
+      "text": "El aumento del salario mínimo definido para 2027",
+      "note": "Comparar la decisión del Gobierno con el 7 % que supone Corficolombiana."
+     }
+    ],
+    "unknowns": [
+     "Qué tan fuerte y largo será El Niño",
+     "Cuánto subirá el precio de cada alimento",
+     "Si estará más cerca el 4,8 % del BanRep o el 5,5 % de Corficolombiana"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-gold-rises-0-3-to-us-3-605-02-an-ounce-as-invest",
+   "title": "Gold rises 0.3% to US$3,605.02 an ounce as investors await Fed meeting minutes",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-29-de-diciembre-4555740"
+   },
+   "summary": "Spot gold rose 0.3% to US$3,605.02 an ounce on Tuesday, according to Reuters via La República. The dollar paused its rise and some buyers looked for bargains after heavy losses this year. Gains are limited by high US Treasury bond yields (what the government pays to borrow) and expectations of further Fed rate increases, said Zain Vawda of Audacity Capital. Gold is headed for its worst year since 2013, down about 36% from its January record of US$5,594.82. The Fed raised rates by 25 basis points (0.25 percentage points) this month, and the minutes of that meeting come out Wednesday.",
+   "actors": [
+    {
+     "name": "Gold investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Gold gained on the day, but it is still about 36% below its January record."
+    },
+    {
+     "name": "Foreign buyers of gold",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A dollar that stops rising keeps gold, priced in dollars, from getting more expensive for them."
+    },
+    {
+     "name": "Fed",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Its minutes may show whether more rate increases are coming, which affects how attractive gold is."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed minutes say about future rate decisions?",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the minutes published Wednesday and the gold price reaction."
+    },
+    {
+     "text": "How will gold close the year compared with its January record?",
+     "due": "2026-12-31",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the year-end spot price with US$5,594.82 an ounce."
+    }
+   ],
+   "unknowns": [
+    "What will the Fed minutes show about the pace of rate increases?",
+    "Will the bargain buying continue?",
+    "Will the dollar keep rising after its pause?"
+   ],
+   "tags": [
+    "gold",
+    "Fed",
+    "dollar",
+    "interest rates",
+    "precious metals"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, further Fed rate increases tend to make borrowing more expensive.",
+      "why_es": "Si pasa, nuevas alzas de tasas de la Fed suelen encarecer el crédito."
+     },
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "Higher US rates tend to strengthen the dollar, which hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Tasas más altas en EE. UU. suelen fortalecer el dólar, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     }
+    ]
+   },
+   "es": {
+    "title": "El oro sube 0,3 % a US$3.605,02 la onza mientras se esperan las minutas de la Fed",
+    "summary": "El oro al contado subió 0,3 % el martes, a US$3.605,02 la onza, según Reuters en La República. El dólar frenó su alza y algunos compradores buscaron precios bajos tras las fuertes pérdidas del año. Las subidas se ven limitadas por el alto rendimiento de los bonos del Tesoro de EE. UU. (lo que paga el gobierno por endeudarse) y por la expectativa de más alzas de tasas de la Fed, dijo Zain Vawda, de Audacity Capital. El oro va hacia su peor año desde 2013, con una caída de cerca de 36 % frente a su máximo de enero de US$5.594,82. La Fed subió las tasas 25 puntos básicos (0,25 puntos porcentuales) este mes y las minutas de esa reunión salen el miércoles.",
+    "actors": [
+     {
+      "name": "Inversionistas en oro",
+      "reason": "El oro subió en el día, pero sigue cerca de 36 % por debajo de su máximo de enero."
+     },
+     {
+      "name": "Compradores extranjeros de oro",
+      "reason": "Si el dólar deja de subir, el oro, que se cotiza en dólares, no se les encarece."
+     },
+     {
+      "name": "Fed",
+      "reason": "Sus minutas pueden mostrar si vienen más alzas de tasas, lo que cambia el atractivo del oro."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué dirán las minutas de la Fed sobre sus próximas decisiones de tasas?",
+      "note": "Revisar las minutas del miércoles y la reacción del precio del oro."
+     },
+     {
+      "text": "¿Cómo cerrará el oro el año frente a su máximo de enero?",
+      "note": "Comparar el precio al contado de fin de año con US$5.594,82 la onza."
+     }
+    ],
+    "unknowns": [
+     "¿Qué mostrarán las minutas de la Fed sobre el ritmo de las alzas de tasas?",
+     "¿Seguirá la compra de oro a precios bajos?",
+     "¿Volverá a subir el dólar tras su pausa?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-sunday-and-holiday-pay-in-colombia-rises-to-18-3",
+   "title": "Sunday and holiday pay in Colombia rises to 18,359 pesos an hour in July 2027",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/salario-minimo-2027-asi-quedara-el-pago-por-trabajar-domingos-y-festivos-en-colombia-509197"
+   },
+   "summary": "According to Portafolio, Decree 1985 of 2026 set the 2027 minimum wage at 1,927,746 pesos a month, a 10.10% increase. From January 1, a daytime hour worked on a Sunday or holiday pays 17,442 pesos. From July 1, it pays 18,359 pesos, when the labor reform's surcharge rises from 90% to 100%. The transport allowance rises 18.13% to 294,254 pesos a month, and it is not counted when calculating the hourly pay.",
+   "actors": [
+    {
+     "name": "Workers paid the minimum wage who work Sundays and holidays",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each daytime hour on those days pays 917 pesos more from July than in the first half of the year."
+    },
+    {
+     "name": "Employers with Sunday and holiday shifts",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The higher minimum wage and the larger surcharge raise the cost of those shifts, in two steps: January and July."
+    },
+    {
+     "name": "Payroll and accounting teams",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They must apply two different rates during the year, depending on the date of the shift."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Do employers apply the 100% surcharge from July 1, 2027?",
+     "due": "2027-07-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check July payslips and Ministry of Labor statements."
+    },
+    {
+     "text": "How do companies with Sunday and holiday shifts adjust schedules and costs?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review business association comments and company reports during 2027."
+    }
+   ],
+   "unknowns": [
+    "How many workers receive Sunday and holiday pay at the minimum wage?",
+    "How much will the higher surcharge add to total labor costs for businesses?"
+   ],
+   "tags": [
+    "minimum wage",
+    "labor reform",
+    "Sunday surcharge",
+    "Colombia",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Pay for Sunday and holiday work",
+      "es": "El pago por trabajar domingos y festivos",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage and a larger surcharge tend to raise what each hour on those days pays.",
+      "why_es": "Un salario mínimo más alto y un recargo mayor suelen subir lo que paga cada hora en esos días."
+     },
+     {
+      "en": "Hiring costs for businesses",
+      "es": "Los costos de contratar para las empresas",
+      "dir": 1,
+      "good": 0,
+      "why_en": "Higher pay per hour tends to raise what employers spend on weekend and holiday shifts.",
+      "why_es": "Un mayor pago por hora suele subir lo que gastan las empresas en turnos de fines de semana y festivos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El pago por trabajar domingos y festivos en Colombia sube a $18.359 la hora en julio de 2027",
+    "summary": "Según Portafolio, el Decreto 1985 de 2026 fijó el salario mínimo de 2027 en $1.927.746 al mes, un aumento de 10,10 %. Desde el 1 de enero, la hora diurna de domingo o festivo se paga a $17.442. Desde el 1 de julio se paga a $18.359, cuando el recargo de la reforma laboral pasa de 90 % a 100 %. El auxilio de transporte sube 18,13 % y queda en $294.254 al mes. Ese auxilio no cuenta para calcular el valor de la hora.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo que laboran domingos y festivos",
+      "reason": "Desde julio cada hora diurna en esos días paga $917 más que en el primer semestre."
+     },
+     {
+      "name": "Empleadores con turnos en domingos y festivos",
+      "reason": "El mayor salario mínimo y el recargo más alto encarecen esos turnos, en dos pasos: enero y julio."
+     },
+     {
+      "name": "Equipos de nómina y contabilidad",
+      "reason": "Deben aplicar dos tarifas distintas durante el año, según la fecha del turno."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Aplican las empresas el recargo de 100 % desde el 1 de julio de 2027?",
+      "note": "Revisar las colillas de pago de julio y los comunicados del Ministerio del Trabajo."
+     },
+     {
+      "text": "¿Cómo ajustan horarios y costos las empresas con turnos en domingos y festivos?",
+      "note": "Revisar comentarios de gremios e informes de empresas durante 2027."
+     }
+    ],
+    "unknowns": [
+     "¿Cuántos trabajadores con salario mínimo reciben pago por domingos y festivos?",
+     "¿Cuánto sumará el mayor recargo a los costos laborales de las empresas?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "title": "The dollar opened at 3,400.86 pesos in Colombia, 6.05 pesos below the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Semana",
+    "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-a-la-baja-la-divisa-estadounidense-abrio-mas-barata-la-jornada-del-martes/202636/"
+   },
+   "summary": "The dollar opened on Tuesday, December 29, at 3,400.86 pesos. That is 6.05 pesos below the official rate (the TRM, set by the financial regulator Superfinanciera) of 3,406.91 pesos. During the morning it reached a high of 3,406 pesos and a low of 3,400 pesos. Semana says Brent oil rose because of escalating conflict in the Persian Gulf and the continued US naval blockade of the Strait of Hormuz.",
+   "actors": [
+    {
+     "name": "Importers and people with debts in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Semana says a falling dollar can favor those with payments or commitments in dollars."
+    },
+    {
+     "name": "Colombian households and firms buying imported goods",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Semana notes a higher dollar can raise the cost of some imported products, so a lower one eases that pressure."
+    },
+    {
+     "name": "Colombian companies with high profits",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The new Ley de Rescate Económico adds a surcharge on corporate income for firms above 38,000 UVT (a tax unit)."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the dollar closes against the official rate on December 29",
+     "due": "2026-12-29",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the closing price reported by Semana or Superfinanciera with 3,406.91 pesos."
+    },
+    {
+     "text": "Whether oil prices keep rising with the Persian Gulf conflict",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily Brent quotes in financial press."
+    },
+    {
+     "text": "How the new tax measures take effect",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review official announcements on the Ley de Rescate Económico."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar stay below the official rate through the day?",
+    "How much will higher oil prices help Colombia's external accounts?",
+    "How will the new corporate surcharge affect companies?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "TRM",
+    "oil",
+    "peso"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "The dollar opened lower than the official rate, which helps whoever pays in dollars and hurts whoever receives them.",
+      "why_es": "El dólar abrió por debajo de la tasa oficial, lo que ayuda a quien paga en dólares y perjudica a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to lower the cost of imported products.",
+      "why_es": "Un dólar más barato suele abaratar los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió en 3.400,86 pesos en Colombia, 6,05 pesos por debajo de la TRM",
+    "summary": "El dólar abrió este martes 29 de diciembre en 3.400,86 pesos. Eso son 6,05 pesos menos que la TRM (tasa oficial fijada por la Superfinanciera), de 3.406,91 pesos. En la mañana llegó a un máximo de 3.406 pesos y a un mínimo de 3.400 pesos. Según Semana, el petróleo Brent subió por la escalada bélica en el golfo Pérsico y el bloqueo naval estadounidense del estrecho de Ormuz.",
+    "actors": [
+     {
+      "name": "Importadores y personas con deudas en dólares",
+      "reason": "Según Semana, un dólar más bajo puede favorecer a quienes tienen pagos o compromisos en dólares."
+     },
+     {
+      "name": "Hogares y empresas que compran bienes importados",
+      "reason": "Semana indica que un dólar más alto puede encarecer algunos productos importados, así que uno más bajo alivia ese costo."
+     },
+     {
+      "name": "Empresas colombianas con altas utilidades",
+      "reason": "La nueva Ley de Rescate Económico crea una sobretasa de renta para empresas que superen los 38.000 UVT (unidad tributaria)."
+     }
+    ],
+    "watch": [
+     {
+      "text": "En cuánto cierra el dólar frente a la TRM el 29 de diciembre",
+      "note": "Comparar el cierre reportado por Semana o la Superfinanciera con 3.406,91 pesos."
+     },
+     {
+      "text": "Si el petróleo sigue subiendo con el conflicto en el golfo Pérsico",
+      "note": "Revisar las cotizaciones diarias del Brent en la prensa financiera."
+     },
+     {
+      "text": "Cómo entran en vigor las nuevas medidas tributarias",
+      "note": "Revisar los anuncios oficiales sobre la Ley de Rescate Económico."
+     }
+    ],
+    "unknowns": [
+     "¿Se mantendrá el dólar por debajo de la TRM durante el día?",
+     "¿Cuánto ayudará el petróleo más caro a las cuentas externas de Colombia?",
+     "¿Cómo afectará la sobretasa a las empresas?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -402,22 +879,22 @@
   }
  ],
  "candidates": {
-  "from_feeds": 192,
-  "after_filter": 53,
+  "from_feeds": 211,
+  "after_filter": 54,
   "sample": [
-   "Tasas de interés en Colombia 2027: cuándo bajarían y qué pasará con tarjetas, hipotecas y ",
-   "Servicios de hogar, salud y transporte, los más expuestos al alza del salario mínimo",
-   "¿Se viene un 2027 más caro? Nuevos impuestos de la Ley de Rescate subirían la inflación 0,",
-   "Dólar en Colombia cerró con leve alza en $3.419 tras ataque de EE. UU. a Cuba y choques de",
+   "Alimentos en Colombia: inflación sería de 5,5% en 2027, pero algunos precios podrían subir",
+   "Precio del oro sube mientras el mercado centra su atención en las minutas de la FED",
+   "Salario mínimo 2027: así quedará el pago por trabajar domingos y festivos en Colombia",
+   "Dólar a la baja: la divisa estadounidense abrió más barata la jornada del martes",
    "Producer Price Index: November 2026 (BLS data)",
    "A look at the U.S. economy in 2026",
    "Japan’s megabanks are betting billions on India’s credit boom",
    "Stock market sinks after U.S. airstrikes against Cuba"
   ],
   "dropped": {
-   "seen": 11,
-   "skip": 3,
-   "no_topic": 122,
+   "seen": 14,
+   "skip": 7,
+   "no_topic": 133,
    "duplicate": 3
   },
   "raw_sample": [
@@ -437,33 +914,39 @@
     "Producer Price Index: November 2026 (BLS data)"
    ],
    [
-    "B",
+    "A",
     0,
-    "Desde julio de 2027 el recibo de la energía en Colombia va a volver a "
+    "U.S. natural gas pipeline exports to Mexico hit record high in 3rd qua"
    ],
    [
     "B",
     0,
-    "Madecentro supera $1 billón en ventas y alista su expansión para 2027 "
+    "Entrevista | Schrader Camargo apunta a nuevos negocios e inversiones t"
    ],
    [
     "B",
     0,
-    "McCain apuesta por nuevas categorías e inversiones para crecer en Colo"
+    "Gobierno De la Espriella interviene importante caja de compensación po"
    ]
   ]
  },
  "this_run": [
-  "Bloomberg Línea (economía) | Tasas de interés en Colombia 2027: cuándo bajarían y qué pasará con tarjetas, hipotecas y ",
-  "La República | Servicios de hogar, salud y transporte, los más expuestos al alza del salario mínimo",
-  "El Colombiano (negocios) | ¿Se viene un 2027 más caro? Nuevos impuestos de la Ley de Rescate subirían la inflación 0,",
-  "Valora Analitik | Dólar en Colombia cerró con leve alza en $3.419 tras ataque de EE. UU. a Cuba y choques de"
+  "El Colombiano (negocios) | Alimentos en Colombia: inflación sería de 5,5% en 2027, pero algunos precios podrían subir",
+  "La República | Precio del oro sube mientras el mercado centra su atención en las minutas de la FED",
+  "Portafolio | Salario mínimo 2027: así quedará el pago por trabajar domingos y festivos en Colombia",
+  "Semana (economía) | Dólar a la baja: la divisa estadounidense abrió más barata la jornada del martes"
  ],
  "duplicates_skipped": [
   {
-   "title": "Economía crecería 1,6% y desempleo subiría a 9,4% en 2027, según cifras de la Anif",
-   "url": "https://www.larepublica.co/economia/economia-creceria-1-6-y-desempleo-subiria-a-9-4-en-2027-segun-cifras-de-la-anif-4555378",
+   "title": "Economía crecería 1,6% y desempleo subiría a 9,4% en 2027, según cifras de Anif",
+   "url": "https://www.larepublica.co/economia/economia-creceria-1-6-y-desempleo-subiria-a-9-4-en-2027-segun-cifras-de-anif-4555378",
    "duplicate_of": "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia abre a la baja en $3.400 mientras el petróleo repunta por tensión en Ormuz",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-a-la-baja-en-3-400-mientras-el-petroleo-repunta-por-tension-en-ormuz/",
+   "duplicate_of": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
    "why": "same distinctive figure"
   },
   {
@@ -471,12 +954,6 @@
    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-supera-barrera-3-400-tras-ataque-ee-uu-a-cuba-menor-liquidez/",
    "duplicate_of": "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "Supersociedades autoriza fusión de Ecopetrol con Parque Solar Portón del Sol",
-   "url": "https://www.elcolombiano.com/negocios/supersociedades-autoriza-fusion-ecopetrol-parque-solar-porton-del-sol-EA45323106",
-   "duplicate_of": "https://www.valoraanalitik.com/ahora-supersociedades-autoriza-fusion-empresarial-entre-ecopetrol-y-parque-solar-porton-del-sol/",
-   "why": "title 73% the same"
   }
  ],
  "audit": [
@@ -591,6 +1068,109 @@
      "0.25"
     ]
    }
+  },
+  {
+   "id": "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+   "title": "Corficolombiana expects Colombian inflation to fall to 5.5% by end of 2027, with El Niño a risk for food",
+   "url": "https://www.elcolombiano.com/negocios/precio-alimentos-colombia-2027-proyecciones-corficolombiana-inflacion-MB45334769",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "'BanRep' is not explained as Colombia's central bank (Banco de la República) in the summary, and 'DANE' and 'CPI' appear in the watch notes without explanation.",
+     "English watch item says inflation falls below 6% 'by August 2027' while the Spanish says 'en agosto de 2027'. The meaning is very close, and the source says inflation would only drop below 6% in August.",
+     "'0.7 points' could read '0.7 percentage points' for clarity.",
+     "'That does not mean food prices will fall' slightly simplifies the source, which says not all foods will fall in price and households will not see a general price drop."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Actor 'Farmers and food producers' (impact: adverse): the source never discusses how El Niño or the forecast affects farmers or producers. Their impact could cut either way, since lower output may be offset by higher prices, so 'adverse' is asserted without support.",
+      "The same actor's reason attributes the claim to Corficolombiana ('according to the report' / 'Según el informe'). In the source, the line that weather 'can affect water availability, agricultural production cycles' is the newspaper's own explanation, not a statement attributed to the report. The report's quoted risk is about pressure on food and energy tariffs. This is a misattribution."
+     ],
+     "minor": [
+      "Summary says 'That does not mean food prices will fall'. The source says it does not mean that all foods will fall in price or that households will see a general drop. Closer wording would be 'not all food prices will fall'.",
+      "The summary says '0.7 points' for the gap with BanRep's forecast. Writing 'percentage points' would be clearer for a lay reader.",
+      "'BanRep' is not spelled out (Banco de la República, Colombia's central bank) at first mention."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-29T17:50:38.754229+00:00"
+  },
+  {
+   "id": "2026-12-29-gold-rises-0-3-to-us-3-605-02-an-ounce-as-invest",
+   "title": "Gold rises 0.3% to US$3,605.02 an ounce as investors await Fed meeting minutes",
+   "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-29-de-diciembre-4555740",
+   "gate": "pass",
+   "numbers_missing": [
+    "0,25",
+    "0.25"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "'Fed' is never spelled out as the US Federal Reserve (the US central bank). A one-time gloss would help readers with no finance training.",
+     "'Spot gold' / 'oro al contado' and 'minutes' / 'minutas' are not explained. A short gloss would help: 'price for immediate delivery' and 'official record of the meeting'.",
+     "The title figure has no date. The date appears in the summary ('Tuesday') and in eventDate, so this is not misleading, but adding the date to the title would be clearer.",
+     "The summary could add the source's 83% market-implied probability (CME FedWatch) of a January rate increase. It would support the 'further Fed rate increases' framing."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-29-sunday-and-holiday-pay-in-colombia-rises-to-18-3",
+   "title": "Sunday and holiday pay in Colombia rises to 18,359 pesos an hour in July 2027",
+   "url": "https://www.portafolio.co/economia/salario-minimo-2027-asi-quedara-el-pago-por-trabajar-domingos-y-festivos-en-colombia-509197",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "The title does not say the 18,359-peso figure applies to daytime hours paid at the minimum wage. A reader could think it applies to all Sunday work. The summary makes this clear.",
+     "The summary could briefly explain that the 90%/100% surcharge is extra pay on top of the ordinary hourly wage of about 9,180 pesos, which the source gives. This would help readers with no payroll background.",
+     "The 'mixed' impact for payroll and accounting teams is more an extra task than a gain or loss. It is supported by the source's remark that the distinction matters for payroll, but it adds little."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "title": "The dollar opened at 3,400.86 pesos in Colombia, 6.05 pesos below the official rate",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-a-la-baja-la-divisa-estadounidense-abrio-mas-barata-la-jornada-del-martes/202636/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The third actor is labelled 'companies with high profits' / 'empresas con altas utilidades', but the source only says the RUGE surcharge applies to companies exceeding 38,000 UVT and does not say what the threshold measures. 'Companies above the 38,000 UVT threshold' would match the source more closely.",
+     "The first actor adds 'Importers' to the source's 'those with payments or commitments in dollars'. This is a reasonable reading but goes slightly beyond the source's wording.",
+     "The category 'Macro data' could arguably be 'Markets/FX' for a daily dollar opening quote."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-29T17:50:38.766591+00:00"
   }
  ],
  "lifecycle": {
@@ -599,10 +1179,12 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-29T11:32:55.306371+00:00",
+  "checkedAt": "2026-12-29T17:50:38.766628+00:00",
   "stories": 40,
   "with_analysis": 0,
   "missing": [
+   "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
    "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
    "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
    "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
@@ -640,9 +1222,7 @@
    "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
    "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
    "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
-   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
-   "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
-   "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-"
+   "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg"
   ],
   "removed": [],
   "supabase_checked": false
@@ -650,7 +1230,7 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 6,
+   "draft": 5,
    "review": 5
   },
   "limits": {
@@ -659,23 +1239,23 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 2,
+  "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 34699,
-    "out": 11919
+    "in": 29655,
+    "out": 9359
    },
    "review": {
-    "in": 24798,
-    "out": 6084
+    "in": 26302,
+    "out": 5780
    }
   },
   "money": {
-   "run_usd": 0.4095,
-   "today_usd": 0.4095,
+   "run_usd": 0.3737,
+   "today_usd": 0.7832,
    "allow_today_usd": 2.6766,
-   "run_limit_usd": 1.3383,
-   "month_usd": 12.3797,
+   "run_limit_usd": 2.6766,
+   "month_usd": 12.7534,
    "month_cap_usd": 20.0
   },
   "hit": []

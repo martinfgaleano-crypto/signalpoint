@@ -1739,6 +1739,8 @@
    "insight_status": {
     "with_analysis": 0,
     "missing": [
+     "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+     "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
      "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
      "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
      "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
@@ -1776,21 +1778,19 @@
      "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
      "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
      "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
-     "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
-     "2026-12-15-colombia-s-2027-minimum-wage-rises-10-1-but-high",
-     "2026-12-15-fed-s-williams-says-more-rate-hikes-will-likely-"
+     "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg"
     ],
     "removed": []
    },
-   "drafted": 3,
+   "drafted": 7,
    "rejected_by_gate": 1,
-   "held_by_review": 2,
-   "published": 1,
+   "held_by_review": 4,
+   "published": 3,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 0,
+   "fixed_then_published": 1,
    "last_run": {
     "calls": {
-     "draft": 6,
+     "draft": 5,
      "review": 5
     },
     "limits": {
@@ -1799,28 +1799,28 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 2,
+    "fixes": 1,
     "tokens": {
      "draft": {
-      "in": 34699,
-      "out": 11919
+      "in": 29655,
+      "out": 9359
      },
      "review": {
-      "in": 24798,
-      "out": 6084
+      "in": 26302,
+      "out": 5780
      }
     },
     "money": {
-     "run_usd": 0.4095,
-     "today_usd": 0.4095,
+     "run_usd": 0.3737,
+     "today_usd": 0.7832,
      "allow_today_usd": 2.6766,
-     "run_limit_usd": 1.3383,
-     "month_usd": 12.3797,
+     "run_limit_usd": 2.6766,
+     "month_usd": 12.7534,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 4
+   "short_of_min": 2
   }
  }
 }
