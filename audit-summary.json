@@ -1827,6 +1827,10 @@
    "insight_status": {
     "with_analysis": 0,
     "missing": [
+     "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+     "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+     "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+     "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
      "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
      "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
      "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
@@ -1862,24 +1866,20 @@
      "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
      "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
      "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
-     "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
-     "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
-     "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
-     "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
-     "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927"
+     "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-"
     ],
     "removed": []
    },
-   "drafted": 4,
-   "rejected_by_gate": 1,
-   "held_by_review": 2,
-   "published": 2,
+   "drafted": 9,
+   "rejected_by_gate": 3,
+   "held_by_review": 3,
+   "published": 6,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 1,
+   "fixed_then_published": 3,
    "last_run": {
     "calls": {
-     "draft": 7,
-     "review": 6
+     "draft": 9,
+     "review": 7
     },
     "limits": {
      "draft": 30,
@@ -1890,25 +1890,25 @@
     "fixes": 2,
     "tokens": {
      "draft": {
-      "in": 42688,
-      "out": 14182
+      "in": 52207,
+      "out": 18266
      },
      "review": {
-      "in": 31556,
-      "out": 7308
+      "in": 37167,
+      "out": 8572
      }
     },
     "money": {
-     "run_usd": 0.4996,
-     "today_usd": 0.4996,
+     "run_usd": 0.6072,
+     "today_usd": 1.1068,
      "allow_today_usd": 3.6233,
-     "run_limit_usd": 1.8117,
-     "month_usd": 13.253,
+     "run_limit_usd": 3.6233,
+     "month_usd": 13.8602,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 3
+   "short_of_min": 0
   }
  }
 }

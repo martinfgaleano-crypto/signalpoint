@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-30T11:30:19.196631+00:00",
+ "generatedAt": "2026-12-30T20:56:41.714959+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
-  "Federal Reserve": "1 (first date: Tue, 29 Dec 2026 19:00:00 GMT)",
-  "US Energy Information Administration": "1 (first date: Tue, 29 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-30 10:00:00)",
-  "Portafolio": "10 (first date: 2026-12-29T20:06:36-05:00)",
-  "La República": "60 (first date: Wed, 30 Dec 2026 11:17:47 +0000)",
-  "Bloomberg Línea": "12 (first date: Wed, 30 Dec 2026 10:00:00 +0000)",
-  "Bloomberg Línea (economía)": "9 (first date: Wed, 30 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "20 (first date: Tue, 29 Dec 2026 22:01:54 +0000)",
-  "El Colombiano (negocios)": "40 (first date: Tue, 29 Dec 2026 22:37:14 GMT)",
-  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "Federal Reserve": "2 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Wed, 30 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-30 20:30:00)",
+  "Portafolio": "10 (first date: 2026-12-30T15:35:09-05:00)",
+  "La República": "60 (first date: Wed, 30 Dec 2026 20:45:54 +0000)",
+  "Bloomberg Línea": "18 (first date: Wed, 30 Dec 2026 16:35:14 +0000)",
+  "Bloomberg Línea (economía)": "10 (first date: Wed, 30 Dec 2026 20:43:56 +0000)",
+  "Semana (economía)": "22 (first date: Wed, 30 Dec 2026 20:48:42 +0000)",
+  "El Colombiano (negocios)": "33 (first date: Wed, 30 Dec 2026 16:53:10 GMT)",
+  "Federal Reserve (monetary policy)": "1 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "3 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "2 (first date: Mon, 28 Dec 2026 03:51:54 GMT)",
-  "CNBC Finance": "3 (first date: Tue, 29 Dec 2026 14:51:07 GMT)",
+  "CNBC Finance": "5 (first date: Wed, 30 Dec 2026 19:47:49 GMT)",
   "NPR Business": "4 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
-  "NPR Economy": "4 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "3 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
   "PBS NewsHour (economy)": "0 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
-  "CBS MoneyWatch": "12 (first date: Tue, 29 Dec 2026 16:23:01 -0500)",
-  "The Guardian (US business)": "0 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+  "CBS MoneyWatch": "15 (first date: Wed, 30 Dec 2026 14:20:41 -0500)",
+  "The Guardian (US business)": "6 (first date: Tue, 29 Dec 2026 11:00:50 GMT)"
  },
  "briefs": [
   {
@@ -501,6 +501,639 @@
      "¿Cambiarán las reglas antes de abril de 2027?"
     ]
    }
+  },
+  {
+   "id": "2026-12-30-pipelines-that-avoid-the-strait-of-hormuz-carrie",
+   "title": "Pipelines that avoid the Strait of Hormuz carried 5.5 million barrels of oil a day since March",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-30",
+   "evidence": "A",
+   "source": {
+    "name": "US Energy Information Administration",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+   },
+   "summary": "The US Energy Information Administration (EIA) says pipelines that avoid the Strait of Hormuz have been key exits for Middle East oil since March 2026. Shipments from the ports of Yanbu (Saudi Arabia), Fujairah (United Arab Emirates) and Ceyhan (Türkiye) rose from about 2.4 million barrels per day in 2025 to an average of about 5.5 million from March through November 2026, according to Vortexa data. Saudi Arabia's East-West pipeline can carry 7.0 million barrels per day, while Yanbu port can load at most 5.0 million. The UAE is building a parallel pipeline that would add 1.5 million barrels per day of capacity, with operations planned for 2027.",
+   "actors": [
+    {
+     "name": "Saudi Arabia and the UAE (oil exporters)",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their pipelines let them keep selling crude without using the Strait of Hormuz, and loadings rose from 2025."
+    },
+    {
+     "name": "Iraq",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Restarted pipelines raised exports through Ceyhan from 50,000 to an average of 210,000 barrels per day."
+    },
+    {
+     "name": "Oil importers and fuel buyers in the US and Colombia",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "More routes out of the Gulf can help keep supply flowing, but the pipelines have faced attacks and port capacity is limited."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will the UAE's parallel pipeline start operating as planned in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check EIA and UAE announcements for the start of operations."
+    },
+    {
+     "text": "Will Saudi Arabia add capacity by converting a gas pipeline to carry oil by early 2027?",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Saudi announcements and later Vortexa and EIA shipment data."
+    }
+   ],
+   "unknowns": [
+    "How much oil would still be stuck if the Strait of Hormuz were closed?",
+    "Will Yanbu port be expanded to match a larger pipeline?",
+    "How would new attacks on the pipelines affect shipments?"
+   ],
+   "tags": [
+    "oil",
+    "pipelines",
+    "Strait of Hormuz",
+    "Saudi Arabia",
+    "UAE",
+    "Iraq"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Gasoline prices",
+      "es": "El precio de la gasolina",
+      "dir": 0,
+      "good": -1,
+      "why_en": "More export routes tend to keep supply steady, so fuel prices tend not to jump because of Gulf shipping problems.",
+      "why_es": "Más rutas de exportación suelen mantener la oferta estable, por lo que el precio de los combustibles suele no dispararse por problemas de transporte en el Golfo."
+     }
+    ]
+   },
+   "es": {
+    "title": "Oleoductos que evitan el estrecho de Ormuz movieron 5,5 millones de barriles diarios desde marzo",
+    "summary": "La Administración de Información Energética de EE. UU. (EIA) dice que los oleoductos que evitan el estrecho de Ormuz son salidas clave del petróleo de Medio Oriente desde marzo de 2026. Los envíos desde los puertos de Yanbu (Arabia Saudita), Fujairah (Emiratos Árabes Unidos) y Ceyhan (Turquía) pasaron de unos 2,4 millones de barriles diarios en 2025 a un promedio de unos 5,5 millones entre marzo y noviembre de 2026, según datos de Vortexa. El oleoducto Este-Oeste de Arabia Saudita puede llevar 7,0 millones de barriles diarios, pero el puerto de Yanbu carga como máximo 5,0 millones. Emiratos construye un oleoducto paralelo que sumaría 1,5 millones de barriles diarios de capacidad y empezaría a operar en 2027.",
+    "actors": [
+     {
+      "name": "Arabia Saudita y Emiratos Árabes Unidos (exportadores de petróleo)",
+      "reason": "Sus oleoductos les permiten seguir vendiendo crudo sin usar el estrecho de Ormuz, y los cargamentos subieron frente a 2025."
+     },
+     {
+      "name": "Irak",
+      "reason": "La reapertura de oleoductos subió las exportaciones por Ceyhan de 50.000 a un promedio de 210.000 barriles diarios."
+     },
+     {
+      "name": "Importadores de petróleo y compradores de combustible en EE. UU. y Colombia",
+      "reason": "Más rutas desde el Golfo pueden mantener el suministro, pero los oleoductos han sufrido ataques y la capacidad de los puertos es limitada."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Empezará a operar en 2027 el oleoducto paralelo de Emiratos, como está previsto?",
+      "note": "Revisar los anuncios de la EIA y de Emiratos sobre el inicio de operaciones."
+     },
+     {
+      "text": "¿Sumará Arabia Saudita capacidad convirtiendo un gasoducto para llevar petróleo a comienzos de 2027?",
+      "note": "Revisar anuncios sauditas y datos posteriores de envíos de Vortexa y la EIA."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto petróleo quedaría sin salida si se cerrara el estrecho de Ormuz?",
+     "¿Se ampliará el puerto de Yanbu para igualar un oleoducto más grande?",
+     "¿Cómo afectarían nuevos ataques a los oleoductos los envíos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
+   "title": "Colombian dollar closes 2026 at 3,466.43 pesos, 46.79 pesos above the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-diciembre-4556405"
+   },
+   "summary": "On the last trading day of 2026 in Colombia, the dollar closed at an average of 3,466.43 pesos. That is 46.79 pesos above the official rate (TRM) of 3,419.64 pesos. The day's high was 3,495 pesos and the low was 3,435 pesos. According to Reuters, the dollar is strong worldwide because investors expect higher interest rates in the US and are looking for safer assets. Brent oil fell 2.3% to US$87.36 a barrel after an unexpected rise in US crude stocks.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A dollar above the official rate means they need more pesos to pay for each dollar."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent fell 2.3% on the day, which lowers the value of each barrel they sell."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Release of the minutes of the Fed's December 8 to 9 meeting",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's published minutes and the dollar's reaction."
+    },
+    {
+     "text": "How the dollar trades in Colombia when markets reopen in January",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the first January TRM with the 3,419.64 pesos set on December 30."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar stay strong worldwide in early 2027?",
+    "Will oil keep falling if a global supply surplus appears in 2027?",
+    "How much did thin year-end trading add to the day's moves?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "Fed",
+    "oil",
+    "Brent",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A strong global dollar tends to lift its price in pesos, which hurts those who pay in dollars and helps those who receive them.",
+      "why_es": "Un dólar fuerte en el mundo suele subir su precio en pesos, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A pricier dollar tends to make imports cost more in pesos.",
+      "why_es": "Un dólar más caro suele encarecer en pesos los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia cerró 2026 en $3.466,43, $46,79 por encima de la TRM",
+    "summary": "En el último día de negociación de 2026 en Colombia, el dólar cerró con un promedio de $3.466,43. Es $46,79 más que la TRM, que fue de $3.419,64. El máximo del día fue $3.495 y el mínimo $3.435. Según Reuters, el dólar está fuerte en el mundo porque se esperan tasas más altas en Estados Unidos y los inversionistas buscan activos más seguros. El petróleo Brent bajó 2,3 % a US$87,36 el barril tras un aumento inesperado de las reservas de crudo de Estados Unidos.",
+    "actors": [
+     {
+      "name": "Importadores y quienes pagan en dólares en Colombia",
+      "reason": "Con el dólar por encima de la TRM necesitan más pesos para pagar cada dólar."
+     },
+     {
+      "name": "Exportadores y quienes reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "El Brent bajó 2,3 % en el día, lo que reduce el valor de cada barril que venden."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de las minutas de la reunión de la Fed del 8 al 9 de diciembre",
+      "note": "Revisar las minutas publicadas por la Fed y la reacción del dólar."
+     },
+     {
+      "text": "Cómo se cotiza el dólar en Colombia cuando reabra el mercado en enero",
+      "note": "Comparar la primera TRM de enero con los $3.419,64 del 30 de diciembre."
+     }
+    ],
+    "unknowns": [
+     "¿Seguirá fuerte el dólar en el mundo a comienzos de 2027?",
+     "¿Seguirá bajando el petróleo si en 2027 hay exceso de oferta mundial?",
+     "¿Cuánto sumó la poca actividad de fin de año a los movimientos del día?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+   "title": "Most Fed officials expect more rate increases, and some considered a bigger one in December",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Finance",
+    "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+   },
+   "summary": "According to the minutes of the Fed's Dec. 8-9 meeting, released Wednesday, almost all officials said further rate increases would likely be appropriate. A couple of them saw some merit in a 50 basis point (half a percentage point) increase, but the committee voted unanimously for 25 basis points, which put the Fed's main rate at 4% to 4.25%. Most officials judged that progress on inflation had stalled, and a few said that bringing it down could soften the job market. The Fed's next meeting is Jan. 26-27, and markets see a high chance of another quarter-point increase.",
+   "actors": [
+    {
+     "name": "US workers and job seekers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A few officials said bringing inflation down could soften the job market, where hiring is already low."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Stocks have been mixed as investors weigh geopolitical risks against a tighter Fed."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its Jan. 26-27 meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement after the meeting."
+    },
+    {
+     "text": "Will Fed officials say how large and how fast further increases could be?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review public remarks by Fed officials, including Chairman Kevin Warsh, who has not spoken since December."
+    },
+    {
+     "text": "Will inflation show progress toward the Fed's 2% target?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next US inflation reports."
+    }
+   ],
+   "unknowns": [
+    "How large and how fast will the increases be?",
+    "Will inflation ease enough for the Fed to pause later in 2027?",
+    "How much will higher rates hurt hiring?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "FOMC minutes",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay on CDs and savings.",
+      "why_es": "Una tasa más alta de la Fed suele subir lo que los bancos pagan por CDT y ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows price increases over time.",
+      "why_es": "Tasas más altas suelen frenar el gasto, lo que con el tiempo suele frenar el alza de precios."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Higher rates tend to slow hiring as companies borrow and spend less.",
+      "why_es": "Tasas más altas suelen frenar la contratación, porque las empresas piden y gastan menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La mayoría en la Fed espera más alzas de tasas y algunos consideraron una mayor en diciembre",
+    "summary": "Según las actas de la reunión de la Fed del 8 y 9 de diciembre, publicadas el miércoles, casi todos los funcionarios dijeron que más alzas de tasas serían probablemente apropiadas. Un par vio algún mérito en subir 50 puntos básicos (medio punto porcentual), pero el comité votó por unanimidad 25 puntos básicos, con lo que la tasa principal quedó entre 4 % y 4,25 %. La mayoría juzgó que el avance contra la inflación se había estancado, y unos pocos dijeron que bajarla podría debilitar el empleo. La próxima reunión es el 26 y 27 de enero, y los mercados ven alta probabilidad de otra alza de un cuarto de punto.",
+    "actors": [
+     {
+      "name": "Trabajadores y quienes buscan empleo en EE. UU.",
+      "reason": "Unos pocos funcionarios dijeron que bajar la inflación podría debilitar el mercado laboral, donde ya se contrata poco."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Las acciones han estado mixtas mientras los inversionistas sopesan riesgos geopolíticos y una Fed más estricta."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá la Fed en su reunión del 26 y 27 de enero.",
+      "note": "Revisar el comunicado de la Fed tras la reunión."
+     },
+     {
+      "text": "Si los funcionarios de la Fed precisarán de cuánto y qué tan rápido serían las próximas alzas.",
+      "note": "Revisar declaraciones públicas de funcionarios, incluido el presidente Kevin Warsh, quien no ha hablado desde diciembre."
+     },
+     {
+      "text": "Si la inflación mostrará avances hacia la meta de 2 % de la Fed.",
+      "note": "Revisar los próximos reportes de inflación de EE. UU."
+     }
+    ],
+    "unknowns": [
+     "¿De qué tamaño y con qué rapidez serán las alzas?",
+     "¿Bajará la inflación lo suficiente para que la Fed haga una pausa en 2027?",
+     "¿Cuánto afectarán las tasas altas la contratación?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+   "title": "US gas prices hit a record in 2026 and the Fed raised rates twice as inflation reached 4.2%",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
+   },
+   "summary": "The Guardian's year-end review says the US attack on Iran and a blockade of the strait of Hormuz pushed gas to an average of US$4.48 per gallon in May. Inflation rose to 4.2% in May and then stayed between 3.4% and 3.7%. The Fed raised interest rates in September and December and now sits at a range of 4% to 4.25%. Most Fed board officials indicated in December that at least one more rise is likely next year. Unemployment fell to 4% in November even though the economy lost 6,000 jobs.",
+   "actors": [
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher gas and grocery prices cut purchasing power, and wages have not kept up with prices, according to the Guardian."
+    },
+    {
+     "name": "Borrowers with mortgages, car loans or student debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Fed rate rises make borrowing more expensive."
+    },
+    {
+     "name": "AI companies",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Heavy AI spending drove growth and record share sales, but investors worry about higher rates and new limits on datacenter construction."
+    },
+    {
+     "name": "S&P 500 investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The index hit a record in early October and has since been falling."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed raises rates again in 2027, as most board officials indicated",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed meeting decisions and statements."
+    },
+    {
+     "text": "Whether higher energy costs spread to prices outside energy",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow monthly core CPI figures, which stayed under 3% in 2026."
+    },
+    {
+     "text": "Where average US gas prices go from US$3.37 per gallon",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare weekly AAA averages."
+    }
+   ],
+   "unknowns": [
+    "How much of the AI stock growth can last",
+    "Whether the Strait of Hormuz disruption returns",
+    "How the labor market will move after months of job losses and gains"
+   ],
+   "tags": [
+    "US economy",
+    "inflation",
+    "gas prices",
+    "Fed",
+    "AI",
+    "S&P 500"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises rates, borrowing tends to get more expensive.",
+      "why_es": "Cuando la Fed sube sus tasas, endeudarse suele salir más caro."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de precios."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Savings products tend to pay more when the Fed raises rates.",
+      "why_es": "Los productos de ahorro suelen pagar más cuando la Fed sube sus tasas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El galón de gasolina en EE. UU. llegó a un récord en 2026 y la Fed subió tasas dos veces con inflación de 4,2 %",
+    "summary": "Un balance de fin de año de The Guardian dice que el ataque de EE. UU. a Irán y el bloqueo del estrecho de Ormuz llevaron la gasolina a un promedio de US$4,48 por galón en mayo. La inflación subió a 4,2 % en mayo y luego se mantuvo entre 3,4 % y 3,7 %. La Fed subió sus tasas en septiembre y diciembre, y ahora están en un rango de 4 % a 4,25 %. La mayoría de los miembros de su junta indicó en diciembre que habrá al menos una alza más el próximo año. El desempleo bajó a 4 % en noviembre, aunque la economía perdió 6.000 empleos.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Según The Guardian, la gasolina y los alimentos más caros reducen el poder de compra y los salarios no han alcanzado a los precios."
+     },
+     {
+      "name": "Personas con hipoteca, crédito de carro o deuda estudiantil",
+      "reason": "Las alzas de la Fed encarecen endeudarse."
+     },
+     {
+      "name": "Empresas de inteligencia artificial",
+      "reason": "El gasto en IA impulsó el crecimiento y las ventas récord de acciones, pero a los inversionistas les preocupan las tasas más altas y las nuevas limitaciones a los centros de datos."
+     },
+     {
+      "name": "Inversionistas del S&P 500",
+      "reason": "El índice tocó un récord a comienzos de octubre y desde entonces ha bajado."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed vuelve a subir tasas en 2027, como indicó la mayoría de su junta",
+      "note": "Revisar las decisiones y comunicados de las reuniones de la Fed."
+     },
+     {
+      "text": "Si el alza de la energía se traslada a precios fuera de ese sector",
+      "note": "Seguir el dato mensual de inflación básica, que se mantuvo bajo 3 % en 2026."
+     },
+     {
+      "text": "Hacia dónde va el promedio de la gasolina, hoy en US$3,37 por galón",
+      "note": "Comparar los promedios semanales de AAA."
+     }
+    ],
+    "unknowns": [
+     "Cuánto puede durar el crecimiento de las acciones de IA",
+     "Si la interrupción en el estrecho de Ormuz vuelve",
+     "Cómo se moverá el empleo tras meses de pérdidas y ganancias"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+   "title": "Colombian banks pay a 40% income tax rate through 2030, and the DTF rate ends on Jan. 1",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/mas-impuestos-y-adios-a-la-dtf-lo-que-cambia-para-los-bancos-colombianos-en-2027/"
+   },
+   "summary": "Law 2646 of 2026, signed on December 24, extends a five-point income tax surcharge on banks and insurers to 2030. Financial institutions with taxable income of 120,000 UVT or more will pay 40%, the general 35% rate plus the surcharge. The UVT is the unit Colombia uses to set tax thresholds. On January 1 the DTF, an average of what banks pay on 90-day CDs, stops being published and the IBR, the rate at which banks lend to each other, replaces it. According to the Superintendencia Financiera, banks earned COP$14.2 trillion from January to October 2026, against COP$10.9 trillion a year earlier.",
+   "actors": [
+    {
+     "name": "Colombian banks",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They face a higher tax burden through 2030, but earned COP$14.2 trillion in the first ten months of 2026."
+    },
+    {
+     "name": "Borrowers with DTF-linked loans",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Commercial, leasing and mortgage loans tied to the DTF will move to the IBR, which reacts faster to BanRep decisions."
+    },
+    {
+     "name": "Fintechs and neobanks",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Colombia Fintech says the 4x1,000 exemption for transfers between a person's own accounts lets people move money to better offers."
+    },
+    {
+     "name": "Higher-risk borrowers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Removing rediscount loans from the calculation raises the usury ceiling, giving banks more room to lend to them."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How banks move DTF-linked contracts to the IBR",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Superintendencia Financiera notices and bank communications, given its Circular 0065 of 2026 bars unilateral changes."
+    },
+    {
+     "text": "Publication of the Open Finance technical schedule",
+     "due": "2027-04-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the Superintendencia Financiera publishes it by the April 7, 2027 deadline."
+    },
+    {
+     "text": "Bank profits in 2027 under the higher tax rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare Superintendencia Financiera profit data with 2026."
+    }
+   ],
+   "unknowns": [
+    "How much the higher usury ceiling will raise loan rates.",
+    "How many contracts without agreement on December 31 will end in disputes.",
+    "How much the tax burden will reduce bank profits."
+   ],
+   "tags": [
+    "banks",
+    "DTF",
+    "IBR",
+    "usury",
+    "4x1,000",
+    "tax"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher usury ceiling tends to let banks charge more to riskier borrowers.",
+      "why_es": "Un tope de usura más alto suele permitir que los bancos cobren más a clientes de mayor riesgo."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 0,
+      "why_en": "Variable-rate CDTs tied to the DTF will follow the IBR, which tends to react faster to central bank decisions.",
+      "why_es": "Los CDT de tasa variable atados a la DTF seguirán al IBR, que suele reaccionar más rápido a las decisiones del Banco de la República."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los bancos en Colombia pagarán renta de 40 % hasta 2030 y la DTF deja de publicarse el 1 de enero",
+    "summary": "La Ley 2646 de 2026, sancionada el 24 de diciembre, extiende hasta 2030 una sobretasa de cinco puntos en renta para bancos y aseguradoras. Las entidades con renta gravable de 120.000 UVT o más pagarán 40 %, la tarifa general de 35 % más la sobretasa. La UVT es la unidad que Colombia usa para fijar los umbrales de impuestos. El 1 de enero la DTF, promedio de lo que pagan los bancos por CDT a 90 días, deja de publicarse y la reemplaza el IBR, la tasa a la que los bancos se prestan entre sí. Según la Superintendencia Financiera, los bancos ganaron COP$14,2 billones entre enero y octubre de 2026, frente a COP$10,9 billones un año antes.",
+    "actors": [
+     {
+      "name": "Bancos colombianos",
+      "reason": "Enfrentan una mayor carga de impuestos hasta 2030, pero ganaron COP$14,2 billones en los primeros diez meses de 2026."
+     },
+     {
+      "name": "Deudores con créditos atados a la DTF",
+      "reason": "Los créditos comerciales, de leasing e hipotecarios pasarán al IBR, que reacciona más rápido a las decisiones del Banco de la República."
+     },
+     {
+      "name": "Fintech y neobancos",
+      "reason": "Colombia Fintech dice que la exención del 4x1.000 entre cuentas propias permite mover el dinero a mejores ofertas."
+     },
+     {
+      "name": "Deudores de mayor riesgo",
+      "reason": "Al sacar los créditos de redescuento del cálculo sube el tope de usura y los bancos tienen más margen para prestarles."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo pasan los bancos los contratos de la DTF al IBR",
+      "note": "Revisar comunicados de la Superintendencia Financiera y de los bancos, pues su Circular 0065 de 2026 prohíbe el cambio unilateral."
+     },
+     {
+      "text": "Publicación del cronograma técnico de Open Finance",
+      "note": "Verificar si la Superintendencia Financiera lo publica antes del plazo del 7 de abril de 2027."
+     },
+     {
+      "text": "Utilidades de los bancos en 2027 con la mayor tarifa",
+      "note": "Comparar los datos de utilidades de la Superintendencia Financiera con los de 2026."
+     }
+    ],
+    "unknowns": [
+     "Cuánto subirán las tasas de los créditos con el tope de usura más alto.",
+     "Cuántos contratos sin acuerdo al 31 de diciembre terminarán en disputas.",
+     "Cuánto reducirá la carga tributaria las utilidades de los bancos."
+    ]
+   }
   }
  ],
  "rejected": [
@@ -510,26 +1143,40 @@
    "errors": [
     "invalid translation"
    ]
+  },
+  {
+   "title": "Gobierno anuncia más etanol en la gasolina y aclara qué pasará con el pollo de Estados Unidos",
+   "url": "https://www.elcolombiano.com/negocios/gobierno-mezcla-etanol-alivios-sector-azucarero-avicola-AE45362882",
+   "errors": [
+    "unexpected field: meaning_es_placeholder"
+   ]
+  },
+  {
+   "title": "Ganancias del BanRep completan 10 meses a la baja: a noviembre cayeron un 39,4 %",
+   "url": "https://www.valoraanalitik.com/ganancias-del-banrep-completan-10-meses-a-la-baja-a-noviembre-cayeron-un-394/",
+   "errors": [
+    "event is outside freshness window"
+   ]
   }
  ],
  "candidates": {
-  "from_feeds": 234,
-  "after_filter": 70,
+  "from_feeds": 249,
+  "after_filter": 72,
   "sample": [
-   "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasar",
-   "How high could the Federal Reserve push interest rates in 2027?",
-   "Bancolombia, Citi y Moody’s, las que más se acercaron al precio del dólar de fin de año",
-   "Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
-   "Este será el pago para trabajadores que cotizaron cientos de semanas sin lograr pensionars",
-   "Producer Price Index: November 2026 (BLS data)",
-   "A look at the U.S. economy in 2026",
-   "Japan’s megabanks are betting billions on India’s credit boom"
+   "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+   "El dólar cerró $46,79 por encima de la TRM en el último día cambiario de cotización del añ",
+   "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "Gobierno anuncia más etanol en la gasolina y aclara qué pasará con el pollo de Estados Uni",
+   "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+   "Más impuestos y adiós a la DTF: lo que cambia para los bancos colombianos en 2027",
+   "Ganancias del BanRep completan 10 meses a la baja: a noviembre cayeron un 39,4 %",
+   "S&P 500 intenta recuperarse tras dos días de caídas a la espera de las actas de la Fed"
   ],
   "dropped": {
-   "seen": 15,
-   "skip": 7,
-   "no_topic": 139,
-   "duplicate": 3
+   "seen": 19,
+   "skip": 6,
+   "no_topic": 140,
+   "duplicate": 5
   },
   "raw_sample": [
    [
@@ -550,28 +1197,36 @@
    [
     "A",
     0,
-    "Agencies release annual asset-size thresholds under Community Reinvest"
+    "Minutes of the Federal Open Market Committee, December 8-9, 2026"
    ],
    [
     "A",
     0,
-    "U.S. natural gas pipeline exports to Mexico hit record high in 3rd qua"
+    "Agencies release annual asset-size thresholds under Community Reinvest"
    ],
    [
-    "B",
-    0,
-    "Fuertes lluvias en Colombia vendrán para fin de año: Estas serán las r"
+    "A",
+    4,
+    "Pipelines bypassing Strait of Hormuz provide critical outlets for Midd"
    ]
   ]
  },
  "this_run": [
-  "Bloomberg Línea (economía) | Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasar",
-  "CBS MoneyWatch | How high could the Federal Reserve push interest rates in 2027?",
-  "La República | Bancolombia, Citi y Moody’s, las que más se acercaron al precio del dólar de fin de año",
-  "Portafolio | Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
-  "Valora Analitik | Este será el pago para trabajadores que cotizaron cientos de semanas sin lograr pensionars"
+  "US Energy Information Administration | Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+  "La República | El dólar cerró $46,79 por encima de la TRM en el último día cambiario de cotización del añ",
+  "CNBC Finance | Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+  "El Colombiano (negocios) | Gobierno anuncia más etanol en la gasolina y aclara qué pasará con el pollo de Estados Uni",
+  "The Guardian (US business) | Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+  "Bloomberg Línea (economía) | Más impuestos y adiós a la DTF: lo que cambia para los bancos colombianos en 2027",
+  "Valora Analitik | Ganancias del BanRep completan 10 meses a la baja: a noviembre cayeron un 39,4 %"
  ],
  "duplicates_skipped": [
+  {
+   "title": "Bolsas avanzan con cautela en la recta final de 2026 a la espera de las actas de la FED",
+   "url": "https://www.larepublica.co/finanzas/bolsas-avanzan-con-cautela-en-la-recta-final-de-2026-a-la-espera-de-las-actas-de-la-fed-4556597",
+   "duplicate_of": "https://www.bloomberglinea.com/mercados/sp-500-intenta-recuperarse-tras-dos-dias-de-caidas-a-la-espera-de-las-actas-de-la-fed/",
+   "why": "same indicator and period (fomc-minutes same day)"
+  },
   {
    "title": "El costo de contratar a un trabajador subiría un 11,1% con el nuevo salario mínimo",
    "url": "https://www.larepublica.co/alta-gerencia/el-costo-de-contratar-a-un-trabajador-subiria-un-11-1-con-el-nuevo-salario-minimo-4556290",
@@ -579,16 +1234,22 @@
    "why": "same distinctive figure"
   },
   {
+   "title": "Ecopetrol recibirá $9,9 billones del FEPC por los tres primeros trimestres de 2026: pagos se harán en 2027",
+   "url": "https://www.valoraanalitik.com/ecopetrol-recibira-99-billones-del-fepc-por-los-tres-primeros-trimestres-de-2026-pagos-se-haran-en-2027/",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/ecopetrol-pago-99-billones-fepc-subsidios-combustibles-2026-ME45361863",
+   "why": "same distinctive figure (9.9)"
+  },
+  {
+   "title": "Alivio de caja para Ecopetrol: confirman fechas para el pago de $9,9 billones del FEPC en 2027",
+   "url": "https://www.semana.com/economia/empresas/articulo/alivio-de-caja-para-ecopetrol-confirman-fechas-para-el-pago-de-99-billones-del-fepc-en-2027/202630/",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/ecopetrol-pago-99-billones-fepc-subsidios-combustibles-2026-ME45361863",
+   "why": "same distinctive figure (9.9)"
+  },
+  {
    "title": "Dólar en Colombia abre a la baja en $3.400 mientras el petróleo repunta por tensión en Ormuz",
    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-a-la-baja-en-3-400-mientras-el-petroleo-repunta-por-tension-en-ormuz/",
    "duplicate_of": "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
    "why": "same distinctive figure"
-  },
-  {
-   "title": "Dian fijó la UVT en $55.673 para 2027: así cambian las cuentas para pagar impuestos",
-   "url": "https://www.elcolombiano.com/negocios/valor-uvt-2027-dian-cuanto-subio-y-para-que-sirve-CG45343537",
-   "duplicate_of": "https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150",
-   "why": "same distinctive figure (55.673)"
   }
  ],
  "audit": [
@@ -725,6 +1386,166 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2026-12-30T11:33:02.432910+00:00"
+  },
+  {
+   "id": "2026-12-30-pipelines-that-avoid-the-strait-of-hormuz-carrie",
+   "title": "Pipelines that avoid the Strait of Hormuz carried 5.5 million barrels of oil a day since March",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "The story is mainly about Middle Eastern export routes (Saudi Arabia, UAE, Iraq, Türkiye). The source shows no concrete effect on prices, rates, the dollar, oil prices or stocks in the US or Colombia. The 'US / Global' region label and the US/Colombia importers actor are not supported by the source."
+    ],
+    "minor": [
+     "The title says 'since March' without the year (2026) and omits that 5.5 million b/d is an average for March–November 2026, not a continuing daily total.",
+     "Vortexa is cited without explaining that it is a private data firm that tracks tanker shipments.",
+     "The Strait of Hormuz could be briefly explained as the narrow sea passage through which most Gulf oil normally leaves the region."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
+   "title": "Colombian dollar closes 2026 at 3,466.43 pesos, 46.79 pesos above the official rate",
+   "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-diciembre-4556405",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English title says \"Colombian dollar\", which could suggest a currency that does not exist. The Spanish title is clearer (\"El dólar en Colombia\"); something like \"The dollar in Colombia closes 2026 at...\" would match it.",
+     "The Brent drop of 2.3% to US$87.36 was an intraday figure (as of 09:56 GMT) in the source, not a closing price. \"Fell\" reads as final; \"was falling\" would be more precise.",
+     "The category \"Macro data\" fits loosely; this is a daily currency and oil market report, so a markets category might suit it better."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-30T21:00:10.209467+00:00"
+  },
+  {
+   "id": "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+   "title": "Most Fed officials expect more rate increases, and some considered a bigger one in December",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The actor 'US workers and job seekers' is tagged 'mixed', but its reason cites only a possible softening of the job market. 'negative' would match the cited support better, or the reason could add the benefit of lower inflation.",
+     "The meaning move 'What a CD pays' becomes 'Lo que paga un CDT en EE. UU.' in Spanish. The added 'en EE. UU.' is a small wording difference between the versions.",
+     "Region 'US / Global' could simply be 'US', since the source is about US monetary policy."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Evidence grade is 'A', but the source is a press article (CNBC) reporting on the Fed minutes, so the maximum allowed grade is B.",
+      "The impacts on 'US borrowers' (adverse: loans, mortgages and credit cards cost more) and 'Savers' (favorable: savings accounts and CDs pay more) are not supported by the source, which never mentions loans, mortgages, credit cards, savings accounts or CDs."
+     ],
+     "minor": [
+      "The title says 'Most Fed officials' while the source says 'almost all participants'. The draft understates rather than misstates, but 'Almost all' would be more precise.",
+      "The English meaning item reads 'What a CD pays' while the Spanish reads 'Lo que paga un CDT en EE. UU.'. The English could add 'in the US' for parity, and a CD (US certificate of deposit) is not quite the same as a Colombian CDT.",
+      "The summary does not explain 'minutes' (the official record of the meeting). A short gloss would help non-finance readers.",
+      "Region 'US / Global' could simply be 'US'."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-30T21:00:10.217400+00:00"
+  },
+  {
+   "title": "Gobierno anuncia más etanol en la gasolina y aclara qué pasará con el pollo de Estados Unidos",
+   "url": "https://www.elcolombiano.com/negocios/gobierno-mezcla-etanol-alivios-sector-azucarero-avicola-AE45362882",
+   "gate": "fail",
+   "errors": [
+    "unexpected field: meaning_es_placeholder"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+   "title": "US gas prices hit a record in 2026 and the Fed raised rates twice as inflation reached 4.2%",
+   "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The summary says 'the US attack on Iran', but the source says the US and Israel attacked Iran at the end of February. Add Israel for accuracy.",
+     "The watch note says 'core CPI', but the source only says 'core inflation' and does not name the index. 'Core inflation' (as in the Spanish 'inflación básica') would match the source better.",
+     "The English move says 'What a CD pays', while the Spanish says 'Lo que paga un CDT en EE. UU.'. Add 'in the US' to the English so both versions match exactly.",
+     "The title and summary use 'the Fed' without explaining it. A short gloss such as 'the US central bank' would help readers with no finance training.",
+     "The title's 'gas prices hit a record' is supported by the source's headline, but the source gives an explicit record figure only for California (US$6.44 per gallon in October). The national US$4.48 May peak is not itself called a record."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-30T21:00:10.227375+00:00"
+  },
+  {
+   "id": "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+   "title": "Colombian banks pay a 40% income tax rate through 2030, and the DTF rate ends on Jan. 1",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/mas-impuestos-y-adios-a-la-dtf-lo-que-cambia-para-los-bancos-colombianos-en-2027/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The title says 'Colombian banks pay a 40% income tax rate' without the threshold. Per the source, only institutions with taxable income of 120,000 UVT or more pay 40%, and only from 2027 to 2030. The summary clarifies this.",
+     "The title says 'Jan. 1' without the year (2027). It is clear from the December 2026 date, but 'Jan. 1, 2027' would be more explicit.",
+     "The title uses 'DTF rate' without explaining it. The summary explains it, but a short gloss in the title would help readers with no finance training.",
+     "The first watch note says Circular 0065 'bars unilateral changes'. The source is narrower: it says the circular does not allow unilateral substitution of the DTF where the contract requires agreement between the parties.",
+     "Marking 'Higher-risk borrowers' as 'favorable' reflects the source's point about wider access to credit. However, the same change lets banks charge them higher rates, as the meaning move notes. 'Mixed' might describe it more fully."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "The summary uses 'UVT' in both the English and Spanish versions ('taxable income of 120,000 UVT or more' / 'renta gravable de 120.000 UVT o más') without explaining it. UVT is the Colombian tax value unit, and a reader with no finance training would not understand the threshold."
+     ],
+     "minor": [
+      "The title says 'Colombian banks pay a 40% income tax rate', but the source applies the 40% rate only to financial institutions with taxable income of 120,000 UVT or more, and only from 2027. The summary clarifies this, but the title overgeneralizes slightly and uses the present tense, while the Spanish title says 'pagarán'.",
+      "The English summary says '90-day CDs' while the meaning section uses 'CDT'. The terminology is slightly inconsistent.",
+      "The 'Higher-risk borrowers' actor is marked favorable, which reflects the source's point about more room to lend. The same change also lets banks charge them more, as the meaning move notes, so 'mixed' might describe it more precisely."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-30T21:00:10.235310+00:00"
+  },
+  {
+   "title": "Ganancias del BanRep completan 10 meses a la baja: a noviembre cayeron un 39,4 %",
+   "url": "https://www.valoraanalitik.com/ganancias-del-banrep-completan-10-meses-a-la-baja-a-noviembre-cayeron-un-394/",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
   }
  ],
  "lifecycle": {
@@ -733,10 +1554,14 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-30T11:33:02.432953+00:00",
+  "checkedAt": "2026-12-30T21:00:10.235332+00:00",
   "stories": 40,
   "with_analysis": 0,
   "missing": [
+   "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+   "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+   "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+   "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
    "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
    "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
    "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
@@ -772,11 +1597,7 @@
    "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
    "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
    "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
-   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
-   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
-   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
-   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
-   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927"
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-"
   ],
   "removed": [],
   "supabase_checked": false
@@ -784,8 +1605,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 7,
-   "review": 6
+   "draft": 9,
+   "review": 7
   },
   "limits": {
    "draft": 30,
@@ -796,20 +1617,20 @@
   "fixes": 2,
   "tokens": {
    "draft": {
-    "in": 42688,
-    "out": 14182
+    "in": 52207,
+    "out": 18266
    },
    "review": {
-    "in": 31556,
-    "out": 7308
+    "in": 37167,
+    "out": 8572
    }
   },
   "money": {
-   "run_usd": 0.4996,
-   "today_usd": 0.4996,
+   "run_usd": 0.6072,
+   "today_usd": 1.1068,
    "allow_today_usd": 3.6233,
-   "run_limit_usd": 1.8117,
-   "month_usd": 13.253,
+   "run_limit_usd": 3.6233,
+   "month_usd": 13.8602,
    "month_cap_usd": 20.0
   },
   "hit": []

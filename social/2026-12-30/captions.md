@@ -1,0 +1,58 @@
+## 2026-12-30-most-fed-officials-expect-more-rate-increases-an-es.png
+
+La mayoría en la Fed espera más alzas de tasas y algunos consideraron una mayor en diciembre
+
+Según las actas de la reunión de la Fed del 8 y 9 de diciembre, publicadas el miércoles, casi todos los funcionarios dijeron que más alzas de tasas serían probablemente apropiadas.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga un CD en EE. UU. (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-30-most-fed-officials-expect-more-rate-increases-an/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-30-most-fed-officials-expect-more-rate-increases-an-en.png
+
+Most Fed officials expect more rate increases, and some considered a bigger one in December
+
+According to the minutes of the Fed's Dec.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CD pays (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-30-most-fed-officials-expect-more-rate-increases-an/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4-es.png
+
+El dólar en Colombia cerró 2026 en $3.466,43, $46,79 por encima de la TRM
+
+En el último día de negociación de 2026 en Colombia, el dólar cerró con un promedio de $3.466,43.
+
+Qué significa para ti:
+↑ El dólar en pesos (depende de tu caso)
+↑ Precios de productos importados (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4-en.png
+
+Colombian dollar closes 2026 at 3,466.43 pesos, 46.79 pesos above the official rate
+
+On the last trading day of 2026 in Colombia, the dollar closed at an average of 3,466.43 pesos.
+
+What it means for you:
+↑ The dollar in pesos (depends on your case)
+↑ Prices of imported goods (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4/?de=ig
+
+Not investment advice. #markets #investing #economy
+

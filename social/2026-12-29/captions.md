@@ -112,3 +112,61 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-fed
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through-es.png
+
+Los bancos en Colombia pagarán renta de 40 % hasta 2030 y la DTF deja de publicarse el 1 de enero
+
+La Ley 2646 de 2026, sancionada el 24 de diciembre, extiende hasta 2030 una sobretasa de cinco puntos en renta para bancos y aseguradoras.
+
+Qué significa para ti:
+↑ Tasas de créditos y tarjetas (malo para ti)
+= Lo que paga un CDT (suele quedarse igual)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through-en.png
+
+Colombian banks pay a 40% income tax rate through 2030, and the DTF rate ends on Jan. 1
+
+Law 2646 of 2026, signed on December 24, extends a five-point income tax surcharge on banks and insurers to 2030.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+= What a CDT pays (tends to hold)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r-es.png
+
+El galón de gasolina en EE. UU. llegó a un récord en 2026 y la Fed subió tasas dos veces con inflación de 4,2 %
+
+Un balance de fin de año de The Guardian dice que el ataque de EE. UU. a Irán y el bloqueo del estrecho de Ormuz llevaron la gasolina a un promedio de US$4,48 por galón en mayo.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+↑ Lo que paga un CD en EE. UU. (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r-en.png
+
+US gas prices hit a record in 2026 and the Fed raised rates twice as inflation reached 4.2%
+
+The Guardian's year-end review says the US attack on Iran and a blockade of the strait of Hormuz pushed gas to an average of US$4.48 per gallon in May.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↓ How fast prices rise (good for you)
+↑ What a CD pays (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r/?de=ig
+
+Not investment advice. #markets #investing #economy
+

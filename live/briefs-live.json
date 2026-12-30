@@ -1,6 +1,532 @@
 {
  "briefs": [
   {
+   "id": "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+   "title": "Colombian banks pay a 40% income tax rate through 2030, and the DTF rate ends on Jan. 1",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/mas-impuestos-y-adios-a-la-dtf-lo-que-cambia-para-los-bancos-colombianos-en-2027/"
+   },
+   "summary": "Law 2646 of 2026, signed on December 24, extends a five-point income tax surcharge on banks and insurers to 2030. Financial institutions with taxable income of 120,000 UVT or more will pay 40%, the general 35% rate plus the surcharge. The UVT is the unit Colombia uses to set tax thresholds. On January 1 the DTF, an average of what banks pay on 90-day CDs, stops being published and the IBR, the rate at which banks lend to each other, replaces it. According to the Superintendencia Financiera, banks earned COP$14.2 trillion from January to October 2026, against COP$10.9 trillion a year earlier.",
+   "actors": [
+    {
+     "name": "Colombian banks",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They face a higher tax burden through 2030, but earned COP$14.2 trillion in the first ten months of 2026."
+    },
+    {
+     "name": "Borrowers with DTF-linked loans",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Commercial, leasing and mortgage loans tied to the DTF will move to the IBR, which reacts faster to BanRep decisions."
+    },
+    {
+     "name": "Fintechs and neobanks",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Colombia Fintech says the 4x1,000 exemption for transfers between a person's own accounts lets people move money to better offers."
+    },
+    {
+     "name": "Higher-risk borrowers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Removing rediscount loans from the calculation raises the usury ceiling, giving banks more room to lend to them."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How banks move DTF-linked contracts to the IBR",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Superintendencia Financiera notices and bank communications, given its Circular 0065 of 2026 bars unilateral changes."
+    },
+    {
+     "text": "Publication of the Open Finance technical schedule",
+     "due": "2027-04-07",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether the Superintendencia Financiera publishes it by the April 7, 2027 deadline."
+    },
+    {
+     "text": "Bank profits in 2027 under the higher tax rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare Superintendencia Financiera profit data with 2026."
+    }
+   ],
+   "unknowns": [
+    "How much the higher usury ceiling will raise loan rates.",
+    "How many contracts without agreement on December 31 will end in disputes.",
+    "How much the tax burden will reduce bank profits."
+   ],
+   "tags": [
+    "banks",
+    "DTF",
+    "IBR",
+    "usury",
+    "4x1,000",
+    "tax"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher usury ceiling tends to let banks charge more to riskier borrowers.",
+      "why_es": "Un tope de usura más alto suele permitir que los bancos cobren más a clientes de mayor riesgo."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 0,
+      "why_en": "Variable-rate CDTs tied to the DTF will follow the IBR, which tends to react faster to central bank decisions.",
+      "why_es": "Los CDT de tasa variable atados a la DTF seguirán al IBR, que suele reaccionar más rápido a las decisiones del Banco de la República."
+     }
+    ]
+   },
+   "es": {
+    "title": "Los bancos en Colombia pagarán renta de 40 % hasta 2030 y la DTF deja de publicarse el 1 de enero",
+    "summary": "La Ley 2646 de 2026, sancionada el 24 de diciembre, extiende hasta 2030 una sobretasa de cinco puntos en renta para bancos y aseguradoras. Las entidades con renta gravable de 120.000 UVT o más pagarán 40 %, la tarifa general de 35 % más la sobretasa. La UVT es la unidad que Colombia usa para fijar los umbrales de impuestos. El 1 de enero la DTF, promedio de lo que pagan los bancos por CDT a 90 días, deja de publicarse y la reemplaza el IBR, la tasa a la que los bancos se prestan entre sí. Según la Superintendencia Financiera, los bancos ganaron COP$14,2 billones entre enero y octubre de 2026, frente a COP$10,9 billones un año antes.",
+    "actors": [
+     {
+      "name": "Bancos colombianos",
+      "reason": "Enfrentan una mayor carga de impuestos hasta 2030, pero ganaron COP$14,2 billones en los primeros diez meses de 2026."
+     },
+     {
+      "name": "Deudores con créditos atados a la DTF",
+      "reason": "Los créditos comerciales, de leasing e hipotecarios pasarán al IBR, que reacciona más rápido a las decisiones del Banco de la República."
+     },
+     {
+      "name": "Fintech y neobancos",
+      "reason": "Colombia Fintech dice que la exención del 4x1.000 entre cuentas propias permite mover el dinero a mejores ofertas."
+     },
+     {
+      "name": "Deudores de mayor riesgo",
+      "reason": "Al sacar los créditos de redescuento del cálculo sube el tope de usura y los bancos tienen más margen para prestarles."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo pasan los bancos los contratos de la DTF al IBR",
+      "note": "Revisar comunicados de la Superintendencia Financiera y de los bancos, pues su Circular 0065 de 2026 prohíbe el cambio unilateral."
+     },
+     {
+      "text": "Publicación del cronograma técnico de Open Finance",
+      "note": "Verificar si la Superintendencia Financiera lo publica antes del plazo del 7 de abril de 2027."
+     },
+     {
+      "text": "Utilidades de los bancos en 2027 con la mayor tarifa",
+      "note": "Comparar los datos de utilidades de la Superintendencia Financiera con los de 2026."
+     }
+    ],
+    "unknowns": [
+     "Cuánto subirán las tasas de los créditos con el tope de usura más alto.",
+     "Cuántos contratos sin acuerdo al 31 de diciembre terminarán en disputas.",
+     "Cuánto reducirá la carga tributaria las utilidades de los bancos."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+   "title": "US gas prices hit a record in 2026 and the Fed raised rates twice as inflation reached 4.2%",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
+   },
+   "summary": "The Guardian's year-end review says the US attack on Iran and a blockade of the strait of Hormuz pushed gas to an average of US$4.48 per gallon in May. Inflation rose to 4.2% in May and then stayed between 3.4% and 3.7%. The Fed raised interest rates in September and December and now sits at a range of 4% to 4.25%. Most Fed board officials indicated in December that at least one more rise is likely next year. Unemployment fell to 4% in November even though the economy lost 6,000 jobs.",
+   "actors": [
+    {
+     "name": "US households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher gas and grocery prices cut purchasing power, and wages have not kept up with prices, according to the Guardian."
+    },
+    {
+     "name": "Borrowers with mortgages, car loans or student debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Fed rate rises make borrowing more expensive."
+    },
+    {
+     "name": "AI companies",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Heavy AI spending drove growth and record share sales, but investors worry about higher rates and new limits on datacenter construction."
+    },
+    {
+     "name": "S&P 500 investors",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The index hit a record in early October and has since been falling."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the Fed raises rates again in 2027, as most board officials indicated",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Fed meeting decisions and statements."
+    },
+    {
+     "text": "Whether higher energy costs spread to prices outside energy",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Follow monthly core CPI figures, which stayed under 3% in 2026."
+    },
+    {
+     "text": "Where average US gas prices go from US$3.37 per gallon",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare weekly AAA averages."
+    }
+   ],
+   "unknowns": [
+    "How much of the AI stock growth can last",
+    "Whether the Strait of Hormuz disruption returns",
+    "How the labor market will move after months of job losses and gains"
+   ],
+   "tags": [
+    "US economy",
+    "inflation",
+    "gas prices",
+    "Fed",
+    "AI",
+    "S&P 500"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises rates, borrowing tends to get more expensive.",
+      "why_es": "Cuando la Fed sube sus tasas, endeudarse suele salir más caro."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending and slow price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto y frenar el alza de precios."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Savings products tend to pay more when the Fed raises rates.",
+      "why_es": "Los productos de ahorro suelen pagar más cuando la Fed sube sus tasas."
+     }
+    ]
+   },
+   "es": {
+    "title": "El galón de gasolina en EE. UU. llegó a un récord en 2026 y la Fed subió tasas dos veces con inflación de 4,2 %",
+    "summary": "Un balance de fin de año de The Guardian dice que el ataque de EE. UU. a Irán y el bloqueo del estrecho de Ormuz llevaron la gasolina a un promedio de US$4,48 por galón en mayo. La inflación subió a 4,2 % en mayo y luego se mantuvo entre 3,4 % y 3,7 %. La Fed subió sus tasas en septiembre y diciembre, y ahora están en un rango de 4 % a 4,25 %. La mayoría de los miembros de su junta indicó en diciembre que habrá al menos una alza más el próximo año. El desempleo bajó a 4 % en noviembre, aunque la economía perdió 6.000 empleos.",
+    "actors": [
+     {
+      "name": "Hogares de EE. UU.",
+      "reason": "Según The Guardian, la gasolina y los alimentos más caros reducen el poder de compra y los salarios no han alcanzado a los precios."
+     },
+     {
+      "name": "Personas con hipoteca, crédito de carro o deuda estudiantil",
+      "reason": "Las alzas de la Fed encarecen endeudarse."
+     },
+     {
+      "name": "Empresas de inteligencia artificial",
+      "reason": "El gasto en IA impulsó el crecimiento y las ventas récord de acciones, pero a los inversionistas les preocupan las tasas más altas y las nuevas limitaciones a los centros de datos."
+     },
+     {
+      "name": "Inversionistas del S&P 500",
+      "reason": "El índice tocó un récord a comienzos de octubre y desde entonces ha bajado."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si la Fed vuelve a subir tasas en 2027, como indicó la mayoría de su junta",
+      "note": "Revisar las decisiones y comunicados de las reuniones de la Fed."
+     },
+     {
+      "text": "Si el alza de la energía se traslada a precios fuera de ese sector",
+      "note": "Seguir el dato mensual de inflación básica, que se mantuvo bajo 3 % en 2026."
+     },
+     {
+      "text": "Hacia dónde va el promedio de la gasolina, hoy en US$3,37 por galón",
+      "note": "Comparar los promedios semanales de AAA."
+     }
+    ],
+    "unknowns": [
+     "Cuánto puede durar el crecimiento de las acciones de IA",
+     "Si la interrupción en el estrecho de Ormuz vuelve",
+     "Cómo se moverá el empleo tras meses de pérdidas y ganancias"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+   "title": "Most Fed officials expect more rate increases, and some considered a bigger one in December",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "CNBC Finance",
+    "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+   },
+   "summary": "According to the minutes of the Fed's Dec. 8-9 meeting, released Wednesday, almost all officials said further rate increases would likely be appropriate. A couple of them saw some merit in a 50 basis point (half a percentage point) increase, but the committee voted unanimously for 25 basis points, which put the Fed's main rate at 4% to 4.25%. Most officials judged that progress on inflation had stalled, and a few said that bringing it down could soften the job market. The Fed's next meeting is Jan. 26-27, and markets see a high chance of another quarter-point increase.",
+   "actors": [
+    {
+     "name": "US workers and job seekers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "A few officials said bringing inflation down could soften the job market, where hiring is already low."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Stocks have been mixed as investors weigh geopolitical risks against a tighter Fed."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its Jan. 26-27 meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's statement after the meeting."
+    },
+    {
+     "text": "Will Fed officials say how large and how fast further increases could be?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review public remarks by Fed officials, including Chairman Kevin Warsh, who has not spoken since December."
+    },
+    {
+     "text": "Will inflation show progress toward the Fed's 2% target?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next US inflation reports."
+    }
+   ],
+   "unknowns": [
+    "How large and how fast will the increases be?",
+    "Will inflation ease enough for the Fed to pause later in 2027?",
+    "How much will higher rates hurt hiring?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "FOMC minutes",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT en EE. UU.",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lift what banks pay on CDs and savings.",
+      "why_es": "Una tasa más alta de la Fed suele subir lo que los bancos pagan por CDT y ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows price increases over time.",
+      "why_es": "Tasas más altas suelen frenar el gasto, lo que con el tiempo suele frenar el alza de precios."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Higher rates tend to slow hiring as companies borrow and spend less.",
+      "why_es": "Tasas más altas suelen frenar la contratación, porque las empresas piden y gastan menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La mayoría en la Fed espera más alzas de tasas y algunos consideraron una mayor en diciembre",
+    "summary": "Según las actas de la reunión de la Fed del 8 y 9 de diciembre, publicadas el miércoles, casi todos los funcionarios dijeron que más alzas de tasas serían probablemente apropiadas. Un par vio algún mérito en subir 50 puntos básicos (medio punto porcentual), pero el comité votó por unanimidad 25 puntos básicos, con lo que la tasa principal quedó entre 4 % y 4,25 %. La mayoría juzgó que el avance contra la inflación se había estancado, y unos pocos dijeron que bajarla podría debilitar el empleo. La próxima reunión es el 26 y 27 de enero, y los mercados ven alta probabilidad de otra alza de un cuarto de punto.",
+    "actors": [
+     {
+      "name": "Trabajadores y quienes buscan empleo en EE. UU.",
+      "reason": "Unos pocos funcionarios dijeron que bajar la inflación podría debilitar el mercado laboral, donde ya se contrata poco."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "Las acciones han estado mixtas mientras los inversionistas sopesan riesgos geopolíticos y una Fed más estricta."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué decidirá la Fed en su reunión del 26 y 27 de enero.",
+      "note": "Revisar el comunicado de la Fed tras la reunión."
+     },
+     {
+      "text": "Si los funcionarios de la Fed precisarán de cuánto y qué tan rápido serían las próximas alzas.",
+      "note": "Revisar declaraciones públicas de funcionarios, incluido el presidente Kevin Warsh, quien no ha hablado desde diciembre."
+     },
+     {
+      "text": "Si la inflación mostrará avances hacia la meta de 2 % de la Fed.",
+      "note": "Revisar los próximos reportes de inflación de EE. UU."
+     }
+    ],
+    "unknowns": [
+     "¿De qué tamaño y con qué rapidez serán las alzas?",
+     "¿Bajará la inflación lo suficiente para que la Fed haga una pausa en 2027?",
+     "¿Cuánto afectarán las tasas altas la contratación?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
+   "title": "Colombian dollar closes 2026 at 3,466.43 pesos, 46.79 pesos above the official rate",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-diciembre-4556405"
+   },
+   "summary": "On the last trading day of 2026 in Colombia, the dollar closed at an average of 3,466.43 pesos. That is 46.79 pesos above the official rate (TRM) of 3,419.64 pesos. The day's high was 3,495 pesos and the low was 3,435 pesos. According to Reuters, the dollar is strong worldwide because investors expect higher interest rates in the US and are looking for safer assets. Brent oil fell 2.3% to US$87.36 a barrel after an unexpected rise in US crude stocks.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A dollar above the official rate means they need more pesos to pay for each dollar."
+    },
+    {
+     "name": "Exporters and people paid in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent fell 2.3% on the day, which lowers the value of each barrel they sell."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Release of the minutes of the Fed's December 8 to 9 meeting",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's published minutes and the dollar's reaction."
+    },
+    {
+     "text": "How the dollar trades in Colombia when markets reopen in January",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the first January TRM with the 3,419.64 pesos set on December 30."
+    }
+   ],
+   "unknowns": [
+    "Will the dollar stay strong worldwide in early 2027?",
+    "Will oil keep falling if a global supply surplus appears in 2027?",
+    "How much did thin year-end trading add to the day's moves?"
+   ],
+   "tags": [
+    "dollar",
+    "TRM",
+    "Fed",
+    "oil",
+    "Brent",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A strong global dollar tends to lift its price in pesos, which hurts those who pay in dollars and helps those who receive them.",
+      "why_es": "Un dólar fuerte en el mundo suele subir su precio en pesos, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A pricier dollar tends to make imports cost more in pesos.",
+      "why_es": "Un dólar más caro suele encarecer en pesos los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia cerró 2026 en $3.466,43, $46,79 por encima de la TRM",
+    "summary": "En el último día de negociación de 2026 en Colombia, el dólar cerró con un promedio de $3.466,43. Es $46,79 más que la TRM, que fue de $3.419,64. El máximo del día fue $3.495 y el mínimo $3.435. Según Reuters, el dólar está fuerte en el mundo porque se esperan tasas más altas en Estados Unidos y los inversionistas buscan activos más seguros. El petróleo Brent bajó 2,3 % a US$87,36 el barril tras un aumento inesperado de las reservas de crudo de Estados Unidos.",
+    "actors": [
+     {
+      "name": "Importadores y quienes pagan en dólares en Colombia",
+      "reason": "Con el dólar por encima de la TRM necesitan más pesos para pagar cada dólar."
+     },
+     {
+      "name": "Exportadores y quienes reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "El Brent bajó 2,3 % en el día, lo que reduce el valor de cada barril que venden."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de las minutas de la reunión de la Fed del 8 al 9 de diciembre",
+      "note": "Revisar las minutas publicadas por la Fed y la reacción del dólar."
+     },
+     {
+      "text": "Cómo se cotiza el dólar en Colombia cuando reabra el mercado en enero",
+      "note": "Comparar la primera TRM de enero con los $3.419,64 del 30 de diciembre."
+     }
+    ],
+    "unknowns": [
+     "¿Seguirá fuerte el dólar en el mundo a comienzos de 2027?",
+     "¿Seguirá bajando el petróleo si en 2027 hay exceso de oferta mundial?",
+     "¿Cuánto sumó la poca actividad de fin de año a los movimientos del día?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
    "title": "Colombians with 300 to 999 weeks of contributions would get about 83,000 to 281,000 pesos a month",
    "category": "Regulation",
@@ -4630,537 +5156,9 @@
      "¿Qué aliados compartirán la inversión y el riesgo?"
     ]
    }
-  },
-  {
-   "id": "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
-   "title": "BanRep meets today; most analysts expect it to keep its rate at 12.25% as inflation hits 6.62%",
-   "category": "Central banks",
-   "region": "Colombia",
-   "eventDate": "2026-12-18",
-   "evidence": "B",
-   "source": {
-    "name": "Semana",
-    "url": "https://www.semana.com/economia/macroeconomia/articulo/hoy-ultima-reunion-del-ano-de-la-junta-directiva-del-banco-de-la-republica-como-cerraran-2026-las-tasas-de-interes/202636/"
-   },
-   "summary": "BanRep's board meets today for the last time this year to decide on its policy rate, now 12.25%. According to the Anif survey, 11 of 16 institutions expect no change, four expect a rise of 25 basis points (a quarter of a percentage point) to 12.50% and one expects a rise of 50 basis points to 12.75%. Annual inflation reached 6.62% in November, the highest since July 2024 and above the 4% upper limit of the central bank's range. Bancolombia expects a split vote and a rise to 12.50%.",
-   "actors": [
-    {
-     "name": "Households with loans",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "If BanRep keeps the rate high or raises it, loans tend to stay expensive."
-    },
-    {
-     "name": "Savers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "High policy rates tend to keep what deposits and CDs pay high."
-    },
-    {
-     "name": "Renters",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Rents are almost a quarter of inflation and have been rising at a pace above last year's closing inflation rate, per the source."
-    },
-    {
-     "name": "BanRep board",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "It faces inflation far above its 3% target while economic activity is slowing, per Bancolombia."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will BanRep decide on its policy rate today?",
-     "due": "2026-12-18",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep's announcement after the meeting."
-    },
-    {
-     "text": "How will inflation end 2026?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the DANE December figure with analysts' estimates of 6.8% to 7%."
-    },
-    {
-     "text": "What will BanRep decide on its first meeting of 2027?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the BanRep statement and the next Anif survey."
-    }
-   ],
-   "unknowns": [
-    "Will the board vote unanimously or split?",
-    "How much will El Niño add to prices?",
-    "How much will the 10.1% minimum wage rise add to inflation?"
-   ],
-   "tags": [
-    "BanRep",
-    "interest rates",
-    "inflation",
-    "Anif",
-    "Bancolombia",
-    "El Niño"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": -1,
-      "why_en": "When the central bank keeps its rate high, loans tend to stay expensive.",
-      "why_es": "Cuando el Banco de la República mantiene su tasa alta, los créditos suelen seguir caros."
-     },
-     {
-      "en": "What a CDT pays",
-      "es": "Lo que paga un CDT",
-      "dir": 0,
-      "good": 1,
-      "why_en": "A high policy rate tends to keep deposit rates high.",
-      "why_es": "Una tasa de política alta suele mantener altas las tasas de los depósitos."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "Rents, energy and food are pushing prices up, and higher rates tend to cool them only slowly.",
-      "why_es": "Arriendos, energía y alimentos empujan los precios, y tasas más altas suelen enfriarlos solo despacio."
-     }
-    ]
-   },
-   "es": {
-    "title": "El Banco de la República decide hoy su tasa; la mayoría espera que siga en 12,25 % con inflación de 6,62 %",
-    "summary": "La junta del Banco de la República se reúne hoy por última vez este año para decidir su tasa de interés, que hoy está en 12,25 %. Según la encuesta de Anif, 11 de 16 entidades esperan que no cambie, cuatro prevén una subida de 25 puntos básicos (un cuarto de punto porcentual) a 12,50 % y una espera 50 puntos básicos más, hasta 12,75 %. La inflación anual llegó a 6,62 % en noviembre, la más alta desde julio de 2024 y por encima del límite de 4 % del rango del Banco. Bancolombia espera una votación dividida y un alza a 12,50 %.",
-    "actors": [
-     {
-      "name": "Hogares con créditos",
-      "reason": "Si el Banco mantiene la tasa alta o la sube, los créditos suelen seguir caros."
-     },
-     {
-      "name": "Ahorradores",
-      "reason": "Tasas de política altas suelen mantener altos los pagos de depósitos y CDT."
-     },
-     {
-      "name": "Arrendatarios",
-      "reason": "Los arriendos pesan casi una cuarta parte de la inflación y han subido a un ritmo superior al cierre de la inflación del año pasado, según la fuente."
-     },
-     {
-      "name": "Junta del Banco de la República",
-      "reason": "Enfrenta una inflación muy por encima de su meta de 3 % y una actividad económica que se frena, según Bancolombia."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué decidirá hoy el Banco de la República sobre su tasa?",
-      "note": "Revisar el comunicado del Banco tras la reunión."
-     },
-     {
-      "text": "¿Cómo cerrará la inflación de 2026?",
-      "note": "Comparar el dato de diciembre del DANE con las estimaciones de 6,8 % a 7 %."
-     },
-     {
-      "text": "¿Qué decidirá el Banco en su primera reunión de 2027?",
-      "note": "Revisar el comunicado del Banco y la próxima encuesta de Anif."
-     }
-    ],
-    "unknowns": [
-     "¿La junta votará de forma unánime o dividida?",
-     "¿Cuánto sumará El Niño a los precios?",
-     "¿Cuánto aportará a la inflación el aumento de 10,1 % del salario mínimo?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
-   "title": "ANIF says Colombia's 2027 minimum wage rise is above what inflation and productivity justify",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-18",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/nuevo-informe-alerta-por-golpe-al-empleo-por-aumento-no-tecnico-del-salario-minimo-en-colombia-para-2027/"
-   },
-   "summary": "According to a report by ANIF, a business research group, the minimum wage rise agreed on December 15 is 3.33 percentage points above the sum of inflation and productivity growth (6.77 %). ANIF says the gap was above 17 points in 2026, so the 2027 deal slows the pace but does not make up for past excess. In the first nine months of 2026, the share of employees earning more than the minimum fell from 37.3 % to 34.7 %. ANIF expects the economy to grow only 1.6 % next year and warns that costlier formal jobs could slow hiring and push more people into informal work.",
-   "actors": [
-    {
-     "name": "Micro and small businesses",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "ANIF says they have less financial strength to absorb higher formal labor costs, which could slow hiring."
-    },
-    {
-     "name": "Workers paid the minimum wage",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Their pay rises, but ANIF warns of fewer formal jobs and more informality."
-    },
-    {
-     "name": "Workers in construction, farming, real estate and food services",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "ANIF notes more workers in these sectors earn below the minimum, which it links to low-skill, labor-intensive jobs."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Share of employees earning below the minimum wage in 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check DANE household survey data on wages and informality."
-    },
-    {
-     "text": "Growth of the Colombian economy in 2027 compared with ANIF's 1.6 % estimate",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare DANE GDP releases with ANIF's estimate."
-    },
-    {
-     "text": "Formal job creation among micro and small businesses",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review DANE employment reports by company size and formality."
-    }
-   ],
-   "unknowns": [
-    "How many formal jobs will actually be lost, if any?",
-    "Will inflation come in below or above the level used for the wage deal?",
-    "How large will the fiscal cost be for pensions and payrolls?"
-   ],
-   "tags": [
-    "salario mínimo",
-    "ANIF",
-    "empleo",
-    "informalidad",
-    "Colombia",
-    "2027"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Jobs and raises",
-      "es": "Empleo y aumentos salariales",
-      "dir": -1,
-      "good": -1,
-      "why_en": "If it happens, a wage floor above inflation and productivity tends to slow formal hiring, especially in small firms.",
-      "why_es": "Si pasa, un salario mínimo por encima de la inflación y la productividad suele frenar la contratación formal, sobre todo en empresas pequeñas."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If it happens, higher labor costs tend to be passed on to some prices.",
-      "why_es": "Si pasa, los mayores costos laborales suelen trasladarse a algunos precios."
-     }
-    ]
-   },
-   "es": {
-    "title": "ANIF: el alza del salario mínimo de 2027 en Colombia supera lo que justifican inflación y productividad",
-    "summary": "Según un informe de ANIF, el aumento del salario mínimo pactado el 15 de diciembre queda 3,33 puntos porcentuales por encima de la suma de inflación y productividad (6,77 %). ANIF dice que en 2026 la brecha superó los 17 puntos, así que el acuerdo de 2027 modera el ritmo pero no compensa el exceso pasado. En los primeros nueve meses de 2026, la proporción de asalariados que ganan más del mínimo cayó de 37,3 % a 34,7 %. ANIF espera que la economía crezca solo 1,6 % el próximo año y advierte que un empleo formal más caro podría frenar la contratación y llevar a más gente a la informalidad.",
-    "actors": [
-     {
-      "name": "Micro y pequeñas empresas",
-      "reason": "ANIF dice que tienen menos músculo financiero para asumir mayores costos laborales formales, lo que podría frenar la contratación."
-     },
-     {
-      "name": "Trabajadores que ganan el mínimo",
-      "reason": "Su pago sube, pero ANIF advierte menos empleo formal y más informalidad."
-     },
-     {
-      "name": "Trabajadores de construcción, agricultura, inmobiliarias y comida",
-      "reason": "ANIF nota que en estos sectores más ocupados ganan menos del mínimo, y los vincula con empleos de baja calificación y mucha mano de obra."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Proporción de asalariados que ganan menos del mínimo en 2027",
-      "note": "Revisar los datos de la encuesta de hogares del DANE sobre salarios e informalidad."
-     },
-     {
-      "text": "Crecimiento de la economía colombiana en 2027 frente al 1,6 % que estima ANIF",
-      "note": "Comparar las cifras de PIB del DANE con la estimación de ANIF."
-     },
-     {
-      "text": "Creación de empleo formal en micro y pequeñas empresas",
-      "note": "Revisar los informes de empleo del DANE por tamaño de empresa y formalidad."
-     }
-    ],
-    "unknowns": [
-     "¿Cuántos empleos formales se perderán realmente, si es que se pierden?",
-     "¿La inflación quedará por debajo o por encima de la usada en el acuerdo salarial?",
-     "¿Qué tan grande será el costo fiscal en pensiones y nómina?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
-   "title": "Banco Pichincha pays 13.50% a year on 360-day CDs, the highest average among Colombian banks",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-17",
-   "evidence": "B",
-   "source": {
-    "name": "La República",
-    "url": "https://www.larepublica.co/finanzas/pichincha-y-banco-de-bogota-lideran-las-tasas-de-los-cdt-en-la-temporada-de-fin-de-ano-4548037"
-   },
-   "summary": "Banco Pichincha has the highest average rate on 360-day CDs (fixed-term deposits) among banks, at 13.50% effective annual, according to Superfinanciera figures as of December 15. Banco de Bogotá follows with 13.37% and Finandina with 13.34%. Among finance companies, KOA leads with 13.37%, and the best cooperative, Cooperativa Financiera de Antioquia, pays 10.97%. On 5 million pesos over 360 days, Pichincha would pay 665,164 pesos in interest and Banco de Bogotá 658,764 pesos.",
-   "actors": [
-    {
-     "name": "CD savers in Colombia",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Rates above 13% a year on some terms let savers lock in a high return."
-    },
-    {
-     "name": "Banco Pichincha (Pibank)",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "It raised its digital CDT rate to 13.50%, which can draw deposits but raises what it pays to funders."
-    },
-    {
-     "name": "KOA Compañía de Financiamiento",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Its CEO expects CDT demand to stay firm early next year, and it holds 439,000 million pesos in digital CDTs."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Will CDT rates at banks and finance companies stay above 13% a year in early 2027?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next Superfinanciera weekly average rates by term."
-    },
-    {
-     "text": "What will BanRep decide at its next meeting on interest rates?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep's decision statement, since CDT rates tend to follow its rate."
-    }
-   ],
-   "unknowns": [
-    "How long the current high CDT rates will last.",
-    "Whether other banks will raise their rates to match Pichincha.",
-    "When BanRep might start cutting its rate."
-   ],
-   "tags": [
-    "CDT",
-    "Superfinanciera",
-    "Banco Pichincha",
-    "savings",
-    "interest rates"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "What a CDT pays",
-      "es": "Lo que paga un CDT",
-      "dir": 0,
-      "good": 1,
-      "why_en": "While BanRep keeps its rate high, CDT rates tend to stay high, which favors savers.",
-      "why_es": "Mientras BanRep mantenga su tasa alta, las tasas de los CDT suelen seguir altas, lo que favorece a los ahorradores."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": -1,
-      "why_en": "When banks pay more for deposits, loans tend to stay expensive.",
-      "why_es": "Cuando los bancos pagan más por los depósitos, los créditos suelen seguir caros."
-     }
-    ]
-   },
-   "es": {
-    "title": "Banco Pichincha paga 13,50 % efectivo anual en CDT a 360 días, la tasa promedio más alta entre los bancos",
-    "summary": "Banco Pichincha tiene la tasa promedio más alta en CDT a 360 días entre los bancos, con 13,50 % efectivo anual, según cifras de la Superfinanciera con corte al 15 de diciembre. Le siguen Banco de Bogotá con 13,37 % y Finandina con 13,34 %. Entre las compañías de financiamiento, KOA lidera con 13,37 %, y la mejor cooperativa, la Cooperativa Financiera de Antioquia, paga 10,97 %. Con $5 millones a 360 días, Pichincha pagaría $665.164 en intereses y Banco de Bogotá $658.764.",
-    "actors": [
-     {
-      "name": "Ahorradores en CDT en Colombia",
-      "reason": "Tasas superiores a 13 % anual en algunos plazos les permiten fijar un buen rendimiento."
-     },
-     {
-      "name": "Banco Pichincha (Pibank)",
-      "reason": "Subió la tasa de su CDT digital a 13,50 %, lo que puede atraer depósitos pero le cuesta más."
-     },
-     {
-      "name": "KOA Compañía de Financiamiento",
-      "reason": "Su presidenta espera que la demanda de CDT siga firme a comienzos del año, y tiene $439.000 millones en CDT digitales."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si las tasas de CDT en bancos y compañías de financiamiento se mantienen sobre 13 % anual a comienzos de 2027.",
-      "note": "Comparar los próximos promedios semanales de tasas por plazo de la Superfinanciera."
-     },
-     {
-      "text": "Qué decidirá BanRep en su próxima reunión sobre las tasas de interés.",
-      "note": "Revisar el comunicado de BanRep, pues las tasas de los CDT suelen seguir la suya."
-     }
-    ],
-    "unknowns": [
-     "Cuánto tiempo seguirán estas tasas altas en los CDT.",
-     "Si otros bancos subirán sus tasas para igualar a Pichincha.",
-     "Cuándo podría BanRep empezar a bajar su tasa."
-    ]
-   }
-  },
-  {
-   "id": "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927",
-   "title": "Colombia's 2027 minimum wage rises 10.1% to 1,927,746 pesos; some analysts say it is too high",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-17",
-   "evidence": "B",
-   "source": {
-    "name": "Bloomberg Línea",
-    "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-2027-de-colombia-el-acuerdo-en-la-mesa-no-opaco-a-los-inconformes/"
-   },
-   "summary": "The agreed minimum wage for 2027 goes from 1,750,905 pesos to 1,927,746 pesos, a 10.1% rise. The transport allowance rises 18.13% to 294,254 pesos, so eligible workers get 2,222,000 pesos a month, 11.1% more combined. The CUT union says the raise is not enough. According to a Grupo Cibest report, the technical benchmark is about 7.1%, and the raise could add up to 43 basis points (hundredths of a percentage point) to inflation and cost the public finances 1.3 to 2.6 trillion pesos in 2027. Banco de Bogotá sees a smaller effect on inflation, between 28 and 40 basis points.",
-   "actors": [
-    {
-     "name": "Minimum wage workers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Their monthly pay rises 10.1%, or 11.1% with the transport allowance, though the CUT says it still falls short of a living wage."
-    },
-    {
-     "name": "Small and medium businesses",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Grupo Cibest says they may struggle to absorb higher labor costs and could hire less, cut hours or raise prices."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Grupo Cibest says the extra inflation pressure could limit room to cut interest rates."
-    },
-    {
-     "name": "Colombian public finances",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Grupo Cibest estimates a cost of 1.3 to 2.6 trillion pesos in 2027, mainly from pensions and public payroll."
-    }
-   ],
-   "watch": [
-    {
-     "text": "How BanRep reacts to the wage raise in its interest rate decisions",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep statements and minutes after its next meetings."
-    },
-    {
-     "text": "Inflation at the end of 2027 versus the forecasts of 5.4% to 5.6% from Banco de Bogotá",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare DANE inflation data with the forecast."
-    },
-    {
-     "text": "Formal job creation and informality in 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check DANE labor market reports against the 54.8% informality average of 2026."
-    }
-   ],
-   "unknowns": [
-    "How much of the higher labor costs businesses will pass on to prices?",
-    "Will formal hiring fall as Grupo Cibest warns?",
-    "How will BanRep weigh the wage raise in its rate decisions?"
-   ],
-   "tags": [
-    "minimum wage",
-    "Colombia",
-    "inflation",
-    "BanRep",
-    "CUT",
-    "labor costs"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Jobs and raises",
-      "es": "Empleo y salarios",
-      "dir": 1,
-      "good": 1,
-      "why_en": "A higher minimum wage tends to raise pay for those who earn it, though it may slow formal hiring.",
-      "why_es": "Un salario mínimo más alto suele subir el ingreso de quienes lo ganan, aunque puede frenar la contratación formal."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "Higher labor costs tend to be passed on to prices, which can keep inflation higher.",
-      "why_es": "Los mayores costos laborales suelen trasladarse a los precios, lo que puede mantener la inflación más alta."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": -1,
-      "why_en": "If inflation stays high, the central bank tends to keep rates high for longer.",
-      "why_es": "Si la inflación sigue alta, el banco central suele mantener las tasas altas por más tiempo."
-     }
-    ]
-   },
-   "es": {
-    "title": "El salario mínimo de Colombia para 2027 sube 10,1 % a 1.927.746 pesos; algunos analistas lo ven alto",
-    "summary": "El salario mínimo acordado para 2027 pasa de 1.750.905 pesos a 1.927.746 pesos, un alza de 10,1 %. El auxilio de transporte sube 18,13 % hasta 294.254 pesos, así que quienes lo reciben tendrán 2.222.000 pesos al mes, 11,1 % más en conjunto. La CUT dice que el aumento es insuficiente. Según un informe de Grupo Cibest, el referente técnico es cerca de 7,1 % y el aumento podría sumar hasta 43 puntos básicos (centésimas de punto porcentual) a la inflación y costar a las finanzas públicas entre 1,3 y 2,6 billones de pesos en 2027. El Banco de Bogotá ve un efecto menor en la inflación, entre 28 y 40 puntos básicos.",
-    "actors": [
-     {
-      "name": "Trabajadores con salario mínimo",
-      "reason": "Su pago mensual sube 10,1 %, o 11,1 % con el auxilio de transporte, aunque la CUT dice que sigue lejos de un salario vital."
-     },
-     {
-      "name": "Pequeñas y medianas empresas",
-      "reason": "Grupo Cibest dice que les costaría absorber los mayores costos laborales y podrían contratar menos, reducir horas o subir precios."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "Grupo Cibest dice que la presión adicional sobre la inflación podría limitar el espacio para bajar las tasas de interés."
-     },
-     {
-      "name": "Finanzas públicas de Colombia",
-      "reason": "Grupo Cibest calcula un costo de 1,3 a 2,6 billones de pesos en 2027, sobre todo por pensiones y nómina pública."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Cómo reacciona el BanRep al aumento salarial en sus decisiones de tasas de interés",
-      "note": "Revisar comunicados y actas del BanRep tras sus próximas reuniones."
-     },
-     {
-      "text": "La inflación a fin de 2027 frente al pronóstico de 5,4 % a 5,6 % del Banco de Bogotá",
-      "note": "Comparar los datos de inflación del DANE con el pronóstico."
-     },
-     {
-      "text": "Creación de empleo formal e informalidad en 2027",
-      "note": "Revisar los reportes laborales del DANE frente al promedio de informalidad de 54,8 % en 2026."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto de los mayores costos laborales trasladarán las empresas a los precios?",
-     "¿Caerá la contratación formal como advierte Grupo Cibest?",
-     "¿Cómo pesará el aumento salarial en las decisiones de tasas del BanRep?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-30T11:33:02.724681+00:00",
+ "updatedAt": "2026-12-30T21:00:10.707383+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
