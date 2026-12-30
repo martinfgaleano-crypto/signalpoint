@@ -2217,6 +2217,18 @@ body:has(.po) header.top .topro{background:transparent;border:1px solid rgba(255
 #view .pl-sm .fl-k{margin:6px 0 4px;font-size:14.5px;font-weight:600}.pl-sm .fl-k{color:#3B4458}.fl-k span{margin-right:12px;white-space:nowrap}
 .pl-sm-go{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.pl-sm-go .btn{min-height:48px}#view .pl-sm-go .btn:not(.ghost){background:#2F5BFF;box-shadow:none;border-radius:12px}
 @media (max-width:560px){.pl-sm-go .btn{width:100%}}
+
+/* 30 dic: efectos en una línea, con flechas dibujadas */
+html .mn31-a svg{width:58%;height:58%}.mn31-a path,.ef path{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ef{display:block;border-bottom:1px solid #E3E7EF}.la-c .ef{border:0;border-top:1px solid #E3E7EF;margin-top:12px;padding-top:2px}
+.ef summary,span.ef{list-style:none}.ef summary::-webkit-details-marker{display:none}
+.ef summary,.la-c span.ef{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;align-items:center;min-height:56px;padding-block:8px}.ef summary{cursor:pointer}
+.ef summary:focus-visible{outline:2px solid #2F5BFF;outline-offset:2px;border-radius:6px}
+html .ef .ef-n{font-size:16px;font-weight:600;color:#0F172A;line-height:1.3}
+html .ef .ef-v{display:flex;gap:8px;align-items:center;font-size:16px;font-weight:600;line-height:1.25}.ef-v svg{flex:none;width:18px;height:18px}
+html .ef .ef-v small{display:block;margin-top:1px;font-size:13.5px;font-weight:500;color:inherit}
+.ef-v.g{color:#0F7A3A}.ef-v.b{color:#B3261E}.ef-v.n{color:#3B4458}
+html .ef>p{margin:0 0 12px;font-size:15.5px;line-height:1.5;color:#3B4458;max-width:60ch}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -2839,7 +2851,15 @@ function mnMoves(b){var r=mnRead(b),rows=r?mnRows(r):[];
   if(usOnly)rows=rows.map(function(x){return [x[0],String(x[1]).replace(/\bCDTs\b/g,"CDs").replace(/\bCDT\b/g,"CD"),String(x[2]||"").replace(/\bCDTs\b/g,"CDs").replace(/\bCDT\b/g,"CD"),x[3]]});
   return {r:r,rows:rows.map(mnPx)}}
 function mnWords(a,g){var d=a===2?T("Can go up or down","Puede subir o bajar"):a>0?T("Tends to rise","Suele subir"):a<0?T("Tends to fall","Suele bajar"):g<0?T("Stays the same","Sigue igual"):g>0?T("Holds steady","Se mantiene"):T("Tends to hold","Suele quedarse igual");/* Panel v7: "stays the same, bad for you" read as a contradiction */return d+(g>0?T(" · good for you"," · bueno para ti"):g<0?(a===0?T(" · no help to you"," · no te ayuda"):T(" · bad for you"," · malo para ti")):(a===2||a===0)?"":T(" · depends on you"," · depende de tu caso"))}
-function mnArrow(a,g){return '<span class="mn31-a '+(a===0?"eq":g>0?"good":g<0?"bad":"eq")+'" aria-label="'+(a===2?T("can go up or down","puede subir o bajar"):a>0?T("goes up","sube"):a<0?T("goes down","baja"):g<0?T("stays the same","sigue igual"):g>0?T("holds steady","se mantiene"):T("stays","se queda igual"))+(g>0?T(", good for you",", bueno para ti"):g<0?T(", bad for you",", malo para ti"):"")+'">'+(a===2?"↕":a>0?"↑":a<0?"↓":"→")+"</span>"}
+/* Drawn arrows: typed ones (↑ ↕) look different on each phone. 1 up, -1 down, 0 same, 2 either way. */
+function mnSvg(a){return '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="'+(a===2?"M5 13V3M2.2 5.8L5 3l2.8 2.8M11 3v10M8.2 10.2L11 13l2.8-2.8":a>0?"M8 13.5V2.5M3.5 7L8 2.5L12.5 7":a<0?"M8 2.5v11M3.5 9L8 13.5L12.5 9":"M3 6h10M3 10h10")+'"/></svg>'}
+/* One effect in one line: what moves, which way and whether that is good for the reader. The reason opens on tap. */
+function mnEf(a,g,name,word,why){var r='<span class="ef-n">'+esc(name)+'</span><span class="ef-v '+(g>0?"g":g<0?"b":"n")+'">'+mnSvg(a)+"<span>"+esc(word)+"<small>"+(g>0?T("good for you","bueno para ti"):g<0?(a===0?T("no help to you","no te ayuda"):T("bad for you","malo para ti")):T("it depends","depende"))+"</small></span></span>";
+  return why?'<details class="ef"><summary>'+r+"</summary><p>"+esc(why)+"</p></details>":'<span class="ef">'+r+"</span>"}
+function mnTends(a,name){var pl=/^(los|las)\b/i.test(name||"")||/^[^\s]+(s\b| y )/i.test(name||""),v=pl?["pueden","suelen"]:["puede","suele"];return a===2?T("up or down",v[0]+" subir o bajar"):a>0?T("usually up",v[1]+" subir"):a<0?T("usually down",v[1]+" bajar"):T("usually the same",v[1]+" seguir igual")}
+/* A story that is not about Colombia is read from many countries: name the dollar from where the reader is */
+function mnName(b,x){x=String(x).replace(/^Qué tan rápido suben los precios$/,"El alza de los precios").replace(/^How fast prices rise$/,"The pace of price rises");return /colombia/i.test(b.region||"")?x:String(x).replace(/^El dólar en pesos$/,IN_USD.test(inTz())?"El dólar frente a otras monedas":"El dólar en tu país").replace(/^The dollar in pesos$/,"The dollar where you live")}
+function mnArrow(a,g){return '<span class="mn31-a '+(a===0?"eq":g>0?"good":g<0?"bad":"eq")+'" aria-label="'+(a===2?T("can go up or down","puede subir o bajar"):a>0?T("goes up","sube"):a<0?T("goes down","baja"):g<0?T("stays the same","sigue igual"):g>0?T("holds steady","se mantiene"):T("stays","se queda igual"))+(g>0?T(", good for you",", bueno para ti"):g<0?T(", bad for you",", malo para ti"):"")+'">'+mnSvg(a)+"</span>"}
 /* Compact version for the home card and the stories: up to three moves, arrow + label. */
 function mnMini(b){var m=mnMoves(b);if(!m.rows.length)return "";
   return '<p class="mn31-mini"><span>'+T("What it means for you:","Qué significa para ti:")+"</span>"+m.rows.slice(0,3).map(function(x){return "<em>"+mnArrow(x[0],x[3])+esc(x[1])+'<small class="mn31-w">'+mnWord(x[0])+"</small></em>"}).join("")+"</p>"}
@@ -2854,14 +2874,13 @@ function mnBars(f){
 }
 function meanBlock(b){
   var mm=mnMoves(b),r=mm.r,rows=mm.rows,acts=s15Actors(b);
-  var ar=function(a,g){var c=a===0?"eq":g>0?"good":g<0?"bad":"eq";return '<span class="mn31-a '+c+'" aria-label="'+(a===2?T("can go up or down","puede subir o bajar"):a>0?T("goes up","sube"):a<0?T("goes down","baja"):g<0?T("stays the same","sigue igual"):g>0?T("holds steady","se mantiene"):T("stays","se queda igual"))+(g>0?T(", good for you",", bueno para ti"):g<0?T(", bad for you",", malo para ti"):"")+'">'+(a===2?"↕":a>0?"↑":a<0?"↓":"→")+"</span>"};
+  var ar=function(a,g){var c=a===0?"eq":g>0?"good":g<0?"bad":"eq";return '<span class="mn31-a '+c+'" aria-label="'+(a===2?T("can go up or down","puede subir o bajar"):a>0?T("goes up","sube"):a<0?T("goes down","baja"):g<0?T("stays the same","sigue igual"):g>0?T("holds steady","se mantiene"):T("stays","se queda igual"))+(g>0?T(", good for you",", bueno para ti"):g<0?T(", bad for you",", malo para ti"):"")+'">'+mnSvg(a)+"</span>"};
   var IA={favorable:["good","+"],adverse:["bad","−"],mixed:["eq","±"],undetermined:["eq","?"]};/* Panel 14 dic: arrows only mean direction; who-it-affects uses + and −. */
   var top="";
   if(rows.length){var nm=r&&MN_NAME[r.k],verb=r&&(r.dir>0?T("went up","subió"):r.dir<0?T("went down","bajó"):T("held","se mantuvo"));
     top=(nm?'<div class="mn31-top"><p class="mn31-h">'+T(nm[0],nm[1])+' <b>'+verb+"</b></p>"+(r.fig?mnBars(r.fig):"")+"</div>":"")+
-      '<p class="mn31-sub">'+T("What usually happens next:","Lo que suele pasar después:")+"</p>"+'<details class="mn31-how"><summary>'+T("How to read this","Cómo leer esto")+'</summary><p class="mn31-key"><span><i class="g"></i>'+T("green: good for you","verde: bueno para ti")+'</span><span><i class="b"></i>'+T("red: bad for you","rojo: malo para ti")+'</span><span><i class="n"></i>'+T("grey: depends on your case","gris: depende de tu caso")+'</span></p><p class="mn31-key mn31-dirs"><span>↑ '+T("goes up","sube")+"</span><span>↓ "+T("goes down","baja")+"</span><span>→ "+T("stays the same","sigue igual")+"</span><span>↕ "+T("can go up or down","puede subir o bajar")+"</span></p></details>"+
-      '<ul class="mn31-rows">'+rows.map(function(x){return "<li>"+ar(x[0],x[3])+"<div><b>"+esc(x[1])+' <em class="mn31-t '+(x[3]>0?"good":x[3]<0?"bad":"eq")+'">'+mnWords(x[0],x[3])+"</em></b><span>"+esc(x[2])+"</span></div></li>"}).join("")+"</ul>"+
-      '<p class="mn31-note">'+T("This is how it usually works, not a forecast: other things can weigh more.","Así suele funcionar; no es un pronóstico: otras cosas pueden pesar más.")+"</p>";}
+      '<p class="mn31-sub">'+T("What usually happens next. Tap to see why.","Lo que suele pasar después. Toca para ver por qué.")+"</p>"+'<div class="efs">'+rows.map(function(x){return mnEf(x[0],x[3],mnName(b,x[1]),mnTends(x[0],x[1]),x[2])}).join("")+"</div>"+
+      '<p class="mn31-note">'+T("This is what tends to happen, not a forecast.","Es lo que suele pasar, no un pronóstico.")+"</p>";}
   var nG=acts.filter(function(a){return a.impact==="favorable"}).length,nL=acts.filter(function(a){return a.impact==="adverse"}).length;
   var who=acts.length?'<details class="mn31-who"><summary><b>'+T("Who it affects","A quién afecta")+"</b><small>"+[nG?T(nG+" gain",nG+(nG===1?" gana":" ganan")):"",nL?T(nL+" lose",nL+(nL===1?" pierde":" pierden")):"",acts.length-nG-nL?T((acts.length-nG-nL)+" mixed or unclear",(acts.length-nG-nL)+" mixto o sin aclarar"):""].filter(Boolean).join(" · ")+"</small></summary>"+
     '<ul class="mn31-rows mn31-wl">'+acts.map(function(a){var w=S15_IMP[a.impact]||S15_IMP.undetermined,i=IA[a.impact]||IA.undetermined;
@@ -3638,14 +3657,14 @@ var LA_T=[["precios","Precios",/inflaci[oó]n|precios (?:en|al por mayor en) EE/
 function laTopic(b){var t=String(b.title||""),m=null,at=1e9;LA_T.forEach(function(x){var i=t.search(x[2]);if(i>=0&&i<at){at=i;m=x}});return m}
 function laPlain(t){t=String(t||"");if(t.length>85&&t.indexOf(";")>30)t=t.split(";")[0];return t.replace(/\bEl S&P 500\b/g,"La bolsa de EE. UU. (S&P 500)").replace(/\bel S&P 500\b/g,"la bolsa de EE. UU. (S&P 500)").replace(/petr[oó]leo Brent/i,"petróleo").replace(/, según la medida que prefiere la Fed$/,"").replace(/inflación básica/g,"inflación sin comida ni energía").replace(/\bde la Fed\b/g,"del banco central de EE. UU.").replace(/\ba la Fed\b/g,"al banco central de EE. UU.").replace(/\bLa Fed\b/g,"El banco central de EE. UU.").replace(/\bla Fed\b/g,"el banco central de EE. UU.")}
 function laFx(b){var k=(laTopic(b)||[])[0],t=String(b.title||""),usd=IN_USD.test(inTz());
-  if(k==="petroleo"){var d=/petr[oó]leo[^;.]{0,24}\b(?:baj|cay|cae|perdi)/i.test(t)?-1:/petr[oó]leo[^;.]{0,24}\b(?:sub|aument|gan)/i.test(t)?1:2;return d===-1?[-1,1,"El petróleo más barato suele quitarles presión a la gasolina y al transporte."]:d===1?[1,-1,"Con petróleo más caro, la gasolina y el transporte suelen subir."]:[2,0,"El petróleo suele mover la gasolina y el transporte."]}
-  if(k==="precios"&&/\bsub|máximo|sobre la meta/i.test(t)&&!/\bbajaron\b/i.test(t))return usd?[1,-1,"Con precios altos, EE. UU. suele subir su tasa. Pedir prestado en dólares suele costar más."]:[1,0,"Con precios altos, EE. UU. suele subir su tasa. Y el dólar suele subir "+inMon()+"."];
-  if(k==="bolsa")return [2,0,"Los fondos de inversión y de pensiones suelen tener estas acciones: se mueven con la bolsa."];
-  if(k==="oro")return [2,0,"El valor de tus joyas y del oro que tengas suele moverse con este precio."];
-  var m=mnMoves(b).rows[0];return m?[m[0],m[3],m[2]||m[1]]:null}
+  if(k==="petroleo"){var d=/petr[oó]leo[^;.]{0,24}\b(?:baj|cay|cae|perdi)/i.test(t)?-1:/petr[oó]leo[^;.]{0,24}\b(?:sub|aument|gan)/i.test(t)?1:2;return d===-1?[-1,1,"Gasolina y transporte","suelen bajar"]:d===1?[1,-1,"Gasolina y transporte","suelen subir"]:[2,0,"Gasolina y transporte","pueden subir o bajar"]}
+  if(k==="precios"&&/\bsub|máximo|sobre la meta/i.test(t)&&!/\bbajaron\b/i.test(t))return usd?[1,-1,"Préstamos en dólares","suelen costar más"]:[1,0,"El dólar en tu país","suele subir"];
+  if(k==="bolsa")return [2,0,"Fondos de inversión y pensión","pueden subir o bajar"];
+  if(k==="oro")return [2,0,"Tus joyas y tu oro","pueden subir o bajar"];
+  var m=mnMoves(b).rows[0];return m?[m[0],m[3],mnName(b,m[1]),mnTends(m[0],m[1])]:null}
 function laPick(){var o=["petroleo","precios","bolsa","tasas","oro"],l=laNews(),z=l[0]&&Date.parse(l[0].eventDate),g={};l.forEach(function(b){var k=(laTopic(b)||[])[0];if(k&&!g[k]&&z-Date.parse(b.eventDate)<=10*864e5)g[k]=b});
   var p=o.map(function(k){return g[k]}).filter(Boolean).slice(0,3);return (p.length?p:l.slice(0,3))}
-function laCard(b){var f=laFx(b),t=laTopic(b);return '<button class="la-c" data-open="'+esc(b.id)+'"><span class="la-k">'+esc((t?t[1]+" · ":"")+s19Day(b.eventDate))+"</span><b>"+esc(laPlain(b.title||pcLine(b)))+"</b>"+(f?'<span class="la-f">'+mnArrow(f[0],f[1])+"<span><em>En tu bolsillo</em>"+esc(f[2])+"</span></span>":"")+'<span class="la-go">Leerla en 1 minuto <i aria-hidden="true">→</i></span></button>'}
+function laCard(b){var f=laFx(b),t=laTopic(b);return '<button class="la-c" data-open="'+esc(b.id)+'"><span class="la-k">'+esc((t?t[1]+" · ":"")+s19Day(b.eventDate))+"</span><b>"+esc(laPlain(b.title||pcLine(b)))+"</b>"+(f?mnEf(f[0],f[1],f[2],f[3]):"")+'<span class="la-go">Leerla en 1 minuto <i aria-hidden="true">→</i></span></button>'}
 function laNews(){return all().filter(function(b){return !b.private&&!/Colombia/.test(b.region||"")&&!(IN_USD.test(inTz())&&/pesos/i.test(b.title||""))}).sort(function(a,b){return a.eventDate<b.eventDate?1:a.eventDate>b.eventDate?-1:0})}
 function laTicks(){var o=laPick().filter(function(b){return (laTopic(b)||[])[0]==="petroleo"})[0],m=S.markets.brent,old=o&&m&&m.series&&m.series.length&&String(mLast(m)[0])<o.eventDate;return hmTicks("us","",old?["fed","sp500"]:["fed","brent","sp500"]).replace(/(\d)%/g,"$1 %")}
 /* These stories are about the US: say so, so a reader elsewhere does not take them as their own rates */
