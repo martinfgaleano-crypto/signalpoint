@@ -522,7 +522,7 @@ header.top nav .n:empty{display:none}
 header.top nav button[aria-current="page"] .n{background:rgba(0,0,0,.08);color:#000}
 @media (max-width:1100px) and (min-width:881px){header.top nav button{padding:7px 10px}header.top nav .nl{font-size:13px}}
 @media (max-width:880px){
-  header.top nav{position:fixed;left:0;right:0;bottom:0;z-index:20;margin:0;border-radius:0;background:rgba(0,0,0,.94);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.12);padding:6px 4px calc(6px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(6,1fr);gap:0}
+  header.top nav{position:fixed;left:0;right:0;bottom:0;z-index:20;margin:0;border-radius:0;background:rgba(0,0,0,.94);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.12);padding:6px 0 calc(6px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0!important}
   header.top nav button{flex-direction:column;gap:3px;padding:6px 2px;font-size:10.5px;border-radius:10px;color:#8E8E93}
   header.top nav button[aria-current="page"]{background:none;color:#fff}
   header.top nav button[aria-current="page"] .ni{color:#fff}
@@ -642,7 +642,7 @@ header.top nav .n{display:none}
   .plgrid{grid-template-columns:minmax(0,1fr)}
   .board .heat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media (max-width:350px){header.top .wrap{gap:6px;padding-left:14px;padding-right:14px}header.top nav{grid-template-columns:repeat(6,auto);padding-left:0;padding-right:0}.pl-tag{position:static;display:inline-block;margin-bottom:8px}} /* S18 */
+@media (max-width:350px){header.top .wrap{gap:6px;padding-left:14px;padding-right:14px}header.top nav{padding-left:0;padding-right:0}.pl-tag{position:static;display:inline-block;margin-bottom:8px}} /* S18 */
 @media (min-width:1100px){.board .heat-grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
 .note.plfoot{text-align:center}
 .mrange{flex-wrap:wrap}.mrange button,.mrange span{white-space:nowrap}
@@ -2079,6 +2079,36 @@ html body .hm-val1 .hm-v{border:0;border-radius:inherit;background:#fff;padding:
 .fy-read{display:inline-block;margin-top:6px;padding:1px 8px;border-radius:999px;background:#EEF0F4;color:#4B5563;font-size:11.5px;font-weight:700}
 .fy-basis{margin:4px 0 0;font-size:14px}
 .fy-tune .nw-ops{margin-top:10px}
+/* Dec 29, Martin: on small phones the bottom buttons had no room and the last one was cut off */
+@media (max-width:880px){header.top nav button{min-width:0;width:100%;padding:6px 0!important;margin:0!important}header.top nav .nl{padding:0!important;white-space:nowrap;overflow-wrap:normal;font-size:11px}}
+@media (max-width:374px){header.top nav button .nl{font-size:10.5px}}
+@media (max-width:360px){header.top .wrap{gap:5px!important;padding-left:10px!important;padding-right:10px!important}header.top [data-view="plans"]{padding-left:10px!important;padding-right:10px!important;font-size:13px!important}}
+@media (max-width:345px){header.top nav button .nl{font-size:9.5px;letter-spacing:-.02em}}
+/* First screen that explains itself: a real headline, translated to the reader's pocket */
+.in{border-radius:28px;overflow:hidden;color:#fff;background:radial-gradient(90% 60% at 100% 0%,rgba(139,92,246,.5),rgba(139,92,246,0) 60%),linear-gradient(160deg,#0B1026 0%,#1B2A7A 100%);padding:20px 18px 18px;margin:4px 0 0;box-shadow:0 14px 34px rgba(11,16,38,.2)}
+#view .in h1{text-wrap:balance;margin:0 0 8px;font-family:Georgia,"Times New Roman",serif;font-size:29px!important;line-height:1.1;letter-spacing:-.01em;color:#fff}@media (max-width:880px){#view .in h1{font-size:26px!important}}
+.in-s{margin:0 0 14px;font-size:16px;line-height:1.4;color:rgba(255,255,255,.88)}
+.in-n{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:12px 14px}
+.in-k{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#C7D2FE;margin-bottom:4px}
+.in-n b{display:block;font-size:16px;line-height:1.35;font-weight:600}
+.in-q{margin:14px 0 8px;font-size:16px;font-weight:700}
+.in-c{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.in-c button{display:grid;justify-items:center;gap:3px;min-height:56px;padding:7px 4px;border-radius:16px;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.in-c button svg{width:22px;height:22px}.in-c button[aria-pressed=true]{background:#fff;color:#0B1026;border-color:#fff}
+.in-r{margin-top:10px;background:#fff;color:#0f172a;border-radius:18px;padding:14px}
+.in-r .in-k{color:#475569}.in-r p{margin:0;font-size:17px;line-height:1.38;font-weight:600}
+.in-w{display:inline-flex;align-items:center;gap:6px;margin-top:9px;font-size:13.5px;font-weight:700;border-radius:999px;padding:5px 11px;background:#EEF2F7;color:#334155}.in-w.bad{background:#FDECEC;color:#A21313}.in-w.good{background:#E6F6EC;color:#0F6B33}
+.in-go{display:block;width:100%;margin-top:12px;padding:15px;border:0;border-radius:16px;background:#fff;color:#0B1026;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer}
+.in-f{margin:10px 0 0;font-size:13.5px;color:rgba(255,255,255,.8);text-align:center}
+.in-l{list-style:none;margin:0;padding:0;display:grid;gap:9px}.in-l li{display:grid;grid-template-columns:24px 1fr;gap:9px;font-size:15.5px;line-height:1.35;font-weight:600}.in-l i{font-style:normal;font-weight:800;text-align:center}.in-l .bad{color:#B42318}.in-l .good{color:#0F7A3A}
+.in-3{margin:20px 0 0}.in-3 h2,.hm-sec{margin:22px 2px 10px;font-size:21px;line-height:1.2;letter-spacing:-.02em}
+.in-3 button{display:grid;grid-template-columns:38px 1fr 18px;gap:12px;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:14px;margin-bottom:8px;font:inherit;color:#0f172a;cursor:pointer}
+.in-3 button>b{width:38px;height:38px;border-radius:50%;background:#2F5BFF;color:#fff;display:grid;place-items:center;font-size:17px}.in-3 strong{display:block;font-size:16.5px;line-height:1.25}.in-3 small{display:block;font-size:14px;line-height:1.35;color:#475569;margin-top:2px}.in-3 i{font-style:normal;color:#2F5BFF;font-weight:700}
+#view .in-x .linkish{display:inline!important;width:auto!important;padding:0!important;margin:0!important;border:0!important;background:none!important;box-shadow:none!important;font:inherit;font-weight:700;color:#2F5BFF!important}.in-x{margin:12px 2px 0;font-size:15px;line-height:1.45;color:#334155}
+.hm-sec small{display:block;font-size:14px;font-weight:500;letter-spacing:0;color:#475569;margin-top:4px}
+#view .la>.hm-ticks{order:-1!important}
+.hm-co{margin-top:18px}.hm-co>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:16px 18px;font-size:16.5px;font-weight:700}.hm-co>summary small{display:block;font-size:13.5px;font-weight:500;color:#475569;margin-top:2px}.hm-co>summary::-webkit-details-marker{display:none}.hm-co>summary i{font-style:normal;transition:transform .2s}.hm-co[open]>summary i{transform:rotate(90deg)}.hm-co[open]>summary{margin-bottom:12px}
+@media (min-width:881px){.in{display:grid;grid-template-columns:1fr 1.05fr;gap:0 34px;padding:30px 32px}#view .in h1{font-size:38px!important}.in-3>div{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BFF">
@@ -3445,6 +3475,31 @@ function hsBody(s,n){if(s.t==="hs0")return '<h2 class="mn-h">'+T("No stories yet
   return (b.category?'<span class="hs-cat">'+esc(hsCat(b))+"</span>":"")+'<p class="mn-k">'+esc(s19Day(b.eventDate))+'</p><h2 class="mn-h hs-h">'+esc(b.title)+"</h2>"+(mnMini(b)||'<p class="mn-p">'+esc(pcLine(b))+"</p>")+'<p class="mn-src">'+T("Source: ","Fuente: ")+esc(src)+'</p><button class="mn-link" data-mnread="'+esc(b.id)+'">'+T("Read the full story","Leer la noticia completa")+" →</button>"}
 function hsTip(){if(MN.one!=null)return '<p class="hs-tip">'+T("Tap or swipe down to close","Toca o desliza hacia abajo para cerrar")+"</p>";return '<p class="hs-tip">'+T("Tap or swipe for the next one · swipe down to close","Toca o desliza para pasar · desliza hacia abajo para cerrar")+"</p>"}
 var HS_COL={"Central banks":"#2F5BFF","Macro data":"#C98A00","Earnings":"#137A52","M&A":"#8B3DF0","Corporate":"#0B7A76","Regulation":"#5B4BDB","Commodities":"#D9661A","Geopolitics":"#D93636"};
+/* The first screen explains itself (Martin, Dec 29: people open the link and do not understand what Signal Point is or how to use it).
+   One real decision, translated to what the reader has. Tendencies only ("suele"), never advice. ?inicio=b shows the second version. */
+var IN_B=/[?&]inicio=b/.test(location.search);
+function inFed(){var m=S.markets.fed;if(!m||!m.valueText)return null;var w=rateWhen("fed",m.asOf),v=String(m.valueText).split(" ")[0]+(/%/.test(String(m.valueText).split(" ")[0])?"":"%"),up=/subi/i.test(w),dn=/baj/i.test(w);return {v:String(m.valueText).split(" (")[0].replace(/%\s*[–-]\s*/,"–").replace(/\s*%/," %"),up:!dn,known:up||dn,d:s19Day(m.asOf)}}
+/* [key, label, icon, when the Fed raises, when it cuts, tone when it raises] */
+var IN_T=[
+["deuda","Deudas","card","Las deudas en dólares suelen ponerse más caras, sobre todo las de tasa variable.","Las deudas en dólares suelen aliviarse, sobre todo las de tasa variable.","bad"],
+["ahorro","Ahorros","bank","Los ahorros en dólares suelen pagar más interés. Los de tu moneda dependen del banco central de tu país.","Los ahorros en dólares suelen pagar menos interés. Los de tu moneda dependen del banco central de tu país.","good"],
+["dolar","Dólares","cash","El dólar suele subir frente a las monedas de la región: pagar en dólares cuesta más, y recibirlos rinde más.","El dólar suele bajar frente a las monedas de la región: pagar en dólares cuesta menos, y recibirlos rinde menos.","mix"],
+["compras","Compras","receipt","Si el dólar sube, lo importado suele encarecerse: celulares, repuestos, algunos alimentos.","Si el dólar baja, lo importado suele encarecerse menos.","bad"],
+["acciones","Acciones","chart","Las acciones suelen bajar, y con ellas los fondos que las tienen.","Las acciones suelen subir, y con ellas los fondos que las tienen.","bad"],
+["negocio","Negocio","case","Si vendes al exterior, suele ayudarte. Si compras afuera, te suele costar más.","Si vendes al exterior, suele rendirte menos. Si compras afuera, te suele costar menos.","mix"]];
+function inTone(t,up){return t==="mix"?["mix","Depende de tu caso"]:(t==="bad")===up?["bad","Suele ser malo para ti"]:["good","Suele ser bueno para ti"]}
+function inIntro(){var f=inFed();if(!f)return "";
+  var head="El banco central de EE. UU. (la Fed) "+(f.known?(f.up?"subió":"bajó")+" su tasa de interés a "+f.v:"tiene su tasa de interés en "+f.v)+".",nota='<div class="in-n"><span class="in-k">Así lo dice la noticia · '+esc(f.d)+"</span><b>"+esc(head)+"</b></div>";
+  var steps='<section class="in-3"><h2>Así se usa</h2><div><button data-view="exposure"><b>1</b><span><strong>Marca lo que tienes</strong><small>Deudas, ahorros, dólares. Sin montos y sin claves.</small></span><i aria-hidden="true">→</i></button><button data-view="briefing"><b>2</b><span><strong>Lee la noticia en 1 minuto</strong><small>Qué pasó, qué suele subir y bajar, y la fuente.</small></span><i aria-hidden="true">→</i></button><button data-view="learn"><b>3</b><span><strong>Aprende lo que no entiendas</strong><small>Lecciones de 2 minutos, desde cero.</small></span><i aria-hidden="true">→</i></button></div><p class="in-x">Hoy todo es gratis. No vendemos inversiones ni te decimos qué comprar. Más adelante habrá un plan Pro. <button class="linkish" data-view="plans">Ver planes</button></p></section>';
+  if(IN_B)return '<section class="in" aria-labelledby="hm-h"><div><h1 id="hm-h">¿Qué le hacen las noticias de economía a tu bolsillo?</h1><p class="in-s">Signal Point te lo explica en palabras simples. Mira un ejemplo real:</p>'+nota+'</div><div><div class="in-r"><span class="in-k">Así te lo traducimos</span><ul class="in-l">'+[2,0,4,1].map(function(i){var t=IN_T[i],z=inTone(t[5],f.up);return '<li><i class="'+z[0]+'">'+(i===2||i===0||i===1?(f.up?"↑":"↓"):(f.up?"↓":"↑"))+"</i><span>"+esc((f.up?t[3]:t[4]).split(/[.:]/)[0])+".</span></li>"}).join("")+'</ul></div><button class="in-go" data-view="exposure">Ver qué le pasa a lo mío →</button><p class="in-f">Gratis y sin crear cuenta</p></div></section>'+steps;
+  var pk=S.inPick||"compras",on=IN_T.filter(function(t){return t[0]===pk})[0],z=on&&inTone(on[5],f.up);
+  return '<section class="in" aria-labelledby="hm-h"><div><h1 id="hm-h">Las noticias de economía, traducidas a tu bolsillo.</h1><p class="in-s">Mira cómo funciona con una noticia real:</p>'+nota+'<div class="in-r" role="status"><span class="in-k">Así te lo traducimos · '+esc(on[1])+"</span><p>"+esc(f.up?on[3]:on[4])+'</p><span class="in-w '+z[0]+'">'+z[1]+'</span></div></div><div><p class="in-q">¿Qué tienes tú? Toca y mira qué cambia:</p><div class="in-c">'+IN_T.map(function(t){return '<button data-in="'+t[0]+'" aria-pressed="'+(pk===t[0])+'">'+IC(t[2])+"<span>"+t[1]+"</span></button>"}).join("")+'</div><button class="in-go" data-view="exposure">Hacerlo con las noticias de hoy →</button><p class="in-f">Gratis y sin crear cuenta</p></div></section>'+steps}
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-in]");if(!t)return;e.stopPropagation();S.inPick=t.dataset.in;var y=scrollY;render();scrollTo(0,y);var b=document.querySelector('[data-in="'+S.inPick+'"]');if(b)try{b.focus({preventScroll:true})}catch(x){}if(typeof track==="function")track("view","traductor")},true);
+/* Spanish home for all of Latin America: what moves every country first, then Colombia, open only for readers there. */
+function laNews(){return all().filter(function(b){return !b.private&&!/Colombia/.test(b.region||"")}).sort(function(a,b){return a.eventDate<b.eventDate?1:a.eventDate>b.eventDate?-1:0})}
+function laTicks(){return hmTicks("us","",["fed","brent","sp500"])}
+/* These stories are about the US: say so, so a reader elsewhere does not take them as their own rates */
+function laMini(b){return mnMini(b).replace(/<em>(?:(?!<\/em>)[\s\S])*Qué tan rápido suben los precios[\s\S]*?<\/em>/,"").replace("Qué significa para ti:","Qué suele mover:").replace("Tasas de préstamos y tarjetas","Préstamos y tarjetas en EE. UU.").replace("Lo que paga un CD","Lo que pagan los ahorros en EE. UU.")}
 function hsCol(b){return (b&&HS_COL[b.category])||"#3F5B8C"}
 function hsCat(b){return b&&b.category?T(b.category,(typeof UI_ES!=="undefined"&&UI_ES[b.category])||b.category):""}
 /* The streak, on Home: what counts and whether today already counts. Only a counter and one line; no celebrations (Martin, 8 dic). */
@@ -3496,9 +3551,9 @@ function hmActs(){var st=mnStreak(),k=st.n,seen=mnSeen(),hseen=false;try{hseen=l
   var mn='<button class="hm-act" data-mnopen="0"><span class="pc-bub pb-m'+(seen?" seen":"")+'" aria-hidden="true"><span class="pb-ring"><span class="pb-in"><span class="mn-fire"></span></span>'+(k?'<span class="pb-streak">'+k+"</span>":"")+'</span></span><span class="hm-at"><b>'+(SP_BOLD?T("Question","Pregunta"):T("Your minute","Tu minuto"))+"</b><small>"+(seen?(SP_BOLD?T("Done ✓","Hecha ✓"):T("Done ✓","Hecho ✓")):(SP_BOLD?T("of the day · 1 min","del día · 1 min"):T("1 question","1 pregunta")))+"</small></span></button>";
   var hs=n?'<button class="hm-act" data-hsopen="1"><span class="pc-bub pb-h'+(hseen?" seen":"")+'" style="--hc:'+hsCol(b)+'" aria-hidden="true"><span class="pb-ring"><span class="pb-in">'+IC("news")+'</span></span></span><span class="hm-at"><b>'+(SP_BOLD?T("Today","Hoy"):T("Stories","Historias"))+"</b><small>"+(hseen?(SP_BOLD?T("Seen ✓","Visto ✓"):T("Seen ✓","Vistas ✓")):(SP_BOLD?(n===1?T("1 key story · 1 min","1 noticia clave · 1 min"):T(n+" key stories · 1 min",n+" claves · 1 min")):(n===1?T("1 story","1 noticia"):T(n+" stories",n+" noticias"))))+"</small></span></button>":"";
   return '<div class="hm-acts">'+mn+hs+"</div>"}
-var HM_SHORT={banrep:["BanRep rate","Tasa BanRep"],colcpi:["Inflation","Inflación"],colcap:["Colcap fund","Fondo Colcap"],us10y:["10-yr bond","Bono 10 años"],fed:["Fed rate","Tasa Fed"],cpi:["Inflation","Inflación"],sp500:["S&P 500","S&P 500"],usdcop:["Dollar","Dólar"]};
+var HM_SHORT={banrep:["BanRep rate","Tasa BanRep"],colcpi:["Inflation","Inflación"],colcap:["Colcap fund","Fondo Colcap"],us10y:["10-yr bond","Bono 10 años"],fed:["Fed rate","Tasa Fed"],cpi:["Inflation","Inflación"],sp500:["S&P 500","S&P 500"],brent:["Oil","Petróleo"],usdcop:["Dollar","Dólar"]};
 var HM_GLOSS={banrep:["what credit costs","lo que cuesta el crédito"],colcpi:["how fast prices rise","cuánto suben los precios"],colcap:["copies Colombia's big companies","copia a las grandes empresas de Colombia"],usdcop:["the dollar in pesos","el dólar en pesos"],fed:["what US credit costs","lo que cuesta el crédito en EE. UU."],cpi:["how fast US prices rise","cuánto suben los precios en EE. UU."],sp500:["500 big US companies","500 grandes empresas de EE. UU."],nasdaq:["US tech companies","empresas de tecnología"],us10y:["reference for long loans","referencia de préstamos largos"],brent:["oil price","precio del petróleo"]};
-function hmTicks(c,hid){return '<div class="hm-ticks">'+PC[c].rows.filter(function(id){return id!==hid&&S.markets[id]}).slice(0,3).map(function(id){var m=S.markets[id],v,sub;
+function hmTicks(c,hid,ids){return '<div class="hm-ticks">'+(ids||PC[c].rows).filter(function(id){return id!==hid&&S.markets[id]}).slice(0,3).map(function(id){var m=S.markets[id],v,sub;
     if(m.kind==="stat"){if(!m.valueText)return "";var t=String(m.valueText).split(" ");v=t[0].replace(/%\s*[–-]\s*/,"–");sub=t.length>1?t.slice(1).join(" "):(id==="fed"||id==="banrep"?rateWhen(id,m.asOf).replace(/^./,function(x){return x.toLowerCase()}):T("as of ","al ")+s19Day(m.asOf))}
     else{if(!m.series||m.series.length<2)return "";var c2=pcChg(m,m.series.length-2),d=mDir(c2.v);v=pcNum(mNum(mLast(m)[1],m));sub=(d==="up"?"▲ ":d==="down"?"▼ ":"")+c2.text+T(" on the day ("+s19Day(mLast(m)[0])+")"," en el día ("+s19Day(mLast(m)[0])+")")}/* Panel v10: "−2,00% since Nov 28" here and "week +1,77%" on the stock card read as a contradiction; the day, as on the cards */
     return '<button class="hm-tk" data-market="'+esc(id)+'"><span>'+esc(pcT(HM_SHORT[id]||PC_NAME[id]))+(SP_BOLD&&HM_GLOSS[id]?'<em class="hm-gl">'+esc(T(HM_GLOSS[id][0],HM_GLOSS[id][1]))+"</em>":"")+"</span><b>"+esc(v)+"</b><small>"+esc(sub)+"</small></button>"}).join("")+"</div>"}
@@ -3507,7 +3562,7 @@ function mpHome(){if(!S.personalReady||typeof profList!=="function")return "";va
   if(!on.length)return '<button class="hm-mp hm-mp0" data-view="exposure"><b>'+(s15Country()==="us"?T("What do you have? Loans, savings, a 401(k)…","¿Qué tienes? Préstamos, ahorros, un 401(k)…"):T("What do you have? Loans, CDTs, dollars…","¿Qué tienes? Créditos, CDT, dólares…"))+"</b><span>"+T("Mark it once and we tell you what each story does to it.","Márcalo una vez y te decimos qué le hace cada noticia.")+'</span><i aria-hidden="true">→</i></button>';
   return '<button class="hm-mp" data-view="exposure"><span class="hm-k">'+T("What affects you today","Lo que te afecta hoy")+'</span><ul class="mp-hl">'+on.slice(0,3).map(function(p){return mpLine(p,0)}).join("")+'</ul><span class="hm-more">'+(on.length>3?T("See the other "+(on.length-3)+" in My money →","Ver las otras "+(on.length-3)+" en Mi plata →"):T("See the detail in My money →","Ver el detalle en Mi plata →"))+"</span></button>"}
 function vHome(){
-  var c=s15Country(),hid=PC[c].hero,h=S.markets[hid],f=pcFrom(),news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=s15Top(news,c)[0]||news[0],ev=hmNext(c),k=mnStreak().n;
+  var c=S.lang==="es"&&SP_BOLD?"co":s15Country(),hid=PC[c].hero,h=S.markets[hid],f=pcFrom(),news=all().filter(function(b){return !b.private&&s15In(b,c)}),top=s15Top(news,c)[0]||news[0],ev=hmNext(c),k=mnStreak().n;
   var today=new Date().toLocaleDateString(S.lang==="es"?"es-CO":"en-US",{weekday:"long",day:"numeric",month:"long"});
   var band='<div class="hm-band"><p class="hm-eye">'+esc(today)+'</p><h1 id="hm-h">'+T("Today's economy, in plain words.","La economía de hoy, en palabras simples.")+"</h1>"+hmStreak()+"<p class=\"hm-what\">"+T("What happened, who it affects and what comes next, with the source one tap away.","Qué pasó, a quién afecta y qué viene, con la fuente a un clic.")+"</p>"+pcPickHtml()+(SP_BOLD?"":hmActs())+"</div>";
   var idea="";
@@ -3525,11 +3580,19 @@ function vHome(){
     ["checkpoints",T("Calendar","Calendario"),ev?esc(s19Day(ev.due))+" · "+esc(ev.title):T("Coming dates","Próximas fechas")],
     ["learn",T("Learn","Aprende"),k?T("Your streak: "+k+(k===1?" day":" days"),"Tu racha: "+k+(k===1?" día":" días")):T("2-minute lessons","Lecciones de 2 minutos")],
     ["exposure",T("My money","Mi plata"),T("What the news does to what you have","Qué le hacen las noticias a lo que tienes")]];
+  var hmCo=function(){return hmTicks(c,hid)+idea+story+hmCalc(c)+fxLine()+(S.stocks?stkToday(c,1):"")+hmValue("next")};
   var vis={};
   if(h&&h.series&&h.series.length>1&&f)vis.markets=pcSpark(h,pcIdx(h,f),64,26).replace('class="pc-sp','class="hm-rsp pc-sp');
   if(ev)vis.checkpoints='<span class="hm-ic hm-day" aria-hidden="true"><b>'+(+ev.due.slice(8))+"</b><small>"+esc(s19Fmt(ev.due,{month:"short"}))+"</small></span>";
   if(k)vis.learn='<span class="hm-ic hm-fire" aria-hidden="true"><span class="mn-fire"></span><b>'+k+"</b></span>";
   var list='<div class="hm-list">'+rows.map(function(x){var ic=x[0]==="checkpoints"&&vis.checkpoints||x[0]==="learn"&&vis.learn||hmIc(x[0]);return '<button class="hm-row" data-view="'+x[0]+'">'+ic+'<span class="hm-at"><b>'+x[1]+"</b><small>"+x[2]+"</small></span>"+(x[0]==="markets"&&vis.markets?vis.markets:'<span class="hm-go" aria-hidden="true">→</span>')+"</button>"}).join("")+"</div>";
+  if(S.lang==="es"&&SP_BOLD){var ln=laNews().slice(0,2),inCo=false,mine=mpHome(),mk=mine.indexOf("hm-mp0")<0&&mine;try{inCo=/Bogota/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)}catch(e){}
+    var li=function(b){return '<button class="hm-story" data-open="'+esc(b.id)+'"><span>'+esc(s19Day(b.eventDate))+"</span><b>"+esc(b.title||pcLine(b))+"</b>"+laMini(b)+'<i aria-hidden="true">→</i></button>'};
+    /* whoever already marked what they have knows the product: back to the usual first screen */
+    return '<section class="hm" aria-labelledby="hm-h">'+(mk?hmBubs()+band.replace(pcPickHtml(),"")+'<div class="hm-today" style="margin-top:14px">'+mine+"</div>":inIntro()||band)+
+    '<h2 class="hm-sec">Lo que hoy mueve a toda la región<small>Las tasas de EE. UU., el petróleo y las bolsas suelen sentirse en todos nuestros países.</small></h2><div class="hm-today la">'+laTicks()+ln.map(li).join("")+"</div>"+
+    '<details class="hm-co"'+(inCo?" open":"")+'><summary><span>Colombia hoy<small>Dólar, tasa, inflación, noticias y acciones</small></span><i aria-hidden="true">→</i></summary><div class="hm-today">'+hmCo()+"</div></details>"+
+    '<p class="hm-trust">Cada cifra con su fuente y su fecha. Escrito con IA, con las correcciones a la vista. <button class="linkish" data-view="method">Quién hace SignalPoint</button></p></section>'}
   return '<section class="hm" aria-labelledby="hm-h">'+(SP_BOLD?hmBubs():"")+band+
     (SP_BOLD?'<div class="hm-today">'+hmTicks(c,hid)+idea+story+mpHome()+(c!=="us"||S.lang==="es"||PROFS.some(function(p){return (p.k==="remit"||p.k==="payusd"||p.k==="earnusd")&&profOn(p)})?hmCalc(c):"")+fxLine()+(S.stocks?stkToday(c,1):"")+hmValue("next")+"</div>"+(mpHome().indexOf("hm-mp0")>=0?"":hmValue("grid")):hmValue()+'<div class="hm-today">'+hmTicks(c,hid)+idea+story+(c!=="us"||S.lang==="es"||PROFS.some(function(p){return (p.k==="remit"||p.k==="payusd"||p.k==="earnusd")&&profOn(p)})?hmCalc(c):"")+fxLine()+"</div>")+(SP_BOLD?"":mineBar)+
     (SP_BOLD?"":'<p class="pc-sec">'+T("Today in each section","Hoy en cada sección")+"</p>"+list)+
