@@ -54,3 +54,61 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-cor
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-29-colombians-with-300-to-999-weeks-of-contribution-es.png
+
+Colombianos con 300 a 999 semanas cotizadas recibirían entre $83.000 y $281.000 al mes
+
+Con la reforma pensional que empieza el 1 de abril de 2027, algunos trabajadores que cotizaron años pero no lograron las semanas para pensionarse recibirían una renta vitalicia mensual en lugar de una devolución en un solo pago.
+
+Qué significa para ti:
+↑ Ingreso en la vejez de quienes no se pensionan (bueno para ti)
+↓ Libertad de usar el ahorro de una vez (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-29-colombians-with-300-to-999-weeks-of-contribution/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-29-colombians-with-300-to-999-weeks-of-contribution-en.png
+
+Colombians with 300 to 999 weeks of contributions would get about 83,000 to 281,000 pesos a month
+
+Under the pension reform that starts on April 1, 2027, some workers who paid in for years but did not reach enough weeks for a pension would get a monthly income for life instead of a one-time refund.
+
+What it means for you:
+↑ Income in old age for those without a pension (good for you)
+↓ Freedom to use savings at once (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-colombians-with-300-to-999-weeks-of-contribution/?de=ig
+
+Not investment advice. #markets #investing #economy
+
+## 2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027-es.png
+
+La Fed espera subir las tasas dos veces más en 2027 para bajar una inflación de 3,7 %
+
+Tras subir las tasas dos veces este año, los directivos de la Fed señalaron este mes que esperan dos alzas más en 2027.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+↓ Empleo y salarios (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027-en.png
+
+Fed officials expect two more rate hikes in 2027 to bring inflation down from 3.7%
+
+After raising rates twice this year, Fed officials signaled earlier this month that they expect two more increases in 2027.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↓ How fast prices rise (good for you)
+↓ Jobs and raises (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027/?de=ig
+
+Not investment advice. #markets #investing #economy
+

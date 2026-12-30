@@ -1,6 +1,254 @@
 {
  "briefs": [
   {
+   "id": "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+   "title": "Colombians with 300 to 999 weeks of contributions would get about 83,000 to 281,000 pesos a month",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/este-sera-el-pago-para-trabajadores-que-cotizaron-cientos-de-semanas-sin-lograr-pensionarse-sera-mucho-menos-de-un-salario-minimo/"
+   },
+   "summary": "Under the pension reform that starts on April 1, 2027, some workers who paid in for years but did not reach enough weeks for a pension would get a monthly income for life instead of a one-time refund. A Finance Ministry document estimates 82,956 pesos a month for men and 84,322 pesos for women with 300 weeks, for people who contributed on one minimum wage. With 999 weeks, the estimates are 276,244 pesos for men and 280,792 pesos for women. The law says this payment is not a pension, cannot exceed 80 % of a minimum wage and cannot be inherited.",
+   "actors": [
+    {
+     "name": "Workers with 300 to 999 weeks of contributions",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The estimated monthly payments are far below a minimum wage, and they lose the option of taking their savings in one payment."
+    },
+    {
+     "name": "Colpensiones and private pension funds",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They would handle the shift from one-time refunds to lifetime income, but the source gives no cost figures."
+    },
+    {
+     "name": "Women aged 57 to 59 and men aged 62 to 64 without enough weeks",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They must wait until 60 for women and 65 for men to get the lifetime income."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How the government regulates the lifetime income before the reform starts",
+     "due": "2027-04-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official decrees and Colpensiones announcements."
+    },
+    {
+     "text": "Whether the amounts in the Finance Ministry estimate change in later official documents",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with new Ministry of Finance publications."
+    }
+   ],
+   "unknowns": [
+    "How much will each person actually receive, since the figures are a simulation and not an individual calculation?",
+    "How many people would qualify for the lifetime income?",
+    "Will the rules change before April 2027?"
+   ],
+   "tags": [
+    "pension reform",
+    "Colpensiones",
+    "lifetime income",
+    "Colombia",
+    "Finance Ministry"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Income in old age for those without a pension",
+      "es": "Ingreso en la vejez de quienes no se pensionan",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a monthly payment for life tends to give steady income, though a small one, to people who would otherwise get a single refund.",
+      "why_es": "Si pasa, un pago mensual de por vida suele dar un ingreso constante, aunque pequeño, a quienes antes recibían una sola devolución."
+     },
+     {
+      "en": "Freedom to use savings at once",
+      "es": "Libertad de usar el ahorro de una vez",
+      "dir": -1,
+      "good": -1,
+      "why_en": "A lifetime income tends to replace the lump sum, so people cannot pay debts or expenses with it all at once.",
+      "why_es": "Una renta vitalicia suele reemplazar el pago único, así que no se puede usar todo el dinero de una vez para deudas o gastos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Colombianos con 300 a 999 semanas cotizadas recibirían entre $83.000 y $281.000 al mes",
+    "summary": "Con la reforma pensional que empieza el 1 de abril de 2027, algunos trabajadores que cotizaron años pero no lograron las semanas para pensionarse recibirían una renta vitalicia mensual en lugar de una devolución en un solo pago. Un documento del Ministerio de Hacienda estima $82.956 mensuales para hombres y $84.322 para mujeres con 300 semanas, para quienes cotizaron sobre un salario mínimo. Con 999 semanas, la estimación es de $276.244 para hombres y $280.792 para mujeres. La ley dice que este pago no es una pensión, no puede superar el 80 % de un salario mínimo y no es heredable.",
+    "actors": [
+     {
+      "name": "Trabajadores con 300 a 999 semanas cotizadas",
+      "reason": "Los pagos mensuales estimados están muy por debajo de un salario mínimo y pierden la opción de recibir su ahorro en un solo pago."
+     },
+     {
+      "name": "Colpensiones y fondos privados de pensiones",
+      "reason": "Tendrían que manejar el paso de devoluciones únicas a rentas de por vida, pero la fuente no da cifras de costos."
+     },
+     {
+      "name": "Mujeres de 57 a 59 años y hombres de 62 a 64 sin semanas suficientes",
+      "reason": "Deben esperar hasta los 60 años las mujeres y los 65 los hombres para recibir la renta vitalicia."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo reglamenta el Gobierno la renta vitalicia antes de que empiece la reforma",
+      "note": "Revisar decretos oficiales y anuncios de Colpensiones."
+     },
+     {
+      "text": "Si los montos de la estimación de Hacienda cambian en documentos posteriores",
+      "note": "Comparar con nuevas publicaciones del Ministerio de Hacienda."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto recibirá realmente cada persona, si las cifras son una simulación y no una liquidación individual?",
+     "¿Cuántas personas cumplirían los requisitos para la renta vitalicia?",
+     "¿Cambiarán las reglas antes de abril de 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+   "title": "Fed officials expect two more rate hikes in 2027 to bring inflation down from 3.7%",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/"
+   },
+   "summary": "After raising rates twice this year, Fed officials signaled earlier this month that they expect two more increases in 2027. Consumer prices rose 3.7% in November from a year earlier, above the Fed's 2% target. The Fed's own projection puts its main rate at 4.6% at the end of 2027, from a range of 4% to 4.25% now. Some economists say fewer hikes may be needed if the effects of the Iran war and tariffs fade, and others warn that higher rates could hurt jobs.",
+   "actors": [
+    {
+     "name": "Households with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher Fed rates make borrowing more expensive for consumers, according to the article."
+    },
+    {
+     "name": "Businesses that borrow to expand and hire",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher rates raise the cost of expanding and hiring, which puts pressure on growth."
+    },
+    {
+     "name": "Workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The Fed says the job market is in good shape, but the Economic Policy Institute says wage growth of 3% trails inflation and higher rates could cool hiring."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide on rates at its first 2027 meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement after its January meeting."
+    },
+    {
+     "text": "What will the Fed's preferred inflation gauge, the Personal Consumption Expenditures index, show against the Fed's 2.4% projection for end of 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the index's annual rate in upcoming releases with the Fed's 2.4% projection."
+    },
+    {
+     "text": "Will wage growth, now 3% a year, catch up with inflation?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check monthly wage and jobs reports."
+    }
+   ],
+   "unknowns": [
+    "How many hikes will the Fed actually make in 2027, given that about half of officials expect three?",
+    "Will the Iran war and tariff effects on prices fade as some economists expect?",
+    "Will political pressure from President Trump change any Fed decision?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "2027",
+    "jobs",
+    "tariffs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to slow spending and with it the pace of price increases.",
+      "why_es": "Tasas más altas suelen frenar el gasto y con eso el ritmo de aumento de los precios."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, costlier borrowing tends to make businesses hire less.",
+      "why_es": "Si pasa, el crédito más caro suele llevar a las empresas a contratar menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed espera subir las tasas dos veces más en 2027 para bajar una inflación de 3,7 %",
+    "summary": "Tras subir las tasas dos veces este año, los directivos de la Fed señalaron este mes que esperan dos alzas más en 2027. Los precios al consumidor subieron 3,7 % en noviembre frente al año anterior, por encima de la meta de 2 % de la Fed. La proyección de la propia Fed ubica su tasa principal en 4,6 % a finales de 2027, desde un rango de 4 % a 4,25 % hoy. Algunos economistas dicen que podrían bastar menos alzas si se disipan los efectos de la guerra en Irán y los aranceles, y otros advierten que tasas más altas podrían golpear el empleo.",
+    "actors": [
+     {
+      "name": "Hogares con deudas a tasa variable",
+      "reason": "Según el artículo, tasas más altas de la Fed encarecen el crédito para los consumidores."
+     },
+     {
+      "name": "Empresas que se endeudan para crecer y contratar",
+      "reason": "Tasas más altas encarecen la expansión y la contratación, lo que presiona el crecimiento."
+     },
+     {
+      "name": "Trabajadores",
+      "reason": "La Fed dice que el empleo está en buen estado, pero el Economic Policy Institute señala que el salario crece 3 % al año, menos que la inflación, y que tasas más altas podrían enfriar la contratación."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué mostrará el índice de gastos de consumo personal, la medida de inflación preferida de la Fed, frente a su proyección de 2,4 % para finales de 2027.",
+      "note": "Comparar la tasa anual del índice en las próximas publicaciones con la proyección de 2,4 % de la Fed."
+     },
+     {
+      "text": "Qué decidirá la Fed sobre las tasas en su primera reunión de 2027.",
+      "note": "Revisar el anuncio de la Fed tras su reunión de enero."
+     },
+     {
+      "text": "Si el crecimiento de los salarios, hoy de 3 % anual, alcanza a la inflación.",
+      "note": "Revisar los reportes mensuales de salarios y empleo."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas hará realmente la Fed en 2027, si cerca de la mitad de sus directivos espera tres.",
+     "Si los efectos de la guerra en Irán y de los aranceles sobre los precios se disiparán, como esperan algunos economistas.",
+     "Si la presión política del presidente Trump cambiará alguna decisión de la Fed."
+    ]
+   }
+  },
+  {
    "id": "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
    "title": "The dollar opened at 3,400.86 pesos in Colombia, 6.05 pesos below the official rate",
    "category": "Macro data",
@@ -4910,286 +5158,9 @@
      "¿Cómo pesará el aumento salarial en las decisiones de tasas del BanRep?"
     ]
    }
-  },
-  {
-   "id": "2026-12-15-us-wholesale-prices-fell-0-1-in-november-as-ener",
-   "title": "US wholesale prices fell 0.1% in November as energy costs dropped, but are up 5.7% in a year",
-   "category": "Macro data",
-   "region": "US",
-   "eventDate": "2026-12-15",
-   "evidence": "B",
-   "source": {
-    "name": "PBS NewsHour (Associated Press)",
-    "url": "https://www.pbs.org/newshour/economy/wholesale-prices-dropped-0-1-last-month-on-plunging-energy-prices-but-inflation-remains-high"
-   },
-   "summary": "The Labor Department reported that its producer price index, which measures inflation before it reaches consumers, fell 0.1% in November from October. Energy prices dropped 6.8%. Compared with November 2025, wholesale prices were up 5.7%, down from 6.3% in October. Excluding energy and food, prices rose 0.4% in the month and 4.9% in a year. Last week the Fed voted unanimously to raise its benchmark interest rate and signaled more increases in 2027.",
-   "actors": [
-    {
-     "name": "Households and consumers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Lower energy and food wholesale prices can ease costs, but yearly wholesale inflation of 5.7% still points to high prices."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Inflation remains well above its 2% target, so officials face pressure to keep raising rates."
-    },
-    {
-     "name": "Technology companies building data centers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Wholesale prices of computers rose 6.3% and electronic components 12.3% in the month, raising their costs."
-    },
-    {
-     "name": "Oil tanker shipping through the Strait of Hormuz",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "U.S. Navy escorts have helped bring Brent crude down from $116 a barrel in October."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will the Fed decide on interest rates at its next meetings in 2027?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Fed announcements; the source says officials signaled more increases are likely."
-    },
-    {
-     "text": "How will US consumer inflation move in the next monthly report?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next Labor Department consumer price report with the 3.7% yearly rate for November."
-    },
-    {
-     "text": "Where will Brent oil prices go as tankers keep moving through the Strait of Hormuz?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Track Brent crude prices against the $116 peak in October."
-    }
-   ],
-   "unknowns": [
-    "Will lower energy prices reach consumer prices?",
-    "How many rate increases will the Fed actually make in 2027?",
-    "Will the rise in computer and electronics prices continue?"
-   ],
-   "tags": [
-    "producer prices",
-    "inflation",
-    "Fed",
-    "energy",
-    "Brent oil",
-    "US"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When the Fed raises its rate to fight inflation, loan and card rates tend to rise too.",
-      "why_es": "Cuando la Fed sube su tasa para frenar la inflación, las tasas de préstamos y tarjetas suelen subir."
-     },
-     {
-      "en": "What a CD pays",
-      "es": "Lo que paga un CDT",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Higher Fed rates tend to push up what banks pay savers on CDs.",
-      "why_es": "Tasas más altas de la Fed suelen aumentar lo que los bancos pagan a quienes ahorran."
-     },
-     {
-      "en": "Gasoline prices",
-      "es": "Precio de la gasolina",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Lower wholesale gasoline prices tend to reach the pump over time.",
-      "why_es": "Una gasolina más barata al por mayor suele llegar con el tiempo a los surtidores."
-     }
-    ]
-   },
-   "es": {
-    "title": "Los precios al por mayor en EE. UU. bajaron 0,1 % en noviembre por la energía, pero suben 5,7 % en un año",
-    "summary": "El Departamento de Trabajo informó que su índice de precios al productor, que mide la inflación antes de que llegue a los consumidores, bajó 0,1 % en noviembre frente a octubre. Los precios de la energía cayeron 6,8 %. Frente a noviembre de 2025, los precios al por mayor subieron 5,7 %, menos que el 6,3 % de octubre. Sin energía ni alimentos, subieron 0,4 % en el mes y 4,9 % en un año. La semana pasada la Fed votó por unanimidad subir su tasa de interés y anunció que probablemente habrá más alzas en 2027.",
-    "actors": [
-     {
-      "name": "Hogares y consumidores",
-      "reason": "Los precios más bajos de energía y alimentos al por mayor pueden aliviar costos, pero una inflación anual de 5,7 % sigue indicando precios altos."
-     },
-     {
-      "name": "Reserva Federal",
-      "reason": "La inflación sigue muy por encima de su meta de 2 %, así que hay presión para seguir subiendo la tasa."
-     },
-     {
-      "name": "Empresas de tecnología que construyen centros de datos",
-      "reason": "Los precios al por mayor de computadores subieron 6,3 % y los de componentes electrónicos 12,3 % en el mes, lo que eleva sus costos."
-     },
-     {
-      "name": "Transporte de petróleo por el estrecho de Ormuz",
-      "reason": "La Armada de EE. UU. escolta los buques y el petróleo Brent bajó desde los US$116 por barril de octubre."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué decidirá la Fed sobre las tasas de interés en sus próximas reuniones de 2027?",
-      "note": "Revisar los anuncios de la Fed; la fuente dice que se anticipan más alzas."
-     },
-     {
-      "text": "¿Cómo se moverá la inflación al consumidor en EE. UU. en el próximo informe mensual?",
-      "note": "Comparar el próximo informe del Departamento de Trabajo con el 3,7 % anual de noviembre."
-     },
-     {
-      "text": "¿Hacia dónde irá el precio del petróleo Brent mientras los buques siguen pasando por Ormuz?",
-      "note": "Seguir el precio del Brent frente al máximo de US$116 de octubre."
-     }
-    ],
-    "unknowns": [
-     "¿La baja de la energía llegará a los precios al consumidor?",
-     "¿Cuántas alzas de tasas hará realmente la Fed en 2027?",
-     "¿Seguirá la subida de precios de computadores y electrónicos?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-15-colombia-s-10-1-minimum-wage-rise-lifts-some-leg",
-   "title": "Colombia's 10.1% minimum wage rise lifts some legal payments and could raise some service prices",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-15",
-   "evidence": "B",
-   "source": {
-    "name": "El Colombiano",
-    "url": "https://www.elcolombiano.com/negocios/cuales-gastos-aumentaran-con-el-salario-minimo-en-2027-KJ44902877"
-   },
-   "summary": "The 2027 minimum wage in Colombia rises 10.1% to 1,927,746 Colombian pesos a month, or 2,222,000 Colombian pesos with the transport allowance. According to El Colombiano, some payments are tied by law to the minimum wage, such as the price caps on social housing, the minimum pension and contributions on the minimum base. Other services, such as building administration fees, restaurants and public transport, could rise because labor costs go up, but not automatically by 10.1%. Rent, tolls and school fees follow their own rules.",
-   "actors": [
-    {
-     "name": "Minimum wage workers and pensioners",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Their monthly income and the minimum pension rise to 1,927,746 Colombian pesos."
-    },
-    {
-     "name": "Small businesses and security and cleaning firms",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "According to the article, these firms must take on a costlier payroll."
-    },
-    {
-     "name": "Independent workers and domestic employers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Contributions cannot be calculated on less than one minimum wage, so they must pay more."
-    },
-    {
-     "name": "Banco de la República",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Analysts quoted say the rise could add pressure on inflation, and its decision will depend on prices."
-    }
-   ],
-   "watch": [
-    {
-     "text": "How much building administration fees, restaurants and public transport raise prices in 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare price announcements and DANE inflation data for these items."
-    },
-    {
-     "text": "What BanRep decides on interest rates at its next meetings",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep decisions and statements after the wage rise."
-    }
-   ],
-   "unknowns": [
-    "How much of the higher labor cost businesses will pass on to prices",
-    "Whether the wage rise will change BanRep's interest rate path",
-    "How many contracts for housing bought off plan will need review"
-   ],
-   "tags": [
-    "minimum wage",
-    "Colombia",
-    "inflation",
-    "2027",
-    "housing",
-    "BanRep"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Pay for minimum wage jobs",
-      "es": "Salarios del mínimo",
-      "dir": 1,
-      "good": 1,
-      "why_en": "A higher minimum wage tends to raise pay for those who earn it.",
-      "why_es": "Un salario mínimo más alto suele subir el ingreso de quienes lo ganan."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "Higher labor costs tend to be passed on to prices of services.",
-      "why_es": "Los mayores costos laborales suelen trasladarse a los precios de los servicios."
-     },
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 0,
-      "good": -1,
-      "why_en": "If inflation pressure grows, the central bank tends to keep rates high, which keeps loans costly.",
-      "why_es": "Si crece la presión sobre la inflación, el banco central suele mantener las tasas altas y los créditos siguen caros."
-     }
-    ]
-   },
-   "es": {
-    "title": "En Colombia, el alza del salario mínimo de 10,1 % sube algunos pagos legales y podría encarecer servicios",
-    "summary": "El salario mínimo de 2027 en Colombia sube 10,1 % y queda en $1.927.746 al mes, o $2.222.000 con el auxilio de transporte. Según El Colombiano, algunos pagos están atados por ley al salario mínimo, como los topes de la vivienda de interés social, la pensión mínima y los aportes sobre la base mínima. Otros servicios, como la administración de conjuntos, los restaurantes y el transporte público, podrían subir por mayores costos laborales, pero no automáticamente 10,1 %. El arriendo, los peajes y las pensiones de colegios tienen sus propias reglas.",
-    "actors": [
-     {
-      "name": "Trabajadores y pensionados del mínimo",
-      "reason": "Su ingreso mensual y la pensión mínima suben a $1.927.746."
-     },
-     {
-      "name": "Pequeños negocios y empresas de vigilancia y aseo",
-      "reason": "Según el artículo, estas empresas deben asumir una nómina más costosa."
-     },
-     {
-      "name": "Independientes y empleadores de servicio doméstico",
-      "reason": "El aporte no puede calcularse sobre menos de un salario mínimo, así que deben pagar más."
-     },
-     {
-      "name": "Banco de la República",
-      "reason": "Los analistas citados dicen que el alza podría presionar la inflación, y su decisión dependerá de los precios."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Cuánto suben sus precios en 2027 las administraciones de conjuntos, los restaurantes y el transporte público",
-      "note": "Comparar los anuncios de tarifas y los datos de inflación del DANE para estos rubros."
-     },
-     {
-      "text": "Qué decide el BanRep sobre las tasas de interés en sus próximas reuniones",
-      "note": "Revisar las decisiones y comunicados del BanRep tras el alza salarial."
-     }
-    ],
-    "unknowns": [
-     "Cuánto del mayor costo laboral trasladarán las empresas a los precios",
-     "Si el alza salarial cambiará el rumbo de las tasas del BanRep",
-     "Cuántos contratos de vivienda sobre planos tendrán que revisarse"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-29T17:50:39.231119+00:00",
+ "updatedAt": "2026-12-30T11:33:02.724681+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5219,7 +5190,7 @@
   "closed": 10,
   "held": 5,
   "expected": 62,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",

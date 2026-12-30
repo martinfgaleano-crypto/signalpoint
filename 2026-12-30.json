@@ -1,0 +1,817 @@
+{
+ "generatedAt": "2026-12-30T11:30:19.196631+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "1 (first date: Tue, 29 Dec 2026 19:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Tue, 29 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-30 10:00:00)",
+  "Portafolio": "10 (first date: 2026-12-29T20:06:36-05:00)",
+  "La República": "60 (first date: Wed, 30 Dec 2026 11:17:47 +0000)",
+  "Bloomberg Línea": "12 (first date: Wed, 30 Dec 2026 10:00:00 +0000)",
+  "Bloomberg Línea (economía)": "9 (first date: Wed, 30 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "20 (first date: Tue, 29 Dec 2026 22:01:54 +0000)",
+  "El Colombiano (negocios)": "40 (first date: Tue, 29 Dec 2026 22:37:14 GMT)",
+  "Federal Reserve (monetary policy)": "0 (first date: Wed, 9 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "2 (first date: Mon, 28 Dec 2026 03:51:54 GMT)",
+  "CNBC Finance": "3 (first date: Tue, 29 Dec 2026 14:51:07 GMT)",
+  "NPR Business": "4 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "4 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
+  "PBS NewsHour (economy)": "0 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
+  "CBS MoneyWatch": "12 (first date: Tue, 29 Dec 2026 16:23:01 -0500)",
+  "The Guardian (US business)": "0 (first date: Sat, 26 Dec 2026 08:00:16 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+   "title": "Fed officials expect two more rate hikes in 2027 to bring inflation down from 3.7%",
+   "category": "Central banks",
+   "region": "US",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/"
+   },
+   "summary": "After raising rates twice this year, Fed officials signaled earlier this month that they expect two more increases in 2027. Consumer prices rose 3.7% in November from a year earlier, above the Fed's 2% target. The Fed's own projection puts its main rate at 4.6% at the end of 2027, from a range of 4% to 4.25% now. Some economists say fewer hikes may be needed if the effects of the Iran war and tariffs fade, and others warn that higher rates could hurt jobs.",
+   "actors": [
+    {
+     "name": "Households with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher Fed rates make borrowing more expensive for consumers, according to the article."
+    },
+    {
+     "name": "Businesses that borrow to expand and hire",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher rates raise the cost of expanding and hiring, which puts pressure on growth."
+    },
+    {
+     "name": "Workers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The Fed says the job market is in good shape, but the Economic Policy Institute says wage growth of 3% trails inflation and higher rates could cool hiring."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide on rates at its first 2027 meeting?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's announcement after its January meeting."
+    },
+    {
+     "text": "What will the Fed's preferred inflation gauge, the Personal Consumption Expenditures index, show against the Fed's 2.4% projection for end of 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the index's annual rate in upcoming releases with the Fed's 2.4% projection."
+    },
+    {
+     "text": "Will wage growth, now 3% a year, catch up with inflation?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check monthly wage and jobs reports."
+    }
+   ],
+   "unknowns": [
+    "How many hikes will the Fed actually make in 2027, given that about half of officials expect three?",
+    "Will the Iran war and tariff effects on prices fade as some economists expect?",
+    "Will political pressure from President Trump change any Fed decision?"
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "2027",
+    "jobs",
+    "tariffs"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to slow spending and with it the pace of price increases.",
+      "why_es": "Tasas más altas suelen frenar el gasto y con eso el ritmo de aumento de los precios."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If it happens, costlier borrowing tends to make businesses hire less.",
+      "why_es": "Si pasa, el crédito más caro suele llevar a las empresas a contratar menos."
+     }
+    ]
+   },
+   "es": {
+    "title": "La Fed espera subir las tasas dos veces más en 2027 para bajar una inflación de 3,7 %",
+    "summary": "Tras subir las tasas dos veces este año, los directivos de la Fed señalaron este mes que esperan dos alzas más en 2027. Los precios al consumidor subieron 3,7 % en noviembre frente al año anterior, por encima de la meta de 2 % de la Fed. La proyección de la propia Fed ubica su tasa principal en 4,6 % a finales de 2027, desde un rango de 4 % a 4,25 % hoy. Algunos economistas dicen que podrían bastar menos alzas si se disipan los efectos de la guerra en Irán y los aranceles, y otros advierten que tasas más altas podrían golpear el empleo.",
+    "actors": [
+     {
+      "name": "Hogares con deudas a tasa variable",
+      "reason": "Según el artículo, tasas más altas de la Fed encarecen el crédito para los consumidores."
+     },
+     {
+      "name": "Empresas que se endeudan para crecer y contratar",
+      "reason": "Tasas más altas encarecen la expansión y la contratación, lo que presiona el crecimiento."
+     },
+     {
+      "name": "Trabajadores",
+      "reason": "La Fed dice que el empleo está en buen estado, pero el Economic Policy Institute señala que el salario crece 3 % al año, menos que la inflación, y que tasas más altas podrían enfriar la contratación."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué mostrará el índice de gastos de consumo personal, la medida de inflación preferida de la Fed, frente a su proyección de 2,4 % para finales de 2027.",
+      "note": "Comparar la tasa anual del índice en las próximas publicaciones con la proyección de 2,4 % de la Fed."
+     },
+     {
+      "text": "Qué decidirá la Fed sobre las tasas en su primera reunión de 2027.",
+      "note": "Revisar el anuncio de la Fed tras su reunión de enero."
+     },
+     {
+      "text": "Si el crecimiento de los salarios, hoy de 3 % anual, alcanza a la inflación.",
+      "note": "Revisar los reportes mensuales de salarios y empleo."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas hará realmente la Fed en 2027, si cerca de la mitad de sus directivos espera tres.",
+     "Si los efectos de la guerra en Irán y de los aranceles sobre los precios se disiparán, como esperan algunos economistas.",
+     "Si la presión política del presidente Trump cambiará alguna decisión de la Fed."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-bancolombia-citi-and-moody-s-came-closest-to-for",
+   "title": "Bancolombia, Citi and Moody's came closest to forecasting the 2026 year-end dollar",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/bancolombia-citi-y-moody-s-las-entidades-que-mas-se-acercaron-al-precio-del-dolar-de-fin-de-ano-4556382"
+   },
+   "summary": "The official exchange rate (TRM) for December 30 is 3,419.64 pesos per dollar. La República compared it with the forecasts in Citi's November survey of market analysts, which included 19 institutions. Bancolombia was closest with 3,410 pesos, followed by Citi with 3,400 and Moody's with 3,450. Eleven institutions forecast a dollar above the TRM and eight forecast one below. The forecasts ranged from 3,100 pesos (Itaú) to 3,600 pesos, which five institutions projected.",
+   "actors": [
+    {
+     "name": "Bancolombia",
+     "ticker": "CIB",
+     "impact": "favorable",
+     "reason": "Its 3,410-peso forecast was the closest to the TRM, 9.64 pesos below."
+    },
+    {
+     "name": "Itaú",
+     "ticker": "ITUB",
+     "impact": "adverse",
+     "reason": "Its 3,100-peso forecast was the furthest off, 319.64 pesos below the TRM."
+    },
+    {
+     "name": "Alianza, Asobancaria, Banco de Bogotá, Santander and Skandia",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "They all forecast 3,600 pesos, 180.36 pesos above the TRM."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What exchange rate forecasts will analysts publish for 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next Citi analyst survey and bank reports."
+    },
+    {
+     "text": "How will the dollar trade in the first days of January 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily TRM published for Colombia."
+    }
+   ],
+   "unknowns": [
+    "Why did the forecasts spread so widely, by 500 pesos?",
+    "Will the forecasters that came closest repeat their accuracy next year?"
+   ],
+   "tags": [
+    "dólar",
+    "TRM",
+    "proyecciones",
+    "Citi",
+    "Colombia"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Bancolombia, Citi y Moody's fueron los que más se acercaron al dólar de cierre de 2026",
+    "summary": "La TRM del 30 de diciembre es de $3.419,64 por dólar. La República la comparó con los pronósticos de la encuesta de noviembre de Citi, que incluyó a 19 entidades. Bancolombia fue la más cercana con $3.410, seguida de Citi con $3.400 y Moody's con $3.450. Once entidades pronosticaron un dólar por encima de la TRM y ocho por debajo. Los pronósticos fueron desde $3.100 (Itaú) hasta $3.600, que proyectaron cinco entidades.",
+    "actors": [
+     {
+      "name": "Bancolombia",
+      "reason": "Su pronóstico de $3.410 fue el más cercano a la TRM, $9,64 por debajo."
+     },
+     {
+      "name": "Itaú",
+      "reason": "Su pronóstico de $3.100 fue el más lejano, $319,64 por debajo de la TRM."
+     },
+     {
+      "name": "Alianza, Asobancaria, Banco de Bogotá, Santander y Skandia",
+      "reason": "Todas pronosticaron $3.600, es decir, $180,36 por encima de la TRM."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué pronósticos del dólar publicarán los analistas para 2027?",
+      "note": "Revisar la próxima encuesta de analistas de Citi y los informes de los bancos."
+     },
+     {
+      "text": "¿Cómo se moverá el dólar en los primeros días de enero de 2027?",
+      "note": "Revisar la TRM diaria publicada en Colombia."
+     }
+    ],
+    "unknowns": [
+     "¿Por qué los pronósticos quedaron tan dispersos, con $500 de diferencia?",
+     "¿Repetirán su acierto el próximo año las entidades que más se acercaron?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-corficolombiana-says-colombian-inflation-could-p",
+   "title": "Corficolombiana says Colombian inflation could peak at 7.5% in May 2027 and end the year at 5.5%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/finanzas/inflacion-en-colombia-podria-alcanzar-el-7-5-en-2027-que-presionaria-los-precios-509238"
+   },
+   "summary": "Corficolombiana estimates that yearly inflation in Colombia could reach a peak of 7.5% in May 2027 and then fall to 5.5% by the end of the year. Portafolio lists El Niño (a weather pattern that can cut rain and hurt crops and power generation), the 2027 minimum wage increase, rent adjustments tied to past inflation and a weaker peso as pressures. Inflation over the 12 months to November was 6.62%, according to DANE. BanRep raised its policy rate to 12.5% in December 2026, and analysts surveyed by Fedesarrollo expect it at 11.25% at the end of 2027.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher prices for food, utilities and rent would reduce what their income can buy in the first half of 2027."
+    },
+    {
+     "name": "Companies",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher minimum wage could raise operating costs, and part of it may be passed on to consumers."
+    },
+    {
+     "name": "BanRep",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Persistent inflation could shape its rate decisions, though analysts expect the rate to fall by the end of 2027."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Colombian yearly inflation readings through May 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare monthly DANE inflation reports with Corficolombiana's 7.5% peak estimate."
+    },
+    {
+     "text": "What BanRep will decide on its next rate meeting",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the BanRep decision statement against the 12.5% rate."
+    },
+    {
+     "text": "Effects of El Niño on food prices and utility rates",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review DANE price data for food and utilities."
+    }
+   ],
+   "unknowns": [
+    "How strong El Niño will be and how much it will affect crops and power",
+    "How much of the minimum wage increase will reach consumer prices",
+    "Whether the peso will weaken enough to raise import prices"
+   ],
+   "tags": [
+    "inflation",
+    "Colombia",
+    "El Niño",
+    "BanRep",
+    "minimum wage",
+    "Corficolombiana"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If it happens, weather shocks and wage-driven costs tend to push prices up faster for a few months.",
+      "why_es": "Si pasa, los choques del clima y los costos por salarios suelen acelerar los precios por unos meses."
+     },
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If it happens, persistent inflation tends to keep BanRep's rate high, which keeps loans expensive.",
+      "why_es": "Si pasa, una inflación persistente suele mantener alta la tasa del BanRep y los créditos caros."
+     },
+     {
+      "en": "Rent",
+      "es": "Arriendos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Rent adjustments tend to follow last year's inflation, so they rise with it.",
+      "why_es": "Los ajustes de arriendo suelen seguir la inflación del año anterior, así que suben con ella."
+     }
+    ]
+   },
+   "es": {
+    "title": "Corficolombiana dice que la inflación en Colombia podría llegar a 7,5 % en mayo de 2027 y cerrar el año en 5,5 %",
+    "summary": "Corficolombiana estima que la inflación anual en Colombia podría llegar a un máximo de 7,5 % en mayo de 2027 y luego bajar a 5,5 % al cierre del año. Portafolio menciona como presiones el fenómeno de El Niño (que puede reducir las lluvias y afectar cultivos y generación de energía), el aumento del salario mínimo, los arriendos atados a la inflación pasada y un peso más débil. La inflación de los últimos doce meses a noviembre fue 6,62 %, según el DANE. El BanRep subió su tasa a 12,5 % en diciembre de 2026, y los analistas consultados por Fedesarrollo la esperan en 11,25 % a finales de 2027.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Precios más altos de alimentos, servicios y arriendo restarían poder de compra en el primer semestre de 2027."
+     },
+     {
+      "name": "Empresas",
+      "reason": "Un salario mínimo más alto podría subir sus costos, y parte se trasladaría a los consumidores."
+     },
+     {
+      "name": "BanRep",
+      "reason": "La inflación persistente podría influir en sus decisiones de tasa, aunque los analistas esperan que baje a finales de 2027."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cifras de inflación anual en Colombia hasta mayo de 2027",
+      "note": "Comparar los reportes mensuales del DANE con el máximo de 7,5 % de Corficolombiana."
+     },
+     {
+      "text": "Qué decidirá el BanRep en su próxima reunión de tasas",
+      "note": "Revisar el comunicado del BanRep frente a la tasa de 12,5 %."
+     },
+     {
+      "text": "Efectos de El Niño en los precios de alimentos y tarifas de servicios",
+      "note": "Revisar los datos de precios del DANE para alimentos y servicios."
+     }
+    ],
+    "unknowns": [
+     "Qué tan fuerte será El Niño y cuánto afectará cultivos y energía",
+     "Cuánto del aumento del salario mínimo llegará a los precios al consumidor",
+     "Si el peso se debilitará lo suficiente para encarecer las importaciones"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+   "title": "Colombians with 300 to 999 weeks of contributions would get about 83,000 to 281,000 pesos a month",
+   "category": "Regulation",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/este-sera-el-pago-para-trabajadores-que-cotizaron-cientos-de-semanas-sin-lograr-pensionarse-sera-mucho-menos-de-un-salario-minimo/"
+   },
+   "summary": "Under the pension reform that starts on April 1, 2027, some workers who paid in for years but did not reach enough weeks for a pension would get a monthly income for life instead of a one-time refund. A Finance Ministry document estimates 82,956 pesos a month for men and 84,322 pesos for women with 300 weeks, for people who contributed on one minimum wage. With 999 weeks, the estimates are 276,244 pesos for men and 280,792 pesos for women. The law says this payment is not a pension, cannot exceed 80 % of a minimum wage and cannot be inherited.",
+   "actors": [
+    {
+     "name": "Workers with 300 to 999 weeks of contributions",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The estimated monthly payments are far below a minimum wage, and they lose the option of taking their savings in one payment."
+    },
+    {
+     "name": "Colpensiones and private pension funds",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "They would handle the shift from one-time refunds to lifetime income, but the source gives no cost figures."
+    },
+    {
+     "name": "Women aged 57 to 59 and men aged 62 to 64 without enough weeks",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "They must wait until 60 for women and 65 for men to get the lifetime income."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How the government regulates the lifetime income before the reform starts",
+     "due": "2027-04-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official decrees and Colpensiones announcements."
+    },
+    {
+     "text": "Whether the amounts in the Finance Ministry estimate change in later official documents",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare with new Ministry of Finance publications."
+    }
+   ],
+   "unknowns": [
+    "How much will each person actually receive, since the figures are a simulation and not an individual calculation?",
+    "How many people would qualify for the lifetime income?",
+    "Will the rules change before April 2027?"
+   ],
+   "tags": [
+    "pension reform",
+    "Colpensiones",
+    "lifetime income",
+    "Colombia",
+    "Finance Ministry"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Income in old age for those without a pension",
+      "es": "Ingreso en la vejez de quienes no se pensionan",
+      "dir": 1,
+      "good": 1,
+      "why_en": "If it happens, a monthly payment for life tends to give steady income, though a small one, to people who would otherwise get a single refund.",
+      "why_es": "Si pasa, un pago mensual de por vida suele dar un ingreso constante, aunque pequeño, a quienes antes recibían una sola devolución."
+     },
+     {
+      "en": "Freedom to use savings at once",
+      "es": "Libertad de usar el ahorro de una vez",
+      "dir": -1,
+      "good": -1,
+      "why_en": "A lifetime income tends to replace the lump sum, so people cannot pay debts or expenses with it all at once.",
+      "why_es": "Una renta vitalicia suele reemplazar el pago único, así que no se puede usar todo el dinero de una vez para deudas o gastos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Colombianos con 300 a 999 semanas cotizadas recibirían entre $83.000 y $281.000 al mes",
+    "summary": "Con la reforma pensional que empieza el 1 de abril de 2027, algunos trabajadores que cotizaron años pero no lograron las semanas para pensionarse recibirían una renta vitalicia mensual en lugar de una devolución en un solo pago. Un documento del Ministerio de Hacienda estima $82.956 mensuales para hombres y $84.322 para mujeres con 300 semanas, para quienes cotizaron sobre un salario mínimo. Con 999 semanas, la estimación es de $276.244 para hombres y $280.792 para mujeres. La ley dice que este pago no es una pensión, no puede superar el 80 % de un salario mínimo y no es heredable.",
+    "actors": [
+     {
+      "name": "Trabajadores con 300 a 999 semanas cotizadas",
+      "reason": "Los pagos mensuales estimados están muy por debajo de un salario mínimo y pierden la opción de recibir su ahorro en un solo pago."
+     },
+     {
+      "name": "Colpensiones y fondos privados de pensiones",
+      "reason": "Tendrían que manejar el paso de devoluciones únicas a rentas de por vida, pero la fuente no da cifras de costos."
+     },
+     {
+      "name": "Mujeres de 57 a 59 años y hombres de 62 a 64 sin semanas suficientes",
+      "reason": "Deben esperar hasta los 60 años las mujeres y los 65 los hombres para recibir la renta vitalicia."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo reglamenta el Gobierno la renta vitalicia antes de que empiece la reforma",
+      "note": "Revisar decretos oficiales y anuncios de Colpensiones."
+     },
+     {
+      "text": "Si los montos de la estimación de Hacienda cambian en documentos posteriores",
+      "note": "Comparar con nuevas publicaciones del Ministerio de Hacienda."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto recibirá realmente cada persona, si las cifras son una simulación y no una liquidación individual?",
+     "¿Cuántas personas cumplirían los requisitos para la renta vitalicia?",
+     "¿Cambiarán las reglas antes de abril de 2027?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasaría con los créditos",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-del-banco-de-la-republica-en-2027-cuando-bajarian-segun-los-analistas-y-que-pasaria-con-los-creditos/",
+   "errors": [
+    "invalid translation"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 234,
+  "after_filter": 70,
+  "sample": [
+   "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasar",
+   "How high could the Federal Reserve push interest rates in 2027?",
+   "Bancolombia, Citi y Moody’s, las que más se acercaron al precio del dólar de fin de año",
+   "Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
+   "Este será el pago para trabajadores que cotizaron cientos de semanas sin lograr pensionars",
+   "Producer Price Index: November 2026 (BLS data)",
+   "A look at the U.S. economy in 2026",
+   "Japan’s megabanks are betting billions on India’s credit boom"
+  ],
+  "dropped": {
+   "seen": 15,
+   "skip": 7,
+   "no_topic": 139,
+   "duplicate": 3
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Agencies release annual asset-size thresholds under Community Reinvest"
+   ],
+   [
+    "A",
+    0,
+    "U.S. natural gas pipeline exports to Mexico hit record high in 3rd qua"
+   ],
+   [
+    "B",
+    0,
+    "Fuertes lluvias en Colombia vendrán para fin de año: Estas serán las r"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea (economía) | Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasar",
+  "CBS MoneyWatch | How high could the Federal Reserve push interest rates in 2027?",
+  "La República | Bancolombia, Citi y Moody’s, las que más se acercaron al precio del dólar de fin de año",
+  "Portafolio | Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
+  "Valora Analitik | Este será el pago para trabajadores que cotizaron cientos de semanas sin lograr pensionars"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "El costo de contratar a un trabajador subiría un 11,1% con el nuevo salario mínimo",
+   "url": "https://www.larepublica.co/alta-gerencia/el-costo-de-contratar-a-un-trabajador-subiria-un-11-1-con-el-nuevo-salario-minimo-4556290",
+   "duplicate_of": "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dólar en Colombia abre a la baja en $3.400 mientras el petróleo repunta por tensión en Ormuz",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-a-la-baja-en-3-400-mientras-el-petroleo-repunta-por-tension-en-ormuz/",
+   "duplicate_of": "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Dian fijó la UVT en $55.673 para 2027: así cambian las cuentas para pagar impuestos",
+   "url": "https://www.elcolombiano.com/negocios/valor-uvt-2027-dian-cuanto-subio-y-para-que-sirve-CG45343537",
+   "duplicate_of": "https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150",
+   "why": "same distinctive figure (55.673)"
+  }
+ ],
+ "audit": [
+  {
+   "title": "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasaría con los créditos",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-del-banco-de-la-republica-en-2027-cuando-bajarian-segun-los-analistas-y-que-pasaria-con-los-creditos/",
+   "gate": "fail",
+   "errors": [
+    "invalid translation"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+   "title": "Fed officials expect two more rate hikes in 2027 to bring inflation down from 3.7%",
+   "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The title gives 3.7% without saying it is the November year-over-year consumer price rise; the summary explains this, so the title is not misleading.",
+     "The actor label 'Households with variable-rate debt' is narrower than the source, which says only that higher rates make it more expensive for consumers to borrow.",
+     "The Spanish watch items are in a different order from the English ones; the content matches."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 4,
+     "issues": [
+      "Actor 'Savers' (impact favorable) is not supported by the source. The article body never says higher rates raise what CDs or savings accounts pay. CDs appear only in site navigation and related-link headlines, not in the reporting. The same unsupported claim appears in the Spanish actor reason.",
+      "The watch item on inflation mixes two different gauges. The Fed's 2.4% end-of-2027 projection is based on the Personal Consumption Expenditures (PCE) index, while the 3.7% figure and the note's 'monthly consumer price reports' refer to consumer prices (CPI). Comparing CPI reports with a PCE forecast would mislead a reader, and the draft never says which gauge the 2.4% uses.",
+      "The watch item 'How fast will annual inflation move toward the Fed's 2.4% projection' assumes inflation will fall. It leaves out the possibilities that inflation stalls or rises (ES: 'Qué tan rápido se acerca la inflación...' has the same problem)."
+     ],
+     "minor": [
+      "'Households with variable-rate debt' narrows the source's general statement that higher rates make borrowing more expensive for consumers; 'Households that borrow' would match the source more closely.",
+      "The meaning move label differs slightly between versions: EN 'What a CD pays' vs ES 'Lo que paga un CDT en EE. UU.' (the ES adds 'in the US').",
+      "The summary's 'main rate' could name the federal funds rate (what banks charge each other for short-term loans) for clarity."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2026-12-30T11:33:02.418469+00:00"
+  },
+  {
+   "id": "2026-12-30-bancolombia-citi-and-moody-s-came-closest-to-for",
+   "title": "Bancolombia, Citi and Moody's came closest to forecasting the 2026 year-end dollar",
+   "url": "https://www.larepublica.co/finanzas/bancolombia-citi-y-moody-s-las-entidades-que-mas-se-acercaron-al-precio-del-dolar-de-fin-de-ano-4556382",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Actor impacts are asserted without support. The source only ranks how close each forecast came. It does not show any effect on these institutions' business, results or share prices. Even so, the draft labels Bancolombia 'favorable' and Itaú and the five 3,600-peso forecasters 'adverse', and attaches stock tickers, which implies a market impact.",
+     "The ticker 'ITUB' (Itaú Unibanco Holding, listed in Brazil/NYSE) is not supported by the source. The survey participant is just 'Itaú', most likely its Colombian unit, so linking the brazilian parent's stock is unsupported and misleading.",
+     "Labeling the five 3,600-peso forecasters 'adverse' as a group is arbitrary. They were not the furthest off: Aval Fiduciaria (219.64) and Itaú (319.64) missed by more, and nearly all other entities also missed. The source gives no basis for singling them out."
+    ],
+    "minor": [
+     "The Spanish summary uses 'TRM' without explaining it (the English says 'official exchange rate (TRM)'). Adding 'tasa de cambio oficial' would help readers with no finance training.",
+     "The title says '2026 year-end dollar', but the comparison uses the December 30 TRM, one day before the year ends. The source frames it the same way, but 'December 30' would be more precise.",
+     "The 'Macro data' category is debatable for a ranking of forecast accuracy."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-29-corficolombiana-says-colombian-inflation-could-p",
+   "title": "Corficolombiana says Colombian inflation could peak at 7.5% in May 2027 and end the year at 5.5%",
+   "url": "https://www.portafolio.co/economia/finanzas/inflacion-en-colombia-podria-alcanzar-el-7-5-en-2027-que-presionaria-los-precios-509238",
+   "gate": "pass",
+   "numbers_missing": [
+    "12"
+   ],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The summary says 'Inflation over the 12 months to November was 6.62%' without the year (November 2026). The context makes the year clear, but stating it would be more precise.",
+     "The source's indicator ticker shows the BanRep rate at 12.25%, while the article body says it was raised to 12.5% in December 2026. The draft follows the article body, which is acceptable, but the source is internally inconsistent.",
+     "The Spanish summary says 'el aumento del salario mínimo' without '2027', while the English version specifies the 2027 increase. Small wording difference.",
+     "The Spanish BanRep actor reason, 'aunque los analistas esperan que baje a finales de 2027', has an ambiguous subject: it could mean the rate or the inflation. The English version clearly refers to the rate.",
+     "'BanRep' and 'policy rate' are not glossed (e.g. 'Colombia's central bank, Banco de la República'). They are likely familiar to the audience, but a short explanation would help newcomers.",
+     "The source presents the weaker peso as a risk ('una depreciación del peso colombiano podría…'). The draft lists 'a weaker peso' as a pressure alongside the others, which is slightly more assertive than the source."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Spanish summary misattributes the rate forecast. It says 'los analistas de Fedesarrollo la esperan en 11,25 %', which presents them as Fedesarrollo's own analysts. The source says the expectations were 'recogidas por Fedesarrollo' (analysts surveyed by Fedesarrollo). The English version gets this right, so the two versions also disagree."
+     ],
+     "minor": [
+      "The source's ticker shows the BanRep rate at 12.25%, while the article body says BanRep raised it to 12.5% in December 2026. The draft follows the body text, which is acceptable, but the inconsistency in the source is worth noting.",
+      "BanRep is not explained in the summary (e.g. 'BanRep, Colombia's central bank'), and 'policy rate' could be glossed for readers with no finance training.",
+      "The Spanish summary omits '2027' in 'el aumento del salario mínimo', which the English version includes.",
+      "The 6.62% figure says 'to November' without the year (November 2026)."
+     ]
+    },
+    "numbers_missing": [
+     "12"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+   "title": "Colombians with 300 to 999 weeks of contributions would get about 83,000 to 281,000 pesos a month",
+   "url": "https://www.valoraanalitik.com/este-sera-el-pago-para-trabajadores-que-cotizaron-cientos-de-semanas-sin-lograr-pensionarse-sera-mucho-menos-de-un-salario-minimo/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The third actor is rated 'mixed', but its reason gives only the drawback (waiting until 60 or 65). It could add the benefit, a lifetime monthly income, to justify the rating.",
+     "The title could say the amounts are Finance Ministry estimates for people who contributed on one minimum wage, to avoid implying fixed individual payments."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-30T11:33:02.432910+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-30T11:33:02.432953+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+   "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+   "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+   "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
+   "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
+   "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
+   "2026-12-18-banrep-meets-today-most-analysts-expect-it-to-ke",
+   "2026-12-18-anif-says-colombia-s-2027-minimum-wage-rise-is-a",
+   "2026-12-17-banco-pichincha-pays-13-50-a-year-on-360-day-cds",
+   "2026-12-17-colombia-s-2027-minimum-wage-rises-10-1-to-1-927"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 7,
+   "review": 6
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 2,
+  "tokens": {
+   "draft": {
+    "in": 42688,
+    "out": 14182
+   },
+   "review": {
+    "in": 31556,
+    "out": 7308
+   }
+  },
+  "money": {
+   "run_usd": 0.4996,
+   "today_usd": 0.4996,
+   "allow_today_usd": 3.6233,
+   "run_limit_usd": 1.8117,
+   "month_usd": 13.253,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}
