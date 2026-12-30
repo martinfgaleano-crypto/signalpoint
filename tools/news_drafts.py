@@ -775,6 +775,19 @@ def insights_only():
         "missing_after": len(after["missing"]), "money": spend_summary(), "log": INSIGHT_LOG})
     json.dump(summ, open(sp, "w"), indent=1)
     print("insight check", json.dumps({"stories": after["stories"], "with_analysis": after["with_analysis"], "missing": after["missing"], "removed": before["removed"], "money": spend_summary()}))
+def published_at(live, report):
+    """When each live story was published, from the daily reports. The morning email uses it to never send the same story
+    on two mornings (24 Dec 2026: readers outside Colombia got the same one on 18, 22 and 23 Dec)."""
+    ids = {b["id"] for b in live["briefs"]}; out = {k: v for k, v in (live.get("published") or {}).items() if k in ids}
+    reps = [report]
+    if ids - set(out) - {a.get("id") for a in report.get("audit", []) if a.get("publishedAt")}:
+        for p in sorted(f for f in os.listdir(OUT) if re.fullmatch(r"\d{4}-\d\d-\d\d\.json", f))[-20:]:
+            try: reps.append(json.load(open(os.path.join(OUT, p))))
+            except Exception: pass
+    for r in reps:
+        for a in r.get("audit") or []:
+            if a.get("id") in ids and a.get("publishedAt"): out.setdefault(a["id"], a["publishedAt"])
+    return out
 def publish(report, today):
     """Automatic publication with self-review: only drafts that passed the gate, the number check and the editor review."""
     os.makedirs(os.path.join(OUT, "live"), exist_ok=True)
@@ -818,6 +831,7 @@ def publish(report, today):
         for a in report["audit"]:
             if a.get("id") == i: a["publishedAt"] = datetime.now(timezone.utc).isoformat(); a.pop("held", None)
     live["briefs"] = [b for b in live["briefs"] if b["id"] not in retracted][:KEEP_LIVE]
+    live["published"] = published_at(live, report)
     keep = {b["id"] for b in live["briefs"]}; live["insights"] = {k: v for k, v in live.get("insights", {}).items() if k in keep}
     check_insights(live, report)
     if MAX_PUBLISH > 0: fill_missing(live, track)

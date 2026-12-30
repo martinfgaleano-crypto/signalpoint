@@ -19,6 +19,19 @@ const pct = (v, en) => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2).replace("
 
 function regionOf(b) { const r = String(b.region || "").toLowerCase(); return { co: r.includes("colombia"), us: /^us|united states|ee\. ?uu/.test(r) }; }
 
+// The previous morning email: 6:55 in Bogotá (11:55 UTC) on the weekday before.
+export function previousSend(today) {
+  const d = new Date(today + "T11:55:00Z");
+  do d.setUTCDate(d.getUTCDate() - 1); while (d.getUTCDay() === 0 || d.getUTCDay() === 6);
+  return d.toISOString();
+}
+// Only stories published after the previous morning email, so nobody gets the same one twice (24 Dec 2026: the same story
+// led on 18, 22 and 23 Dec). "published" is written by the robot (briefs-live.json); without it, the event's own date.
+export function freshOnly(briefs, published, today) {
+  const since = previousSend(today), p = published || {};
+  return briefs.filter((b) => (p[b.id] ? Date.parse(p[b.id]) > Date.parse(since) : b.eventDate > since.slice(0, 10)));
+}
+
 // The story of the day for the reader's country: the newest one about that country (the list comes newest first).
 // A Colombian story only goes to an account set to Colombia (Martin, 16 Dec 2026): everyone else gets the US or world one.
 export function storyOfDay(briefs, cc) {
@@ -95,7 +108,8 @@ export function email(lang, watch, briefs, markets, unsub, opts = {}) {
   }
 
   // 2. What touches you today: the arrows of the story of the day, exactly as the site shows them.
-  const st = storyOfDay(briefs, cc);
+  const fresh = freshOnly(briefs, opts.published, today);
+  const st = storyOfDay(fresh, cc);
   if (st) {
     const rows = M.rows(st, lang, cc).filter((r) => r && r[1]).slice(0, 3);
     if (rows.length) parts.push(H(T("What touches you today", "Lo que te toca hoy")) + `<table style="width:100%;border-collapse:collapse;font-size:15px">${rows.map((r) => `<tr><td style="padding:6px 10px 6px 0;width:22px;vertical-align:top">${dot(r[0], r[3])}</td><td style="padding:6px 0;vertical-align:top"><b>${esc(r[1])}</b><br><span style="color:${C.soft};font-size:13.5px">${esc(M.words(r[0], r[3], lang))}</span></td></tr>`).join("")}</table><p style="margin:6px 0 0;font-size:12.5px;color:${C.mute}">${T("From the story of the day, below. This is how it tends to work; not a forecast or a recommendation.", "Según la noticia del día, abajo. Así suele funcionar; no es un pronóstico ni una recomendación.")}</p>`);
@@ -111,8 +125,11 @@ export function email(lang, watch, briefs, markets, unsub, opts = {}) {
     const first = summary(st).split(/(?<=\.)\s/)[0];
     parts.push(H(T("The story of the day", "La noticia del día")) + `<a href="${SITE}#briefing" style="color:${C.ink};font-weight:700;font-size:17px;line-height:1.35;text-decoration:none">${esc(title(st))}</a><p style="margin:6px 0 0;color:${C.soft};font-size:14.5px;line-height:1.5">${esc(first)}</p><p style="margin:4px 0 0;color:${C.mute};font-size:12.5px">${T("Source: ", "Fuente: ")}${esc((st.source && st.source.name) || "")} · ${dayName(st.eventDate, en)}</p>`);
     if (!subject) subject = T("Your morning: ", "Tu mañana: ") + title(st);
+  } else {
+    parts.push(H(T("The story of the day", "La noticia del día")) + `<p style="margin:0;font-size:15px;line-height:1.5;color:${C.soft}">${T("No new story since the last email. We would rather say so than send you the same one again.", "No hay una noticia nueva desde el último correo. Preferimos decirlo a mandarte la misma otra vez.")}</p>`);
+    if (!subject) subject = T("Your morning: no new story; this is how the markets closed", "Tu mañana: sin noticias nuevas; así cerraron los mercados");
   }
-  const more = briefs.filter((b) => !b.private && b !== st && (cc === "co" || !(regionOf(b).co && !regionOf(b).us))).slice(0, 2);
+  const more = fresh.filter((b) => !b.private && b !== st && (cc === "co" || !(regionOf(b).co && !regionOf(b).us))).slice(0, 2);
   if (more.length) parts.push(`<ul style="margin:16px 0 0;padding-left:18px;font-size:14.5px;line-height:1.45">${more.map((b) => `<li style="margin:0 0 6px"><a href="${SITE}#briefing" style="color:${C.ink};text-decoration:none">${esc(title(b))}</a></li>`).join("")}</ul>`);
 
   // 5. The markets the reader follows.
