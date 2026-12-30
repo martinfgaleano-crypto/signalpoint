@@ -2206,22 +2206,15 @@ body:has(.po) header.top .topro{background:transparent;border:1px solid rgba(255
 
 /* 30 dic: muestra de Pro, con flechas */
 #view .pl-sm h2{margin:0 0 4px;font-size:24px;line-height:1.2;letter-spacing:-.02em}
-#view .pl-sm h3{margin:26px 0 8px;font-size:18px;display:flex;align-items:center;gap:8px}
+#view .pl-sm h3{margin:28px 0 4px;font-size:19px;display:flex;align-items:center;gap:8px}
 #view .pl-sm h3 em{margin:0;font-style:normal}
-#view .pl-sm h4{margin:0;font-size:14.5px;font-weight:500;color:#4A5468}
-#view .pl-sm .fl{margin:0;padding:10px 0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:17px;font-weight:600;color:#0F172A;line-height:1.35;max-width:none}
-#view .pl-sm .fl-t{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}
-#view .pl-sm .fl-t th{padding:6px 0;text-align:left;font-size:14.5px;font-weight:600;color:#0F172A;border:0;border-bottom:1px solid #C9D0DD;background:none;text-transform:none;letter-spacing:0}
-#view .pl-sm .fl-t td{padding:11px 0;border:0;border-bottom:1px solid #E3E7EF;background:none;line-height:1}
-.pl-sm .fl-t .ar{margin:0}.pl-sm .fl-t .ar svg{width:22px;height:22px}
-.pl-sm .fl span{white-space:nowrap}.pl-sm .fl>b{color:#8A94A8;font-weight:500}
-.pl-sm .ar{display:inline-flex;vertical-align:-2px;margin-left:2px}.pl-sm .ar svg{width:16px;height:16px}.pl-sm .fl>b{display:inline-flex}.pl-sm .fl>b svg{width:8px;height:16px}.pl-sm .ar path,.pl-sm .fl>b path{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.pl-sm .fl>b path{stroke-width:1.6}.pl-sm .ar.g,.fl-k .g{color:#0F7A3A}.pl-sm .ar.b,.fl-k .b{color:#B3261E}.pl-sm .ar.n{color:#5B6579}
-.pl-sm .fl .sr-t,.pl-sm .sr-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.fl-r{padding:10px 0;border-bottom:1px solid #E3E7EF}#view .pl-sm .fl-r .fl{padding:3px 0 0}
-.fl-d{display:grid;grid-template-columns:repeat(3,1fr);margin:16px 0 0;border-block:1px solid #C9D0DD}.fl-d div{padding:10px 0 10px 12px;border-left:1px solid #E3E7EF}.fl-d div:first-child{padding-left:0;border-left:0}
-.fl-d dt{font-size:13px;color:#4A5468}.fl-d dd{margin:2px 0 0;font-size:20px;font-weight:650;font-variant-numeric:tabular-nums;color:#0F172A;white-space:nowrap}
-#view .pl-sm .fl-k{margin:16px 0 0;font-size:14px;color:#3B4458;line-height:1.7}.fl-k span:not(.sr-t){white-space:nowrap;margin-right:6px;font-weight:600}
-@media (min-width:700px){.fl-r{display:grid;grid-template-columns:240px 1fr;align-items:baseline}#view .pl-sm .fl-r .fl{padding:0}}
+#view .pl-sm .fl-h{margin:14px 0 0;font-size:18px;line-height:1.45;color:#0F172A;max-width:52ch;text-wrap:pretty}
+.pl-sm .ar{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:16px;line-height:1.25}.pl-sm .ar svg{flex:none;width:17px;height:17px}.pl-sm .ar path{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pl-sm .g{color:#0F7A3A}.pl-sm .b{color:#B3261E}.pl-sm .ar.n{color:#3B4458}
+.fl-s{padding:12px 0 14px;border-bottom:1px solid #E3E7EF}#view .fl-s h4{margin:0 0 8px;font-size:16.5px;font-weight:600;color:#0F172A}
+.fl-s dl{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin:0}.fl-s dt{font-size:14px;color:#4A5468;white-space:nowrap}.fl-s dd{margin:4px 0 0}
+.fl-r{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #E3E7EF}.fl-r b{display:block;font-size:16.5px;font-weight:600;color:#0F172A;line-height:1.3}.fl-r small{display:block;margin-top:2px;font-size:14px;color:#4A5468}
+#view .pl-sm .fl-k{margin:6px 0 4px;font-size:14.5px;font-weight:600}.pl-sm .fl-k{color:#3B4458}.fl-k span{margin-right:12px;white-space:nowrap}
 .pl-sm-go{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.pl-sm-go .btn{min-height:48px}#view .pl-sm-go .btn:not(.ghost){background:#2F5BFF;box-shadow:none;border-radius:12px}
 @media (max-width:560px){.pl-sm-go .btn{width:100%}}
 </style>
@@ -4084,27 +4077,32 @@ function fxLine(){var a=fxAlert(),m=S.markets.usdcop;if(!a||!m||!m.series||!m.se
   return '<p class="hm-fx'+(hit?" hit":"")+'" role="status">'+(hit?"<b>"+T("The dollar passed your number.","El dólar pasó tu número.")+"</b> ":"")+T("Your alert: if the dollar goes "+(a.dir==="up"?"above ":"below ")+fxPesos(a.n)+". Today (TRM of "+s19Day(l[0])+"): "+fxPesos(v)+".","Tu aviso: si el dólar "+(a.dir==="up"?"sube de ":"baja de ")+fxPesos(a.n)+". Hoy (TRM del "+s19Day(l[0])+"): "+fxPesos(v)+".")+"</p>"}
 /* One full Pro analysis, open to everyone (Martin, 30 Dec 2026). Figures: CNBC and AP, 23 Dec 2026, on the November PCE report. Fixed text: review it when Pro opens. */
 function plSample(){var id="2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",b=S.briefs.filter(function(x){return x.id===id})[0],
-  /* A chain is a list of [name, direction, effect on the reader]: 1 up, -1 down, 0 holds; effect 1 good, -1 bad, 0 neutral. */
-  AR=function(d,g){return '<i class="ar '+(g>0?"g":g<0?"b":"n")+'" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="'+(d>0?"M8 13.5V2.5M3.5 7L8 2.5L12.5 7":d<0?"M8 2.5v11M3.5 9L8 13.5L12.5 9":"M3 6h10M3 10h10")+'"/></svg></i><span class="sr-t"> '+(d>0?T("rises","sube"):d<0?T("falls","baja"):T("holds","se mantiene"))+(g>0?T(", good for you",", bueno para ti"):g<0?T(", bad for you",", malo para ti"):"")+"</span>"},
-  CH=function(c){return '<p class="fl">'+c.map(function(x){return "<span>"+x[0]+" "+AR(x[1],x[2]||0)+"</span>"}).join('<b aria-hidden="true"><svg viewBox="0 0 8 16"><path d="M2 4l4 4l-4 4"/></svg></b>')+"</p>"},
+  /* Arrows are drawn, never typed characters: phones turn those into emoji. d: 1 up, -1 down, 0 same. g: 1 good for the reader, -1 bad, 0 neutral. Each arrow carries its word. */
+  AR=function(d,g,w){return '<span class="ar '+(g>0?"g":g<0?"b":"n")+'"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="'+(d>0?"M8 13.5V2.5M3.5 7L8 2.5L12.5 7":d<0?"M8 2.5v11M3.5 9L8 13.5L12.5 9":"M3 6h10M3 10h10")+'"/></svg>'+w+"</span>"},
+  UP=T("rises","sube"),DN=T("falls","baja"),EQ=T("stays the same","sigue igual"),IN=T("Interest in the US","Interés en EE.\u00a0UU."),usd=T("Dollar","Dólar"),
+  uc=IN_USD.test(inTz())||/New_York|Chicago|Denver|Phoenix|Los_Angeles|Detroit|Anchorage|Honolulu|Puerto_Rico/.test(inTz()),DW=uc?AR(0,0,T("interest tends to stop rising","el interés suele dejar de subir")):AR(-1,0,T("the dollar tends to fall","el dólar suele bajar")),
   H=function(t,pro){return "<h3>"+t+' <em class="s18-st '+(pro?"pt":"ok")+'">'+(pro?"Pro":T("Free","Gratis"))+"</em></h3>"},
-  R=function(t,c){return '<div class="fl-r"><h4>'+t+"</h4>"+CH(c)+"</div>"},
-  inf=T("Inflation","Inflación"),fed=T("Fed rate","Tasa Fed"),usd=T("Dollar","Dólar"),cr=T("Loans","Créditos"),
-  KEY='<p class="fl-k">'+AR(1,0)+T(" rises "," sube ")+AR(-1,0)+T(" falls "," baja ")+AR(0,0)+T(" holds "," se mantiene ")+'<span class="g">'+T("Green: good for you","Verde: bueno para ti")+'</span> <span class="b">'+T("Red: bad for you","Rojo: malo para ti")+"</span></p>",
-  TB='<table class="fl-t"><thead><tr>'+[inf,fed,usd,cr].map(function(x){return '<th scope="col">'+x+"</th>"}).join("")+"</tr></thead><tbody>"+[[[1],[1],[1],[1,-1]],[[-1],[0],[-1],[-1,1]]].map(function(w){return "<tr>"+w.map(function(x){return "<td>"+AR(x[0],x[1]||0)+"</td>"}).join("")+"</tr>"}).join("")+"</tbody></table>";
-  return '<section class="paper s18-ex pl-sm"><h2>'+T("See a full Pro analysis","Mira un análisis Pro completo")+'</h2><p class="note">'+T("US inflation is still high","La inflación en EE.\u00a0UU. sigue alta")+" · "+T("Dec\u00a023","23\u00a0de\u00a0dic")+"</p>"+
-   '<dl class="fl-d"><div><dt>'+T("Prices, 1 year","Precios, 1 año")+"</dt><dd>"+T("3.8%","3,8\u00a0%")+"</dd></div><div><dt>"+T("Fed goal","Meta de la Fed")+"</dt><dd>"+T("2%","2\u00a0%")+"</dd></div><div><dt>"+T("Fed rate","Tasa de la Fed")+"</dt><dd>"+AR(1,0)+" "+T("in Dec","en dic")+"</dd></div></dl>"+
-   H(T("If this happens","Si pasa esto"),0)+TB+KEY+
-   H(T("Who feels it first","Quién lo siente primero"),1)+
-   R(T("You owe in dollars","Debes en dólares"),[[usd,1],[T("Your payment","Tu cuota"),1,-1]])+
-   R(T("You buy imported things","Compras cosas importadas"),[[usd,1],[T("Phones, spare parts","Celulares, repuestos"),1,-1]])+
-   R(T("You save in dollars","Ahorras en dólares"),[[fed,1],[T("Your interest","Tu interés"),1,1]])+
-   R(T("Your country uses the dollar","Tu país usa el dólar"),[[fed,1],[cr,1,-1]])+
-   H(T("What would change things","Qué lo cambiaría"),1)+
-   R(T("Prices: 3.8% today","Precios: hoy 3,8\u00a0%"),[[inf,-1],[fed,0]])+
-   R(T("Unemployment: 4% in Nov","Desempleo: 4\u00a0% en nov"),[[T("Unemployment","Desempleo"),1],[fed,0]])+
-   R(T("Energy","Energía"),[[T("Oil","Petróleo"),1],[inf,1,-1]])+
-   '<p class="note">'+T("The Fed is the US central bank. The arrows show what tends to happen, not a forecast or advice.","La Fed es el banco central de EE.\u00a0UU. Las flechas muestran lo que suele pasar: no son un pronóstico ni un consejo.")+"</p>"+
+  SC=function(t,c){return '<div class="fl-s"><h4>'+t+"</h4><dl>"+c.map(function(x){return "<div><dt>"+x[0]+"</dt><dd>"+x[1]+"</dd></div>"}).join("")+"</dl></div>"},
+  R=function(t,w,a){return '<div class="fl-r"><div><b>'+t+"</b>"+(w?"<small>"+w+"</small>":"")+"</div>"+a+"</div>"};
+  return '<section class="paper s18-ex pl-sm"><h2>'+T("See a full Pro analysis","Mira un análisis Pro completo")+'</h2><p class="note">'+T("US inflation, Dec\u00a023","Inflación de EE.\u00a0UU., 23\u00a0de\u00a0dic")+"</p>"+
+   '<p class="fl-h">'+T("US inflation is high: prices rise 3.8% a year and the goal is 2%. To slow it, the US central bank raised interest there.","La inflación de EE.\u00a0UU. está alta: los precios suben 3,8\u00a0% al año y la meta es 2\u00a0%. Para frenarla, su banco central subió el interés allá.")+"</p>"+
+   H(T("What tends to happen","Qué suele pasar"),0)+
+   SC(T("If inflation stays high","Si la inflación sigue alta"),[[IN,AR(1,0,UP)]].concat(uc?[]:[[usd,AR(1,0,UP)]]))+
+   SC(T("If inflation falls","Si la inflación baja"),[[IN,AR(0,0,EQ)]].concat(uc?[]:[[usd,AR(-1,0,DN)]]))+
+   H(uc?T("If interest rises, what about you?","Si sube el interés, ¿a ti qué?"):T("If the dollar rises, what about you?","Si sube el dólar, ¿a ti qué?"),1)+
+   '<p class="fl-k"><span class="g">'+T("Green: good for you","Verde: bueno para ti")+'</span><span class="b">'+T("Red: bad","Rojo: malo")+"</span></p>"+
+   (uc?R(T("You ask for a new loan","Pides un préstamo nuevo"),"",AR(1,-1,T("it costs more","sale más caro")))+
+    R(T("You have a fixed-rate loan","Tienes un préstamo de cuota fija"),"",AR(0,0,T("no change","no cambia")))+
+    R(T("You have savings that pay interest","Tienes ahorros que dan interés"),"",AR(1,1,T("they tend to pay more","suelen dar más")))
+   :R(T("You owe in dollars","Debes en dólares"),"",AR(1,-1,T("you pay more","pagas más")))+
+    R(T("You owe in your own currency","Debes en tu moneda"),"",AR(1,0,T("may rise later","puede subir más adelante")))+
+    R(T("You keep dollars","Guardas dólares"),"",AR(1,1,T("worth more in your currency","valen más en tu moneda")))+
+    R(T("You buy imported things","Compras cosas importadas"),T("phones, spare parts","celulares, repuestos"),AR(1,-1,T("they cost more","cuestan más"))))+
+   H(T("What to watch","Qué mirar ahora"),1)+
+   R(T("If US inflation falls","Si baja la inflación"),T("in the US, 3.8% in Nov","en EE.\u00a0UU., 3,8\u00a0% en nov"),DW)+
+   R(T("If unemployment rises","Si sube el desempleo"),T("in the US, 4% in Nov","en EE.\u00a0UU., 4\u00a0% en nov"),DW)+
+   R(T("If oil rises","Si sube el petróleo"),T("it moves gasoline and transport","mueve gasolina y transporte"),AR(1,-1,T("prices tend to rise","suelen subir los precios")))+
+   '<p class="note">'+T("This is what tends to happen, not a forecast or advice.","Es lo que suele pasar, no un pronóstico ni un consejo.")+"</p>"+
    '<p class="note">'+T("Sample written with AI from ","Muestra escrita con IA a partir de ")+'<a href="https://www.cnbc.com/2026/12/23/pce-inflation-november.html" target="_blank" rel="noopener">CNBC</a>'+T(" and "," y ")+'<a href="https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target" target="_blank" rel="noopener">AP</a>'+"."+'</p><div class="pl-sm-go">'+(waitlisted()?"":'<button class="btn" onclick="var e=document.getElementById(\'pl-join\');e.scrollIntoView({block:\'center\'});var i=e.querySelector(\'input[type=email]\');if(i)i.focus({preventScroll:true})">'+T("Join the waitlist","Unirme a la lista de espera")+"</button>")+(b?'<button class="btn ghost" data-open="'+id+'">'+T("Open the news item","Abrir la noticia")+"</button>":"")+"</div></section>"}
 function vPlans(){
   var cta=WAITLIST_URL?'<a class="btn big" href="'+esc(WAITLIST_URL)+'" target="_blank" rel="noopener noreferrer">Join the Pro waitlist</a>':waitBlock();
