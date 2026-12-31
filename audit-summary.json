@@ -1915,6 +1915,9 @@
    "insight_status": {
     "with_analysis": 0,
     "missing": [
+     "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+     "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+     "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
      "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
      "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
      "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
@@ -1951,23 +1954,20 @@
      "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
      "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
      "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
-     "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
-     "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
-     "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
-     "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50"
+     "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit"
     ],
     "removed": []
    },
-   "drafted": 4,
-   "rejected_by_gate": 1,
+   "drafted": 7,
+   "rejected_by_gate": 2,
    "held_by_review": 1,
-   "published": 3,
+   "published": 6,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 1,
+   "fixed_then_published": 2,
    "last_run": {
     "calls": {
-     "draft": 6,
-     "review": 5
+     "draft": 5,
+     "review": 4
     },
     "limits": {
      "draft": 30,
@@ -1978,25 +1978,25 @@
     "fixes": 1,
     "tokens": {
      "draft": {
-      "in": 38019,
-      "out": 11367
+      "in": 30862,
+      "out": 9587
      },
      "review": {
-      "in": 28164,
-      "out": 6392
+      "in": 21705,
+      "out": 5126
      }
     },
     "money": {
-     "run_usd": 0.4302,
-     "today_usd": 0.4302,
+     "run_usd": 0.3469,
+     "today_usd": 0.7771,
      "allow_today_usd": 6.1398,
-     "run_limit_usd": 3.0699,
-     "month_usd": 14.2904,
+     "run_limit_usd": 6.1398,
+     "month_usd": 14.6373,
      "month_cap_usd": 20.0
     },
     "hit": []
    },
-   "short_of_min": 2
+   "short_of_min": 0
   }
  }
 }

@@ -1,6 +1,391 @@
 {
  "briefs": [
   {
+   "id": "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+   "title": "Colombian peso gained 7.88% against the dollar in 2026, the only major Latin American currency to rise",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/peso-colombiano-desafio-al-dolar-lidero-las-ganancias-en-diciembre-y-fue-la-unica-moneda-regional-que-se-aprecio-en-2026/"
+   },
+   "summary": "The official exchange rate (TRM) ended 2026 at 3,466.66 pesos per dollar, down from 3,757 pesos at the end of 2025. That is a 7.88% gain for the peso over the year, while the dollar rose against the Chilean, Argentine, Brazilian and Peruvian currencies. According to Banco de Bogotá, the peso was helped by the Banco de la República raising its rate by 25 basis points (a quarter of a percentage point) to 12.50% and by the approval of the fiscal reform. In December the peso gained 0.35%, even as the Fed raised its rate to a range of 4.00% to 4.25%.",
+   "actors": [
+    {
+     "name": "Colombian importers and households paying in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the peso cost of imported goods and dollar debts."
+    },
+    {
+     "name": "Exporters and families receiving remittances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they receive buys fewer pesos than a year ago."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Its rate of 12.50% supported the peso, but inflation at 6.6% in November led it to raise the rate."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the official exchange rate (TRM) trades in early 2027 compared with 3,466.66 pesos",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published daily by the Superintendencia Financiera."
+    },
+    {
+     "text": "What the Banco de la República decides at its next meeting on its 12.50% rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the bank's official statement after the meeting."
+    },
+    {
+     "text": "What the Fed does next after the rate rise to 4.00% to 4.25%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next announcement."
+    }
+   ],
+   "unknowns": [
+    "Will high local rates keep supporting the peso in 2027?",
+    "How much will further Fed rises weigh on emerging currencies?",
+    "Will the fiscal reform deliver the expected adjustment?"
+   ],
+   "tags": [
+    "peso",
+    "dollar",
+    "TRM",
+    "BanRep",
+    "Fed",
+    "Latin America"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, loans tend to get more expensive.",
+      "why_es": "Cuando el banco central sube su tasa, los créditos suelen encarecerse."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher central-bank rate tends to lift what savings certificates pay.",
+      "why_es": "Una tasa más alta del banco central suele subir lo que pagan los CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "El peso colombiano se apreció 7,88 % frente al dólar en 2026, la única moneda grande de la región que subió",
+    "summary": "La TRM cerró 2026 en $3.466,66 por dólar, frente a $3.757 a finales de 2025. Eso es una ganancia de 7,88 % para el peso en el año, mientras el dólar subió frente a las monedas de Chile, Argentina, Brasil y Perú. Según el Banco de Bogotá, ayudaron la alza de 25 puntos básicos (un cuarto de punto porcentual) del Banco de la República, que dejó su tasa en 12,50 %, y la aprobación de la reforma fiscal. En diciembre el peso ganó 0,35 %, aunque la Fed subió su tasa al rango de 4,00 % a 4,25 %.",
+    "actors": [
+     {
+      "name": "Importadores y hogares colombianos que pagan en dólares",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo importado y de las deudas en dólares."
+     },
+     {
+      "name": "Exportadores y familias que reciben remesas",
+      "reason": "Cada dólar que reciben compra menos pesos que hace un año."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su tasa de 12,50 % apoyó al peso, pero la inflación de 6,6 % en noviembre lo llevó a subirla."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde se negocia la TRM a comienzos de 2027 frente a $3.466,66",
+      "note": "Revisar la TRM diaria de la Superintendencia Financiera."
+     },
+     {
+      "text": "Qué decidirá el Banco de la República sobre su tasa de 12,50 % en la próxima reunión",
+      "note": "Revisar el comunicado oficial del banco tras la reunión."
+     },
+     {
+      "text": "Qué hará la Fed tras subir su tasa a 4,00 % a 4,25 %",
+      "note": "Revisar el próximo anuncio de la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿Las tasas altas en Colombia seguirán apoyando al peso en 2027?",
+     "¿Cuánto pesarán nuevas alzas de la Fed sobre las monedas emergentes?",
+     "¿La reforma fiscal logrará el ajuste esperado?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+   "title": "Colombia's minimum wage rises 10.1% in January 2027, and some prices and taxes will go up",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/estos-son-los-gastos-que-subiran-en-colombia-desde-enero-de-2027-por-el-salario-minimo-y-la-reforma-509373"
+   },
+   "summary": "The minimum wage will rise 10.1%, from 1.75 million pesos to 1.92 million pesos a month. Portafolio reports this could push up the cost of domestic help, building fees, private health care and transport, because employers pay more in benefits and social security. Separately, the Economic Rescue Law raises the consumption tax on some vehicles from 8% to 10% and from 16% to 18%, and adds a tax on sugary drinks from January 2027. According to Anif figures, after the 2026 raise, domestic services inflation went from 8.2% to 15.2% and overall services inflation from 5.7% to 7.3%.",
+   "actors": [
+    {
+     "name": "Workers paid the minimum wage",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their monthly pay rises from 1.75 million pesos to 1.92 million pesos."
+    },
+    {
+     "name": "Employers and building administrations",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher wages, benefits and social security contributions raise their costs, and part may be passed on to fees."
+    },
+    {
+     "name": "Vehicle and sugary drink buyers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Economic Rescue Law raises the consumption tax on some vehicles and adds a tax on sugary drinks."
+    },
+    {
+     "name": "Independent workers who pay social security on a minimum wage",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their contributions rise to 559,521 pesos a month, about 6.7 million pesos a year, from about 6.1 million pesos in 2026."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How fast prices of services rise in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the monthly DANE inflation report for services."
+    },
+    {
+     "text": "Whether transport fares and building fees go up in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check announcements from transport operators and building administrations."
+    },
+    {
+     "text": "Start of the beer tax component",
+     "due": "2027-05-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check that the law takes effect on that date."
+    }
+   ],
+   "unknowns": [
+    "How much of the higher labor costs will be passed on to prices?",
+    "How large will the price rises be for each service?",
+    "How will the new taxes change vehicle and drink sales?"
+   ],
+   "tags": [
+    "minimum wage",
+    "inflation",
+    "Colombia",
+    "taxes",
+    "Economic Rescue Law",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for people who earn it.",
+      "why_es": "Un salario mínimo más alto suele subir el pago de quienes lo ganan."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on to the prices of services.",
+      "why_es": "Los mayores costos laborales suelen trasladarse a los precios de los servicios."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "New taxes on sugary drinks and some vehicles tend to make them cost more.",
+      "why_es": "Los nuevos impuestos a bebidas azucaradas y algunos vehículos suelen encarecerlos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El salario mínimo en Colombia sube 10,1 % en enero de 2027 y algunos precios e impuestos también",
+    "summary": "El salario mínimo subirá 10,1 %, de 1,75 millones a 1,92 millones de pesos al mes. Según Portafolio, esto podría encarecer el servicio doméstico, la administración de edificios, la salud privada y el transporte, porque los empleadores pagan más en prestaciones y seguridad social. Además, la Ley de Rescate Económico sube el impuesto al consumo de algunos vehículos de 8 % a 10 % y de 16 % a 18 %, y crea un impuesto a bebidas azucaradas desde enero de 2027. Según cifras de Anif, tras el aumento de 2026 la inflación de servicios domésticos pasó de 8,2 % a 15,2 % y la de servicios en general de 5,7 % a 7,3 %.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "Su pago mensual sube de 1,75 millones a 1,92 millones de pesos."
+     },
+     {
+      "name": "Empleadores y administraciones de edificios",
+      "reason": "Mayores salarios, prestaciones y aportes a seguridad social suben sus costos, y parte podría pasar a las tarifas."
+     },
+     {
+      "name": "Compradores de vehículos y bebidas azucaradas",
+      "reason": "La Ley de Rescate Económico sube el impuesto al consumo de algunos vehículos y crea uno para bebidas azucaradas."
+     },
+     {
+      "name": "Independientes que cotizan sobre un salario mínimo",
+      "reason": "Sus aportes suben a 559.521 pesos al mes, cerca de 6,7 millones al año, frente a unos 6,1 millones en 2026."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué tan rápido suben los precios de los servicios a comienzos de 2027",
+      "note": "Revisar el informe mensual de inflación del DANE para servicios."
+     },
+     {
+      "text": "Si suben las tarifas de transporte y las cuotas de administración en 2027",
+      "note": "Revisar anuncios de operadores de transporte y administraciones de edificios."
+     },
+     {
+      "text": "Inicio del componente del impuesto a la cerveza",
+      "note": "Verificar que la norma empiece en esa fecha."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de los mayores costos laborales se trasladará a los precios?",
+     "¿De cuánto serán las alzas en cada servicio?",
+     "¿Cómo cambiarán las ventas de vehículos y bebidas con los nuevos impuestos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+   "title": "Colombian dollar ends 2026 at 3,466.66 pesos, down 7.73% for the year",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/dolar-cierra-2026-con-caida-de-7-73-tras-un-ano-marcados-por-la-geopolitica-y-la-fed-4557167"
+   },
+   "summary": "The dollar in Colombia closed 2026 at 3,466.66 pesos, down 7.73% from 3,757.08 pesos at the end of 2025. The close was set on December 30, according to Mauricio Acevedo of Corficolombiana, because December 31 was not a banking day. During the year the dollar fell to 3,062.96 pesos on August 21, then rebounded to 3,630.89 pesos on November 27. La República says high interest rates in Colombia, high oil prices and steady remittances helped the peso.",
+   "actors": [
+    {
+     "name": "Colombian importers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the peso cost of goods and inputs bought abroad."
+    },
+    {
+     "name": "Colombian exporters",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they earn abroad converts into fewer pesos than a year ago."
+    },
+    {
+     "name": "Foreign investors in Colombian debt",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The source says Colombia's high interest rates drew foreign money seeking higher returns."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where will the official exchange rate (TRM) stand when trading resumes on January 4?",
+     "due": "2027-01-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published for that day."
+    },
+    {
+     "text": "What will the Fed signal on U.S. interest rates in early 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Fed statements and the dollar's reaction."
+    }
+   ],
+   "unknowns": [
+    "Will the peso keep its gains in 2027?",
+    "How long will Colombian interest rates stay high enough to attract foreign money?",
+    "What will oil prices do next year?"
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "TRM",
+    "Fed",
+    "2026",
+    "oil"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "The dollar fell in 2026, which tends to help whoever pays in dollars and hurt whoever receives them.",
+      "why_es": "El dólar bajó en 2026, lo que suele favorecer a quien paga en dólares y perjudicar a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to lower the peso cost of imports.",
+      "why_es": "Un dólar más barato suele reducir el costo en pesos de lo importado."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia cerró 2026 en $3.466,66, con una caída de 7,73 % en el año",
+    "summary": "El dólar en Colombia cerró 2026 en $3.466,66, un 7,73 % menos que los $3.757,08 con que terminó 2025. Según Mauricio Acevedo, de Corficolombiana, el cierre se fijó el 30 de diciembre porque el 31 no fue día bancario. En el año llegó a $3.062,96 el 21 de agosto y luego subió hasta $3.630,89 el 27 de noviembre. La República indica que las tasas altas en Colombia, el petróleo caro y las remesas constantes ayudaron al peso.",
+    "actors": [
+     {
+      "name": "Importadores colombianos",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo que compran en el exterior."
+     },
+     {
+      "name": "Exportadores colombianos",
+      "reason": "Cada dólar que ganan afuera se convierte en menos pesos que hace un año."
+     },
+     {
+      "name": "Inversionistas extranjeros en deuda colombiana",
+      "reason": "La fuente dice que las tasas altas del país atrajeron capital en busca de mayor rentabilidad."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿En cuánto estará la TRM cuando se retome la operación el 4 de enero?",
+      "note": "Revisar la TRM publicada para ese día."
+     },
+     {
+      "text": "¿Qué señalará la Fed sobre las tasas de interés en Estados Unidos a comienzos de 2027?",
+      "note": "Revisar comunicados de la Fed y la reacción del dólar."
+     }
+    ],
+    "unknowns": [
+     "¿Mantendrá el peso sus ganancias en 2027?",
+     "¿Cuánto tiempo seguirán las tasas en Colombia lo bastante altas para atraer capital extranjero?",
+     "¿Qué hará el precio del petróleo el próximo año?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
    "title": "Working on Jan. 1, 2027 in Colombia pays a 90% surcharge on the new minimum wage of 1,927,746 pesos",
    "category": "Macro data",
@@ -4782,380 +5167,9 @@
      "¿Cómo afectará la tarifa más alta de renta a distintos ingresos?"
     ]
    }
-  },
-  {
-   "id": "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
-   "title": "BBVA Research expects Colombia's fixed investment to grow 7.2% in 2027, led by construction",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-21",
-   "evidence": "B",
-   "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/los-dos-sectores-que-van-a-fortalecer-la-economia-de-colombia-en-2027-generaran-empleo/"
-   },
-   "summary": "According to the Situación Colombia report by BBVA Research, fixed investment (spending on buildings, roads and equipment) would grow 7.2% in 2027 and 6.9% in 2028. Construction investment would go from growing 4.0% in 2026 to 8.9% in 2027, helped by a slow recovery in housing and by infrastructure projects. Rebuilding after the August 2026 earthquake is one driver. The Government estimated its cost at about 54 trillion Colombian pesos, equal to 2.7% of GDP. BBVA Research says much of this spending would happen in the second half of 2027 and through 2028.",
-   "actors": [
-    {
-     "name": "Construction sector",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "BBVA Research expects construction investment to grow 8.9% in 2027, driven by housing, roads and rebuilding."
-    },
-    {
-     "name": "Households and workers in affected regions",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Rebuilding could bring jobs, but the report says the challenge is turning projects into real investment that creates employment."
-    },
-    {
-     "name": "Colombian Government",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It estimated the earthquake rebuilding cost at about 54 trillion Colombian pesos, equal to 2.7% of GDP, but the source does not say how this affects its finances."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Will the investment in housing, roads and water systems start in the second half of 2027 as BBVA Research expects?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check DANE construction and GDP data for 2027 and government project announcements."
-    },
-    {
-     "text": "How much will construction investment grow in 2026 compared with the 4.0% in the report?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare with DANE's national accounts when 2026 figures come out."
-    }
-   ],
-   "unknowns": [
-    "How many formal jobs will the projects create?",
-    "How fast will the rebuilding money actually be spent?",
-    "How will the earthquake rebuilding be financed?"
-   ],
-   "tags": [
-    "Colombia",
-    "investment",
-    "construction",
-    "BBVA Research",
-    "GDP 2027",
-    "earthquake"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Jobs and raises",
-      "es": "Empleo y salarios",
-      "dir": 1,
-      "good": 1,
-      "why_en": "If it happens, more construction and infrastructure work tends to create jobs and lift pay in those trades.",
-      "why_es": "Si pasa, más obras de construcción e infraestructura suelen crear empleos y subir pagos en esos oficios."
-     }
-    ]
-   },
-   "es": {
-    "title": "BBVA Research prevé que la inversión fija en Colombia crezca 7,2 % en 2027, liderada por la construcción",
-    "summary": "Según el informe Situación Colombia de BBVA Research, la inversión fija (gasto en edificios, vías y equipos) crecería 7,2 % en 2027 y 6,9 % en 2028. La inversión en construcción pasaría de crecer 4,0 % en 2026 a 8,9 % en 2027, por la recuperación gradual de la vivienda y los proyectos de infraestructura. La reconstrucción tras el terremoto de agosto de 2026 es un motor. El Gobierno estimó su costo en cerca de $54 billones, el 2,7 % del PIB. BBVA Research dice que buena parte de ese gasto se haría en el segundo semestre de 2027 y durante 2028.",
-    "actors": [
-     {
-      "name": "Sector de la construcción",
-      "reason": "BBVA Research espera que la inversión en construcción crezca 8,9 % en 2027, impulsada por vivienda, vías y reconstrucción."
-     },
-     {
-      "name": "Hogares y trabajadores de las regiones afectadas",
-      "reason": "La reconstrucción podría traer empleo, pero el informe dice que el reto es volver los proyectos inversiones reales que generen trabajo."
-     },
-     {
-      "name": "Gobierno colombiano",
-      "reason": "Estimó el costo de la reconstrucción tras el terremoto en cerca de $54 billones, el 2,7 % del PIB, pero la fuente no dice cómo afecta sus finanzas."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Arrancará la inversión en vivienda, vías y acueductos en el segundo semestre de 2027, como espera BBVA Research?",
-      "note": "Revisar las cifras de construcción y PIB del DANE en 2027 y los anuncios de proyectos del Gobierno."
-     },
-     {
-      "text": "¿Cuánto crecerá la inversión en construcción en 2026 frente al 4,0 % del informe?",
-      "note": "Comparar con las cuentas nacionales del DANE cuando salgan los datos de 2026."
-     }
-    ],
-    "unknowns": [
-     "¿Cuántos empleos formales crearán los proyectos?",
-     "¿Qué tan rápido se gastará realmente el dinero de la reconstrucción?",
-     "¿Cómo se financiará la reconstrucción tras el terremoto?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
-   "title": "Fed's Goolsbee says AI-driven demand is becoming a 'dangerous' source of inflation",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-12-17",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-   },
-   "summary": "Chicago Fed President Austan Goolsbee said in a CNBC interview that price pressure from AI data center building is turning into overheated, demand-driven inflation. He said that kind tends to last longer than price jumps from energy and tariffs, which are starting to fade. Eight days earlier, the Fed raised its benchmark rate a quarter percentage point to a range of 4% to 4.25%. Goolsbee would not say whether he favors another hike, and said the whole problem is on the inflation side.",
-   "actors": [
-    {
-     "name": "US households",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Goolsbee says inflation has run above the Fed's 2% target for nearly six years, and he sees AI-driven demand making it harder to bring down."
-    },
-    {
-     "name": "Fed policymakers",
-     "ticker": "",
-     "impact": "mixed",
-     "reason": "Goolsbee says the problem is on the inflation side, not jobs, but he declined to commit to hikes, holding or cuts."
-    },
-    {
-     "name": "Consumer electronics buyers",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Goolsbee says he will watch prices of items such as consumer electronics to judge AI's impact, but the source does not say those prices are rising."
-    }
-   ],
-   "watch": [
-    {
-     "text": "November reading of the PCE price index, the Fed's preferred inflation gauge, due from the Commerce Department next week",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Commerce Department release; economists expect the core reading could rise to 3.4%."
-    },
-    {
-     "text": "What will the Fed decide at its January meeting?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's statement after the meeting; the source says markets widely expect another hike."
-    },
-    {
-     "text": "Prices of consumer electronics and other goods outside AI-focused sectors",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check CPI and PCE category data for signs of spillover."
-    }
-   ],
-   "unknowns": [
-    "Will Goolsbee support another rate hike in January?",
-    "How much of current inflation comes from AI demand compared with other causes?",
-    "Will the November core PCE reading reach 3.4%?"
-   ],
-   "tags": [
-    "Fed",
-    "Goolsbee",
-    "AI",
-    "inflation",
-    "interest rates",
-    "PCE"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "If inflation stays high, the Fed tends to keep rates up or raise them, and loans and cards cost more.",
-      "why_es": "Si la inflación sigue alta, la Fed suele mantener o subir sus tasas, y los préstamos y tarjetas cuestan más."
-     },
-     {
-      "en": "What a CD pays",
-      "es": "Lo que paga un CDT",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Higher Fed rates tend to push up what banks pay on savings and CDs.",
-      "why_es": "Tasas más altas de la Fed suelen subir lo que los bancos pagan por el ahorro."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": 1,
-      "good": -1,
-      "why_en": "Demand-driven inflation tends to be more persistent, so prices may keep rising faster for longer.",
-      "why_es": "La inflación por demanda suele ser más persistente, así que los precios pueden seguir subiendo rápido por más tiempo."
-     }
-    ]
-   },
-   "es": {
-    "title": "Goolsbee, de la Fed, dice que la demanda por la inteligencia artificial es una fuente «peligrosa» de inflación",
-    "summary": "Austan Goolsbee, presidente de la Fed de Chicago, dijo en una entrevista con CNBC que la presión de precios por la construcción de centros de datos para inteligencia artificial se está volviendo inflación de demanda sobrecalentada. Según él, ese tipo suele durar más que las alzas por energía y aranceles, que empiezan a ceder. Ocho días antes, la Fed subió su tasa de referencia un cuarto de punto porcentual, a un rango de 4 % a 4,25 %. Goolsbee no quiso decir si apoya otra alza y afirmó que todo el problema está en la inflación.",
-    "actors": [
-     {
-      "name": "Hogares de EE. UU.",
-      "reason": "Goolsbee dice que la inflación lleva casi seis años por encima de la meta de 2 % de la Fed y que la demanda por IA hace más difícil bajarla."
-     },
-     {
-      "name": "Autoridades de la Fed",
-      "reason": "Goolsbee dice que el problema está en la inflación y no en el empleo, pero no quiso comprometerse con alzas, pausas ni recortes."
-     },
-     {
-      "name": "Compradores de electrónicos",
-      "reason": "Goolsbee dice que vigilará los precios de productos como la electrónica de consumo para medir el efecto de la IA, pero la fuente no dice que esos precios estén subiendo."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Dato de noviembre del índice de precios PCE, la medida de inflación preferida de la Fed, que publica el Departamento de Comercio la próxima semana",
-      "note": "Revisar la publicación del Departamento de Comercio; los economistas esperan que el dato básico suba a 3,4 %."
-     },
-     {
-      "text": "¿Qué decidirá la Fed en su reunión de enero?",
-      "note": "Revisar el comunicado de la Fed tras la reunión; la fuente dice que el mercado espera ampliamente otra alza."
-     },
-     {
-      "text": "Precios de la electrónica de consumo y de otros bienes fuera de los sectores de IA",
-      "note": "Revisar las categorías de datos del IPC y del PCE para ver si la presión se contagia."
-     }
-    ],
-    "unknowns": [
-     "¿Apoyará Goolsbee otra alza de tasas en enero?",
-     "¿Cuánto de la inflación actual viene de la demanda por IA y cuánto de otras causas?",
-     "¿Llegará el dato básico del PCE de noviembre a 3,4 %?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50",
-   "title": "Colombia's central bank raised its rate to 12.50%, and analysts say the dollar may ease",
-   "category": "Central banks",
-   "region": "Colombia",
-   "eventDate": "2026-12-18",
-   "evidence": "B",
-   "source": {
-    "name": "Bloomberg Línea",
-    "url": "https://www.bloomberglinea.com/economia/decision-del-banco-de-la-republica-podria-presionar-a-la-baja-el-dolar-en-colombia-segun-analistas/"
-   },
-   "summary": "BanRep raised its interest rate by 25 basis points (a quarter of a percentage point) to 12.50%. Analysts quoted by Bloomberg Línea say this may push the dollar down in Colombia, though structural pressures would limit the drop. The dollar closed Friday at 3,429 pesos, down 0.78% on the day. In BanRep's latest survey, analysts had expected rates to stay put and end the year at 12.25%. Annual inflation reached 6.6% in November.",
-   "actors": [
-    {
-     "name": "Colombian peso",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Analysts say the higher rate gap with other countries keeps attracting investors who borrow in cheap currencies to earn more in pesos, which supports the peso."
-    },
-    {
-     "name": "Households and firms with loans",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "A higher BanRep rate tends to make credit more expensive."
-    },
-    {
-     "name": "Importers and people who pay in dollars",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "A cheaper dollar lowers the cost in pesos of what they buy abroad."
-    },
-    {
-     "name": "Exporters and people paid in dollars",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "A cheaper dollar means fewer pesos for each dollar they receive."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Where will the dollar trade in Colombia at the end of 2026?",
-     "due": "2026-12-31",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the year-end close with analysts' range of 3,400 to 3,600 pesos."
-    },
-    {
-     "text": "What will BanRep decide at its next meetings, and will inflation keep rising?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check BanRep's decisions and DANE's monthly inflation figures."
-    }
-   ],
-   "unknowns": [
-    "Is this a one-off move or the start of more rate increases?",
-    "How long will the dollar inflows from government borrowing last?"
-   ],
-   "tags": [
-    "BanRep",
-    "dollar",
-    "interest rates",
-    "peso",
-    "inflation"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de créditos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When the central bank raises its rate, banks tend to charge more for loans.",
-      "why_es": "Cuando el banco central sube su tasa, los bancos suelen cobrar más por los créditos."
-     },
-     {
-      "en": "What a CDT pays",
-      "es": "Lo que paga un CDT",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Higher central bank rates tend to lift what banks pay on savings.",
-      "why_es": "Una tasa más alta del banco central suele subir lo que pagan los bancos por el ahorro."
-     },
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": -1,
-      "good": 0,
-      "why_en": "A higher rate tends to draw dollars into Colombia, which lowers the dollar's price in pesos.",
-      "why_es": "Una tasa más alta suele atraer dólares al país, lo que baja el precio del dólar en pesos."
-     }
-    ]
-   },
-   "es": {
-    "title": "El Banco de la República subió su tasa a 12,50 % y analistas ven un dólar a la baja",
-    "summary": "BanRep subió su tasa de interés en 25 puntos básicos (un cuarto de punto porcentual) hasta 12,50 %. Analistas citados por Bloomberg Línea dicen que esto podría empujar el dólar a la baja en Colombia, aunque factores estructurales limitarían la caída. El dólar cerró el viernes en $3.429, con una baja de 0,78 % en el día. En la última encuesta de BanRep, los analistas esperaban que la tasa se quedara quieta y cerrara el año en 12,25 %. La inflación anual llegó a 6,6 % en noviembre.",
-    "actors": [
-     {
-      "name": "Peso colombiano",
-      "reason": "Según los analistas, la mayor diferencia de tasas con otros países sigue atrayendo a inversionistas que se endeudan en monedas baratas para ganar más en pesos, y eso respalda al peso."
-     },
-     {
-      "name": "Hogares y empresas con créditos",
-      "reason": "Una tasa más alta de BanRep suele encarecer los créditos."
-     },
-     {
-      "name": "Importadores y quienes pagan en dólares",
-      "reason": "Un dólar más barato reduce el costo en pesos de lo que compran en el exterior."
-     },
-     {
-      "name": "Exportadores y quienes reciben dólares",
-      "reason": "Un dólar más barato les deja menos pesos por cada dólar que reciben."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿En qué nivel cerrará el dólar en Colombia a finales de 2026?",
-      "note": "Comparar el cierre del año con el rango de $3.400 a $3.600 que dan los analistas."
-     },
-     {
-      "text": "¿Qué decidirá BanRep en sus próximas reuniones y seguirá subiendo la inflación?",
-      "note": "Revisar las decisiones de BanRep y la inflación mensual del DANE."
-     }
-    ],
-    "unknowns": [
-     "¿Es un movimiento aislado o el inicio de más alzas de tasas?",
-     "¿Cuánto durarán las entradas de dólares por el endeudamiento del Gobierno?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-31T11:32:43.353154+00:00",
+ "updatedAt": "2026-12-31T17:48:09.144288+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",

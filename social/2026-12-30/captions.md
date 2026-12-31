@@ -86,3 +86,31 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-30-nea
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow-es.png
+
+El dólar en Colombia cerró 2026 en $3.466,66, con una caída de 7,73 % en el año
+
+El dólar en Colombia cerró 2026 en $3.466,66, un 7,73 % menos que los $3.757,08 con que terminó 2025.
+
+Qué significa para ti:
+↓ El dólar en pesos (depende de tu caso)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow-en.png
+
+Colombian dollar ends 2026 at 3,466.66 pesos, down 7.73% for the year
+
+The dollar in Colombia closed 2026 at 3,466.66 pesos, down 7.73% from 3,757.08 pesos at the end of 2025.
+
+What it means for you:
+↓ The dollar in pesos (depends on your case)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow/?de=ig
+
+Not investment advice. #markets #investing #economy
+

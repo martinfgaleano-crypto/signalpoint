@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-31T11:30:20.291961+00:00",
+ "generatedAt": "2026-12-31T17:46:11.331502+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
   "Federal Reserve": "2 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
   "US Energy Information Administration": "2 (first date: Wed, 30 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-31 02:26:00)",
-  "Portafolio": "10 (first date: 2026-12-30T21:02:23-05:00)",
-  "La República": "60 (first date: Thu, 31 Dec 2026 05:03:23 +0000)",
-  "Bloomberg Línea": "24 (first date: Thu, 31 Dec 2026 11:00:00 +0000)",
-  "Bloomberg Línea (economía)": "8 (first date: Thu, 31 Dec 2026 10:00:00 +0000)",
-  "Semana (economía)": "22 (first date: Thu, 31 Dec 2026 11:16:14 +0000)",
-  "El Colombiano (negocios)": "34 (first date: Wed, 30 Dec 2026 22:39:46 GMT)",
+  "Valora Analitik": "50 (first date: 2026-12-31 17:00:00)",
+  "Portafolio": "10 (first date: 2026-12-31T12:11:20-05:00)",
+  "La República": "60 (first date: Thu, 31 Dec 2026 17:42:48 +0000)",
+  "Bloomberg Línea": "25 (first date: Thu, 31 Dec 2026 17:00:00 +0000)",
+  "Bloomberg Línea (economía)": "7 (first date: Thu, 31 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "22 (first date: Thu, 31 Dec 2026 17:37:17 +0000)",
+  "El Colombiano (negocios)": "27 (first date: Thu, 31 Dec 2026 16:57:59 GMT)",
   "Federal Reserve (monetary policy)": "1 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
-  "US Census Bureau (economic indicators)": "3 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "1 (first date: Thu, 31 Dec 2026 02:42:53 GMT)",
-  "CNBC Finance": "6 (first date: Wed, 30 Dec 2026 23:13:14 GMT)",
-  "NPR Business": "4 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
+  "CNBC Finance": "4 (first date: Wed, 30 Dec 2026 23:13:14 GMT)",
+  "NPR Business": "5 (first date: Thu, 31 Dec 2026 12:31:03 -0500)",
   "NPR Economy": "1 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
   "PBS NewsHour (economy)": "0 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
-  "CBS MoneyWatch": "18 (first date: Thu, 31 Dec 2026 05:00:05 -0500)",
-  "The Guardian (US business)": "7 (first date: Wed, 30 Dec 2026 17:57:32 GMT)"
+  "CBS MoneyWatch": "19 (first date: Thu, 31 Dec 2026 11:37:36 -0500)",
+  "The Guardian (US business)": "11 (first date: Thu, 31 Dec 2026 11:00:48 GMT)"
  },
  "briefs": [
   {
@@ -498,6 +498,391 @@
      "¿Se usaría un mecanismo con el sector privado para enviar el combustible?"
     ]
    }
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+   "title": "Colombian dollar ends 2026 at 3,466.66 pesos, down 7.73% for the year",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/finanzas/dolar-cierra-2026-con-caida-de-7-73-tras-un-ano-marcados-por-la-geopolitica-y-la-fed-4557167"
+   },
+   "summary": "The dollar in Colombia closed 2026 at 3,466.66 pesos, down 7.73% from 3,757.08 pesos at the end of 2025. The close was set on December 30, according to Mauricio Acevedo of Corficolombiana, because December 31 was not a banking day. During the year the dollar fell to 3,062.96 pesos on August 21, then rebounded to 3,630.89 pesos on November 27. La República says high interest rates in Colombia, high oil prices and steady remittances helped the peso.",
+   "actors": [
+    {
+     "name": "Colombian importers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the peso cost of goods and inputs bought abroad."
+    },
+    {
+     "name": "Colombian exporters",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they earn abroad converts into fewer pesos than a year ago."
+    },
+    {
+     "name": "Foreign investors in Colombian debt",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The source says Colombia's high interest rates drew foreign money seeking higher returns."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where will the official exchange rate (TRM) stand when trading resumes on January 4?",
+     "due": "2027-01-04",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published for that day."
+    },
+    {
+     "text": "What will the Fed signal on U.S. interest rates in early 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review Fed statements and the dollar's reaction."
+    }
+   ],
+   "unknowns": [
+    "Will the peso keep its gains in 2027?",
+    "How long will Colombian interest rates stay high enough to attract foreign money?",
+    "What will oil prices do next year?"
+   ],
+   "tags": [
+    "dollar",
+    "peso",
+    "TRM",
+    "Fed",
+    "2026",
+    "oil"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": -1,
+      "good": 0,
+      "why_en": "The dollar fell in 2026, which tends to help whoever pays in dollars and hurt whoever receives them.",
+      "why_es": "El dólar bajó en 2026, lo que suele favorecer a quien paga en dólares y perjudicar a quien los recibe."
+     },
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A cheaper dollar tends to lower the peso cost of imports.",
+      "why_es": "Un dólar más barato suele reducir el costo en pesos de lo importado."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar en Colombia cerró 2026 en $3.466,66, con una caída de 7,73 % en el año",
+    "summary": "El dólar en Colombia cerró 2026 en $3.466,66, un 7,73 % menos que los $3.757,08 con que terminó 2025. Según Mauricio Acevedo, de Corficolombiana, el cierre se fijó el 30 de diciembre porque el 31 no fue día bancario. En el año llegó a $3.062,96 el 21 de agosto y luego subió hasta $3.630,89 el 27 de noviembre. La República indica que las tasas altas en Colombia, el petróleo caro y las remesas constantes ayudaron al peso.",
+    "actors": [
+     {
+      "name": "Importadores colombianos",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo que compran en el exterior."
+     },
+     {
+      "name": "Exportadores colombianos",
+      "reason": "Cada dólar que ganan afuera se convierte en menos pesos que hace un año."
+     },
+     {
+      "name": "Inversionistas extranjeros en deuda colombiana",
+      "reason": "La fuente dice que las tasas altas del país atrajeron capital en busca de mayor rentabilidad."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿En cuánto estará la TRM cuando se retome la operación el 4 de enero?",
+      "note": "Revisar la TRM publicada para ese día."
+     },
+     {
+      "text": "¿Qué señalará la Fed sobre las tasas de interés en Estados Unidos a comienzos de 2027?",
+      "note": "Revisar comunicados de la Fed y la reacción del dólar."
+     }
+    ],
+    "unknowns": [
+     "¿Mantendrá el peso sus ganancias en 2027?",
+     "¿Cuánto tiempo seguirán las tasas en Colombia lo bastante altas para atraer capital extranjero?",
+     "¿Qué hará el precio del petróleo el próximo año?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+   "title": "Colombia's minimum wage rises 10.1% in January 2027, and some prices and taxes will go up",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "Portafolio",
+    "url": "https://www.portafolio.co/economia/estos-son-los-gastos-que-subiran-en-colombia-desde-enero-de-2027-por-el-salario-minimo-y-la-reforma-509373"
+   },
+   "summary": "The minimum wage will rise 10.1%, from 1.75 million pesos to 1.92 million pesos a month. Portafolio reports this could push up the cost of domestic help, building fees, private health care and transport, because employers pay more in benefits and social security. Separately, the Economic Rescue Law raises the consumption tax on some vehicles from 8% to 10% and from 16% to 18%, and adds a tax on sugary drinks from January 2027. According to Anif figures, after the 2026 raise, domestic services inflation went from 8.2% to 15.2% and overall services inflation from 5.7% to 7.3%.",
+   "actors": [
+    {
+     "name": "Workers paid the minimum wage",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Their monthly pay rises from 1.75 million pesos to 1.92 million pesos."
+    },
+    {
+     "name": "Employers and building administrations",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher wages, benefits and social security contributions raise their costs, and part may be passed on to fees."
+    },
+    {
+     "name": "Vehicle and sugary drink buyers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "The Economic Rescue Law raises the consumption tax on some vehicles and adds a tax on sugary drinks."
+    },
+    {
+     "name": "Independent workers who pay social security on a minimum wage",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their contributions rise to 559,521 pesos a month, about 6.7 million pesos a year, from about 6.1 million pesos in 2026."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How fast prices of services rise in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the monthly DANE inflation report for services."
+    },
+    {
+     "text": "Whether transport fares and building fees go up in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check announcements from transport operators and building administrations."
+    },
+    {
+     "text": "Start of the beer tax component",
+     "due": "2027-05-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check that the law takes effect on that date."
+    }
+   ],
+   "unknowns": [
+    "How much of the higher labor costs will be passed on to prices?",
+    "How large will the price rises be for each service?",
+    "How will the new taxes change vehicle and drink sales?"
+   ],
+   "tags": [
+    "minimum wage",
+    "inflation",
+    "Colombia",
+    "taxes",
+    "Economic Rescue Law",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage tends to raise pay for people who earn it.",
+      "why_es": "Un salario mínimo más alto suele subir el pago de quienes lo ganan."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on to the prices of services.",
+      "why_es": "Los mayores costos laborales suelen trasladarse a los precios de los servicios."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "New taxes on sugary drinks and some vehicles tend to make them cost more.",
+      "why_es": "Los nuevos impuestos a bebidas azucaradas y algunos vehículos suelen encarecerlos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El salario mínimo en Colombia sube 10,1 % en enero de 2027 y algunos precios e impuestos también",
+    "summary": "El salario mínimo subirá 10,1 %, de 1,75 millones a 1,92 millones de pesos al mes. Según Portafolio, esto podría encarecer el servicio doméstico, la administración de edificios, la salud privada y el transporte, porque los empleadores pagan más en prestaciones y seguridad social. Además, la Ley de Rescate Económico sube el impuesto al consumo de algunos vehículos de 8 % a 10 % y de 16 % a 18 %, y crea un impuesto a bebidas azucaradas desde enero de 2027. Según cifras de Anif, tras el aumento de 2026 la inflación de servicios domésticos pasó de 8,2 % a 15,2 % y la de servicios en general de 5,7 % a 7,3 %.",
+    "actors": [
+     {
+      "name": "Trabajadores que ganan el salario mínimo",
+      "reason": "Su pago mensual sube de 1,75 millones a 1,92 millones de pesos."
+     },
+     {
+      "name": "Empleadores y administraciones de edificios",
+      "reason": "Mayores salarios, prestaciones y aportes a seguridad social suben sus costos, y parte podría pasar a las tarifas."
+     },
+     {
+      "name": "Compradores de vehículos y bebidas azucaradas",
+      "reason": "La Ley de Rescate Económico sube el impuesto al consumo de algunos vehículos y crea uno para bebidas azucaradas."
+     },
+     {
+      "name": "Independientes que cotizan sobre un salario mínimo",
+      "reason": "Sus aportes suben a 559.521 pesos al mes, cerca de 6,7 millones al año, frente a unos 6,1 millones en 2026."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Qué tan rápido suben los precios de los servicios a comienzos de 2027",
+      "note": "Revisar el informe mensual de inflación del DANE para servicios."
+     },
+     {
+      "text": "Si suben las tarifas de transporte y las cuotas de administración en 2027",
+      "note": "Revisar anuncios de operadores de transporte y administraciones de edificios."
+     },
+     {
+      "text": "Inicio del componente del impuesto a la cerveza",
+      "note": "Verificar que la norma empiece en esa fecha."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto de los mayores costos laborales se trasladará a los precios?",
+     "¿De cuánto serán las alzas en cada servicio?",
+     "¿Cómo cambiarán las ventas de vehículos y bebidas con los nuevos impuestos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+   "title": "Colombian peso gained 7.88% against the dollar in 2026, the only major Latin American currency to rise",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/peso-colombiano-desafio-al-dolar-lidero-las-ganancias-en-diciembre-y-fue-la-unica-moneda-regional-que-se-aprecio-en-2026/"
+   },
+   "summary": "The official exchange rate (TRM) ended 2026 at 3,466.66 pesos per dollar, down from 3,757 pesos at the end of 2025. That is a 7.88% gain for the peso over the year, while the dollar rose against the Chilean, Argentine, Brazilian and Peruvian currencies. According to Banco de Bogotá, the peso was helped by the Banco de la República raising its rate by 25 basis points (a quarter of a percentage point) to 12.50% and by the approval of the fiscal reform. In December the peso gained 0.35%, even as the Fed raised its rate to a range of 4.00% to 4.25%.",
+   "actors": [
+    {
+     "name": "Colombian importers and households paying in dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "A cheaper dollar lowers the peso cost of imported goods and dollar debts."
+    },
+    {
+     "name": "Exporters and families receiving remittances",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each dollar they receive buys fewer pesos than a year ago."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Its rate of 12.50% supported the peso, but inflation at 6.6% in November led it to raise the rate."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Where the official exchange rate (TRM) trades in early 2027 compared with 3,466.66 pesos",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the TRM published daily by the Superintendencia Financiera."
+    },
+    {
+     "text": "What the Banco de la República decides at its next meeting on its 12.50% rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the bank's official statement after the meeting."
+    },
+    {
+     "text": "What the Fed does next after the rate rise to 4.00% to 4.25%",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's next announcement."
+    }
+   ],
+   "unknowns": [
+    "Will high local rates keep supporting the peso in 2027?",
+    "How much will further Fed rises weigh on emerging currencies?",
+    "Will the fiscal reform deliver the expected adjustment?"
+   ],
+   "tags": [
+    "peso",
+    "dollar",
+    "TRM",
+    "BanRep",
+    "Fed",
+    "Latin America"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de créditos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the central bank raises its rate, loans tend to get more expensive.",
+      "why_es": "Cuando el banco central sube su tasa, los créditos suelen encarecerse."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher central-bank rate tends to lift what savings certificates pay.",
+      "why_es": "Una tasa más alta del banco central suele subir lo que pagan los CDT."
+     }
+    ]
+   },
+   "es": {
+    "title": "El peso colombiano se apreció 7,88 % frente al dólar en 2026, la única moneda grande de la región que subió",
+    "summary": "La TRM cerró 2026 en $3.466,66 por dólar, frente a $3.757 a finales de 2025. Eso es una ganancia de 7,88 % para el peso en el año, mientras el dólar subió frente a las monedas de Chile, Argentina, Brasil y Perú. Según el Banco de Bogotá, ayudaron la alza de 25 puntos básicos (un cuarto de punto porcentual) del Banco de la República, que dejó su tasa en 12,50 %, y la aprobación de la reforma fiscal. En diciembre el peso ganó 0,35 %, aunque la Fed subió su tasa al rango de 4,00 % a 4,25 %.",
+    "actors": [
+     {
+      "name": "Importadores y hogares colombianos que pagan en dólares",
+      "reason": "Un dólar más barato reduce el costo en pesos de lo importado y de las deudas en dólares."
+     },
+     {
+      "name": "Exportadores y familias que reciben remesas",
+      "reason": "Cada dólar que reciben compra menos pesos que hace un año."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Su tasa de 12,50 % apoyó al peso, pero la inflación de 6,6 % en noviembre lo llevó a subirla."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Dónde se negocia la TRM a comienzos de 2027 frente a $3.466,66",
+      "note": "Revisar la TRM diaria de la Superintendencia Financiera."
+     },
+     {
+      "text": "Qué decidirá el Banco de la República sobre su tasa de 12,50 % en la próxima reunión",
+      "note": "Revisar el comunicado oficial del banco tras la reunión."
+     },
+     {
+      "text": "Qué hará la Fed tras subir su tasa a 4,00 % a 4,25 %",
+      "note": "Revisar el próximo anuncio de la Fed."
+     }
+    ],
+    "unknowns": [
+     "¿Las tasas altas en Colombia seguirán apoyando al peso en 2027?",
+     "¿Cuánto pesarán nuevas alzas de la Fed sobre las monedas emergentes?",
+     "¿La reforma fiscal logrará el ajuste esperado?"
+    ]
+   }
   }
  ],
  "rejected": [
@@ -507,26 +892,33 @@
    "errors": [
     "unexpected field: meaning_es_note"
    ]
+  },
+  {
+   "title": "Desempleo en Colombia repuntó a 8,2%: se perdieron 260.000 empleos",
+   "url": "https://www.elcolombiano.com/negocios/desempleo-colombia-noviembre-2026-dane-tasa-desocupacion-IK45380293",
+   "errors": [
+    "event is outside freshness window"
+   ]
   }
  ],
  "candidates": {
-  "from_feeds": 256,
+  "from_feeds": 250,
   "after_filter": 69,
   "sample": [
-   "El dólar cierra su mejor año desde 2015: ¿qué monedas de América Latina lograron vencerlo ",
-   "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "¿Le toca trabajar el 1 de enero? Esto deben pagarle con el nuevo salario mínimo de 2027",
-   "Colombia llega a 2027 con una economía desacelerada y nuevas presiones que amenazan el bol",
-   "Claudia Sheinbaum busca enviar petróleo a Cuba pese al riesgo de sanciones EE.UU.",
+   "Dólar cierra 2026 con caída de 7,73% tras un año marcados por la geopolítica y la FED",
+   "Desempleo en Colombia repuntó a 8,2%: se perdieron 260.000 empleos",
+   "Estos son los gastos que subirán en Colombia desde enero de 2027 por el salario mínimo y l",
+   "Peso colombiano desafió al dólar: lideró las ganancias en diciembre y fue la única moneda ",
+   "Trump signs bill banning Chinese car sales in US until at least 2042",
    "Producer Price Index: November 2026 (BLS data)",
-   "Así queda el tope de retiros en cuentas sin pagar 4x1000 con la UVT de 2027",
-   "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+   "Wall Street cae en la última sesión de 2026 tras la disparada del cobre y el petróleo",
+   "2026 was the year that AI became impossible to ignore"
   ],
   "dropped": {
-   "seen": 20,
-   "skip": 5,
-   "no_topic": 148,
-   "duplicate": 0
+   "seen": 22,
+   "skip": 4,
+   "no_topic": 141,
+   "duplicate": 5
   },
   "raw_sample": [
    [
@@ -562,13 +954,43 @@
   ]
  },
  "this_run": [
-  "Bloomberg Línea | El dólar cierra su mejor año desde 2015: ¿qué monedas de América Latina lograron vencerlo ",
-  "The Guardian (US business) | Fed officials see further rate hikes amid US inflation concern, minutes show",
-  "El Colombiano (negocios) | ¿Le toca trabajar el 1 de enero? Esto deben pagarle con el nuevo salario mínimo de 2027",
-  "Semana (economía) | Colombia llega a 2027 con una economía desacelerada y nuevas presiones que amenazan el bol",
-  "La República | Claudia Sheinbaum busca enviar petróleo a Cuba pese al riesgo de sanciones EE.UU."
+  "La República | Dólar cierra 2026 con caída de 7,73% tras un año marcados por la geopolítica y la FED",
+  "El Colombiano (negocios) | Desempleo en Colombia repuntó a 8,2%: se perdieron 260.000 empleos",
+  "Portafolio | Estos son los gastos que subirán en Colombia desde enero de 2027 por el salario mínimo y l",
+  "Valora Analitik | Peso colombiano desafió al dólar: lideró las ganancias en diciembre y fue la única moneda "
  ],
- "duplicates_skipped": [],
+ "duplicates_skipped": [
+  {
+   "title": "Desempleo se ubicó en 8,2% para noviembre, aumentó 1,1 puntos en la comparación anual",
+   "url": "https://www.larepublica.co/economia/desempleo-se-ubico-en-8-2-para-noviembre-aumento-1-1-puntos-anuales-4557185",
+   "duplicate_of": "Desempleo en Colombia repuntó a 8,2%: se perdieron 260.000 empleos",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Desempleo en Colombia: en noviembre la tasa de desocupación aumentó a 8,2% frente al mismo mes del 2025",
+   "url": "https://www.portafolio.co/economia/desempleo-en-colombia-en-noviembre-la-tasa-de-desocupacion-aumento-a-8-2-frente-al-mismo-mes-del-509369",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/desempleo-colombia-noviembre-2026-dane-tasa-desocupacion-IK45380293",
+   "why": "same distinctive figure (8.2)"
+  },
+  {
+   "title": "El desempleo en Colombia subió al 8,2 % en noviembre: la tasa de ocupación registró caídas",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/el-desempleo-en-colombia-subio-al-82-en-noviembre-la-tasa-de-ocupacion-registro-caidas/202638/",
+   "duplicate_of": "Desempleo en Colombia repuntó a 8,2%: se perdieron 260.000 empleos",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Atención | Desempleo en Colombia subió al 8,2 % en noviembre de 2026 y se ubicó en niveles de 2024",
+   "url": "https://www.valoraanalitik.com/atencion-desempleo-en-colombia-subio-al-82-en-noviembre-de-2026-y-se-ubico-en-niveles-de-2024/",
+   "duplicate_of": "Desempleo en Colombia repuntó a 8,2%: se perdieron 260.000 empleos",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "duplicate_of": "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+   "why": "same indicator and period (fomc-minutes m12)"
+  }
+ ],
  "audit": [
   {
    "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
@@ -690,26 +1112,119 @@
    },
    "decision": "hold",
    "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+   "title": "Colombian dollar ends 2026 at 3,466.66 pesos, down 7.73% for the year",
+   "url": "https://www.larepublica.co/finanzas/dolar-cierra-2026-con-caida-de-7-73-tras-un-ano-marcados-por-la-geopolitica-y-la-fed-4557167",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English title says 'Colombian dollar', which is awkward; 'The dollar in Colombia', as in the summary, would be clearer.",
+     "The actor 'Foreign investors in Colombian debt' is narrower than the source, which speaks of carry trade and foreign capital inflows in general and never mentions debt. 'Foreign investors (carry trade)' would match the source more closely.",
+     "The Spanish watch item uses 'TRM' without explaining it, while the English version says 'official exchange rate (TRM)'. Consider adding '(tasa de cambio oficial)'.",
+     "The importer and exporter impacts rest on standard exchange-rate logic and the source's figures. The source itself only says the year 'puso a prueba tanto a exportadores como a importadores', without naming who gained or lost."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-31T17:48:08.812139+00:00"
+  },
+  {
+   "title": "Desempleo en Colombia repuntó a 8,2%: se perdieron 260.000 empleos",
+   "url": "https://www.elcolombiano.com/negocios/desempleo-colombia-noviembre-2026-dane-tasa-desocupacion-IK45380293",
+   "gate": "fail",
+   "errors": [
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+   "title": "Colombia's minimum wage rises 10.1% in January 2027, and some prices and taxes will go up",
+   "url": "https://www.portafolio.co/economia/estos-son-los-gastos-que-subiran-en-colombia-desde-enero-de-2027-por-el-salario-minimo-y-la-reforma-509373",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The 'Jobs and raises' / 'Empleo y salarios' move combines employment with pay. Its 'why' only covers pay. Standard economics says a higher minimum wage does not necessarily raise employment and can reduce it, so a label such as 'Wages' / 'Salarios' would be more precise.",
+     "'Prices at the store' / 'Precios en la tienda' is an odd label for vehicles, which are not bought at a store.",
+     "The vehicle tax change also covers motorcycles over 200cc, yachts and private aircraft, and removes tax benefits for light electric and hybrid vehicles. The draft says only 'some vehicles'.",
+     "The sugary drink tax is $0 in 2027 for drinks with less than 5 g of added sugar per 100 ml. It applies only above that threshold ($43 or $72), which the summary could note.",
+     "Anif is not explained (an economic think tank). This is not confusing enough to fail the draft."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-31T17:48:08.821044+00:00"
+  },
+  {
+   "id": "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+   "title": "Colombian peso gained 7.88% against the dollar in 2026, the only major Latin American currency to rise",
+   "url": "https://www.valoraanalitik.com/peso-colombiano-desafio-al-dolar-lidero-las-ganancias-en-diciembre-y-fue-la-unica-moneda-regional-que-se-aprecio-en-2026/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The Spanish summary uses 'TRM' without a short explanation. The English version explains it as the official exchange rate. TRM is widely known in Colombia, but a brief gloss would help consistency.",
+     "'Fed' is not spelled out (US Federal Reserve) in either version.",
+     "Spanish grammar: 'la alza' should be 'el alza'.",
+     "The 'mixed' impact for Banco de la República is a loose fit. The source describes the bank as the actor that raised its rate, not as something affected by the peso move. The reason given is still supported by the source.",
+     "The category could arguably be 'Currencies/Markets' rather than 'Macro data'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": true,
+     "relevance": 5,
+     "issues": [],
+     "minor": [
+      "The 7.88% figure comes from the source. However, the change from 3,757 to 3,466.66 is a 7.73% fall in the dollar, or about an 8.4% rise in the peso's value. Consider noting that 7.88% is the source's figure.",
+      "The Banco de la República actor reason simplifies the source. The board justified the rise by expected inflation deterioration in 2027 (inflation was 6.6% in November), driven by earlier depreciation, El Niño and the minimum-wage increase. Labeling the bank's own 'impact' as 'mixed' is also an awkward fit for an actor entry.",
+      "The impacts on importers, households, exporters and remittance recipients are not stated in the source. They are standard consequences of a stronger peso.",
+      "Spanish grammar: 'la alza' should be 'el alza'.",
+      "The Spanish summary uses 'TRM' without the explanation given in the English version ('official exchange rate'). The term is widely known in Colombia."
+     ]
+    },
+    "numbers_missing": [
+     "0,25",
+     "0.25"
+    ]
+   },
+   "meaning_dropped": [
+    "The dollar in pesos"
+   ],
+   "publishedAt": "2026-12-31T17:48:08.832440+00:00"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
-  "expired": [
-   {
-    "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
-    "date": "2026-12-31",
-    "kind": "quote",
-    "reason": "Market price of a single day; it no longer describes the current price.",
-    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
-   }
-  ],
+  "expired": [],
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2026-12-31T11:32:43.141073+00:00",
+  "checkedAt": "2026-12-31T17:48:08.832472+00:00",
   "stories": 40,
   "with_analysis": 0,
   "missing": [
+   "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+   "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+   "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
    "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
    "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
    "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
@@ -746,10 +1261,7 @@
    "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
    "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
    "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
-   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
-   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
-   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
-   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50"
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit"
   ],
   "removed": [],
   "supabase_checked": false
@@ -757,8 +1269,8 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 6,
-   "review": 5
+   "draft": 5,
+   "review": 4
   },
   "limits": {
    "draft": 30,
@@ -769,20 +1281,20 @@
   "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 38019,
-    "out": 11367
+    "in": 30862,
+    "out": 9587
    },
    "review": {
-    "in": 28164,
-    "out": 6392
+    "in": 21705,
+    "out": 5126
    }
   },
   "money": {
-   "run_usd": 0.4302,
-   "today_usd": 0.4302,
+   "run_usd": 0.3469,
+   "today_usd": 0.7771,
    "allow_today_usd": 6.1398,
-   "run_limit_usd": 3.0699,
-   "month_usd": 14.2904,
+   "run_limit_usd": 6.1398,
+   "month_usd": 14.6373,
    "month_cap_usd": 20.0
   },
   "hit": []
