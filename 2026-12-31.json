@@ -1,0 +1,790 @@
+{
+ "generatedAt": "2026-12-31T11:30:20.291961+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "3 via api.bls.gov (The Employment Situation: November 2026 (BLS data), Consumer Price Index: November 2026 (BLS data), Producer Price Index: November 2026 (BLS data))",
+  "Federal Reserve": "2 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Wed, 30 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-31 02:26:00)",
+  "Portafolio": "10 (first date: 2026-12-30T21:02:23-05:00)",
+  "La República": "60 (first date: Thu, 31 Dec 2026 05:03:23 +0000)",
+  "Bloomberg Línea": "24 (first date: Thu, 31 Dec 2026 11:00:00 +0000)",
+  "Bloomberg Línea (economía)": "8 (first date: Thu, 31 Dec 2026 10:00:00 +0000)",
+  "Semana (economía)": "22 (first date: Thu, 31 Dec 2026 11:16:14 +0000)",
+  "El Colombiano (negocios)": "34 (first date: Wed, 30 Dec 2026 22:39:46 GMT)",
+  "Federal Reserve (monetary policy)": "1 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "3 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "1 (first date: Thu, 31 Dec 2026 02:42:53 GMT)",
+  "CNBC Finance": "6 (first date: Wed, 30 Dec 2026 23:13:14 GMT)",
+  "NPR Business": "4 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
+  "NPR Economy": "1 (first date: Wed, 30 Dec 2026 05:00:00 -0500)",
+  "PBS NewsHour (economy)": "0 (first date: Sat, 26 Dec 2026 13:22:32 -0500)",
+  "CBS MoneyWatch": "18 (first date: Thu, 31 Dec 2026 05:00:05 -0500)",
+  "The Guardian (US business)": "7 (first date: Wed, 30 Dec 2026 17:57:32 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
+   "title": "The dollar had its best year since 2015, but the Colombian peso gained 8.89% against it",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/el-dolar-cierra-su-mejor-ano-desde-2015-que-monedas-de-america-latina-lograron-vencerlo-en-2026/"
+   },
+   "summary": "The dollar index, which measures the dollar against six major currencies, was up 8.87% for the year, its biggest gain since 2015. Of the 12 Latin American currencies Bloomberg tracks, four gained on the dollar and eight lost, with one day of the year left. The Costa Rican colón rose 10.94% and the Colombian peso 8.89%. Analyst Laura Clavijo said the Banco de la República's rate increases made peso assets more attractive, and that oil prices, remittances and foreign debt sales also helped.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "USDCOP",
+     "impact": "favorable",
+     "reason": "Expected fiscal adjustment after the elections, a lower sovereign risk premium, higher local rates and oil prices supported the peso, according to the source."
+    },
+    {
+     "name": "Chilean peso",
+     "ticker": "USDCLP",
+     "impact": "adverse",
+     "reason": "It lost 11.92% against the dollar as higher oil raised Chile's import bill and copper output fell."
+    },
+    {
+     "name": "Brazilian real",
+     "ticker": "USDBRL",
+     "impact": "adverse",
+     "reason": "It was down 4.22% in late December after investors were disappointed by the election result and fiscal measures."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How the Colombian peso trades against the dollar in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily exchange rate reported by Bloomberg or the Banco de la República."
+    },
+    {
+     "text": "What the Fed decides on interest rates at its next meetings",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Federal Reserve statements after each meeting."
+    },
+    {
+     "text": "Where oil prices go in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare Brent and WTI quotes with 2026 levels."
+    }
+   ],
+   "unknowns": [
+    "Will the peso keep its gains once the Banco de la República stops raising rates?",
+    "How much did the final day of 2026 change the yearly figures?",
+    "Will oil prices stay high enough to support the peso?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombian peso",
+    "Latin America",
+    "Fed",
+    "oil",
+    "currencies"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A stronger peso tends to make imported goods cheaper.",
+      "why_es": "Un peso más fuerte suele abaratar los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar tuvo su mejor año desde 2015, pero el peso colombiano ganó 8,89 % frente a él",
+    "summary": "El índice dólar, que mide la divisa frente a seis monedas principales, subía 8,87 % en el año, su mayor alza desde 2015. De las 12 monedas latinoamericanas que sigue Bloomberg, cuatro ganaron frente al dólar y ocho perdieron, a falta de un día del año. El colón costarricense subió 10,94 % y el peso colombiano 8,89 %. Laura Clavijo dijo que las alzas de tasas del Banco de la República hicieron más atractivos los activos en pesos, y que el petróleo, las remesas y la venta de deuda en el exterior también ayudaron.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Según la fuente, lo apoyaron el ajuste fiscal esperado tras las elecciones, la menor prima de riesgo, las tasas locales altas y el petróleo."
+     },
+     {
+      "name": "Peso chileno",
+      "reason": "Perdió 11,92 % frente al dólar porque el petróleo caro encareció las importaciones y bajó la producción de cobre."
+     },
+     {
+      "name": "Real brasileño",
+      "reason": "Cayó 4,22 % a finales de diciembre tras la decepción de los inversionistas con el resultado electoral y las medidas fiscales."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo se mueve el peso colombiano frente al dólar a comienzos de 2027",
+      "note": "Revisar la tasa de cambio diaria de Bloomberg o del Banco de la República."
+     },
+     {
+      "text": "Qué decide la Fed sobre las tasas de interés en sus próximas reuniones",
+      "note": "Revisar los comunicados de la Reserva Federal tras cada reunión."
+     },
+     {
+      "text": "Hacia dónde van los precios del petróleo en 2027",
+      "note": "Comparar las cotizaciones del Brent y el WTI con los niveles de 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Conservará el peso sus ganancias cuando el Banco de la República deje de subir tasas?",
+     "¿Cuánto cambió el último día de 2026 las cifras del año?",
+     "¿Se mantendrá el petróleo lo bastante alto para apoyar al peso?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+   "title": "Nearly all Fed officials expect more rate increases in 2027, minutes of December meeting show",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+   },
+   "summary": "According to the minutes of the Fed's 8-9 December meeting, almost all participants said further rate increases would likely be appropriate. The Fed had raised its main rate by a quarter point to a range of 4% to 4.25%, and the vote was unanimous. A couple of participants were ready for larger increases if inflation does not clearly move toward 2%. Core inflation, which leaves out food and energy, was 3.4% a year in November.",
+   "actors": [
+    {
+     "name": "Borrowers with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "More Fed rate increases tend to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher interest rates tend to raise what savings accounts and CDs pay."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "SPY",
+     "impact": "adverse",
+     "reason": "The S&P 500 was down almost 1% after the minutes came out, as investors expect higher rates."
+    },
+    {
+     "name": "Fed",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It sees inflation as the bigger risk, while jobs data are weak: firms cut 6,000 jobs in November."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its 26-27 January meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed statement on the rate decision."
+    },
+    {
+     "text": "Will inflation move toward the Fed's 2% target?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly report on the Fed's preferred price index."
+    },
+    {
+     "text": "How will the job market develop after the 6,000 jobs lost in November?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly US jobs report."
+    }
+   ],
+   "unknowns": [
+    "How many increases the Fed will make in total and how large each will be.",
+    "Whether weak job growth will change the officials' view.",
+    "Whether inflation really comes from strong demand and AI investment."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "minutes",
+    "S&P 500"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lead banks to pay more on CDs and savings.",
+      "why_es": "Con tasas más altas de la Fed, los bancos suelen pagar más por CDT y ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, lo que suele frenar el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Casi todos los miembros de la Fed ven más alzas de tasas en 2027, según las actas de diciembre",
+    "summary": "Según las actas de la reunión de la Fed del 8 y 9 de diciembre, casi todos los participantes dijeron que más aumentos de tasas serían probablemente adecuados. La Fed había subido su tasa principal un cuarto de punto, a un rango de 4 % a 4,25 %, con voto unánime. Un par de participantes estaban dispuestos a subidas mayores si la inflación no se acerca claramente a 2 %. La inflación básica, que excluye alimentos y energía, fue de 3,4 % anual en noviembre.",
+    "actors": [
+     {
+      "name": "Deudores con créditos de tasa variable",
+      "reason": "Más alzas de la Fed suelen encarecer los préstamos y las tarjetas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas más altas suelen aumentar lo que pagan las cuentas de ahorro y los CDT."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "El S&P 500 cayó casi 1 % tras las actas, pues los inversionistas esperan tasas más altas."
+     },
+     {
+      "name": "Fed",
+      "reason": "Ve la inflación como el mayor riesgo, aunque el empleo está débil: las empresas recortaron 6.000 puestos en noviembre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su reunión del 26 y 27 de enero?",
+      "note": "Revisar el comunicado de la Fed sobre la decisión de tasas."
+     },
+     {
+      "text": "¿Se acercará la inflación a la meta de 2 % de la Fed?",
+      "note": "Revisar el próximo informe mensual del índice de precios que prefiere la Fed."
+     },
+     {
+      "text": "¿Cómo evolucionará el empleo tras los 6.000 puestos perdidos en noviembre?",
+      "note": "Revisar el próximo informe mensual de empleo de EE. UU."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas hará la Fed en total y de qué tamaño.",
+     "Si el empleo débil cambiará la visión de los funcionarios.",
+     "Si la inflación realmente viene de la demanda fuerte y la inversión en inteligencia artificial."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
+   "title": "Working on Jan. 1, 2027 in Colombia pays a 90% surcharge on the new minimum wage of 1,927,746 pesos",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/cuanto-pagan-trabajar-festivo-enero-2027-colombia-MB45330862"
+   },
+   "summary": "According to El Colombiano, the minimum wage for 2027 will be 1,927,746 pesos a month, plus a transport allowance of 294,254 pesos. Whoever works the New Year holiday gets a 90% surcharge on the ordinary hour, about 17,442 pesos per hour. Under Law 2466 of 2025, the surcharge for Sundays and holidays rises to 100% from July 1, 2027, which would make the holiday hour about 18,359 pesos. For a worker on a monthly salary, the extra pay for an eight-hour holiday shift is about 66,094 pesos.",
+   "actors": [
+    {
+     "name": "Minimum-wage workers on holiday shifts",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They get a 90% surcharge now and 100% from July 1, 2027, on top of a higher base wage."
+    },
+    {
+     "name": "Employers with holiday and Sunday shifts",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each holiday hour costs more as the minimum wage and the surcharge both rise."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Payroll applies the 100% holiday surcharge from July 1, 2027",
+     "due": "2027-07-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Law 2466 of 2025 and payroll guidance from the Labor Ministry."
+    },
+    {
+     "text": "Employers adjust payroll for the new minimum wage on the Jan. 1 holiday",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check payroll settlements and press reports in January."
+    }
+   ],
+   "unknowns": [
+    "How many workers will actually be paid the surcharge on Jan. 1?",
+    "Will any regulation change the calculation before July?",
+    "How much will labor costs rise for companies with shift work?"
+   ],
+   "tags": [
+    "minimum wage",
+    "holiday pay",
+    "labor reform",
+    "Colombia",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage and surcharge tends to raise pay for people who work holidays.",
+      "why_es": "Un salario mínimo y un recargo más altos suelen subir el pago de quienes trabajan en festivos."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on by some businesses into prices.",
+      "why_es": "Unos costos laborales más altos suelen trasladarse en parte a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Trabajar el 1 de enero de 2027 en Colombia se paga con 90 % de recargo sobre el nuevo mínimo de $1.927.746",
+    "summary": "Según El Colombiano, el salario mínimo de 2027 será de $1.927.746 al mes, más un auxilio de transporte de $294.254. Quien trabaje el festivo de Año Nuevo recibe un recargo del 90 % sobre la hora ordinaria, unos $17.442 por hora. Por la Ley 2466 de 2025, el recargo dominical y festivo sube al 100 % desde el 1 de julio de 2027, y la hora festiva llegaría a unos $18.359. Para quien tiene salario mensual, el recargo adicional por un turno de ocho horas es de unos $66.094.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo en turnos festivos",
+      "reason": "Reciben un recargo del 90 % ahora y del 100 % desde el 1 de julio de 2027, sobre una base salarial más alta."
+     },
+     {
+      "name": "Empleadores con turnos en domingos y festivos",
+      "reason": "Cada hora festiva les cuesta más porque suben el salario mínimo y el recargo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La nómina aplica el recargo festivo del 100 % desde el 1 de julio de 2027",
+      "note": "Revisar la Ley 2466 de 2025 y las guías del Ministerio del Trabajo."
+     },
+     {
+      "text": "Las empresas ajustan la nómina al nuevo mínimo en el festivo del 1 de enero",
+      "note": "Revisar liquidaciones de nómina y reportes de prensa en enero."
+     }
+    ],
+    "unknowns": [
+     "¿A cuántos trabajadores se les pagará realmente el recargo el 1 de enero?",
+     "¿Algún reglamento cambiará el cálculo antes de julio?",
+     "¿Cuánto subirán los costos laborales de las empresas con turnos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-mexico-s-president-wants-to-resume-oil-shipments",
+   "title": "Mexico's president wants to resume oil shipments to Cuba despite US tariff threat",
+   "category": "Geopolitics",
+   "region": "US",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/globoeconomia/sheinbaum-busca-enviar-petroleo-a-cuba-pese-a-riesgo-de-sanciones-de-ee-uu-4556854"
+   },
+   "summary": "Mexican President Claudia Sheinbaum wants to resume fuel shipments to Cuba, even though the US could impose tariffs or sanctions, according to Bloomberg reporting published by La República. Mexico stopped the shipments in January 2026 after President Donald Trump threatened punitive tariffs on countries that supply oil to Cuba. Jorge Piñón, a University of Texas energy researcher, said Mexico sent about 22,000 barrels a day to Cuba in 2025. Mexico and the US are also close to a decisive stage in almost two years of trade talks.",
+   "actors": [
+    {
+     "name": "Mexican government and Pemex",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Resuming oil shipments to Cuba could bring US tariffs or sanctions while trade talks with Washington near a decisive stage."
+    },
+    {
+     "name": "Cuba",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "It would regain a fuel supplier that, per Piñón, can deliver in about five days."
+    },
+    {
+     "name": "US-Mexico trade relationship",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Mexico wants to keep Washington's goodwill while defending Cuba, a long-standing cause of its governing party."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether Mexico actually sends a fuel cargo to Cuba",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Mexican government statements and reports from shipping monitors such as Jorge Piñón."
+    },
+    {
+     "text": "Whether the US responds with tariffs or sanctions on Mexico",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check White House orders and statements from Trump."
+    },
+    {
+     "text": "What happens in the US-Mexico trade negotiations",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official announcements from both governments."
+    }
+   ],
+   "unknowns": [
+    "When would shipments restart, if at all?",
+    "Would the US impose tariffs if Mexico resumes shipments?",
+    "Would a private-sector mechanism be used to send the fuel?"
+   ],
+   "tags": [
+    "Mexico",
+    "Cuba",
+    "oil",
+    "tariffs",
+    "Trump",
+    "Sheinbaum"
+   ],
+   "meaning": {
+    "moves": []
+   },
+   "es": {
+    "title": "Presidenta de México busca reanudar envíos de petróleo a Cuba pese a amenaza de aranceles de EE.UU.",
+    "summary": "La presidenta de México, Claudia Sheinbaum, busca reanudar los envíos de combustible a Cuba, aunque EE.UU. podría imponer aranceles o sanciones, según Bloomberg en nota de La República. México suspendió los envíos en enero de 2026, después de que el presidente Donald Trump amenazara con aranceles punitivos a los países que suministren petróleo a Cuba. Jorge Piñón, investigador de energía de la Universidad de Texas, dijo que México enviaba unos 22.000 barriles diarios a Cuba en 2025. México y EE.UU. además se acercan a una etapa decisiva tras casi dos años de negociaciones comerciales.",
+    "actors": [
+     {
+      "name": "Gobierno de México y Pemex",
+      "reason": "Reanudar el petróleo a Cuba podría traer aranceles o sanciones de EE.UU. justo cuando la negociación comercial se acerca a una etapa decisiva."
+     },
+     {
+      "name": "Cuba",
+      "reason": "Recuperaría un proveedor de combustible que, según Piñón, puede entregar en unos cinco días."
+     },
+     {
+      "name": "Relación comercial EE.UU.-México",
+      "reason": "México quiere conservar la buena voluntad de Washington y a la vez defender a Cuba, una causa histórica de su partido de gobierno."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si México realmente envía un cargamento de combustible a Cuba",
+      "note": "Revisar comunicados del Gobierno mexicano y reportes de monitores de envíos como Jorge Piñón."
+     },
+     {
+      "text": "Si EE.UU. responde con aranceles o sanciones a México",
+      "note": "Revisar órdenes de la Casa Blanca y declaraciones de Trump."
+     },
+     {
+      "text": "Qué pasa en las negociaciones comerciales entre EE.UU. y México",
+      "note": "Revisar anuncios oficiales de ambos gobiernos."
+     }
+    ],
+    "unknowns": [
+     "¿Cuándo se reanudarían los envíos, si es que se reanudan?",
+     "¿Impondría EE.UU. aranceles si México retoma los envíos?",
+     "¿Se usaría un mecanismo con el sector privado para enviar el combustible?"
+    ]
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Colombia llega a 2027 con una economía desacelerada y nuevas presiones que amenazan el bolsillo de los hogares",
+   "url": "https://www.semana.com/economia/articulo/colombia-llega-a-2027-con-una-economia-desacelerada-y-nuevas-presiones-que-amenazan-el-bolsillo-de-los-hogares/202616/",
+   "errors": [
+    "unexpected field: meaning_es_note"
+   ]
+  }
+ ],
+ "candidates": {
+  "from_feeds": 256,
+  "after_filter": 69,
+  "sample": [
+   "El dólar cierra su mejor año desde 2015: ¿qué monedas de América Latina lograron vencerlo ",
+   "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "¿Le toca trabajar el 1 de enero? Esto deben pagarle con el nuevo salario mínimo de 2027",
+   "Colombia llega a 2027 con una economía desacelerada y nuevas presiones que amenazan el bol",
+   "Claudia Sheinbaum busca enviar petróleo a Cuba pese al riesgo de sanciones EE.UU.",
+   "Producer Price Index: November 2026 (BLS data)",
+   "Así queda el tope de retiros en cuentas sin pagar 4x1000 con la UVT de 2027",
+   "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+  ],
+  "dropped": {
+   "seen": 20,
+   "skip": 5,
+   "no_topic": 148,
+   "duplicate": 0
+  },
+  "raw_sample": [
+   [
+    "A",
+    1,
+    "The Employment Situation: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    4,
+    "Consumer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    2,
+    "Producer Price Index: November 2026 (BLS data)"
+   ],
+   [
+    "A",
+    0,
+    "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+   ],
+   [
+    "A",
+    0,
+    "Agencies release annual asset-size thresholds under Community Reinvest"
+   ],
+   [
+    "A",
+    4,
+    "Pipelines bypassing Strait of Hormuz provide critical outlets for Midd"
+   ]
+  ]
+ },
+ "this_run": [
+  "Bloomberg Línea | El dólar cierra su mejor año desde 2015: ¿qué monedas de América Latina lograron vencerlo ",
+  "The Guardian (US business) | Fed officials see further rate hikes amid US inflation concern, minutes show",
+  "El Colombiano (negocios) | ¿Le toca trabajar el 1 de enero? Esto deben pagarle con el nuevo salario mínimo de 2027",
+  "Semana (economía) | Colombia llega a 2027 con una economía desacelerada y nuevas presiones que amenazan el bol",
+  "La República | Claudia Sheinbaum busca enviar petróleo a Cuba pese al riesgo de sanciones EE.UU."
+ ],
+ "duplicates_skipped": [],
+ "audit": [
+  {
+   "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
+   "title": "The dollar had its best year since 2015, but the Colombian peso gained 8.89% against it",
+   "url": "https://www.bloomberglinea.com/mercados/el-dolar-cierra-su-mejor-ano-desde-2015-que-monedas-de-america-latina-lograron-vencerlo-en-2026/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The title says the dollar 'had' its best year, but the source says it was about to complete it, with one trading day left. The summary does carry this caveat.",
+     "The title does not name the year (2026) for the 8.89% gain. 'Best year' implies it, but stating 2026 would be clearer.",
+     "In the Spanish Chilean peso reason, 'porque el petróleo caro encareció las importaciones y bajó la producción de cobre' can be read as if expensive oil cut copper output. The English 'and copper output fell' is clearer. Suggest 'y cayó la producción de cobre'.",
+     "Laura Clavijo is described as 'Analyst' in English and with no title in Spanish. The source calls her director of economic, sector and market research.",
+     "The region 'US / Global' could better be 'Colombia / Latin America', since the focus is Latin American currencies and the Colombian peso."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "eventDate is 2026-12-30, but the source and the publisher's feed date the article 31 December 2026. The source only says the figures were taken 'a falta de la última jornada del año' (with one trading day left) and never gives 30 December as the event date. eventDate should be 2026-12-31.",
+      "The actor 'Colombian households and firms paying in dollars' is rated 'favorable', but the source says nothing about households, firms, import costs or dollar debts. This impact is the drafter's own inference, not something the source supports."
+     ],
+     "minor": [
+      "The English title says the dollar 'had' its best year since 2015, but the source says it was 'about to complete' it (está a punto de completar). The summary correctly says 'with one day of the year left', so the title is only slightly ahead of the source.",
+      "region 'US / Global' fits poorly: the brief is mainly about Latin American currencies, with the Colombian peso as its focus. 'Colombia / Latin America' would fit better.",
+      "'foreign debt sales' is a loose rendering of 'colocación de instrumentos de deuda pública en el exterior'. 'Government bond sales abroad' would be clearer for non-specialists.",
+      "Laura Clavijo is called an 'analyst'. The source gives her title as director of economic, sector and market research, without naming her employer."
+     ]
+    },
+    "numbers_missing": []
+   },
+   "meaning_dropped": [
+    "The dollar in pesos"
+   ],
+   "publishedAt": "2026-12-31T11:32:43.109330+00:00"
+  },
+  {
+   "id": "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+   "title": "Nearly all Fed officials expect more rate increases in 2027, minutes of December meeting show",
+   "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The source calls the 3.4% figure the core PCE price index (personal consumption expenditures, excluding food and energy). The draft says only 'core inflation'. Naming the index would be more precise.",
+     "'A quarter point' could be glossed as 0.25 percentage point for readers with no finance training.",
+     "The impacts on borrowers and savers rest on standard textbook transmission, not on the source, which does not mention them. They are hedged with 'tend to', so they are acceptable.",
+     "The ES 'CDT' and EN 'CD' are used as equivalents. A Fed hike acts directly on US deposit rates. Colombian CDT rates depend mainly on Banco de la República, so a Colombian reader could read the move as a direct local effect.",
+     "Listing the Fed itself as an actor with a 'mixed' impact is awkward. The reason describes the Fed's assessment, not an impact on it.",
+     "The source says stocks 'held losses' after the minutes, meaning the drop came before them. 'Down almost 1% after the minutes came out' is literally accurate but could imply the minutes caused the fall."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-31T11:32:43.125770+00:00"
+  },
+  {
+   "id": "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
+   "title": "Working on Jan. 1, 2027 in Colombia pays a 90% surcharge on the new minimum wage of 1,927,746 pesos",
+   "url": "https://www.elcolombiano.com/negocios/cuanto-pagan-trabajar-festivo-enero-2027-colombia-MB45330862",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "Title gives the minimum wage of 1,927,746 pesos without saying it is monthly; the summary clarifies 'a month', but the title could add it (ES title too).",
+     "Summary wording 'gets a 90% surcharge on the ordinary hour, about 17,442 pesos per hour' could be read as the surcharge alone. The source says 17,442 is the full holiday hour (ordinary 9,180 plus surcharge). Clearer: 'so the holiday hour pays about 17,442 pesos' (same in ES).",
+     "Meaning move label 'Jobs and raises' bundles employment with pay, but the rationale only covers pay. Textbook economics notes that higher labor costs can weigh on hiring, so a label like 'Pay for holiday workers' would be more precise.",
+     "Category 'Macro data' could arguably be 'Labor' or 'Policy'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2026-12-31T11:32:43.141038+00:00"
+  },
+  {
+   "title": "Colombia llega a 2027 con una economía desacelerada y nuevas presiones que amenazan el bolsillo de los hogares",
+   "url": "https://www.semana.com/economia/articulo/colombia-llega-a-2027-con-una-economia-desacelerada-y-nuevas-presiones-que-amenazan-el-bolsillo-de-los-hogares/202616/",
+   "gate": "fail",
+   "errors": [
+    "unexpected field: meaning_es_note"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-30-mexico-s-president-wants-to-resume-oil-shipments",
+   "title": "Mexico's president wants to resume oil shipments to Cuba despite US tariff threat",
+   "url": "https://www.larepublica.co/globoeconomia/sheinbaum-busca-enviar-petroleo-a-cuba-pese-a-riesgo-de-sanciones-de-ee-uu-4556854",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 2,
+    "issues": [
+     "Out of scope: the story is mainly about Mexico and Cuba. The source shows no concrete effect on prices, interest rates, the dollar, oil prices or stocks in the US or Colombia. It reports only a possible US tariff or sanction risk for Mexico and no market impact.",
+     "Region is set to 'US', but the story is centered on Mexico and Cuba. The US appears only as the source of a possible tariff threat and of the airstrike.",
+     "The summary leaves out the main trigger in the source: the US airstrike on a military warehouse in Havana on Monday, which the source says gave Sheinbaum's push to resume fuel shipments new urgency. Without it, a reader cannot tell why this is news now."
+    ],
+    "minor": [
+     "The source calls Piñón a researcher at the University of Texas at Austin's Energy Institute. 'University of Texas energy researcher' is acceptable but less precise.",
+     "The draft could mention the Pemex SEC filings figure (about 18 million barrels sent to Cuba from mid-2023 to January 2026) to support Pemex being listed as an actor."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
+    "date": "2026-12-31",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2026-12-31T11:32:43.141073+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
+   "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+   "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
+   "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+   "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+   "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+   "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+   "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+   "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+   "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit",
+   "2026-12-21-bbva-research-expects-colombia-s-fixed-investmen",
+   "2026-12-17-fed-s-goolsbee-says-ai-driven-demand-is-becoming",
+   "2026-12-18-colombia-s-central-bank-raised-its-rate-to-12-50"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 6,
+   "review": 5
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 1,
+  "tokens": {
+   "draft": {
+    "in": 38019,
+    "out": 11367
+   },
+   "review": {
+    "in": 28164,
+    "out": 6392
+   }
+  },
+  "money": {
+   "run_usd": 0.4302,
+   "today_usd": 0.4302,
+   "allow_today_usd": 6.1398,
+   "run_limit_usd": 3.0699,
+   "month_usd": 14.2904,
+   "month_cap_usd": 20.0
+  },
+  "hit": []
+ }
+}

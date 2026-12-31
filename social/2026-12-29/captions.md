@@ -170,3 +170,31 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-us-
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc-es.png
+
+Trabajar el 1 de enero de 2027 en Colombia se paga con 90 % de recargo sobre el nuevo mínimo de $1.927.746
+
+Según El Colombiano, el salario mínimo de 2027 será de $1.927.746 al mes, más un auxilio de transporte de $294.254.
+
+Qué significa para ti:
+↑ Empleo y salarios (bueno para ti)
+↑ Precios en la tienda (malo para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc-en.png
+
+Working on Jan. 1, 2027 in Colombia pays a 90% surcharge on the new minimum wage of 1,927,746 pesos
+
+According to El Colombiano, the minimum wage for 2027 will be 1,927,746 pesos a month, plus a transport allowance of 294,254 pesos.
+
+What it means for you:
+↑ Jobs and raises (good for you)
+↑ Prices at the store (bad for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc/?de=ig
+
+Not investment advice. #markets #investing #economy
+

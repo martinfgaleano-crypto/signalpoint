@@ -56,3 +56,33 @@ Full story, with its source: https://signalpointnews.com/en/brief/2026-12-30-col
 
 Not investment advice. #markets #investing #economy
 
+## 2026-12-30-nearly-all-fed-officials-expect-more-rate-increa-es.png
+
+Casi todos los miembros de la Fed ven más alzas de tasas en 2027, según las actas de diciembre
+
+Según las actas de la reunión de la Fed del 8 y 9 de diciembre, casi todos los participantes dijeron que más aumentos de tasas serían probablemente adecuados.
+
+Qué significa para ti:
+↑ Tasas de préstamos y tarjetas (malo para ti)
+↑ Lo que paga un CD (bueno para ti)
+↓ Qué tan rápido suben los precios (bueno para ti)
+
+La noticia completa, con su fuente: https://signalpointnews.com/brief/2026-12-30-nearly-all-fed-officials-expect-more-rate-increa/?de=ig
+
+No es asesoría de inversión. #mercados #inversión #economía #Colombia
+
+## 2026-12-30-nearly-all-fed-officials-expect-more-rate-increa-en.png
+
+Nearly all Fed officials expect more rate increases in 2027, minutes of December meeting show
+
+According to the minutes of the Fed's 8-9 December meeting, almost all participants said further rate increases would likely be appropriate.
+
+What it means for you:
+↑ Loan and card rates (bad for you)
+↑ What a CD pays (good for you)
+↓ How fast prices rise (good for you)
+
+Full story, with its source: https://signalpointnews.com/en/brief/2026-12-30-nearly-all-fed-officials-expect-more-rate-increa/?de=ig
+
+Not investment advice. #markets #investing #economy
+

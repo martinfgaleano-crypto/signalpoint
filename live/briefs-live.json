@@ -1,6 +1,371 @@
 {
  "briefs": [
   {
+   "id": "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
+   "title": "Working on Jan. 1, 2027 in Colombia pays a 90% surcharge on the new minimum wage of 1,927,746 pesos",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-29",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano",
+    "url": "https://www.elcolombiano.com/negocios/cuanto-pagan-trabajar-festivo-enero-2027-colombia-MB45330862"
+   },
+   "summary": "According to El Colombiano, the minimum wage for 2027 will be 1,927,746 pesos a month, plus a transport allowance of 294,254 pesos. Whoever works the New Year holiday gets a 90% surcharge on the ordinary hour, about 17,442 pesos per hour. Under Law 2466 of 2025, the surcharge for Sundays and holidays rises to 100% from July 1, 2027, which would make the holiday hour about 18,359 pesos. For a worker on a monthly salary, the extra pay for an eight-hour holiday shift is about 66,094 pesos.",
+   "actors": [
+    {
+     "name": "Minimum-wage workers on holiday shifts",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "They get a 90% surcharge now and 100% from July 1, 2027, on top of a higher base wage."
+    },
+    {
+     "name": "Employers with holiday and Sunday shifts",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Each holiday hour costs more as the minimum wage and the surcharge both rise."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Payroll applies the 100% holiday surcharge from July 1, 2027",
+     "due": "2027-07-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Law 2466 of 2025 and payroll guidance from the Labor Ministry."
+    },
+    {
+     "text": "Employers adjust payroll for the new minimum wage on the Jan. 1 holiday",
+     "due": "2027-01-01",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check payroll settlements and press reports in January."
+    }
+   ],
+   "unknowns": [
+    "How many workers will actually be paid the surcharge on Jan. 1?",
+    "Will any regulation change the calculation before July?",
+    "How much will labor costs rise for companies with shift work?"
+   ],
+   "tags": [
+    "minimum wage",
+    "holiday pay",
+    "labor reform",
+    "Colombia",
+    "2027"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": 1,
+      "good": 1,
+      "why_en": "A higher minimum wage and surcharge tends to raise pay for people who work holidays.",
+      "why_es": "Un salario mínimo y un recargo más altos suelen subir el pago de quienes trabajan en festivos."
+     },
+     {
+      "en": "Prices at the store",
+      "es": "Precios en la tienda",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher labor costs tend to be passed on by some businesses into prices.",
+      "why_es": "Unos costos laborales más altos suelen trasladarse en parte a los precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Trabajar el 1 de enero de 2027 en Colombia se paga con 90 % de recargo sobre el nuevo mínimo de $1.927.746",
+    "summary": "Según El Colombiano, el salario mínimo de 2027 será de $1.927.746 al mes, más un auxilio de transporte de $294.254. Quien trabaje el festivo de Año Nuevo recibe un recargo del 90 % sobre la hora ordinaria, unos $17.442 por hora. Por la Ley 2466 de 2025, el recargo dominical y festivo sube al 100 % desde el 1 de julio de 2027, y la hora festiva llegaría a unos $18.359. Para quien tiene salario mensual, el recargo adicional por un turno de ocho horas es de unos $66.094.",
+    "actors": [
+     {
+      "name": "Trabajadores con salario mínimo en turnos festivos",
+      "reason": "Reciben un recargo del 90 % ahora y del 100 % desde el 1 de julio de 2027, sobre una base salarial más alta."
+     },
+     {
+      "name": "Empleadores con turnos en domingos y festivos",
+      "reason": "Cada hora festiva les cuesta más porque suben el salario mínimo y el recargo."
+     }
+    ],
+    "watch": [
+     {
+      "text": "La nómina aplica el recargo festivo del 100 % desde el 1 de julio de 2027",
+      "note": "Revisar la Ley 2466 de 2025 y las guías del Ministerio del Trabajo."
+     },
+     {
+      "text": "Las empresas ajustan la nómina al nuevo mínimo en el festivo del 1 de enero",
+      "note": "Revisar liquidaciones de nómina y reportes de prensa en enero."
+     }
+    ],
+    "unknowns": [
+     "¿A cuántos trabajadores se les pagará realmente el recargo el 1 de enero?",
+     "¿Algún reglamento cambiará el cálculo antes de julio?",
+     "¿Cuánto subirán los costos laborales de las empresas con turnos?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+   "title": "Nearly all Fed officials expect more rate increases in 2027, minutes of December meeting show",
+   "category": "Central banks",
+   "region": "US / Global",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+   },
+   "summary": "According to the minutes of the Fed's 8-9 December meeting, almost all participants said further rate increases would likely be appropriate. The Fed had raised its main rate by a quarter point to a range of 4% to 4.25%, and the vote was unanimous. A couple of participants were ready for larger increases if inflation does not clearly move toward 2%. Core inflation, which leaves out food and energy, was 3.4% a year in November.",
+   "actors": [
+    {
+     "name": "Borrowers with variable-rate debt",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "More Fed rate increases tend to make loans and credit cards more expensive."
+    },
+    {
+     "name": "Savers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher interest rates tend to raise what savings accounts and CDs pay."
+    },
+    {
+     "name": "US stock investors",
+     "ticker": "SPY",
+     "impact": "adverse",
+     "reason": "The S&P 500 was down almost 1% after the minutes came out, as investors expect higher rates."
+    },
+    {
+     "name": "Fed",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "It sees inflation as the bigger risk, while jobs data are weak: firms cut 6,000 jobs in November."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed decide at its 26-27 January meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed statement on the rate decision."
+    },
+    {
+     "text": "Will inflation move toward the Fed's 2% target?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly report on the Fed's preferred price index."
+    },
+    {
+     "text": "How will the job market develop after the 6,000 jobs lost in November?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the next monthly US jobs report."
+    }
+   ],
+   "unknowns": [
+    "How many increases the Fed will make in total and how large each will be.",
+    "Whether weak job growth will change the officials' view.",
+    "Whether inflation really comes from strong demand and AI investment."
+   ],
+   "tags": [
+    "Fed",
+    "interest rates",
+    "inflation",
+    "minutes",
+    "S&P 500"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 1,
+      "good": -1,
+      "why_en": "When the Fed raises its rate, banks tend to charge more on loans and cards.",
+      "why_es": "Cuando la Fed sube su tasa, los bancos suelen cobrar más por préstamos y tarjetas."
+     },
+     {
+      "en": "What a CD pays",
+      "es": "Lo que paga un CDT",
+      "dir": 1,
+      "good": 1,
+      "why_en": "Higher Fed rates tend to lead banks to pay more on CDs and savings.",
+      "why_es": "Con tasas más altas de la Fed, los bancos suelen pagar más por CDT y ahorros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "Higher rates tend to cool spending, which usually slows price increases.",
+      "why_es": "Tasas más altas suelen enfriar el gasto, lo que suele frenar el alza de precios."
+     }
+    ]
+   },
+   "es": {
+    "title": "Casi todos los miembros de la Fed ven más alzas de tasas en 2027, según las actas de diciembre",
+    "summary": "Según las actas de la reunión de la Fed del 8 y 9 de diciembre, casi todos los participantes dijeron que más aumentos de tasas serían probablemente adecuados. La Fed había subido su tasa principal un cuarto de punto, a un rango de 4 % a 4,25 %, con voto unánime. Un par de participantes estaban dispuestos a subidas mayores si la inflación no se acerca claramente a 2 %. La inflación básica, que excluye alimentos y energía, fue de 3,4 % anual en noviembre.",
+    "actors": [
+     {
+      "name": "Deudores con créditos de tasa variable",
+      "reason": "Más alzas de la Fed suelen encarecer los préstamos y las tarjetas."
+     },
+     {
+      "name": "Ahorradores",
+      "reason": "Tasas más altas suelen aumentar lo que pagan las cuentas de ahorro y los CDT."
+     },
+     {
+      "name": "Inversionistas en acciones de EE. UU.",
+      "reason": "El S&P 500 cayó casi 1 % tras las actas, pues los inversionistas esperan tasas más altas."
+     },
+     {
+      "name": "Fed",
+      "reason": "Ve la inflación como el mayor riesgo, aunque el empleo está débil: las empresas recortaron 6.000 puestos en noviembre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué decidirá la Fed en su reunión del 26 y 27 de enero?",
+      "note": "Revisar el comunicado de la Fed sobre la decisión de tasas."
+     },
+     {
+      "text": "¿Se acercará la inflación a la meta de 2 % de la Fed?",
+      "note": "Revisar el próximo informe mensual del índice de precios que prefiere la Fed."
+     },
+     {
+      "text": "¿Cómo evolucionará el empleo tras los 6.000 puestos perdidos en noviembre?",
+      "note": "Revisar el próximo informe mensual de empleo de EE. UU."
+     }
+    ],
+    "unknowns": [
+     "Cuántas alzas hará la Fed en total y de qué tamaño.",
+     "Si el empleo débil cambiará la visión de los funcionarios.",
+     "Si la inflación realmente viene de la demanda fuerte y la inversión en inteligencia artificial."
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
+   "title": "The dollar had its best year since 2015, but the Colombian peso gained 8.89% against it",
+   "category": "Macro data",
+   "region": "US / Global",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/el-dolar-cierra-su-mejor-ano-desde-2015-que-monedas-de-america-latina-lograron-vencerlo-en-2026/"
+   },
+   "summary": "The dollar index, which measures the dollar against six major currencies, was up 8.87% for the year, its biggest gain since 2015. Of the 12 Latin American currencies Bloomberg tracks, four gained on the dollar and eight lost, with one day of the year left. The Costa Rican colón rose 10.94% and the Colombian peso 8.89%. Analyst Laura Clavijo said the Banco de la República's rate increases made peso assets more attractive, and that oil prices, remittances and foreign debt sales also helped.",
+   "actors": [
+    {
+     "name": "Colombian peso",
+     "ticker": "USDCOP",
+     "impact": "favorable",
+     "reason": "Expected fiscal adjustment after the elections, a lower sovereign risk premium, higher local rates and oil prices supported the peso, according to the source."
+    },
+    {
+     "name": "Chilean peso",
+     "ticker": "USDCLP",
+     "impact": "adverse",
+     "reason": "It lost 11.92% against the dollar as higher oil raised Chile's import bill and copper output fell."
+    },
+    {
+     "name": "Brazilian real",
+     "ticker": "USDBRL",
+     "impact": "adverse",
+     "reason": "It was down 4.22% in late December after investors were disappointed by the election result and fiscal measures."
+    }
+   ],
+   "watch": [
+    {
+     "text": "How the Colombian peso trades against the dollar in early 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the daily exchange rate reported by Bloomberg or the Banco de la República."
+    },
+    {
+     "text": "What the Fed decides on interest rates at its next meetings",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check Federal Reserve statements after each meeting."
+    },
+    {
+     "text": "Where oil prices go in 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare Brent and WTI quotes with 2026 levels."
+    }
+   ],
+   "unknowns": [
+    "Will the peso keep its gains once the Banco de la República stops raising rates?",
+    "How much did the final day of 2026 change the yearly figures?",
+    "Will oil prices stay high enough to support the peso?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombian peso",
+    "Latin America",
+    "Fed",
+    "oil",
+    "currencies"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of imported goods",
+      "es": "Precios de productos importados",
+      "dir": -1,
+      "good": 1,
+      "why_en": "A stronger peso tends to make imported goods cheaper.",
+      "why_es": "Un peso más fuerte suele abaratar los productos importados."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar tuvo su mejor año desde 2015, pero el peso colombiano ganó 8,89 % frente a él",
+    "summary": "El índice dólar, que mide la divisa frente a seis monedas principales, subía 8,87 % en el año, su mayor alza desde 2015. De las 12 monedas latinoamericanas que sigue Bloomberg, cuatro ganaron frente al dólar y ocho perdieron, a falta de un día del año. El colón costarricense subió 10,94 % y el peso colombiano 8,89 %. Laura Clavijo dijo que las alzas de tasas del Banco de la República hicieron más atractivos los activos en pesos, y que el petróleo, las remesas y la venta de deuda en el exterior también ayudaron.",
+    "actors": [
+     {
+      "name": "Peso colombiano",
+      "reason": "Según la fuente, lo apoyaron el ajuste fiscal esperado tras las elecciones, la menor prima de riesgo, las tasas locales altas y el petróleo."
+     },
+     {
+      "name": "Peso chileno",
+      "reason": "Perdió 11,92 % frente al dólar porque el petróleo caro encareció las importaciones y bajó la producción de cobre."
+     },
+     {
+      "name": "Real brasileño",
+      "reason": "Cayó 4,22 % a finales de diciembre tras la decepción de los inversionistas con el resultado electoral y las medidas fiscales."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cómo se mueve el peso colombiano frente al dólar a comienzos de 2027",
+      "note": "Revisar la tasa de cambio diaria de Bloomberg o del Banco de la República."
+     },
+     {
+      "text": "Qué decide la Fed sobre las tasas de interés en sus próximas reuniones",
+      "note": "Revisar los comunicados de la Reserva Federal tras cada reunión."
+     },
+     {
+      "text": "Hacia dónde van los precios del petróleo en 2027",
+      "note": "Comparar las cotizaciones del Brent y el WTI con los niveles de 2026."
+     }
+    ],
+    "unknowns": [
+     "¿Conservará el peso sus ganancias cuando el Banco de la República deje de subir tasas?",
+     "¿Cuánto cambió el último día de 2026 las cifras del año?",
+     "¿Se mantendrá el petróleo lo bastante alto para apoyar al peso?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
    "title": "Colombian banks pay a 40% income tax rate through 2030, and the DTF rate ends on Jan. 1",
    "category": "Regulation",
@@ -408,121 +773,6 @@
      "¿De qué tamaño y con qué rapidez serán las alzas?",
      "¿Bajará la inflación lo suficiente para que la Fed haga una pausa en 2027?",
      "¿Cuánto afectarán las tasas altas la contratación?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
-   "title": "Colombian dollar closes 2026 at 3,466.43 pesos, 46.79 pesos above the official rate",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-30",
-   "evidence": "B",
-   "source": {
-    "name": "La República",
-    "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-diciembre-4556405"
-   },
-   "summary": "On the last trading day of 2026 in Colombia, the dollar closed at an average of 3,466.43 pesos. That is 46.79 pesos above the official rate (TRM) of 3,419.64 pesos. The day's high was 3,495 pesos and the low was 3,435 pesos. According to Reuters, the dollar is strong worldwide because investors expect higher interest rates in the US and are looking for safer assets. Brent oil fell 2.3% to US$87.36 a barrel after an unexpected rise in US crude stocks.",
-   "actors": [
-    {
-     "name": "Colombian importers and people who pay in dollars",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "A dollar above the official rate means they need more pesos to pay for each dollar."
-    },
-    {
-     "name": "Exporters and people paid in dollars",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Each dollar they receive converts into more pesos."
-    },
-    {
-     "name": "Oil producers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Brent fell 2.3% on the day, which lowers the value of each barrel they sell."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Release of the minutes of the Fed's December 8 to 9 meeting",
-     "due": "2026-12-30",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Fed's published minutes and the dollar's reaction."
-    },
-    {
-     "text": "How the dollar trades in Colombia when markets reopen in January",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the first January TRM with the 3,419.64 pesos set on December 30."
-    }
-   ],
-   "unknowns": [
-    "Will the dollar stay strong worldwide in early 2027?",
-    "Will oil keep falling if a global supply surplus appears in 2027?",
-    "How much did thin year-end trading add to the day's moves?"
-   ],
-   "tags": [
-    "dollar",
-    "TRM",
-    "Fed",
-    "oil",
-    "Brent",
-    "Colombia"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": 1,
-      "good": 0,
-      "why_en": "A strong global dollar tends to lift its price in pesos, which hurts those who pay in dollars and helps those who receive them.",
-      "why_es": "Un dólar fuerte en el mundo suele subir su precio en pesos, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
-     },
-     {
-      "en": "Prices of imported goods",
-      "es": "Precios de productos importados",
-      "dir": 1,
-      "good": -1,
-      "why_en": "A pricier dollar tends to make imports cost more in pesos.",
-      "why_es": "Un dólar más caro suele encarecer en pesos los productos importados."
-     }
-    ]
-   },
-   "es": {
-    "title": "El dólar en Colombia cerró 2026 en $3.466,43, $46,79 por encima de la TRM",
-    "summary": "En el último día de negociación de 2026 en Colombia, el dólar cerró con un promedio de $3.466,43. Es $46,79 más que la TRM, que fue de $3.419,64. El máximo del día fue $3.495 y el mínimo $3.435. Según Reuters, el dólar está fuerte en el mundo porque se esperan tasas más altas en Estados Unidos y los inversionistas buscan activos más seguros. El petróleo Brent bajó 2,3 % a US$87,36 el barril tras un aumento inesperado de las reservas de crudo de Estados Unidos.",
-    "actors": [
-     {
-      "name": "Importadores y quienes pagan en dólares en Colombia",
-      "reason": "Con el dólar por encima de la TRM necesitan más pesos para pagar cada dólar."
-     },
-     {
-      "name": "Exportadores y quienes reciben dólares",
-      "reason": "Cada dólar que reciben se convierte en más pesos."
-     },
-     {
-      "name": "Productores de petróleo",
-      "reason": "El Brent bajó 2,3 % en el día, lo que reduce el valor de cada barril que venden."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Publicación de las minutas de la reunión de la Fed del 8 al 9 de diciembre",
-      "note": "Revisar las minutas publicadas por la Fed y la reacción del dólar."
-     },
-     {
-      "text": "Cómo se cotiza el dólar en Colombia cuando reabra el mercado en enero",
-      "note": "Comparar la primera TRM de enero con los $3.419,64 del 30 de diciembre."
-     }
-    ],
-    "unknowns": [
-     "¿Seguirá fuerte el dólar en el mundo a comienzos de 2027?",
-     "¿Seguirá bajando el petróleo si en 2027 hay exceso de oferta mundial?",
-     "¿Cuánto sumó la poca actividad de fin de año a los movimientos del día?"
     ]
    }
   },
@@ -4903,262 +5153,9 @@
      "¿Cuánto durarán las entradas de dólares por el endeudamiento del Gobierno?"
     ]
    }
-  },
-  {
-   "id": "2026-12-18-fed-s-williams-says-ai-driven-demand-is-raising-",
-   "title": "Fed's Williams says AI-driven demand is raising prices and will likely need somewhat higher interest rates",
-   "category": "Central banks",
-   "region": "US",
-   "eventDate": "2026-12-18",
-   "evidence": "B",
-   "source": {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-   },
-   "summary": "New York Fed President John Williams told CNBC that spending on artificial intelligence is creating demand that pushes up consumer and business prices. He said this likely means \"somewhat higher\" interest rates, without saying how much more. The Fed voted unanimously a little over a week ago to raise its benchmark rate by a quarter percentage point, the second increase since September. According to CME Group's FedWatch tool, markets see an 85% chance of another increase at the January meeting. The White House disagrees: Kevin Hassett said six-month inflation is 1.9%, while the full-year rate was 3.7% in November.",
-   "actors": [
-    {
-     "name": "Borrowers in the US",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Further Fed rate increases would tend to raise the cost of loans and credit cards."
-    },
-    {
-     "name": "Savers in the US",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Higher benchmark rates tend to raise what savings accounts and CDs pay."
-    },
-    {
-     "name": "Federal Reserve",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "Williams sees stronger demand needing higher rates, while the White House argues fading supply shocks allow cuts."
-    },
-    {
-     "name": "White House",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "It believes supply shocks are waning and the Fed could cut rates, a view that differs from Williams' outlook."
-    }
-   ],
-   "watch": [
-    {
-     "text": "What will the Fed decide on rates at its January meeting?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the Federal Open Market Committee statement after the January meeting."
-    },
-    {
-     "text": "How will US consumer price inflation move in the coming monthly reports?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare the next consumer price index releases with the 3.7% full-year rate for November."
-    },
-    {
-     "text": "Will other Fed officials back Williams' view on AI-driven demand?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Follow public remarks by Fed policymakers, such as Goolsbee."
-    }
-   ],
-   "unknowns": [
-    "How much higher will rates need to go?",
-    "Will AI-related spending keep pushing prices up for years?",
-    "Will the White House pressure on the Fed change its decisions?"
-   ],
-   "tags": [
-    "Fed",
-    "Williams",
-    "inflation",
-    "interest rates",
-    "AI",
-    "Hassett"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Loan and card rates",
-      "es": "Tasas de préstamos y tarjetas",
-      "dir": 1,
-      "good": -1,
-      "why_en": "When the Fed raises its benchmark rate, loan and card rates tend to rise too.",
-      "why_es": "Cuando la Fed sube su tasa de referencia, las tasas de préstamos y tarjetas suelen subir."
-     },
-     {
-      "en": "What a CD pays",
-      "es": "Lo que paga un CDT en EE. UU.",
-      "dir": 1,
-      "good": 1,
-      "why_en": "Higher benchmark rates tend to lift what banks pay on CDs and savings.",
-      "why_es": "Tasas de referencia más altas suelen subir lo que pagan los bancos por CD y ahorros."
-     },
-     {
-      "en": "How fast prices rise",
-      "es": "Qué tan rápido suben los precios",
-      "dir": -1,
-      "good": 1,
-      "why_en": "Higher rates tend to cool demand, which slows price increases over time.",
-      "why_es": "Tasas más altas suelen enfriar la demanda, y eso frena el aumento de precios con el tiempo."
-     }
-    ]
-   },
-   "es": {
-    "title": "Williams, de la Fed, dice que la demanda por inteligencia artificial sube los precios y pediría tasas algo más altas",
-    "summary": "John Williams, presidente de la Fed de Nueva York, dijo a CNBC que el gasto en inteligencia artificial crea una demanda que empuja los precios de consumidores y empresas. Según él, esto probablemente exige tasas de interés «algo más altas», sin precisar cuánto más. Hace poco más de una semana la Fed votó por unanimidad subir su tasa de referencia en un cuarto de punto porcentual, el segundo aumento desde septiembre. Según la herramienta FedWatch del CME Group, los mercados ven una probabilidad de 85 % de otra subida en la reunión de enero. La Casa Blanca no está de acuerdo: Kevin Hassett dijo que la inflación de seis meses es 1,9 %, mientras que la anual fue 3,7 % en noviembre.",
-    "actors": [
-     {
-      "name": "Deudores en EE. UU.",
-      "reason": "Nuevas subidas de tasas de la Fed suelen encarecer los préstamos y las tarjetas de crédito."
-     },
-     {
-      "name": "Ahorradores en EE. UU.",
-      "reason": "Tasas de referencia más altas suelen aumentar lo que pagan las cuentas de ahorro y los CDT."
-     },
-     {
-      "name": "Reserva Federal",
-      "reason": "Williams ve que una demanda más fuerte exige tasas más altas, mientras la Casa Blanca sostiene que el fin de los choques de oferta permite bajarlas."
-     },
-     {
-      "name": "Casa Blanca",
-      "reason": "Cree que los choques de oferta se están debilitando y que la Fed podría bajar las tasas, una visión distinta a la de Williams."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿Qué decidirá la Fed sobre las tasas en su reunión de enero?",
-      "note": "Revisar el comunicado del Comité Federal de Mercado Abierto tras la reunión de enero."
-     },
-     {
-      "text": "¿Cómo se moverá la inflación al consumidor en EE. UU. en los próximos reportes mensuales?",
-      "note": "Comparar los próximos datos del índice de precios al consumidor con el 3,7 % anual de noviembre."
-     },
-     {
-      "text": "¿Otros funcionarios de la Fed respaldarán la visión de Williams sobre la demanda por IA?",
-      "note": "Seguir las declaraciones públicas de miembros de la Fed, como Goolsbee."
-     }
-    ],
-    "unknowns": [
-     "¿Cuánto más tendrán que subir las tasas?",
-     "¿El gasto en IA seguirá empujando los precios durante años?",
-     "¿La presión de la Casa Blanca cambiará las decisiones de la Fed?"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-ecopetrol-plans-first-fracking-well-in-colombia-",
-   "title": "Ecopetrol plans first fracking well in Colombia in late 2027 and entry into Venezuela",
-   "category": "Corporate",
-   "region": "Colombia",
-   "eventDate": "2026-12-16",
-   "evidence": "B",
-   "source": {
-    "name": "El Colombiano",
-    "url": "https://www.elcolombiano.com/negocios/ecopetrol-estrategia-petroleo-fracking-2027-venezuela-AM44954554"
-   },
-   "summary": "Ecopetrol presented a 2027-2030 strategy called 'El Renacer' that puts oil and gas back at the center of the business. It plans yearly investment of US$9,000 million to US$13,000 million and aims to produce 900,000 to 1 million barrels of oil equivalent per day in 2030. The company plans to drill its first fracking exploration well in Colombia in the fourth quarter of 2027, and to enter Venezuela and Argentina. The Venezuela operation depends on a license from the US Office of Foreign Assets Control (Ofac).",
-   "actors": [
-    {
-     "name": "Ecopetrol",
-     "ticker": "EC",
-     "impact": "mixed",
-     "reason": "The plan aims to grow reserves and output, but depends on permits, licenses, partners and a legal framework for fracking."
-    },
-    {
-     "name": "Colombian natural gas buyers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "Ecopetrol aims to cover about 70% of Colombia's gas supply in 2030 through its own output and imports."
-    },
-    {
-     "name": "Communities near fracking zones",
-     "ticker": "",
-     "impact": "undetermined",
-     "reason": "The plan names the Valle Medio del Magdalena and Catatumbo and says each stage will include early dialogue with communities."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Whether Ecopetrol obtains the Ofac license needed to operate in Venezuela",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Ecopetrol announcements and US Treasury licensing news."
-    },
-    {
-     "text": "Progress on rules, permits and rights over areas for fracking",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check statements from the Agencia Nacional de Hidrocarburos and the government."
-    },
-    {
-     "text": "First fracking exploration well planned for the fourth quarter of 2027",
-     "due": "2027-12-31",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Ecopetrol reports on drilling start."
-    }
-   ],
-   "unknowns": [
-    "Will Colombia approve the regulatory framework fracking needs?",
-    "Will Ofac grant the Venezuela license?",
-    "Which partners will share the investment and risk?"
-   ],
-   "tags": [
-    "Ecopetrol",
-    "fracking",
-    "Venezuela",
-    "oil",
-    "natural gas",
-    "strategy"
-   ],
-   "meaning": {
-    "moves": []
-   },
-   "es": {
-    "title": "Ecopetrol planea su primer pozo de fracking en Colombia a finales de 2027 y entrar a Venezuela",
-    "summary": "Ecopetrol presentó su estrategia 2027-2030, llamada 'El Renacer', que vuelve a poner el petróleo y el gas en el centro del negocio. Prevé invertir entre US$9.000 millones y US$13.000 millones al año y producir entre 900.000 y un millón de barriles de petróleo equivalente por día en 2030. Planea perforar su primer pozo exploratorio de fracking en Colombia en el cuarto trimestre de 2027 y entrar a Venezuela y Argentina. La operación en Venezuela depende de una licencia de la Oficina de Control de Activos Extranjeros de Estados Unidos (Ofac).",
-    "actors": [
-     {
-      "name": "Ecopetrol",
-      "reason": "El plan busca aumentar reservas y producción, pero depende de permisos, licencias, aliados y un marco legal para el fracking."
-     },
-     {
-      "name": "Compradores de gas natural en Colombia",
-      "reason": "Ecopetrol quiere cubrir cerca del 70 % del abastecimiento de gas del país en 2030, con producción propia e importaciones."
-     },
-     {
-      "name": "Comunidades cerca de las zonas de fracking",
-      "reason": "El plan menciona el Valle Medio del Magdalena y Catatumbo, y dice que cada etapa tendrá diálogo temprano con las comunidades."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Si Ecopetrol obtiene la licencia de la Ofac para operar en Venezuela",
-      "note": "Revisar comunicados de Ecopetrol y noticias del Tesoro de Estados Unidos."
-     },
-     {
-      "text": "Avance de las reglas, permisos y derechos sobre áreas para el fracking",
-      "note": "Revisar pronunciamientos de la Agencia Nacional de Hidrocarburos y el Gobierno."
-     },
-     {
-      "text": "Primer pozo exploratorio de fracking previsto para el cuarto trimestre de 2027",
-      "note": "Revisar los reportes de Ecopetrol sobre el inicio de la perforación."
-     }
-    ],
-    "unknowns": [
-     "¿Aprobará Colombia el marco regulatorio que necesita el fracking?",
-     "¿Dará la Ofac la licencia para Venezuela?",
-     "¿Qué aliados compartirán la inversión y el riesgo?"
-    ]
-   }
   }
  ],
- "updatedAt": "2026-12-30T21:00:10.707383+00:00",
+ "updatedAt": "2026-12-31T11:32:43.353154+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5180,7 +5177,8 @@
   "2026-12-15-colombia-s-official-dollar-rate-is-3-502-50-peso",
   "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
-  "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-"
+  "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
+  "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4"
  ],
  "insights": {},
  "track": {
@@ -5188,7 +5186,7 @@
   "closed": 10,
   "held": 5,
   "expected": 62,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5389,6 +5387,13 @@
   {
    "id": "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
    "date": "2026-12-25",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
+   "date": "2026-12-31",
    "kind": "quote",
    "reason": "Market price of a single day; it no longer describes the current price.",
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
