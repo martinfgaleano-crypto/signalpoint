@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SignalPoint · El mercado en palabras simples</title>
+<script>
+/* The Instagram profile link opens the links page (/enlaces/), like a Linktree. Only a plain visit to the home page that comes from Instagram: a section (#...), ?de=, ?lang= or ?notrack= stay here. */
+(function(){try{
+  var l=location,r=document.referrer?new URL(document.referrer).hostname:"";
+  if(!/^\/(index\.html)?$/.test(l.pathname)||l.hash||/[?&](de|lang|notrack)=/.test(l.search)||r===l.hostname)return;
+  if(/(^|\.)instagram\.com$/i.test(r)||/Instagram/.test(navigator.userAgent))l.replace("/enlaces/");
+}catch(e){}})();
+</script>
 <style>
 /* Layout idea: quiet gallery. One glass bar, a large calm headline, white cards floating on a soft grey field, colour only where state lives. */
 :root{
