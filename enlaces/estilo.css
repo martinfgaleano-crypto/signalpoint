@@ -8,7 +8,6 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:4px;border-radius:6p
 .barra{border-bottom:1px solid var(--linea)}
 .barra .ancho{display:flex;justify-content:space-between;align-items:center;min-height:60px}
 .marca{display:inline-flex;align-items:center;gap:10px;font-weight:700;min-height:44px}
-.marca img{border-radius:7px;display:block}
 .barra .ir{font-weight:600;font-size:16px;min-height:44px;display:inline-flex;align-items:center;gap:6px}
 .barra .ir svg,.fila svg,.mas svg{color:var(--sol)}
 svg.fl{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -16,16 +15,15 @@ svg.fl{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-wid
 h1{margin:0;font-size:clamp(42px,12.4vw,68px);line-height:1;letter-spacing:-.045em;font-weight:750;text-wrap:balance}
 h1 em{display:block;font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.04em;color:var(--sol)}
 .portada p{margin:20px 0 0;font-size:18px;color:var(--suave);max-width:32em;text-wrap:pretty}
-.senal{display:block;width:100%;height:auto;margin:30px 0 6px;overflow:visible}
-.senal .trazo{fill:none;stroke:var(--azul);stroke-width:9;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
-.senal .punto{fill:var(--sol)}
+.logo{width:28px;height:28px;flex:none}
+.logo .centro{fill:var(--azul)}
+.logo.grande{display:block;width:148px;height:148px;margin:34px 0 22px}
+@media (min-width:720px){.portada .ancho{position:relative}.logo.grande{position:absolute;right:24px;bottom:0;width:170px;height:170px;margin:0}.portada .mas{margin-top:36px}}
 @media (prefers-reduced-motion:no-preference){
- .senal .trazo{animation:traza 1.3s cubic-bezier(.2,.8,.2,1) both}
- .senal .punto{animation:sale .3s 1.05s ease-out both}
+ .logo.grande .centro{transform-origin:13px 13px;animation:pulso 2.6s ease-in-out 3}
  .fila svg{transition:transform .18s ease-out}
 }
-@keyframes traza{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@keyframes sale{from{opacity:0}to{opacity:1}}
+@keyframes pulso{50%{transform:scale(1.28)}}
 .mas{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:650;border-bottom:1px solid currentColor}
 section{padding:44px 0;border-top:1px solid var(--linea)}
 section.b{background:var(--noche2)}
