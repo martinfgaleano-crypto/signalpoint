@@ -1,28 +1,28 @@
 {
- "generatedAt": "2027-01-01T11:30:16.240581+00:00",
+ "generatedAt": "2027-01-01T18:00:00.965992+00:00",
  "model": "claude-sonnet-5-5",
  "feeds": {
   "US Bureau of Labor Statistics": "0 via api.bls.gov (no release from last month yet)",
   "Federal Reserve": "2 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
-  "US Energy Information Administration": "2 (first date: Wed, 30 Dec 2026  09:00:00 EST)",
-  "Valora Analitik": "50 (first date: 2026-12-31 21:00:00)",
-  "Portafolio": "10 (first date: 2026-12-31T16:21:58-05:00)",
-  "La República": "60 (first date: Fri, 01 Jan 2027 07:11:35 +0000)",
-  "Bloomberg Línea": "24 (first date: Fri, 01 Jan 2027 10:00:00 +0000)",
-  "Bloomberg Línea (economía)": "6 (first date: Fri, 02 Oct 2026 12:16:50 +0000)",
-  "Semana (economía)": "24 (first date: Fri, 01 Jan 2027 11:19:59 +0000)",
-  "El Colombiano (negocios)": "24 (first date: Thu, 31 Dec 2026 22:40:33 GMT)",
+  "US Energy Information Administration": "1 (first date: Wed, 30 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2027-01-01 16:53:00)",
+  "Portafolio": "10 (first date: 2027-01-01T12:39:10-05:00)",
+  "La República": "60 (first date: Fri, 01 Jan 2027 17:58:33 +0000)",
+  "Bloomberg Línea": "23 (first date: Fri, 01 Jan 2027 10:00:00 +0000)",
+  "Bloomberg Línea (economía)": "5 (first date: Fri, 02 Oct 2026 12:16:50 +0000)",
+  "Semana (economía)": "20 (first date: Fri, 01 Jan 2027 12:14:07 +0000)",
+  "El Colombiano (negocios)": "19 (first date: Fri, 01 Jan 2027 13:46:45 GMT)",
   "Federal Reserve (monetary policy)": "1 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
   "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
   "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
   "US Census Bureau (economic indicators)": "0 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
   "CNBC Economy": "1 (first date: Thu, 31 Dec 2026 02:42:53 GMT)",
-  "CNBC Finance": "4 (first date: Wed, 30 Dec 2026 23:13:14 GMT)",
+  "CNBC Finance": "3 (first date: Wed, 30 Dec 2026 23:13:14 GMT)",
   "NPR Business": "6 (first date: Fri, 01 Jan 2027 04:12:44 -0500)",
   "NPR Economy": "2 (first date: Thu, 31 Dec 2026 17:17:39 -0500)",
   "PBS NewsHour (economy)": "2 (first date: Thu, 31 Dec 2026 13:39:13 -0500)",
-  "CBS MoneyWatch": "22 (first date: Fri, 01 Jan 2027 05:00:19 -0500)",
-  "The Guardian (US business)": "12 (first date: Thu, 31 Dec 2026 11:00:48 GMT)"
+  "CBS MoneyWatch": "22 (first date: Fri, 01 Jan 2027 12:24:37 -0500)",
+  "The Guardian (US business)": "11 (first date: Thu, 31 Dec 2026 11:00:48 GMT)"
  },
  "briefs": [
   {
@@ -467,27 +467,416 @@
      "¿Seguirá bajando el petróleo pese a los riesgos en Oriente Medio?"
     ]
    }
+  },
+  {
+   "id": "2026-12-31-trump-raises-us-tariff-on-canadian-cars-and-auto",
+   "title": "Trump raises US tariff on Canadian cars and auto parts to 35% from 25%",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "CBS MoneyWatch",
+    "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+   },
+   "summary": "President Trump signed a proclamation raising the US tariff, a tax on imports, on Canadian passenger vehicles and auto parts to 35% from 25%. For goods that qualify under the 2020 US-Mexico-Canada Agreement, the higher rate applies only to the value of non-US content. The White House says the move responds to Canada's retaliatory tariffs. The duties take effect within one week of publication in the Federal Register.",
+   "actors": [
+    {
+     "name": "Canadian automakers and parts makers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Their cars and parts now face a 35% US tariff, up from 25%."
+    },
+    {
+     "name": "US car buyers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Sen. Ron Wyden says the tariffs will drive up the cost of cars, and economists say tariffs are often passed on to consumers."
+    },
+    {
+     "name": "US automakers",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Tariff supporters say the measures protect domestic manufacturing, but Ontario Premier Doug Ford says the fight puts US auto jobs at risk."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Publication of the proclamation in the Federal Register and start of the new 35% rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Federal Register; the source says the rate starts within one week of publication."
+    },
+    {
+     "text": "What will Canada decide to do in response to the new tariffs?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Watch statements from Prime Minister Mark Carney and Ontario Premier Doug Ford."
+    },
+    {
+     "text": "Whether US and Canada trade talks restart",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official statements from both governments."
+    }
+   ],
+   "unknowns": [
+    "How much of the cost will reach US car buyers?",
+    "Will Canada raise its own tariffs on US vehicles?",
+    "When exactly will the new rate start?"
+   ],
+   "tags": [
+    "tariffs",
+    "Canada",
+    "autos",
+    "Trump",
+    "trade"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of cars",
+      "es": "Precios de los carros",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Tariffs are taxes on imports and tend to be passed on to buyers in higher prices.",
+      "why_es": "Los aranceles son impuestos a las importaciones y suelen trasladarse a los compradores en precios más altos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Trump sube a 35 % el arancel de EE. UU. a carros y autopartes de Canadá, desde 25 %",
+    "summary": "El presidente Trump firmó una proclama que sube a 35 % el arancel, un impuesto a las importaciones, a los vehículos de pasajeros y autopartes de Canadá, desde 25 %. Para los productos que cumplen el acuerdo entre EE. UU., México y Canadá de 2020, la tarifa más alta solo se aplica al valor del contenido que no es estadounidense. La Casa Blanca dice que responde a los aranceles de represalia de Canadá. Los nuevos aranceles empiezan a regir dentro de una semana de su publicación en el Registro Federal.",
+    "actors": [
+     {
+      "name": "Fabricantes canadienses de carros y autopartes",
+      "reason": "Sus productos ahora enfrentan un arancel de 35 % en EE. UU., frente a 25 %."
+     },
+     {
+      "name": "Compradores de carros en EE. UU.",
+      "reason": "El senador Ron Wyden dice que los aranceles encarecerán los carros, y los economistas señalan que suelen trasladarse a los consumidores."
+     },
+     {
+      "name": "Fabricantes de carros de EE. UU.",
+      "reason": "Quienes defienden los aranceles dicen que protegen la industria local, pero el premier de Ontario, Doug Ford, dice que ponen en riesgo empleos del sector en EE. UU."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Publicación de la proclama en el Registro Federal y entrada en vigor de la tarifa de 35 %",
+      "note": "Revisar el Registro Federal; la fuente dice que empieza dentro de una semana de su publicación."
+     },
+     {
+      "text": "¿Qué decidirá hacer Canadá en respuesta a los nuevos aranceles?",
+      "note": "Seguir los comunicados del primer ministro Mark Carney y de Doug Ford."
+     },
+     {
+      "text": "Si se reanudan las conversaciones comerciales entre EE. UU. y Canadá",
+      "note": "Revisar comunicados oficiales de ambos gobiernos."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto del costo llegará a los compradores de carros en EE. UU.?",
+     "¿Subirá Canadá sus propios aranceles a los vehículos de EE. UU.?",
+     "¿Cuándo exactamente empezará a regir la nueva tarifa?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-us-weekly-jobless-claims-rose-6-000-to-188-000-s",
+   "title": "US weekly jobless claims rose 6,000 to 188,000, still near the lowest since 1969",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "PBS NewsHour (Associated Press)",
+    "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows"
+   },
+   "summary": "The Labor Department reported that 188,000 Americans filed for unemployment benefits last week, up 6,000 from the week before. Two weeks ago the figure was 180,000, the lowest since 1969. The four-week average rose 1,750 to 186,250. Claims are a rough gauge of layoffs, and they have stayed below 200,000 since mid-November. Hiring is still slow, and employers cut 6,000 jobs in November, according to the government.",
+   "actors": [
+    {
+     "name": "US workers who lose their jobs",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Layoffs are uncommon, but slow hiring makes it harder for those out of work to find a new job."
+    },
+    {
+     "name": "US employers",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Few layoffs suggest they are keeping their staff, even though they are hiring slowly."
+    },
+    {
+     "name": "Fed policymakers",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "Claims are one of the signals economists use to read where the job market is headed."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Next weekly jobless claims report from the Labor Department",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check whether claims stay below 200,000, as they have since mid-November."
+    },
+    {
+     "text": "Next monthly government jobs report, including the unemployment rate",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the unemployment rate with the current 4% and see whether employers add or cut jobs."
+    }
+   ],
+   "unknowns": [
+    "Will slow hiring eventually lead to more layoffs?",
+    "How much is AI adoption affecting hiring decisions?"
+   ],
+   "tags": [
+    "jobless claims",
+    "US labor market",
+    "layoffs",
+    "unemployment",
+    "Labor Department"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": 0,
+      "good": 1,
+      "why_en": "When layoffs stay rare, workers who have a job tend to keep it, though slow hiring limits new openings.",
+      "why_es": "Cuando hay pocos despidos, quienes tienen empleo suelen conservarlo, aunque la contratación lenta limita las vacantes nuevas."
+     }
+    ]
+   },
+   "es": {
+    "title": "Las solicitudes semanales de subsidio por desempleo en EE. UU. subieron 6.000 a 188.000, cerca del nivel más bajo desde 1969",
+    "summary": "El Departamento de Trabajo informó que 188.000 estadounidenses pidieron el subsidio por desempleo la semana pasada, 6.000 más que la semana anterior. Hace dos semanas la cifra fue de 180.000, la más baja desde 1969. El promedio de cuatro semanas subió 1.750, a 186.250. Estas solicitudes sirven para medir los despidos y llevan por debajo de 200.000 desde mediados de noviembre. La contratación sigue lenta y, según el Gobierno, las empresas recortaron 6.000 empleos en noviembre.",
+    "actors": [
+     {
+      "name": "Trabajadores de EE. UU. que pierden su empleo",
+      "reason": "Los despidos son poco comunes, pero la contratación lenta dificulta conseguir un nuevo trabajo."
+     },
+     {
+      "name": "Empresas de EE. UU.",
+      "reason": "Pocos despidos sugieren que conservan a su personal, aunque contraten despacio."
+     },
+     {
+      "name": "Responsables de la Fed",
+      "reason": "Las solicitudes son una de las señales que los economistas usan para saber hacia dónde va el mercado laboral."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Próximo informe semanal de solicitudes de subsidio del Departamento de Trabajo",
+      "note": "Revisar si las solicitudes siguen por debajo de 200.000, como desde mediados de noviembre."
+     },
+     {
+      "text": "Próximo informe mensual de empleo del Gobierno, con la tasa de desempleo",
+      "note": "Comparar la tasa con el 4 % actual y ver si las empresas crean o recortan empleos."
+     }
+    ],
+    "unknowns": [
+     "¿La contratación lenta terminará provocando más despidos?",
+     "¿Cuánto influye el uso de la inteligencia artificial en las decisiones de contratación?"
+    ]
+   }
+  },
+  {
+   "id": "2027-01-01-analysts-expect-colombia-s-economy-to-grow-1-6-t",
+   "title": "Analysts expect Colombia's economy to grow 1.6% to 2% in 2027, with inflation near 5.5%",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2027-01-01",
+   "evidence": "B",
+   "source": {
+    "name": "El Colombiano (with Colprensa and Diario La República)",
+    "url": "https://www.elcolombiano.com/negocios/cuanto-crecera-la-economia-colombiana-y-la-inflacion-en-2027-CL45392264"
+   },
+   "summary": "The business association Anif expects Colombia's GDP to grow 1.6% in 2027, against 2.1% in 2026. Grupo Cibest cut its forecast from 2.4% to 2%, and the average of the 20 analysts in the Citi November survey is also 2%. Anif sees inflation falling from 6.7% in 2026 to 5.5% in 2027, and unemployment rising from 8% to 9.4%. Anif expects the BanRep rate to go from 12.25% to 10.25%, Cibest sees it ending 2027 at 11.5%, and the Citi survey at 11.15%. Cibest and Anif expect the fiscal deficit to rise from 7.6% to 7.9% of GDP.",
+   "actors": [
+    {
+     "name": "Colombian households",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Anif expects unemployment to rise to 9.4% and prices to stay above the BanRep target."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Sticky inflation limits its room to cut the interest rate, according to the source."
+    },
+    {
+     "name": "National Government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Cibest and Anif project a larger deficit of 7.9% of GDP, and Cibest sees gross debt reaching 68.4% of GDP."
+    },
+    {
+     "name": "Construction sector",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Cibest expects construction to grow 4.2%, driven by infrastructure and housing projects."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Will Colombian inflation rise, hold or fall in the first months of 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Cibest says inflation could reach a peak of 7.5% in May; compare with monthly DANE releases."
+    },
+    {
+     "text": "What will BanRep decide on the interest rate at its next meetings?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare decisions with the forecasts of 10.25% (Anif) and 11.5% (Cibest) for year end."
+    },
+    {
+     "text": "How fast will unemployment move during 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE monthly figures with Anif's 9.4% forecast."
+    }
+   ],
+   "unknowns": [
+    "How much will the 10.1% minimum wage rise cost in jobs and prices?",
+    "Will El Niño push food and energy prices up as much as feared?",
+    "Will the fiscal adjustment of about 30 trillion pesos be carried out?"
+   ],
+   "tags": [
+    "Colombia",
+    "GDP",
+    "inflation",
+    "interest rates",
+    "unemployment",
+    "fiscal deficit"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If inflation stays high, the central bank tends to cut its rate slowly, so loans stay expensive.",
+      "why_es": "Si la inflación sigue alta, el Banco de la República suele bajar su tasa despacio y los créditos siguen caros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If forecasts hold, prices still rise but more slowly than in 2026.",
+      "why_es": "Si los pronósticos se cumplen, los precios siguen subiendo pero más despacio que en 2026."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Slower growth tends to mean fewer new jobs.",
+      "why_es": "Un menor crecimiento suele traducirse en menos empleos nuevos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "If rates fall slowly, a CDT tends to keep paying relatively high returns.",
+      "why_es": "Si las tasas bajan despacio, un CDT suele seguir pagando rendimientos relativamente altos."
+     }
+    ]
+   },
+   "es": {
+    "title": "Analistas esperan que la economía colombiana crezca entre 1,6 % y 2 % en 2027 y la inflación cierre cerca de 5,5 %",
+    "summary": "Anif, la asociación de entidades financieras, prevé que el PIB de Colombia crezca 1,6 % en 2027, frente a 2,1 % en 2026. Grupo Cibest bajó su pronóstico de 2,4 % a 2 %, y el promedio de los 20 analistas de la encuesta de Citi de noviembre también es 2 %. Anif ve la inflación bajando de 6,7 % en 2026 a 5,5 % en 2027, y el desempleo subiendo de 8 % a 9,4 %. Anif espera que la tasa del Banco de la República pase de 12,25 % a 10,25 %, Cibest la ve en 11,5 % al cierre de 2027 y la encuesta de Citi en 11,15 %. Cibest y Anif proyectan que el déficit fiscal suba de 7,6 % a 7,9 % del PIB.",
+    "actors": [
+     {
+      "name": "Hogares colombianos",
+      "reason": "Anif espera que el desempleo suba a 9,4 % y que los precios sigan por encima de la meta del Banco de la República."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Según la fuente, una inflación persistente limita su margen para bajar la tasa de interés."
+     },
+     {
+      "name": "Gobierno Nacional",
+      "reason": "Cibest y Anif proyectan un déficit mayor, de 7,9 % del PIB, y Cibest ve la deuda bruta en 68,4 % del PIB."
+     },
+     {
+      "name": "Sector construcción",
+      "reason": "Cibest espera que la construcción crezca 4,2 %, impulsada por proyectos de infraestructura y vivienda."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Subirá, se mantendrá o bajará la inflación en Colombia en los primeros meses de 2027?",
+      "note": "Cibest dice que la inflación podría llegar a un máximo de 7,5 % en mayo; comparar con los datos mensuales del DANE."
+     },
+     {
+      "text": "¿Qué decidirá el Banco de la República sobre la tasa de interés en sus próximas reuniones?",
+      "note": "Comparar las decisiones con los pronósticos de cierre de 10,25 % (Anif) y 11,5 % (Cibest)."
+     },
+     {
+      "text": "¿Qué tan rápido se moverá el desempleo durante 2027?",
+      "note": "Comparar las cifras mensuales del DANE con el pronóstico de 9,4 % de Anif."
+     }
+    ],
+    "unknowns": [
+     "¿Cuánto costará en empleos y precios el alza de 10,1 % del salario mínimo?",
+     "¿El fenómeno de El Niño subirá los precios de alimentos y energía tanto como se teme?",
+     "¿Se cumplirá el ajuste fiscal de unos $30 billones?"
+    ]
+   }
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "title": "Empresarios piden fortalecer la inversión para recuperar el empleo formal, tras repunte del desempleo en Colombia",
+   "url": "https://www.portafolio.co/economia/empleo/empresarios-piden-fortalecer-la-inversion-para-recuperar-el-empleo-formal-tras-repunte-del-desempleo-en-colombia-509400",
+   "errors": [
+    "unexpected field: meaning_es_note",
+    "event is outside freshness window"
+   ]
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "errors": [
+    "unexpected field: meaning_es_note"
+   ]
+  }
+ ],
  "candidates": {
-  "from_feeds": 252,
-  "after_filter": 69,
+  "from_feeds": 238,
+  "after_filter": 62,
   "sample": [
-   "How is AI adoption impacting jobs?",
-   "Tope de los arriendos podría llegar hasta casi 7% el próximo año debido a la inflación",
-   "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "Dólar en Colombia abre al alza en $3.435 ante firmeza global del índice DXY",
    "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+   "Empresarios piden fortalecer la inversión para recuperar el empleo formal, tras repunte de",
    "Unemployment benefit applications rise slightly but stay near historic lows",
+   "Analistas prevén menor crecimiento económico, inflación de 5,2% y tasas altas para 2027",
+   "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
    "Inflación, PIB y desempleo: las perspectivas de la economía colombiana para el inicio de 2",
-   "Gobierno prepara nuevo beneficio tributario para exportadores: servirá para pagar renta, I"
+   "Dólar en Colombia se dispara a $3.470 en el último día de mercados del año"
   ],
   "dropped": {
-   "seen": 17,
+   "seen": 19,
    "skip": 6,
-   "no_topic": 146,
-   "duplicate": 3
+   "no_topic": 137,
+   "duplicate": 5
   },
   "raw_sample": [
    [
@@ -506,30 +895,45 @@
     "Pipelines bypassing Strait of Hormuz provide critical outlets for Midd"
    ],
    [
-    "A",
-    0,
-    "U.S. natural gas pipeline exports to Mexico hit record high in 3rd qua"
-   ],
-   [
     "B",
-    1,
-    "Industria cosmética y de aseo en Colombia crecería 3,4 % en ventas dur"
+    0,
+    "En 2026 Colombia alcanzó la venta más alta de carros nuevos en su hist"
    ],
    [
     "B",
     0,
-    "Susie Wolff y la estrategia comercial para devolver a las mujeres a la"
+    "El 55 % de las microempresas en Colombia acepta billeteras digitales, "
+   ],
+   [
+    "B",
+    0,
+    "Precio de la gasolina en Colombia sube $1.770 desde hoy: así queda el "
    ]
   ]
  },
  "this_run": [
-  "NPR Business | How is AI adoption impacting jobs?",
-  "La República | Tope de los arriendos podría llegar hasta casi 7% el próximo año debido a la inflación",
-  "The Guardian (US business) | Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-  "Valora Analitik | Dólar en Colombia abre al alza en $3.435 ante firmeza global del índice DXY",
-  "CBS MoneyWatch | Trump raises U.S. tariffs on Canadian cars and auto parts to 35%"
+  "CBS MoneyWatch | Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+  "Portafolio | Empresarios piden fortalecer la inversión para recuperar el empleo formal, tras repunte de",
+  "PBS NewsHour (economy) | Unemployment benefit applications rise slightly but stay near historic lows",
+  "El Colombiano (negocios) | Analistas prevén menor crecimiento económico, inflación de 5,2% y tasas altas para 2027",
+  "The Guardian (US business) | Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+  "NPR Business | The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+  "Bloomberg Línea (economía) | Inflación, PIB y desempleo: las perspectivas de la economía colombiana para el inicio de 2",
+  "Valora Analitik | Dólar en Colombia se dispara a $3.470 en el último día de mercados del año"
  ],
  "duplicates_skipped": [
+  {
+   "title": "Alza de gasolina y Acpm sumaría 0,30 puntos a la inflación de enero: Ley de Rescate aportaría hasta 0,70 en 2027",
+   "url": "https://www.portafolio.co/economia/impuestos/alza-de-gasolina-y-acpm-sumaria-0-30-puntos-a-la-inflacion-de-enero-ley-de-rescate-aportaria-hasta-0-70-en-509395",
+   "duplicate_of": "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Analistas prevén menor crecimiento económico, 5,2% de inflación y tasas altas",
+   "url": "https://www.larepublica.co/economia/analistas-preven-menor-crecimiento-economico-inflacion-de-5-2-y-tasas-altas-para-2027-4557270",
+   "duplicate_of": "https://www.elcolombiano.com/negocios/cuanto-crecera-la-economia-colombiana-y-la-inflacion-en-2027-CL45392264",
+   "why": "title 90% the same"
+  },
   {
    "title": "El desempleo en Colombia subió al 8,2 % en noviembre: la tasa de ocupación registró caídas",
    "url": "https://www.semana.com/economia/macroeconomia/articulo/el-desempleo-en-colombia-subio-al-82-en-noviembre-la-tasa-de-ocupacion-registro-caidas/202638/",
@@ -634,20 +1038,115 @@
    "decision": "publish",
    "reviewModel": "claude-opus-5-5",
    "publishedAt": "2027-01-01T11:31:36.652655+00:00"
+  },
+  {
+   "id": "2026-12-31-trump-raises-us-tariff-on-canadian-cars-and-auto",
+   "title": "Trump raises US tariff on Canadian cars and auto parts to 35% from 25%",
+   "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": [],
+    "minor": [
+     "'Federal Register' is not explained; adding a short gloss (the US government's official journal) would help readers with no finance training.",
+     "The source itself is inconsistent: it says vehicles previously faced 25%, but also that Trump announced 50% tariffs on Canadian vehicles in August. The draft correctly follows the lead figure (25%), but the editor may want to note the ambiguity.",
+     "The Spanish text mixes 'arancel' and 'tarifa' for the same tax; using 'arancel' throughout would be clearer.",
+     "The Ford attribution slightly shifts the subject: in English it is 'the fight' that puts jobs at risk, while in Spanish it is the tariffs ('ponen en riesgo'). The meaning is essentially the same.",
+     "The story has only an indirect link to Colombia, so its relevance for a young Colombian reader is limited."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "title": "Empresarios piden fortalecer la inversión para recuperar el empleo formal, tras repunte del desempleo en Colombia",
+   "url": "https://www.portafolio.co/economia/empleo/empresarios-piden-fortalecer-la-inversion-para-recuperar-el-empleo-formal-tras-repunte-del-desempleo-en-colombia-509400",
+   "gate": "fail",
+   "errors": [
+    "unexpected field: meaning_es_note",
+    "event is outside freshness window"
+   ],
+   "decision": "reject"
+  },
+  {
+   "id": "2026-12-31-us-weekly-jobless-claims-rose-6-000-to-188-000-s",
+   "title": "US weekly jobless claims rose 6,000 to 188,000, still near the lowest since 1969",
+   "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": false,
+    "relevance": 3,
+    "issues": [
+     "Actor 'US employers' is rated 'favorable', but the source does not support it. The source only says layoffs are uncommon and hiring is sluggish. It says nothing about employers benefiting, and low layoffs alone do not show a favorable impact on employers. 'Undetermined' or 'mixed' would fit the source better."
+    ],
+    "minor": [
+     "The 'meaning' move 'Jobs and raises' says nothing about raises, and the source does not cover wages. 'Jobs' alone would be more accurate.",
+     "The 'meaning' move pairs 'dir' 0 (no change) with 'good' 1, which reads oddly. The why_en text describes a mixed picture (few layoffs, slow hiring), so the positive sign is weakly justified.",
+     "The English title uses 'jobless claims' without explaining it. The summary does explain it (filing for unemployment benefits), but a plainer title would help non-finance readers."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2027-01-01-analysts-expect-colombia-s-economy-to-grow-1-6-t",
+   "title": "Analysts expect Colombia's economy to grow 1.6% to 2% in 2027, with inflation near 5.5%",
+   "url": "https://www.elcolombiano.com/negocios/cuanto-crecera-la-economia-colombiana-y-la-inflacion-en-2027-CL45392264",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "The English summary uses 'BanRep rate' without saying that BanRep is Colombia's central bank (Banco de la República). The Spanish version names it in full.",
+     "The English summary calls Anif a 'business association'. The source and the Spanish version describe it as the national association of financial institutions.",
+     "The title's 'inflation near 5.5%' matches the Anif and Cibest forecasts, but the Citi survey average is 5.27% and the source headline uses 5.2%. 'Between 5.3% and 5.5%' would be more precise.",
+     "The 'Loan and card rates' move has dir 0, while its explanation says the central bank is cutting rates slowly. Forecasts show rates rising first (Cibest expects 12.75% in the first quarter) and then falling gradually. Dir 0 is defensible, but the wording could say 'stay high for longer'."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "fixed": {
+    "review": {
+     "pass": false,
+     "relevance": 5,
+     "issues": [
+      "Watch item 1 ('How much will Colombian inflation rise in the first months of 2027?' / '¿Cuánto subirá la inflación…?') assumes inflation will rise and leaves out that it could hold steady or fall. Cibest's 7.5% May peak is only a possibility ('podría'), and all three forecasts point to moderation. Rephrase neutrally, e.g. 'Will inflation rise, hold or fall in the first months of 2027?'"
+     ],
+     "minor": [
+      "The English summary calls Anif a 'business association'. The source identifies it as the Asociación Nacional de Instituciones Financieras, and the Spanish version says 'asociación de entidades financieras'. Aligning the English ('financial institutions association') would be more precise.",
+      "The English summary and title area use the abbreviation 'BanRep' without explaining it; consider 'the central bank (Banco de la República)' on first mention. The Spanish version spells it out.",
+      "The 'Loan and card rates' move uses dir 0, but its own explanation and the source forecasts describe rates falling slowly (12.25% to 10.25–11.5%, after a possible Q1 rise to 12.75%). dir -1 with a 'slowly' qualifier may fit better; the same applies to the CDT move.",
+      "The English title says inflation 'near 5.5%' while the Citi survey average is 5.27% and the source headline says 5.2%. This is acceptable as a range, but 'between 5.3% and 5.5%' would be more exact.",
+      "The first English unknown is phrased as a statement with a question mark ('How much the 10.1% minimum wage rise will cost…?'). Use 'How much will the 10.1% minimum wage rise cost…?'"
+     ]
+    },
+    "numbers_missing": []
+   },
+   "publishedAt": "2027-01-01T18:02:16.564730+00:00"
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "gate": "fail",
+   "errors": [
+    "unexpected field: meaning_es_note"
+   ],
+   "decision": "reject"
   }
  ],
  "lifecycle": {
   "withdrawn": [],
   "expired": [
    {
-    "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
-    "date": "2027-01-01",
-    "kind": "quote",
-    "reason": "Market price of a single day; it no longer describes the current price.",
-    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
-   },
-   {
-    "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
+    "id": "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
     "date": "2027-01-01",
     "kind": "quote",
     "reason": "Market price of a single day; it no longer describes the current price.",
@@ -657,11 +1156,11 @@
   "possible_duplicates": []
  },
  "insight_status": {
-  "checkedAt": "2027-01-01T11:31:36.652683+00:00",
+  "checkedAt": "2027-01-01T18:02:16.564763+00:00",
   "stories": 40,
   "with_analysis": 0,
   "missing": [
-   "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
+   "2027-01-01-analysts-expect-colombia-s-economy-to-grow-1-6-t",
    "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
    "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
    "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
@@ -708,7 +1207,7 @@
  "insight_checks": [],
  "budget": {
   "calls": {
-   "draft": 4,
+   "draft": 6,
    "review": 4
   },
   "limits": {
@@ -717,27 +1216,27 @@
   },
   "max_publish": 8,
   "day_max": 12,
-  "fixes": 0,
+  "fixes": 1,
   "tokens": {
    "draft": {
-    "in": 18184,
-    "out": 6364
+    "in": 34157,
+    "out": 11995
    },
    "review": {
-    "in": 16333,
-    "out": 3501
+    "in": 20854,
+    "out": 5590
    }
   },
   "money": {
-   "run_usd": 0.2354,
-   "today_usd": 0.2354,
+   "run_usd": 0.3835,
+   "today_usd": 0.6189,
    "allow_today_usd": 0.7692,
-   "run_limit_usd": 0.3846,
-   "month_usd": 0.2354,
+   "run_limit_usd": 0.7692,
+   "month_usd": 0.6189,
    "month_cap_usd": 20.0
   },
   "hit": [
-   "drafting stopped: call or money budget reached (draft 4/30, review 4/30, US$0.24 of US$0.38 this run)"
+   "drafting stopped: call or money budget reached (draft 6/30, review 4/30, US$0.62 of US$0.77 this run)"
   ]
  }
 }

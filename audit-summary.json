@@ -2003,7 +2003,7 @@
    "insight_status": {
     "with_analysis": 0,
     "missing": [
-     "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
+     "2027-01-01-analysts-expect-colombia-s-economy-to-grow-1-6-t",
      "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
      "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
      "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
@@ -2046,15 +2046,15 @@
     ],
     "removed": []
    },
-   "drafted": 4,
-   "rejected_by_gate": 0,
-   "held_by_review": 2,
-   "published": 2,
+   "drafted": 7,
+   "rejected_by_gate": 2,
+   "held_by_review": 4,
+   "published": 3,
    "held_by_publish_limit": 0,
-   "fixed_then_published": 0,
+   "fixed_then_published": 1,
    "last_run": {
     "calls": {
-     "draft": 4,
+     "draft": 6,
      "review": 4
     },
     "limits": {
@@ -2063,30 +2063,30 @@
     },
     "max_publish": 8,
     "day_max": 12,
-    "fixes": 0,
+    "fixes": 1,
     "tokens": {
      "draft": {
-      "in": 18184,
-      "out": 6364
+      "in": 34157,
+      "out": 11995
      },
      "review": {
-      "in": 16333,
-      "out": 3501
+      "in": 20854,
+      "out": 5590
      }
     },
     "money": {
-     "run_usd": 0.2354,
-     "today_usd": 0.2354,
+     "run_usd": 0.3835,
+     "today_usd": 0.6189,
      "allow_today_usd": 0.7692,
-     "run_limit_usd": 0.3846,
-     "month_usd": 0.2354,
+     "run_limit_usd": 0.7692,
+     "month_usd": 0.6189,
      "month_cap_usd": 20.0
     },
     "hit": [
-     "drafting stopped: call or money budget reached (draft 4/30, review 4/30, US$0.24 of US$0.38 this run)"
+     "drafting stopped: call or money budget reached (draft 6/30, review 4/30, US$0.62 of US$0.77 this run)"
     ]
    },
-   "short_of_min": 3
+   "short_of_min": 2
   }
  }
 }

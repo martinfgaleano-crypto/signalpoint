@@ -1,108 +1,154 @@
 {
  "briefs": [
   {
-   "id": "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
-   "title": "The dollar opened at 3,435 pesos in Colombia, up 16.85 pesos from yesterday's close",
+   "id": "2027-01-01-analysts-expect-colombia-s-economy-to-grow-1-6-t",
+   "title": "Analysts expect Colombia's economy to grow 1.6% to 2% in 2027, with inflation near 5.5%",
    "category": "Macro data",
    "region": "Colombia",
-   "eventDate": "2026-12-30",
+   "eventDate": "2027-01-01",
    "evidence": "B",
    "source": {
-    "name": "Valora Analitik",
-    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-435-ante-firmeza-global-del-indice-dxy/"
+    "name": "El Colombiano (with Colprensa and Diario La República)",
+    "url": "https://www.elcolombiano.com/negocios/cuanto-crecera-la-economia-colombiana-y-la-inflacion-en-2027-CL45392264"
    },
-   "summary": "The dollar opened at 3,435 pesos on the last trading day of the year, up 16.85 pesos from yesterday's close of 3,418.15 pesos. Valora Analitik says the US dollar is strong worldwide and oil prices fell. The DXY index, which measures the dollar against other major currencies, stood at 106.91, near a 22-month high. Andrés Sánchez of Credicorp Capital expects the Colombian dollar to trade between 3,401 and 3,447 pesos.",
+   "summary": "The business association Anif expects Colombia's GDP to grow 1.6% in 2027, against 2.1% in 2026. Grupo Cibest cut its forecast from 2.4% to 2%, and the average of the 20 analysts in the Citi November survey is also 2%. Anif sees inflation falling from 6.7% in 2026 to 5.5% in 2027, and unemployment rising from 8% to 9.4%. Anif expects the BanRep rate to go from 12.25% to 10.25%, Cibest sees it ending 2027 at 11.5%, and the Citi survey at 11.15%. Cibest and Anif expect the fiscal deficit to rise from 7.6% to 7.9% of GDP.",
    "actors": [
     {
-     "name": "Colombian importers and people who pay in dollars",
+     "name": "Colombian households",
      "ticker": "",
      "impact": "adverse",
-     "reason": "A higher dollar makes imported goods and dollar payments cost more in pesos."
+     "reason": "Anif expects unemployment to rise to 9.4% and prices to stay above the BanRep target."
     },
     {
-     "name": "Colombian exporters and people who receive dollars",
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "Sticky inflation limits its room to cut the interest rate, according to the source."
+    },
+    {
+     "name": "National Government",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Cibest and Anif project a larger deficit of 7.9% of GDP, and Cibest sees gross debt reaching 68.4% of GDP."
+    },
+    {
+     "name": "Construction sector",
      "ticker": "",
      "impact": "favorable",
-     "reason": "Each dollar they receive converts into more pesos."
-    },
-    {
-     "name": "Oil producers",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Brent fell about 2% to US$87.54 per barrel and WTI fell more than 1% to US$77.43 after US crude stocks rose."
+     "reason": "Cibest expects construction to grow 4.2%, driven by infrastructure and housing projects."
     }
    ],
    "watch": [
     {
-     "text": "What will the Fed minutes, due at 2:00 p.m. today, say about interest rates in 2027?",
-     "due": "2026-12-30",
+     "text": "Will Colombian inflation rise, hold or fall in the first months of 2027?",
+     "due": "",
      "status": "open",
      "kind": "observation",
-     "note": "Check the Fed's published minutes and the dollar's reaction."
+     "note": "Cibest says inflation could reach a peak of 7.5% in May; compare with monthly DANE releases."
     },
     {
-     "text": "What will the Fed decide at its next meeting?",
-     "due": "2027-01-27",
+     "text": "What will BanRep decide on the interest rate at its next meetings?",
+     "due": "",
      "status": "open",
      "kind": "observation",
-     "note": "Compare the Fed decision with the 85% chance of a 25 basis point rise that the source reports the market assigns."
+     "note": "Compare decisions with the forecasts of 10.25% (Anif) and 11.5% (Cibest) for year end."
+    },
+    {
+     "text": "How fast will unemployment move during 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare DANE monthly figures with Anif's 9.4% forecast."
     }
    ],
    "unknowns": [
-    "Where will the dollar close the last session of the year?",
-    "Will the Fed minutes change expectations for rates in 2027?",
-    "Will oil keep falling despite the risks in the Middle East?"
+    "How much will the 10.1% minimum wage rise cost in jobs and prices?",
+    "Will El Niño push food and energy prices up as much as feared?",
+    "Will the fiscal adjustment of about 30 trillion pesos be carried out?"
    ],
    "tags": [
-    "dollar",
     "Colombia",
-    "DXY",
-    "oil",
-    "Fed"
+    "GDP",
+    "inflation",
+    "interest rates",
+    "unemployment",
+    "fiscal deficit"
    ],
    "meaning": {
     "moves": [
      {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": 1,
-      "good": 0,
-      "why_en": "A strong dollar worldwide tends to lift the dollar in pesos, which hurts whoever pays in dollars and helps whoever receives them.",
-      "why_es": "Un dólar fuerte en el mundo suele subir el dólar en pesos, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+      "en": "Loan and card rates",
+      "es": "Tasas de préstamos y tarjetas",
+      "dir": 0,
+      "good": -1,
+      "why_en": "If inflation stays high, the central bank tends to cut its rate slowly, so loans stay expensive.",
+      "why_es": "Si la inflación sigue alta, el Banco de la República suele bajar su tasa despacio y los créditos siguen caros."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": -1,
+      "good": 1,
+      "why_en": "If forecasts hold, prices still rise but more slowly than in 2026.",
+      "why_es": "Si los pronósticos se cumplen, los precios siguen subiendo pero más despacio que en 2026."
+     },
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y salarios",
+      "dir": -1,
+      "good": -1,
+      "why_en": "Slower growth tends to mean fewer new jobs.",
+      "why_es": "Un menor crecimiento suele traducirse en menos empleos nuevos."
+     },
+     {
+      "en": "What a CDT pays",
+      "es": "Lo que paga un CDT",
+      "dir": 0,
+      "good": 1,
+      "why_en": "If rates fall slowly, a CDT tends to keep paying relatively high returns.",
+      "why_es": "Si las tasas bajan despacio, un CDT suele seguir pagando rendimientos relativamente altos."
      }
     ]
    },
    "es": {
-    "title": "El dólar abrió en 3.435 pesos en Colombia, 16,85 pesos más que el cierre de ayer",
-    "summary": "El dólar abrió en 3.435 pesos en la última sesión del año, 16,85 pesos más que el cierre de ayer (3.418,15 pesos). Según Valora Analitik, el dólar está fuerte en el mundo y el petróleo bajó. El índice DXY, que mide el dólar frente a otras monedas grandes, está en 106,91, cerca de su máximo en 22 meses. Andrés Sánchez, de Credicorp Capital, espera que el dólar en Colombia se mueva entre 3.401 y 3.447 pesos.",
+    "title": "Analistas esperan que la economía colombiana crezca entre 1,6 % y 2 % en 2027 y la inflación cierre cerca de 5,5 %",
+    "summary": "Anif, la asociación de entidades financieras, prevé que el PIB de Colombia crezca 1,6 % en 2027, frente a 2,1 % en 2026. Grupo Cibest bajó su pronóstico de 2,4 % a 2 %, y el promedio de los 20 analistas de la encuesta de Citi de noviembre también es 2 %. Anif ve la inflación bajando de 6,7 % en 2026 a 5,5 % en 2027, y el desempleo subiendo de 8 % a 9,4 %. Anif espera que la tasa del Banco de la República pase de 12,25 % a 10,25 %, Cibest la ve en 11,5 % al cierre de 2027 y la encuesta de Citi en 11,15 %. Cibest y Anif proyectan que el déficit fiscal suba de 7,6 % a 7,9 % del PIB.",
     "actors": [
      {
-      "name": "Importadores y personas que pagan en dólares en Colombia",
-      "reason": "Un dólar más alto encarece en pesos los productos importados y los pagos en dólares."
+      "name": "Hogares colombianos",
+      "reason": "Anif espera que el desempleo suba a 9,4 % y que los precios sigan por encima de la meta del Banco de la República."
      },
      {
-      "name": "Exportadores y personas que reciben dólares",
-      "reason": "Cada dólar que reciben se convierte en más pesos."
+      "name": "Banco de la República",
+      "reason": "Según la fuente, una inflación persistente limita su margen para bajar la tasa de interés."
      },
      {
-      "name": "Productores de petróleo",
-      "reason": "El Brent bajó cerca de 2 % a US$87,54 por barril y el WTI más de 1 % a US$77,43 tras el aumento de inventarios en Estados Unidos."
+      "name": "Gobierno Nacional",
+      "reason": "Cibest y Anif proyectan un déficit mayor, de 7,9 % del PIB, y Cibest ve la deuda bruta en 68,4 % del PIB."
+     },
+     {
+      "name": "Sector construcción",
+      "reason": "Cibest espera que la construcción crezca 4,2 %, impulsada por proyectos de infraestructura y vivienda."
      }
     ],
     "watch": [
      {
-      "text": "¿Qué dirán las minutas de la Fed, previstas para las 2:00 p. m. de hoy, sobre las tasas de interés en 2027?",
-      "note": "Revisar las minutas publicadas por la Fed y la reacción del dólar."
+      "text": "¿Subirá, se mantendrá o bajará la inflación en Colombia en los primeros meses de 2027?",
+      "note": "Cibest dice que la inflación podría llegar a un máximo de 7,5 % en mayo; comparar con los datos mensuales del DANE."
      },
      {
-      "text": "¿Qué decidirá la Fed en su próxima reunión?",
-      "note": "Comparar la decisión con la probabilidad de 85 % de una subida de 25 puntos básicos que, según la fuente, asigna el mercado."
+      "text": "¿Qué decidirá el Banco de la República sobre la tasa de interés en sus próximas reuniones?",
+      "note": "Comparar las decisiones con los pronósticos de cierre de 10,25 % (Anif) y 11,5 % (Cibest)."
+     },
+     {
+      "text": "¿Qué tan rápido se moverá el desempleo durante 2027?",
+      "note": "Comparar las cifras mensuales del DANE con el pronóstico de 9,4 % de Anif."
      }
     ],
     "unknowns": [
-     "¿En cuánto cerrará el dólar la última sesión del año?",
-     "¿Las minutas de la Fed cambiarán las expectativas de tasas para 2027?",
-     "¿Seguirá bajando el petróleo pese a los riesgos en Oriente Medio?"
+     "¿Cuánto costará en empleos y precios el alza de 10,1 % del salario mínimo?",
+     "¿El fenómeno de El Niño subirá los precios de alimentos y energía tanto como se teme?",
+     "¿Se cumplirá el ajuste fiscal de unos $30 billones?"
     ]
    }
   },
@@ -5157,7 +5203,7 @@
    }
   }
  ],
- "updatedAt": "2027-01-01T11:31:36.816293+00:00",
+ "updatedAt": "2027-01-01T18:02:16.884598+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5182,6 +5228,7 @@
   "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
   "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
   "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+  "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
   "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-"
  ],
  "insights": {},
@@ -5404,6 +5451,13 @@
   },
   {
    "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+   "date": "2027-01-01",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
    "date": "2027-01-01",
    "kind": "quote",
    "reason": "Market price of a single day; it no longer describes the current price.",
