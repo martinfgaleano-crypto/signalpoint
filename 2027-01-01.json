@@ -1,0 +1,743 @@
+{
+ "generatedAt": "2027-01-01T11:30:16.240581+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "0 via api.bls.gov (no release from last month yet)",
+  "Federal Reserve": "2 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
+  "US Energy Information Administration": "2 (first date: Wed, 30 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2026-12-31 21:00:00)",
+  "Portafolio": "10 (first date: 2026-12-31T16:21:58-05:00)",
+  "La República": "60 (first date: Fri, 01 Jan 2027 07:11:35 +0000)",
+  "Bloomberg Línea": "24 (first date: Fri, 01 Jan 2027 10:00:00 +0000)",
+  "Bloomberg Línea (economía)": "6 (first date: Fri, 02 Oct 2026 12:16:50 +0000)",
+  "Semana (economía)": "24 (first date: Fri, 01 Jan 2027 11:19:59 +0000)",
+  "El Colombiano (negocios)": "24 (first date: Thu, 31 Dec 2026 22:40:33 GMT)",
+  "Federal Reserve (monetary policy)": "1 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "1 (first date: Thu, 31 Dec 2026 02:42:53 GMT)",
+  "CNBC Finance": "4 (first date: Wed, 30 Dec 2026 23:13:14 GMT)",
+  "NPR Business": "6 (first date: Fri, 01 Jan 2027 04:12:44 -0500)",
+  "NPR Economy": "2 (first date: Thu, 31 Dec 2026 17:17:39 -0500)",
+  "PBS NewsHour (economy)": "2 (first date: Thu, 31 Dec 2026 13:39:13 -0500)",
+  "CBS MoneyWatch": "22 (first date: Fri, 01 Jan 2027 05:00:19 -0500)",
+  "The Guardian (US business)": "12 (first date: Thu, 31 Dec 2026 11:00:48 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2027-01-01-ai-has-not-caused-many-job-losses-yet-but-hiring",
+   "title": "AI has not caused many job losses yet, but hiring of younger workers has slowed, NPR reports",
+   "category": "Macro data",
+   "region": "US",
+   "eventDate": "2027-01-01",
+   "evidence": "B",
+   "source": {
+    "name": "NPR Business",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs"
+   },
+   "summary": "NPR reports that the use of artificial intelligence (AI) at companies has not led to many job losses so far. The main effect it describes is a slowdown in hiring of younger workers. Uncertainty about what comes next is causing a lot of worry, according to the report.",
+   "actors": [
+    {
+     "name": "Younger workers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "NPR says companies have slowed hiring of younger workers as they adopt AI."
+    },
+    {
+     "name": "Workers in general",
+     "ticker": "",
+     "impact": "mixed",
+     "reason": "The report says few jobs have been lost so far, but uncertainty about the future is causing anxiety."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the slowdown in hiring of younger workers continues",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the monthly US jobs report from the Bureau of Labor Statistics for young workers."
+    },
+    {
+     "text": "Whether job losses linked to AI begin to appear",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check company layoff announcements and unemployment claims."
+    }
+   ],
+   "unknowns": [
+    "How large is the slowdown in hiring of younger workers?",
+    "Which industries are most affected?",
+    "How long will the low level of job losses last?"
+   ],
+   "tags": [
+    "AI",
+    "jobs",
+    "hiring",
+    "young workers",
+    "US"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Jobs and raises",
+      "es": "Empleo y aumentos de sueldo",
+      "dir": -1,
+      "good": -1,
+      "why_en": "If companies keep slowing hiring, entry-level jobs tend to be harder to find.",
+      "why_es": "Si las empresas siguen frenando la contratación, los empleos de entrada suelen ser más difíciles de conseguir."
+     }
+    ]
+   },
+   "es": {
+    "title": "La IA no ha causado muchos despidos, pero frenó la contratación de jóvenes, según NPR",
+    "summary": "NPR informa que el uso de inteligencia artificial (IA) en las empresas no ha causado muchos despidos hasta ahora. El efecto principal que describe es un freno en la contratación de trabajadores jóvenes. Según el reporte, la incertidumbre sobre lo que viene genera mucha preocupación.",
+    "actors": [
+     {
+      "name": "Trabajadores jóvenes",
+      "reason": "NPR dice que las empresas han frenado la contratación de jóvenes a medida que adoptan la IA."
+     },
+     {
+      "name": "Trabajadores en general",
+      "reason": "El reporte dice que hasta ahora se han perdido pocos empleos, pero la incertidumbre sobre el futuro genera ansiedad."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si el freno en la contratación de jóvenes continúa",
+      "note": "Revisar el informe mensual de empleo de EE. UU. de la Oficina de Estadísticas Laborales."
+     },
+     {
+      "text": "Si empiezan a aparecer despidos ligados a la IA",
+      "note": "Revisar los anuncios de despidos de las empresas y las solicitudes de subsidio por desempleo."
+     }
+    ],
+    "unknowns": [
+     "¿Qué tan grande es el freno en la contratación de jóvenes?",
+     "¿Qué sectores son los más afectados?",
+     "¿Cuánto durarán los bajos niveles de despidos?"
+    ]
+   }
+  },
+  {
+   "id": "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
+   "title": "Colombian rent increases could be capped at up to 6.9% in 2027, based on inflation forecasts",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2027-01-01",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/economia/tope-de-los-arriendos-podria-llegar-hasta-casi-7-el-proximo-ano-por-inflacion-4557356"
+   },
+   "summary": "La República reports that the cap on rent increases for urban housing in 2027 could reach 6.9%, if inflation closes 2026 at the level the Banco de la República cites from its December expectations survey. On a rent of 2 million pesos, that would mean 2,138,000 pesos a month. In 2026 the cap was 5.1%, or 102,000 pesos on the same rent. The cap is a maximum: landlords can raise less or keep the rent the same, and only after 12 months of the contract. DANE will publish the final inflation figure in January.",
+   "actors": [
+    {
+     "name": "Tenants with urban housing contracts",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If the cap is 6.9%, they could pay up to 138,000 pesos more a month on a 2 million peso rent."
+    },
+    {
+     "name": "Landlords",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The law lets them raise rent up to the annual inflation figure once 12 months of the contract have passed."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It sees upside risks to inflation from the minimum wage increase and El Niño, and raised its policy rate to 12.5% in December."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What annual inflation figure will DANE publish for 2026?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE inflation release in January 2027; that figure sets the rent cap."
+    },
+    {
+     "text": "How much will landlords actually raise rents in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare renewed contracts with the cap once the DANE figure is out."
+    }
+   ],
+   "unknowns": [
+    "Will inflation close 2026 at exactly 6.9%?",
+    "How many landlords will use the full cap?",
+    "Will El Niño and the minimum wage rise push prices higher in 2027?"
+   ],
+   "tags": [
+    "arriendos",
+    "inflación",
+    "vivienda",
+    "DANE",
+    "BanRep",
+    "salario mínimo"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Rent",
+      "es": "El arriendo",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Rent caps tied to inflation tend to rise when inflation is higher, so renters tend to pay more.",
+      "why_es": "Los topes de arriendo atados a la inflación suelen subir cuando esta es más alta, y quien arrienda suele pagar más."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher minimum wage and El Niño tend to push costs of services and food up.",
+      "why_es": "Un salario mínimo más alto y El Niño suelen empujar al alza los costos de servicios y alimentos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El tope del aumento de arriendos en Colombia podría llegar a 6,9 % en 2027 según proyecciones de inflación",
+    "summary": "La República informa que el tope de aumento de los arriendos de vivienda urbana en 2027 podría llegar a 6,9 %, si la inflación cierra 2026 en el nivel que cita el Banco de la República en su encuesta de expectativas de diciembre. En un arriendo de $2 millones, serían $2.138.000 al mes. En 2026 el tope fue 5,1 %, o $102.000 sobre el mismo canon. El tope es un máximo: el propietario puede subir menos o dejar el mismo valor, y solo después de 12 meses de contrato. El Dane publicará el dato final de inflación en enero.",
+    "actors": [
+     {
+      "name": "Arrendatarios de vivienda urbana",
+      "reason": "Si el tope es 6,9 %, podrían pagar hasta $138.000 más al mes en un arriendo de $2 millones."
+     },
+     {
+      "name": "Propietarios",
+      "reason": "La ley les permite subir el arriendo hasta la inflación anual cuando se cumplen 12 meses de contrato."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Ve riesgos al alza en la inflación por el aumento del salario mínimo y El Niño, y subió su tasa de política a 12,5 % en diciembre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué cifra de inflación anual publicará el Dane para 2026?",
+      "note": "Revisar el boletín del Dane en enero de 2027; ese dato define el tope del arriendo."
+     },
+     {
+      "text": "¿Cuánto subirán realmente los arriendos los propietarios en 2027?",
+      "note": "Comparar los contratos renovados con el tope cuando salga el dato del Dane."
+     }
+    ],
+    "unknowns": [
+     "¿Cerrará la inflación de 2026 exactamente en 6,9 %?",
+     "¿Cuántos propietarios usarán el tope completo?",
+     "¿El Niño y el alza del salario mínimo empujarán más los precios en 2027?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-brent-oil-rose-more-than-6-to-about-us-90-a-barr",
+   "title": "Brent oil rose more than 6% to about US$90 a barrel after reports Trump weighs new strikes on Iran",
+   "category": "Commodities",
+   "region": "US / Global",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+   },
+   "summary": "Brent crude, the international oil benchmark, rose more than 6% on Thursday to about US$90 a barrel. US news reports said President Trump met top security aides to discuss a large-scale attack on Iran. Iran's foreign minister, Abbas Araghchi, said the country is ready for war. Brent is on track to end the year 45% above where it started 2026, but well below the spring highs of US$126 to US$138 a barrel.",
+   "actors": [
+    {
+     "name": "Oil producers outside the Middle East",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Higher crude prices raise the value of the oil they sell."
+    },
+    {
+     "name": "Fuel buyers and importers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A jump in crude tends to raise what they pay for fuel and energy."
+    },
+    {
+     "name": "European gas consumers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "European gas futures rose more than 4% on Thursday, after already being about double a year ago."
+    }
+   ],
+   "watch": [
+    {
+     "text": "Whether the US confirms or denies plans for new strikes on Iran",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check official US statements and wire reports."
+    },
+    {
+     "text": "Where Brent crude closes relative to US$90 a barrel in the first trading days of 2027",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check daily Brent closing prices."
+    },
+    {
+     "text": "Whether shipping through the strait of Hormuz is disrupted",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check shipping and supply reports."
+    }
+   ],
+   "unknowns": [
+    "Has Trump decided anything, or are the reports only about discussions?",
+    "Would Israel join any new attack on Iran?",
+    "How much oil supply would be lost if the strait of Hormuz is disrupted again?"
+   ],
+   "tags": [
+    "oil",
+    "Brent",
+    "Iran",
+    "Hormuz",
+    "Trump",
+    "gas"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Gasoline prices",
+      "es": "El precio de la gasolina",
+      "dir": 1,
+      "good": -1,
+      "why_en": "If crude stays higher, gasoline tends to get more expensive.",
+      "why_es": "Si el crudo sigue más alto, la gasolina suele encarecerse."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher energy costs tend to pass into transport and goods prices.",
+      "why_es": "Los mayores costos de energía suelen pasar a los precios del transporte y de los productos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El petróleo Brent subió más de 6 % a cerca de US$90 el barril por reportes de que Trump evalúa nuevos ataques a Irán",
+    "summary": "El Brent, el petróleo de referencia internacional, subió más de 6 % el jueves y llegó a cerca de US$90 el barril. Medios de EE. UU. dijeron que el presidente Trump se reunió con sus principales asesores de seguridad para hablar de un ataque a gran escala contra Irán. El canciller iraní, Abbas Araghchi, dijo que su país está listo para la guerra. El Brent va camino de cerrar el año 45 % por encima de su nivel de inicio de 2026, pero muy por debajo de los máximos de la primavera, entre US$126 y US$138 el barril.",
+    "actors": [
+     {
+      "name": "Productores de petróleo fuera de Medio Oriente",
+      "reason": "Un crudo más caro sube el valor del petróleo que venden."
+     },
+     {
+      "name": "Compradores e importadores de combustible",
+      "reason": "Un salto del crudo suele encarecer lo que pagan por combustibles y energía."
+     },
+     {
+      "name": "Consumidores de gas en Europa",
+      "reason": "Los futuros del gas europeo subieron más de 4 % el jueves, tras duplicarse frente a hace un año."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Si EE. UU. confirma o niega planes de nuevos ataques a Irán",
+      "note": "Revisar declaraciones oficiales de EE. UU. y reportes de agencias."
+     },
+     {
+      "text": "Dónde cierra el Brent frente a US$90 el barril en los primeros días de 2027",
+      "note": "Revisar los cierres diarios del Brent."
+     },
+     {
+      "text": "Si se interrumpe el tránsito de barcos por el estrecho de Ormuz",
+      "note": "Revisar reportes de transporte marítimo y suministro."
+     }
+    ],
+    "unknowns": [
+     "¿Trump decidió algo o los reportes solo hablan de conversaciones?",
+     "¿Se sumaría Israel a un nuevo ataque contra Irán?",
+     "¿Cuánto petróleo se perdería si se vuelve a interrumpir el estrecho de Ormuz?"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
+   "title": "The dollar opened at 3,435 pesos in Colombia, up 16.85 pesos from yesterday's close",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-435-ante-firmeza-global-del-indice-dxy/"
+   },
+   "summary": "The dollar opened at 3,435 pesos on the last trading day of the year, up 16.85 pesos from yesterday's close of 3,418.15 pesos. Valora Analitik says the US dollar is strong worldwide and oil prices fell. The DXY index, which measures the dollar against other major currencies, stood at 106.91, near a 22-month high. Andrés Sánchez of Credicorp Capital expects the Colombian dollar to trade between 3,401 and 3,447 pesos.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar makes imported goods and dollar payments cost more in pesos."
+    },
+    {
+     "name": "Colombian exporters and people who receive dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent fell about 2% to US$87.54 per barrel and WTI fell more than 1% to US$77.43 after US crude stocks rose."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed minutes, due at 2:00 p.m. today, say about interest rates in 2027?",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's published minutes and the dollar's reaction."
+    },
+    {
+     "text": "What will the Fed decide at its next meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Fed decision with the 85% chance of a 25 basis point rise that the source reports the market assigns."
+    }
+   ],
+   "unknowns": [
+    "Where will the dollar close the last session of the year?",
+    "Will the Fed minutes change expectations for rates in 2027?",
+    "Will oil keep falling despite the risks in the Middle East?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "DXY",
+    "oil",
+    "Fed"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A strong dollar worldwide tends to lift the dollar in pesos, which hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Un dólar fuerte en el mundo suele subir el dólar en pesos, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió en 3.435 pesos en Colombia, 16,85 pesos más que el cierre de ayer",
+    "summary": "El dólar abrió en 3.435 pesos en la última sesión del año, 16,85 pesos más que el cierre de ayer (3.418,15 pesos). Según Valora Analitik, el dólar está fuerte en el mundo y el petróleo bajó. El índice DXY, que mide el dólar frente a otras monedas grandes, está en 106,91, cerca de su máximo en 22 meses. Andrés Sánchez, de Credicorp Capital, espera que el dólar en Colombia se mueva entre 3.401 y 3.447 pesos.",
+    "actors": [
+     {
+      "name": "Importadores y personas que pagan en dólares en Colombia",
+      "reason": "Un dólar más alto encarece en pesos los productos importados y los pagos en dólares."
+     },
+     {
+      "name": "Exportadores y personas que reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "El Brent bajó cerca de 2 % a US$87,54 por barril y el WTI más de 1 % a US$77,43 tras el aumento de inventarios en Estados Unidos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué dirán las minutas de la Fed, previstas para las 2:00 p. m. de hoy, sobre las tasas de interés en 2027?",
+      "note": "Revisar las minutas publicadas por la Fed y la reacción del dólar."
+     },
+     {
+      "text": "¿Qué decidirá la Fed en su próxima reunión?",
+      "note": "Comparar la decisión con la probabilidad de 85 % de una subida de 25 puntos básicos que, según la fuente, asigna el mercado."
+     }
+    ],
+    "unknowns": [
+     "¿En cuánto cerrará el dólar la última sesión del año?",
+     "¿Las minutas de la Fed cambiarán las expectativas de tasas para 2027?",
+     "¿Seguirá bajando el petróleo pese a los riesgos en Oriente Medio?"
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 252,
+  "after_filter": 69,
+  "sample": [
+   "How is AI adoption impacting jobs?",
+   "Tope de los arriendos podría llegar hasta casi 7% el próximo año debido a la inflación",
+   "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "Dólar en Colombia abre al alza en $3.435 ante firmeza global del índice DXY",
+   "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+   "Unemployment benefit applications rise slightly but stay near historic lows",
+   "Inflación, PIB y desempleo: las perspectivas de la economía colombiana para el inicio de 2",
+   "Gobierno prepara nuevo beneficio tributario para exportadores: servirá para pagar renta, I"
+  ],
+  "dropped": {
+   "seen": 17,
+   "skip": 6,
+   "no_topic": 146,
+   "duplicate": 3
+  },
+  "raw_sample": [
+   [
+    "A",
+    0,
+    "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+   ],
+   [
+    "A",
+    0,
+    "Agencies release annual asset-size thresholds under Community Reinvest"
+   ],
+   [
+    "A",
+    4,
+    "Pipelines bypassing Strait of Hormuz provide critical outlets for Midd"
+   ],
+   [
+    "A",
+    0,
+    "U.S. natural gas pipeline exports to Mexico hit record high in 3rd qua"
+   ],
+   [
+    "B",
+    1,
+    "Industria cosmética y de aseo en Colombia crecería 3,4 % en ventas dur"
+   ],
+   [
+    "B",
+    0,
+    "Susie Wolff y la estrategia comercial para devolver a las mujeres a la"
+   ]
+  ]
+ },
+ "this_run": [
+  "NPR Business | How is AI adoption impacting jobs?",
+  "La República | Tope de los arriendos podría llegar hasta casi 7% el próximo año debido a la inflación",
+  "The Guardian (US business) | Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+  "Valora Analitik | Dólar en Colombia abre al alza en $3.435 ante firmeza global del índice DXY",
+  "CBS MoneyWatch | Trump raises U.S. tariffs on Canadian cars and auto parts to 35%"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "El desempleo en Colombia subió al 8,2 % en noviembre: la tasa de ocupación registró caídas",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/el-desempleo-en-colombia-subio-al-82-en-noviembre-la-tasa-de-ocupacion-registro-caidas/202638/",
+   "duplicate_of": "Desempleo se ubicó en 8,2% para noviembre, aumentó 1,1 puntos en la comparación anual",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Atención | Desempleo en Colombia subió al 8,2 % en noviembre de 2026 y se ubicó en niveles de 2024",
+   "url": "https://www.valoraanalitik.com/atencion-desempleo-en-colombia-subio-al-82-en-noviembre-de-2026-y-se-ubico-en-niveles-de-2024/",
+   "duplicate_of": "Desempleo se ubicó en 8,2% para noviembre, aumentó 1,1 puntos en la comparación anual",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Industria cosmética y de aseo en Colombia crecería 3,4 % en ventas durante 2026",
+   "url": "https://www.valoraanalitik.com/industria-cosmetica-y-de-aseo-en-colombia-creceria-34-en-ventas-durante-2026/",
+   "duplicate_of": "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2027-01-01-ai-has-not-caused-many-job-losses-yet-but-hiring",
+   "title": "AI has not caused many job losses yet, but hiring of younger workers has slowed, NPR reports",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 2,
+    "issues": [],
+    "minor": [
+     "Category 'Macro data' fits loosely: the source is a short radio news segment about AI and hiring, not a data release. 'Labor' or 'Business' would fit better.",
+     "The meaning move is labeled 'Jobs and raises', but the source says nothing about wages. The explanation only covers entry-level job availability.",
+     "The Spanish title drops 'yet' ('aún/todavía') from the English title, although the Spanish summary keeps 'hasta ahora'.",
+     "The Spanish watch note for the BLS jobs report leaves out the English 'for young workers' detail.",
+     "The source is a very short teaser with no figures, so the brief is thin on concrete detail. Its link to Colombian markets is indirect."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
+   "title": "Colombian rent increases could be capped at up to 6.9% in 2027, based on inflation forecasts",
+   "url": "https://www.larepublica.co/economia/tope-de-los-arriendos-podria-llegar-hasta-casi-7-el-proximo-ano-por-inflacion-4557356",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 4,
+    "issues": [],
+    "minor": [
+     "The summary does not say that DANE is Colombia's national statistics agency or that the Banco de la República is the central bank. Most Colombian readers will know both, but a short gloss would help newcomers.",
+     "The source says the 12-month rule runs from the start of the contract or from the last increase. The summary mentions only the contract start.",
+     "The Banco de la República actor reason leaves out other upside risks the source mentions (the earthquake and the Middle East conflict, per an Aval Asset Management analyst). This is acceptable because the December minutes named the minimum wage and El Niño."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2027-01-01T11:31:36.640314+00:00"
+  },
+  {
+   "id": "2026-12-31-brent-oil-rose-more-than-6-to-about-us-90-a-barr",
+   "title": "Brent oil rose more than 6% to about US$90 a barrel after reports Trump weighs new strikes on Iran",
+   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "The 'Oil producers outside the Middle East' actor is not named in the source. Its favorable impact follows from basic economics and the reported price rise, but the source does not state it.",
+     "The European gas actor's reason uses 'futures' without explanation. It does not appear in the title or summary, but a simpler phrase like 'European gas prices' would be clearer.",
+     "The watch item on US confirming or denying strike plans could also allow for no official statement at all.",
+     "The brief does not mention the effect on Colombia (an oil exporter; Ecopetrol, the peso), which would raise its usefulness for a Colombian reader."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  },
+  {
+   "id": "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
+   "title": "The dollar opened at 3,435 pesos in Colombia, up 16.85 pesos from yesterday's close",
+   "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-435-ante-firmeza-global-del-indice-dxy/",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 5,
+    "issues": [],
+    "minor": [
+     "Category 'Macro data' fits less well than a markets or currency category, since this is a daily exchange-rate opening report.",
+     "The Spanish exporters actor omits 'en Colombia', while the English says 'Colombian exporters'. The difference is small and the meaning is unchanged.",
+     "The watch note uses 'basis points' and 'Fed' without explanation. It is not in the title or summary, but a short gloss such as '0.25 percentage points' or 'the US central bank' would help readers without finance training."
+    ]
+   },
+   "decision": "publish",
+   "reviewModel": "claude-opus-5-5",
+   "publishedAt": "2027-01-01T11:31:36.652655+00:00"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [
+   {
+    "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+    "date": "2027-01-01",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   },
+   {
+    "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
+    "date": "2027-01-01",
+    "kind": "quote",
+    "reason": "Market price of a single day; it no longer describes the current price.",
+    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+   }
+  ],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2027-01-01T11:31:36.652683+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
+   "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
+   "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+   "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+   "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
+   "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+   "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+   "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+   "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+   "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+   "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+   "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+   "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 4,
+   "review": 4
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 0,
+  "tokens": {
+   "draft": {
+    "in": 18184,
+    "out": 6364
+   },
+   "review": {
+    "in": 16333,
+    "out": 3501
+   }
+  },
+  "money": {
+   "run_usd": 0.2354,
+   "today_usd": 0.2354,
+   "allow_today_usd": 0.7692,
+   "run_limit_usd": 0.3846,
+   "month_usd": 0.2354,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 4/30, review 4/30, US$0.24 of US$0.38 this run)"
+  ]
+ }
+}

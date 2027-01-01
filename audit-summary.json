@@ -1997,6 +1997,96 @@
     "hit": []
    },
    "short_of_min": 0
+  },
+  "2027-01-01": {
+   "insight_checks": [],
+   "insight_status": {
+    "with_analysis": 0,
+    "missing": [
+     "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
+     "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
+     "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+     "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+     "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
+     "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+     "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+     "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+     "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+     "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+     "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+     "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+     "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+     "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+     "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+     "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+     "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+     "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+     "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+     "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+     "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+     "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+     "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+     "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+     "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+     "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+     "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+     "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+     "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+     "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+     "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+     "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+     "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+     "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+     "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+     "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+     "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+     "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+     "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+     "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit"
+    ],
+    "removed": []
+   },
+   "drafted": 4,
+   "rejected_by_gate": 0,
+   "held_by_review": 2,
+   "published": 2,
+   "held_by_publish_limit": 0,
+   "fixed_then_published": 0,
+   "last_run": {
+    "calls": {
+     "draft": 4,
+     "review": 4
+    },
+    "limits": {
+     "draft": 30,
+     "review": 30
+    },
+    "max_publish": 8,
+    "day_max": 12,
+    "fixes": 0,
+    "tokens": {
+     "draft": {
+      "in": 18184,
+      "out": 6364
+     },
+     "review": {
+      "in": 16333,
+      "out": 3501
+     }
+    },
+    "money": {
+     "run_usd": 0.2354,
+     "today_usd": 0.2354,
+     "allow_today_usd": 0.7692,
+     "run_limit_usd": 0.3846,
+     "month_usd": 0.2354,
+     "month_cap_usd": 20.0
+    },
+    "hit": [
+     "drafting stopped: call or money budget reached (draft 4/30, review 4/30, US$0.24 of US$0.38 this run)"
+    ]
+   },
+   "short_of_min": 3
   }
  }
 }

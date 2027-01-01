@@ -1,6 +1,227 @@
 {
  "briefs": [
   {
+   "id": "2026-12-30-the-dollar-opened-at-3-435-pesos-in-colombia-up-",
+   "title": "The dollar opened at 3,435 pesos in Colombia, up 16.85 pesos from yesterday's close",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2026-12-30",
+   "evidence": "B",
+   "source": {
+    "name": "Valora Analitik",
+    "url": "https://www.valoraanalitik.com/dolar-en-colombia-abre-al-alza-en-3-435-ante-firmeza-global-del-indice-dxy/"
+   },
+   "summary": "The dollar opened at 3,435 pesos on the last trading day of the year, up 16.85 pesos from yesterday's close of 3,418.15 pesos. Valora Analitik says the US dollar is strong worldwide and oil prices fell. The DXY index, which measures the dollar against other major currencies, stood at 106.91, near a 22-month high. Andrés Sánchez of Credicorp Capital expects the Colombian dollar to trade between 3,401 and 3,447 pesos.",
+   "actors": [
+    {
+     "name": "Colombian importers and people who pay in dollars",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "A higher dollar makes imported goods and dollar payments cost more in pesos."
+    },
+    {
+     "name": "Colombian exporters and people who receive dollars",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "Each dollar they receive converts into more pesos."
+    },
+    {
+     "name": "Oil producers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Brent fell about 2% to US$87.54 per barrel and WTI fell more than 1% to US$77.43 after US crude stocks rose."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What will the Fed minutes, due at 2:00 p.m. today, say about interest rates in 2027?",
+     "due": "2026-12-30",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the Fed's published minutes and the dollar's reaction."
+    },
+    {
+     "text": "What will the Fed decide at its next meeting?",
+     "due": "2027-01-27",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare the Fed decision with the 85% chance of a 25 basis point rise that the source reports the market assigns."
+    }
+   ],
+   "unknowns": [
+    "Where will the dollar close the last session of the year?",
+    "Will the Fed minutes change expectations for rates in 2027?",
+    "Will oil keep falling despite the risks in the Middle East?"
+   ],
+   "tags": [
+    "dollar",
+    "Colombia",
+    "DXY",
+    "oil",
+    "Fed"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "The dollar in pesos",
+      "es": "El dólar en pesos",
+      "dir": 1,
+      "good": 0,
+      "why_en": "A strong dollar worldwide tends to lift the dollar in pesos, which hurts whoever pays in dollars and helps whoever receives them.",
+      "why_es": "Un dólar fuerte en el mundo suele subir el dólar en pesos, lo que perjudica a quien paga en dólares y favorece a quien los recibe."
+     }
+    ]
+   },
+   "es": {
+    "title": "El dólar abrió en 3.435 pesos en Colombia, 16,85 pesos más que el cierre de ayer",
+    "summary": "El dólar abrió en 3.435 pesos en la última sesión del año, 16,85 pesos más que el cierre de ayer (3.418,15 pesos). Según Valora Analitik, el dólar está fuerte en el mundo y el petróleo bajó. El índice DXY, que mide el dólar frente a otras monedas grandes, está en 106,91, cerca de su máximo en 22 meses. Andrés Sánchez, de Credicorp Capital, espera que el dólar en Colombia se mueva entre 3.401 y 3.447 pesos.",
+    "actors": [
+     {
+      "name": "Importadores y personas que pagan en dólares en Colombia",
+      "reason": "Un dólar más alto encarece en pesos los productos importados y los pagos en dólares."
+     },
+     {
+      "name": "Exportadores y personas que reciben dólares",
+      "reason": "Cada dólar que reciben se convierte en más pesos."
+     },
+     {
+      "name": "Productores de petróleo",
+      "reason": "El Brent bajó cerca de 2 % a US$87,54 por barril y el WTI más de 1 % a US$77,43 tras el aumento de inventarios en Estados Unidos."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué dirán las minutas de la Fed, previstas para las 2:00 p. m. de hoy, sobre las tasas de interés en 2027?",
+      "note": "Revisar las minutas publicadas por la Fed y la reacción del dólar."
+     },
+     {
+      "text": "¿Qué decidirá la Fed en su próxima reunión?",
+      "note": "Comparar la decisión con la probabilidad de 85 % de una subida de 25 puntos básicos que, según la fuente, asigna el mercado."
+     }
+    ],
+    "unknowns": [
+     "¿En cuánto cerrará el dólar la última sesión del año?",
+     "¿Las minutas de la Fed cambiarán las expectativas de tasas para 2027?",
+     "¿Seguirá bajando el petróleo pese a los riesgos en Oriente Medio?"
+    ]
+   }
+  },
+  {
+   "id": "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
+   "title": "Colombian rent increases could be capped at up to 6.9% in 2027, based on inflation forecasts",
+   "category": "Macro data",
+   "region": "Colombia",
+   "eventDate": "2027-01-01",
+   "evidence": "B",
+   "source": {
+    "name": "La República",
+    "url": "https://www.larepublica.co/economia/tope-de-los-arriendos-podria-llegar-hasta-casi-7-el-proximo-ano-por-inflacion-4557356"
+   },
+   "summary": "La República reports that the cap on rent increases for urban housing in 2027 could reach 6.9%, if inflation closes 2026 at the level the Banco de la República cites from its December expectations survey. On a rent of 2 million pesos, that would mean 2,138,000 pesos a month. In 2026 the cap was 5.1%, or 102,000 pesos on the same rent. The cap is a maximum: landlords can raise less or keep the rent the same, and only after 12 months of the contract. DANE will publish the final inflation figure in January.",
+   "actors": [
+    {
+     "name": "Tenants with urban housing contracts",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "If the cap is 6.9%, they could pay up to 138,000 pesos more a month on a 2 million peso rent."
+    },
+    {
+     "name": "Landlords",
+     "ticker": "",
+     "impact": "favorable",
+     "reason": "The law lets them raise rent up to the annual inflation figure once 12 months of the contract have passed."
+    },
+    {
+     "name": "Banco de la República",
+     "ticker": "",
+     "impact": "undetermined",
+     "reason": "It sees upside risks to inflation from the minimum wage increase and El Niño, and raised its policy rate to 12.5% in December."
+    }
+   ],
+   "watch": [
+    {
+     "text": "What annual inflation figure will DANE publish for 2026?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check the DANE inflation release in January 2027; that figure sets the rent cap."
+    },
+    {
+     "text": "How much will landlords actually raise rents in 2027?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Compare renewed contracts with the cap once the DANE figure is out."
+    }
+   ],
+   "unknowns": [
+    "Will inflation close 2026 at exactly 6.9%?",
+    "How many landlords will use the full cap?",
+    "Will El Niño and the minimum wage rise push prices higher in 2027?"
+   ],
+   "tags": [
+    "arriendos",
+    "inflación",
+    "vivienda",
+    "DANE",
+    "BanRep",
+    "salario mínimo"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Rent",
+      "es": "El arriendo",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Rent caps tied to inflation tend to rise when inflation is higher, so renters tend to pay more.",
+      "why_es": "Los topes de arriendo atados a la inflación suelen subir cuando esta es más alta, y quien arrienda suele pagar más."
+     },
+     {
+      "en": "How fast prices rise",
+      "es": "Qué tan rápido suben los precios",
+      "dir": 1,
+      "good": -1,
+      "why_en": "A higher minimum wage and El Niño tend to push costs of services and food up.",
+      "why_es": "Un salario mínimo más alto y El Niño suelen empujar al alza los costos de servicios y alimentos."
+     }
+    ]
+   },
+   "es": {
+    "title": "El tope del aumento de arriendos en Colombia podría llegar a 6,9 % en 2027 según proyecciones de inflación",
+    "summary": "La República informa que el tope de aumento de los arriendos de vivienda urbana en 2027 podría llegar a 6,9 %, si la inflación cierra 2026 en el nivel que cita el Banco de la República en su encuesta de expectativas de diciembre. En un arriendo de $2 millones, serían $2.138.000 al mes. En 2026 el tope fue 5,1 %, o $102.000 sobre el mismo canon. El tope es un máximo: el propietario puede subir menos o dejar el mismo valor, y solo después de 12 meses de contrato. El Dane publicará el dato final de inflación en enero.",
+    "actors": [
+     {
+      "name": "Arrendatarios de vivienda urbana",
+      "reason": "Si el tope es 6,9 %, podrían pagar hasta $138.000 más al mes en un arriendo de $2 millones."
+     },
+     {
+      "name": "Propietarios",
+      "reason": "La ley les permite subir el arriendo hasta la inflación anual cuando se cumplen 12 meses de contrato."
+     },
+     {
+      "name": "Banco de la República",
+      "reason": "Ve riesgos al alza en la inflación por el aumento del salario mínimo y El Niño, y subió su tasa de política a 12,5 % en diciembre."
+     }
+    ],
+    "watch": [
+     {
+      "text": "¿Qué cifra de inflación anual publicará el Dane para 2026?",
+      "note": "Revisar el boletín del Dane en enero de 2027; ese dato define el tope del arriendo."
+     },
+     {
+      "text": "¿Cuánto subirán realmente los arriendos los propietarios en 2027?",
+      "note": "Comparar los contratos renovados con el tope cuando salga el dato del Dane."
+     }
+    ],
+    "unknowns": [
+     "¿Cerrará la inflación de 2026 exactamente en 6,9 %?",
+     "¿Cuántos propietarios usarán el tope completo?",
+     "¿El Niño y el alza del salario mínimo empujarán más los precios en 2027?"
+    ]
+   }
+  },
+  {
    "id": "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
    "title": "Colombian peso gained 7.88% against the dollar in 2026, the only major Latin American currency to rise",
    "category": "Macro data",
@@ -271,121 +492,6 @@
    }
   },
   {
-   "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
-   "title": "Colombian dollar ends 2026 at 3,466.66 pesos, down 7.73% for the year",
-   "category": "Macro data",
-   "region": "Colombia",
-   "eventDate": "2026-12-30",
-   "evidence": "B",
-   "source": {
-    "name": "La República",
-    "url": "https://www.larepublica.co/finanzas/dolar-cierra-2026-con-caida-de-7-73-tras-un-ano-marcados-por-la-geopolitica-y-la-fed-4557167"
-   },
-   "summary": "The dollar in Colombia closed 2026 at 3,466.66 pesos, down 7.73% from 3,757.08 pesos at the end of 2025. The close was set on December 30, according to Mauricio Acevedo of Corficolombiana, because December 31 was not a banking day. During the year the dollar fell to 3,062.96 pesos on August 21, then rebounded to 3,630.89 pesos on November 27. La República says high interest rates in Colombia, high oil prices and steady remittances helped the peso.",
-   "actors": [
-    {
-     "name": "Colombian importers",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "A cheaper dollar lowers the peso cost of goods and inputs bought abroad."
-    },
-    {
-     "name": "Colombian exporters",
-     "ticker": "",
-     "impact": "adverse",
-     "reason": "Each dollar they earn abroad converts into fewer pesos than a year ago."
-    },
-    {
-     "name": "Foreign investors in Colombian debt",
-     "ticker": "",
-     "impact": "favorable",
-     "reason": "The source says Colombia's high interest rates drew foreign money seeking higher returns."
-    }
-   ],
-   "watch": [
-    {
-     "text": "Where will the official exchange rate (TRM) stand when trading resumes on January 4?",
-     "due": "2027-01-04",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the TRM published for that day."
-    },
-    {
-     "text": "What will the Fed signal on U.S. interest rates in early 2027?",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Review Fed statements and the dollar's reaction."
-    }
-   ],
-   "unknowns": [
-    "Will the peso keep its gains in 2027?",
-    "How long will Colombian interest rates stay high enough to attract foreign money?",
-    "What will oil prices do next year?"
-   ],
-   "tags": [
-    "dollar",
-    "peso",
-    "TRM",
-    "Fed",
-    "2026",
-    "oil"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "The dollar in pesos",
-      "es": "El dólar en pesos",
-      "dir": -1,
-      "good": 0,
-      "why_en": "The dollar fell in 2026, which tends to help whoever pays in dollars and hurt whoever receives them.",
-      "why_es": "El dólar bajó en 2026, lo que suele favorecer a quien paga en dólares y perjudicar a quien los recibe."
-     },
-     {
-      "en": "Prices of imported goods",
-      "es": "Precios de productos importados",
-      "dir": -1,
-      "good": 1,
-      "why_en": "A cheaper dollar tends to lower the peso cost of imports.",
-      "why_es": "Un dólar más barato suele reducir el costo en pesos de lo importado."
-     }
-    ]
-   },
-   "es": {
-    "title": "El dólar en Colombia cerró 2026 en $3.466,66, con una caída de 7,73 % en el año",
-    "summary": "El dólar en Colombia cerró 2026 en $3.466,66, un 7,73 % menos que los $3.757,08 con que terminó 2025. Según Mauricio Acevedo, de Corficolombiana, el cierre se fijó el 30 de diciembre porque el 31 no fue día bancario. En el año llegó a $3.062,96 el 21 de agosto y luego subió hasta $3.630,89 el 27 de noviembre. La República indica que las tasas altas en Colombia, el petróleo caro y las remesas constantes ayudaron al peso.",
-    "actors": [
-     {
-      "name": "Importadores colombianos",
-      "reason": "Un dólar más barato reduce el costo en pesos de lo que compran en el exterior."
-     },
-     {
-      "name": "Exportadores colombianos",
-      "reason": "Cada dólar que ganan afuera se convierte en menos pesos que hace un año."
-     },
-     {
-      "name": "Inversionistas extranjeros en deuda colombiana",
-      "reason": "La fuente dice que las tasas altas del país atrajeron capital en busca de mayor rentabilidad."
-     }
-    ],
-    "watch": [
-     {
-      "text": "¿En cuánto estará la TRM cuando se retome la operación el 4 de enero?",
-      "note": "Revisar la TRM publicada para ese día."
-     },
-     {
-      "text": "¿Qué señalará la Fed sobre las tasas de interés en Estados Unidos a comienzos de 2027?",
-      "note": "Revisar comunicados de la Fed y la reacción del dólar."
-     }
-    ],
-    "unknowns": [
-     "¿Mantendrá el peso sus ganancias en 2027?",
-     "¿Cuánto tiempo seguirán las tasas en Colombia lo bastante altas para atraer capital extranjero?",
-     "¿Qué hará el precio del petróleo el próximo año?"
-    ]
-   }
-  },
-  {
    "id": "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
    "title": "Working on Jan. 1, 2027 in Colombia pays a 90% surcharge on the new minimum wage of 1,927,746 pesos",
    "category": "Macro data",
@@ -629,124 +735,6 @@
      "Cuántas alzas hará la Fed en total y de qué tamaño.",
      "Si el empleo débil cambiará la visión de los funcionarios.",
      "Si la inflación realmente viene de la demanda fuerte y la inversión en inteligencia artificial."
-    ]
-   }
-  },
-  {
-   "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
-   "title": "The dollar had its best year since 2015, but the Colombian peso gained 8.89% against it",
-   "category": "Macro data",
-   "region": "US / Global",
-   "eventDate": "2026-12-31",
-   "evidence": "B",
-   "source": {
-    "name": "Bloomberg Línea",
-    "url": "https://www.bloomberglinea.com/mercados/el-dolar-cierra-su-mejor-ano-desde-2015-que-monedas-de-america-latina-lograron-vencerlo-en-2026/"
-   },
-   "summary": "The dollar index, which measures the dollar against six major currencies, was up 8.87% for the year, its biggest gain since 2015. Of the 12 Latin American currencies Bloomberg tracks, four gained on the dollar and eight lost, with one day of the year left. The Costa Rican colón rose 10.94% and the Colombian peso 8.89%. Analyst Laura Clavijo said the Banco de la República's rate increases made peso assets more attractive, and that oil prices, remittances and foreign debt sales also helped.",
-   "actors": [
-    {
-     "name": "Colombian peso",
-     "ticker": "USDCOP",
-     "impact": "favorable",
-     "reason": "Expected fiscal adjustment after the elections, a lower sovereign risk premium, higher local rates and oil prices supported the peso, according to the source."
-    },
-    {
-     "name": "Chilean peso",
-     "ticker": "USDCLP",
-     "impact": "adverse",
-     "reason": "It lost 11.92% against the dollar as higher oil raised Chile's import bill and copper output fell."
-    },
-    {
-     "name": "Brazilian real",
-     "ticker": "USDBRL",
-     "impact": "adverse",
-     "reason": "It was down 4.22% in late December after investors were disappointed by the election result and fiscal measures."
-    }
-   ],
-   "watch": [
-    {
-     "text": "How the Colombian peso trades against the dollar in early 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check the daily exchange rate reported by Bloomberg or the Banco de la República."
-    },
-    {
-     "text": "What the Fed decides on interest rates at its next meetings",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Check Federal Reserve statements after each meeting."
-    },
-    {
-     "text": "Where oil prices go in 2027",
-     "due": "",
-     "status": "open",
-     "kind": "observation",
-     "note": "Compare Brent and WTI quotes with 2026 levels."
-    }
-   ],
-   "unknowns": [
-    "Will the peso keep its gains once the Banco de la República stops raising rates?",
-    "How much did the final day of 2026 change the yearly figures?",
-    "Will oil prices stay high enough to support the peso?"
-   ],
-   "tags": [
-    "dollar",
-    "Colombian peso",
-    "Latin America",
-    "Fed",
-    "oil",
-    "currencies"
-   ],
-   "meaning": {
-    "moves": [
-     {
-      "en": "Prices of imported goods",
-      "es": "Precios de productos importados",
-      "dir": -1,
-      "good": 1,
-      "why_en": "A stronger peso tends to make imported goods cheaper.",
-      "why_es": "Un peso más fuerte suele abaratar los productos importados."
-     }
-    ]
-   },
-   "es": {
-    "title": "El dólar tuvo su mejor año desde 2015, pero el peso colombiano ganó 8,89 % frente a él",
-    "summary": "El índice dólar, que mide la divisa frente a seis monedas principales, subía 8,87 % en el año, su mayor alza desde 2015. De las 12 monedas latinoamericanas que sigue Bloomberg, cuatro ganaron frente al dólar y ocho perdieron, a falta de un día del año. El colón costarricense subió 10,94 % y el peso colombiano 8,89 %. Laura Clavijo dijo que las alzas de tasas del Banco de la República hicieron más atractivos los activos en pesos, y que el petróleo, las remesas y la venta de deuda en el exterior también ayudaron.",
-    "actors": [
-     {
-      "name": "Peso colombiano",
-      "reason": "Según la fuente, lo apoyaron el ajuste fiscal esperado tras las elecciones, la menor prima de riesgo, las tasas locales altas y el petróleo."
-     },
-     {
-      "name": "Peso chileno",
-      "reason": "Perdió 11,92 % frente al dólar porque el petróleo caro encareció las importaciones y bajó la producción de cobre."
-     },
-     {
-      "name": "Real brasileño",
-      "reason": "Cayó 4,22 % a finales de diciembre tras la decepción de los inversionistas con el resultado electoral y las medidas fiscales."
-     }
-    ],
-    "watch": [
-     {
-      "text": "Cómo se mueve el peso colombiano frente al dólar a comienzos de 2027",
-      "note": "Revisar la tasa de cambio diaria de Bloomberg o del Banco de la República."
-     },
-     {
-      "text": "Qué decide la Fed sobre las tasas de interés en sus próximas reuniones",
-      "note": "Revisar los comunicados de la Reserva Federal tras cada reunión."
-     },
-     {
-      "text": "Hacia dónde van los precios del petróleo en 2027",
-      "note": "Comparar las cotizaciones del Brent y el WTI con los niveles de 2026."
-     }
-    ],
-    "unknowns": [
-     "¿Conservará el peso sus ganancias cuando el Banco de la República deje de subir tasas?",
-     "¿Cuánto cambió el último día de 2026 las cifras del año?",
-     "¿Se mantendrá el petróleo lo bastante alto para apoyar al peso?"
     ]
    }
   },
@@ -5169,7 +5157,7 @@
    }
   }
  ],
- "updatedAt": "2026-12-31T17:48:09.144288+00:00",
+ "updatedAt": "2027-01-01T11:31:36.816293+00:00",
  "retracted": [
   "2026-11-17-colombia-s-october-usury-cap-28-59-for-ordinary-",
   "2026-11-17-colombian-peso-closes-at-cop-3-303-40-per-dollar",
@@ -5192,7 +5180,9 @@
   "2026-12-17-colombia-s-inflation-rose-to-6-62-in-november-ab",
   "2026-12-18-colombian-dollar-opens-up-11-pesos-at-3-469-peso",
   "2026-12-24-colombian-dollar-opens-at-3-392-50-pesos-on-dec-",
-  "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4"
+  "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
+  "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+  "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-"
  ],
  "insights": {},
  "track": {
@@ -5200,7 +5190,7 @@
   "closed": 10,
   "held": 5,
   "expected": 62,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "recent": [
    {
     "id": "2026-11-23-nvidia-shares-up-31-97-on-colombia-s-global-mark",
@@ -5408,6 +5398,20 @@
   {
    "id": "2026-12-30-colombian-dollar-closes-2026-at-3-466-43-pesos-4",
    "date": "2026-12-31",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-30-colombian-dollar-ends-2026-at-3-466-66-pesos-dow",
+   "date": "2027-01-01",
+   "kind": "quote",
+   "reason": "Market price of a single day; it no longer describes the current price.",
+   "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
+  },
+  {
+   "id": "2026-12-31-the-dollar-had-its-best-year-since-2015-but-the-",
+   "date": "2027-01-01",
    "kind": "quote",
    "reason": "Market price of a single day; it no longer describes the current price.",
    "reason_es": "Precio de mercado de un solo día: ya no describe el precio actual."
