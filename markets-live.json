@@ -1,0 +1,677 @@
+{
+ "asOf": "2027-01-02",
+ "markets": {
+  "sp500": {
+   "series": [
+    [
+     "2026-12-15",
+     6893.46
+    ],
+    [
+     "2026-12-16",
+     6974.08
+    ],
+    [
+     "2026-12-17",
+     7196.6
+    ],
+    [
+     "2026-12-18",
+     7301.33
+    ],
+    [
+     "2026-12-21",
+     7349.16
+    ],
+    [
+     "2026-12-22",
+     7318.07
+    ],
+    [
+     "2026-12-23",
+     7378.44
+    ],
+    [
+     "2026-12-24",
+     7430.93
+    ],
+    [
+     "2026-12-28",
+     7418.97
+    ],
+    [
+     "2026-12-29",
+     7393.4
+    ],
+    [
+     "2026-12-30",
+     7331.44
+    ],
+    [
+     "2026-12-31",
+     7265.61
+    ]
+   ],
+   "source": {
+    "name": "S&P Dow Jones Indices, via FRED (series SP500); the latest close via Yahoo Finance until FRED posts it",
+    "url": "https://fred.stlouisfed.org/series/SP500"
+   }
+  },
+  "nasdaq": {
+   "series": [
+    [
+     "2026-12-15",
+     23106.43
+    ],
+    [
+     "2026-12-16",
+     23448.5
+    ],
+    [
+     "2026-12-17",
+     24420.18
+    ],
+    [
+     "2026-12-18",
+     24888.18
+    ],
+    [
+     "2026-12-21",
+     25017.28
+    ],
+    [
+     "2026-12-22",
+     24745.98
+    ],
+    [
+     "2026-12-23",
+     25028.96
+    ],
+    [
+     "2026-12-24",
+     25187.15
+    ],
+    [
+     "2026-12-28",
+     25090.63
+    ],
+    [
+     "2026-12-29",
+     24936.33
+    ],
+    [
+     "2026-12-30",
+     24729.82
+    ],
+    [
+     "2026-12-31",
+     24493.17
+    ]
+   ],
+   "source": {
+    "name": "Nasdaq, Inc., via FRED (series NASDAQCOM)",
+    "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+   }
+  },
+  "dow": {
+   "series": [
+    [
+     "2026-12-15",
+     47713.51
+    ],
+    [
+     "2026-12-16",
+     47916.42
+    ],
+    [
+     "2026-12-17",
+     48973.79
+    ],
+    [
+     "2026-12-18",
+     49574.63
+    ],
+    [
+     "2026-12-21",
+     49799.83
+    ],
+    [
+     "2026-12-22",
+     49781.23
+    ],
+    [
+     "2026-12-23",
+     50106.46
+    ],
+    [
+     "2026-12-24",
+     50539.15
+    ],
+    [
+     "2026-12-28",
+     50481.92
+    ],
+    [
+     "2026-12-29",
+     50455.94
+    ],
+    [
+     "2026-12-30",
+     49962.51
+    ],
+    [
+     "2026-12-31",
+     49520.78
+    ]
+   ],
+   "source": {
+    "name": "S&P Dow Jones Indices, via FRED (series DJIA)",
+    "url": "https://fred.stlouisfed.org/series/DJIA"
+   }
+  },
+  "us2y": {
+   "series": [
+    [
+     "2026-12-15",
+     4.67
+    ],
+    [
+     "2026-12-16",
+     4.71
+    ],
+    [
+     "2026-12-17",
+     4.81
+    ],
+    [
+     "2026-12-18",
+     4.81
+    ],
+    [
+     "2026-12-21",
+     4.86
+    ],
+    [
+     "2026-12-22",
+     4.85
+    ],
+    [
+     "2026-12-23",
+     4.86
+    ],
+    [
+     "2026-12-24",
+     4.85
+    ],
+    [
+     "2026-12-28",
+     4.85
+    ],
+    [
+     "2026-12-29",
+     4.85
+    ],
+    [
+     "2026-12-30",
+     4.83
+    ],
+    [
+     "2026-12-31",
+     4.98
+    ]
+   ],
+   "source": {
+    "name": "US Treasury constant-maturity yields, via FRED (series DGS2); the latest days from the US Treasury daily yield curve until FRED posts them",
+    "url": "https://fred.stlouisfed.org/series/DGS2"
+   }
+  },
+  "us10y": {
+   "series": [
+    [
+     "2026-12-15",
+     4.84
+    ],
+    [
+     "2026-12-16",
+     4.9
+    ],
+    [
+     "2026-12-17",
+     4.99
+    ],
+    [
+     "2026-12-18",
+     4.98
+    ],
+    [
+     "2026-12-21",
+     5.02
+    ],
+    [
+     "2026-12-22",
+     5.02
+    ],
+    [
+     "2026-12-23",
+     5.03
+    ],
+    [
+     "2026-12-24",
+     5.04
+    ],
+    [
+     "2026-12-28",
+     5.04
+    ],
+    [
+     "2026-12-29",
+     5.07
+    ],
+    [
+     "2026-12-30",
+     5.06
+    ],
+    [
+     "2026-12-31",
+     5.21
+    ]
+   ],
+   "source": {
+    "name": "US Treasury constant-maturity yields, via FRED (series DGS10); the latest days from the US Treasury daily yield curve until FRED posts them",
+    "url": "https://fred.stlouisfed.org/series/DGS10"
+   }
+  },
+  "us30y": {
+   "series": [
+    [
+     "2026-12-15",
+     5.24
+    ],
+    [
+     "2026-12-16",
+     5.3
+    ],
+    [
+     "2026-12-17",
+     5.38
+    ],
+    [
+     "2026-12-18",
+     5.37
+    ],
+    [
+     "2026-12-21",
+     5.41
+    ],
+    [
+     "2026-12-22",
+     5.41
+    ],
+    [
+     "2026-12-23",
+     5.42
+    ],
+    [
+     "2026-12-24",
+     5.43
+    ],
+    [
+     "2026-12-28",
+     5.44
+    ],
+    [
+     "2026-12-29",
+     5.46
+    ],
+    [
+     "2026-12-30",
+     5.47
+    ],
+    [
+     "2026-12-31",
+     5.59
+    ]
+   ],
+   "source": {
+    "name": "US Treasury constant-maturity yields, via FRED (series DGS30); the latest days from the US Treasury daily yield curve until FRED posts them",
+    "url": "https://fred.stlouisfed.org/series/DGS30"
+   }
+  },
+  "eurusd": {
+   "series": [
+    [
+     "2026-12-15",
+     1.0733
+    ],
+    [
+     "2026-12-16",
+     1.0704
+    ],
+    [
+     "2026-12-17",
+     1.0711
+    ],
+    [
+     "2026-12-18",
+     1.0704
+    ],
+    [
+     "2026-12-21",
+     1.0707
+    ],
+    [
+     "2026-12-22",
+     1.069
+    ],
+    [
+     "2026-12-23",
+     1.0678
+    ],
+    [
+     "2026-12-24",
+     1.0695
+    ],
+    [
+     "2026-12-28",
+     1.0677
+    ],
+    [
+     "2026-12-29",
+     1.0662
+    ],
+    [
+     "2026-12-30",
+     1.0597
+    ],
+    [
+     "2026-12-31",
+     1.0585
+    ]
+   ],
+   "source": {
+    "name": "European Central Bank, euro reference rate (2:15 p.m. Frankfurt), daily",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+   }
+  },
+  "usdcop": {
+   "series": [
+    [
+     "2026-12-15",
+     3502.5
+    ],
+    [
+     "2026-12-16",
+     3505.18
+    ],
+    [
+     "2026-12-17",
+     3476.11
+    ],
+    [
+     "2026-12-18",
+     3459.43
+    ],
+    [
+     "2026-12-19",
+     3445.69
+    ],
+    [
+     "2026-12-22",
+     3405.82
+    ],
+    [
+     "2026-12-23",
+     3472.7
+    ],
+    [
+     "2026-12-24",
+     3450.9
+    ],
+    [
+     "2026-12-25",
+     3386.6
+    ],
+    [
+     "2026-12-29",
+     3406.91
+    ],
+    [
+     "2026-12-30",
+     3419.64
+    ],
+    [
+     "2026-12-31",
+     3466.66
+    ]
+   ],
+   "source": {
+    "name": "Superintendencia Financiera de Colombia, TRM, via datos.gov.co",
+    "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-Historic/mcec-87by"
+   }
+  },
+  "brent": {
+   "series": [
+    [
+     "2026-12-10",
+     90.83
+    ],
+    [
+     "2026-12-11",
+     84.37
+    ],
+    [
+     "2026-12-14",
+     84.28
+    ],
+    [
+     "2026-12-15",
+     83.33
+    ],
+    [
+     "2026-12-16",
+     85.39
+    ],
+    [
+     "2026-12-17",
+     92.59
+    ],
+    [
+     "2026-12-18",
+     90.39
+    ],
+    [
+     "2026-12-21",
+     92.01
+    ],
+    [
+     "2026-12-22",
+     93.05
+    ],
+    [
+     "2026-12-23",
+     90.23
+    ],
+    [
+     "2026-12-24",
+     90.11
+    ],
+    [
+     "2026-12-29",
+     88.09
+    ]
+   ],
+   "source": {
+    "name": "US Energy Information Administration, Europe Brent spot price, via FRED (series DCOILBRENTEU)",
+    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+   }
+  },
+  "btc": {
+   "series": [
+    [
+     "2026-12-21",
+     47976
+    ],
+    [
+     "2026-12-22",
+     47003
+    ],
+    [
+     "2026-12-23",
+     49181
+    ],
+    [
+     "2026-12-24",
+     49873
+    ],
+    [
+     "2026-12-25",
+     49304
+    ],
+    [
+     "2026-12-26",
+     49249
+    ],
+    [
+     "2026-12-27",
+     48965
+    ],
+    [
+     "2026-12-28",
+     48029
+    ],
+    [
+     "2026-12-29",
+     49949
+    ],
+    [
+     "2026-12-30",
+     49316
+    ],
+    [
+     "2026-12-31",
+     47320
+    ],
+    [
+     "2027-01-01",
+     46850
+    ]
+   ],
+   "source": {
+    "name": "Coinbase, via FRED (series CBBTCUSD)",
+    "url": "https://fred.stlouisfed.org/series/CBBTCUSD"
+   }
+  },
+  "colcap": {
+   "series": [
+    [
+     "2026-12-14",
+     23030
+    ],
+    [
+     "2026-12-15",
+     23252
+    ],
+    [
+     "2026-12-16",
+     23120
+    ],
+    [
+     "2026-12-17",
+     23101
+    ],
+    [
+     "2026-12-18",
+     22782
+    ],
+    [
+     "2026-12-21",
+     22832
+    ],
+    [
+     "2026-12-22",
+     23100
+    ],
+    [
+     "2026-12-23",
+     23220
+    ],
+    [
+     "2026-12-24",
+     23312
+    ],
+    [
+     "2026-12-28",
+     23202
+    ],
+    [
+     "2026-12-29",
+     23113
+    ],
+    [
+     "2026-12-30",
+     23517
+    ]
+   ],
+   "source": {
+    "name": "iShares MSCI COLCAP ETF (ICOLCAP) on the Bolsa de Valores de Colombia, via Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/ICOLCAP.CL/"
+   },
+   "name": "Colombian stocks (MSCI Colcap ETF)",
+   "prefix": "$",
+   "decimals": 0,
+   "note": "Price of one unit of the iShares MSCI COLCAP ETF, in pesos. It follows the MSCI Colcap index; it is not the index level.",
+   "es": {
+    "name": "Acciones colombianas (ETF del MSCI Colcap)",
+    "note": "Precio de una unidad del ETF iShares MSCI COLCAP, en pesos. Sigue al \u00edndice MSCI Colcap; no es el nivel del \u00edndice."
+   }
+  }
+ },
+ "skipped": {},
+ "stats": {
+  "fed": {
+   "valueText": "4.00%\u20134.25%",
+   "asOf": "2026-12-10",
+   "note": "Range in effect since December 10, 2026, from the Federal Reserve's daily series.",
+   "source": {
+    "name": "Federal Reserve, federal funds target range, via FRED (series DFEDTARL and DFEDTARU)",
+    "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+   },
+   "es": {
+    "valueText": "4,00%\u20134,25%",
+    "prevText": "3,75%\u20134,00%",
+    "note": "Rango vigente desde el 10 de diciembre de 2026, seg\u00fan la serie diaria de la Reserva Federal."
+   },
+   "prevText": "3.75%\u20134.00%",
+   "move": "up"
+  },
+  "cpi": {
+   "month": "2026-11",
+   "yoy": 3.73,
+   "valueText": "3.7% a year in November",
+   "note": "Over the 12 months to November 2026; -0.1% in the month (seasonally adjusted).",
+   "source": {
+    "name": "US Bureau of Labor Statistics, consumer price index (CPIAUCSL), via FRED",
+    "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+   },
+   "es": {
+    "valueText": "3,7% anual en noviembre",
+    "note": "En los 12 meses hasta noviembre de 2026; -0,1% en el mes (ajustado por estacionalidad)."
+   }
+  },
+  "usura": {
+   "valueText": "28.40%",
+   "asOf": "2027-01-01",
+   "until": "2027-01-31",
+   "tibc": 18.93,
+   "note": "Highest rate a credit card or consumer loan may charge from January 1 to January 31, 2027: 1.5 times the consumer bank rate of 18.93% certified by the Superintendencia Financiera (effective annual).",
+   "source": {
+    "name": "Superintendencia Financiera de Colombia, inter\u00e9s bancario corriente (resolution 2148), via datos.gov.co",
+    "url": "https://www.datos.gov.co/d/pare-7x5i"
+   },
+   "es": {
+    "valueText": "28,40%",
+    "note": "Lo m\u00e1ximo que puede cobrar una tarjeta de cr\u00e9dito o un cr\u00e9dito de consumo del 1 de enero al 31 de enero de 2027: 1,5 veces el inter\u00e9s bancario corriente de consumo de 18,93 % que certific\u00f3 la Superintendencia Financiera (efectivo anual)."
+   }
+  }
+ }
+}
