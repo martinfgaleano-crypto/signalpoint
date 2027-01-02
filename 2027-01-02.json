@@ -1,0 +1,338 @@
+{
+ "generatedAt": "2027-01-02T11:30:12.177109+00:00",
+ "model": "claude-sonnet-5-5",
+ "feeds": {
+  "US Bureau of Labor Statistics": "0 via api.bls.gov (no release from last month yet)",
+  "Federal Reserve": "1 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
+  "US Energy Information Administration": "1 (first date: Wed, 30 Dec 2026  09:00:00 EST)",
+  "Valora Analitik": "50 (first date: 2027-01-02 02:53:20)",
+  "Portafolio": "10 (first date: 2027-01-01T14:13:59-05:00)",
+  "La República": "60 (first date: Sat, 02 Jan 2027 00:03:12 +0000)",
+  "Bloomberg Línea": "20 (first date: Sat, 02 Jan 2027 11:00:00 +0000)",
+  "Bloomberg Línea (economía)": "3 (first date: Wed, 11 Nov 2026 14:15:22 +0000)",
+  "Semana (economía)": "14 (first date: Fri, 01 Jan 2027 12:14:07 +0000)",
+  "El Colombiano (negocios)": "15 (first date: Fri, 01 Jan 2027 22:14:08 GMT)",
+  "Federal Reserve (monetary policy)": "1 (first date: Wed, 30 Dec 2026 19:00:00 GMT)",
+  "US Bureau of Economic Analysis": "0 (first date: Wed, 23 Dec 2026 08:30:00 EST)",
+  "US Securities and Exchange Commission": "0 (first date: Mon, 21 Dec 2026 11:52:41 -0500)",
+  "US Census Bureau (economic indicators)": "0 (first date: Mon, 28 Dec 2026 08:30:00 -0500)",
+  "CNBC Economy": "1 (first date: Thu, 31 Dec 2026 02:42:53 GMT)",
+  "CNBC Finance": "3 (first date: Wed, 30 Dec 2026 23:13:14 GMT)",
+  "NPR Business": "5 (first date: Fri, 01 Jan 2027 04:12:44 -0500)",
+  "NPR Economy": "2 (first date: Fri, 01 Jan 2027 16:52:35 -0500)",
+  "PBS NewsHour (economy)": "2 (first date: Thu, 31 Dec 2026 13:39:13 -0500)",
+  "CBS MoneyWatch": "19 (first date: Fri, 01 Jan 2027 17:01:18 -0500)",
+  "The Guardian (US business)": "9 (first date: Thu, 31 Dec 2026 11:00:48 GMT)"
+ },
+ "briefs": [
+  {
+   "id": "2026-12-31-trump-raises-us-tariff-on-canadian-cars-and-auto",
+   "title": "Trump raises US tariff on Canadian cars and auto parts to 35%",
+   "category": "Regulation",
+   "region": "US",
+   "eventDate": "2026-12-31",
+   "evidence": "B",
+   "source": {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+   },
+   "summary": "President Trump signed a proclamation on Dec. 31 raising the tariff on vehicles and auto parts imported from Canada to 35%. The proclamation did not give a start date. In spring 2025 the administration had put 25% tariffs on certain Canadian vehicles and parts. A trade group leader told NPR that almost half of its surveyed members have put spending on new equipment and facilities on hold because of tariff uncertainty, and an industry analyst expects dealers to order fewer affected vehicles.",
+   "actors": [
+    {
+     "name": "US auto parts makers and automakers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Parts and metals cross the US-Canada border several times, so a higher tariff can raise the cost of making cars."
+    },
+    {
+     "name": "US car buyers",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "Higher costs for automakers come on top of an average new vehicle price just above US$51,000, which may push prices up further."
+    },
+    {
+     "name": "Canadian auto manufacturing",
+     "ticker": "",
+     "impact": "adverse",
+     "reason": "An analyst said US dealers may order fewer Canadian-made vehicles, which could mean fewer vehicles built in Canada."
+    }
+   ],
+   "watch": [
+    {
+     "text": "When will the 35% tariff start and what exemptions will apply?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Check for a White House or Federal Register notice with the start date and details."
+    },
+    {
+     "text": "How will Canada respond to the higher tariff?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Look for statements from the Canadian government on retaliation or a trade deal."
+    },
+    {
+     "text": "Will automakers raise vehicle prices or change production plans?",
+     "due": "",
+     "status": "open",
+     "kind": "observation",
+     "note": "Review automaker statements and monthly US vehicle price data."
+    }
+   ],
+   "unknowns": [
+    "When the 35% rate takes effect.",
+    "Which vehicles and parts will be exempt, if any.",
+    "Whether a US-Canada deal is close, as Trump suggested."
+   ],
+   "tags": [
+    "tariffs",
+    "Canada",
+    "autos",
+    "USMCA",
+    "trade"
+   ],
+   "meaning": {
+    "moves": [
+     {
+      "en": "Prices of new cars",
+      "es": "Precios de carros nuevos",
+      "dir": 1,
+      "good": -1,
+      "why_en": "Higher import taxes on cars and parts tend to raise what automakers charge buyers.",
+      "why_es": "Unos impuestos más altos a carros y repuestos importados suelen subir lo que los fabricantes cobran a los compradores."
+     }
+    ]
+   },
+   "es": {
+    "title": "Trump sube a 35 % el arancel de EE. UU. a carros y autopartes de Canadá",
+    "summary": "El presidente Trump firmó el 31 de diciembre una proclama que sube a 35 % el arancel a vehículos y autopartes importados de Canadá. No se dio fecha de inicio. En la primavera de 2025 el gobierno ya había puesto aranceles de 25 % a ciertos vehículos y partes canadienses. El líder de un gremio de proveedores dijo a NPR que casi la mitad de sus miembros encuestados frenó inversiones por la incertidumbre, y una analista espera que los concesionarios pidan menos vehículos afectados.",
+    "actors": [
+     {
+      "name": "Fabricantes de autopartes y automotrices de EE. UU.",
+      "reason": "Las partes y los metales cruzan la frontera varias veces, así que un arancel mayor puede subir el costo de hacer carros."
+     },
+     {
+      "name": "Compradores de carros en EE. UU.",
+      "reason": "Los mayores costos se suman a un precio promedio de vehículo nuevo apenas superior a US$51.000 y podrían subirlo más."
+     },
+     {
+      "name": "Industria automotriz de Canadá",
+      "reason": "Una analista dijo que los concesionarios de EE. UU. podrían pedir menos vehículos hechos en Canadá, lo que reduciría la producción allá."
+     }
+    ],
+    "watch": [
+     {
+      "text": "Cuándo empezará el arancel de 35 % y qué exenciones tendrá.",
+      "note": "Buscar un aviso de la Casa Blanca o del Federal Register con la fecha y los detalles."
+     },
+     {
+      "text": "Cómo responderá Canadá al arancel más alto.",
+      "note": "Revisar declaraciones del gobierno canadiense sobre represalias o un acuerdo comercial."
+     },
+     {
+      "text": "Si las automotrices subirán precios o cambiarán sus planes de producción.",
+      "note": "Revisar comunicados de las empresas y datos mensuales de precios de vehículos en EE. UU."
+     }
+    ],
+    "unknowns": [
+     "Cuándo entra en vigor la tarifa de 35 %.",
+     "Qué vehículos y partes quedarán exentos, si alguno.",
+     "Si un acuerdo entre EE. UU. y Canadá está cerca, como sugirió Trump."
+    ]
+   }
+  }
+ ],
+ "rejected": [],
+ "candidates": {
+  "from_feeds": 216,
+  "after_filter": 52,
+  "sample": [
+   "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+   "Inflación, PIB y desempleo: las perspectivas de la economía colombiana para el inicio de 2",
+   "El desempleo en Colombia subió al 8,2 % en noviembre: la tasa de ocupación registró caídas",
+   "El dólar perdió casi $1.000 en Colombia en dos años: estos son los escenarios que podrían ",
+   "Estados Unidos habría usado la ‘madre de todas las bombas’ sobre Irán: Anticipan “crisis e",
+   "Trump signs bill banning Chinese car sales in US until at least 2042",
+   "Stocks had a volatile ride in 2026. Will things change in the new year?",
+   "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing ma"
+  ],
+  "dropped": {
+   "seen": 19,
+   "skip": 6,
+   "no_topic": 127,
+   "duplicate": 3
+  },
+  "raw_sample": [
+   [
+    "A",
+    0,
+    "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+   ],
+   [
+    "A",
+    4,
+    "Pipelines bypassing Strait of Hormuz provide critical outlets for Midd"
+   ],
+   [
+    "B",
+    1,
+    "Estados Unidos habría usado la ‘madre de todas las bombas’ sobre Irán:"
+   ],
+   [
+    "B",
+    0,
+    "Atlético Nacional presenta su propia marca deportiva y abre una nueva "
+   ],
+   [
+    "B",
+    1,
+    "En 2026 se vendieron casi 3.850 motos por día en Colombia: hubo récord"
+   ],
+   [
+    "B",
+    0,
+    "PepsiCo Colombia reveló frentes de su estrategia de sostenibilidad en "
+   ]
+  ]
+ },
+ "this_run": [
+  "NPR Business | The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+  "Bloomberg Línea (economía) | Inflación, PIB y desempleo: las perspectivas de la economía colombiana para el inicio de 2",
+  "Semana (economía) | El desempleo en Colombia subió al 8,2 % en noviembre: la tasa de ocupación registró caídas",
+  "Portafolio | El dólar perdió casi $1.000 en Colombia en dos años: estos son los escenarios que podrían ",
+  "Valora Analitik | Estados Unidos habría usado la ‘madre de todas las bombas’ sobre Irán: Anticipan “crisis e"
+ ],
+ "duplicates_skipped": [
+  {
+   "title": "Alza de gasolina y Acpm sumaría 0,30 puntos a la inflación de enero: Ley de Rescate aportaría hasta 0,70 en 2027",
+   "url": "https://www.portafolio.co/economia/impuestos/alza-de-gasolina-y-acpm-sumaria-0-30-puntos-a-la-inflacion-de-enero-ley-de-rescate-aportaria-hasta-0-70-en-509395",
+   "duplicate_of": "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "why": "same distinctive figure"
+  },
+  {
+   "title": "Atención | Desempleo en Colombia subió al 8,2 % en noviembre de 2026 y se ubicó en niveles de 2024",
+   "url": "https://www.valoraanalitik.com/atencion-desempleo-en-colombia-subio-al-82-en-noviembre-de-2026-y-se-ubico-en-niveles-de-2024/",
+   "duplicate_of": "https://www.semana.com/economia/macroeconomia/articulo/el-desempleo-en-colombia-subio-al-82-en-noviembre-la-tasa-de-ocupacion-registro-caidas/202638/",
+   "why": "same distinctive figure (8.2)"
+  },
+  {
+   "title": "Industria cosmética y de aseo en Colombia crecería 3,4 % en ventas durante 2026",
+   "url": "https://www.valoraanalitik.com/industria-cosmetica-y-de-aseo-en-colombia-creceria-34-en-ventas-durante-2026/",
+   "duplicate_of": "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "why": "same distinctive figure"
+  }
+ ],
+ "audit": [
+  {
+   "id": "2026-12-31-trump-raises-us-tariff-on-canadian-cars-and-auto",
+   "title": "Trump raises US tariff on Canadian cars and auto parts to 35%",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+   "gate": "pass",
+   "numbers_missing": [],
+   "jargon": [],
+   "review": {
+    "pass": true,
+    "relevance": 3,
+    "issues": [],
+    "minor": [
+     "The Spanish unknowns use 'tarifa de 35 %' while the rest of the Spanish text uses 'arancel'. Use 'arancel' throughout for consistency.",
+     "The source says the tariff covers 'passenger vehicles and auto parts'. 'Cars' in the title is acceptable but slightly broader.",
+     "The Spanish Canada actor says the lower orders 'reduciría la producción allá', which sounds a bit more certain than the English 'could mean fewer vehicles built in Canada'. Consider 'podría reducir'.",
+     "The US car buyers actor cites the ~US$51,000 average price. The source gives this as the average transaction price and notes that rising costs also come from copper and memory chips, not only tariffs. This is acceptable but could be noted."
+    ]
+   },
+   "decision": "hold",
+   "reviewModel": "claude-opus-5-5"
+  }
+ ],
+ "lifecycle": {
+  "withdrawn": [],
+  "expired": [],
+  "possible_duplicates": []
+ },
+ "insight_status": {
+  "checkedAt": "2027-01-02T11:30:36.267140+00:00",
+  "stories": 40,
+  "with_analysis": 0,
+  "missing": [
+   "2027-01-01-analysts-expect-colombia-s-economy-to-grow-1-6-t",
+   "2027-01-01-colombian-rent-increases-could-be-capped-at-up-t",
+   "2026-12-31-colombian-peso-gained-7-88-against-the-dollar-in",
+   "2026-12-31-colombia-s-minimum-wage-rises-10-1-in-january-20",
+   "2026-12-29-working-on-jan-1-2027-in-colombia-pays-a-90-surc",
+   "2026-12-30-nearly-all-fed-officials-expect-more-rate-increa",
+   "2026-12-29-colombian-banks-pay-a-40-income-tax-rate-through",
+   "2026-12-29-us-gas-prices-hit-a-record-in-2026-and-the-fed-r",
+   "2026-12-30-most-fed-officials-expect-more-rate-increases-an",
+   "2026-12-29-colombians-with-300-to-999-weeks-of-contribution",
+   "2026-12-29-fed-officials-expect-two-more-rate-hikes-in-2027",
+   "2026-12-29-the-dollar-opened-at-3-400-86-pesos-in-colombia-",
+   "2026-12-29-corficolombiana-expects-colombian-inflation-to-f",
+   "2026-12-26-colombia-s-new-taxes-could-add-0-65-to-0-70-poin",
+   "2026-12-28-banrep-raised-its-rate-to-12-50-and-cited-the-10",
+   "2026-12-28-s-p-500-hit-a-record-in-october-then-fell-in-nov",
+   "2026-12-28-corficolombiana-expects-colombia-s-inflation-to-",
+   "2026-12-25-bbva-research-expects-colombian-inflation-to-pea",
+   "2026-12-25-ibero-dean-says-colombia-s-2027-minimum-wage-ris",
+   "2026-12-24-the-dollar-fell-64-pesos-to-3-387-pesos-in-colom",
+   "2026-12-25-analysts-expect-colombia-s-inflation-to-end-2026",
+   "2026-12-24-banrep-raised-its-key-rate-from-9-25-to-12-5-in-",
+   "2026-12-23-colombia-sets-2027-minimum-wage-at-1-927-746-pes",
+   "2026-12-24-gold-rose-to-near-us-3-650-an-ounce-as-oil-fell-",
+   "2026-12-24-banrep-board-sees-slower-fall-in-inflation-in-20",
+   "2026-12-23-corficolombiana-projects-colombia-s-2026-inflati",
+   "2026-12-23-analysts-say-the-dollar-could-end-2026-near-3-40",
+   "2026-12-23-us-core-inflation-rose-to-3-4-in-november-a-thre",
+   "2026-12-24-fna-av-villas-and-bbva-have-the-lowest-non-vis-m",
+   "2026-12-23-a-colombian-employer-will-pay-about-3-388-207-pe",
+   "2026-12-23-us-prices-rose-3-8-in-november-from-a-year-earli",
+   "2026-12-23-brent-oil-fell-3-6-to-us-90-51-a-barrel-after-tr",
+   "2026-12-22-banrep-co-director-villamizar-worries-colombia-i",
+   "2026-12-22-colombian-analysts-expect-2027-growth-of-1-6-to-",
+   "2026-12-22-the-dollar-closed-at-3-473-33-pesos-on-dec-22-mo",
+   "2026-12-23-credicorp-capital-colombia-s-debt-would-reach-72",
+   "2026-12-21-credicorp-capital-expects-colombia-s-economy-to-",
+   "2026-12-22-ebury-forecasts-the-dollar-at-3-700-pesos-in-col",
+   "2026-12-21-colombia-s-congress-ends-vat-exemption-on-foreig",
+   "2026-12-21-colombia-s-congress-passes-fiscal-rescue-law-wit"
+  ],
+  "removed": [],
+  "supabase_checked": false
+ },
+ "insight_checks": [],
+ "budget": {
+  "calls": {
+   "draft": 1,
+   "review": 1
+  },
+  "limits": {
+   "draft": 30,
+   "review": 30
+  },
+  "max_publish": 8,
+  "day_max": 12,
+  "fixes": 0,
+  "tokens": {
+   "draft": {
+    "in": 5779,
+    "out": 1722
+   },
+   "review": {
+    "in": 5460,
+    "out": 1116
+   }
+  },
+  "money": {
+   "run_usd": 0.0729,
+   "today_usd": 0.0729,
+   "allow_today_usd": 0.3876,
+   "run_limit_usd": 0.1938,
+   "month_usd": 0.6918,
+   "month_cap_usd": 20.0
+  },
+  "hit": [
+   "drafting stopped: call or money budget reached (draft 1/30, review 1/30, US$0.07 of US$0.19 this run)"
+  ]
+ }
+}
